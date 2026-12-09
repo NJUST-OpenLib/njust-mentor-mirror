@@ -83,8 +83,12 @@ module.exports = { getDocumentAll };
   );
 }
 ensureDocumentAllShim();
-// 必须在垫片就位之后才 require。
-const { jsdomFromText } = require('sdenv');
+
+// sdenv 只在真正抓取时需要。延迟到用的时候再 require，这样 --browse-only
+// 重建目录页不必先装依赖。
+function loadSdenv() {
+  return require('sdenv');
+}
 
 function parseArgs(argv) {
   const args = {
@@ -93,11 +97,16 @@ function parseArgs(argv) {
     maxProfiles: 0,
     delay: 150,
     rosterOnly: false,
+    browseOnly: false,
   };
   for (let i = 2; i < argv.length; i += 1) {
     const key = argv[i];
     if (key === '--roster-only') {
       args.rosterOnly = true;
+      continue;
+    }
+    if (key === '--browse-only') {
+      args.browseOnly = true;
       continue;
     }
     const value = argv[i + 1];
@@ -173,6 +182,7 @@ async function refreshSession() {
     () => `<script type="text/javascript" charset="utf-8">${vm.text}</script>`,
   );
   const pageUrl = ROSTER_URL('101');
+  const { jsdomFromText } = loadSdenv();
   const dom = jsdomFromText(html, {
     url: pageUrl,
     referrer: 'https://gsmis.njust.edu.cn/',
@@ -228,18 +238,24 @@ async function loadDirectory(outDir) {
   fs.mkdirSync(path.join(outDir, 'raw'), { recursive: true });
   fs.writeFileSync(path.join(outDir, 'raw', 'directory.html'), res.text, 'utf8');
 
+  const entries = parseDirectoryHtml(res.text);
+  if (entries.length === 0) throw new Error('学院目录里没有解析到学院链接');
+  console.log(`学院目录：${entries.length} 个学院`);
+  return entries;
+}
+
+// 从学院目录页里取学院编号与名称。
+function parseDirectoryHtml(html) {
   const entries = [];
   const pattern =
     /href="https?:\/\/gsmis\.njust\.edu\.cn\/open\/DsDir_View\.aspx\?yxsh=(\d+)"[^>]*>([\s\S]*?)<\/a>/g;
   let match;
-  while ((match = pattern.exec(res.text)) !== null) {
+  while ((match = pattern.exec(html)) !== null) {
     const name = match[2].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
     if (!name) continue;
     if (entries.some((e) => e.yxsh === match[1])) continue;
     entries.push({ yxsh: match[1], name });
   }
-  if (entries.length === 0) throw new Error('学院目录里没有解析到学院链接');
-  console.log(`学院目录：${entries.length} 个学院`);
   return entries;
 }
 
@@ -299,10 +315,242 @@ async function fetchProfile(url, outDir) {
   return { key, photoBytes };
 }
 
+// ---- 目录页 ----
+
+// 从名单页里取「姓名、档案地址、博导标记」。只做定位，不做业务解析。
+//
+// 类别靠文档顺序判断：一个学科单元格里先写「博导：」跟一串姓名，再写「硕导：」
+// 跟一串姓名，姓名多少不定，所以不能按固定距离回看，只能顺序扫描、记住最近
+// 出现的那个标记。
+function parseRosterPeople(html) {
+  const tokens = [];
+
+  const markPattern = /([硕博])导/g;
+  let match;
+  while ((match = markPattern.exec(html)) !== null) {
+    tokens.push({ at: match.index, doctoral: match[1] === '博' });
+  }
+
+  const anchor = /<a\b([^>]*)>([\s\S]*?)<\/a>/gi;
+  while ((match = anchor.exec(html)) !== null) {
+    if (!match[1].includes('TutorInfo.aspx')) continue;
+    const href = /href="([^"]+)"/i.exec(match[1]);
+    if (!href) continue;
+    tokens.push({ at: match.index, href: href[1], inner: match[2] });
+  }
+
+  tokens.sort((a, b) => a.at - b.at);
+
+  const people = [];
+  let doctoral = false;
+  for (const token of tokens) {
+    if (token.href === undefined) {
+      doctoral = token.doctoral;
+      continue;
+    }
+    const name = decodeEntities(token.inner.replace(/<[^>]+>/g, ''))
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (!name) continue;
+    const url = new URL(token.href.replace(/&amp;/g, '&'), BASE).toString();
+    people.push({ name, url, doctoral });
+  }
+  return people;
+}
+
+function decodeEntities(text) {
+  return text
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'");
+}
+
+function escapeHtml(text) {
+  return String(text)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+// 生成 raw/index.html：分学院列出导师，点开是抓下来的原始档案页。
+// 只读磁盘上的产物，不联网，所以抓取中断后也能单独生成。
+function writeBrowsePage(outDir) {
+  const rawDir = path.join(outDir, 'raw');
+  const directoryFile = path.join(rawDir, 'directory.html');
+  if (!fs.existsSync(directoryFile)) {
+    throw new Error('缺少 raw/directory.html，先执行一次抓取');
+  }
+  const colleges = parseDirectoryHtml(fs.readFileSync(directoryFile, 'utf8'));
+
+  const groups = [];
+  let totalPeople = 0;
+  let totalPhotos = 0;
+
+  for (const entry of colleges) {
+    const rosterFile = path.join(rawDir, `roster_${entry.yxsh}.html`);
+    if (!fs.existsSync(rosterFile)) continue;
+
+    const rows = [];
+    const seen = new Set();
+    for (const person of parseRosterPeople(fs.readFileSync(rosterFile, 'utf8'))) {
+      const key = digest(person.url);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const profile = `profile_${key}.html`;
+      if (!fs.existsSync(path.join(rawDir, profile))) continue;
+      const photo = `photo_${key}.jpg`;
+      const hasPhoto = fs.existsSync(path.join(rawDir, photo));
+      if (hasPhoto) totalPhotos += 1;
+      rows.push({ ...person, profile, photo: hasPhoto ? photo : null });
+    }
+    if (rows.length === 0) continue;
+
+    totalPeople += rows.length;
+    groups.push({
+      name: entry.name,
+      yxsh: entry.yxsh,
+      roster: `roster_${entry.yxsh}.html`,
+      doctoral: rows.filter((r) => r.doctoral).length,
+      rows,
+    });
+  }
+
+  let generatedAt = '';
+  const manifestFile = path.join(rawDir, 'manifest.json');
+  if (fs.existsSync(manifestFile)) {
+    try {
+      const manifest = JSON.parse(fs.readFileSync(manifestFile, 'utf8'));
+      generatedAt = manifest.finishedAt || manifest.startedAt || '';
+    } catch (_) {
+      // manifest 损坏只影响页面上的时间标注。
+    }
+  }
+
+  const parts = [];
+  parts.push(`<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>导师信息原始页面</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 28px 20px 60px; background: #f5f5f7; color: #1c1c1e;
+    font: 15px/1.65 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; }
+  header { max-width: 1080px; margin: 0 auto 18px; }
+  h1 { margin: 0 0 6px; font-size: 22px; font-weight: 700; }
+  .stat { margin: 0 0 16px; font-size: 13px; color: #6b6b70; }
+  input { width: 100%; max-width: 360px; padding: 9px 13px; font-size: 14px;
+    border: 1px solid #d8d8dc; border-radius: 10px; background: #fff; color: inherit; }
+  input:focus { outline: 2px solid #9a8ae6; outline-offset: 1px; }
+  .college { max-width: 1080px; margin: 0 auto 10px; background: #fff;
+    border-radius: 14px; overflow: hidden; }
+  summary { display: flex; align-items: baseline; gap: 10px; padding: 14px 16px;
+    cursor: pointer; font-size: 15.5px; font-weight: 600; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "＋"; font-size: 13px; color: #9a8ae6; }
+  details[open] summary::before { content: "－"; }
+  summary em { font-style: normal; font-size: 12px; font-weight: 400; color: #8a8a90; }
+  summary a { margin-left: auto; font-size: 12px; font-weight: 400; color: #6b5fd0;
+    text-decoration: none; }
+  summary a:hover { text-decoration: underline; }
+  .people { display: grid; gap: 8px; padding: 0 12px 14px;
+    grid-template-columns: repeat(auto-fill, minmax(178px, 1fr)); }
+  .person { display: flex; align-items: center; gap: 10px; padding: 7px 10px;
+    border-radius: 10px; background: #f7f7f9; color: inherit; text-decoration: none; }
+  .person:hover { background: #eeecfa; }
+  .person img, .person .blank { width: 34px; height: 42px; border-radius: 7px;
+    object-fit: cover; background: #e6e6ea; flex: 0 0 auto; }
+  .person .blank { display: flex; align-items: center; justify-content: center;
+    font-size: 13px; color: #9a9aa0; }
+  .person span { font-size: 14px; }
+  .person em { font-style: normal; margin-left: auto; font-size: 11px; color: #8a8a90; }
+  .empty { max-width: 1080px; margin: 40px auto; text-align: center; color: #6b6b70; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #17171a; color: #ececef; }
+    .college { background: #1f1f23; }
+    input { background: #1f1f23; border-color: #34343a; }
+    .person { background: #26262b; }
+    .person:hover { background: #2f2d3d; }
+    .stat, summary em, .person em, .person .blank { color: #9a9aa2; }
+    .person .blank { background: #303036; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>导师信息原始页面</h1>
+  <p class="stat">${groups.length} 个学院，${totalPeople} 位导师，${totalPhotos} 张照片${
+    generatedAt ? `，抓取于 ${escapeHtml(generatedAt.replace('T', ' ').slice(0, 19))}` : ''
+  }</p>
+  <input id="q" type="search" placeholder="按姓名筛选" autocomplete="off">
+</header>`);
+
+  if (groups.length === 0) {
+    parts.push('<p class="empty">raw 目录里没有可用的名单与档案。</p>');
+  }
+
+  for (const group of groups) {
+    parts.push(`<details class="college">
+  <summary>${escapeHtml(group.name)}<em>${group.rows.length} 位，博导 ${group.doctoral} 位</em>
+    <a href="${group.roster}" target="_blank" rel="noopener">原始名单页</a></summary>
+  <div class="people">`);
+    for (const row of group.rows) {
+      const thumb = row.photo
+        ? `<img src="${row.photo}" alt="" loading="lazy">`
+        : `<div class="blank">${escapeHtml(row.name.slice(0, 1))}</div>`;
+      parts.push(
+        `    <a class="person" href="${row.profile}" data-name="${escapeHtml(row.name)}">` +
+          `${thumb}<span>${escapeHtml(row.name)}</span>` +
+          `<em>${row.doctoral ? '博导' : '硕导'}</em></a>`,
+      );
+    }
+    parts.push('  </div>\n</details>');
+  }
+
+  parts.push(`<script>
+  const input = document.getElementById('q');
+  input.addEventListener('input', () => {
+    const keyword = input.value.trim();
+    for (const group of document.querySelectorAll('details.college')) {
+      let visible = 0;
+      for (const item of group.querySelectorAll('.person')) {
+        const hit = !keyword || item.dataset.name.includes(keyword);
+        item.style.display = hit ? '' : 'none';
+        if (hit) visible += 1;
+      }
+      group.style.display = visible ? '' : 'none';
+      if (keyword && visible) group.open = true;
+    }
+  });
+</script>
+</body>
+</html>
+`);
+
+  const target = path.join(rawDir, 'index.html');
+  fs.writeFileSync(target, parts.join('\n'), 'utf8');
+  console.log(
+    `目录页：${target}（${groups.length} 个学院，${totalPeople} 位导师，${totalPhotos} 张照片）`,
+  );
+  return target;
+}
+
 async function main() {
   const args = parseArgs(process.argv);
   const outDir = path.resolve(args.out);
   fs.mkdirSync(path.join(outDir, 'raw'), { recursive: true });
+
+  // 只重建目录页时不联网，也不碰已有产物。
+  if (args.browseOnly) {
+    writeBrowsePage(outDir);
+    return;
+  }
 
   const directory = await loadDirectory(outDir);
   const targets = args.yxsh
@@ -392,6 +640,7 @@ async function main() {
     `完成：${targets.length} 个学院，新抓 ${totalProfiles} 份档案，跳过已有 ${skipped} 份，` +
       `照片合计 ${(totalPhotoBytes / 1048576).toFixed(2)} MB`,
   );
+  writeBrowsePage(outDir);
   console.log(`原始产物：${path.join(outDir, 'raw')}`);
 }
 
