@@ -104,8 +104,6 @@ dart run tool/gen_mentor_mirror.dart \
 
 ## 托管
 
-产物按目录结构原样上传，App 侧前缀：
-
 ```
 https://course-cdn.njust.store/NJUSTSchedule/mentor/
 ```
