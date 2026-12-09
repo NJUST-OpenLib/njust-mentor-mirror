@@ -1,11 +1,10 @@
 name: 抓取导师信息
 
-# 2026-12-09 实测：GitHub 托管 runner 可以访问校内站点。
-# 早先一次试跑报 ETIMEDOUT / ENETUNREACH，是瞬时故障与 IPv6 无路由叠加，
-# 探测工作流复测结果：
-#   ipv4 目录页 200，connect 0.34s，目录页 45 KB，22 条学院链接
-#   ipv6 直接连不上（runner 无 IPv6 路由），所以抓取固定走 IPv4
-# 托管 runner 的出口地址是 Azure 网段，能否长期可用需要在定时任务里观察。
+# 2026-12-09 实测：GitHub 托管 runner 可以跑通抓取，出口在 AWS 网段。
+# 早先的失败不是网络不通，而是 Node 的地址族自动选择：校内站点同时有 A 与
+# AAAA 记录，runner 到 IPv6 没有路由，默认每次尝试只等 250 毫秒，于是先撞
+# ENETUNREACH 再对 IPv4 报 ETIMEDOUT。同一时刻 curl 连 IPv4 只要 0.3 秒。
+# fetch.js 已固定 family=4 并关闭自动选择，实测续期用时 5.5 秒，T 长度 237。
 on:
   workflow_dispatch:
     inputs:
@@ -17,9 +16,11 @@ on:
         description: 档案数量上限，0 表示不限
         required: false
         default: '5'
-  schedule:
-    # 每周日 18:00 UTC，即北京时间周一 02:00。
-    - cron: '0 18 * * 0'
+  # 定时触发先关掉：全量抓取的原始页面约 232 MB，免费额度的产物存储只有 500 MB，
+  # 每周一份会把配额撑爆。等确定产物落地方式（提交到分支或直传 CDN）再打开。
+  # schedule:
+  #   # 每周日 18:00 UTC，即北京时间周一 02:00。
+  #   - cron: '0 18 * * 0'
 
 concurrency:
   group: mentor-mirror-fetch
@@ -51,7 +52,7 @@ jobs:
               --ipv4 --max-time 20 "https://gsmis.njust.edu.cn/open/DsDir_View.aspx?yxsh=101" \
               || echo "curl 第 $i 次失败"
           done
-          node -e "const https=require('https');const t=Date.now();https.get('https://gs.njust.edu.cn/dsjs/list.htm',(r)=>{console.log('node 状态',r.statusCode,'耗时',Date.now()-t);r.resume();}).on('error',(e)=>console.log('node 错误',e.code,Date.now()-t));"
+          node -e "const https=require('https');const t=Date.now();https.get('https://gs.njust.edu.cn/dsjs/list.htm',{family:4,autoSelectFamily:false},(r)=>{console.log('node 状态',r.statusCode,'耗时',Date.now()-t);r.resume();}).on('error',(e)=>console.log('node 错误',e.code,Date.now()-t));"
 
       - name: 抓取
         env:
