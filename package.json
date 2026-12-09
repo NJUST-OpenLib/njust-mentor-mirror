@@ -5,7 +5,7 @@
   "description": "导师信息镜像的抓取段：纯 Node 补环境算出瑞数 Cookie，落原始 HTML 与照片",
   "main": "fetch.js",
   "scripts": {
-    "fetch": "node fetch.js --out ../../build/mentor_mirror"
+    "fetch": "node fetch.js --out ."
   },
   "dependencies": {
     "sdenv": "^1.1.3"

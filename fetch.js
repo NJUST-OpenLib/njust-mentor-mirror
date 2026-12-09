@@ -35,6 +35,11 @@ const ROSTER_URL = (yxsh) => `${BASE}DsDir_View.aspx?yxsh=${yxsh}`;
 const UA =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const TOKEN_NAME = 'FSSBBIl1UgzbN7NT';
+// 校内站点同时有 A 与 AAAA 记录，但机房到 IPv6 没有路由。Node 默认会同时
+// 尝试两种地址族，且每次尝试只等 250 毫秒，实测在 GitHub runner 上会先
+// 撞上 ENETUNREACH 再对 IPv4 报 ETIMEDOUT（curl 同一时刻 0.35 秒就通）。
+// 固定 IPv4、关掉自动选择，行为才与 curl 一致。
+const CONNECT_OPTIONS = { family: 4, autoSelectFamily: false };
 // 挑战页 Set-Cookie 下发的那个，与 T 配对使用，有效期约 10 年。
 const SERVER_COOKIE_NAME = 'FSSBBIl1UgzbN7NS';
 // 实测 60 秒内可用，留一半余量，避免正好卡在失效瞬间。
@@ -132,7 +137,7 @@ function request(url, { cookie = '', binary = false, referer = '' } = {}) {
     if (referer) headers.Referer = referer;
     if (cookie) headers.Cookie = cookie;
     https
-      .get(url, { headers }, (res) => {
+      .get(url, { headers, ...CONNECT_OPTIONS }, (res) => {
         const chunks = [];
         res.on('data', (chunk) => chunks.push(chunk));
         res.on('end', () => {
