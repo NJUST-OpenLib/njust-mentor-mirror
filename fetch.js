@@ -376,6 +376,18 @@ function escapeHtml(text) {
     .replace(/"/g, '&quot;');
 }
 
+// 照片文件是否可用。早期抓取会把站点的 noimage.gif 占位图（1635 字节）和
+// 请求失败的空响应也存成 .jpg，这类文件不该在目录页里当照片显示。真实照片
+// 最小的也有 20 KB 以上，按 4 KB 卡一道即可。格式不按扩展名判断：站点的
+// 证件照有 JPEG、PNG、GIF、BMP 等多种，浏览器按内容识别，不影响显示。
+function isUsablePhoto(file) {
+  try {
+    return fs.statSync(file).size >= 4096;
+  } catch (_) {
+    return false;
+  }
+}
+
 // 生成 raw/index.html：分学院列出导师，点开是抓下来的原始档案页。
 // 只读磁盘上的产物，不联网，所以抓取中断后也能单独生成。
 function writeBrowsePage(outDir) {
@@ -403,7 +415,7 @@ function writeBrowsePage(outDir) {
       const profile = `profile_${key}.html`;
       if (!fs.existsSync(path.join(rawDir, profile))) continue;
       const photo = `photo_${key}.jpg`;
-      const hasPhoto = fs.existsSync(path.join(rawDir, photo));
+      const hasPhoto = isUsablePhoto(path.join(rawDir, photo));
       if (hasPhoto) totalPhotos += 1;
       rows.push({ ...person, profile, photo: hasPhoto ? photo : null });
     }
