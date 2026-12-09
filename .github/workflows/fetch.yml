@@ -1,0 +1,59 @@
+name: 抓取导师信息
+
+# 手动触发时可以用 inputs 限定范围，适合试跑。
+# 定时触发抓全量，产物走 artifact，不自动提交回仓库：
+# raw 目录四百多 MB，每次全量提交会让仓库历史快速膨胀。
+on:
+  workflow_dispatch:
+    inputs:
+      yxsh:
+        description: 学院编号，逗号分隔；留空抓全部
+        required: false
+        default: '101'
+      max_profiles:
+        description: 档案数量上限，0 表示不限
+        required: false
+        default: '5'
+  schedule:
+    # 每周日 18:00 UTC，即北京时间周一 02:00。
+    - cron: '0 18 * * 0'
+
+concurrency:
+  group: mentor-mirror-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # --ignore-scripts 跳过 canvas 的编译，脚本会自己补 documentAll 垫片。
+      - name: 安装依赖
+        run: npm install --ignore-scripts --no-audit --no-fund
+
+      - name: 抓取
+        env:
+          YXSH: ${{ inputs.yxsh }}
+          MAX_PROFILES: ${{ inputs.max_profiles }}
+        run: |
+          args=()
+          if [ -n "$YXSH" ]; then args+=(--yxsh "$YXSH"); fi
+          if [ -n "$MAX_PROFILES" ]; then args+=(--max-profiles "$MAX_PROFILES"); fi
+          node fetch.js --out . "${args[@]}"
+
+      - name: 上传原始页面
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-${{ github.run_id }}
+          path: raw/
+          retention-days: 7
+          if-no-files-found: warn
