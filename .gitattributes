@@ -8,6 +8,11 @@
 *.html text eol=lf
 *.dart text eol=lf
 
+# 脚本按各自的运行环境固定换行：sh 在 Linux 上执行，带 CR 会报 bad interpreter；
+# cmd 在 Windows 上执行，保持 CRLF 更稳妥。
+*.sh text eol=lf
+*.cmd text eol=crlf
+
 *.jpg binary
 *.jpeg binary
 *.png binary

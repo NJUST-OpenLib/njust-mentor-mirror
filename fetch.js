@@ -103,6 +103,7 @@ function parseArgs(argv) {
     delay: 150,
     rosterOnly: false,
     browseOnly: false,
+    imagesOnly: false,
   };
   for (let i = 2; i < argv.length; i += 1) {
     const key = argv[i];
@@ -112,6 +113,10 @@ function parseArgs(argv) {
     }
     if (key === '--browse-only') {
       args.browseOnly = true;
+      continue;
+    }
+    if (key === '--images-only') {
+      args.imagesOnly = true;
       continue;
     }
     const value = argv[i + 1];
@@ -136,7 +141,9 @@ function request(url, { cookie = '', binary = false, referer = '' } = {}) {
     };
     if (referer) headers.Referer = referer;
     if (cookie) headers.Cookie = cookie;
-    https
+    // 页面里的图片有一部分是 http 地址，按协议选模块，不能固定用 https。
+    const proto = new URL(url).protocol === 'http:' ? require('http') : https;
+    proto
       .get(url, { headers, ...CONNECT_OPTIONS }, (res) => {
         const chunks = [];
         res.on('data', (chunk) => chunks.push(chunk));
@@ -558,6 +565,178 @@ function writeBrowsePage(outDir) {
   return target;
 }
 
+// ---- 页面内图片 ----
+//
+// 存档页要能看到原图，图片字节必须留在本地。主照片在 fetchProfile 里已经存成
+// photo_<key>.jpg，这里只处理其余图片：校内模板装饰图，以及导师正文里引用的站外插图。
+//
+// 同一张图按地址去重，文件名是地址的 SHA-1，所以重复运行不会重复下载。
+
+const IMAGE_TYPES = new Set(['png', 'jpg', 'jpeg', 'gif', 'webp', 'bmp', 'svg']);
+
+function imageExt(url, contentType) {
+  const clean = url.split('?')[0].split('#')[0];
+  const match = /\.([a-z0-9]{2,5})$/i.exec(clean);
+  if (match && IMAGE_TYPES.has(match[1].toLowerCase())) return match[1].toLowerCase();
+  const byType = String(contentType || '').toLowerCase();
+  if (byType.includes('webp')) return 'webp';
+  if (byType.includes('gif')) return 'gif';
+  if (byType.includes('bmp')) return 'bmp';
+  if (byType.includes('svg')) return 'svg';
+  if (byType.includes('jpeg')) return 'jpg';
+  return 'png';
+}
+
+function imagesOfPage(html) {
+  const list = [];
+  const pattern = /<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/gi;
+  let match;
+  while ((match = pattern.exec(html)) !== null) {
+    const src = match[1].replace(/&amp;/g, '&').trim();
+    if (!src || /^(data:|javascript:|about:)/i.test(src)) continue;
+    list.push(src);
+  }
+  return list;
+}
+
+/** 档案页的基址取旁注文件，名单页与目录页按已知地址拼。 */
+function pageBaseOf(fileName, outDir) {
+  if (fileName.startsWith('profile_')) {
+    const sidecar = path.join(outDir, 'raw', `${fileName.replace(/\.html$/, '')}.url`);
+    if (fs.existsSync(sidecar)) return fs.readFileSync(sidecar, 'utf8').trim();
+    return BASE;
+  }
+  if (fileName.startsWith('roster_')) {
+    return ROSTER_URL(fileName.replace('roster_', '').replace('.html', ''));
+  }
+  return DIRECTORY_URL;
+}
+
+async function downloadImage(url, referer) {
+  const sameSite = /^https?:\/\/(gs|gsmis)\.njust\.edu\.cn\//i.test(url);
+  const options = { binary: true, referer: sameSite ? ROSTER_URL('101') : referer, cookie: '' };
+  if (sameSite && Date.now() - session.at > TOKEN_TTL_MS) await refreshSession();
+  if (sameSite) options.cookie = cookieHeader();
+
+  let current = url;
+  for (let hop = 0; hop < 4; hop += 1) {
+    let res = await request(current, options);
+    if (sameSite && res.status === 412) {
+      await refreshSession();
+      options.cookie = cookieHeader();
+      res = await request(current, options);
+    }
+    const location = res.headers && res.headers.location;
+    if ([301, 302, 303, 307, 308].includes(res.status) && location) {
+      current = new URL(location, current).toString();
+      continue;
+    }
+    // 站外图常见防盗链：只认自己站点的 Referer。补一次再试，仍失败就认了。
+    if (!sameSite && [403, 404].includes(res.status) && hop === 0) {
+      options.referer = `${new URL(current).origin}/`;
+      continue;
+    }
+    return { ...res, url: current };
+  }
+  throw new Error('重定向次数过多');
+}
+
+/**
+ * 把页面里引用的图片补抓到 raw/img，并写流水账 images.jsonl。
+ * 主照片的地址不在这里下载：它已经有 photo_<key>.jpg，重复存一份没有意义。
+ */
+async function fetchImages(outDir, delay) {
+  const rawDir = path.join(outDir, 'raw');
+  const imgDir = path.join(rawDir, 'img');
+  fs.mkdirSync(imgDir, { recursive: true });
+
+  const pages = fs
+    .readdirSync(rawDir)
+    .filter((name) => name.endsWith('.html') && name !== 'index.html')
+    .sort();
+
+  // 主照片地址：每份档案第一张 GetPhotoFile，排除 noimage 占位。
+  const photoUrls = new Set();
+  for (const name of pages) {
+    if (!name.startsWith('profile_')) continue;
+    const html = fs.readFileSync(path.join(rawDir, name), 'utf8');
+    const photo = photoUrlOf(html);
+    if (photo) photoUrls.add(photo);
+  }
+
+  // 同一个地址可能出现在多页，只留第一个引用它作为 Referer。
+  const targets = new Map();
+  for (const name of pages) {
+    const html = fs.readFileSync(path.join(rawDir, name), 'utf8');
+    const base = pageBaseOf(name, outDir);
+    for (const src of imagesOfPage(html)) {
+      let abs;
+      try {
+        abs = new URL(src, base).toString();
+      } catch (_) {
+        continue;
+      }
+      if (photoUrls.has(abs)) continue;
+      if (!targets.has(abs)) targets.set(abs, base);
+    }
+  }
+
+  const ledgerPath = path.join(rawDir, 'images.jsonl');
+  const ledger = fs.createWriteStream(ledgerPath, { flags: 'w' });
+  let saved = 0;
+  let reused = 0;
+  let failed = 0;
+  let bytes = 0;
+
+  for (const [url, referer] of targets) {
+    const guess = `img_${digest(url)}`;
+    const known = fs.existsSync(imgDir)
+      ? fs.readdirSync(imgDir).find((name) => name.startsWith(guess))
+      : null;
+    if (known) {
+      const size = fs.statSync(path.join(imgDir, known)).size;
+      ledger.write(`${JSON.stringify({ url, file: known, bytes: size })}\n`);
+      reused += 1;
+      bytes += size;
+      continue;
+    }
+
+    let res;
+    try {
+      res = await downloadImage(url, referer);
+    } catch (error) {
+      console.log(`    图片下载失败（${error.message}）：${url.slice(0, 90)}`);
+      failed += 1;
+      continue;
+    }
+    if (res.status !== 200 || !res.buffer.length) {
+      console.log(`    图片取不到：${res.status}，${url.slice(0, 90)}`);
+      failed += 1;
+      continue;
+    }
+    // 防盗链与登录拦截会返回 200 加一段 HTML，这种不当图片存。
+    const type = String(res.headers['content-type'] || '');
+    if (type && !type.startsWith('image/')) {
+      console.log(`    图片返回的不是图片（${type.split(';')[0]}）：${url.slice(0, 90)}`);
+      failed += 1;
+      continue;
+    }
+
+    const file = `${guess}.${imageExt(url, type)}`;
+    fs.writeFileSync(path.join(imgDir, file), res.buffer);
+    ledger.write(`${JSON.stringify({ url, file, bytes: res.buffer.length })}\n`);
+    saved += 1;
+    bytes += res.buffer.length;
+    if (delay > 0) await sleep(delay);
+  }
+
+  ledger.end();
+  console.log(
+    `页面内图片：新增 ${saved} 张，已有 ${reused} 张，失败 ${failed} 张，合计 ${(bytes / 1048576).toFixed(2)} MB`,
+  );
+  return { saved, reused, failed, bytes };
+}
+
 async function main() {
   const args = parseArgs(process.argv);
   const outDir = path.resolve(args.out);
@@ -566,6 +745,13 @@ async function main() {
   // 只重建目录页时不联网，也不碰已有产物。
   if (args.browseOnly) {
     writeBrowsePage(outDir);
+    return;
+  }
+
+  // 只补页面内图片：不重抓任何页面，用于已有 raw 时单独跑一遍。
+  if (args.imagesOnly) {
+    await refreshSession();
+    await fetchImages(outDir, args.delay);
     return;
   }
 
@@ -657,6 +843,7 @@ async function main() {
     `完成：${targets.length} 个学院，新抓 ${totalProfiles} 份档案，跳过已有 ${skipped} 份，` +
       `照片合计 ${(totalPhotoBytes / 1048576).toFixed(2)} MB`,
   );
+  await fetchImages(outDir, args.delay);
   writeBrowsePage(outDir);
   console.log(`原始产物：${path.join(outDir, 'raw')}`);
 }
