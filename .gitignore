@@ -11,3 +11,12 @@ tool/mirror/build/
 
 # 试跑产物，只在本机看效果。
 data-preview/
+
+# 生成器写出的站点文件。index.html、api.html、assets/ 都由 src/gen.js 生成，
+# 每次构建都会覆盖；仓库只留它们的来源（src/site.js 里的模板与 browse.html）。
+/index.html
+/api.html
+/assets/
+
+# 交付给服务器部署的两个压缩包，不随仓库同步。
+deploy/dist/
