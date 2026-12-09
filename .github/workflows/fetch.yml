@@ -4,23 +4,29 @@ name: 抓取导师信息
 # 早先的失败不是网络不通，而是 Node 的地址族自动选择：校内站点同时有 A 与
 # AAAA 记录，runner 到 IPv6 没有路由，默认每次尝试只等 250 毫秒，于是先撞
 # ENETUNREACH 再对 IPv4 报 ETIMEDOUT。同一时刻 curl 连 IPv4 只要 0.3 秒。
-# fetch.js 已固定 family=4 并关闭自动选择，实测续期用时 5.5 秒，T 长度 237。
+# fetch.js 已固定 family=4 并关闭自动选择。
+#
+# 产物落地策略（关系到仓库体积）：
+#   raw/ 是中间文件，不进仓库，走 actions/cache 复用，避免每周重下 214 MB 照片；
+#   data/ 进主分支，生成器保证内容没变的文件字节不动，git 只记真正变化的档案；
+#   抓取完不传 artifact，产物以仓库里的 data/ 为准。
 on:
   workflow_dispatch:
     inputs:
       yxsh:
         description: 学院编号，逗号分隔；留空抓全部
         required: false
-        default: '101'
+        default: ''
       max_profiles:
         description: 档案数量上限，0 表示不限
         required: false
-        default: '5'
-  # 定时触发先关掉：全量抓取的原始页面约 232 MB，免费额度的产物存储只有 500 MB，
-  # 每周一份会把配额撑爆。等确定产物落地方式（提交到分支或直传 CDN）再打开。
-  # schedule:
-  #   # 每周日 18:00 UTC，即北京时间周一 02:00。
-  #   - cron: '0 18 * * 0'
+        default: '0'
+  schedule:
+    # 每周日 18:00 UTC，即北京时间周一 02:00。
+    - cron: '0 18 * * 0'
+
+permissions:
+  contents: write
 
 concurrency:
   group: mentor-mirror-fetch
@@ -29,7 +35,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 300
     steps:
       - name: 检出仓库
         uses: actions/checkout@v5
@@ -39,9 +45,33 @@ jobs:
         with:
           node-version: '22'
 
+      - name: 准备 Dart
+        uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+
+      # 原始页面按时间复用：照片与档案页很少变，复用后 fetch.js 会跳过已有档案。
+      - name: 复用上次的原始页面
+        uses: actions/cache@v4
+        with:
+          path: raw
+          key: raw-${{ github.run_id }}
+          restore-keys: |
+            raw-
+
+      - name: 缓存 pub 依赖
+        uses: actions/cache@v4
+        with:
+          path: ~/.pub-cache
+          key: pub-${{ hashFiles('tool/mirror/pubspec.lock') }}
+
       # --ignore-scripts 跳过 canvas 的编译，脚本会自己补 documentAll 垫片。
-      - name: 安装依赖
-        run: npm install --ignore-scripts --no-audit --no-fund
+      - name: 安装 Node 依赖
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: 安装 Dart 依赖
+        working-directory: tool/mirror
+        run: dart pub get
 
       # 校内站点从机房访问不稳定，每次先量一次连通性，便于区分网络问题与脚本问题。
       - name: 网络自检
@@ -54,7 +84,7 @@ jobs:
           done
           node -e "const https=require('https');const t=Date.now();https.get('https://gs.njust.edu.cn/dsjs/list.htm',{family:4,autoSelectFamily:false},(r)=>{console.log('node 状态',r.statusCode,'耗时',Date.now()-t);r.resume();}).on('error',(e)=>console.log('node 错误',e.code,Date.now()-t));"
 
-      - name: 抓取
+      - name: 抓取原始页面
         env:
           YXSH: ${{ inputs.yxsh }}
           MAX_PROFILES: ${{ inputs.max_profiles }}
@@ -66,11 +96,34 @@ jobs:
           if [ -n "$MAX_PROFILES" ]; then args+=(--max-profiles "$MAX_PROFILES"); fi
           node fetch.js --out . "${args[@]}"
 
-      - name: 上传原始页面
-        if: always()
-        uses: actions/upload-artifact@v5
-        with:
-          name: raw-${{ github.run_id }}
-          path: raw/
-          retention-days: 7
-          if-no-files-found: warn
+      - name: 生成镜像产物
+        id: gen
+        working-directory: tool/mirror
+        env:
+          YXSH: ${{ inputs.yxsh }}
+          MAX_PROFILES: ${{ inputs.max_profiles }}
+        run: |
+          # 手动指定学院或数量时按试跑处理：产物写到 data-preview，不覆盖仓库里的镜像。
+          if [ -n "$YXSH" ] || { [ -n "$MAX_PROFILES" ] && [ "$MAX_PROFILES" != "0" ]; }; then
+            echo "试跑模式，产物写入 data-preview/，不提交"
+            echo "mode=preview" >> "$GITHUB_OUTPUT"
+            dart run bin/gen.dart --in ../../raw --out ../../data-preview --force
+          else
+            echo "mode=full" >> "$GITHUB_OUTPUT"
+            dart run bin/gen.dart --in ../../raw --out ../../data
+          fi
+
+      - name: 提交产物
+        if: steps.gen.outputs.mode == 'full'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "产物没有变化，不提交"
+            exit 0
+          fi
+          echo "本次变化文件数：$(git diff --cached --name-only | wc -l)"
+          git diff --cached --stat | tail -1
+          git commit -m "镜像更新：$(date -u '+%Y-%m-%d')"
+          git push

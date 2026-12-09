@@ -1,0 +1,15 @@
+# 产物由生成器按固定字节写出，禁用换行转换才能保证跨平台一致。
+# 一旦这里被改写，每次抓取都会产生大量无意义的二进制差异。
+*.json text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.html text eol=lf
+*.dart text eol=lf
+
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.webp binary

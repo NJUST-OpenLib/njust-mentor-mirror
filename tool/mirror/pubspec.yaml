@@ -1,0 +1,11 @@
+name: mentor_mirror
+description: 把 fetch.js 落下来的原始页面解析成静态镜像产物
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  crypto: ^3.0.7
+  html: ^0.15.6

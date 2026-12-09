@@ -4,3 +4,10 @@ node_modules/
 raw/
 logs/
 *.log
+
+# Dart 生成器的本地缓存。
+tool/mirror/.dart_tool/
+tool/mirror/build/
+
+# 试跑产物，只在本机看效果。
+data-preview/
