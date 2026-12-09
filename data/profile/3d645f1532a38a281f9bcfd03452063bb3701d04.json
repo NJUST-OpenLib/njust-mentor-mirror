@@ -1,0 +1,169 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "金鑫",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "金鑫"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年8月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xinjin@njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向：知识工程和人工智能在火炮武器系统中的应用 应用方向：基于知识工程的火炮智能设计方法、神经网络与数据分析、具身智能装备等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2018.09 ~ 2024.05 南京理工大学火炮工程系 讲师"
+        ],
+        [
+          "2024.05至今 南京理工大学火炮工程系 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005.09 ~ 2009.06 南京理工大学机械工程学院 机械工程及其自动化专业 工学学士学位"
+        ],
+        [
+          "2009.09 ~ 2016.06 南京理工大学机械工程学院 机械工程专业 工学博士学位，导师：周克栋教授"
+        ],
+        [
+          "2016.10 ~ 2018.10 美国弗吉尼亚理工大学 博士后，导师：Prof. Rolf. Mueller"
+        ],
+        [
+          "2018.12 ~ 2020.12 南京长江电子信息产业集团有限公司 博士后，导师：孔祥圣"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.国家自然科学基金青年基金，《基于多模信息学习的外骨骼模型预测控制方法研究》，主持，结题；"
+        ],
+        [
+          "2.军委科技委科研项目/JKW1X6工程重点课题，《XXX探测感知技术》，参与，结题；"
+        ],
+        [
+          "3.JKW《XXX燃气流作用机理与XXX优化设计方法》在研"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Jin X, Guo J, Li Z, et al. Motion prediction of human wearing powered exoskeleton[J]. Mathematical Problems in Engineering, 2020, 2020(1): 8899880."
+        ],
+        [
+          "[2] Jin X, Guo J. Regressive Gaussian Process Latent Variable Model for Few-Frame Human Motion Prediction[J]. IEICE TRANSACTIONS on Information and Systems, 2023, 106(10): 1621-1626."
+        ],
+        [
+          "[3] Jin X, Guo J. Disturbance rejection model predictive control of lower limb rehabilitation exoskeleton[J]. Scientific Reports, 2023, 13(1): 19463."
+        ],
+        [
+          "[4] Wen H, Hou B, Jin X. Fault identification of a chain conveyor based on functional data feature engineering and optimized multi-layer kernel extreme learning machine[J]. Journal of Mechanical Science and Technology, 2023, 37(5): 2289-2300."
+        ],
+        [
+          "[5] 鲍丹, 卫俞凯, 金鑫, 等. 考虑输出约束和输入饱和的弹仓自适应控制[J]. 兵工学报, 2024, 45(3): 789."
+        ],
+        [
+          "[6] Lin Y, Bao D, Hou B, Jin X. Integrating deep learning modeling with implicit Lyapunov function-based super-twisting sliding mode control for robust performance of a chain conveyor[J]. Proceedings of the Institution of Mechanical Engineers, Part I: Journal of Systems and Control Engineering, 2025: 09596518251322251."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 周克栋;赫雷;金鑫;耿雪浩;赵欣怡;陆海飞;黄雪鹰;张俊斌;宿军. 一种仿人立姿射击试验装置，ZL 2015 1 1025352.3，中国发明专利."
+        ],
+        [
+          "[2] 黄雪鹰;张俊斌;宿军;周克栋;赫雷;金鑫;耿雪浩;赵欣怡;陆海飞. 一种模拟人体射击的试验装置，ZL 2015 1 1023847.2，中国发明专利."
+        ],
+        [
+          "[3] 周克栋;赫雷;陆海飞;金鑫;耿雪浩;赵欣怡;黄雪鹰;张俊斌;宿军;王希阔. 一种无线遥控电击发装置，ZL 2018 1 0048502.X，中国发明专利."
+        ],
+        [
+          "[4] 金鑫;卞雷祥;潘孝斌;陶杰. 坐姿辅助矫正装置，ZL 2023 1 0380433.3，中国发明专利."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年9月11日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLjRPVC!h5Kv95WEjbnD4CI1tl01bQs2YEMCYQZ!yeUH",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=LC3V4whHqutHivU6aoljOg==&yxsh=h0hmWxvmvA0=&zydm=ZIZsr0qYD8I="
+}

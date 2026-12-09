@@ -1,0 +1,136 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "房惠宇",
+  "yxsh": "127",
+  "college": "网络空间安全学院",
+  "discipline": "0839 网络空间安全",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "房惠宇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hyfang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "网络空间安全学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "数据安全与隐私保护"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2026.03 - 至今 南京理工大学网络空间安全学院，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2020.09 - 2025.12 东南大学，网络空间安全学院，博士"
+        ],
+        [
+          "2015.09 - 2018.06 东南大学，软件学院，硕士"
+        ],
+        [
+          "2010.09 - 2014.06 东南大学，信息科学与工程学院，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Huiyu Fang, Liquan Chen, and Suhui Liu. Further study on frequency estimation under local differential privacy[C]. In: 34th USENIX Security Symposium. Seattle, USA, 2025:2771-2787.（CCF-A类会议）"
+        ],
+        [
+          "[2] Huiyu Fang, Liquan Chen, Yali Liu, and Yuan Gao. Locally differentially private frequency estimation based on convolution framework[C]. In: 2023 IEEE Symposium on Security and Privacy. San Francisco, USA, 2023:2208-2222.（CCF-A类会议）"
+        ],
+        [
+          "[3] Yuan Gao, Liquan Chen, Jinguang Han, Shui Yu, and Huiyu Fang. Similarity-based secure deduplication for IIoT cloud management system[J]. IEEE Transactions on Dependable and Secure Computing, 2023, 21(4): 2242-2256.（CCF-A类期刊）"
+        ],
+        [
+          "[4] Yu Wang, Liquan Chen, Kunliang Yu, and Huiyu Fang. Multi-key spatio-temporal chaotic image encryption and retrieval scheme[J]. Nonlinear Dynamics, 2024, 112(4): 3003-3025.（JCR Q1）"
+        ],
+        [
+          "[5] Tong Fu, Liquan Chen, Yuan Gao, and Huiyu Fang. DCANet: CNN model with dual-path network and improved coordinate attention for JPEG steganalysis[J]. Multimedia Systems, 2024, 30(4): 230.（JCR Q2）"
+        ],
+        [
+          "[6] Suhui Liu, Liquan Chen, Hongtao Yu, Shang Gao, and Huiyu Fang. BP-AKAA: blockchain-enforced privacy-preserving authentication and key agreement and access control for IIoT[J]. Journal of Information Security and Applications, 2023, 73: 103443.（JCR Q2）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月25日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOh1n24Cc6T02iDNFJEYA7bIR5h3MOK8X6oOVyK5oXa!",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=t!G13stOoWoyh!A7f!vu8g==&yxsh=VPIfiCKNxmw=&zydm=KOa4tmKZCW4="
+}

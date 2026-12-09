@@ -1,0 +1,194 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张哲",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1201 管理科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张哲"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1984年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "吉林长春"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "管理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系主任"
+        },
+        {
+          "label": "Email",
+          "value": "zhangzhe@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://sem.njust.edu.cn/d3/0b/c6344a119563/page.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "不确定理论、多目标决策、项目调度、最优化理论、供应链调度管理"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 国家自然科学基金青年项目（71401075）“复杂不确定环境下多层资源受限项目调度优化研究”，01/2015-12/2017, 经费：22万. [2] 江苏省自然科学基金项目（BK20130753）“不确定多层资源受限调度问题建模与算法研究”，07/2013-06/2016, 经费：20万. [3] 南京理工大学经济管理学院青年教师科研基金项目（JGQN1403），05/2014-04/2016, 经费：3万. [4] 中央高校基本科研业务费资助项目（30920130132012），01/2013-12/2014, 经费：3万."
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "PUBLICATIONS"
+        ],
+        [
+          "Lan Luo, Zhe Zhang*, Yong Yin. A bi-level fuzzy random model for multimode resource-constrained project scheduling problem of photovoltaic power plant simulated annealing and genetic algorithm based method for a bi-level seru loading problem with worker assignment in seru production systems [J]. Journal of Industrial and Management Optimization. 2019, inpress, doi:10.3934/jimo.2019134.",
+          "Zhe Zhang*, Ming Liu, Xiaoling Song. A bi-level fuzzy random model for multimode resource-constrained project scheduling problem of photovoltaic power plant [J]. Journal of Renewable and Sustainable Energy. 2019, 11: 035502.",
+          "Zhe Zhang*, Luming Shao, Yong Yin. PSO-based algorithm for solving lot splitting in unbalanced seru production systems [J]. International Journal of Industrial and Systems Engineering. 2019, inpress.",
+          "Zhe Zhang*, Xiaoling Song. A bi-level programming model of rough stochastic MRCPSP in large-scale hydropower construction project [J]. International Journal of Applied Decision Sciences. 2019, inpress.",
+          "Xinzi Han, Zhe Zhang*, Yong Yin. Reliability-oriented multi-resource allocation for seru production system with stochastic capacity [J]. International Journal of Manufacturing Research. 2019, inpress.",
+          "Yulong Wang, Zhe Zhang*, Yong Yin. An order scheduling problem in seru production system considering worker assignment [J]. International Journal of Industrial and Systems Engineering. 2019, inpress.",
+          "Yulong Wang, Zhe Zhang*, Yong Yin. Multi-order scheduling optimization considering product operation and worker allocation in divisional seru [J]. International Journal of Applied Decision Sciences. 2019, inpress.",
+          "Yulong Wang, Zhe Zhang*, Yong Yin. Workload-based order acceptance in seru production system [J]. International Journal of Manufacturing Research. 2018, inpress.",
+          "Zhe Zhang*, Minghui Chen. A bi-level multi-agent system model for decentralized multi-project scheduling of wind power plants [J]. Journal of Renewable and Sustainable Energy. 2018, 10: 035502.",
+          "Zhe Zhang*, Xuejuan Zhong. Time/resource trade-off in the robust optimization of resource-constraint project scheduling problem under uncertainty [J]. Journal of Industrial and Production Engineering. 2018, 35(4): 243-254.",
+          "Zhe Zhang*, Xuejuan Zhong. Time-cost trade-off resource-constrained project scheduling problem with stochastic duration and time crashing [J]. International Journal of Applied Decision Sciences. 2018, 11(4): 390-419.",
+          "Xiaoling Song*, Zhe Zhang, Jiuping Xu, Ziqiang Zeng, Charles Shen, Feniosky Pena-Mora. Bi-stakeholder conflict resolution-based layout of construction temporary facilities in large-scale construction projects [J]. International Journal of Civil Engineering. 2018, 16:941-964.",
+          "Xiaoling Song*, Lin Zhong, Zhe Zhang, Jiuping Xu, Charles Shen, Feniosky Pena-Mora. Multistakeholder conflict minimization-based layout planning of construction temporary facilities [J]. Journal of Computing in Civil Engineering. 2018, 32(2): 04017080.",
+          "Lan Luo, Zhe Zhang*, Yong Yin. Modeling and numerical analysis of seru loading problem under uncertainty [J]. European Journal of Industrial Engineering. 2017, 11(2): 185-204.",
+          "Ming Liu*, Zhe Zhang, Ding Zhang. Logistics planning for hospital pharmacy trusteeship under a hybrid of uncertainties [J]. Transportation Research Part E -Logistics and Transportation Review. 2017, 101: 201-215.",
+          "Xiaoling Song, Jiuping Xu*, Zhe Zhang, Charles Shen, Heping Xie*, Feniosky Pena-Mora,Yimin Wu. Reconciling strategy towards construction site selection-layout for coal-fired power plants [J]. Applied Energy. 2017, 204: 846-865.",
+          "Zhe Zhang*, Jiuping Xu. Bi-level multiple mode resource-constrained project scheduling problems under hybrid uncertainty [J]. Journal of Industrial and Management Optimization. 2016, 12(2): 565-593.",
+          "Zhe Zhang*, Ming Liu, Xiaoyang Zhou, Lu Chen. A multi-objective DCP model for bi-level resource-constrained project scheduling problems in grounding grid system project under hybrid uncertainty [J]. KSCE Journal of Civil Engineering. 2016, 20(5): 1631-1641.",
+          "Zhe Zhang*, Jiuping Xu. Engineering management based on the reduction of carbon dioxide emissions: a review [J]. European Journal of Sustainable Development. 2016, 5(2): 111-136.",
+          "Luming Shao, Zhe Zhang*, Yong Yin. A bi-objective combination optimization model for line-seru conversion based on queuing theory [J]. International Journal of Manufacturing Research. 2016, 11(4): 322-338.",
+          "Lu Chen, Zhe Zhang*. Preemption resource-constrained project scheduling problems with fuzzy random duration and resource availabilities [J]. Journal of Industrial and Production Engineering. 2016, 33(5): 373-382.",
+          "Minghui Chen, Zhe Zhang*. A multi-agent system for DRCMPSP based on auction and critical chain [J]. International Journal of Applied Decision Sciences. 2016, 9(3): 229-258.",
+          "Xiaoyang, Zhou, Witold, Pedrycz, Yunxin, Kuang*, Zhe Zhang. Type-2 fuzzy multi-objective DEA model: an application to sustainable supplier evaluation [J]. Applied Soft Computing. 2016, 46: 424-440.",
+          "Zhe Zhang*, Jiuping Xu, Hui Yang, Yang Wang. Bi-level optimization of resource-constrained multiple project scheduling problems in hydropower station construction under uncertainty, Scientia Iranica Transaction A-Civil Engineering. 2015, 22(3), 650-667.",
+          "Ming Liu*, Zhe Zhang, Ding Zhang. A dynamic allocation model for medical resources in the control of influenza diffusion [J]. Journal of Systems Science and Systems Engineering, 2015, 24(3), 276-292.",
+          "Ming Liu*, Liping Zhang, Zhe Zhang. Optimal scheduling of logistical support for medical resources order and shipment in community health service centers [J]. Journal of Industrial Engineering and Management, 2015, 8(5): 1362-1379.",
+          "Zhe Zhang*, Jiuping Xu. Applying rough random modm model to resource-constrained project scheduling problem: a case study of pubugou hydropower project in china [J]. KSCE Journal of Civil Engineering, 2014, 18(5): 1279-1291.",
+          "Zhe Zhang*. A bi-level expected value model for resource-constrained project scheduling problems [J]. International Journal of Computer Science and Electronics Engineering, 2014, 2(4): 170-173.",
+          "Zhe Zhang, Jiuping Xu*. Applying nonlinear MODM model to supply chain management with quantity discount policy under complex fuzzy environment [J]. Journal of Industrial Engineering and Management, 2014, 7(3): 660-680."
+        ],
+        [
+          "Zhe Zhang*, Jiuping Xu. A multi-mode resource-constrained project scheduling model with bi-random coefficients for drilling grouting construction project [J]. International Journal of Civil Engineering, 2013, 11(1): 1-13."
+        ],
+        [
+          "Jiuping Xu*, Zhe Zhang, Vijay S. Mookerjee. Applying bi-random MODM model to navigation coordinated scheduling: a case study of three gorges project [J]. Transport. 2013, 28(2): 140-157."
+        ],
+        [
+          "Jiuping Xu*, Zhe Zhang. A fuzzy random resource-constrained scheduling model with multiple projects and its application to a working procedure in a large-scale water conservancy and hydropower construction project [J]. Journal of Scheduling. 2012, 15:253-272."
+        ],
+        [
+          "CONFERENCE PAPERS"
+        ],
+        [
+          "Lili Wang, Zhe Zhang*, Yong Yin．Order acceptance and scheduling considering lot-spitting in seru production system, Proceedings of the 2019 IEEE International Conference on Industrial Engineering and Engineering Management (IEEE IEEM 2019), Macau, P. R. China, 2019, inpress.",
+          "Xinzi Han, Zhe Zhang*, Yong Yin．Reliability analysis for a divisional seru production system with stochastic capacity, Proceedings of the 2018 IEEE International Conference on Industrial Engineering and Engineering Management (IEEE IEEM 2018), Bangkok, Thailand, 2018, pp. 710-714.",
+          "Zhe Zhang*, Yang Wang．A bi-level model with rough coefficients for multi-mode resource-constrained scheduling problems, Proceedings of the 2017 IEEE International Conference on Industrial Engineering and Engineering Management (IEEE IEEM 2017), Singapore, 2017, pp. 711-914.",
+          "Lan Luo, Zhe Zhang*, Yong Yin．Seru loading with worker-operation assignment in single period, IEEE International Conference on Industrial Engineering and Engineering Management (IEEE IEEM 2016), Bali, Indonesia, 2016, pp. 1055-1158.",
+          "Luming Shao, Zhe Zhang*, Yong Yin．Production system performance improvement by assembly line-seru conversion, Proceedings of the 2016 International Conference on Management Science and Engineering Management (ICMSEM 2016), Baku, Azerbaijan, 2016, pp. 1165-1180.",
+          "Minghui Chen, Zhe Zhang*．A bid & auction mechanism for resource management in project portfolios, IEEE International Conference on Industrial Engineering and Engineering Management (IEEM), Singapore, 2015, pp. 1297-1301.",
+          "Xuejuan Zhong, Zhe Zhang*．Proactive scheduling procedures for RCPSP with Beta distributed durations and exponential distributed resources, Proceedings of the 2015 International Conference on Management Science and Engineering Management (ICMSEM 2015), Karlsruhe, Germany, 2015, pp. 855-867.",
+          "Zhe Zhang*．A MODM bi-level model with fuzzy random coefficients for resource-constrained project scheduling problems, Proceedings of IEEE 2014 Seventh International Joint Conference on Computational Sciences and Optimization (IEEE CS0), Beijing, 2014, pp. 666-669.",
+          "Lu Chen, Zhe Zhang*．A two-stage resource-constrained project scheduling model with proactive and reactive strategies under uncertainty, Proceedings of the 2014 International Conference on Management Science and Engineering Management (ICMSEM 2014), Portugal, 2014, pp. 1397-1407."
+        ],
+        [
+          "Zhe Zhang*, Yang Wang．A bi-level model for resource-constrained multiple project scheduling problems, Proceedings of the 2013 IEEE International Conference on Industrial Engineering and Engineering Management (IEEE IEEM 2013), Bangkok, Thailand, 2013, pp. 1297-1301."
+        ],
+        [
+          "Zhe Zhang*．Applying improved particle swarm optimization algorithm to bi-level linear programming problem with bi-random coefficients, Proceedings of the Fifth International Conference on Management Science and Engineering Management (ICMSEM 2011), Taibei，P. R. China, 2011, pp. 147-152.",
+          "Zhe Zhang, Jiuping Xu*．A mean-semivariance model for stock portfolio selection in fuzzy random environment, Proceedings of 2008 IEEE International Conference on Industrial Engineering and Engineering Management (IEEE IEEM 2008), 2008, pp. 984-988."
+        ],
+        [
+          "Zhe Zhang, Jiuping Xu*. A class of resource-constrained multiple project scheduling model with fuzzy coefficients and its application to working procedure, Proceedings of 2008 IEEE International Conference on Management of Innovation & Technology (IEEE ICMIT 2008), 2008, pp. 716-721."
+        ],
+        [
+          "Zhe Zhang*. A fuzzy AHP method for stock portfolio selection, Proceedings of 2007 International Conference on Management Science and Engineering Management (ICMSEM 2007), Chengdu, P. R. China, 2007, pp. 134-141."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2019年12月20日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMvnqH-XNwz3lptzv88ZkQrpr0sAr4D5CdqB6f5RkWFM",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=HtEo2ux3DGnnZPkbZPJuVA==&yxsh=gjNoFncFP1g=&zydm=KeRlTJb2UC8="
+}

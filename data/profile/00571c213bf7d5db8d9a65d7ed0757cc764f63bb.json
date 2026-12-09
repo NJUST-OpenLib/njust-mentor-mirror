@@ -1,0 +1,171 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张闻文",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张闻文"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏无锡市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhangww@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电光学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "光电成像探测与信号处理"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021/07 – 至今， 南京理工大学，电子工程与光电技术学院，研究员"
+        ],
+        [
+          "2015/05 – 2021/06，南京理工大学，电子工程与光电技术学院，副研究员"
+        ],
+        [
+          "2010/03 – 2014/01，南京理工大学，电子工程与光电技术学院，博士后，合作导师：柏连发"
+        ],
+        [
+          "2010/01 – 2015/04，南京理工大学，电子工程与光电技术学院，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005/09 - 2010/01，南京理工大学，电子工程与光电技术学院，光学工程，博士，导师：陈钱"
+        ],
+        [
+          "2000/09 - 2004/07，南京理工大学，电子工程与光电技术学院，电子科学与技术，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2020年，江苏高校“青蓝工程”优秀青年骨干教师"
+        ],
+        [
+          "2018年，国家技术发明二等奖，排第四"
+        ],
+        [
+          "2016年，教育部技术发明一等奖，排第四"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省光学学会，副秘书长"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Chen Yang, Cong Ni, Xinye Zhang, Yusen Li, Yusheng Zhai, Weiji He, Wenwen Zhang, and Qian Chen. Extended depth of field for Fresnel zone aperture camera via fast passive depth estimation, 2024, 32 (7): 11323-11336.\nRuiqing He, Shuting Zhang, Xiaoqian Li, Tao Kong, Qian Chen, Wenwenzhang. Vector-guided Fourier single-pixel imaging, 2024, 32(5): 7307-7317.\n韩永成，张闻文，何伟基，陈钱. 基于自适应截断模拟曝光和无监督融合的低照度真彩色图像增强算法，光子学报，2023，52(9): 237-251.\n何锦成，韩永成，张闻文，何伟基，陈钱. 基于通道校正卷积的真彩色微光图像增强，兵工学报，2023，44(6): 1643-1654.\nZhang W, Yu D, Han Y, et al. Depth estimation of multi-depth objects based on computational ghost imaging system. Optics and Lasers in Engineering, 2022, 148: 106769.\nHe R, Weng Z, Zhang Y, et al. Adaptive Fourier single pixel imaging based on the radial correlation in the Fourier domain. Optics Express, 2021, 29(22): 36021-36037.\nYan Qian, Ruiqing He, Qian Chen, Guohua Gu, Feng Shi, Wenwen Zhang. Adaptive compressed 3D ghost imaging based on the variation of surface normals. Optics Express, 2019, 27(20): 27862-27872.\nLei Zhang, Zitao Lin, Ruiqing He, Yan Qian, Qian Chen, Wenwen Zhang. Improving the noise immunity of 3D computational ghost imaging. Optics Express , 2019, 27(3): 2344-2353.\nRuiqing He, Zitao Lin, Wenwen Zhang, Baoqing Sun, Ruifeng Liu, Qian Chen. Auto-focusing method for computational ghost imaging system in deep Fresnel region. Journal of Optics, 2018, 20(9): 095607.\nMengying Li, Ruiqing He, Qian Chen, Guohua Gu, and Wenwen Zhang. Research on ghost imaging method based on wavelet transform. Journal of Optics 2017, 19(9): 095202."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1、主讲研究生光学工程专业《成像原理》；"
+        ],
+        [
+          "2、主讲本科生课程《光电传感器应用技术》；"
+        ],
+        [
+          "3、承担本科生科研训练和毕业设计指导工作。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年5月21日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-RwJY-gyGaDdD0r6IrgPWeF5g7zmdUzwU1eK!THCR-",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=O06S3RvMiaTeXJrA9iJ-Gg==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

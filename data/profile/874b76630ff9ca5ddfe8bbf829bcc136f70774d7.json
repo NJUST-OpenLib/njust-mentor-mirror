@@ -1,0 +1,323 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "林秋汉",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "林秋汉"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "福建漳浦县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "九三学社社员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "linqh@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "精细化工系"
+        },
+        {
+          "label": "通讯地址",
+          "value": "新应化楼523"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、含能材料合成与性能：多氮、高氮化合物的设计合成与能量研究。 2、复合材料的制备与性能研究：纳米材料、球形化包覆、金属材料改性等。 3、新型含能材料的应用基础研究：相容性、性能评价等。 4、精细有机合成：MOFs、功能有机材料的合成、性能及工艺研究。 对学生的要求：1、具备有机化学、物理化学等知识基础，有一定的英语基础；2、吃苦耐劳，积极主动投入科研课题中；3、乐观向上，遵守规章制度。 对学生的承诺：1、保证充足的科研经费支持；2、提供全面指导与帮助；3、对每一项科研成果（如论文、项目等），均给予奖励。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024年5月~至今 南京理工大学 教授、博导"
+        ],
+        [
+          "2018年6月~2024年5月 南京理工大学 副研究员，硕导、博导"
+        ],
+        [
+          "2016年6月~2019年7月 南京理工大学 在职博士后"
+        ],
+        [
+          "2014年3月~2018年6月 南京理工大学 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009~2014 北京理工大学 博士"
+        ],
+        [
+          "2008~2009 北京理工大学 硕士"
+        ],
+        [
+          "2003~2007 合肥工业大学 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024年国家重大人才工程入选者"
+        ],
+        [
+          "2012年 教育部学术新人奖"
+        ],
+        [
+          "“十佳研究生导师团队”"
+        ],
+        [
+          "教育部自然科学二等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国化学会会员、中国兵工协会会员、九三学社南京理工大学委员会委员、沈阳理工大学学报编委、《FirePhysChem》青年编委、《南京理工大学学报》青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "13. 基于对称性策略的类炸药分子构筑及构效关系研究 国家自然科学基金面上项目 （2023-2027）"
+        ],
+        [
+          "12. ***研究 国家级 （2022-2025）"
+        ],
+        [
+          "11. ***制备及性能研究 国家级 （2022-2025）"
+        ],
+        [
+          "10. ***应用基础研究 国家级 （2018-2020）"
+        ],
+        [
+          "9. ***反离子合成技术 国家级 （2018-2020）"
+        ],
+        [
+          "8. ***合成机理及纳米化技术研究 国家级 （2018-2020）"
+        ],
+        [
+          "7. 多–NH2基团取代杂环类钝感高能离子盐的设计组装及性能研究 国家自然科学青年基金（2019-2021）"
+        ],
+        [
+          "6. 高能量密度含能离子盐的表面作用机理及其包覆降感技术 江苏省自然科学青年基金 （2015-2018）"
+        ],
+        [
+          "5. 富氮含能材料分子的降感设计及性能研究 江苏省自然科学基金-面上项目 （2019-2022）"
+        ],
+        [
+          "4. 新型多价态富氮含能离子盐的合成及性能研究 国家重点实验室开放基金（2016-2018）"
+        ],
+        [
+          "3. 富氮离子肼盐合成研究 横向课题 （2017-2019）"
+        ],
+        [
+          "2. 科研项目 中国博士后科学基金 （2017-2018）"
+        ],
+        [
+          "1. 科研项目 横向课题 （2017-2019）"
+        ],
+        [
+          "......"
+        ],
+        [
+          "其他数项。"
+        ],
+        [
+          "骨干参研项目："
+        ],
+        [
+          "1. 含氨基硝胺化合物理论设计与合成研究 国家自然科学基金（2013-2016）"
+        ],
+        [
+          "2. N5负离子xxxxx技术 （2017-2020）"
+        ],
+        [
+          "3. 耐热xxxx应用技术 （2017-2020）"
+        ],
+        [
+          "4. ***工程应用 （2014-2016 )"
+        ],
+        [
+          "......"
+        ],
+        [
+          "其他数项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "截止2021年，共发表论文50余篇，主要如下："
+        ],
+        [
+          "1、Xin Li, Qi Sun, Qiuhan Lin*, Ming Lu*. [N-N=N-N]-linked fused triazoles with π-π stacking and hydrogen bonds: Towards thermally stable, Insensitive, and highly energetic materials, Chemical Engineering Journal, 2021, 406, 126817-126823."
+        ],
+        [
+          "2、Xin Li, Qian Wang, Shujia Zhang, Qiuhan Lin,* and Ming Lu*. C4N8O6:A Promising Ternary CNO-Compound With Good Detonation Performance And Low Sensitivity, Propellants Explos. Pyrotech. 2021, 46, 1–7. 0721-3115"
+        ],
+        [
+          "3、Li-nan Zhang, Qun-qing Lin, Ben-duan Cheng, Peng-cheng Wang, Ming Lu, Qiu-han Lin*, Effect of hexanitroethane (HNE) and hydrazinium nitroformate (HNF) on energy characteristics of composite solid propellants, FirePhysChem, 2021, 1, 116–122."
+        ],
+        [
+          "4、Yu-Yang Yao, Xin –Li Zhou, Qiu-Han Lin & Ming Lu (2020) Compatibility study of NaN5 with traditional energetic materials and HTPB propellant components, Journal of Energetic Materials, 2020, 38(4), 445–454."
+        ],
+        [
+          "5、Qi Sun, Xin Li, Christopher Bamforth, Qiu-han Lin*, Muralee Murugesu* and Ming Lu, Higher performing and less sensitive CN7—based high-energy-density material, Sci. China. Mater., 2020, 63(9): 1779–1787."
+        ],
+        [
+          "6、Qiuhan Lin, Pengcheng Wang, Yuangang Xu, Ming Lu, Pentazolate Anion Cyclo-N5-: Development of a New Energetic Material, Engineering, 2020, 6, 964–966."
+        ],
+        [
+          "7、Xin Li, Qi Sun, Ming Lu* and Qiuhan Lin*, Improving properties of energetic coordination polymers through structural modulation from 1D to 3D without changes of ligands or metal nodes. CrystEngComm, 2019, 21, 937-940. (SCI, 二区, )"
+        ],
+        [
+          "8、Qi Sun, Xin Li, Qiuhan Lin* and Ming Lu*, Dancing with 5-substituted monotetrazoles, oxygen-rich ions, and silver: towards primary explosives with positive oxygen balance and excellent energetic performance. J. Mater. Chem. A, 2019, 7, 4611-4618. (SCI, 一区)"
+        ],
+        [
+          "9、Qi Sun, Yang Liu, Xin Li, Ming Lu* and Qiuhan Lin*, Alkali Metals-Based Energetic Coordination Polymers as Promising Primary Explosives: Crystal Structures, Energetic Properties, and Environmental Impact. Chem. Eur. J., 2018, 24, 14213-14219. (SCI, 二区)"
+        ],
+        [
+          "10、Qi Sun, Xin Li, Qiuhan Lin* and Ming Lu*, Nitramino-functionalized tetracyclic oxadiazoles as energetic materials with high performance and high stability: crystal structures and energetic properties. CrystEngComm, 2018, 20, 4321–4328. (SCI, 二区,)"
+        ],
+        [
+          "11、Qi Sun, Xin Li, Qiuhan Lin* and Ming Lu*, Tetracyclic pyrazine-fused furazans as insensitive energetic materials: syntheses, structures, and properties. Org. Biomol. Chem., 2018, 16, 8034–8037. (SCI, 二区)"
+        ],
+        [
+          "12、Sun Qi, Shen Cheng, Li Xin, Lin Qiuhan*, Lu Ming. 3D-Cube Layer Stacking: A Promising Strategy for High-Performance Insensitive Energetic Materials, Crystal Growth & Desigh. 2017, 17(11): 6105~6110. (SCI, 一区);"
+        ],
+        [
+          "13、Sun Qi, Shen Cheng, Li Xin, Lin Qiuhan*, Lu Ming. Combination of four oxadiazole rings for the generation of energetic materials with high detonation performance, low sensitivity and excellent thermal stability. Journal of Materials Chemistry A. 2017, 5(22): 11063~11070. (SCI, 一区);"
+        ],
+        [
+          "14、Li Junjian, Wei Wei, Qi Xiaoliang, Xu Xiao, Liu Yucheng, Lin Qiuhan*, Wei Dong*. Rational design, synthesis of reaction-based dual-channel cyanide sensor in aqueous solution, Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 2016, 152: 288~293. (SCI,二区)"
+        ],
+        [
+          "15、Junjian Li, Xiaoliang Qi, Wei Wei, Yucheng Liu, Xiao Xu, Qiuhan Lin*, Wei Dong*. A “donor-two-acceptor” sensor for cyanide detection in aqueous solution, Sensors and Actuators B: Chemical，2015，220：986-991 (SCI, 一区)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "(1) 林秋汉，孙琦，王鹏程，陆明,一种呋咱类化合物及其含能离子盐，2017.4.11, 中国, 201710230524.3"
+        ],
+        [
+          "(2) 林秋汉，王鹏程，陆明，周新利, ***含能离子盐及其制备方法, 2016.12.22,中国, 201618010412.3"
+        ],
+        [
+          "(3) 林秋汉，李鑫，王鹏程，陆明, 4-氨基-3-肼基-5-甲基-1,2,4-三唑含能离子盐及其合成方法, 2016.12.2, 中国, 201611096820.0"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲研究生课程《高等药物化学》，本科生专业课程《药品生产质量管理工程》。"
+        ],
+        [
+          "每年设有2个本科生毕业设计课题，1个本科生科研训练课题。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前在读硕士研究生和博士研究生共12名，每年有充足的研究生名额。"
+        ],
+        [
+          "与北京理工大学、哈尔滨工业大学深圳校区、兵器213所、兵器204所、军科院、上海有机所、航天42所等有着密切联系，学生可有继续深造或联培机会。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本团队成员还包括陆明教授、博导(牵头人)，王鹏程教授、博导，许元刚教授、博导，张晓鹏副研究员、硕导。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年4月29日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNfvXX9CrhTm4m2PDvTxw3uAgyLUO5gHqqirtDKCfAGy",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=C1fuR12jOoAA8HVzKkqIjg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

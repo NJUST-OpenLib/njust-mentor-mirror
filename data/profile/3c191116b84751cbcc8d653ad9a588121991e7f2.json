@@ -1,0 +1,201 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "郭山红",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0810 信息与通信工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "郭山红"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1969年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "guosh@mail.njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学电光学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "单位电话",
+          "value": "84303169"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081001|通信与信息系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "数字通信和雷达信号处理"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1994.5-~ 南京理工大学电光学院"
+        ],
+        [
+          "2001.1-2002.1 香港城市大学访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1991.7 国防科技大学电子工程专业本科毕业"
+        ],
+        [
+          "1994.4 南京理工大学通信与信息系统专业硕士毕业"
+        ],
+        [
+          "2012.9 南京理工大学信息与通信工程专业博士毕业"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1]Hairui Zhu,Shanhong Guo,Weixing Sheng and Lei Xiao. SBNN: A Searched Binary Neural Network for SAR Ship Classification. Appl. Sci. 2022, 12(14), 6866; https://doi.org/10.3390/app12146866 - 07 Jul 2022"
+        ],
+        [
+          "[2] Xiaoyu Cong, Yubing Han, Weixing Sheng, Shanhong Guo and Hui Sun. Range-Doppler domain spatial alignment for networked radars. EURASIP Journal on Advances in Signal Processing, 2022(12). Article number: 12 (2022) ， https:// link. springer. com/article/10.1186/s13634-022-00849-4#citeas"
+        ],
+        [
+          "[3] Xiaoyu Cong，Yubing Han，Weixing Sheng，Shanhong Guo，Renli Zhang.Spatio-Temporal Alignment and Trajectory Matching for Netted Radar Without Prior Spatial Information and Time Delay.IEEE Access,2020(8)"
+        ],
+        [
+          "[4] Xun Wu,Shurui Zhang,Xiaofeng Ma,Shanhong Guo,Weixing Sheng. The Adaptive Wideband Beamforming using Convolutional Neural Network. 2022 International Conference on Microwave and Millimeter Wave Technology (ICMMT)"
+        ],
+        [
+          "[5] Xun Wu;Shurui Zhang;Renli Zhang;Jie Cui;Shanhong Guo. Adaptive Space-time Broadband Beamforming using Machine Learning approach 2021 6th International Conference on Communication, Image and Signal Processing (CCISP)"
+        ],
+        [
+          "[6] 韩丰娟,丛潇雨,郭山红,付姣姣.导引头实时系统仿真架构设计.计算机应用与软件,36(6),2019."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1]郭山红(1/8). 基于Unit3D、RTX和VMIC技术的实时可视化协同抗干扰仿真平台. 发明专利，专利号202011323677.0"
+        ],
+        [
+          "[2]郭山红(1/6). 一种基于颜色不变性的视频烟雾检测方法. 发明专利，专利号 201710487585.8"
+        ],
+        [
+          "[3]郭山红(1/5). 一种高铁环境下的复合切换方法. 发明专利，专利号 201610696350.5"
+        ],
+        [
+          "[4] 郭山红(1/4). 模拟数字联合处理的强杂波自适应对消装置, 发明专利，专利号200710191058.9"
+        ],
+        [
+          "[5]郭山红(1/7). 基于伪码调相连续波体制的生命探测装置, 发明专利, 专利号200710191689.0"
+        ],
+        [
+          "[6]郭山红，导弹末制导系统探测制导虚拟仿真软件V1.0，2019.7，软件著作权号4284036"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担《现代通信技术》研究生课程教学任务。"
+        ],
+        [
+          "承担《通信系统》本科生教学任务。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前在校研究生13人。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "与盛卫星、韩玉兵、马晓峰、张仁李、张书瑞和邱爽老师同在阵列信号处理大团队。本人重点研究雷达系统的抗干扰技术，主要研究基于人工智能与其他算法结合的干扰感知技术，多域联合处理的抗干扰算法，抗干扰系统仿真技术，以及干扰感知、抗干扰算法算法的硬件平台实现。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年3月31日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOaWCteOQuHAwHJFdZMTHgfWwD5TllmW6yzCzrq9NLaX",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=9orbC3csVzvF!e-JXPu9qw==&yxsh=nViOLrEun5w=&zydm=Ua!A8sJvASs="
+}

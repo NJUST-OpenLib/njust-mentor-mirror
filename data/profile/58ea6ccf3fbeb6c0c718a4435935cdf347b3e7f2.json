@@ -1,0 +1,53 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "Harald Fuchs*",
+  "yxsh": "116",
+  "college": "材料科学与工程学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "Harald Fuchs*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080502|材料学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        }
+      ]
+    }
+  ],
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=7CkTUOUKt0g=&yxsh=KuMKlhrvnHk=&zydm=hqcUY5OLMGc="
+}

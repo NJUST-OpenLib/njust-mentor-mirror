@@ -1,0 +1,304 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "严永俊",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "严永俊"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1995年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏扬州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yanyj@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "智能车辆决策规划、特种车辆智能控制、空地协同环境感知"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2026.06至今，南京理工大学，副教授"
+        ],
+        [
+          "2024.03-2026.05，南京理工大学，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2020.09-2024.03，东南大学，车辆工程专业，工学博士"
+        ],
+        [
+          "2017.09-2020.06，东南大学，车辆工程专业，工学硕士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2026年，中国汽车工程学会青年人才托举专项计划"
+        ],
+        [
+          "2026年，澳门青年学者计划"
+        ],
+        [
+          "2026年，江苏高校优秀科技创新团队"
+        ],
+        [
+          "2025年，东南大学优秀博士学位论文奖"
+        ],
+        [
+          "2024年，中国汽车工程学会优秀博士论文奖（每年不超过10人）"
+        ],
+        [
+          "2024年，江苏省汽车工程学会汽车工业科学技术二等奖"
+        ],
+        [
+          "2024年，全国青年科普创新实验暨作品大赛三等奖，指导教师"
+        ],
+        [
+          "2024年，江苏省“互联网+”大学生创新创业大赛银奖，指导老师"
+        ],
+        [
+          "2024年，全国青年科普创新实验暨作品大赛江苏赛区一等奖，指导教师"
+        ],
+        [
+          "2024年，第十届南京理工大学武器创新设计大赛特等奖，指导教师"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "2024年，毛明院士工作站首批特聘青年科学家"
+        ],
+        [
+          "2025年，中国自动化学会车辆控制与智能化专委会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金、江苏省自然科学基金、火箭军预研等国家级、省部级项目，主要项目包括："
+        ],
+        [
+          "1.国家自然科学基金青年项目，基于多视角融合环境模型的大件运输车列弯道通行轨迹规划研究，2025."
+        ],
+        [
+          "2.江苏省自然科学基金青年项目，可信风险认知驱动的智能车辆自进化决策规划研究，2025."
+        ],
+        [
+          "3.火箭军预研项目，特种车辆XXX风险评估，2025."
+        ],
+        [
+          "4.国防科技重点实验室基金项目，爆炸冲击下乘员自适应保护系统及控制技术研究，2025."
+        ],
+        [
+          "5.特种车辆设计制造集成技术全国重点实验室开放课题，特种车辆角模块构型设计与集成测试技术研究，2025."
+        ],
+        [
+          "6.企业横向，通用质量特性一体化设计验证平台，2025年."
+        ],
+        [
+          "7.中央高校基本科研项目，2026年."
+        ],
+        [
+          "8.虚拟现实技术与系统国家重点实验室，基于数字孪生的平行战场构建和作战指挥辅助决策方法研究，2026年."
+        ],
+        [
+          "9.毛明院士工作站特聘青年科学家开放基金，可重构轮式特种车辆动力学与智能运动控制研究，2024.（优秀结题，仅5项）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Yan Y, Zhang C, Han D, et al. How do lane-keeping autonomous vehicles avoid being bullied by unreasonably cut-in human-driven vehicles?[J]. Control Engineering Practice, 2026, 168: 106668.（中科院二区，IF=4.6）"
+        ],
+        [
+          "Yan Y, Zhang P, Du C, et al. Vehicle Trajectory Prediction for Autonomous Driving Applications: State-of-the-Art Review, Research Challenges, and Future Directions[J]. Automotive Innovation, 2026: 1-33.（中科院二区，IF=5）"
+        ],
+        [
+          "Yan Y, Du C, Wang W, et al. Road Surface Status Recognition and Estimation: State-of-the-art Review and Research Perspectives[J]. Chinese Journal of Mechanical Engineering, 2025: 100170. （JCR一区，IF=4.6）"
+        ],
+        [
+          "严永俊，张宸硕，陶世龙，薛鹏宇，王洪亮，皮大伟. 城市场景下飞行汽车决策-规划-跟踪分层运动控制研究[J]. 汽车工程, 2025, 47(11): 2083-2092.（中国科协T1类期刊）"
+        ],
+        [
+          "Yan Y, Feng Y, Wang J, et al. Decision-Making and Planning for Intelligent Vehicle Considering Human Factors: Methods, Challenges, and Prospects[J]. IEEE Transactions on Intelligent Transportation Systems, 2025. （中科院一区，IF=8.4）"
+        ],
+        [
+          "Yan Y, Han D, Zhang Q, et al. Event-triggered personalized driving based on Passenger’s subjective risk evaluation[J]. IEEE Transactions on Intelligent Transportation Systems, 2025. （中科院一区，IF=8.4）"
+        ],
+        [
+          "Yan Y, Zhang C., Xue P. et al. Research on Hierarchical Motion Control of Corner Module Configuration Intelligent Electric Vehicle. Chin. J. Mech. Eng. 38, 23 (2025). （JCR一区，IF=4.6）"
+        ],
+        [
+          "严永俊, 彭林, 王金湘,刘亚辉,皮大伟,殷国栋. 混驾环境下基于主从博弈的多车协同决策规划[J].中国公路学报,2024,37(3):117-133. （中国科协T1类期刊）"
+        ],
+        [
+          "Yan Y, Peng L, Shen T, et al. A Multi-Vehicle Game-Theoretic Framework for Decision Making and Planning of Autonomous Vehicles in Mixed Traffic[J]. IEEE Transactions on Intelligent Vehicles, 2023, 8(11): 4572-4587. （中科院一区，IF=14.3）"
+        ],
+        [
+          "Yan Y, Peng L, Wang J, et al. A Hierarchical Motion Planning System for Driving in Changing Environments: Framework, Algorithms, and Verifications[J]. IEEE/ASME Transactions on Mechatronics, 2023, 28(3): 1303-1314. （中科院一区，IF=7.3）"
+        ],
+        [
+          "Yan Y, Wang J, Wang Y, et al. A Cooperative Trajectory Planning System Based on the Passengers' Individual Preferences of Aggressiveness[J]. IEEE Transactions on Vehicular Technology, 2023, 72(1): 395-406. （中科院二区，IF=7.1）"
+        ],
+        [
+          "严永俊, 林中盛, 王金湘等. 共驾型智能汽车控制权限转移算法研究[J].机械工程学报,2023,59(16): 275-287. （中国科协T1类期刊）"
+        ],
+        [
+          "Yan Y, Wang J, Zhang K, et al. Driver’s Individual Risk Perception-Based Trajectory Planning: A Human-Like Method[J]. IEEE Transactions on Intelligent Transportation Systems, 2022, 23(11): 20413-20428. （中科院一区，IF=8.4）"
+        ],
+        [
+          "Wang J, Yan Y, Zhang K, et al. Path planning on large curvature roads using driver-vehicle-road system based on the kinematic vehicle model[J]. IEEE Transactions on Vehicular Technology, 2022, 71(1): 311-325.（中科院二区，IF=7.1，共同第一作者）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "严永俊等，一种基于专家算法的转向解耦车辆智驾数据集构建方法，2026，授权发明专利."
+        ],
+        [
+          "严永俊等，基于场景数据平衡的自动驾驶大模型训练优化方法，2025，授权发明专利."
+        ],
+        [
+          "严永俊等，一种角模块构型四轮转向车辆的实时运动控制系统及方法，2025，授权发明专利."
+        ],
+        [
+          "严永俊等，视觉预测与触觉验证相结合的路面附着系数综合估计方法，2025，授权发明专利."
+        ],
+        [
+          "严永俊等，一种面向大件运输的空地协同感知方法，2025，公开专利."
+        ],
+        [
+          "严永俊等，一种渐进式深度融合的多模式3D目标检测方法，2025，公开专利."
+        ],
+        [
+          "严永俊等，一种考虑内外综合安全的大件运输轨迹规划方法，2025，公开专利."
+        ],
+        [
+          "严永俊等，一种自动驾驶车辆视觉-语义协同感知方法及系统，2025，公开专利."
+        ],
+        [
+          "严永俊等，记忆增强型视觉-语言-动作潜空间动态融合的自动驾驶方法，2025，公开专利."
+        ],
+        [
+          "严永俊等，一种智能车辆多规则约束混合专家系统动态协同控制方法，2025，公开专利."
+        ],
+        [
+          "严永俊等，一种数据-模型双重驱动的智能车辆轨迹跟踪控制方法，2025，公开专利."
+        ],
+        [
+          "严永俊等，一种电动汽车线控制动能量回收协调控制系统及方法，2024，公开专利."
+        ],
+        [
+          "严永俊等，一种智能车辆分层实时运动控制系统及方法，2024，公开专利."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1. 协助指导2023级硕士3名，张宸硕、张鹏、都超，三人均获得2025年数学建模竞赛一等奖、2025年南京理工大学国家奖学金、2024年和2025年一等学业奖学金，获评2026届优秀毕业研究生。"
+        ],
+        [
+          "2. 协助指导2024级硕士3名，陈佳炜、曹银银、王海宁，三人均获得2025年一等学业奖学金。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月12日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KXi47lsGlXxL34k1YMBpdLkJ1HwmaHmzTG",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=WQ3WifNVqC4xnnNk-qMGvg==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

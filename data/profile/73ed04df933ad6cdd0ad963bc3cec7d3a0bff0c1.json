@@ -1,0 +1,328 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "戴可人",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "戴可人"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "dkr@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "智能引信微系统技术，包括微纳能源、智能传感器与执行器、轻量化智能信号处理与协同控制等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024.7-至今，南京理工大学机械工程学院，研究员、博士生导师"
+        ],
+        [
+          "2021.7-2024.7，南京理工大学机械工程学院，副研究员、硕士生导师（其中2021.6-2022.6，成均馆大学, Visiting Professor）"
+        ],
+        [
+          "2018.10-2021.6，南京理工大学机械工程学院，助理研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.8-2018.10,清华大学精密仪器系，博士研究生，师从尤政院士"
+        ],
+        [
+          "2010.8-2014.7，清华大学精密仪器系，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家级青年人才（2026）"
+        ],
+        [
+          "中国仪器仪表学会技术发明一等奖（排名2/6,2025）"
+        ],
+        [
+          "南京理工大学“紫金青年学者”（2024）"
+        ],
+        [
+          "第九届中国科协青年人才托举工程(2023)"
+        ],
+        [
+          "江苏省“双创博士”（2019）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Scientific Reports编委"
+        ],
+        [
+          "Green Energy and Intelligent Transportation、Nanotechnology and Precision Engineering、探测与控制学报等期刊青年编委"
+        ],
+        [
+          "Nature Communications、Advanced Functional Materials、Applied Energy等中科院一区期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金联合基金等多项在研项目"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "至2026年11月，在Nature Communications、Advanced Energy Materials等期刊共发表SCI/EI论文110余篇，总计引用次数3500余次，详见谷歌学术个人主页"
+        ],
+        [
+          "代表性论文（#为共同一作，*为通讯作者）"
+        ],
+        [
+          "1.Tang Z, Wang W, Sun Y, Zhang B, Ma S, Dai K*. Optimization design of fast activation mechanism for reserve lithium battery: Multi-physics modeling and experimental validation[J]. Journal of Energy Storage, 2026, 167: 122538."
+        ],
+        [
+          "2.Lin R, Wang J, Zu J, Dai K*. Temporal-spatial-angular synchronization of LiDAR-camera fusion perception for low-altitude UAVs[J]. Measurement, 2026, 287: 122544"
+        ],
+        [
+          "3.Wang W, Chen C, Tang Z, Yang J, Zhao M, Wang R, Zhang H*, Dai K*. Multiphysics field modeling and optimal microchannel design for transient activation processes of liquid reserve batteries[J]. Applied Energy, 2026, 414: 127825."
+        ],
+        [
+          "4.Zheng Z#, Wang Y#, Liu K, Luan S, Yin Y, Wang X*, Dai K*, You Z. Microsphere-Modulated Sensing-in-Energy Supercapacitor With Self-Filtering Ultra-Large Signal Under High-g Shocks[J]. Advanced Science, 2026, 14(42): e75530."
+        ],
+        [
+          "5.Zu J#, Ma X#, Zhang Y, Yu D, Dai K*. Adaptive end-side intelligent feature recognition system for acceleration measurement signals with strong adhesion interference under continuous multi-impact[J]. Defence Technology, 2026, 62: 1-13.(封面论文)"
+        ],
+        [
+          "6.Yuan H, Chung Y, Wang Z, Li H, Zhang H, Kim S W*, Dai K*. Simultaneous Multifrequency Modulated Wireless Information and Power Transfer for a Triboelectronic Monitoring System[J]. Advanced Science, 2025, 12(45): e10427."
+        ],
+        [
+          "7.Meng X#, Xiao X#, Jeon S#, Cho D S, Zhang K, Kwon Y.H, Mo H, Park Y, Park B J, Kim D, Pang F, Kim S M, Choi B O, Dai K*, Kim S W*. Self-contracting, battery-free triboelectric wound healing strip with strong wet adhesion[J]. Nature Communications, 2025, 16:7220"
+        ],
+        [
+          "8.Wang Y, Liu K, Huang J, Wang X*, Dai K*, You Z*. Sensing-in-Energy microdevice for high-g shock via supercapacitor-wrapped inertial switch[J]. Nano Research, 2025, 18(8), 94907526."
+        ],
+        [
+          "9.Wang Y, Wang Y, Liu X, Wang X*, Dai K*, You Z*. Self-Powered Microsystem for Ultra-Fast Crash Detection via Prestressed Triboelectric Sensing[J]. Research, 2025, 8, 0753."
+        ],
+        [
+          "10.Zhang K#, Yang B#, Zhu Z, Fu J, Han X, Zhang W*, Dai K*. Structural optimized mechanical metamaterial for multi transient high-g impact suppression and self-monitoring[J]. Materials & Design, 2025, 253: 113884."
+        ],
+        [
+          "11.Dai K, Zhu J, Hou H, Li Q*, Ma X, Yu H*. A LiDAR-Camera Spatiotemporal Synchronization Method for Unmanned Aerial Vehicle-based Ground Target Perception[J]. IEEE Transactions on Instrumentation and Measurement, 2025, 74, 1008715."
+        ],
+        [
+          "12.Chung Y#, Yuan H#, Wang Z#, Jeong J K, Park B J, Hwang J H, Suh S J, Choi B O, Park H M, Kim Y J*, Dai K*, Kim S W* . Acoustic Tunable Battery‐Free Implants Based on Sustainable Triboelectric Nanogenerators With Metal‐Polymer Intermixing Layers[J]. Advanced Energy Materials, 2024, 15(4), 2403712（封面文章）."
+        ],
+        [
+          "13.Wang Y, Liu K, Wang X*, Dai K*, You Z. Theoretical investigation of stacked supercapacitors under extreme mechanical impact[J]. Journal of Power Sources, 2024, 623: 235499."
+        ],
+        [
+          "14.Han X#, Yu D#, Chen C, Chen B, Ren D*, Dai K*. Irreverasible failure characteristics and microscopic mechanism of lithium-ion battery under high dynamic strong mechanical impacts[J]. Journal of Energy Storage, 2024, 102: 114073."
+        ],
+        [
+          "15.Ma X#, Zhang S#, Tang T, Yu D, Wang X, Zhang H, Ding L*, Dai K*. A lightweight high-impact acceleration state reconstruction method for multibody dynamic systems by an extended Kalman filter-aided time neural network[J]. IEEE Sensors Journal, 2024, 24(19): 31524-31537."
+        ],
+        [
+          "16.Huang J#, Liu P#, Wang Y, Dai K*, Dou Q*, Yin Y, Wang X*, You Z. Double-kill contribution of high-roughness high-density porous carbon electrodes to mechanically self-sensing supercapacitors[J]. Nano Research, 2024, 17(7): 6157-6167."
+        ],
+        [
+          "17.Yu D#, Yang B#, Yan K, Li C*, Ma X, Han X, Zhang H, Dai K*. Dynamic transfer model and applications of a penetrating projectile‐fuze multibody system[J]. International Journal of Mechanical System Dynamics, 2023, 3(4): 360-372."
+        ],
+        [
+          "18.Zhu Z#, Wang Z#, Dai K*, Wang X, Zhang H, Zhang W*. An adaptive and space-energy efficiency vibration absorber system using a self-sensing and tunable magnetorheological elastomer[J]. Nano Energy, 2023, 117: 108927"
+        ],
+        [
+          "19.Dai K#, Huo Z Y#, Miao X, Xiong P, Zhang H, Wang X, You Z*, Kim S W*. Self-powered triboelectric functional devices and microsystems in health-care applications: an energy perspective[J]. EnergyChem, 2023, 5(6): 100109."
+        ],
+        [
+          "20.Ma X, Shi H, Miao X, Li Q, Wang X, Ding L, Zhang H*, Dai K*. Multiple dynamic impact signal identification method based on lightweight neural network with acceleration sensor[J]. IEEE Sensors Journal, 2023, 23(15): 17289 - 17300."
+        ],
+        [
+          "21.Chen Z, Dai K*, Chen J, Zhao J, Zhao D, Ma R, Zhang X, Li X, Wang X*, Yang G, Yi F*. Influence of the Reference Electrode on the Performance of Single‐Electrode Triboelectric Nanogenerators and the Optimization Strategies[J]. Advanced Science, 2023, 10(17): 2206950."
+        ],
+        [
+          "22.Huang J, Dai K*, Yin Y, Chen Z, Wang X*, You Z. Generalized modeling and experimental research on the transient response of supercapacitors under compressive mechanical loads[J]. Nano Research, 2023, 16: 6859–6869."
+        ],
+        [
+          "23.Dai K#, Miao X#, Zhang W, Huang X*, Zhang H, Kim S W*. Robust Displacement Sensing by Direct‐Current Triboelectric Nanogenerator Via Intelligent Waveform Recognition[J]. Advanced Science, 2023, 10(4): 2204694."
+        ],
+        [
+          "24.Qi N, Dai K*, Wang X*, You Z. Optimization for piezoelectric energy harvesters with self-coupled structure: A double kill in bandwidth and power[J]. Nano Energy, 2022, 102: 107602"
+        ],
+        [
+          "25.Dai K, Zhu Z, Jin H, Ma X, Duan W, Wang J, Zhang W*. Bionic Soft Multimodal Actuators for Fast, Large Deformation under Ultralow Magnetic Conditions[J]. Advanced Materials Interfaces, 2022, 9(17): 2200351.（封底文章）"
+        ],
+        [
+          "26.Qi N, Dai K*, Wang X*, You Z. Adaptive Capacitor Charging Circuit With Simplified Configuration for Efficient Piezoelectric Energy Harvesting[J]. IEEE Transactions on Power Electronics, 2022, 37(9): 10267-10280."
+        ],
+        [
+          "27.Dai K#, Liu D#, Yin Y, Wang X*, Wang J*, You Z, Zhang H, Wang Z L. Transient physical modeling and comprehensive optimal design of air-breakdown direct-current triboelectric nanogenerators[J]. Nano Energy, 2022, 92: 106742."
+        ],
+        [
+          "28.Liu X, Qi N, Dai K*, Yin Y, Zhao J, Wang X*, You Z. Sponge Supercapacitor rule-based energy management strategy for wireless sensor nodes optimized by using dynamic programing algorithm[J]. Energy, 2022, 239: 122368."
+        ],
+        [
+          "29.Yu D, Ren D, Dai K*, Zhang H*, Zhang J, Yang B, Ma S, Wang X, You Z*. Failure mechanism and predictive model of lithium-ion batteries under extremely high transient impact[J]. Journal of Energy Storage, 2021, 43: 103191."
+        ],
+        [
+          "30.Qi N#, Yin Y#, Dai K*, Wu C, Wang X*, You Z. Comprehensive optimized hybrid energy storage system for long-life solar-powered wireless sensor network nodes[J]. Applied Energy, 2021, 290: 116780."
+        ],
+        [
+          "31.Zhang C#, Dai K#, Liu D, Yi F*, Wang X*, Zhu L, You Z. Ultralow Quiescent Power‐Consumption Wake‐Up Technology Based on the Bionic Triboelectric Nanogenerator[J]. Advanced Science, 2020, 7(12): 2000254."
+        ],
+        [
+          "32.Li Q#*, Dai K#, Zhang Y, Zhang H. Integrated waveform for a joint radar-communication system with high-speed transmission[J]. IEEE Wireless Communications Letters, 2019, 8(4): 1208-1211."
+        ],
+        [
+          "33.Zhang Y, Li Q*, Huang L, Dai K*, Song J. Optimal design of cascade LDPC-CPM system based on bionic swarm optimization algorithm[J]. IEEE Transactions on Broadcasting, 2018, 64(3): 762-770."
+        ],
+        [
+          "34.Dai K, Wang X*, Yi F, Jiang C, Li R, You Z*. Triboelectric nanogenerators as self-powered acceleration sensor under high-g impact[J]. Nano Energy, 2018, 45: 84-93."
+        ],
+        [
+          "35.Dai K, Wang X*, Yi F, Yin Y, Jiang C, Niu S, Li Q, You Z*. Discharge voltage behavior of electric double-layer capacitors during high-g impact and their application to autonomously sensing high-g accelerometers[J]. Nano Research, 2018, 11(2): 1146-1156."
+        ],
+        [
+          "36.Yi F#, Ren H#, Dai K#, Wang X, Han Y, Wang K, Li K, Guan B, Wang J, Tang M, Shang J, Yang H, Zheng M, You Z, Wei D*, Liu Z*. Solar thermal-driven capacitance enhancement of supercapacitors[J]. Energy & Environmental Science, 2018, 11(8): 2016-2024."
+        ],
+        [
+          "37.Dai K, Wang X*, Niu S*, Yi F, Yin Y, Chen L, Zhang Y, You Z*. Simulation and structure optimization of triboelectric nanogenerators considering the effects of parasitic capacitance[J]. Nano Research, 2017, 10(1): 157-171."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权发明专利19项，软件著作权2项"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "学生获奖情况："
+        ],
+        [
+          "2026年：3名硕士生获得研究生国家奖学金"
+        ],
+        [
+          "2025年：2名硕士生获得研究生国家奖学金"
+        ],
+        [
+          "2024年：5名硕士生获得研究生国家奖学金"
+        ],
+        [
+          "2023年：1名博士生获得研究生国家奖学金"
+        ],
+        [
+          "学生就业情况："
+        ],
+        [
+          "2026年：清华大学精密仪器系读博（硕士），南京兵器524厂（硕士），苏州汇川技术（硕士）"
+        ],
+        [
+          "2025年：南京5311厂（博士），上海华为（硕士），南京小米（硕士），扬州某部队文职（硕士），上海航天六院（硕士），太原兵器743厂（硕士）"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "隶属于张合教授团队，学术资源丰富"
+        ],
+        [
+          "与清华大学尤政院士智能微系统团队、韩国延世大学Sang-Woo Kim院士团队长期合作"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月8日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KXD7LPoMU-f27gY5UqP3syuZ1Sk1wcJUsl",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=826j35L3tb0lc7DQwVQZnA==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

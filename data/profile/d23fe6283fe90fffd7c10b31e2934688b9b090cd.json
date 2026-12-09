@@ -1,0 +1,456 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "郭璐",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "郭璐"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年8月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国致公党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lu.guo@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "宽带天线，超宽带天线，多频带天线，GPS天线，天线小型化技术，反射阵列天线，透射阵列天线，超材料天线等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020.11 – 至今，南京理工大学，电子工程与光电技术学院，教授，博士生导师"
+        ],
+        [
+          "2017.06 – 至今，南京理工大学，电子工程与光电技术学院，教授"
+        ],
+        [
+          "2011.06 – 2017.04，新加坡国立大学，淡马锡研究所，研究科学家"
+        ],
+        [
+          "2010.02 – 2011.03，英国伦敦大学玛丽皇后学院，电子工程学院，博士后"
+        ],
+        [
+          "2008.05 – 2009.02，英国杰比姆无线通信公司，天线研发部，研发工程师"
+        ],
+        [
+          "2007.12 – 2008.04，英国伦敦大学玛丽皇后学院，电子工程学院，研究助理"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2004.10 – 2010.01，英国伦敦大学玛丽皇后学院，电子工程专业，博士"
+        ],
+        [
+          "2003.09 – 2004.09，英国伦敦大学玛丽皇后学院，无线网络专业，硕士（Distinction）"
+        ],
+        [
+          "1999.09 – 2003.07，电子科技大学，电磁场与微波技术专业，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏特聘教授，2020"
+        ],
+        [
+          "IEEE Antennas and Wireless Propagation Letters（IEEE AWPL）杰出副主编奖，2024、2025、2026"
+        ],
+        [
+          "IEEE Transactions on Antennas and Propagation（IEEE TAP）杰出审稿人奖，2024、2025"
+        ],
+        [
+          "IEEE Open Journal of Antennas and Propagation（IEEE OJAP）杰出审稿人奖，2024"
+        ],
+        [
+          "“Wiley威立中国开放科学高贡献作者”奖，2023，第二季度"
+        ],
+        [
+          "“Wiley威立年度高下载量作者”奖，2022"
+        ],
+        [
+          "IEEE Antennas and Wireless Propagation Letters（IEEE AWPL）杰出审稿人奖，2019-2022"
+        ],
+        [
+          "天线技术国际研讨会（iWAT2010）学生论文奖，2010"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. IEEE高级会员（IEEE Senior Member）"
+        ],
+        [
+          "2. 中国电子学会高级会员"
+        ],
+        [
+          "3. 中国通信学会高级会员"
+        ],
+        [
+          "4. 中国电子学会青年科学家俱乐部会员"
+        ],
+        [
+          "5. IEEE Antennas and Wireless Propagation Letters期刊副编辑（天线领域Top期刊）"
+        ],
+        [
+          "6. IET Microwaves, Antennas & Propagation期刊客座编辑"
+        ],
+        [
+          "7. IET Electronics Letters期刊副编辑"
+        ],
+        [
+          "8. IEEE高级会员评审委员会评委"
+        ],
+        [
+          "9. 全国青少年科技创新大赛终评评审专家"
+        ],
+        [
+          "10. “明天小小科学家”奖励活动在线评审专家"
+        ],
+        [
+          "11. 担任多个国际知名学术会议的分会场主席（Session chair）及技术委员会成员（TPC member）"
+        ],
+        [
+          "12. 长期担任以下期刊杂志审稿人"
+        ],
+        [
+          "1) IEEE Transactions on Antennas and Propagation"
+        ],
+        [
+          "2) IEEE Transactions on Microwave Theory and Techniques"
+        ],
+        [
+          "3) IEEE Internet of Things Journal"
+        ],
+        [
+          "4) IEEE Transactions on Vehicular Technology"
+        ],
+        [
+          "5) IEEE Antennas and Wireless Propagation Letters"
+        ],
+        [
+          "6) IEEE Wireless Communications Letters"
+        ],
+        [
+          "7) IEEE Access"
+        ],
+        [
+          "8) IEEE Open Journal of Antennas and Propagation"
+        ],
+        [
+          "9) Scientific Reports"
+        ],
+        [
+          "10) IET Proceedings on Microwaves, Antennas & Propagation"
+        ],
+        [
+          "11) IET Electronics Letters"
+        ],
+        [
+          "12) Progress in Electromagnetics Research"
+        ],
+        [
+          "13) Journal of Electromagnetic Waves and Applications"
+        ],
+        [
+          "14) Journal of The Applied Computational Electromagnetics Society (ACES Journal)"
+        ],
+        [
+          "15) International Journal of Microwave and Wireless Technologies"
+        ],
+        [
+          "16) International Journal of Antennas and Propagation"
+        ],
+        [
+          "17) International Journal of Numerical Modelling: Electronic Networks, Devices and Fields"
+        ],
+        [
+          "18) International Journal of Electronics"
+        ],
+        [
+          "19) International Journal of RF and Microwave Computer-Aided Engineering"
+        ],
+        [
+          "20) Sensors"
+        ],
+        [
+          "21) Frontiers of Information Technology & Electronic Engineering"
+        ],
+        [
+          "22) IETE Journal of Research"
+        ],
+        [
+          "23) 太赫兹科学与电子信息学报"
+        ],
+        [
+          "24) Frequenz"
+        ],
+        [
+          "25) International Journal of Communication Systems"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以一作或通讯作者发表的期刊论文："
+        ],
+        [
+          "1. L. Guo*, Runchao Yu, Jiaoqian Wang, Hao Zhu,and R. Ramer, “On the use of ultrathin incident-angle-insensitive elements for dual-polarized convex conformal reflectarray designs”, IEEE Antennas and Wireless Propagation Letters, early access, 2026."
+        ],
+        [
+          "2. M. Hua, S. Chen, and L. Guo*, “An ultralow-profile metal-only folded transmitarray antenna with integration of a planar feed”, Microwave and Optical Technology Letters, vol. 68, no. 9, 2026, e70787."
+        ],
+        [
+          "3. Q. Zhou, H. Zhu, and L. Guo*, “A low-profile multipolarized Cassegrain reflectarray antenna for space-air-ground integrated networks”, IEEE Antennas and Wireless Propagation Letters, vol. 25, no. 9, Sep. 2026, pp. 3771-3775."
+        ],
+        [
+          "4. Q. Zhou, L. Guo*, and R. Ramer, “On compact folded reflectarray with reduced profile and improved aperture efficiency”, IEEE Antennas and Wireless Propagation Letters, vol. 25, no. 7, Jul. 2026, pp. 2758-2762."
+        ],
+        [
+          "5. H. Zhu, L. Guo*, R. Ramer, and A. Kishk, “Simultaneous dual-circularly polarized 2-D beam-scanning low-profile folded reflectarray”, IEEE Transactions on Antennas and Propagation, vol. 74, no. 6, Jun. 2026, pp. 5396-5405."
+        ],
+        [
+          "6. H. Zhu and L. Guo*, “An ultrathin single-layer metal-only transmit-reflect-array with independent bidirectional dual-circularly polarized beams using a linearly polarized feed”, IEEE Transactions on Antennas and Propagation, vol. 74, no. 5, May 2026, pp. 4879-4884."
+        ],
+        [
+          "7. L. Guo*, J. Wang, N. Qin, and R. Ramer, “A linearly polarized fed all-metal dual circularly polarized planar reflectarray antenna with independent control of beams”, IEEE Antennas and Wireless Propagation Letters, vol. 25, no. 3, Mar. 2026, pp. 1144-1148."
+        ],
+        [
+          "8. Q. Zhou and L. Guo*, “A compact ultra-low-profile 2-D beam-scanning circularly polarized folded reflectarray employing near-field phase transformation”, IEEE Antennas and Wireless Propagation Letters, vol. 24, no. 11, Nov. 2025, pp. 4442-4446."
+        ],
+        [
+          "9. S. Chen, H. Jiang, and L. Guo*, “A wideband high-efficiency compact all-metal folded transmitarray with integrated planar feed”, IET Microwaves, Antennas & Propagation, vol. 19, no. 1, 2025, e70053."
+        ],
+        [
+          "10. H. Zhu, H. Jiang, and L. Guo*, “An ultralow-profile beam-scanning circularly polarized folded transmitarray”, IEEE Antennas and Wireless Propagation Letters, vol. 24, no. 11, Nov. 2025, pp. 4262-4266."
+        ],
+        [
+          "11. M. Wu and L. Guo*, “A compact ultralow-profile wideband and high-efficiency folded transmitarray”, International Journal of RF and Microwave Computer-Aided Engineering, vol. 2025, no. 1, 2025, Article ID 5543052."
+        ],
+        [
+          "12. H. Jiang, L. Song, and L. Guo*, “A low-profile and low-cost metal-only folded transmitarray antenna”, IEEE Antennas and Wireless Propagation Letters, vol. 24, no. 6, Jun. 2025, pp. 1352-1356."
+        ],
+        [
+          "13. Q. Zhou, J. Geng, and L. Guo*, “A wideband high-efficiency dual-polarized metal-only reflectarray antenna using folded groove elements”, International Journal of RF and Microwave Computer-Aided Engineering, vol. 2024, no. 1, 2024, Article ID 4779629."
+        ],
+        [
+          "14. M. Wu, W. Rao, and L. Guo*, “A broadband and high-efficiency folded transmitarray antenna”, Microwave and Optical Technology Letters, vol. 66, no. 10, 2024, e70006."
+        ],
+        [
+          "15. Q. Zhou, L. Gao, and L. Guo*, “A metal-only reflect-transmit-array antenna with polarization-dependent operations”, IEEE Antennas and Wireless Propagation Letters, vol. 23, no. 11, Nov. 2024, pp. 3679-3683."
+        ],
+        [
+          "16. N. Qin and L. Guo*, “On the use of metallic polarization conversion element with continuous 360° phase for high-efficiency all-metal planar folded reflectarrays”, IEEE Antennas and Wireless Propagation Letters, vol. 23, no. 6, Jun. 2024, pp. 1859-1863."
+        ],
+        [
+          "17. L. Song, Y. Wang, and L. Guo*, “A low-cost ultrathin metal-only transmitarray antenna at X-band”, IEEE Antennas and Wireless Propagation Letters, vol. 23, no. 5, May 2024, pp. 1443-1447."
+        ],
+        [
+          "18. W. Rao, Y. Wang, and L. Guo*, “A dual-layer polarisation rotating element for transmitarray designs”, IET Microwaves, Antennas & Propagation, vol. 17, no. 9, 2023, pp. 758-765."
+        ],
+        [
+          "19. Q. Zhou and L. Guo*, “A multi-polarized metal-only reflectarray antenna”, IEEE Transactions on Antennas and Propagation, vol. 71, no. 8, Aug. 2023, pp. 6977-6982."
+        ],
+        [
+          "20. L. Guo*, Y. Chen, and X. Chen, “A metal-only folded reflectarray antenna”, IEEE Antennas and Wireless Propagation Letters, vol. 22, no. 6, Jun. 2023, pp. 1441-1445."
+        ],
+        [
+          "21. Y. Chen, L. Guo*, W. Feng, and X. Chen, “On the use of metal-only polarization rotation elements for reflectarray designs”, IEEE Antennas and Wireless Propagation Letters, vol. 22, no. 3, Mar. 2023, pp. 566-570."
+        ],
+        [
+          "22. M. Guo, L. Guo*, W. Feng, and X. Chen, “A single-layered broadband reflectarray employing 0.15-wavelength elements”, IEEE Antennas and Wireless Propagation Letters, vol. 22, no. 2, Feb. 2023, pp. 318-322."
+        ],
+        [
+          "23. Q. Zhou, L. Guo*, and W. Feng, “A single-layered wideband circularly polarized reflectarray using a linearly polarized feed”, Microwave and Optical Technology Letters, vol. 65, no. 4, 2023, pp. 955-960."
+        ],
+        [
+          "24. M. Guo, L. Guo*, and W. Feng, “A wideband planar reflectarray antenna using clip-shaped elements for X-band applications”, International Journal of RF and Microwave Computer-Aided Engineering, 2022; 32(4): e23071."
+        ],
+        [
+          "25. P. Ning, H. Zhu, L. Guo*, and W. Feng, “A novel single-layer quasi-self-complementary element for broadband reflectarray antennas”, International Journal of RF and Microwave Computer-Aided Engineering, 2021; 31(12): e22883."
+        ],
+        [
+          "26. P. Ning, M. Min, L. Guo*, and W. Feng, “On the use of half-cut elements for single-layer wideband reflectarrays”, IEEE Antennas and Wireless Propagation Letters, vol. 20, no. 6, Jun. 2021, pp. 943-947."
+        ],
+        [
+          "27. H. Zhu, L. Guo*, and W. Feng, “A low-profile transmitarray antenna using square patch elements with cross dipole slots and vias”, International Journal of RF and Microwave Computer-Aided Engineering, 2020; 30: e22106."
+        ],
+        [
+          "28. M. Min and L. Guo*, “Design of a Wideband Single-Layer Reflectarray Antenna Using Slotted Rectangular Patch With Concave Arms”, IEEE Access, vol. 7, 2019, pp. 176197-176203."
+        ],
+        [
+          "29. H. Yu and L. Guo*, “Broadband Single-Layer Reflectarray Antenna Employing Circular Ring Elements Dented With Sectorial Slits”, IEEE Access, vol. 7, 2019, pp. 165814-165819."
+        ],
+        [
+          "30. L. Guo*, M. Min, W. Feng, W. Che, and W. Yang, “Design of a miniaturized planar half elliptical ultra-wideband dipole using a concaved arm”, International Journal of RF and Microwave Computer-Aided Engineering, 2019; 29: e21884."
+        ],
+        [
+          "31. L. Guo*, H. Yu, W. Che, and W. Yang, “A Broadband Reflectarray Antenna Using Single-Layer Rectangular Patches Embedded With Inverted L-Shaped Slots”, IEEE Transactions on Antennas and Propagation, vol. 67, no. 5, May. 2019, pp. 3132-3139."
+        ],
+        [
+          "32. L. Guo*, H. Yu, W. Che, and W. Yang, “A wideband reflectarray antenna using single-layer dipole element attached with T-shaped stubs”, International Journal of RF and Microwave Computer-Aided Engineering, 2019; 29: e21755."
+        ],
+        [
+          "33. L. Guo*, M. Min, W. Che, and W. Yang, “A Novel Miniaturized Planar Ultra-Wideband Antenna”, IEEE Access, vol. 7, 2019, pp. 2769-2773."
+        ],
+        [
+          "34. L. Guo*, P. K. Tan, and T. H. Chio, “On the Use of Single-Layered Subwavelength Rectangular Patch Elements for Broadband Folded Reflectarrays”, IEEE Antennas and Wireless Propagation Letters, vol. 16, 2017, pp. 424-427."
+        ],
+        [
+          "35. L. Guo*, P. K. Tan, and T. H. Chio, “Single-Layered Broadband Dual-Band Reflectarray With Linear Orthogonal Polarizations”, IEEE Transactions on Antennas and Propagation, vol. 64, no. 9, Sep. 2016, pp. 4064-4068."
+        ],
+        [
+          "36. L. Guo*, P. K. Tan, and T. H. Chio, “A simple approach to achieve polarization diversity in broadband reflectarrays using single-layered rectangular patch elements”, Microwave and Optical Technology Letters, vol. 57, no. 2, Feb. 2015, pp. 305-310."
+        ],
+        [
+          "37. L. Guo*, P. K. Tan and T. H. Chio, “Investigations on Beam-Scanning Improvement of Reflectarrays Using Single-Layered Sub-Wavelength Elements”, Progress In Electromagnetics Research C, vol. 51, 2014, pp. 139-147."
+        ],
+        [
+          "38. L. Guo*, P. K. Tan and T. H. Chio, “Bandwidth Improvement of Reflectarrays Using Single-Layered Double Concentric Circular Ring Elements”, Progress In Electromagnetics Research C, vol. 46, 2014, pp. 91-99."
+        ],
+        [
+          "39. L. Guo*, P. K. Tan and T. H. Chio, “Bandwidth improvement of reflectarrays using single-layered double concentric circular ring elements on a subwavelength grid”, Microwave and Optical Technology Letters, vol. 56, no. 2, Feb. 2014, pp. 418-421."
+        ],
+        [
+          "40. L. Guo* and X. Chen, “Design of a compact planar antenna for UWB systems”, Microwave and Optical Technology Letters, vol. 55, no. 9, Sep. 2013, pp. 1989-1992."
+        ],
+        [
+          "41. L. Guo* and X. Chen, “Frequency-and time-domain performance of a miniature planar ultra-wideband antenna”, Microwave and Optical Technology Letters, vol. 55, no. 5, May. 2013, pp. 1058-1065."
+        ],
+        [
+          "42. L. Guo*, X. Chen, and C. G. Parini, “Miniature ultra-wideband antenna for wireless universal serial bus dongle applications”, IET Microwaves, Antennas & Propagation, vol. 6, no. 1, 2012, pp. 113-119."
+        ],
+        [
+          "43. L. Guo*, S. Wang, X. Chen, and C. G. Parini, “Study of compact antenna for UWB applications”, IET Electronics Letters, vol. 46, no. 2, Jan. 2010, pp. 115-116."
+        ],
+        [
+          "44. L. Guo*, X. Chen, and C. G. Parini, “Study of A Miniaturized Quasi-Self-Complementary UWB Antenna in Frequency and Time Domain”, Radioengineering, vol. 18, no. 4, Dec. 2009, pp. 381-387."
+        ],
+        [
+          "45. L. Guo*, S. Wang, X. Chen, and C. G. Parini, “A Small Printed Quasi-Self-Complementary Antenna for Ultrawideband Systems”, IEEE Antennas and Wireless Propagation Letters, vol. 8, 2009, pp. 554-557."
+        ],
+        [
+          "46. L. Guo*, S. Wang, Y. Gao, Z. Wang, X. Chen, and C. G. Parini, “Study of printed quasi-self-complementary antenna for ultra-wideband systems”, IET Electronics Letters, vol. 44, no. 8, Apr. 2008, pp. 511-512."
+        ],
+        [
+          "47. L. Guo*, J. Liang, C. C. Chiau, X. Chen, C. G. Parini, and J. Yu, “Performances of ultra-wideband disc monopoles in time domain”, IET Microwaves, Antennas & Propagation, vol. 1, no. 4, Aug. 2007, pp. 955-959."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "近七年来（2020-2026）以第一发明人授权专利24项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "讲授本科生课程“天线与电波传播”（春季学期）以及“科技论文写作”（秋季学期）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导学生获得第三届“生益杯”微波毫米波设计大赛全国一等奖"
+        ],
+        [
+          "指导学生获得南京理工大学优秀硕士学术学位论文2人次"
+        ],
+        [
+          "指导学生获得博士研究生国家奖学金2人次、硕士研究生国家奖学金5人次"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月27日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCXjp2w1kQOpgcz8rJWthP-4HBkiKocOXmWQLAeK9UmE",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=HNqm5UNmxzM-89!qUP-Apw==&yxsh=nViOLrEun5w=&zydm=r0XVbgt5k90="
+}

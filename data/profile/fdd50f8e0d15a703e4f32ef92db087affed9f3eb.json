@@ -1,0 +1,122 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "赵高鹏",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "赵高鹏"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年9月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhaogaopeng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 非合作航天器智能感知与状态估计 2. 大规模星群态势认知与协同规划 3. 无人系统与反无防御中的智能感知与自主决策 欢迎对上述方向感兴趣的博士生、硕士生（学术型及专业型）加入课题组！ 同时欢迎具有嵌入式系统基础的硕士生加入！"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国防科学技术进步奖二等奖，2023年"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持及参与了国家级、省部级课题，及研究院所项目10余项，发表论文20余篇，授权发明专利10多项。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "毕业去向：高新技术企业、研究所等单位。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "智能导航与控制研究所，近年来研究经费充足，获得省部级奖励多项，出版专著和教材多部。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年7月15日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=iUMozbQe0UxZ3v6qMYmUvQ==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

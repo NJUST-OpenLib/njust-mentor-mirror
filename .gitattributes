@@ -1,0 +1,20 @@
+# 产物由生成器按固定字节写出，禁用换行转换才能保证跨平台一致。
+# 一旦这里被改写，每次抓取都会产生大量无意义的二进制差异。
+*.json text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.html text eol=lf
+*.dart text eol=lf
+
+# 脚本按各自的运行环境固定换行：sh 在 Linux 上执行，带 CR 会报 bad interpreter；
+# cmd 在 Windows 上执行，保持 CRLF 更稳妥。
+*.sh text eol=lf
+*.cmd text eol=crlf
+
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.webp binary

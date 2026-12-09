@@ -1,0 +1,253 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王磊",
+  "yxsh": "116",
+  "college": "材料科学与工程学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王磊"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "黑龙江铁力市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wang1913@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学材料科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315776"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "激光连接与增材制造、电弧增材制造、数值模拟（应力、变形、传热传质、微观组织）、焊接与增材机器学习"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.01-至今 南京理工大学 材料科学与工学学院 讲师、副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.09-2013.06 南京航空航天大学 材料科学与工程 学士学位"
+        ],
+        [
+          "2013.09-2018.11 南京航空航天大学 材料加工工程 工学博士学位"
+        ],
+        [
+          "2017.09-2018.09 Purdue University 机械工程 联合培养博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国科协青年人才托举"
+        ],
+        [
+          "国防科技进步一等奖"
+        ],
+        [
+          "中国“互联网+”大学生创新创业大赛江苏省二奖、国赛铜奖"
+        ],
+        [
+          "中国机械工程协会优秀论文奖"
+        ],
+        [
+          "江苏省热处理大赛 一等奖 （第一指导教师）"
+        ],
+        [
+          "中国大学生机械工程创新创意大赛 三等奖 （第一指导教师）"
+        ],
+        [
+          "《制造技术与机床》优秀审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国家自然科学基金青年项目、面上项目函评专家"
+        ],
+        [
+          "中国兵工学会第九届理事会青年工作委员会委员"
+        ],
+        [
+          "SCI期刊Crystals首届青年编辑"
+        ],
+        [
+          "SCI期刊Crystals Guest Editor"
+        ],
+        [
+          "《材料与冶金学》首届青年编委会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "担任国家重大工程项目分系统主任设计师、主持科技委前沿创新项目课题、国家重大项目课题、国家科技重大专项子课题、工信部专项子课题、国家自然科学基金、中国科协青年人才托举工程、江苏省自然科学基金、国家重点实验室开放课题等项目，参与科工局基础科研重大、科技委前沿创新等项目"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一作者或通讯作者在Virtual And Physical Prototyping、International Journal of Heat and Mass Transfer、Journal of Materials Processing Technology、Materials Science & Engineering A等著名TOP学术期刊发表学术论文40余篇，授权发明专利5项。"
+        ],
+        [
+          "1. Zhang, Xiaotian, Lei Wang*, Runchang Liu, et al. 2024. “Study on Mechanical Behaviour and Microstructure Evolution of Wire-Arc Directed Energy Deposition Co-Free Maraging Steel under Dynamic Compression.” Virtual and Physical Prototyping 19 (1)."
+        ],
+        [
+          "2. Lei Wang*, Jialiang Ding, Xiaotian Zhang, et al. Investigation of heat transfer, dendrite growth, Nb segregation, competitive growth, and remelting process during wire-arc directed energy deposition of IN718 using a multi-scale, multi-dimension, and multi-area phase field model(M3-PFM), International Journal of Heat and Mass Transfer,Volume 238,2025,126455."
+        ],
+        [
+          "3. Xiaotian Zhang, Lei Wang*, Ning Zhao, et al. The effect of thermal cycle on microstructure evolution and mechanical properties of Co-free maraging steel produced by wire arc additive manufacturing, Journal of Materials Processing Technology,Volume 332,2024,118582."
+        ],
+        [
+          "4. Xiaotian Zhang, Lei Wang*, Shaofeng Du, et al. Microstructure evolution and mechanical properties of new Co-free maraging steel produced by wire arc additive manufacturing,Materials Science and Engineering: A,Volume 898,2024,146399."
+        ],
+        [
+          "5. He Li, Xiaotian Zhang, Lei Wang*, et al.Effect of solution temperature on microstructure and mechanical properties of wire arc additive manufactured maraging steel, Materials Characterization,Volume227,2025, 115291,"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1].一种双送丝变极性等离子Ni-Nb超合金的制备方法及装置:202210209167.3[P].2024-04-16."
+        ],
+        [
+          "[2].一种改善镍基超合金增材成形质量与凝固裂纹敏感性的工艺方法:202111137503.X[P].2022-08-16."
+        ],
+        [
+          "[3].一种用于高氮钢的外送粉电弧增材装置及方法:202011177114.5[P].2022-09-13."
+        ],
+        [
+          "[4].一种超音频脉冲方波MIG辅助三丝电弧增材工艺方法:202210804253.9[P].2024-04-05."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲课程《熔焊原理及应用》，《材料成形技术基础》，《材料成形理论》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "每年招收硕士研究生2-3名，博士研究生1-2名，欢迎加入智能增材与先进焊接团队。"
+        ],
+        [
+          "培养研究生获国家奖学金、北方工业奖学金、BYD奖学金、入选优博培养计划等。"
+        ],
+        [
+          "毕业研究生在中航工业、中国航发、中国航天科技集团、美的集团、芯联集成电路制等企业工作，从事飞行器、航天器、芯片制造等国家战略需求行业。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "智能增材与先进焊接团队，依托特种车辆集成制造技术全国重点实验室、受控电弧智能增材工信部重点实验室等，团队与美国、英国、德国、俄罗斯等院校建立了长期的合作关系，团队年人均科研经费400万元。60余项技术已经应用于国家高新工程、高端装备、新材料新能源等行业，使企业新增产值百亿元，拥有发明专利160余件，获国家技术发明奖、国防科技进步、国防技术发明奖、江苏省科学技术奖、兵器科技奖一、二、三等奖20余项。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月20日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KFcO!YjDJI94sLmvXKntvHs-jfsa-Mm198u3qcN6KGJV",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=RpGtXiNg3qaJlsda5tHNOA==&yxsh=KuMKlhrvnHk=&zydm=hqcUY5OLMGc="
+}

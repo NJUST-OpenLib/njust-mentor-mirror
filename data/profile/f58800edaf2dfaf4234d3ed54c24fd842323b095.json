@@ -1,0 +1,437 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "钱华",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0837 安全科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "钱华"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "姜堰"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "副院长"
+        },
+        {
+          "label": "Email",
+          "value": "qianhua@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315898-80"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "（1）绿色有机合成反应与催化技术；（2）含能材料的合成、配方设计及应用"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0837|安全科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "（1）化工反应热稳定性评估；（2）物质安全性能评估"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "工作经历"
+        ],
+        [
+          "2008.06 – 至今",
+          "南京理工大学化工学院",
+          "教师"
+        ],
+        [
+          "2009.01 – 2011.11",
+          "江苏省三木化工股份有限公司",
+          "博士后"
+        ],
+        [
+          "2013.03–2014.03",
+          "日本産業技術総合研究所（AIST），環境化学技術研究部門",
+          "高级访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "教育经历"
+        ],
+        [
+          "1999.09 – 2003.06",
+          "南京理工大学",
+          "学士"
+        ],
+        [
+          "2003.09 – 2005.06",
+          "南京理工大学",
+          "硕士"
+        ],
+        [
+          "2005.09 – 2008.04",
+          "南京理工大学",
+          "博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "获奖时间",
+          "项目名称",
+          "奖励名称",
+          "授奖单位",
+          "本人排序",
+          "2016",
+          "一种抗高过载高威力***",
+          "国防科学技术进步二等奖",
+          "工业和信息化部",
+          "1",
+          "2019",
+          "国家万人计划“青年拔尖人才”",
+          "中组部",
+          "1",
+          "2022",
+          "中国兵工学会科技奖",
+          "二等奖",
+          "中国兵工学会",
+          "1",
+          "2024",
+          "新一代火炸药创新团队",
+          "19届江苏省青年五四奖章集体",
+          "共青团江苏省委",
+          "无"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国化学会公共安全化学专业委员会 委员"
+        ],
+        [
+          "精细化工反应安全风险评估专业委员会 委员"
+        ],
+        [
+          "中国兵工学会防爆安检专业委员会 委员"
+        ],
+        [
+          "中国化学会公共安全专业委员会 委员"
+        ],
+        [
+          "中国兵工学会民用爆破器材专业委员会 委员 副总干事长"
+        ],
+        [
+          "特种能源材料教育部重点实验室 副主任"
+        ],
+        [
+          "含能材料全国重点实验室 副主任"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "项目名称",
+          "合同单位/项目类型",
+          "经费总额/万",
+          "起止时间",
+          "本人排序"
+        ],
+        [
+          "科研项目",
+          "国防科工局",
+          "650",
+          "2026-2027",
+          "1"
+        ],
+        [
+          "火炸药产线工艺安全控制及可视化模型构建",
+          "山西北化关铝化工有限公司",
+          "190",
+          "2025-2027",
+          "1"
+        ],
+        [
+          "火炸药在制品安全性能评估方法研究",
+          "辽宁庆阳特种化工有限公司",
+          "165",
+          "2024-2026",
+          "1"
+        ],
+        [
+          "科研项目",
+          "军委装备发展部",
+          "1057",
+          "2022-2024",
+          "1"
+        ],
+        [
+          "科研项目",
+          "军委装备发展部",
+          "800",
+          "2022-2025",
+          "2"
+        ],
+        [
+          "科研项目",
+          "军委科技委",
+          "300",
+          "2022-2024",
+          "2"
+        ],
+        [
+          "科研项目",
+          "军委科技委",
+          "90",
+          "2022-2025",
+          "1"
+        ],
+        [
+          "化工风险控制及本质安全性研究",
+          "超跃化学科技有限公司",
+          "332",
+          "2022-2023",
+          "1"
+        ],
+        [
+          "科研项目",
+          "军委装备发展部",
+          "118.5",
+          "2021-2024",
+          "1"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表论文90余篇，SCI/EI/CSCD收录60余篇。近三年论文如下："
+        ],
+        [
+          "Bingxin Liu, Wantong Li, Shixiong Chen, Hua Qian*, Dabin Liu. A Study on High-Quality RDX-Based Flexible Explosives with High Energy and Low Vulnerability[J]. ChemistrySelect. 2022, 7(39). （WOS:000869775700001）"
+        ],
+        [
+          "Liqian Song, Qing Pan, Hua Qian*, Dabin Liu, Lingjun Zhang. Study on the Relationship Between Migration of Desensitizer and Combustion Performance of a Double-Base Propellant[J]. International Journal of Aeronautical and Space Sciences. 2022, 24:121–130. （WOS:000842575300001）"
+        ],
+        [
+          "Guoqing Wang, Qixuan Du, Xiao Xu, Zhen Dong, Hua Qian*, Xu Jia*. Sensitivity and Weak Interaction of Energetic Ionic Salts: An Example Case of C4N18H2[J]. Crystal Growth & Design. 2023, 23:104−111. （WOS:000892615700001）"
+        ],
+        [
+          "Yang Li, Qixuan Du, Jian Cui, Xiao Chen, Hongwei Yang*, Hua Qian*. Identifying the Intrinsic Active Site in Bimetallic Co3S4/Ni3S2 Feathers on MXene Nanosheets as a Heterostructure for Efficient Oxygen Evolution Reaction[J]. Inorganic Chemistry Frontiers. 2023, 10:184–191. （WOS:000888337500001）"
+        ],
+        [
+          "Liangliang Zhang, Qixuan Du, Lu Zhang, Zhiwen Ye, Hua Qian*. Study on the safety and mechanical properties of a new tetrazole-based energetic material [J]. Propellants, Explosives, Pyrotechnics. 2024, 49(2): e202300208. ( WOS:001126411100001)"
+        ],
+        [
+          "Yang Li, Qixuan Du, Jian Cui, Hongwei Yang*, Hua Qian*. Heterostructure CoS2/MoS2 Nanosheets as a Dual-Active Electrocatalyst for the Oxygen Evolution Reaction[J]. Inorganic Chemistry, 2024, 63(4):1954-1961. （WOS:001153816900001）"
+        ],
+        [
+          "Zihao Zheng, Fengli Bei*, Lei Zhou, Wenchao Xia, Jitie Sun, Hua Qian*. Efficient Structural Regulation Platform for the Controlled Synthesis of LiFePO4 Cathodes with Shorter Li-Ion Diffusion Paths[J].Langmuir,2024, 40(4):2396-2404.（WOS:001154843300001）"
+        ],
+        [
+          "Zihao Zheng, Fengli Bei, Teng Hui, Hanqi Yu, Hua Qian, Honghua Huang, Lidong Che. Lithium salt preprocessing calcination strategy for a more stable layered structure of lithium-rich manganese-based cathodes[J]. Journal of Power Sources, 2024, 620(15):235232.（WOS:001311803800001）"
+        ],
+        [
+          "Haikang Han, Longyi Zhu*, Shengyuan Deng, Ying Wan, Kewei Ren, Zhiyong Liu*, Junhong Gao*, Bin Zhu, Fangxia An, Jun Luo*, Hua Qian*. Covalent Organic Frameworks-Based Fluorescence Sensor Array and QSAR Study for Identification of Energetic Heterocyclic Compounds[J]. Analytical Chemistry, 2024, 96(34):13862-13869.（WOS:001291823200001）"
+        ],
+        [
+          "Fangxia An, Fang Li, Shengyuan Deng, Ying Wan, Haikang Han, Jun Luo, Longyi Zhu*,"
+        ],
+        [
+          "Hua Qian*. Fluorescence sensor array based on covalent organic frameworks and QSAR study for identification of organic pesticides[J]. Microchemical Journal, 2025, 210:112986.（WOS:001426562800001）"
+        ],
+        [
+          "Shuyue Xu, Jinchao Ma*, Xingyang Cui, Jizhou Dong, Fang Li, Chuan Xiao, Hua Qian*. Energetic additive C6N30H15Co: In situ physicochemical enhancement of the thermal decomposition of ammonium perchlorate[J]. Chemical Engineering Science, 2025, 315(1):121869.（WOS:001497025700003）"
+        ],
+        [
+          "Qixuan Du, Yang Li, Xuedong Gong, Xiaowei Wu*, Hua Qian*. Pressure-induced possible initial decomposition via hydrogen transferring for nitrogen-rich energetic crystal 2-amino-5-azidotetrazole: A first-principles study[J]. Chemical Physics Letters, 2025, 883(16):142542.（WOS:001628317400002）"
+        ],
+        [
+          "Zihao Zheng*, Hanqi Yu, Teng Hui, Linze Huang, Lanxin Zhang, Yanmin Zhang, Hua Qian*, Lidong Che, Honghua Huang, Fengli Bei*. Efficient Synergy of In Situ Spinel Coating and Mo6+ Doping for Improved Electrochemical Performance of Lithium-Rich Manganese-Based Cathode Materials[J]. Langmuir, 2025, 41(48): 33009–33021.（WOS:001623171700001 二区）"
+        ],
+        [
+          "Qin Liu, Siyu Ma, Xingyang Cui, Shuyue Xu, Jinchao Ma*, Hua Qian*. Transition metal-doped porous carbon nitride composites serve as highly reactive catalysts for thermal decomposition of ammonium perchlorate[J]. Dalton Transactions, 2025, 54, 11964-11976.（WOS:001531701300001）"
+        ],
+        [
+          "Jizhou Dong, Jinchao Ma*, Shuyue Xu, Xingyang Cui, Hua Qian*, Jean'ne M. Shreeve*. Taming of 3,4-di(nitramino)furazan II: high-energy coordination complexes with exceptional catalytic activity for the thermal decomposition of ammonium perchlorate[J]. Journal of Materials Chemistry A, 2025, 13(37):31202-31210.（WOS:001556025100001）"
+        ],
+        [
+          "Zihao Zheng, Teng Hui, Hanqi Yu, Yanmin Zhang, Lanxin Zhang, Linze Huang, Hua Qian*, Lidong Che, Honghua Huang, Fengli Bei*. Segmented temperature control strategy for effectively enhancing the rate performance of lithium-rich manganese-based cathode materials[J]. Journal of Alloys and Compounds, 2025, 1020(15): 179584.（WOS:001441438400001）"
+        ],
+        [
+          "Zihao Zheng, Zhiyuan Ma, Xuelin Tao, Teng Hui, Hanqi Yu, Hua Qian*, Honghua Huang, Lidong Che, Fengli Bei*. Precisely designed 3-stage calcination strategy for lithium-rich manganese-based cathodes with improved cycling performance[J]. Journal of Power Sources, 2025, 623(15): 235497.（WOS:001322605600001）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "专利名称",
+          "申请号"
+        ],
+        [
+          "一种硝化甘油快速降解液",
+          "201818000962.6"
+        ],
+        [
+          "一种气态TATP的高通量收集装置",
+          "201720561745.4"
+        ],
+        [
+          "用于发动机的含能液态燃料",
+          "201718002267.9"
+        ],
+        [
+          "一种磺酸基分子筛及应用",
+          "201718002269.8"
+        ],
+        [
+          "一种基于分子凝胶化的TATP炸药检测方法",
+          "201718002266.4"
+        ],
+        [
+          "一种超高压力加载试验装置",
+          "201620313444.5"
+        ],
+        [
+          "一种具有酸性温控两相聚合型离子液体及其用途",
+          "2016108962117"
+        ],
+        [
+          "一种耐酸的电解膜",
+          "201611021597.3"
+        ],
+        [
+          "一种小临界直径中等爆速的液体炸药及制备工艺",
+          "201410735112.1"
+        ],
+        [
+          "一种具有本质安全性的碳氢制冷剂",
+          "201410508003.6"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "近5年来指导硕士研究生20人，博士生8名。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本团队共计6人。其中正高级职称1人，副高级职称3人，博士后2人。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年12月25日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KX7dz6XCwgFAmxTt8PHhcAYSxQzVQF9qoh",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=-NXvxV0TOo01Aq98NSixQA==&yxsh=qhqLLOOo0FI=&zydm=8NratLj9loI="
+}

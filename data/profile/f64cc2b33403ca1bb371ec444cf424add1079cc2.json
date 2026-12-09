@@ -1,0 +1,227 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "董伟",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "董伟"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1964年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "吉林省四平市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "dongwei@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84312602"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://sce.njust.edu.cn/1f/1e/c1562a7966/page.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081703|生物化工"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.分子探针的设计与制备及其在生物医学诊断方面的应用研究 2.纳米抗体的修饰及其在医药和诊断技术中的应用"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "081704|应用化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.智能聚合物在药物/基因传递中的应用研究 2.医疗用表面活性剂的合成，生物活性分子的修饰及生物分子化学偶联技术。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0831|生物医学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.纳米、智能水凝胶的设计、合成及其在药物和核酸输送方面的应用研究。 2.磁性纳米粒子的研发及其在生物分子分离纯化和诊断分析中的应用"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "获华东工学院（现为南京理工大学）化学工程专业学士位，材料学专业硕士学位。"
+        ],
+        [
+          "获南京大学生物化学与分子生物学博士学位。"
+        ],
+        [
+          "美国哈佛大学医学院访问学者，美国伊利诺伊大学香槟分校（UIUC）访问学者。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2004年加入美国AAPS（American Association of Phamaceutical Scientists）协会，美国化学会和英国皇家化学会会员。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 主持国家自然科学基金项目(批准号：30870625): 细胞穿透肽和靶向分子自组装连接的仿病毒纳米颗粒基因载体的研究 2008年-2011年"
+        ],
+        [
+          "2. 主持国家自然科学基金项目(批准号：51573078): 多配体靶向肝肿瘤的载药纳米胶束系统及其协同靶向机制 2016年-2019年"
+        ],
+        [
+          "3. 国家某项目研究计划“十二五”和“十三五”期间"
+        ],
+        [
+          "4. 企业合作研究项目"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1.Xinyu Hu, Liandong Feng, Aming Xie, Wei Wei, Shiming Wang, Jianfa Zhang and Wei Dong* Synthesis and characterization of a novel hydrogel:salecan/polyacrylamide semi-IPN hydrogel with a desirable pore structure J. Mater. Chem. B,2014, 2, 3646–3658"
+        ],
+        [
+          "2.L. D. Feng, H. Yu, Y. C. Liu, X. Y. Hu, J. J. Li, A. M. Xie, J. F. Zhang and W. Dong*, Construction of efficacious hepatoma-targeted nanomicelles non-covalently functionalized with galactose for drug delivery, Polym. Chem., 2014, 5, 7121."
+        ],
+        [
+          "3.L. D. Feng, A. M. Xie, X. Y. Hu, J. F. Zhang, S. F. Li and W. Dong*, A releasable disulfide carbonate linker for polyethyleneimine (PEI)-based gene vectors, New J. Chem., 2014, 38, 5207."
+        ],
+        [
+          "4.X. Y. Hu, L. D. Feng, W. Wei, A. M. Xie, S. M. Wang, J. F. Zhang and W. Dong*, Synthesis and characterization of a novel semi-IPN hydrogel based on Salecan and poly(N,N-dimethylacrylamide-co-2-hydroxyethyl methacrylate), Carbohydr. Polym., 2014, 105, 135."
+        ],
+        [
+          "5.Aming Xie,Meiping Cao,Yangyang Liu,Liandong Feng,Xinyu Hu,and Wei Dong* The Synthesis of Tetrazoles in Nanometer Aqueous Micelles at Room Temperature Eur. J. Org. Chem. 2014, 436–441"
+        ],
+        [
+          "6.W. Wei, X. Y. Hu, X. L. Qi, H. Yu, Y. C. Liu, J. J. Li, J. F. Zhang and W. Dong*, A novel thermo-responsive hydrogel based on salecan and poly(N-isopropylacrylamide): Synthesis and characterization, Colloids Surf., B, 2015, 125, 1."
+        ],
+        [
+          "7.X. L. Qi, X. Y. Hu, W. Wei, H. Yu, J. J. Li, J. F. Zhang and W. Dong*, Investigation of Salecan/poly(vinyl alcohol) hydrogels prepared by freeze/thaw method, Carbohydr. Polym., 2015, 118, 60."
+        ],
+        [
+          "8.Xinyu Hu, Wei Wei, Xiaoliang Qi, Hao Yu, LiandongFeng, Junjian Li, Shiming Wang, Jianfa Zhang and Wei Dong* Preparation and characterization of a novel pHsensitive Salecan-g-poly(acrylic acid) hydrogel forcontrolled release of doxorubicin，J. Mater. Chem. B, 2015, 3, 2685–2697"
+        ],
+        [
+          "9. Li SF*, Dong W*, Zong YW, Yin W, Jin GH, Hu Q, Huang XF, Jiang WH and Hua ZC Polyethylenimine-complexed Plasmid Particles Targeting Focal Adhesion Kinase Function as Melanoma Tumor Therapeutics. Molecular Therapy 2007; 15: 515–523."
+        ],
+        [
+          "10. 董 伟等 可生物降解的交联聚乙烯亚胺及其应用 中国专利， ZL 2006 10097858.X；国际申请PCT/CN2007/003194"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2020年7月12日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkJbWJ25kH7Y8hnSlqtduaPYuN1aP90ola",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!vr7!m3JFtjlfo3J93XLlw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

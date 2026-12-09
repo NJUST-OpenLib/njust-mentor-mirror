@@ -1,0 +1,330 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陈光宋",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈光宋"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "三明"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "cgsnjust@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "装备数字化与数字工程，缓载耗能控制技术，无人智能技术基础。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "现代设计理论和方法、机器人设计和控制、无人智能技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2016年-至今，南京理工大学，机械工程学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2006年9月-2010年6月，南京理工大学，机械工程学院，武器系统与运用工程，学士"
+        ],
+        [
+          "2010年9月-2016年6月，南京理工大学，机械工程学院，火炮、自动武器与弹药工程，博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "[1] 南京理工大学 紫金特聘教授，2025年"
+        ],
+        [
+          "[2] 国家级高层次青年人才，2024年."
+        ],
+        [
+          "[3] 国家技术发明奖二等奖1项，2019年，国家级，国务院."
+        ],
+        [
+          "[3] 国防科技进步奖特等奖1项，2021年，省部级，工信部."
+        ],
+        [
+          "[4] 南京理工大学科技新锐，2024年，校级，南京理工大学."
+        ],
+        [
+          "[5] 南京理工大学青年教师进步奖, 2020年，校级，南京理工大学."
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《火炮发射与控制学报》编委、《装备环境工程》编委、《南京理工大学学报》自然科学版青年编委、Nonlinear Dynamics,Mechanism and Machine Theory, Mechanical Systems and Signal Processing, International Journal of Impact Engineering, ACTA Mechanica, Journal of Mechanical Science and Technology等期刊审稿专家"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "近5年，主持了国防基础科研、重大基础课题等项目3项，参与了型号、国家自然科学基金、预研、基础科研、国家工程等纵向项目7项目，有充足的科研经费保障基础、前沿、工程等课题的研究。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表高水平论文20余篇："
+        ],
+        [
+          "[1] Chen Guangsong, Chen Junhua, Tang Jinsong Liu Yongji. Research on the Reliability of Motion Accuracy for Ammunition Converyor in Artillery Automatic Loading System. Chinese Journal of Mechanical Engineering, 2025."
+        ],
+        [
+          "[2] Zhou Shijie, Chen Guangsong, Qian Linfang, et al. HLFEMP: A coupled MPM-FEM method under a hybrid updated and total Lagrangian framework. Applied Mathematical Modelling. 2024, 136: 115644."
+        ],
+        [
+          "[3] 田晔, 陈光宋, 刘太素. 火炮装填系统协调输弹机构磨损特性. 兵工学报, 2024, 45(11): 4062."
+        ],
+        [
+          "[4] 钱林方, 陈光宋, 陈军华, 陈志群. 火炮自动装填系统协调器定位精度可靠性分析，中国科学:技术科学, 2023."
+        ],
+        [
+          "[5] Tang Jinsong, Chen Guangsong, Ge Yao. A novel edge center-based gradient-smoothing element method for 2D and 3D coupled thermoelasticity analyses. Computers & Structures, 2023, 275: 106920."
+        ],
+        [
+          "[6] Li Yong, Chen Guangsong, Chen Longmiao. Rigid-flexible coupling dynamic modeling and characteristic analysis of the chain ramming mechanism. Journal of Mechanical Science and Technology, 2022, 36: 5383-5397."
+        ],
+        [
+          "[7] Qian Linfang, Chen Guangsong, Tong Minghao, Tang Jinsong. General design principle of artillery for firing accuracy. Defence Technology, 18(12): 2125-2140."
+        ],
+        [
+          "[8] Ji Lei, Chen Guangsong, Qian Linfang, et al. An iterative interval analysis method based on Kriging-HDMR for uncertainty problems. Acta Mechanica Sinica, 2022, 38: 521378."
+        ],
+        [
+          "[9] Chen Guangsong, Chen Longmiao, Tang Jinsong. An edge center based strain-smoothing element with discrete shear gap for the analysis of Reissner-Mindlin shell. Thin-Walled Structures, 2022, 175: 109140."
+        ],
+        [
+          "[10] Tang Jinsong, Chen Guangsong, Ge Yao. An edge center-based strain-smoothing triangular and tetrahedral element for analysis of elasticity. European Journal of Mechanics-A/Solids, 2022, 95, 104606."
+        ],
+        [
+          "[11] Ma Jia, Chen Guangsong, Ji Lei, et al. A general methodology to establish the contact force model for complex contacting surfaces. Mechanical Systems and Signal Processing, 2020, 140: 106678."
+        ],
+        [
+          "[12] Chen Guangsong, Qian Linfang, Ma Jia. A Gradient Stable Node-Based Smoothed Finite Element Method for Solid Mechanics Problems. Shock and Vibration, 2019: 8610790."
+        ],
+        [
+          "[13] Zhang Hongjun, Chen Guangsong, Qian Linfang, et al. FE-Meshfree QUAD4 Element with Modified Radial Point Interpolation Function for Structural Dynamic Analysis. Shock and Vibration, 2019: 3269276."
+        ],
+        [
+          "[14] Chen Guangsong, Qian Linfang, Ma Jia, et al. Smoothed FE-Meshfree method for solid mechanics problems. Acta Mechanica, 2018, 229, 2597-2618."
+        ],
+        [
+          "[15] Qian Linfang, Chen Guangsong. The uncertainty propagation analysis of the projectile-barrel coupling problem. Defence Technology, 2017, 13(4): 229-233."
+        ],
+        [
+          "[16] Chen Guangsong, Qian Linfang, Yin Qiang. Dynamic Analysis of a Timoshenko Beam Subjected to an Accelerating Mass Using Spectral Element Method. Shock and Vibration, 2014: 768209."
+        ],
+        [
+          "[17] 钱林方, 陈光宋, 林通, 等. 车载炮底盘载荷分离设计技术. 兵工学报, 43(11): 2773."
+        ],
+        [
+          "[18] 王明明, 钱林方, 陈光宋, 等. 基于概率密度演化方法的火炮输弹过程不确定性分析. 兵工学报, 2022, 43(6): 1215."
+        ],
+        [
+          "[19] Zhai Wenyu, Qian Linfang, Chen Guangsong. The Kinematic Accuracy Reliability and Reliability Sensitivity Analysis of a Swing Mechanism with the Automatic Loading Dystem of a Cannon. Acta Armamentarii, 2022: 0."
+        ],
+        [
+          "[20] 吉磊, 钱林方, 陈光宋, 等. 基于 Bathe 积分算法的机械系统多体动力学方程求解方法. 上海交通大学学报, 2020, 54(11): 1218."
+        ],
+        [
+          "[21] 钱林方, 陈光宋, 王明明. 弹丸在炮口的状态参数对地面密集度影响研究. 兵工学报, 2020, 41(5): 833."
+        ],
+        [
+          "[22 ] 马佳, 陈光宋, 吉磊, 等. 身管内膛与弹丸前定心部接触碰撞响应分析. 弹道学报, 2019, 4."
+        ],
+        [
+          "[23] 张弘钧, 陈光宋, 钱林方, 等. 某大口径火炮输弹一致性研究. 弹道学报, 2019, 4."
+        ],
+        [
+          "[24] 陈光宋, 钱林方, 王明明, 等. 基于统计信息的多体系统区间不确定性分析. 振动与冲击, 2019, 38(8): 117-125."
+        ],
+        [
+          "[25] 孙佳, 陈光宋, 钱林方, 等. 自动装填机构刚度混合全局灵敏度分析. 南京理工大学学报, 2019, 43(2): 135-140."
+        ],
+        [
+          "[26] 陈光宋, 钱林方, 吉磊. 身管固有频率高效全局灵敏度分析. 振动与冲击, 2015, 34(21): 31-36."
+        ],
+        [
+          "[27] 陈光宋, 钱林方, 徐亚栋, 等. 身管横向固有振动的半解析解法. 兵工学报, 2012, 33(10): 1168."
+        ],
+        [
+          "[28] 陈光宋, 张弘钧. \"双一流\"背景下科研反哺教学的困境,对策与实践. 南京理工大学学报：社会科学版, 2019, 32(5):5."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] Chen Guangsong,Zhang Long,Lin TongTong et.al. Long-Range Artillery Past, Present, and Future. AccScience Publishing Pte. Ltd. Singapore."
+        ],
+        [
+          "[2] 钱林方，陈光宋. 中远程压制火炮射击精度理论. 2020, 科学出版社, 北京."
+        ],
+        [
+          "[3] 钱林方，陈光宋，侯保林. 火炮弹道学（第三版）.2023, 北京理工大学出版社, 北京."
+        ],
+        [
+          "[4] 钱林方, 徐亚栋, 陈龙淼. 车载炮设计理论与方法. 2022, 科学出版社，北京，第3、4章."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "以第2发明人授权发明专利10项，登记软件著作权8项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "实用计算方法，火炮弹道学，新概念火炮技术"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "所指导学生就业单位主要包括中电28所、中科院近代物理研究所、兵器创新院、兵器202所等各大研究所，普渡科技、汇川科技等高技术公司。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "办公地点为：兵器楼622"
+        ],
+        [
+          "实验条件："
+        ],
+        [
+          "校内：兵器楼616，有基础实验条件、虚拟仿真和集成验证环境条件；"
+        ],
+        [
+          "校外：汤山军工中心309、310实验楼"
+        ],
+        [
+          "外场：各地靶场、实验中心"
+        ],
+        [
+          "所在团队为国防科技创新团队，拥有5名国家级人才，软硬件条件完备，能够很好支撑本科到博士全过程的培养，以及高水平学术论文等成果的形成。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年12月1日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPu9gkl3jDGcNdrklJgJNBnsd9pydvwqGyACPpHN-D2d",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=QTbdG2f3F!PDpvOxk4lNKg==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

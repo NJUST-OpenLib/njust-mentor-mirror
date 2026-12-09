@@ -1,0 +1,306 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张柏富",
+  "yxsh": "132",
+  "college": "集成电路学院（微电子学院）",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张柏富"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhangbf@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学电光学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "招生方向：光学工程、电子科学与技术、深度学习、图像处理、光学结构设计相关 研究方向：微纳光子器件、电磁超表面、人工智能光学设计、超材料吸波器件、光场调控等"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "集成电路学院（微电子学院）"
+        },
+        {
+          "label": "研究方向",
+          "value": "招生方向：电子科学与技术、光电子器件、深度学习、图像处理、光学结构设计相关 研究方向：微纳光子器件、电磁超表面、超材料吸波器件、人工智能光学设计、光场调控等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020/09-至今，南京理工大学，电子工程与光电技术学院，副教授"
+        ],
+        [
+          "2015/12-2020/08，南京理工大学，电子工程与光电技术学院，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012/10-2015/09，东京大学，电子工程，博士"
+        ],
+        [
+          "2009/09-2012/06，南京大学，物理，硕士"
+        ],
+        [
+          "2005/09-2009/06，南京大学，物理，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省“双创博士”"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、国家自然科学基金青年项目（61604073）：纳米尺度高斯模式金属半导体激光器研究，2017/01-2019/12，20万元，在研、主持\n2、江苏省自然科学基金青年项目（BK20160839）：具有双凹腔结构的金属半导体纳米激光器研究，2016/07-2019/06，20万元，已结题、主持\n3、国家自然科学基金青年项目（61805119）：基于金属颗粒表面等离激元操控的动态拉曼增强检测方法研究，2019/01-2021/12，26万元，在研、参加\n4、江苏省自然科学基金青年项目（BK20180469）：基于金属颗粒SPP操控的动态SERS检测方法研究，2018/07-2021/06，20万元，在研、参加\n5、国家自然科学基金面上项目（11074116）：矢量光束的动态调控及其焦场设计，2011/01-2013/12，45万元，已结题、参加"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "迄今为止共发表学术论文30余篇，其中近5年指导学生以第一作者发表论文8篇，部分代表性工作如下："
+        ],
+        [
+          "(1) Huang Z X, Zhang B F, Wang Y, et al. Realizing multi-function absorptions through arbitrary octagonal meta-atoms[J]. Optics Express, 2024, 32(3): 4473–4484."
+        ],
+        [
+          "(2) Li H F, Zhang B F, Wang Y, et al. Achieving focal invariance in different background refractive indices through a dual-environment metalens[J]. Applied Optics, 2024, 63(6): 1600–1605."
+        ],
+        [
+          "(3) Zhang B F, Wang Y, Huang Z X, et al. Breaking symmetry restriction of chirality through spin-decoupled phase modulation utilizing non-mirror-symmetric meta-atoms[J]. Optics Express, 2023, 31(26): 44076–44087."
+        ],
+        [
+          "(4) Luo Y, Zhang B F, Yuan Y, et al. Realizing linear-polarization-decoupled quasi-perfect absorption through mirror-symmetric QR-code metasurfaces[J]. Optics Letters, 2024, 49(21): 6113-6116."
+        ],
+        [
+          "(5) Han C, Zhang B F, Wang H, et al. Predicting the eigenstructures of metamaterials with QR-code meta-atoms by deep learning[J]. Optics Letters, 2022, 47(7): 1863–1866."
+        ],
+        [
+          "(6) Hao Wang, Baifu Zhang*, Cheng Han, Jianping Ding, Polarization-multiplexed wavefront-engineering by all-dielectric metasurface with asymmetric polarization-decoupled meta-atoms, Opt. Express 29, 2021, 32377-32387."
+        ],
+        [
+          "(7) Cheng Han, Baifu Zhang*, Hao Wang, Jianping Ding, Metamaterial perfect absorber with morphology-engineered meta-atoms using deep learning, Opt. Express 29, 2021, 13: 19955-19963."
+        ],
+        [
+          "(8) Hao Wang, Jingjing Hao, Baifu Zhang*, Cheng Han, Chuanguang Zhao, Zhe Shen, Ji Xu, Jianping Ding*, Donut-like photonic nanojet with reverse energy flow, Chinese Optics Letters, 2021, 19(10): 102602."
+        ],
+        [
+          "(9) Baifu Zhang#*, Haifeng Hu#, Hao Wang, Cheng Han, Zhe Shen, Ji Xu, Ming Sun, Li Li, Design and Analysis of Asymmetric Capsule-Shaped Metallic Cavities for Unidirectional Waveguide Coupling, IEEE Photonic Journal, 2020, 12: 2201008."
+        ],
+        [
+          "(10) Baifu Zhang*; Chenchen Sha; Jianping Ding*; Detecting polarization state of arbitrary polarized light by chiral plasmonic lenses with distributed nanoslits, Applied Physics Express, 2020, 13: 022011."
+        ],
+        [
+          "(11) Baifu Zhang#*; Changbao Hu#; Baojie Tang; Jingjing Hao; Xuejin Zhang, Ming Sun; Jianping Ding*; Chiral plasmonic lens with Archimedes-spiral distributed nanoslits, Journal of Nanophotonics, 2019, 13(2): 026008."
+        ],
+        [
+          "(12) 张柏富*, 朱康, 武恒, 胡海峰, 沈哲, 许吉, 双凹型谐振腔结构的金属半导体纳米激光器的数值仿真, 物理学报, 2019, 68(22): 224201."
+        ],
+        [
+          "(13) Baifu Zhang*, Kang Zhu, Jingjing Hao, Bowen Wang, Zhe Shen, Haifeng Hu, Design and Numerical Study of Semiconductor Nanolaser With Gaussian-Shaped Metallic Cavity, IEEE Photonics Journal, 2018, 10(6): 4502110-1-4502110-10"
+        ],
+        [
+          "(14) Baifu Zhang*, Jingjing Hao, Zhe Shen, Heng Wu, Kang Zhu, Ji Xu, Jianping Ding, Ultralong photonic nanojet formed by dielectric microtoroid structure, Applied Optics, 2018, 57(28): 8331-8337"
+        ],
+        [
+          "(15) Baifu Zhang*, Changbao Hu, Baojie Tang, Jingjing Hao, Xuejin Zhang, Ming Sun, Jianping Ding*, Chiral plasmonic lens with Archimedes-spiral distributed nanoslits, Journal of Nanophotonics, 2019, 13(2): 026008-1-026008-13"
+        ],
+        [
+          "(16) Baifu Zhang*, Koh Chieda, Takuya Okimoto, Takuo Tanemura, Yoshiaki Nakano, Q factor improvement by capsule-shaped metallic cavity structure for subwavelength lasers, Physica Status Solidi A, 2016, 213(4): 965-969"
+        ],
+        [
+          "(17) Baifu Zhang*, Takuya Okimoto, Takuo Tanemura, Yoshiaki Nakano, Proposal and numerical study on capsule-shaped nanometallic semiconductor lasers, Japanese Journal of Applied Physics, 2014, 53(11): 112703-1-112703-6"
+        ],
+        [
+          "(18) Baojie Tang, Baifu Zhang, Jianping Ding*, Generating a plasmonic vortex field with arbitrary topological charges and positions by meta-nanoslits, Applied Optics, 2019, 58(11): 833-840"
+        ],
+        [
+          "(19) Ji Xu*, Kang Li, Sicheng Zhang, Xinyi Lu, Nannan Shi, Zhaohuan Tan, Yunqing Lu, Ning Liu, Baifu Zhang, Zhongcheng Liang, Field-enhanced nanofocusing of radially polarized light by a tapered hybrid plasmonic waveguide with periodic grooves, Applied Optics, 2019, 58(3): 588-592"
+        ],
+        [
+          "(20) Ji Xu*, Nannan Shi, Yilin Chen, Xinyi Lu, Hongyu Wei, Yunqing Lu, Ning Liu, Baifu Zhang, Jin Wang, TM01 mode in a cylindrical hybrid plasmonic waveguide with large propagation length, Applied Optics, 2018, 57(15): 4043-4047"
+        ],
+        [
+          "(21) Zhu Zheng, Bai-Fu Zhang, Hao Chen, Jianping Ding*, Hui-Tian Wang, Optical trapping with focused Airy beams, Applied Optics, 2011, 50 (1): 43-49"
+        ],
+        [
+          "(22) Hao Chen, Jingjing Hao, Bai-Fu Zhang, Ji Xu, Jianping Ding*, Hui-Tian Wang, Generation of vector beam with space-variant distribution of both polarization and phase, Optics Letters, 2011, 36 (16): 3179-3181"
+        ],
+        [
+          "(23) Hao Chen, Zhu Zheng, Bai-Fu Zhang, Jianping Ding*, Hui-Tian Wang, Polarization structuring of focused field through polarization-only modulation of incident beam, Optics Letters, 2010, 35 (16): 2825-2827"
+        ],
+        [
+          "(24) Baifu Zhang*, Jianping Ding, Ultrahigh extinction-ratio circular polarization analyzer with chiral plasmonic lens, Proc. SPIE 10964, 109643X (2018), Beijing, China, 2018.7.8-2018.7.11"
+        ],
+        [
+          "(25) Takuo Tanemura*, Baifu Zhang, Yoshiaki Nakano, Capsule-shaped metallic-cavity semiconductor lasers for low-energy on-chip light sources, SPIE. Photonics Europe 2016, Brussels, Belgium, 2016.4.4-2016.4.7"
+        ],
+        [
+          "(26) Baifu Zhang*, Koh Chieda, Takuya Okimoto, Takuo Tanemura, Yoshiaki Nakano, InP-Based Capsule-Shaped Cavities for Sub-Wavelength Metallic Lasers, IEICE Society Conference 2015, Tokyo, Japan, 2015.9.8-2015.9.1"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "(1) 中国专利, 张柏富; 胡海峰; 朱康, 激光器定向波导耦合结构, 授权, ZL 201911149949.7"
+        ],
+        [
+          "(2) 中国专利, 张柏富; 刘一楠, 一种十字叉丝环形阵列结构的表面等离激元透镜, 授权, ZL 201911332372.3"
+        ],
+        [
+          "(3) 中国专利, 张柏富; 朱康; 武恒, 一种用于纳米激光器的高斯型金属半导体谐振腔, 授权, ZL 201811062861.7"
+        ],
+        [
+          "(4) 中国专利, 刘一楠; 张柏富; 田濛琦; 张韫, 一种基于表面等离激元效应的亚波长尺度矩形波导, 授权, ZL 201821533529.X"
+        ],
+        [
+          "(5) 中国专利, 张柏富; 胡昌宝; 丁剑平, 一种手性圆偏振光亚波长聚焦透镜, 申请, CN 201810816574.4"
+        ],
+        [
+          "(6) 中国专利, 张柏富; 朱康; 胡海峰; 武恒, 一种用于纳米激光器的双凹型金属半导体谐振腔, 申请, CN 201911315404.9"
+        ],
+        [
+          "(7) 中国专利, 徐欣; 郝晶晶; 张柏富; 刘映利; 孙达, 一种产生汉堡包型聚焦光场的方法, 申请, CN 201811149997.1"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程《集成光学及应用》"
+        ],
+        [
+          "本科生课程《光子学基础》"
+        ],
+        [
+          "本科生课程《光通信系统漫谈》"
+        ],
+        [
+          "研究生课程《超大规模光电集成设计与工艺》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士研究生10人，本科毕业设计学生15人。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "目前指导硕士研究生10人。团队近年来发表学术期刊论文和国际会议论文20余篇，申请专利10项，授权5项，指导研究生获得国家奖学金2人，获得中国研究生数学建模二等奖1人，“泰迪杯”数据挖掘挑战赛国家三等奖1人，IKCEST“一带一路”国际大数据竞赛国际优秀奖1人。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年3月31日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkAhhUthYKbsUV0Q3KTNqoFvwisiY779pV",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=CnM1LOvk7NfuOtz6o8KLPQ==&yxsh=VjcQ6IqvBH8=&zydm=r0XVbgt5k90="
+}

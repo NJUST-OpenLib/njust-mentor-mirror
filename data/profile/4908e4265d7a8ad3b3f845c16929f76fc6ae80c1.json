@@ -1,0 +1,527 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "何流",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0861 交通运输",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "何流"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "南京"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "heliu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "自动化学院9046房间"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/zdh/hl/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "陆用无人集群认知导航"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0861|交通运输"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "交通大数据与交通模型"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019年3月至今， 南京理工大学自动化学院，副研究员、硕士研究生导师"
+        ],
+        [
+          "2015年1月～2019年3月，深圳市城市交通规划设计研究中心股份有限公司交通信息与模型院，高级工程师、主任工程师"
+        ],
+        [
+          "2013年10月～2015年1月，江苏省城市规划设计研究院城市与交通所，工程师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008年9月～2013年10月，东南大学交通学院交通运输工程专业，硕博连读"
+        ],
+        [
+          "2004年9月～2008年6月，东南大学交通学院交通运输专业，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 城市公共自行车租赁点布局优化模型，中国科学技术信息研究所，领导者5000中国精品科技期刊学术论文，2013"
+        ],
+        [
+          "2. 交通规划决策支持体系（一期）研究——深圳市中观交通模型建设，广东省城市规划协会，深圳市第十六届优秀城乡规划设计奖，一等奖，2015.7"
+        ],
+        [
+          "3. 交通规划决策支持体系（一期）研究——深圳市中观交通模型建设，广东省城市规划协会，2015年度广东省优秀城乡规划设计项目奖，表扬奖，2016.1"
+        ],
+        [
+          "4. 广东省综合交通规划模型研究，广东省城市规划协会，深圳市第十七届优秀城乡规划设计奖，一等奖，2017.9"
+        ],
+        [
+          "5. 广东省综合交通规划模型研究，广东省城市规划协会，广东省优秀城乡规划设计项目奖，二等奖，2018.3"
+        ],
+        [
+          "6. 前海中观交通模型公共平台及交通仿真系统，广东省城市规划协会，2019年度广东省优秀城乡规划设计奖，三等奖，2019.3"
+        ],
+        [
+          "7. 东莞市综合交通调查与交通模型体系构建，广东省城市规划协会，2019年度广东省优秀城乡规划设计奖，三等奖，2019.3"
+        ],
+        [
+          "8. 智能感知与数据驱动的高速公路管控关键技术与应用，中国智能交通协会，2019年中国智能交通协会科学技术奖，二等奖，2019.11"
+        ],
+        [
+          "9. 数据驱动的高速公路智能感知与管控关键技术及应用，中国交通运输协会，2019年中国交通运输协会科学技术奖，二等奖，2020.2"
+        ],
+        [
+          "10. 苏州工业园区综合交通出行特征分析研究，苏州市自然资源和规划局，2020年度苏州市优秀城乡规划奖，二等奖，2020.10"
+        ],
+        [
+          "11. 交通信息智能感知与路网主动管控关键技术及应用，中国产学研合作促进会，2021年中国产学研合作创新成果奖，二等奖，2022.1"
+        ],
+        [
+          "12. 基于共享理念的城市地下停车系统规划方法研究与应用，江苏省地下空间学会，2023年度江苏省地下空间学会科学技术特等奖，2023.12"
+        ],
+        [
+          "13. 可信智能网联交通系统主动安全关键技术及应用，中国产学研合作促进会，2023年中国产学研合作创新成果奖优秀奖，2024.1"
+        ],
+        [
+          "14. 可信智能网联交通系统主动安全关键技术及应用，2023年中国商业联合会科学技术奖全国商业科技进步一等奖，2023.12"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国家注册城市规划师"
+        ],
+        [
+          "江苏省科技咨询专家"
+        ],
+        [
+          "中国公路学会、江苏省人工智能学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "进校以来主持军品类科研项目1项、上市企业开放基金1项，江苏省科技计划重大专项子课题1项。参与国家自然科学基金重点支持项目、国家重点研发计划、江苏省科技计划重大专项、JKW预研项目、KGJ基础研究、中国工程院咨询课题若干。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. 何流, 陈大伟, 李旭宏. 线性规划综合运输网络合理规模研究[J]. 交通信息与安全[J]. 2009,27(2): 51-55."
+        ],
+        [
+          "2. 陈大伟, 肖为周, 李旭宏, 何流. 迭代反馈约束下的城市轨道交通客流预测分析[J]. 华南理工大学学报(自然科学版), 2011, 39(8): 99-103. (EI)"
+        ],
+        [
+          "3. 何流, 陈大伟, 李旭宏, 卢静. 城市公共自行车租赁点布局优化模型[J]. 武汉理工大学学报(交通科学与工程版), 2012, 36(1): 129-133. (入选2012年度领导者5000中国精品科技期刊学术论文)"
+        ],
+        [
+          "4. 何流, 陈大伟, 卢静, 李旭宏. 基于出行链的居民出行次数建模与仿真[J]. 深圳大学学报理工版, 2012, 29(3): 264-269. (EI)"
+        ],
+        [
+          "5. 何流, 李旭宏, 陈大伟, 卢静, 吴圆圆. 公共自行车动态调度系统需求预测模型研究[J]. 武汉理工大学学报(交通科学与工程版), 2013, 37(2): 278-282."
+        ],
+        [
+          "6. He Liu, Li Xu Hong, Lu Jing. A potential field model avoiding local minimum in pedestrian simulation[J]. Applied Mechanics and Materials(Vehicle, Mechatronics and Information Technologies), 2013, v380-384, p1660-1663.(EI)"
+        ],
+        [
+          "7. He Liu, Li Xu Hong, Chen Dawei. An optimization model of the layout of public bike rental stations based on B+R mode[J]. Lecture Notes in Electrical Engineering, 2014, v277 LNEE, p1341-1348.(EI)"
+        ],
+        [
+          "8. 何流, 李旭宏, 卢静. 基于动态广义势能场的行人微观模型及仿真[J]. 系统仿真学报, 2014, 26(11): 2558-2563."
+        ],
+        [
+          "9. 何流. 地铁枢纽行人步速及空间需求特性分析——以南京市为例[C]. 2013中国城市规划年会."
+        ],
+        [
+          "10. 何流, 卢静. 基于双重Logit模型的地铁站台车门选择模型[C]. 中国城市交通规划2013年年会."
+        ],
+        [
+          "11. 何流. 交通需求预测模型的历史与展望[J]. 江苏城市规划, 2014, 233(4)."
+        ],
+        [
+          "12. 何流. 带型城市规划要求及其启发[J]. 江苏城市规划, 2014, 233(10)."
+        ],
+        [
+          "13. 何流, 王树盛. 基于差别收费和容量约束的停车需求预测模型[C]. 2014中国城市规划年会."
+        ],
+        [
+          "14. 何流, 王树盛. 基于TOD模式的交通出行生成模型研究[C]. 中国城市交通规划2015年年会."
+        ],
+        [
+          "15. He Liu, Qiu Jiandong. Study on TOD Mode-based Trip Generation Model[C]. 22nd ITS World Congress, 2015, 宣读."
+        ],
+        [
+          "16. 何流, 段仲渊, 丘建栋. 基于SP调查的出行时间价值估计方法研究[J]. 金陵科技学院学报, 2016, 32(2): 30-33."
+        ],
+        [
+          "17. 何流, 王树盛. 交通需求管理政策评估模型研究[J]. 江苏城市规划, 2016, 264(11): 12-17."
+        ],
+        [
+          "18. 何流, 段仲渊, 丘建栋. 定制化宏观交通模型体系框架设计方法[C]. 中国城市交通规划2017年年会."
+        ],
+        [
+          "19. 丘建栋, 屈新明, 何流. 基于二维码与RFID的智慧交通基础设置管理研究[J]. 交通技术, 2018, 5(1): 319-325."
+        ],
+        [
+          "20. 段仲渊, 丘建栋, 何流. Framework Design Method of Customized Macroscopic Traffic Model System[C]. 亚太交通运输发展大会暨ICTPA第31届年会, 2018."
+        ],
+        [
+          "21. 席好宁, 张一, 何流, 张毅. 面向多用户类的拥堵和排放收费方案研究[J]. 交通运输系统工程与信息, 2018, 18(6): 140-147. (EI)"
+        ],
+        [
+          "22. Liu He, Haoning Xi, Jiandong Qiu. Managing the Congestion and Emissions with Road Pricing Scheme Based on Practical Case Study[C]. 19th COTA International Conference of Transportation Professionals, 2020, 3112-3122.(EI)"
+        ],
+        [
+          "23. Haoning Xi, Vinayak Dixit, Liu He, Travis Waller. Road Pricing Scheme for EV and GV Users with Environmental Awareness[C]. Proceedings of The 99th Transportation Research Board Annual Meeting, 2020, 1."
+        ],
+        [
+          "24. Haoning Xi, Liu He, Vinayak Dixit. Differentiable Road Pricing for Electric Vehicles and Gasaline Vehicles to Manage the Congestion and Emissions[C]. Proceedings of The 99th Transportation Research Board Annual Meeting, 2020, 1."
+        ],
+        [
+          "25. Liu He, Haoning Xi, Tangyi Guo, Kun Tang. A Generalized Dynamic Potential Energy Model for Multiagent Path Planning[J]. Journal of Advanced Transportation, 2020. https://doi.org/10.1155/2020/1360491.(SCI)"
+        ],
+        [
+          "26. Tangyi Guo, Jie Yang, Liu He*, Kun Tang, Emerging Technologies and Methods in Shared Mobility Systems Layout Optimization of Campus Bike-Sharing Parking Spots[J]. Journal of Advanced Transportation, 2020. https://doi.org/10.1155/2020/8894119. (SCI)"
+        ],
+        [
+          "27. Haoning Xi, Liu He*, Yi Zhang, Zhen Wang. Bounding the efficiency gain of differentiable road pricing for EVs and GVs to manage congestion and emissions[J]. Plos one, 2020,15(7), e0234204. https://doi.sorg/10.1371/journal.pone.0234204. (SCI)"
+        ],
+        [
+          "28. Liu He, Tangyi Guo*, Kun Tang, Dynamic Scheduling Model of Bike-sharing Considering Potential Demand[J]. Journal of Advanced Transportation, 2020. https://doi.org/10.1155/2020/8843783.(SCI)"
+        ],
+        [
+          "29. Hong Deng, Tangyi Guo, Liu He*, Kun Tang. Pedestrian Epidemic Coupling Modeling and Simulation Based on Social Force Model[C]. Proceedings of The 99th Transportation Research Board Annual Meeting, 2020, 10."
+        ],
+        [
+          "30. Haoning Xi, Liu He, Yi Zhang, Zhen Wang. Differentiable road pricing for environment-oriented electric vehicle and gasoline vehicle users in the bi-objective transportation network[J]. Transportation Letters, 2021. DOI: 10.1080/19427867.2021.1919468.(SCI)"
+        ],
+        [
+          "31. 陈亚鑫, 徐永能, 何流, 程慧, 张晨. 基于GM_RBF组合模型的地铁进站短时客流预测[C]. 世界交通运输工程技术论坛(WTC2021), 2021."
+        ],
+        [
+          "32. 朱永璇, 何流, 郭唐仪. 基于交通流-HBEFA因子的典型路段排放特性研究——以深圳市为例[J]. 交通运输研究, 2021.4, 67-74, 84."
+        ],
+        [
+          "33. 李真真, 郭唐仪, 何流. 基于Logistic模型对居民弹性出行影响因素建模研究[J]. 城市道桥与防洪, 2022(11):209-213."
+        ],
+        [
+          "34. Hairong Ma, Tangyi Guo, Liu He. Research on the influencing factors of accident severity based on the optimization of density clustering algorithm[C]. International Conference on Intelligent Traffic Systems andSmart City (ITSSC 2021), 2022.3."
+        ],
+        [
+          "35. 何流, 朱治邦, 戚湧, 郭唐仪. 基于多源数据的公交OD估计及客流分配模型[J]. 武汉理工大学学报(交通科学与工程版), 2023, 47(3): 385-390."
+        ],
+        [
+          "36. Fei Han, Jian Wang, Lingli Huang, Yan Li, Liu He. Modelling Impacts of Implementation Policies of Tradable Credit Schemes on Traffic Congestion in the Context of Traveler’s Cognitive Illusion[J]. sustainability, 2023, 15, 11643.https://doi.org/10.3390/su151511643."
+        ],
+        [
+          "37. 李盈, 何流. 基于粒子群优化最小二乘支持向量机的城市货运生成预测模型——以合肥都市圈为例[J]. 交通与港航, 2023.8(4): 28-34."
+        ],
+        [
+          "38. Haoyu Zhu, Liu He, Li Yang. A Threat-Based Unmanned Vehicle Cluster Mission Planning Model[C]. icaus2023, 2024."
+        ],
+        [
+          "39. Haizhe Zhang, Liu He, Li Yang. Autonomous Driving-Based Traffic Carbon Emission Monitoring and Evaluation Model[C]. icaus2023, 2024."
+        ],
+        [
+          "40. Ying Li, Liu He, Li Yang. Research on Multi-sensor Fusion Traffic Environment Perception Method for Autonomous Driving[C]. icaus2023, 2024."
+        ],
+        [
+          "41. Li, Y., Li, J., He, L., Zhang, H. (2025). An Autonomous Driving Object Detector Based on Knowledge Distillation. In Proceedings of 4th 2024 International Conference on Autonomous Unmanned Systems (4th ICAUS 2024). Lecture Notes in Electrical Engineering, vol 1378. Springer, Singapore. https://doi.org/10.1007/978-981-96-3572-6_20."
+        ],
+        [
+          "42. Liu He, Haizhe Zhang, Li Yang, Siyuan Chen. Research on structured road segmentation algorithm based on improved Deeplabv3+[C]. 2024 6th International Conference On Information Technology And Computer Application, 2024."
+        ],
+        [
+          "43. Jixu Li, Li Yang, Jinwen Wang and Liu He, Based on Subtraction-Average Assignment Optimization Algorithm for Weapon Target Assignment Problem[C], 2024 43rd Chinese Control Conference (CCC), Kunming, China, 2024, pp. 1806-1811, doi: 10.23919/CCC63176.2024.10661824."
+        ],
+        [
+          "44. Panwen Zhao, Liu He, and Wei Zhou. 2025. A Study on Foreign Object Intrusion Detection for Trams Based on the STA-YOLO. In Proceedings of the 2025 5th International Conference on Automation Control, Algorithm and Intelligent Bionics (ACAIB '25). Association for Computing Machinery, New York, NY, USA, 452–459. https://doi.org/10.1145/3760269.3760341.(EI)"
+        ],
+        [
+          "45. Shuaibo Yu, Liu He*, Wei Zhou, Pedestrian Detection in Urban Rail Transit Based on Deep Learning[C]. Proceedings of the 4th Conference on Fully Actuated System Theory and Applications, July 4-6, 2025, Nanjing, China. https://doi.org/10.1109/FASTA65681.2025.11138735.(EI)"
+        ],
+        [
+          "46. Hongwei Gao, Liu He*, Wei Zhou. A Study on Lightweight Intersection Pedestrian Detection Method Based on Improved RT-DETR[C]. In Proceedings of the 2025 5th International Conference on Automation Control, Algorithm and Intelligent Bionics (ACAIB '25). Association for Computing Machinery, New York, NY, USA, 169–175. https://doi.org/10.1145/3760269.3760296.(EI)"
+        ],
+        [
+          "47. Xu Liu and Liu He. 2025. Key Station Identification Model for High-Speed Railway Networks Based on Resilience Assessment. Proceedings of the 2025 2nd International Conference on Image Processing, Intelligent Control and Computer Engineering. Association for Computing Machinery, New York, NY, USA, 99–103. https://doi.org/10.1145/3768184.3768203.(EI)"
+        ],
+        [
+          "48. S. Chen, L. Yang, Z. Mao, M. Hou, L. He and W. Song, Unified Planning Framework With Drivable Area Attention Extraction for Autonomous Driving in Urban Scenarios[C], IEEE Robotics and Automation Letters, vol. 10, no. 7, pp. 6616-6623, July 2025, doi: 10.1109/LRA.2025.3568308.(SCI)"
+        ],
+        [
+          "49. 袁洋, 杨力, 何流. 基于NS-3的SD-MANET仿真平台设计与实现[J]. 兵工学报, doi: 10.12382/bgxb.2025.0296.(EI)"
+        ],
+        [
+          "50. Yuan, Y.; Yang, L.; He, L. Research on INT-Based Cross-Layer Enhancement of BBR in SD-UAVANET. Drones 2026, 10, 312. https://doi.org/10.3390/drones10050312.(SCI)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "教材："
+        ],
+        [
+          "陈大伟；何流. 城市客运交通系统（第二版），人民交通出版社，483千字，2019"
+        ],
+        [
+          "专著："
+        ],
+        [
+          "袁洋；何流. NS3网络仿真：从基础到前沿，清华大学出版社，2026"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利"
+        ],
+        [
+          "1. 基于动态因子模型的城市路网时空交通状态协同预测方法，202110082897.7，2022.5.27"
+        ],
+        [
+          "2. 一种无专用路权环境下公交准点率优化感应式控制方法，202110518915.1，2022.11.4"
+        ],
+        [
+          "3. 融合多模式高阶语义相关性的城市交通超图卷积预测方法，2023102681213，2024.4.23"
+        ],
+        [
+          "4. 基于多模定位技术的里程桩号自动测算与千米桩二次校核方法，2022105803218，2024.5.3"
+        ],
+        [
+          "5. 基于“自下而上”策略的GPS轨迹出行方式链识别方法，202210466596.9，2025.3.28"
+        ],
+        [
+          "6. 基于软件定义网络的大规模自组网控制系统及方法，202510898683.5，2025.8.26"
+        ],
+        [
+          "7. 基于时空注意力域适应的视角鲁棒交通事故检测方法，202511231698.2，2026.8.4"
+        ],
+        [
+          "团体标准"
+        ],
+        [
+          "1. 高速公路交通数据融合实施指南，T/JSJTQX08-2019，2019.12"
+        ],
+        [
+          "2. 交通流检测雷达应用技术规范，T/JSJTQX10-2019，2019.12"
+        ],
+        [
+          "3. 路面多传感器融合的交通流智能感知，T/JSJTQX09-2019，2019.12"
+        ],
+        [
+          "软件著作权"
+        ],
+        [
+          "1. 交通出行调查数据库分析系统，2015SR005109，0892191，2014.3.12"
+        ],
+        [
+          "2. 交通模型图形处理工具箱软件V1.0，2015SR004073，0891155，2014.3.3"
+        ],
+        [
+          "3. 城市轨道交通枢纽行人仿真软件V1.0，2021SR0909973，7632599，2020.12.15"
+        ],
+        [
+          "4. 校园巴士微信小程序软件V1.0，2021SR2005376，8728002，2021.6.30"
+        ],
+        [
+          "5. 面向低碳出行的多模式城市公交换乘仿真系统V1.0，2023SR0044771，10631942，2022.8.25"
+        ],
+        [
+          "6. 面向城市场景的虚拟驾驶仿真软件V1.0，2025SR0459822，15116020，2025.3.14"
+        ],
+        [
+          "7. 图像识别与2D定位软件V1.0，2025SR0453656，15109854，2025.3.14"
+        ],
+        [
+          "8. 地面无人车路径规划软件V1.0，2025SR0761743，15417941，2025.5.12"
+        ],
+        [
+          "9. 机器人自主避障软件V1.0，2025SR1384366，16040564，2025.7.29"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科"
+        ],
+        [
+          "人工智能导论、数据通信与网络、交通模拟仿真技术与应用、交通安全概论"
+        ],
+        [
+          "研究生"
+        ],
+        [
+          "交通仿真实践"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "学生工作"
+        ],
+        [
+          "1. 2020-2021学年优秀本科生班导师"
+        ],
+        [
+          "2. 2021学年优秀就业工作指导老师"
+        ],
+        [
+          "3. 2021-2022学年优秀本科生班导师"
+        ],
+        [
+          "4. 2022-2023学年优秀本科生班导师"
+        ],
+        [
+          "学科竞赛"
+        ],
+        [
+          "1. “雷达视频复合交通信息感知技术”获第29届智能交通世界大会创新大赛暨首届智能交通中国苏州创新大赛一等奖，合作指导老师"
+        ],
+        [
+          "2. “交通疫情卫士——疫情期间基于大数据的精准公交乘客OD追溯平台”获第七届全国青年科普创新实验室暨作品大赛（江苏赛区）智能控制大学组三等奖，2021.4，指导老师"
+        ],
+        [
+          "3. “农村公路无信号交叉口主动安全预警系统”获第七届江苏大学生交通科技大赛二等奖，2022.6，优秀指导老师"
+        ],
+        [
+          "4. “南京南站落客平台多层次混合交通仿真”获2022 CSMS中国仿真学会复杂系统仿真建模大赛一等奖，2023.1，优秀指导老师"
+        ],
+        [
+          "5. 2024智能无人系统应用挑战赛协同追踪赛道，优秀奖，2024.7，指导老师"
+        ],
+        [
+          "6. 2026智能无人系统应用挑战赛快递速达赛道，二等奖，2026.8，指导老师"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "南京理工大学杨力教授团队。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月26日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPki8l6QuivBFoIXDNbhYpoYQyygopZPhOy",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=c!MwJZVwrc4FtfROGKkgbw==&yxsh=wx3VkFtexLA=&zydm=KxsAihQJ2x0="
+}

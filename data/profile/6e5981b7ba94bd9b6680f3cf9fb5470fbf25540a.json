@@ -1,0 +1,85 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "Sylvain Guilley*",
+  "yxsh": "127",
+  "college": "网络空间安全学院",
+  "discipline": "0839 网络空间安全",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "Sylvain Guilley*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "外国血统"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "Email",
+          "value": "sylvain.guilley@telecom-paris.fr"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "博士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        }
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国计算机学会CCF会员"
+        ],
+        [
+          "国际电子电气工程师学会IEEE会员"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年11月5日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=AFpXnQiSzT7iQjOdYtwdWw==&yxsh=VPIfiCKNxmw=&zydm=KOa4tmKZCW4="
+}

@@ -1,0 +1,365 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "丁杰",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "丁杰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽当涂县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "主任"
+        },
+        {
+          "label": "Email",
+          "value": "tonlyjding@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学化学与化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "二氧化碳捕集和光热电催化转化；草酸酯制备及其催化转化；锌离子电池开发；反应工程和化工工艺设计"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017.05-至今 南京理工大学 先后任讲师、副教授、实验室主任、系主任、教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015年10月——2016年12月 University of Wyoming 联合培养 石油化工"
+        ],
+        [
+          "2013年04月——2017年06月 南京理工大学 博士 化学工程与技术"
+        ],
+        [
+          "2010年09月——2011年06月 德国慕尼黑工业大学-南京理工大学 联合培养 化学工程"
+        ],
+        [
+          "2010年09月——2013年03月 南京理工大学 硕士 化学工程与技术"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2026年获江苏省教学成果一等奖"
+        ],
+        [
+          "2025年获得中国产学研合作促进会科技创新三等奖，排名第2"
+        ],
+        [
+          "2025年入选美国斯坦福大学和Elsevier发布的“全球前2%顶尖科学家榜单”"
+        ],
+        [
+          "2024年获得江苏省优青"
+        ],
+        [
+          "2023~2024年度两次获得“互联网+”化学反应工程课模设计竞赛优秀指导教师奖"
+        ],
+        [
+          "2023~2025年度三次获得全国CHEM-E-CAR竞赛优秀指导教师奖"
+        ],
+        [
+          "2021年获江苏省教学成果一等奖，排名第6"
+        ],
+        [
+          "2021年JCR一区期刊JES青年编委"
+        ],
+        [
+          "2019年获得江苏省科学技术一等奖，排名第6"
+        ],
+        [
+          "2019年获得江苏省优秀博士学位论文"
+        ],
+        [
+          "2014年获得江苏省优秀硕士学位论文"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "著名期刊Journal of the American Chemical Society、Nature Communications、Angewandte Chemie、Advanced Materials、ACS Nano、Nano Letters、ACS Catalysis, Applied Catalysis B等期刊审稿人"
+        ],
+        [
+          "2025年7月26日~8月1日，作为负责人成功举办华东区化工设计竞赛，会议规模600人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家重大专项课题(主持，637万元)"
+        ],
+        [
+          "江苏省优青项目(主持)"
+        ],
+        [
+          "国家自然科学基金面上项目(主持)"
+        ],
+        [
+          "国家自然科学基金青年项目(主持)"
+        ],
+        [
+          "江苏省自然科学基金(主持)"
+        ],
+        [
+          "苏州市双碳项目(主持)"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "截止目前，论文被引3300余次，单篇最高被引600余次，5篇论文入选ESI高被引论文，1篇论文入选热点论文，h指数30。"
+        ],
+        [
+          "[10] Jie Ding, Xiaoli Tan, Mingjia Zhang, Yaokun Huang, Yimeng Zhou, Wenyao Zhang, Shule Zhang, Runping Ye, Zhan-Ting Li, Junwu Zhu, Morris D. Argyle, Jia Tian, Maohong Fan, CO2-deived graphite: A critical material for terrestrial and martian sustainability. Angewandte Chemie International Edition, 2026, e5750397."
+        ],
+        [
+          "[9] Tingting Chen, Menghan Guo, Xiaofang Shang, Jie Ding*, Qin Zhong, Maohong Fan*, Competition mechanisms of oxygen vacancies and hydroxyl groups over Ag/ZrO2 for enhancing diethyl oxalate hydrogenation to ethyl glycolate. Chemical Engineering Journal, 2026, 531, 173779."
+        ],
+        [
+          "[8] Di Wu, Tingting Chen, Yimeng Zhou, Xiaoli Tan, Xiaofang Shang, Jie Ding*, Qin Zhong*. Promotion of acid sites over Al2O3 via regulation of crystal structures for enhancing hydrogenation-acetalization reactions. Chemical Engineering Journal, 2026, 528, 172512."
+        ],
+        [
+          "[7] Yimeng Zhou, Tianjiao Zhang, Yujie Gu, Xiaofang Shang, Jie Ding*, Qin Zhong*, Facet-dependent Co3O4 nanocrystals for efficient and highly selective photothermal CO2 hydrogenation. Small, 2025, 21, e05276."
+        ],
+        [
+          "[6] Tingting Chen, Yimeng Zhou, Menghan Guo, Jie Ding*, Qin Zhong*, Highly Selective Hydrogenation-Acetalization Over a Bifunctional Cu−Mn Catalyst for the Green Synthesis of DEE. ACS Sustainable Chemistry & Engineering, 2025, 13, 8373-8384."
+        ],
+        [
+          "[5]Xiaofang Shang, Yujie Gu, Yimeng Zhou, Zheng Lian, Mingyi Yu, Jie Ding*, Qin Zhong*,Carbon-Layer Modulation of CoOx@C-350 Nanoreactors Stabilizing Co0-Co2+ Dual-Active Site Ratio for High-Efficiency Ambient-Pressure Photothermal CO2 Methanation. Advanced Functional Materials, 2025, 10.1002/adfm.202512566."
+        ],
+        [
+          "[4]Jie Ding, Xiaofang Shang, Yimeng Zhou, Aizhe Han, Fan Zhang, Yanghe Fu, Yulong Zhang, Runping Ye, Maohong Fan*, Shule Zhang, Qin Zhong*, In-situ synthesis of interfacial In-O-Mn lewis acid-base pairs for low-temperature photothermal CO2 hydrogenation to methanol. Nature Communications, 2025, 16, 7804."
+        ],
+        [
+          "[3] Xiaofang Shang, Zheng Lian, Jiaqi Li, Jie Ding*, Qin Zhong*, Enhancing CO2 photocatalytic reduction with a novel polymer catalyst: inducing reactive C-N bond formation through altered thermodynamic trends and exploring reduction kinetics. Journal of Materials Chemistry A, 2025, 13, 3368."
+        ],
+        [
+          "[2] Menghan Guo#, Xiaofang Shang#, Jiawei Li, Chenxi Yang, Jie Ding*, Qin Zhong*, Yixin Chen, Crystalline phase effects of zirconia in AgZrO2 catalysts oxygen vacancy-mediated new pathways to promote carbon–oxygen bond hydrogenation. Journal of Materials Chemistry A, 2024, 12, 26000."
+        ],
+        [
+          "[1] Xiaofang Shang, Tian Xie, Yujie Gu, Yuqiu Deng, Yi Zhuang, Jie Ding*, Qin Zhong*, Huiwen Pang, Xiang Li, Electronic state reconfiguration of oxygen-doped carbon nitride covalentlylinked resorcinol-melamine-formaldehyde photocatalysts for highlyselective CO2 reduction to methanol. Carbon, 219 (2024) 118822."
+        ],
+        [
+          "2019年至2023年部分论文"
+        ],
+        [
+          "[1] Jie Ding, Qingli Tang, Yanghe Fu, Yulong Zhang, Juanmin Hu, Tong Li, Qin Zhong*, Maohong Fan*, Harold H. Kung*, Core-shell covalently linked graphitic carbon nitride-melamine-resorcinol-formaldehyde microsphere polymers for efficient photocatalytic CO2 reduction to methanol, Journal of the American Chemical Society, 144 (2022) 9576-9585."
+        ],
+        [
+          "[2] Jie Ding, Runping Ye, Yanghe Fu, Yiming He, Ye Wu, Yulong Zhang, Qin Zhong*, Harold H. Kung*, Maohong Fan*, Direct synthesis of urea from carbon dioxide and ammonia. Nature Communications, 14 (2023) 4586."
+        ],
+        [
+          "[3] Jie Ding, Liang Huang, Guojun Ji, Yuewu Zeng, Zhaoxu Chen, Eric G. Eddings, Maohong Fan*, Qin Zhong*, Harold H. Kung*, Modification of catalytic properties of hollandite manganese oxide by ag intercalation for oxidative acetalization of ethanol to diethoxyethane, ACS Catalysis, 11 (2021) 5347-5357."
+        ],
+        [
+          "[4] Ruonan Wang, Mingjia Zhang, Shule Zhang, Jianzhong Zheng, Yiqing Zeng, Yan Yang, Jie Ding*, Xu Wu*, and Qin Zhong*, Self-Supporting Triphase Photocatalytic CO2 Reduction to CH3OH on Controllable Core–Shell Structure with Tunable Interfacial Wettability. ACS Nano, 17 (2023) 24363–24373."
+        ],
+        [
+          "[5] Jie Ding, Liang Huang, Weibo Gong, Maohong Fan*, Qin Zhong, Armistead G. Russell, Hao Gu, Haijun Zhang, Yulong Zhang, Runping Ye, CO2 hydrogenation to light olefins with high-performance Fe0.30Co0.15Zr0.45K0.10O1.63. Journal of Catalysis, 377 (2019) 224-232"
+        ],
+        [
+          "[6] Runping Ye#, Jie Ding#, Weibo Gong, Morris D. Argyle, Qin Zhong, Yujun Wang, Christopher K. Russell, Zhenghe Xu, Armistead G. Russell, Qiaohong Li, Maohong Fan*, Yangen Yao*, CO2 hydrogenation to high-value products via heterogeneous catalysis. Nature Communications, 10 (2019) 5698."
+        ],
+        [
+          "[7] Ruonan Wang, Xinyi Wang, Yongheng Xiong, Yuyan Hou, Yaxuan Wang, Jie Ding*, and Qin Zhong*, Modulation of Trivalent/Tetravalent Metallic Elements in Ni-Based Layered Double Hydroxides for Photocatalytic CO2 Reduction. ACS Applied Materials Interfaces, 14 (2022) 35654-35662."
+        ],
+        [
+          "[8] Ruonan Wang, Zhen Wang, Xiaofang Shang, Yan Yang, Jie Ding* and Qin Zhong*, A novel S-scheme heterojunction constructed by Ti-based hydrotalcite decorating MOFs for boosting CO2-to-CO photoreduction and mechanism insights. Journal of Materials Chemistry A, 11 (2023) 630-641."
+        ],
+        [
+          "[9] Jie Ding, Qiang Liu, Run-ping Ye, Weibo Gong, Fan Zhang, Xiang He, Yulong Zhang, Qin Zhong*, Morris D. Argyle*, Maohong Fan*, Metal–support interactions in Fe–Cu–K admixed with SAPO-34 catalysts for highly selective transformation of CO2 and H2 into lower olefins. Journal of Materials Chemistry A, 9 (2021) 21877-21887."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] 化学反应工程江苏省一流课程，主持"
+        ],
+        [
+          "[2] 化学反应工程南京理工大学智慧课程，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 丁杰,韩爱哲,张舒乐,尚晓芳,钟秦,李响,庞惠文. 一种用于二氧化碳加氢制甲醇的铟锰复合催化剂、制备方法及其应用. 发明专利，授权号: ZL2023110117400"
+        ],
+        [
+          "[2] 丁杰,周以萌,钟秦，一种基于可控氢溢流的Pd-Al2O3-Ag 加氢催化剂、制备方法及其应用，2025103944959"
+        ],
+        [
+          "[3] 丁杰，陈停停，钟秦，一种CoAlOx/SAPO-34 与CO2 加氢制备低聚合度聚乙烯醇的方法，202610783330"
+        ],
+        [
+          "[4] 丁杰，谭晓丽，钟秦，张伟华，适用于电池基底的含Zn 碳材料及其制备方法，2026101267898"
+        ],
+        [
+          "[5] 张忠昊，颜珂岚，周以萌，丁杰*，刘洪菲，王培丞，王曦彬，陈亿鑫，钟秦*，氧化铟基催化剂用于高选择性二氧化碳催化加氢制甲醇，化学通报，2025，88 (4): 417~449."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "化学反应工程，40学时"
+        ],
+        [
+          "高等反应工程学，32学时"
+        ],
+        [
+          "绿色化工技术，24学时"
+        ],
+        [
+          "化工实验，160学时"
+        ],
+        [
+          "能源与环保，32学时"
+        ],
+        [
+          "能源环境催化技术，16学时"
+        ],
+        [
+          "化工科技论文写作，16学时"
+        ],
+        [
+          "毕业实习，160学时"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "[1] 江苏省优秀毕业设计,南京理工大学,丁杰(指导教师),2018,江苏省优秀毕业设计,一等奖"
+        ],
+        [
+          "[2] 2021~2025获得国际Chem-E-Car竞赛冠军2项，第五名1项"
+        ],
+        [
+          "[3] 2021~2025全国CHEM-E-CAR竞赛性能赛全国冠军3项，季军1项，第四名1项"
+        ],
+        [
+          "[4] 2025指导学生获2025 AIChE Chem-E-Car亚太地区友谊赛暨中国大学生Chem-E-Car竞赛第四名"
+        ],
+        [
+          "[5] 2023~2024连续两年获得国际Chem-E-Car世界冠军"
+        ],
+        [
+          "[6] 2021~2025年度“互联网+”化学反应工程课模设计竞赛一等奖2项，二等奖7项，三等奖42项"
+        ],
+        [
+          "[7] 2019~2025年指导学生获全国大学生化工设计竞赛特等奖7项、二等奖7项、三等奖6项"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "钟秦教授 万人计划教学名师 化学工程与技术学科带头人"
+        ],
+        [
+          "张舒乐教授 化学与化工学院副院长"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年7月21日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KHD2dXvXGvLT81GM6gRnJykzVbR2wAgwnxZbcTAVjupx",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=xkoLHm7xqOtPRpugQc6Bkg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

@@ -1,0 +1,259 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "谈梦婷",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "谈梦婷"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏常州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "mengting.tan@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫街200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "高效毁伤与防护技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.07-至今, 南京理工大学, 副教授"
+        ],
+        [
+          "2022.08-2025.06, 南京理工大学, 讲师"
+        ],
+        [
+          "2020.07-2022.07, 南京理工大学, 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015.09 - 2020.06, 南京理工大学, 兵器科学与技术, 博士"
+        ],
+        [
+          "2013.09 - 2016.04, 南京理工大学, 兵器工程, 硕士"
+        ],
+        [
+          "2012.09 - 2014.09, 法国阿莱斯矿业学院, 机电设计, 硕士"
+        ],
+        [
+          "2009.09 - 2013.06, 南京理工大学, 武器系统与工程, 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2025年教育部优秀成果奖二等奖，排名第3"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《力学进展》青年编委"
+        ],
+        [
+          "《Thin-walled structures》、《Polymer testing》等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 国家自然科学基金委员会, 面上项目, 12572434, 透明陶瓷装甲冲击破坏行为对可视性能影响机制研究, 2026-01-01 至 2029-12-31, 53万元，主持"
+        ],
+        [
+          "[2] 国家自然科学基金委员会, 青年科学基金项目（C类）[原青年科学基金项目], 12102200, 陶瓷/梯度 金属泡沫复合装甲抗侵彻协同变形机制及界面击溃效应研究, 2022-01-01 至 2024-12-31, 30万元, 主持"
+        ],
+        [
+          "[3] 江苏省科学技术厅, 基础研究计划（自然科学基金）青年基金项目, BK20210320, 陶瓷/梯度结构金属 泡沫强韧化机理及协同变形机制研究, 2021-07 至 2024-06, 20万元, 主持"
+        ],
+        [
+          "[4] 中国博士后科学基金会, 面上项目, 2020M681617, 基于仿生结构的多孔泡沫铝/陶瓷复合装甲抗冲击 特性研究, 2020-11 至 2022-07, 8万元, 主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Tan M, Zhang X*, Xiong W, Liu C, Han G, Li Y. Influence of layered back plate on the ballistic performance of ceramic armor[J]. Composite Structures, 2023, 308: 116688."
+        ],
+        [
+          "[2] Tan M, Zhang X*, Bao K , et al. Investigation of stress distribution in multi-layered targets under impact load by using receding contact method[J]. Composite Structures, 2020, 252:112703."
+        ],
+        [
+          "[3] 谈梦婷, 张先锋*, 包阔,等. 长杆弹撞击装甲陶瓷界面击溃/侵彻特性[J]. 爆炸与冲击, 2021, 41(3):031406."
+        ],
+        [
+          "[4] Lyu Y, Tan M, Pang Y, et al. Unveiling the deformability of mussel plaque core: the role of pore distribution and hierarchical structure[J]. Soft Matter, 2024, 20(37): 7405-7419."
+        ],
+        [
+          "[5] Peng L, Tan M, Zhang X, et al. Investigations of the ballistic response of hybrid composite laminated structures[J]. Composite Structures, 2022, 282: 115019."
+        ],
+        [
+          "[6] Han G, Tan M, Deng J, et al. Static indentation responses of AlON transparent ceramics[J]. Ceramics International, 2024, 50(17): 29306-29320."
+        ],
+        [
+          "[7] 刘慕皓,张先锋,谈梦婷,等.考虑微结构特征的陶瓷材料含损伤本构模型[J].爆炸与冲击, 2024, 44(1):60-76."
+        ],
+        [
+          "[8] 葛朋鹏,张先锋,谈梦婷,等.长杆弹高速撞击陶瓷复合靶的斜侵彻过程与响应特性研究[J].北京理工大学学报,2023,43(12):1249-1264."
+        ],
+        [
+          "[9] 韩国庆,张先锋,谈梦婷,等.透明陶瓷材料冲击响应特性及损伤演化规律研究[J].力学进展,2023,53(03):497-560."
+        ],
+        [
+          "[10] 张朝平,张先锋,谈梦婷,等.聚能杆式射流侵彻混凝土和岩石靶体试验与数值模拟[J].含能材料,2023,31(08):773-785."
+        ],
+        [
+          "[11] 韩国庆,张先锋,谈梦婷,等.边缘冲击（EOI）作用下透明陶瓷破坏特性研究[J].爆炸与冲击,2022,42(05):38-51."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "Zhang Xianfeng; Tan Mengting Tan Mengting; Xiong Wei; Liu Chuang ; Impact mechanics of Ceramic Armor, Elsevier publications, 2025"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 基于平衡发射DDT管作用过程模拟测试装置, ZL 202322654622.3."
+        ],
+        [
+          "[2] 一种基于平衡发射原理的破爆型岩石破碎装置, ZL 202322688853.6."
+        ],
+        [
+          "[3] 一种基于破爆串联装置的隔爆泄爆结构, ZL 202322688893.0."
+        ],
+        [
+          "[4] 一种基于拉断螺钉的平衡发射装置, ZL 202322957245.0."
+        ],
+        [
+          "[5] 一种基于强磁场的含陶瓷球泡沫铝制备方法, 202310529004.8."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《材料与结构冲击响应理论及应用》，研究生课程"
+        ],
+        [
+          "《工程制图》，本科生课程"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "长期指导硕士研究生开展科研工作，注重培养学生的科研素养、创新能力与实践能力。指导学生参与多项科研项目与学术交流，多名研究生顺利完成学位论文并获得硕士学位，毕业生具备良好的科研与工程应用能力。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在团队长期从事爆炸与冲击动力学、材料动力学行为、高效毁伤 与防护技术的研究工作，所在南京理工大学智能弹药技术国防重点学科实验具备 完善的硬/软件平台，能基本支撑申请人的科研需求，主要包括： (1) 具备油压机、万能试验机、压痕仪等加载设备以及扫描电子显微镜等观测 设备，能进行透明陶瓷准静态力学性能测试及微细观特性观测； (2) 具备Hopkinson 压杆试验装置、泰勒杆实验平台、多种口径滑膛炮加载装 置，能进行透明陶瓷冲击性能试验研究。 (3) 具备括高速摄像机、光弹仪等观测设备及三维DIC测试技术，可保证透明 陶瓷冲击过程量的观测和获取。 (4) 具备高性能计算中心及ANSYS、ABAQUS等完善的数值模拟计算软件平 台和工作站，能够支持数值仿真工作的开展。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年3月2日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPWn08!4a8lchzRk0ZsSTNQ8Ap71a4LDcCp8r1dQGfem",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=taxfUgxGP1xUFvUHL5sLaA==&yxsh=h0hmWxvmvA0=&zydm=ZIZsr0qYD8I="
+}

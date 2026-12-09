@@ -1,0 +1,234 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "孙运莲",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙运莲"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东莒南"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yunlian.sun@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏南京孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://yunliansun.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向：人工智能、计算机视觉、模式识别、具身智能 招生专业：计算机科学与技术（0812，博士、学硕）、电子信息（0854，专硕） 欢迎对生成式人工智能、三维视觉、具身智能感兴趣的同学申请本人的博士、硕士研究生！ 校内本科同学可随时进组科研实习，欢迎大二/大三的同学们联系（不限于计算机学院）！"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017.06 至今 南京理工大学，副教授"
+        ],
+        [
+          "2015.01 - 2017.06 中科院自动化所模式识别国家重点实验室，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011.01 - 2014.07 意大利博洛尼亚大学，电子工程、信息和通信，博士"
+        ],
+        [
+          "2008.09 - 2010.12 哈尔滨工业大学（深圳），计算机科学与技术，硕士"
+        ],
+        [
+          "2004.09 - 2008.07 东北师范大学，计算机科学与技术，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "期刊审稿人：IEEE TPAMI, TIFS, TCSVT, TNNLS等"
+        ],
+        [
+          "会议审稿人：ICCV, CVPR, AAAI, ACM MM 等"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "先后主持国家自然科学基金青年科学基金项目（C类）和面上项目多项"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性论文（代码和项目页面请移步个人GitHub主页）："
+        ],
+        [
+          "[-] Zicheng Jiao, Yunlian Sun*, Hongwen Zhang, Jinhui Tang, Massimo Tistarelli, HiTMM: Generative Temporal Masked Modeling of Human Interactive Motions. IEEE TVCG 2026 (CCF A 类期刊)"
+        ],
+        [
+          "[-] Xiaolong Ma, Zicheng Jiao, Yunlian Sun*, Hongwen Zhang, Jinhui Tang, InterGPT: Autoregressive Spatio-Temporal Modeling for Online Human Reaction Generation. ACM MM 2026 (CCF A 类会议)"
+        ],
+        [
+          "[-] Wei Yao, Yunlian Sun*, Hongwen Zhang, Yebin Liu, Jinhui Tang*, HOSIG: Full-Body Human-Object-Scene Interaction Generation with Hierarchical Scene Perception. AAAI 2026 (CCF A 类会议)"
+        ],
+        [
+          "[-] Yong Xie, Yunlian Sun*, Hongwen Zhang, Yebin Liu, Jinhui Tang, ReCoM: Realistic Co-Speech Motion Generation with Recurrent Embedded Transformer. ICASSP 2026 (CCF B 类会议)"
+        ],
+        [
+          "[-] Jinming Zhang, Yunlian Sun, Hongwen Zhang, Jinhui Tang*, EDMG:Towards Efficient Long Dance Motion Generation with Fundamental Movements from Dance Genres. ACM MM 2025 (CCF A 类会议)"
+        ],
+        [
+          "[-] 石旭，孙运莲*，骆岩林，张鸿文，基于时序感知潜在扩散模型的人体交互动作生成，计算机学报 2025 (CCF A 类中文期刊)"
+        ],
+        [
+          "[-] Wei Yao, Hongwen Zhang, Yunlian Sun*, Jinhui Tang, STAF: 3D Human Mesh Recovery From Video With Spatio-Temporal Alignment Fusion. IEEE TCSVT 2024 (中科院一区期刊)"
+        ],
+        [
+          "[-] Zican Zha, Hao Tang, Yunlian Sun*, Jinhui Tang, Boosting Few-Shot Fine-Grained Recognition with Background Suppression and Foreground Alignment（ESI高倍引论文）. IEEE TCSVT 2023 (中科院一区期刊)"
+        ],
+        [
+          "[-] Jian Wang, Yunlian Sun*, Jinhui Tang*, LiSiam: Localization Invariance Siamese Network for Deepfake Detection. IEEE TIFS 2022 (CCF A 类期刊)"
+        ],
+        [
+          "[-] Jie Jiang, Yunlian Sun*, Depth-based Ensemble Learning Network for Face Anti-spoofing. ICASSP 2022 (CCF B 类会议)"
+        ],
+        [
+          "[-] Cheng Zhuang, Yunlian Sun*, GANet: Unary Attention Reaches Pairwise Attention via Implicit Group Clustering in Light-weight CNNs. ICASSP 2022 (CCF B 类会议)"
+        ],
+        [
+          "[-] Yunlian Sun, Jinhui Tang, Zhenan Sun, Massimo Tistarelli, Facial Age and Expression Synthesis Using Ordinal Ranking Adversarial Networks. IEEE TIFS 2020 (CCF A 类期刊)"
+        ],
+        [
+          "[-] Yunlian Sun, Jinhui Tang, Xiangbo Shu, Zhenan Sun, Massimo Tistarelli, Facial Age Synthesis with Label Distribution-guided Generative Adversarial Network. IEEE TIFS 2020 (CCF A 类期刊)"
+        ],
+        [
+          "[-] Yunlian Sun, Man Zhang, Zhenan Sun, Tieniu Tan, Demographic Analysis from Biometric Data: Achievements, Challenges, and New Frontiers. IEEE TPAMI 2018 (CCF A 类期刊)"
+        ],
+        [
+          "[-] Yunlian Sun, Kamal Nasrollahi, Zhenan Sun, Tieniu Tan, Complementary Cohort Strategy for Multimodal Face Pair Matching. IEEE TIFS 2016 (CCF A 类期刊)"
+        ],
+        [
+          "[-] Massimo Tistarelli (PhD Advisor), Yunlian Sun, Norman Poh. On the Use of Discriminative Cohort Score Normalization for Unconstrained Face Recognition. IEEE TIFS 2014 (CCF A 类期刊)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "以第一发明人获授权国家发明专利多项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《人工智能与智能机器人》 本科生课程"
+        ],
+        [
+          "《现代图像处理学导论》 本科生课程"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "正在指导博士、硕士研究生以及本科生10余名，欢迎对生成式人工智能、三维视觉、具身智能感兴趣的同学与我联系！"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月30日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJii9na-TD3nDqoS668TOAK1ZFJc8C2wFST4Sc2MbN4i",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4!AotkmZWsDHSPLVT5T27g==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

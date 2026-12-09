@@ -1,0 +1,273 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "吴盘龙",
+  "yxsh": "128",
+  "college": "智能科学与技术学院",
+  "discipline": "1405 智能科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "吴盘龙"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1978年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "plwu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315172-838"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081105|导航、制导与控制"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 多传感器/多源异构信息融合与应用、单/多/集群目标跟踪方法与应用 2. 组合导航技术、姿轨控一体化技术 3. 无人系统协同定位、环境感知、编队控制、智能规划与决策技术 4. 智能稳定控制技术设计与开发、伺服控制与驱动技术 5. 嵌入式实时操作系统设计与开发 6. 深度学习、强化学习、智能优化算法的研究与应用 招生专业： 博士：控制科学与工程（一级学科）招生 硕士：控制理论与控制工程、检测技术与自动化装置、系统工程、模式识别与智能系统、导航制导与控制、控制工程（全日制和非全）等招生。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012年至2013年作为访问学者在美国弗吉尼亚理工大学进行合作研究。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省“六大人才高峰”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省自动化学会理事"
+        ],
+        [
+          "兵工学会自动控制委员会委员"
+        ],
+        [
+          "指挥与控制学会海上指挥与控制委员会委员"
+        ],
+        [
+          "指挥控制与仿真 编委"
+        ],
+        [
+          "电光与控制 编委"
+        ],
+        [
+          "火力与指挥控制 编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "先后主持和参与了国家级、省部级课题多项："
+        ],
+        [
+          "1. 国家自然科学基金项目（面上）：天基监测空间目标被动跟踪定轨技术研究 负责人"
+        ],
+        [
+          "2. 国家自然科学基金项目（青年）：基于北斗卫星信号的外辐射源多目标定位跟踪研究 负责人"
+        ],
+        [
+          "3. 江苏省自然科学基金（面上）：月球平动点晕轨道卫星自主导航技术研究 负责人"
+        ],
+        [
+          "4. 横向项目：地面移动机器人自主定位导航技术研究 负责人"
+        ],
+        [
+          "5. 横向项目：光电目标跟踪滤波技术研究 主要参与人"
+        ],
+        [
+          "6. 江苏省“六大人才高峰”：北斗导航系统抗欺骗性干扰研究 负责人"
+        ],
+        [
+          "7. 横向项目：多载体视景仿真技术研究 负责人"
+        ],
+        [
+          "8. 横向项目：蜂群/集群目标跟踪拦截技术研究 负责人"
+        ],
+        [
+          "9. 横向项目：空地协同定位导航技术研究"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Wenhan Xie, Panlong Wu, Zongkai Liu, Wendian Yao. Disturbance modeling compensation predictive LADRC of tank gun control system using self-attention mechanism based bi-LSTM network[J]. ISA Transactions, 2026, 172:385-400\n2. Chaojie Zhang, Panlong Wu, Xingiu Li, Jimin Li, Ruohan Zhao. Front-Lit Cooperative Rendezvous Window Rapid Planning Under Dynamic Illumination Constraints[J]. Aerospace Science and Technology, 2026, 178:112500\n3. Chaojie Zhang, Panlong Wu, Jimin Li, Xingiu Li. Adaptive Parameter Optimization for Incomplete Information Orbital Pursuit based on Evader Strategy Estimation[J]. Aerospace Science and Technology, 2026, 178:113322\n4. Xiaolong Cui, Xingxiu Li, Panlong Wu, Jimin Li, Shan He. From Geodesic Warm-up to Collaborative Evolution: Intensity and Contrast Guided Point-Supervised Infrared Small Target Detection[J]. IEEE Transactions on Geoscience and Remote Sensing, 2026,64: 5008017\n5. Xiaolong Cui, Xingxiu Li, Panlong Wu, Shan He, Ruohan Zhao. TAPTrack: An Efficient Temporal-Aware Prompt Tracker for Infrared Anti-UAV Tracking[J]. IEEE Transactions on Geoscience and Remote Sensing, 2026,63:5002516\n6. Xiaolong Cui, Panlong Wu, Xingxiu Li, Shan He. Gaussian Prior-Guided Pseudo Mask Generation for Point-Supervised Infrared Small Target Detection[J]. IEEE Signal Processing Letters, 2026, 33: 2031-2035\n7. Yan Li, Panlong Wu, Xiaocong Zhou, Yangyang Zhao, Jimin Li, Bingzhou Liu, Junyu Shen. Adaptive hybrid filtering for UAV swarm navigation under abnormal measurements[J]. Proceedings of the Institution of Mechanical Engineers Part C Journal of Mechanical Engineering Science, 2026,240\n8. ChenBei Ji, Panlong Wu, Sha He, Xin Long, Yu Xiao, Mengchu Tian. Physics-Informed Interval-Valued Intuitionistic Fuzzy Threat Assessment with Space-Based Infrared Information[J]. Applied Soft Computing, 2026,203:115988\n9. Lingqi Kong, Shan He, Panlong Wu, Xiaolong Cui, Chunhao Liu. Distributed state estimation with hybrid game-reinforced consensus for maneuvering target tracking [J]. Aerospace Science and Technology, 2026, 168:111188\n10. Lingqi Kong, Shan He, Panlong Wu, Yuming Bo, Ruohan Zhao, Siliang Yang. A Learning-Augmented Singer Model with Online Parameter Adaptation for High-Maneuver Target Tracking[J]. Information Fusion, 2026\n11. Bingzhuo Liu, Panlong Wu. A Variational Bayesian Moving Horizon Estimation algorithm for vessel tracking under heavy-tailed noise and random latency[J]. Ocean Engineering, 2026, 364:126773\n12. Jimin Li, Panlong Wu, Xingxiu Li, Bingzhuo Liu, Shan He, Ruohan Zhao. Hybrid-driven multiple target tracking using pulse description word from tragets’ radar sensors[J]. IEEE Transactions on Instrumentation and Measurement, 2025, 74: 8509717\n13. Ruohan Zhao, Panlong Wu, Bingzhuo Liu, Chaojie Zhang, Fanjing Huang. Game-Based Multiple Spacecraft Scheduling of Cooperative Active Debris Removal Service Under Incomplete Information[J]. IEEE Transactions on Aerospace and Electronic Systems, 2025, 61(5):13580-13593\n14. Xiaolong Cui, Xingxiu Li, Panlong Wu, Shan He, Ke Wang, Qiang Guo. Full-Scale Fusion Attention Network for Infrared Small Target Detection[J]. IEEE Transactions on Aerospace and Electronic Systems, 2025, 61(6):17302-17317\n15. Chaojei Zhang, Panlong Wu, Xingiu Li, Ruohan Zhao, Jimin Li. Boundary-Iterative Hierarchical Optimization for Rapid Determination of Transfer Windows in Geo Target Approach Missions[J]. Aerospace Science and Technology, 2025, 165:110470\n16. Xiaolong Cui, Xingxiu Li, Panlong Wu, Shan He, Ruohan Zhao. Weakly Semi-supervised Infrared Small Target Detection Guided by Point Labels[J]. IEEE Transactions on Geoscience and Remote Sensing, 2025,63:5002516\n17. Fanjing Huang, Panlong Wu, Xingxiu Li, Shan He, Lingqi Kong. Hybrid consensus information filter under limited bandwidth for maneuvering target tracking[J]. Proceedings of the Institution of Mechanical Engineers Part G-Journal of Aerospace Engineering, 2025,239(16):2511-2524\n18. Chunhao Liu, Panlong Wu, Ce Zhang, Liping Fu, Guangyuan Pan. PNNs4: a parallel quadruple neural network model for urban intersection turning movement prediction[J]. Canadian Journal of Civil Engineering, 2025,52(9):1682-1697\n19. 吴盘龙, 李岩, 何山, 刘丙镯, 马文韬. 多源信息融合赋能下的组合导航技术. 电光与控制, 2026,33(6):1-9\n20. 吴盘龙, 黄樊晶, 何山, 崔骏杰, 赵若涵. 无人机系统控制研究综述[J]. 电光与控制, 2024,31(10):1-9."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "主编普通高等教育“十三五”规划教材、“十二五”、“十三五”江苏省重点教材《智能传感器技术》。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 吴盘龙,赵保琛,何山. 一种基于多变量偏斜Laplace分布的水下目标跟踪方法ZL:202411939604.2"
+        ],
+        [
+          "2. 吴盘龙, 黄樊晶等. 一种基于一致性信息滤波的机动目标跟踪方法.ZL: 202311116023.4"
+        ],
+        [
+          "3. 吴盘龙,孟也等.一种纯角度量测下机动目标跟踪方法.ZL: 202310130895.X"
+        ],
+        [
+          "4. 吴盘龙,何山,朱叶青. 一种纯角度量测下机动目标跟踪方法. ZL：202311626375.4"
+        ],
+        [
+          "5. 吴盘龙，恽鹏，吴健，何山，薄煜明.一种*鲁棒卡尔曼滤波方法. ZL:202218000126.4"
+        ],
+        [
+          "6. 吴盘龙，李继民，恽鹏，何山，薄煜明. 一种*概率数据关联滤波技术.ZL: 202218000127.9"
+        ],
+        [
+          "7. 吴盘龙,吴健,刘宗凯, 张超杰, 何山, 薄煜明. 一种基于姿轨耦合控制策略的在轨目标接近导引方法. ZL: 202211568269.0"
+        ],
+        [
+          "8. 吴盘龙, 张小聪, 王超尘, 柏靖基, 恽鹏, 何山, 薄煜明. 一种基于ADRC和NLPID的稳瞄伺服系统的控制方法. ZL: 201711334694.2"
+        ],
+        [
+          "9. 吴盘龙,邓宇浩等. 一种旋转体姿态解算方法.ZL: 2016112280089"
+        ],
+        [
+          "10. 吴盘龙, 王超尘, 刘佳乐,朱建良,邓宇浩. 一种陀螺地磁组合的姿态解算方法. ZL: 201611227141.2"
+        ],
+        [
+          "11. 吴盘龙, 邓宇浩等. 一种测量数据丢失情况下的多目标跟踪方法. ZL:201610816184.8"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1、博士研究生课程《先进导航定位理论与技术》（中）"
+        ],
+        [
+          "2、本科生课程《导航技术基础》（中）"
+        ],
+        [
+          "3、留学研究生课程《Filtering, Estimation Theory and Application》（英）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "毕业去向：高新技术企业、金融机构、研究所、高校等单位。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "智能导航与控制研究所（原C3I系统研究所）现有成员13人。研究所近年来项目经费充足，获得国家和省部级奖励数十项，出版专著和教材多部。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月22日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=OsrSHViL3!23J9hGu5MnIQ==&yxsh=vzUb2Xv4MT0=&zydm=COBJf0NuRzI="
+}

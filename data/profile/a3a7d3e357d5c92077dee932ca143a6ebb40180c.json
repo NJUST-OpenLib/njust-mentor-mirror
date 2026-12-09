@@ -1,0 +1,93 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "唐婉虹",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1202 工商管理",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "唐婉虹"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1966年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "辽宁沈阳"
+        },
+        {
+          "label": "民 族",
+          "value": "满族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "tangwh1966@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "02584315478"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "120201|会计学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "财务、会计理论与实务"
+        }
+      ]
+    }
+  ],
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=3fpmAiCgl1MAFWxgaCKReg==&yxsh=gjNoFncFP1g=&zydm=RBSZLzbVGMA="
+}

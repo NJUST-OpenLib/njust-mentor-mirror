@@ -1,0 +1,230 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "刘锐",
+  "yxsh": "128",
+  "college": "智能科学与技术学院",
+  "discipline": "1405 智能科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘锐"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liurui203@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "固体火箭发动机数智化设计技术；极端环境下防热材料烧蚀机理研究；固体动力装置可调可控研究"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024-7至今, 南京理工大学, 智能科学与技术学院, 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "(1) 2010-9至2016-12, 南京理工大学, 航空宇航推进理论与工程, 博士, 导师: 周长省 陈雄"
+        ],
+        [
+          "(2) 2006-9至2010-6, 南京理工大学, 武器系统与工程, 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省青蓝工程 优秀青年教师"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.JKW基础加强重点项目，高温多相流冲蚀作用下材料力热化响应机理研究，2024.08-2027.08 ,390万元"
+        ],
+        [
+          "2.ZF基础项目研究群，XX燃烧测试与特性规律研究，2025.02-2025.10，86万元"
+        ],
+        [
+          "3.国家自然科学青年基金，电容去离子脱盐中离子输运及吸脱附的多尺度研究，2020.01-2022.12，25万元"
+        ],
+        [
+          "4.横向，燃气舵气动性能试验，2024.09-2024.12，18万元"
+        ],
+        [
+          "5.横向，XX测试与分析，2025.02-2025.04，36万元"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Enhanced Desalination Performance of Battery Electrode Deionization Based on the Optimized Design of Flow Channel Structure and Channel Section Reconstruction[J]. Industrial & Engineering Chemistry Research, 2024, 63(30): 13078-13089，Liu R, Tian Y, Zhang Q, et al."
+        ],
+        [
+          "Optimization of flow field distribution to improve desalination performance of battery electrode deionization by designing flow channel structure[J]. Separation and Purification Technology, 2024, 331: 125661. Liu R, Zhang Q, Shen Y, et al."
+        ],
+        [
+          "Numerical Investigation of Flow Arrangement in Battery Electrode Deionization Stacks with Configurations of Plate Heat Exchangers[J]，Industrial & Engineering Chemistry Research, 2023, 62: 21311−21323, Liu R, Zhang Q Tian Y, et al."
+        ],
+        [
+          "Preparation of N-Doped Layered Porous Carbon and Its Capacitive Deionization Performance[J]. Materials, 2023, 16(4): 1435, Rui Liu; Shouguang Yao; Yan Shen; Yu Tian; Qiqi Zhang."
+        ],
+        [
+          "Numerical study of desalination characteristics of flow-by type cation intercalation desalination cells with different structural parameters[J]. Ionics, 2023, 29(4): 1431-1446, Rui Liu; Qiqi Zhang; Shouguang Yao; Yan Shen."
+        ],
+        [
+          "Three-dimensional lattice Boltzmann simulation of reactive transport and ion adsorption processes in battery electrodes of cation intercalation desalination cells[J]. Separation and Purification Technology, 2022: 298: 121626, Rui Liu; Jianguo Luo; Shouguang Yao; Yihao Yang."
+        ],
+        [
+          "Pore-scale study of ion transport and intercalation processes of capacitive deionization cells with intercalation electrodes based on lattice Boltzmann method[J]. Desalination, 2022, 532:115718, Rui Liu; Shouguang Yao; Yan Shen."
+        ],
+        [
+          "Numerical simulation of the water desalination process based on a modified Gouy-Chapman-Stern (GCS) model for a membrane capacitive deionization (MCDI) unit[J]. International Journal of Electrochemical Science, 2022, 17: 220741, Rui Liu; Shouguang Yao; Yan Shen; Qiqi Zhang; Zhenyu Jiang."
+        ],
+        [
+          "Effect of Flow Configurations on the Desalination Performance of Symmetrical Desalination Battery with Intercalation Electrodes[J]. Journal of The Electrochemical Society, 2022, 169(12): 123501, Shouguang Yao; Rui Liu(通讯); Zhangtian Wu; Jianguo Luo; Qiqi Zhang."
+        ],
+        [
+          "Microscopic study of ion transport in the porous electrode of a desalination battery based on the lattice Boltzmann method[J]. New Journal of Chemistry, 2022, 46(4): 1516-1532, Shouguang Yao; Jianguo Luo; Rui Liu(通讯); Xiaoyu Shen; Xinyu Huang (IF=3.925)"
+        ],
+        [
+          "Influence of operation parameters and design parameters on desalination performance of Na-ion desalination battery[J]. Ionics, 2022, 28(4): 1791-1807, Shouguang Yao; Zhangtian Wu; Rui Liu(通讯); Qiqi Zhang"
+        ],
+        [
+          "Study on Ion Transport Mechanism of Zinc-Nickel Single-Flow Battery with Different Porous Electrode Structures based on Lattice Boltzmann Method[J]. Journal of The Electrochemical Society, 2022, 169(5): 050518, Jianguo Luo; Shouguang Yao; Rui Liu; Xin Kan; Yihao Yang; Jie Cheng."
+        ],
+        [
+          "Integrated design and optimization research of LNG cold energy and main engine exhaust heat utilization for LNG powered ships[J]. Case Studies in Thermal Engineering, 2022, 33: 101976, Shouguang Yao; Zijing Zhang; Yue Wei; Rui Liu"
+        ],
+        [
+          "Pore-scale study of capacitive charging and desalination process in porous electrodes and effects of porous structures[J]. Journal of Molecular Liquids, 2021, 332: 115863, Rui Liu; Li Chen; Shouguang Yao; Yan Shen."
+        ],
+        [
+          "Effects of different concentrations of Al2O3 nanoparticles and base fluid types on pool boiling heat transfer in copper foam with bottom condensed reflux[J]. International Journal of Thermal Sciences, 2021, 163: 106833, Rui Liu; Zecheng Teng; Shouguang Yao; Jingya Xu; Yindong Song."
+        ],
+        [
+          "Pore Scale Study of Dynamic Adsorption Process in Capacitive deionization Porous Electrode Based on Lattice Boltzmann Method[J], International Journal of Electrochemical Science, 2021, 16(8): 210835. Yao, Shouguang; Ding, Xi; Ji, Yi; Kan, Xin; Liu, Rui."
+        ],
+        [
+          "Pore-scale investigation on ion transport and transfer resistance in charged porous media with micro-macro structure[J]. Journal of Molecular Liquids, 2020, 320: 114481, Rui Liu; Shouguang Yao; Yan Shen."
+        ],
+        [
+          "Transient simulation of porous cathodes of zinc-nickel single-flow batteries based on lattice Boltzmann method[J]. Journal of Energy Storage, 2020, 32: 101937, Rui Liu; Shouguang Yao; Likang Xu; Zeyi Sun; Jie Cheng."
+        ],
+        [
+          "Pore-scale study of dynamic ion adsorption process in porous electrodes of capacitive deionization using lattice Boltzmann method[J]. International Journal of Heat and Mass Transfer, 2019, 135: 769-781, Rui Liu; Shouguang Yao; Yu Li; Jie Cheng."
+        ],
+        [
+          "A couple approach for a conjugate heat transfer investigation of the shape-change effects in a composite nozzle[J]. Numerical Heat Transfer, Part A: Applications, 2015, 68(11): 1280-1305. Rui Liu; Xiong Chen; Changsheng Zhou; Yingkun Li."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权发明专利10余项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《流体力学与热工基础》"
+        ],
+        [
+          "《人机工程学》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "协助指导博士生3名"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年4月14日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPam7r6EEsAm9riN9-0yWgXbIFrYVcdUVSf3hLcj1iXs",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=IdHktlKxWUYLDTk6uFJKpw==&yxsh=vzUb2Xv4MT0=&zydm=COBJf0NuRzI="
+}

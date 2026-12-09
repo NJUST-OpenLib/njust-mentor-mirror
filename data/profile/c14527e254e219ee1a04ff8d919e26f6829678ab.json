@@ -1,0 +1,288 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陆正亮",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0825 航空宇航科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陆正亮"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽枞阳县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "112010115@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0825|航空宇航科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "微纳卫星总体设计，微纳卫星导航、制导与控制技术，航天器动力学与控制，姿轨控地面试验技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1. 2018.01-2022.06，南京理工大学机械工程学院讲师"
+        ],
+        [
+          "2.2022.06-2026.06，南京理工大学机械工程学院副研究员"
+        ],
+        [
+          "3.2026.06-至今，南京理工大学机械工程学院研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1.2012/09 - 2018/1，南京理工大学，机械工程，博士，导师：廖文和；"
+        ],
+        [
+          "2.2008/09-2012/06，南京理工大学，机械工程及自动化，学士。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1.2021年入选中国科协青年人才托举工程"
+        ],
+        [
+          "2.2025年入选国家级青年人才"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国宇航学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 作为核心骨干参与某重点型号研制，2670万；"
+        ],
+        [
+          "2. 作为核心骨干参与某重点地面试验系统项目建设，1165万；"
+        ],
+        [
+          "3. 作为核心骨干参与4项民用航天预研项目研究，近3000万；"
+        ],
+        [
+          "4. 主持某国防类基金项目，300万；"
+        ],
+        [
+          "5. 主持国家自然科学基金和江苏省自然科学基金，航天SAST基金等；"
+        ],
+        [
+          "6. 主持或参与军工科研院所委托的研制类项目多项；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Zhengliang Lu, Yuandong Hu, Wenhe Liao, Xiang Zhang. Modeling and Attitude Control of CubeSat Utilizing Moving Mass Actuators[J]. Advances in Space Research, 2021, 67(1): 521-530."
+        ],
+        [
+          "2. Zhengliang Lu, Yuandong Hu, Wenhe Liao, Xiang Zhang. Attitude Control of the Low Earth Orbit CubeSat Using a Moving Mass Actuator [J]. Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering, 2022, 236(10): 1999-2009."
+        ],
+        [
+          "3. Yuandong Hu, Zhengliang Lu, Wenhe Liao, and Xiang Zhang. Differential Aerodynamic Force-Based Formation Control of Nanosatellites Using Yaw Angle Deviation[J]. Journal of Guidance, Control, and Dynamic, 2021, 44(12): 2199-2213.(通讯作者)"
+        ],
+        [
+          "4. Xiaohua Zhang, Zhengliang Lu, Ling Keck Voon, Xiang Zhang, Wenhe Liao, Lim Wee Seng. Segmented Sliding Mode Control-Based CubeSat Rapid Attitude Manoeuvre in Low Magnetic Environment[J]. Aerospace Science and Technology, 2021, 117(1): 106924.(通讯作者)"
+        ],
+        [
+          "5. Haining Ma, Zhengliang Lu, Xiang Zhang, et al. Strong tracking central difference Kalman filter for CubeSat attitude estimation with status mutation[J]. Transactions of the Institute of Measurement and Control, 2021, 43(16): 3519-3530.(通信作者)"
+        ],
+        [
+          "6. Haining Ma, Zhengliang Lu, Xiang Zhang,et al. Multiplicative modified Rodrigues-parameters-based strong tracking unscented Kalman filter for satellite attitude estimation[J]. Measurement Science and Technology, 2022, 33(4): 045004.(通信作者)"
+        ],
+        [
+          "7. Yuandong Hu, Zhengliang Lu, K.V. Ling, Wenhe Liao, Xiang Zhang. Multiplexed MPC attitude control of a moving mass satellite using dual-rate piecewise affine model[J]. Aerospace Science and Technology, 2022, 128: 107778."
+        ],
+        [
+          "8. Yuandong Hu, Zhengliang Lu, K.V. Ling, Wenhe Liao, Xiang Zhang. Robust multiplexed piecewise affine MPC-based decentralized control of multi-satellite formations using aerodynamic forces[J]. IEEE Transactions on Aerospace and Electronic Systems, 2023, 5(59): 6215-6232.(共同一作)"
+        ],
+        [
+          "9. Ling Zhao, Zhengliang Lu, Wenhe Liao, Tingting Liu, K.V. Ling, Kan Zheng. Fault-tolerant control for satellite autonomous rendezvous with quality characteristics and actuator uncertainties[J]. Aerospace Science and Technology, 2024, 150: 109182."
+        ],
+        [
+          "10. Yuandong Hu, Zhengliang Lu, and Wenhe Liao. Filter observer-based attitude control for moving mass satellites under strong aerodynamic torques[J]. Space: Science & Technology, 2025."
+        ],
+        [
+          "11. Ling Zhao, Zhengliang Lu, K.V. Ling, Kan Zheng, Wenhe Liao. Multi-rate cascade spacecraft attitude-orbit integrated state estimation and control framework based on MHE and PWA-MPC[J]. IEEE Transactions on Aerospace and Electronic Systems, 2025, 61(4): 9990-10007.（共同一作）"
+        ],
+        [
+          "12. 胡远东，陆正亮，廖文和，张翔. 低轨多星编队的相对运动差分气动控制[J]. 控制理论与应用, 2024, 41(10): 1801-1810. (通信作者)"
+        ],
+        [
+          "13. 盛一鸣，陆正亮，胡远东，郑侃，廖文和. 入射光准直角对模拟式太敏的影响与精度补偿[J]. 系统工程与电子技术, 2024, 46(8): 2798-2806.(通信作者)"
+        ],
+        [
+          "14. 陆正亮，谢昊东，倪涛，许浩. 微纳卫星变轨机动段姿态复合控制技术研究[J]. 北京航空航天大学学报, 2025，51(12):4125-4135."
+        ],
+        [
+          "15. 陆正亮，李镓彤，胡远东，廖文和. 低轨质量矩航天器姿态动力学与气动补偿控制[J]. 系统工程与电子技术, 2025, 47(6): 1975-1984."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1.陆正亮，胡远东，廖文和，周雪霁，张翔. 一种快速自旋小卫星着陆器及其着陆方法[P]. 中国，发明专利，授权，ZL202010475657.9, 2022-03-18."
+        ],
+        [
+          "2. 陆正亮，刘昕铖，孙立刚等. 一种适用于微纳卫星大角速率消旋的磁阻尼控制方法[P]. 中国，发明专利，授权，ZL202210851877.6, 2023-5-5."
+        ],
+        [
+          "3. 陆正亮，宫玺，王智亮等. 一种验证空间低冲击发射与可靠性附着的地面试验方法[P]. 中国，发明专利，授权，ZL202210563675.1, 2023-06-02."
+        ],
+        [
+          "4. 陆正亮，刘锦澳，孙立刚等. 一种立方星零动量姿态控制系统结构的设计方法[P]. 中国，发明专利，授权，ZL2022210851880.8, 2023-05-05."
+        ],
+        [
+          "5. 王智亮，陆正亮，廖文和等. 一种释放微纳卫星载荷的解锁装置[P]. 中国，发明专利，授权，ZL202210519457.8, 2023-05-05."
+        ],
+        [
+          "6. 廖文和，陆正亮，谈曾巧等. 一种面向空间在轨服务的失稳航天器附着式消旋方法[P]. 中国，发明专利，授权，ZL202210851878.0, 2023-04-18."
+        ],
+        [
+          "7. 程浩然，陆正亮，廖文和等. 一种用于失稳航天器的附着式消旋载荷系统[P]. 中国，发明专利，授权，ZL202210519460.X, 2023-05-05."
+        ],
+        [
+          "8. 陆正亮，章馨月，程健然，何抒恩，徐伟健，张翔，廖文和. 一种微纳卫星变轨机动段姿态复合控制方法[P]. 中国，发明专利，授权， ZL202410454424.9, 2025-11-11."
+        ],
+        [
+          "9. 陆正亮，马冰洁，廖文和，傅腾飞，胡远东，张翔，郑侃. 一种基于阵列固推动力的空间快速抵近在线制导方法[P]. 中国，发明专利，受理， CN202511162118.9, 2025-08-19."
+        ],
+        [
+          "10. 陆正亮，盛一鸣，胡远东，廖文和，张翔，郑侃. 国防专利[P]. 中国，发明专利，受理， CN 202518110541.9, 2025-07-28."
+        ],
+        [
+          "11. 陆正亮，廖雯婷，廖文和，程浩然，胡远东，张翔，郑侃. 国防专利[P]. 中国，发明专利，受理， CN202518110548.0, 2025-07-28."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1. 本科生和研究生课程各1项；"
+        ],
+        [
+          "2. 每年指导1~2组科研训练课题，3~4名本科毕业设计。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1.协助指导博士生共计10人，已毕业5人，其中2人学位论文外审成绩全优，1人获评校优秀博士学位论文，毕业学生中1人经我校博士后阶段培养已留校任副教授，1人赴新加坡南洋理工大学卫星中心任助理研究员，其余3人全部投身航天领域工程总体单位；"
+        ],
+        [
+          "2.指导硕士生共计16名，其中已顺利毕业7人，其中1人获得国家奖学金，2人获得优秀研究生称号。已毕业学生大部分投身于航天科技、航空工业等重点军工行业。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队由廖文和教授领衔，是南理工科技创新团队，主要从事微纳卫星设计与研制工作，承担了多项国家重大重点课题。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月23日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLJc0W7cPogwk6dLK!vRnWLPMdOtCpgjnCEU0!EDQ3!Q",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=AVtJF9P4m7ncPY75LtJgVA==&yxsh=h0hmWxvmvA0=&zydm=3Irxp9QFS9M="
+}

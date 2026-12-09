@@ -1,0 +1,282 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "尹维",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "尹维"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1994年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖北洪湖市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "viviaptx4869@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.scilaboratory.com/CORR.html"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算光学三维成像；立体视觉；结构光投影三维测量；深度学习；"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024年6月至今 南京理工大学，电子工程与光电技术学院，副研究员"
+        ],
+        [
+          "2022年2月-2024年6月 南京理工大学，电子工程与光电技术学院，紫金博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2016年9月-2022年1月 南京理工大学，光学工程专业，博士，导师：左超"
+        ],
+        [
+          "2012年9月-2016年6月 华中科技大学武昌分校（现为武昌首义学院），光电信息工程专业，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "学术获奖："
+        ],
+        [
+          "2025年 中中国十大光学产业技术-光学类，全国6项"
+        ],
+        [
+          "2024年 江苏省光学学会青年光学科技奖（高校科技人员类），全省5人"
+        ],
+        [
+          "2023年 中国光学工程学会技术发明一等奖（排名5/6）"
+        ],
+        [
+          "2023年 中国光学工程学会创新论文奖（原光学工程优博论文），全国6人"
+        ],
+        [
+          "2023年 中国光学工程学会“金燧奖”中国光电仪器品牌榜银奖（排名3/8）"
+        ],
+        [
+          "人才称号："
+        ],
+        [
+          "2025年 江苏省科技副总"
+        ],
+        [
+          "2025年 全球前2%顶尖科学家“年度影响力榜单”"
+        ],
+        [
+          "2024年 江苏省“333高层次人才培养工程”中青年科学技术带头人（第三层次）"
+        ],
+        [
+          "2023年 全球前2%顶尖科学家“年度影响力榜单”"
+        ],
+        [
+          "2022年 江苏省卓越博士后计划"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "学术任职："
+        ],
+        [
+          "2026年至今 中国激光杂志社第四届青年编辑委员会，委员"
+        ],
+        [
+          "2026年至今 高质量科技期刊（T2）《激光与光电子学进展》，青年编委"
+        ],
+        [
+          "2024年至今 中国图象图形学学会（CSIG）三维成像与显示专委会，委员"
+        ],
+        [
+          "会议任职："
+        ],
+        [
+          "2026年 第六届光子学与光学工程国际会议（icPOE 2026），专题六委员"
+        ],
+        [
+          "2026年 人工智能与先进自主系统国际学术会议（AIAAS 2026），专题二十四主席"
+        ],
+        [
+          "2025年 光通信技术与光学信息处理及应用学术会议，学术委员"
+        ],
+        [
+          "2025年 中国仪器仪表学会图像科学与工程分会2025学术大会暨学术报告会会议，学术委员会委员、专题一主席"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 科技部国家重点研发计划项目课题，2022.11-2025.10，1388万元（国拨428万元），课题主持人，已结题"
+        ],
+        [
+          "[2] 国家自然科学基金面上项目，2026.01-2029.12，50万元，项目主持人"
+        ],
+        [
+          "[3] 国家自然科学基金青年基金项目，2023.01-2025.12，30万元，项目主持人，已结题"
+        ],
+        [
+          "[4] 南京理工大学青年人才培育专项（自然科学B类）项目，2025.06-2028.06，20万元，项目主持人"
+        ],
+        [
+          "[5] 江苏省产学研合作项目，2025.01-2026.12，30万元，项目主持人"
+        ],
+        [
+          "[6] 企业横向项目，高性能结构光投影三维传感技术开发，2025.05-2028.05，30万元，项目主持人"
+        ],
+        [
+          "[7] 江苏省卓越博士后计划项目，2022.11-2024.02，30万元，项目主持人，已结题"
+        ],
+        [
+          "[8] 中国博士后科学基金第16批特别资助（站中）项目，2023.07-2024.02，18万元，项目主持人，已结题"
+        ],
+        [
+          "[9] 中国博士后科学基金第71批面上资助二等项目，2022.06-2024.02，8万元，项目主持人，已结题"
+        ],
+        [
+          "[10] 南京理工大学青年人才培育专项（自然科学C类）项目，2022.06-2024.02，5万元，项目主持人，已结题"
+        ],
+        [
+          "[11] 国家自然科学基金重大科研仪器研制项目，2023.01-2027.12，780.8万元，项目骨干"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表论文情况详见https://scholar.google.com/citations?user=Xtr2sgoAAAAJ&hl=zh-CN"
+        ],
+        [
+          "第一作者\n[1] W. Yin, Y. Che, X. Li, M. Li, Y. Hu, S. Feng, E.Y. Lam, Q. Chen, C. Zuo. Physics-informed deep learning for fringe pattern analysis. Opto-Electronic Advances, 7(1), 230034 (2024). (Cover Feature, IF: 15.3, ESI Highly Cited Paper)\n[2] W. Yin, H. Zhao, Y. Ji, Z. Deng, Z. Jin, S. Feng, X. Zhang, H. Wang, Q. Chen, C. Zuo. High-resolution, wide-field-of-view, and real-time 3D imaging based on spatial-temporal speckle projection profilometry with a VCSEL projector array. ACS Photonics, 11(2), 498–511(2024). (IF: 6.5)\n[3] W. Yin, L. Yin, X. Yang, S. Feng, X. Zhang, H. Wang, Q. Chen, C. Zuo. Fast and long-range 3D shape measurement using reference-phase-based number-theoretical temporal phase unwrapping with a MEMS projector. Optics and Lasers in Engineering, 186, 108781 (2025).\n[4] W. Yin, Y. Ji, J. Chen, R. Li, S. Feng, Q. Chen, B. Pan, Z. Jiang, C. Zuo. Initializing and accelerating Stereo-DIC computation using semi-global matching with geometric constraints. Optics and Lasers in Engineering, 172, 107879 (2024).\n[5] W. Yin, L. Cao, H. Zhao, Y. Hu, S. Feng, X. Zhang, D. Shen, H. Wang, Q. Chen, C. Zuo. Real-time and accurate monocular 3D sensor using the reference plane calibration and an optimized SGM based on opencl acceleration. Optics and Lasers in Engineering, 165, 107536 (2023).\n[6] 尹维，李明雨，胡岩，冯世杰，张晓磊，王槐，陈钱，左超. 基于VCSEL投影阵列的散斑结构光三维成像技术及其传感器设计. 激光与光电子学进展，60(8): 0811014 (2023). (Cover Feature)\n[7] W. Yin, Y. Hu, S. Feng, L. Huang, Q. Kemao, Q. Chen, C. Zuo. Single-shot 3D shape measurement using an end-to-end stereo matching network for speckle projection profilometry. Optics Express, 29(9): 13388-13407 (2021). (Google Scholar引用47次)\n[8] W. Yin, J. Zhong, S. Feng, T. Tao, J. Han, L. Huang, Q. Chen, C. Zuo. Composite deep learning framework for absolute 3D shape measurement based on single fringe phase retrieval and speckle correlation. Journal of Physics: Photonics, 2(4): 045009 (2020). (Google Scholar引用19次)\n[9] W. Yin, Q. Chen, S. Feng, T. Tao, L. Huang, M. Trusiak, A. Asundi, C. Zuo. Temporal phase unwrapping using deep learning. Scientific Reports, 9(1): 1-12 (2019). (Google Scholar引用135次)\n[10] W. Yin, S. Feng, T. Tao, L. Huang, M. Trusiak, Q. Chen, C. Zuo. High-speed 3D shape measurement using the optimized composite fringe patterns and stereo-assisted structured light system. Optics Express, 27(3): 2411-2431 (2019). (Google Scholar引用108次)\n[11] W. Yin, C. Zuo, S. Feng, T. Tao, Y. Hu, L. Huang, J. Ma, Q. Chen. High-speed three-dimensional shape measurement using geometry-constraint-based number-theoretical phase unwrapping. Optics and Lasers in Engineering, 115: 21-31 (2019). (Google Scholar引用61次)\n[12] W. Yin, S. Feng, T. Tao, L. Huang, S. Zhang, Q. Chen, C. Zuo. Calibration method for panoramic 3D shape measurement with plane mirrors. Optics Express, 27(25): 36538-36550 (2019). (Cover Feature, Google Scholar引用39次)"
+        ],
+        [
+          "共同作者\n[1] C. Zuo, S. Feng, L. Huang, T. Tao, W. Yin, Q. Chen. Phase shifting algorithms for fringe projection profilometry: A review. Optics and Lasers in Engineering, 109: 23-59 (2018). (Most Cited (1st) Articles of OLEN 2018-, Most Downloaded Articles of OLEN 2018-, ESI Highly Cited Paper, Hot Paper, Google Scholar引用967次)\n[2] C. Zuo, J. Qian, S. Feng, W. Yin, Y. Li, P. Fan, J. Han, K. Qian, Q. Chen. Deep learning in optical metrology: a review. Light: Science & Applications, 11(1), 39 (2022). (Cover Feature, Most Downloaded (1st) Articles of LSA, ESI Highly Cited Paper, Hot Paper, Google Scholar引用385次)\n[3] S. Feng, Q. Chen, G. Gu, T. Tao, L. Zhang, Y. Hu, W. Yin, C. Zuo. Fringe pattern analysis using deep learning. Advanced Photonics, 1(2): 025001 (2019). (Cover Feature, Most Downloaded/Cited (1st) Articles of AP 2019-, Most popular paper of metrology category f SPIE, ESI Highly Cited Paper, Hot Paper, Google Scholar引用355次)\n[4] S. Feng, C. Zuo, L. Zhang, T. Tao, Y. Hu, W. Yin, J. Qian, Q. Chen. Calibration of fringe projection profilometry: A comparative review. Optics and Lasers in Engineering, 143, 106622 (2021). (Most (2nd) Downloaded Articles of OLEN 2021, ESI Highly Cited Paper, Google Scholar引用180次)\n[5] S. Feng, C. Zuo, W. Yin, G. Gu, Q. Chen. Micro deep learning profilometry for high-speed 3D surface imaging. Optics and Lasers in Engineering, 121: 416-427 (2019). (Google Scholar引用110次)\n[6] S. Feng, C. Zuo, L. Zhang, W. Yin, Q. Chen. Generalized framework for non-sinusoidal fringe analysis using deep learning. Photonics Research, 9(6), 1084-1098 (2021). (ESI Highly Cited Paper, Hot Paper, Google Scholar引用88次)\n[7] Y. Hu, Q. Chen, Y. Zhang, S. Feng, T. Tao, H. Li, W. Yin, C. Zuo. Dynamic microscopic 3D shape measurement based on marker-embedded Fourier transform profilometry. Applied Optics, 57 (4), 772-780 (2018). (Google Scholar引用35次)\n[8] S. Liu, L. Yin, W. Yin, Y. Zhang, C. Zuo. Single-Shot 360-Degree Cranial Deformity Detection System Using Digital Image Correlation. Journal of Beijing Institute of Technology, 31 (2), 131-139 (2022).\n[9] 左超, 张晓磊, 胡岩, 尹维, 沈德同, 钟锦鑫, 郑晶, 陈钱. 3D真的来了吗?——三维结构光传感器漫谈. 红外与激光工程，49 (3), 0303001 (2020). (Cover Feature, Google Scholar引用73次)\n[10] 冯世杰, 左超, 尹维, 陈钱. 深度学习技术在条纹投影三维成像中的应用. 红外与激光工程，49 (3), 0303018 (2020). (Google Scholar引用19次)\n[11] 钟锦鑫, 尹维, 冯世杰, 陈钱, 左超. 基于深度学习的散斑投影轮廓术. 红外与激光工程，49 (6), 20200011 (2020). (Google Scholar引用12次)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "已授权发明专利清单："
+        ],
+        [
+          "[1] 美国发明专利《Calibration method for fringe projection systems based on plane mirrors》，已授权，第二专利发明人（导师为第一专利发明人），US011808564B2。\n[2] 国家发明专利《一种基于OPENCL的单目立体匹配及加速的方法》，已授权，第二专利发明人（导师为第一专利发明人），ZL202010984260.2。\n[3] 国家发明专利《一种基于深度学习的端到端散斑投影三维测量方法》，已授权，第一专利发明人，ZL202010982857.3。\n[4] 国家发明专利《一种视差图错误点识别与校正方法》，已授权，第一专利发明人，ZL202010982861.X。\n[5] 国家发明专利《一种基于相位信息导向的立体相位展开方法》，已授权，第一专利发明人，ZL202010982859.2。\n[6] 国家发明专利《基于数字散斑相关的快速三维人头测量方法》，已授权，第二专利发明人（导师为第一专利发明人），ZL202010721959.X。\n[7] 国家发明专利《一种基于复合编码的高效立体相位展开方法》，已授权，第一专利发明人，ZL202010982858.8。\n[8] 国家发明专利《一种用于三维人头模型测量的散斑图案头套设计方法》，已授权，第二专利发明人（导师为第一专利发明人），ZL202010721120.6。\n[9] 国家发明专利《基于相位级次代价滤波的鲁棒立体相位展开方法》，已授权，第一专利发明人，ZL202010721798.4。\n[10] 国家发明专利《基于平面反射镜的360°三维人头测量方法》，已授权，第二专利发明人（导师为第一专利发明人），ZL202010721135.2。\n[11] 国家发明专利《基于学习的条纹相位恢复和散斑相关的三维测量方法》，已授权，第一专利发明人，ZL202010721119.3。\n[12] 国家发明专利《一种基于反射镜的条纹投影系统标定方法》，已授权，第二专利发明人（导师为第一专利发明人），ZL201910734477.5。\n[13] 国家发明专利《一种基于深度学习的条纹投影时间相位展开方法》，已授权，第二专利发明人（导师为第一专利发明人），ZL201811149287.9。\n[14] 国家发明专利《一种基于平面反射镜的物体全方位三维测量方法》，已授权，第三专利发明人，ZL201910880050.6。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "从2022年起，主要负责指导实验室的硕士研究生10余名、博士研究生1名；另外每年指导本科毕设1-2名。从2025年起，获得硕士生导师资格，开始招收硕士研究生。"
+        ],
+        [
+          "[1] 研究生国家奖学金5人次，陈俊彤，车宇轩，季逸凡、赵航、尹龙"
+        ],
+        [
+          "[2] 2024江苏大学生创新大赛（2024）高教主赛道一等奖，陈文武、赵航、尹龙、伍玲驰、丁坤梅、杨胥"
+        ],
+        [
+          "[3] 2025中国国际大学生创新大赛（2025）研究生创意组全国金奖，指导教师：左超、尹维、冯世杰"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本人所在的南京理工大学智能计算成像实验室是南京理工大学“光谱成像与信息处理”科研团队的一个分支方向。实验室所依托的学科平台包括江苏省光谱成像与智能感知重点实验室，教育部高维信息智能感知与系统重点实验室，近程高速目标探测技术国防重点学科实验室等6个高层次研究平台以及科技部图像测量技术研究国家示范型国际科技合作基地，教育部先进光电探测成像理论与技术“111计划”创新引智基地2个高层次国际合作交流平台，实验室已先后已投入3500万元建设先进的硬件实验平台，为科学研究、工程应用、人才培养和国际交流提供了重要保障。\n近年来，本人所在团队承担国家重点研发计划课题、国家自然科学基金重点项目、国家自然科学基金优秀青年基金项目、江苏省基础前沿引领专项等二十余项国家/国防/部省级高水平研究课题。现有实验室面积2000多平方米，包括100平米千级超净间，具备共聚焦显微镜、全息层析显微镜、全电动活细胞工作站、超高速摄像机、科研级EMCCD/SCMOS、各类空间光调制器等大型仪器及其配套设备200余台/套，建成了与国际前沿接轨的现代化高水平实验平台。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月25日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDRUet1qozMpcTnRywqRK!eMUdQ5jF5uRWqleb!J-EMp",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=NaAWQX7drYm3BgsVMC0tKQ==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

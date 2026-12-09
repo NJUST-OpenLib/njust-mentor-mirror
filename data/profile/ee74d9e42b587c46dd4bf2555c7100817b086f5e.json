@@ -1,0 +1,270 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "周庆",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0810 信息与通信工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周庆"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1994年2月"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhouqing@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "Nanjing University of Science and Technology, No.2"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022-07 至今 南京理工大学 电子工程与光电技术学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2019-09 至 2022-06， 武汉大学，信号与信息处理，博士"
+        ],
+        [
+          "2016-09 至 2019-06， 武汉大学， 空间物理学， 硕士"
+        ],
+        [
+          "2012-09 至 2016-06， 武汉大学， 电波传播与天线， 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省通信学会科学技术奖（2025年度） 一等"
+        ],
+        [
+          "第十三届研究生电子设计竞赛暨第二十一届中国研究生电子设计竞赛校内选拔赛 二等"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金，青年基金，62601388， 基于Bragg散射微多普勒效应的超高频雷达河流流速流量鲁棒反演算法研究，2027-01 至 2029.12，30万元，在研，主持"
+        ],
+        [
+          "2. 江苏省科学技术厅，省基础研究计划，BK20251461，海面舰船尾迹对海洋状态参数扰动机理与识别算法研究，2025-09 至 2028-08， 20万元， 在研， 主持"
+        ],
+        [
+          "3. 南京理工大学， 自主科研专项，X波段航海雷达海面暗弱尾迹遥测机理与方法研究，2024-08 至 2026-08， 10万元，在研， 主持"
+        ],
+        [
+          "4. 南京理工大学，自主科研专项，复杂海况下高轨星载SAR舰船回波表征与成像研究，2026-06 至 2028-06，20万元，在研，参与"
+        ],
+        [
+          "5. 南京理工大学，自主科研专项，面向软跌倒检测的MIMO雷达人体动作识别方法研究，2023-08 至 2025-08，10万元，结题，参与"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "一作及通讯："
+        ],
+        [
+          "[1] Zhou Q, Qian Z, Wang D, et al. A robust inversion method for cross-sectional river surface flow velocity with zonal adaptive multiangle pairing using UHF streamflow radar[J]. IEEE Transactions on Geoscience and Remote Sensing, 2026, 64: 1-14. （SCI一区Top）"
+        ],
+        [
+          "[2] Zhou Q, Qian Z, Jiang L, et al. Enhanced Channel-Optimized Particle Swarm Optimization Based Uniform Linear Array Self-Calibration Method for UHF Streamflow Radar[J]. IEEE Transactions on Antennas and Propagation, 2026. (SCI一区TOP)"
+        ],
+        [
+          "[3] Zhou Q, Tong L, Hong H, et al. Compensation of Ionospheric Phase Distortion in HF Hybrid Sky-Surface Wave Radar Using Piecewise Polynomial Phase Modeling Method[J]. IEEE Transactions on Geoscience and Remote Sensing, 2024, 62: 1-14. （SCI一区TOP）"
+        ],
+        [
+          "[4] Zhou Q, Zhang L, Li M, et al. Floating-Platform High-Frequency Hybrid Sky-Surface Wave Radar: Simulations and Experiments[J]. IEEE Transactions on Antennas and Propagation, 2022, 70(4): 3112-3117. （SCI一区TOP）"
+        ],
+        [
+          "[5] Zhou Q, Bai Y, Zhu X, et al. Spreading Sea Clutter Suppression for High-Frequency Hybrid Sky-Surface Wave Radar Using Orthogonal Projection in Spatial-Temporal Domain[J]. Remote Sensing, 2024, 16(13): 2470. （SCI二区）"
+        ],
+        [
+          "[6] Zhou Q, Zheng H, et al. Fractional Fourier transform-based radio frequency interference suppression for high-frequency surface wave radar[J]. Remote Sensing, 2019, 12(1): 75. （SCI二区）"
+        ],
+        [
+          "[7] Zhou Q, Yue X, et al., Correction of ionospheric distortion on HF hybrid sky-surface wave radar calibrated by direct wave [J]. Radio Science, 2019, 54(5): 380-396."
+        ],
+        [
+          "[8] Zhou Q, Zheng H, Li M, et al. Characteristics of First Order Sea Clutter for High Frequency Hybrid Sky Surface Wave Radar[C], 2020 IEEE International Conference on Computational Electromagnetics (ICCEM). IEEE, Singapore, 2020: 121-123."
+        ],
+        [
+          "[9] Qian Z, Zhou Q, Jiang L, et al. Self-Calibration Algorithm for Amplitude-Phase Errors in UHF Radar Arrays Based on Enhanced Channel Optimization Particle Swarm Optimization Algorithm[C]//2025 Asia-Pacific Microwave Conference (APMC). IEEE, 2025: 1-3. (通讯)"
+        ],
+        [
+          "[10] Jiang L, Zhou Q, Qian Z, et al. Kriging-Based Surface Flow Correction for UHF Radar Measurements[C]//IET International Radar Conference 2025, 2025: 3276-3279. (通讯)"
+        ],
+        [
+          "[11] Jiang L, Zhou Q, et al., Multitaper Spectral Estimation Based on Burg Band Prediction Error Weighting for UHF Hydrological Radar Flow Velocity Measurement, 2026 23rd European Radar Conference (EuRAD), London, United Kingdom, 2026, pp. 473-476, doi: 10.23919/EuRAD69232.2026.11747563. (通讯)"
+        ],
+        [
+          "其他"
+        ],
+        [
+          "[1] Zhang C, Ding C, Zhao, H, Zhou Q, et al., Any-Position Any-Direction Human Activity Recognition With Motion-Driven Data Generation Method via Monostatic Radar[J]. IEEE Internet of Things Journal, vol. 13, no. 8, pp. 15646-15664."
+        ],
+        [
+          "[2] Ding C, Chen, Z, Jia Y, Zhao H, Zhou Q, et al., Nonline-of-sight unknown multipul human targets method via FMCW radar[J]. IEEE Transactions on Microwave Theory and Techniques, vol. 73, no. 12, pp. 9748-9760."
+        ],
+        [
+          "[3] Ding C, Weng J, Zhao, H, Zhou Q, et al., Omnidirectional Human Activity Recognition With Spatial–Temporal Trajectory-Based Compensation Using Monostatic MIMO Radar[J]. IEEE Transactions on Microwave Theory and Techniques, 1-13."
+        ],
+        [
+          "[4] Zhao H, Ding C, Xue B, Ma Y, Zhou Q, et al., Radar-based Non-contact Obstructive Apnea and Hypopnea Event Detection Using Quadrature-Temporal Point Clouds with Modified PointNet[J]. IEEE Sensors Journal, 25-13."
+        ],
+        [
+          "[5] Wang Q, Chen Z, Zhou Q, et al. Mitigation of radio frequency interference in HFSWR using fractional Fourier transform based filtering algorithms[J]. IEEE Geoscience and Remote Sensing Letters, 2020, 18(2): 261-265."
+        ],
+        [
+          "[6] Li Y, Yue X, Wu X, Zhang L, Zhou Q, et al. A higher-order singular value decomposition-based radio frequency interference mitigation method on highfrequency surface wave radar[J]. IEEE Transactions on Geoscience and Remote Sensing, 2019, 58(4): 2770-2781."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《雷达信号分析与处理》电子工业出版社 ISBN 978-7-121-51505-7"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请发明专利9项，授权3项。"
+        ],
+        [
+          "（1）周庆；吴珍妮；朱晓华；洪弘；一种基于超高频雷达的河流流量检测系统及方法，2026-03-30，中国，CN202610402740.0（专利）"
+        ],
+        [
+          "（2）周庆；姜林汛；朱晓华；一种基于超高频水文雷达的非稳态流场重建方法，2026-06-12，中国，CN202610847878.1（专利）"
+        ],
+        [
+          "（3）周庆；姜林汛；朱晓华；一种基于超高频水文雷达的短时Bragg频谱估计方法，2026-06-12，中国，CN2026108478796（专利）"
+        ],
+        [
+          "（4）周庆；钱治城；朱晓华；洪弘；一种基于 RAMPJI 的单站超高频雷达河流断面表面流速反演方法, 2026-03-06, 中国, CN202610270424.2 (专利)"
+        ],
+        [
+          "（5）周庆; 钱治城; 朱晓华; 洪弘; 一种基于 MSCO-PSO 的超高频雷达阵列幅相误差校准方法, 2026-03-06, 中国, CN202610270428.0 (专利)"
+        ],
+        [
+          "（6）周庆；孙文韬；一种基于垂测仪修正的电离层建模方法，2025-03-20，中国，CN202510329712.6（专利）"
+        ],
+        [
+          "（7）周庆; 李宪金; 朱晓华; 丁传威; 赵恒; 一种基于 QPS 数值射线追踪和多目标优化的高频天地波雷达电离层电子浓度反演方法, 2025-12-19, 中国, CN202411348572.9 (专利授权)"
+        ],
+        [
+          "（8）周庆; 何明涛; 朱晓华; 白雨凡; 一种基于空时域级联处理的高频天地波雷达海杂波抑制方法, 2025-10-21, 中国, CN202411348570X (专利授权)"
+        ],
+        [
+          "（9）周庆; 白雨凡; 丁传威; 赵恒; 薛彪; 基于APES的空时正交投影天地波雷达海杂波抑制方法, 2023-10-13, 中国, CN202311322345.4 (专利授权)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲《信号与系统》本科生课程"
+        ],
+        [
+          "主讲《雷达信号分析》研究生课程"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "现指导硕士研究生8人，博士研究生1人（截止到2026年）；"
+        ],
+        [
+          "指导硕士生已毕业6人（截止到2026年）"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在团队由朱晓华教授（型号项目副总师）和洪弘教授（国家级领军人才）共同领导，是国内近程高速目标探测雷达研究的优势团队，承担了多项陆军型号装备项目。团队积极响应“军转民用”“军民融合”国家战略，深耕超近程人体目标感知领域十余年，在雷达生物医学传感方向处于国内领先地位，先后承担国家重点研发计划、国家科技支撑计划等多项国家级项目，形成了从硬件设计、软件算法到应用技术的全链路研究体系。"
+        ],
+        [
+          "本人近年来一直从事高频/超高频雷达水动力遥感方向的研究工作，在雷达海洋与河流环境遥感机理建模、非平稳信号处理及水动力参数反演等方面积累了丰富的理论与工程实践经验。在遥感领域发表高水平学术论文16篇，其中第一作者/通讯作者论文11篇（包括IEEE Transactions on Geoscience and Remote Sensing、IEEE Transactions on Antennas and Propagation、Remote Sensing等中科院一区、二区SCI期刊论文6篇）；申请国家发明专利9项，已授权3项。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月5日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KP7IIrpbd2C87MxoYpPHN2!fBOPgAbUwvOh!IkQoPNIV",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bCJteSd3RBz5Er!73zYWsA==&yxsh=nViOLrEun5w=&zydm=Ua!A8sJvASs="
+}

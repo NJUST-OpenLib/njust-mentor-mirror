@@ -1,0 +1,294 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王涛",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王涛"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年1月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wangtaoatnjust@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "图像处理、计算机视觉"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.07-至今，副教授，南京理工大学"
+        ],
+        [
+          "2017.07-2019.06，博士后，南京理工大学"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012.09-2017.03，博士，南京理工大学"
+        ],
+        [
+          "2008.09-2012.06，学士，南京理工大学"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "南京理工大学优秀硕士学术学位论文，2024"
+        ],
+        [
+          "全球校园人工智能算法精英大赛（江苏赛区）总决赛一等奖, 2024"
+        ],
+        [
+          "江苏省信息技术应用学会科学技术奖三等奖，2023"
+        ],
+        [
+          "全国大学生软件测试大赛省赛二等奖，2023"
+        ],
+        [
+          "江苏省科学技术奖二等奖,2022"
+        ],
+        [
+          "江苏省人工智能学会/南京理工大学优秀博士论文奖，2019"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省人工智能学会、计算机学会、信息技术应用学会专委会委员"
+        ],
+        [
+          "国际期刊审稿人：TIP、TNNLS、TMM、TII、PR、NEUCOM、KBS等"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持科研项目："
+        ],
+        [
+          "国家自然科学基金面上项目（2026-2029，医学病理图像智能化分析）"
+        ],
+        [
+          "国家自然科学基金面上项目（2022-2025）"
+        ],
+        [
+          "国家自然科学基金青年项目（2019-2021）"
+        ],
+        [
+          "江苏省自然科学基金青年项目（2018-2021）"
+        ],
+        [
+          "国家博士后创新人才支持计划（“博新计划”）"
+        ],
+        [
+          "国家博士后科学基金面上项目"
+        ],
+        [
+          "江苏省博士后科研资助计划"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Tao Wang, Haochen Li, Yuhui Zheng, Quansen Sun. One-Click-Based Perception for Interactive Image Segmentation. IEEE Transactions on Neural Networks and Learning Systems, 2024, 35(10): 13975-13989."
+        ],
+        [
+          "Tao Wang, Zexuan Ji, Jian Yang, Quansen Sun, Peng Fu. Global Manifold Learning for Interactive Image Segmentation. IEEE Transactions on Multimedia, 2021."
+        ],
+        [
+          "Tao Wang, Jian Yang, Zexuan Ji, Quansen Sun. Probabilistic Diffusion for Interactive Image Segmentation. IEEE Transactions on Image Processing, 2019, 28(1): 330-342."
+        ],
+        [
+          "Tao Wang, Zexuan Ji, Quansen Sun, Qiang Chen, Xiaoyuan Jing. Interactive multi-label image segmentation via robust multi-layer graph constraints. IEEE Transactions on Multimedia, 2016, 18(12):2358-2371."
+        ],
+        [
+          "Tao Wang, Shengzhe Qi, Jian Yang, Zexuan Ji, Quansen Sun, Qi Ge. Interactive Image Segmentation Based on Label Pair Diffusion.IEEE Transactions on Industrial Informatics, 2021, 17(1): 135-146."
+        ],
+        [
+          "Tao Wang, Quansen Sun, Qi Ge, Zexuan Ji, Qiang Chen, Guiyu Xia. Interactive Image Segmentation via Pairwise Likelihood Learning. Proceedings of the International Joint Conference on Artificial Intelligence (IJCAI), 2017, pp. 2957-2963."
+        ],
+        [
+          "Tao Wang, Zexuan Ji, Jian Yang, Quansen Sun, Xiaobo Shen, Zhenwen Ren, Qi Ge. Label group diffusion for image and image pair segmentation. Pattern Recognition, 2021."
+        ],
+        [
+          "Tao Wang, Quansen Sun, Zexuan Ji, Qiang Chen, Peng Fu. Multi-layer graph constraints for interactive image segmentation via game theory. Pattern Recognition, 2016, 55(C):28-44."
+        ],
+        [
+          "Tao Wang, Zexuan Ji, Quansen Sun, Qiang Chen, Qi Ge, Jian Yang. Diffusive likelihood for interactive image segmentation. Pattern Recognition, 2018, 79: 440-451."
+        ],
+        [
+          "Tao Wang, Shengzhe Qi, Zexuan Ji, Quansen Sun, Peng Fu, Qi Ge. Error-tolerant label prior for interactive image segmentation. Information Sciences, 2020, 538: 384-395."
+        ],
+        [
+          "Tao Wang, Zexuan Ji, Quansen Sun, Qiang Chen, Shengchen Yu, Wen Fan, Songtao Yuan, Qinghuai Liu. Label propagation and higher-order constraint-based segmentation of fluid-associated regions in retinal SD-OCT images. Information Sciences, 2016, 358:92-111."
+        ],
+        [
+          "指导学生发表论文："
+        ],
+        [
+          "Wang Y, Wang T, Shu X, et al. Structure-aware contrastive learning for glomerulus segmentation in renal pathology[J]. Image and Vision Computing, 2025: 105698."
+        ],
+        [
+          "Ren B., Zheng Y., Zheng Z., Ding J., Wang T.*.DBFAM: A dual-branch network with efficient feature fusion and attention-enhanced gating for medical image segmentation.Journal of Visual Communication and Image Representation,2025."
+        ],
+        [
+          "Kangpeng Hu, Quansen Sun, Yinghui Sun, Tao Wang*. Interactive Segmentation by Considering First-Click Intentional Ambiguity. Proceedings of the ACM International Conference on Multimedia (ACM MM), 2024, pp. 4823-4831."
+        ],
+        [
+          "Zongyuan Ding, Hongyuan Wang, Quansen Sun, Tao Wang*, Fuhua Chen. CSANet: Cross-self attention guided by semantic click embedding for interactive segmentation. Engineering Applications of Artificial Intelligence, 2024, 130: 107723."
+        ],
+        [
+          "Zhicheng Li, Tao Wang*, Chun Mei, Zhenyu Pei. Multi-branch U-net for Interactive Segmentation. IEEE Signal Processing Letters, 2024, 31: 974-978."
+        ],
+        [
+          "Yang Li, Tao Wang*, Zexuan Ji, Peng Fu, Xiaobo Shen, Quansen Sun. Spatiotemporal consistent selection-correction network for deep interactive image segmentation. Neural Computing and Applications, 2023, 35(13): 9725-9738."
+        ],
+        [
+          "Yuxiang Qian, Yang Xue, Tao Wang*. Deep interactive image segmentation based on region and Boundary-click guidance. Journal of Visual Communication and Image Representation, 2023, 92: 103797."
+        ],
+        [
+          "Zongyuan Ding, Tao Wang*, Quansen Sun, Fuhua Chen. Rethinking click embedding for deep interactive image segmentation. IEEE Transactions on Industrial Informatics, 2023, 19(1): 261-273."
+        ],
+        [
+          "丁宗元，孙权森，王涛*，王洪元.基于融合多尺度标记信息的深度交互式图像分割.计算机研究与发展，2021，58(8):1705-1717."
+        ],
+        [
+          "Zongyuan Ding, Tao Wang*, Quansen Sun, Qiongjie Cui, Fuhua Chen. A dual-stream framework guided by adaptive Gaussian maps for interactive image segmentation. Knowledge-Based Systems, 2021, 223: 107033."
+        ],
+        [
+          "Zongyuan Ding, Tao Wang*, Quansen Sun, Hongyuan Wang. Adaptive fusion with multi-scale features for interactive image segmentation. Applied Intelligence, 2021."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "Python程序设计；Python课程设计"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "2026拟招博士生1名，硕士生2-3名"
+        ],
+        [
+          "近五年共指导研究生14人，其中8人已顺利毕业（就职于高校、国家事业单位、华为 、微软、美团等），2人继续攻读博士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所属团队共有教师成员9名，主要研究方向包括：模式识别、机器学习、计算机视觉、空间载荷与遥感信息处理、图像处理与医学影像分析等。团队中在读博士研究生20余人，硕士研究生60余人。先后有2名博士研究生获得江苏省优秀博士学位论文，6名硕士研究生获得江苏省优秀硕士学位论文；2名博士研究生、1名硕士研究生获江苏省人工智能学会优秀博士/硕士学位论文。先后有20+研究生获得国家奖学金，3名研究生获得校长奖章。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年10月8日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KXxWcpyZFeXAqbx-8G-LP-UlKL3jy9APp8",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=be6p1Z7MqAZSjFG3EJi2fg==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

@@ -1,0 +1,238 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "曾悦",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "曾悦"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1994年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "邵阳市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zengyue@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210096"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫街道200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://yuezeng.cn/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向 1. 云/边缘计算、无服务器计算（Cloud/Edge Computing, Serverless Computing） 2. 高效大模型服务（Efficient LLM/MoE Serving） 3. 生成扩散与 VLA 模型（Diffusion and VLA Models） 4. 端侧/微型机器学习（On-Device/Tiny Machine Learning） 5. 智能体推理与服务（Agentic Inference and Serving） 招生信息 每年招收硕士研究生多名（名额充足），欢迎对以上研究方向感兴趣的同学发送简历给我：zengyue@njust.edu.cn。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024/04 - 至今",
+          "南京理工大学",
+          "计算机科学与工程学院",
+          "副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2019/09 - 2023/12",
+          "南京大学",
+          "计算机与技术学院",
+          "工学博士"
+        ],
+        [
+          "2016/09 - 2019/07",
+          "西南大学",
+          "电子信息与工程学院",
+          "工学硕士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "ICITES 最佳论文奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任中国计算机学会（CCF）分布式计算与系统专业委员会执行委员、CCF嵌入式系统专业委员会执行委员、江苏省计算机学会系统结构专业委员会委员，并入选《南京理工大学学报》第二届青年编委。"
+        ],
+        [
+          "曾担任ICIST 2026 Track Chair、CSDP 2026 Workshop Chair、ICFEICT 2025 Workshop Chair、ICITES 2025 Local Chair以及CCF ESTC 2024 Symposium Chair。 曾担任SIGCOMM 2022 Artifacts Program Committee Member，并担任ICDCS、ICA3PP、ICNC、IEEE AIMS、IEEE ICCC、IEEE FINE、IEEE MCSoC、MSN、ICITES等多个国际会议的TPC Member。"
+        ],
+        [
+          "长期担任多个国际会议和期刊的审稿人，包括ICML、ICLR、NeurIPS、ICDCS，以及IEEE TC、TMC、TPDS、TSC、ToN、TMM、TCOM、TCC、TSUSC、TII、TCCN、TNSM、IEEE IoT-J、Computer Networks、ACM CSUR等。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 国家省自然科学基金，青年基金，面向基础模型的边缘推理服务关键技术研究，62402226，2025.01-2027.12，在研."
+        ],
+        [
+          "[2] 江苏省自然科学基金，青年基金，BK20241453，2024.07-2026.06，在研."
+        ],
+        [
+          "[3] 中央高校基本科研业务费专项资助，基础研究专项，30924010817，2024.07-2026.06，在研."
+        ],
+        [
+          "[4] 南大软件新技术国家重点实验室，开放课题基金，KFKT2024B17，2024.06-2026.05，在研."
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "部分期刊论文"
+        ],
+        [
+          "[1] Yue Zeng, Junlong Zhou, Linhui Wang, Yong Xie, Baoliu Ye, Zhihao Qu, Pan Li, Song Guo, “ShBkDRL: Reliable Microservice Provision with Shared Backup in Dynamic Edge Computing,” IEEE Transactions on Computers (TC), Accepted, 2026. (CCF-A)"
+        ],
+        [
+          "[2] Yue Zeng, Jie Zhang, Song Guo, Baoliu Ye, Zhaihao Qu, Zicong Hong, Bin Tang, Jinyu Chen, Junlong Zhou, Jiaying Yu, “AFedLF: Adaptive Layer Freezing of Foundation Models in Heterogeneous Federated Learning,” IEEE Transactions on Mobile Computing (TMC), vol. 25, no. 4, pp. 5666-5682, 2026. (CCF-A)"
+        ],
+        [
+          "[3] Yue Zeng, Junlong Zhou, Baoliu Ye, Zhihao Qu, Song Guo, Tianjian Gong, Pan Li, “ExpertDRL: Request Dispatching and Instance Configuration for Serverless Edge Inference with Foundation Models,” IEEE Transactions on Mobile Computing (TMC), vol. 24, no. 9, pp. 8089-8104, 2025. (CCF-A)"
+        ],
+        [
+          "[4] Yue Zeng, Zhihao Qu, Song Guo, Baoliu Ye, Jie Zhang, Jing Li, Bin Tang, “SafeDRL: Dynamic Microservice Provisioning with Reliability and Latency Guarantees,” IEEE Transactions on Computers (TC), vol. 73, no. 1, pp. 235-248, 2024. (CCF-A)"
+        ],
+        [
+          "[5] Yue Zeng, Zhihao Qu, Song Guo, Bin Tang, Baoliu Ye, Jing Li, Jie Zhang, “RuleDRL: Reliability-Aware SFC Provisioning with Bounded Approximations in Dynamic Environments,” IEEE Transactions on Services Computing (TSC), vol. 16, no. 5, pp. 3651-3664, 2023. (CCF-A)"
+        ],
+        [
+          "[6] Yue Zeng, Baoliu Ye, Bin Tang, Sanglu Lu, Feng Xu, Song Guo, Zhihao Qu, “Mobility-aware Proactive Flow Setup in Software-Defined Mobile Edge Networks,” IEEE Transactions on Communications (TCOM), vol. 71, no. 3, pp. 1549-1563, 2023. (CCF-B)"
+        ],
+        [
+          "[7] Hengrui Cui, Zhihao Qu, Baoliu Ye, Bin Tang, Xinyu Wang, Yue Zeng, “Lightweight Adaptive Quantization Algorithms for Federated Learning with Heterogeneous Clients,” IEEE Transactions on Mobile Computing (TMC), 2025. (CCF-A)"
+        ],
+        [
+          "[8] Junpeng Ke, Junlong Zhou, Dan Meng, Yue Zeng, Xiangmou Qu, Song Guo, “JCSRC: Joint Client Selection and Resource Configuration for Energy-Efficient Multi-Task Federated Learning,” IEEE Transactions on Computers (TC), vol. 74, no. 12, pp. 4094-4108, 2025. (CCF-A)"
+        ],
+        [
+          "[9] Junlong Zhou, Xiangpeng Hou, Yue Zeng, Peijin Cong, Weiming Jiang, Song Guo, “Quality of Experience and Reliability-Aware Task Offloading and Scheduling for Multi-User Mobile-Edge Computing Systems,” IEEE Transactions on Services Computing (TSC), vol. 18, no. 3, pp. 1683-1696, 2025. (CCF-A)"
+        ],
+        [
+          "[10] Jing Li, Song Guo, Weifa Liang, Jianping Wang, Quan Chen, Yue Zeng, Baoliu Ye, Xiaohua Jia, “Digital Twin-Enabled Service Provisioning in Edge Computing via Continual Learning,” IEEE Transactions on Mobile Computing (TMC), vol. 23, no. 6, pp. 7335-7350, 2024. (CCF-A)"
+        ],
+        [
+          "部分会议论文"
+        ],
+        [
+          "[1] Qianpiao Ma, Xiaozhu Song, Junlong Zhou, Yue Zeng, Jianchun Liu, Huaqing Tu, “Scaling Synthetic-Image Pre-Training for Federated Fine-Tuning of Large Vision Models,” International Conference on Parallel Processing (ICPP), 2026. (CCF-B)"
+        ],
+        [
+          "[2] Haoqiu Luo, Youling Zeng, Yufan Shen, Yue Zeng, Liying Li, Qianpiao Ma, Peijin Cong, Junlong Zhou, “Joint Optimization of Video Recommendation and Cooperative Edge Caching for Maximizing Profit,” IEEE/ACM International Symposium on Quality of Service (IWQoS), 2026. (CCF-B)"
+        ],
+        [
+          "[3] Yizhou Shi, Liying Li, Yue Zeng, Peijin Cong, Junlong Zhou, “Joint DNN Partition and Thread Allocation Optimization for Energy-Harvesting MEC Systems,” IEEE/ACM Design, Automation & Test in Europe Conference (DATE), pp. 1-7, 2025. (CCF-B)"
+        ],
+        [
+          "[4] Linhui Wang, Liying Li, Yue Zeng, Peijin Cong, Junlong Zhou, “ERSCHED: An Efficient and Reliable Scheduler for Workflows in Multi-Edge Systems,” International Conference on Intelligent Technology and Embedded Systems (ICITES), pp. 185-194, 2024. (Best Paper Award)"
+        ],
+        [
+          "[5] Ziming Liu, Song Guo, Xiaocheng Lu, Jingcai Guo, Jiewei Zhang, Yue Zeng, Fushuo Huo, “(ML)2P-Encoder: On Exploration of Channel-class Correlation for Multi-label Zero-shot Learning,” IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 23859-23868, 2023. (CCF-A)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "正在指导/协助指导博士和硕士研究生十余名"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KD!WXDSQZ3wjgr-JXBfXiyq4TkBcXnBNn2Ye8!VcZeJ!",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=BSq2Ba6yz9ProXy5rkfvAw==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

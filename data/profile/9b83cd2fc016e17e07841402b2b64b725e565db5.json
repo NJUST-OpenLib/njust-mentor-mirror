@@ -1,0 +1,227 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "暴欣",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0703 化学",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "暴欣"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "黑龙江"
+        },
+        {
+          "label": "民 族",
+          "value": "满族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "baox199@126.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学 化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "光致变色材料，磁存储材料"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "070301|无机化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "功能配合物；小分子传感材料; 光、温度响应变色材料；双稳态存储材料"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017.03-2017.06 法国国家科学研究院 访学"
+        ],
+        [
+          "2019.06-2019.07 法国国家科学研究院 学术交流"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008-2013 中山大学 博士 导师：童明良（长江学者）"
+        ],
+        [
+          "2011-2012 法国国家科学院 博士 导师：Azzedine Bousseksou （法国科学院院士）"
+        ],
+        [
+          "2004-2008 东北师范大学 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2020江苏省高校微课教学比赛一等奖（最高奖项）"
+        ],
+        [
+          "2022南理工教学创新大赛特等奖"
+        ],
+        [
+          "2017南理工青教赛二等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "作为负责人主持多项国家、省级项目："
+        ],
+        [
+          "国家自然科学基金面上项目一项，60万， 主持人；2022-2026"
+        ],
+        [
+          "国家自然科学基金面上项目一项，65万， 主持人；2018-2022"
+        ],
+        [
+          "国家自然科学基金青年基金一项，25万， 主持人；"
+        ],
+        [
+          "江苏省自然科学基金一项，20万，主持人；"
+        ],
+        [
+          "民品横向项目一项，10万，主持人；2018"
+        ],
+        [
+          "民品横向项目一项，15万，主持人；2022"
+        ],
+        [
+          "南京理工大学自主科研经费重大研究计划一项，20万，主持人；"
+        ],
+        [
+          "南理工自主科研经费青年项目一项，12万，主持人；"
+        ],
+        [
+          "南京理工大学紫金之星项目，15万，主持人；"
+        ],
+        [
+          "南京大学配位化学国家重点实验室，3万，主持人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性论文："
+        ],
+        [
+          "Chen, T.-Y.; Cai, Y.; Jiang, S.-Q.; Cai, W.; Tong, M.-L.; Bao, X.* Light‐ and Chemical‐Stimuli‐Induced Isomerization of Donor−Acceptor Stenhouse Adducts. ChemPhotoChem 2021, cptc.202100004 DOI: 10.1002/cptc.202100004.\nShen, K. Y.; Zhang, C. J.; Qu, L. Y.; Jiang, S. Q.; Zhang, Y.; Tong, M. L.; Bao, X.* Thermodriven, Acidity-Driven, and Photodriven Spin-State Switching in Pyridylacylhydrazoneiron(II) Complexes at or above Room Temperature. Inorg. Chem. 2021, 60 (23), 18225–18233.\nYu, X.; Chen, T. Y.; Ye, Y. S.; Bao, X.* Spin Crossover in Mononuclear Fe(II) Complexes Based on a Tetradentate Ligand. J. Phys. Condens. Matter 2020, 32 (17), 174001.\nYe, Y.-S.; Chen, X.-Q.; Shen, K.-Y.; Tong, M.-L.; Bao, X.* Acidity-Driven Bidirectional Room-Temperature Spin-State Switch and Fluorescence Modulation of a Mononuclear Fe(II) Complex. CCS Chem. 2020, 2, 2350–2358.\nYe, Y. S.; Chen, X. Q.; De Cai, Y.; Fei, B.; Dechambenoit, P.; Rouzières, M.; Mathonière, C.; Clérac, R.; Bao, X.* Slow Dynamics of the Spin‐Crossover Process in an Apparent High‐Spin Mononuclear Fe II Complex. Angew. Chemie Int. Ed. 2019, 58 (52), 18888–18891.\nChen, X.-Q.; Cai, Y.-D.; Jiang, W.; Peng, G.; Fang, J.-K.; Liu, J.-L.; Tong, M.-L.; Bao, X.* A Multi-Stimuli-Responsive Fe(II) SCO Complex Based on an Acylhydrazone Ligand. Inorg. Chem. 2019, 58 (2), 999–1002.\nChen, X.-Q.; Cai, Y.-D.; Ye, Y.-S.; Tong, M.-L.; Bao, X.* Investigation of SCO Property–Structural Relationships in a Family of Mononuclear Fe(II) Complexes. Inorg. Chem. Front. 2019, 6 (8), 2194–2199.\nCai, Y.-D.; Chen, T.-Y.; Chen, X. Q.; Bao, X.* Multiresponsive Donor–Acceptor Stenhouse Adduct: Opportunities Arise from a Diamine Donor. Org. Lett. 2019, 21 (18), 7445–7449.\nHang, H.; Fei, B.; Chen, X. Q.; Tong, M. L.; Ksenofontov, V.; Gural’skiy, I. A.; Bao, X.* Multiple Spin Phases in a Switchable Fe(II) Complex: Polymorphism and Symmetry Breaking Effects. J. Mater. Chem. C 2018, 6 (13), 3352–3361.\nFei, B.; Chen, X. Q.; Cai, Y. De; Fang, J.-K.; Tong, M. L.; Tucek, J.; Bao, X.* The Influence of NCE − (E = S, Se, BH3) Ligands on the Temperature of Spin Crossover in a Family of Iron( Ii ) Mononuclear Complexes. Inorg. Chem. Front. 2018, 5 (7), 1671–1676.\nLiu, X.; Zhou, J.; Bao, X.*; Yan, Z.; Peng, G.; Rouzières, M.; Mathonière, C.; Liu, J.-L.; Clérac, R. Mononuclear Fe(II) Complexes Based on the Methylpyrazinyl-Diamine Ligand: Chemical-, Thermo- and Photocontrol of Their Magnetic Switchability. Inorg. Chem. 2017, 56 (20), 12148–12157.\nFei, B.; Zhou, J.; Yan, Z.; Shylin, S. I.; Ksenofontov, V.; Gural’skiy, I. A.; Bao, X.* Co–Co and Co–Fe Cyano-Bridged Pentanuclear Clusters Based on a Methylpyrazinyl-Diamine Tetradentate Ligand: Spin Crossover and Metal Substitution Effects. CrystEngComm 2017, 19 (47), 7079–7082.\nLuan, J.; Zhou, J.; Liu, Z.; Zhu, B.; Wang, H.; Bao, X.*; Liu, W.; Tong, M.-L.; Peng, G.; Peng, H.; Salmon, L.; Bousseksou, A. Polymorphism-Dependent Spin-Crossover: Hysteretic Two-Step Spin Transition with an Ordered [HS–HS–LS] Intermediate Phase. Inorg. Chem. 2015, 54 (11), 5145–5147.\nZhou, J.; Zhu, B.-W.; Luan, J.; Liu, Z.; Fang, J.-K.; Bao, X.*; Peng, G.; Tucek, J.; Bao, S.-S.; Zheng, L.-M. In Air a Spin Crossover Active Iron(II) Complex of Amine/NCBH 3 − Ligands Is Converted to a Low Spin Complex of Imine/CN − Ligands. Dalton Trans. 2015, 44 (47), 20551–20561."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲无机化学"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导无机化学、应用化学、化学工程专业研究生，每名学生均有一作SCI论文发表，多名学生获得国家奖学金"
+        ],
+        [
+          "指导本科生科研训练项目，其中两项国为家级资助项目"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2022年9月6日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNeNqYyGeTXDI5x7!6WpLTE8oO30bM4sPKv116kutu6i",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=AZlDR!GUbtEcXab1LRA0qA==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM="
+}

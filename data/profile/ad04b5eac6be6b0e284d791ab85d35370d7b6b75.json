@@ -1,0 +1,202 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "刘渝*",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘渝*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "Email",
+          "value": "new615@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "中国工程物理研究院化工材料研究所"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "序号",
+          "项目（课题）名称",
+          "任务来源*",
+          "科研任务编号",
+          "经费",
+          "（万元）",
+          "起止",
+          "年月",
+          "担任",
+          "角色"
+        ],
+        [
+          "1",
+          "TATBXXXX安全提升技术",
+          "国防科工局",
+          "XX专项",
+          "7190",
+          "2024.9-2026.12",
+          "负责人"
+        ],
+        [
+          "2",
+          "典型含铝混合炸药XXX分级与XXX设计技术研究",
+          "国防科工局",
+          "XX专项",
+          "1760",
+          "2023.11-2025.11",
+          "负责人"
+        ],
+        [
+          "3",
+          "基于中子散射技术对纳米HNS湿热稳定性与自聚熟化机制研究",
+          "国家自然科学基金面上项目",
+          "21975235",
+          "66",
+          "2020.01-2023.12",
+          "负责人"
+        ],
+        [
+          "4",
+          "含能复合体系热刺激微结构演化原位观测及损伤表征",
+          "JKWXXX重点基础研究项目",
+          "XXX",
+          "390",
+          "2023.10-2027.05",
+          "负责人"
+        ],
+        [
+          "5",
+          "HNS微纳多级结构的构筑及其冲击起爆特性研究",
+          "国家自然科学基金面上项目",
+          "11572295",
+          "90",
+          "2016-01-2019.12",
+          "负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "序号",
+          "论著题目",
+          "所有作者（通讯作者请标注*）",
+          "期刊（或出版社）名称",
+          "出版日期",
+          "卷期及页码"
+        ],
+        [
+          "1",
+          "Pentazolate Anion: A Rare and Preferred Five-Membered Ligand for Constructing Pentasil-Zeolite Topology Architectures",
+          "Yuteng Cao, Yu Liu*, Wenquan Zhang*",
+          "Angewandte Chemie-International Edition",
+          "2024",
+          "https://doi.org/10.1002/anie.202317355"
+        ],
+        [
+          "2",
+          "Fabrication of Energetic Metal-Organic Frameworks: Potassium 5-Carboxylato-3,4-Dinitropyrazole and Potassium 5-(Hydrazinecarbonyl)-3,4-Dinitropyrazole",
+          "Yuteng Cao, Kangcai Wang， SIwei Song, Yu Liu*, Wenquan Zhang*",
+          "Inorganic Chemistry",
+          "2023",
+          "2023, 62(42): 17199-206"
+        ],
+        [
+          "3",
+          "Self-assembled core-shell clusters in deep eutectic solvents based on tetra-n-alkylammonium cations for high dissolution of strongly hydrogen-bonded small molecules",
+          "Jia Jianhui., Chen Jian-Bo., Du Jianglong., Lian Cheng., Xu Silong., Liu Honglai., Li Shichun., Liu Yu*",
+          "Journal of Colloid and Interface Science",
+          "2022",
+          "2022, 628(Pt A): 426-36"
+        ],
+        [
+          "4",
+          "Synthesis and Characterization of Energetic Molecules based on Pyrimidine rings: Selection and Verfication of Computational-assisted Synthesis Pathways",
+          "Yuteng Cao, Siwei Song, Junhao Shi, Ziwu Cai, Wen Qian, Tianlin Liu, Qinghua Zhang, Yu Liu*, Wenquan Zhang*",
+          "Chemical Engineering Science",
+          "2023",
+          "2023, 282, 119281"
+        ],
+        [
+          "5",
+          "Simple reaction to prepare a heat-resistant and insensitive explosive (2-nitro-[1,2,4]triazolo[1,5-a][1,3,5]triazine-5,7-diamine) and its derivatives",
+          "Cao Yuteng, Cai Ziwu, Xia Honglei, Wang Kangcai, Liu Yu*, Zhang Qinghua, Zhang Wenquan*",
+          "Chemical Engineering Journal",
+          "2022",
+          "2022, 432."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年7月20日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKyXmYfiy3tIvHGUji-9QhRc3O0nAAqHWakZdh-42ULy",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=AFpXnQiSzT4NAghZoSb35A==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc="
+}

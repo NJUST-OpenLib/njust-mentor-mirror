@@ -1,0 +1,376 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "葛士建",
+  "yxsh": "102",
+  "college": "环境与生物工程学院",
+  "discipline": "0830 环境科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "葛士建"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "geshijian1221@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "一化楼307"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0830|环境科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "污水生物控氮原理与技术的应用基础研究： 1. 氮光合回收原理与技术 2. 氮低碳去除原理与技术 3. 氮控制副产物（藻泥、污泥等）厌氧定向产能原理与技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1. 南京理工大学，教授/博士生导师"
+        ],
+        [
+          "2. 加拿大Queen's University，博士后/助理研究员"
+        ],
+        [
+          "3. 美国New Jersey Institute of Technology，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1. 北京工业大学/美国Cornell University，市政工程， 博士学位（导师：彭永臻院士/Largus Angenent教授）"
+        ],
+        [
+          "2. 北京交通大学，环境工程，学士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 科研荣誉"
+        ],
+        [
+          "Ø 国家级青年人才"
+        ],
+        [
+          "Ø 中国科协青年托举人才工程入选者"
+        ],
+        [
+          "Ø 江苏省特聘教授（特别资助）"
+        ],
+        [
+          "Ø 江苏省杰出青年基金获得者"
+        ],
+        [
+          "Ø 江苏省“六大人才高峰”高层次人才"
+        ],
+        [
+          "Ø 江苏省科学技术奖"
+        ],
+        [
+          "Ø 国际水协会IWA首创水星奖产业创新金奖"
+        ],
+        [
+          "Ø 江苏环境科学学会优秀环境科技工作者奖"
+        ],
+        [
+          "Ø 上海同济高廷耀青年博士生杰出人才奖"
+        ],
+        [
+          "Ø 奥加诺（水质与环境）奖"
+        ],
+        [
+          "Ø 北京市优秀毕业生"
+        ],
+        [
+          "2. 教学荣誉（含指导学生）"
+        ],
+        [
+          "Ø 国家一流本科课程负责人"
+        ],
+        [
+          "Ø 工信部硕博优质特色课程负责人"
+        ],
+        [
+          "Ø 教育部专业学位工程案例首席专家"
+        ],
+        [
+          "Ø 江苏省本科一流课程 负责人"
+        ],
+        [
+          "Ø 江苏省研究生优质教学资源——优秀教学案例 负责人"
+        ],
+        [
+          "Ø 江苏省产教融合型一流课程 负责人"
+        ],
+        [
+          "Ø 江苏省优秀博士学位论文指导教师"
+        ],
+        [
+          "Ø 江苏省本科优秀毕业设计论文指导教师"
+        ],
+        [
+          "Ø 中国国际大学生创新大赛金奖指导教师"
+        ],
+        [
+          "Ø 江苏省优秀劳动教育实践一等奖"
+        ],
+        [
+          "Ø 校教学成果奖一等奖、二等奖3项"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. Algal Research副主编"
+        ],
+        [
+          "2. Water Science and Technology、Algal Research、Biotechnology Letters、《中国给水排水》等期刊编委"
+        ],
+        [
+          "3. 国际水协会IWA中国青年委员会委员"
+        ],
+        [
+          "4. 中国环境科学学会青年科学家委员"
+        ],
+        [
+          "5. 中国环境科学学会水处理与回用专业委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金（4项）、国家重点研发计划战略专项、江苏省杰出青年基金、科技部国家外国专家项目等省部级以上科研项目11项；产学研合作项目3项；江苏省教育教学改革等项目/课题等5项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表学术论文100余篇，以第一/独立通讯作者发表SCI论文80余篇，包括自然指数期刊Environ. Sci. Technol.和Water Res.22篇。(https://www.researchgate.net/profile/Shijian-Ge)"
+        ],
+        [
+          "代表性学术论文："
+        ],
+        [
+          "1. Zhipeng Chen, Shuang Qiu, Mengting Li, Di Zhou, Shijian Ge*. Instant inhibition and subsequent self-adaptation of Chlorella sp. toward free ammonia shock in wastewater: physiological and genetic responses. Environmental Science & Technology, 2022, 56, 9641-9650."
+        ],
+        [
+          "2. Shuang Qiu, Zhengshuai Wu, Zhipeng Chen, Abdul-Wahab Abbew, Jinxiang Li, Shijian Ge*. Microalgal activity and nutrient uptake from wastewater enhanced by nanoscale zerovalent iron: Performance and molecular mechanism. Environmental Science & Technology, 2022, 56, 585-594."
+        ],
+        [
+          "3. Zhipeng Chen, Shuang Qiu, Ziwei Yu, Mengting Li, ShijianGe*. Enhanced secretions of algal cell-adhesion molecules and metal ion-binding exoproteins promote self-flocculation of Chlorella sp. cultivated in municipal wastewater. Environmental Science & Technology, 2021, 55, 17, 11916-11924."
+        ],
+        [
+          "4. Lingfeng Wang, Shuang Qiu, Jianhua Guo, Shijian Ge*. Light irradiation enables rapid start-up of nitritation through suppressing nxrB gene expression and stimulating ammonia-oxidizing bacteria. Environmental Science & Technology, 2021, 55, 19, 13297-13305."
+        ],
+        [
+          "5. Shuang Qiu, Wenhao Xia, Jiajie Xu, Shijian Ge*. Impacts of 2-bromoethanesulfonic sodium on methanogenesis: Methanogen metabolism and community structure. Water Research, 2023, 230, 119527."
+        ],
+        [
+          "6. Yanbing Hu; Shuang Qiu; Qian Bi; Zhipeng Chen; Xingchen Zhang; Shijian Ge*. Start-up and maintenance of indigenous microalgae-bacteria consortium coupled with partial nitrification and nitrite-type denitrification treating toilet wastewater. Water Research, 2023, accepted."
+        ],
+        [
+          "7. Zhipeng Chen, Shuang Qiu, Ziwei Yu, Mengting Li, Shijian Ge*. Effect of FA shock on Chlorella sp. in wastewater: concentration-dependent activity response and enhanced settleability. Water Research, 2022, 226, 119305."
+        ],
+        [
+          "8. Mingzhu Yang, Shuang Qiu, Lingfeng Wang, Yanbing Hu, Zhipeng Chen, ShijianGe*. Effect of short-term light irradiation with varying energy densities on the activities of nitrifiers in wastewater. Water Research, 2022, 216, 118291."
+        ],
+        [
+          "9. Shuang Qiu, Ziwei Yu, Yanbing Hu, Zhipeng Chen, Jianhua Guo, Wenhao Xia, Shijian Ge*. An evolved native microalgal consortium-snow system for the bioremediation of biogas and centrate wastewater: start-up, optimization and stabilization. Water Research, 2021, 196, 117038."
+        ],
+        [
+          "10. Shijian Ge, Pascale Champagne*. Cultivation of the marine macroalgae Chaetomorpha linum in municipal wastewater. Environmental Science & Technology, 2017, 51(6), 3558-3566."
+        ],
+        [
+          "11. Shijian Ge, Pascale Champagne*, Hai-Dong Wang, Philip G Jessop, Michael F Cunningham. Microalgae recovery from water for biofuel production using CO2-switchable crystalline nanocellulose. Environmental Science & Technology, 2016, 50(14), 7896-7903."
+        ],
+        [
+          "12. Shijian Ge, Josepg G Usack, Catherine M Spirito, Largus T Angenent*. Long-term n-caproic acid production from yeast-fermentation beer in an anaerobic bioreactor with continuous product extraction. Environmental Science & Technology, 2015, 49(13), 8012-8021."
+        ],
+        [
+          "13. Shijian Ge, Michael Agbakpe, Zhiyi Wu, Liyuan Kuang, Wen Zhang*, Xianqin Wang. Influences of surface coating, UV irradiation and magnetic field on the algae removal using magnetite nanoparticles. Environmental Science & Technology, 2014, 49(2), 1190-1196."
+        ],
+        [
+          "14. Shijian Ge, Pascale Champagne*. Nutrient removal, microalgal biomass growth, harvesting and lipid yield in response to centrate wastewater loadings. Water Research, 2016, 88, 604-612."
+        ],
+        [
+          "15. Shijian Ge, Yongzhen Peng*, Shuang Qiu, Ao Zhu, Nanqi Ren. Complete nitrogen removal from municipal wastewater via partial nitrification by appropriately alternating anoxic/aerobic conditions in a continuous plug-flow step feed process. Water Research, 2014, 55, 95-105."
+        ],
+        [
+          "16. Zimu Li, Shuang Qiu, Shiling Xu, Xiyang Lu, Yuhan Wang, J. Usack, Shijian Ge*. Instant inhibition and subsequent self-adaptation of Chlorella sp. toward free ammonia shock in wastewater: physiological and genetic responses. Environmental Science & Technology, 2026, DOI: 10.1021/acs.est.5c09449."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 利用原位藻同步处理污泥消化液和生物气的装置和方法，发明专利，专利号：CN202110260563.4."
+        ],
+        [
+          "2. 利用高光强实现短程硝化反硝化的方法，发明专利，专利号：CN 201910195914."
+        ],
+        [
+          "3. 利用高光强同步提高原位菌藻挂膜和氮磷去除效率的方法，发明专利，申请号：2023101373925"
+        ],
+        [
+          "4. 浅水型湖泊底泥受污染湖泊陡立湖滨带生态修复方法，申请号：201911010629."
+        ],
+        [
+          "5. 污水中生长微藻采收模型的建立方法, 申请号：201811212974.0."
+        ],
+        [
+          "6. 利用改性天然纳米纤维素采收污水中生长微藻的方法, 申请号：201811212802.3."
+        ],
+        [
+          "7. 改良分段进水深度脱氮除磷的装置和方法, 发明专利, 专利号: ZL200910087152.9."
+        ],
+        [
+          "8. 非稳态分段进水深度脱氮除磷过程控制系统及控制方法,专利号: ZL201110007333.3."
+        ],
+        [
+          "9. 生物废水处理进水量非稳态变化模拟控制系统, 专利号: ZL201120010213.4."
+        ],
+        [
+          "10. 改良分段进水深度脱氮除磷装置,专利号：ZL200920108893.6."
+        ],
+        [
+          "11. 非稳态改良分段进水深度脱氮除磷过程控制系统,专利号: ZL201120010291.4."
+        ],
+        [
+          "12. 一种深度脱氮除磷装置及过程控制方法,专利号: ZL200910087154.8."
+        ],
+        [
+          "13. 一种深度脱氮除磷及过程控制装置,专利号: ZL200920108894.0."
+        ],
+        [
+          "14. 苯酚抑制耦合低温实现短程脱氮的方法,专利号: ZL201210059512.6."
+        ],
+        [
+          "15. 苯酚抑制耦合低温实现短程脱氮的装置,专利号: ZL201220084535.8."
+        ],
+        [
+          "16. 一种分段进水MBBR脱氮除磷的装置, 专利号: ZL201220084534.3."
+        ],
+        [
+          "17. 一种分段进水MBBR脱氮除磷的方法, 专利号: ZL201210059411."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1. 本科生课程"
+        ],
+        [
+          "《水污染控制工程》（国一流课程、省一流课程）、《垃圾处理与资源化》、《环生导论》等"
+        ],
+        [
+          "2. 研究生课程"
+        ],
+        [
+          "《污水生物处理新理论与新方法》（工信部特色优质课程、省优质教学资源）、《环境数据统计分析》（省优质教学资源）、《污染控制原理》等"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导学生获得中国国际大学生创新大赛国赛金奖、省赛二等奖等、国际藻类学会资助奖、国家奖学金、全国研究生数学建模大赛、江苏省优秀博士学位论文、江苏省优秀毕业生、江苏省优秀本科毕业设计论文奖、南京理工大学“校长奖章”（校最高荣誉）、校社会奖学金、校优秀博士/硕士/本科毕业论文、校优秀毕业生等。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "1. 教师团队：3名"
+        ],
+        [
+          "2. 课题组：博士和硕士研究生17名，其中3名国际留学生"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年6月14日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAFchDE6-ZZvkoYKGKkVUc-UX4FhDbooQgxS36HEcltx",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=NDZFwCSgH55oKdUNIn5!JQ==&yxsh=RbLgfe3wnYE=&zydm=2s6FlpXG84M="
+}

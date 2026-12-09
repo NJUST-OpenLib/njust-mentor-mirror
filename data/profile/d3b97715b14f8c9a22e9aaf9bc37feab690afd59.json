@@ -1,0 +1,381 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "顾鹏飞",
+  "yxsh": "132",
+  "college": "集成电路学院（微电子学院）",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "顾鹏飞"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "pengfeigu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学微电子学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "集成电路学院（微电子学院）"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向： 长期从事电磁理论及工程应用研究，服务国家星网、国家空间基础设施-高通量卫星、166国家重大工程专项，与中电科29/36/38/54所、航天二院、五院、航天八院、中国船舶、中航工业成飞、沈飞等开展长期合作。 1. 电磁建模理论与目标特性分析； 2. 超宽带阵列布局与优化； 3. 毫米波天线与有源射频封装集成；（服务星网） 4. 有源可调超表面阵列集成与多波束智能优化（聚焦星载、通信场景）； 5. 电磁超材料的有源可调与多功能重构设计； 6. 多频谱多波段兼容隐身研究（雷达、红外、可见光）； 7. 超宽带曲面柔性阵列设计与多类型波束智能成形； 8. 有源射频阵列系统-多物理场协同设计。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "◆2019.6-2021.6 博士后 南京理工大学 电光学院通信工程"
+        ],
+        [
+          "◆2021.7-2022.9 副教授 南京理工大学 电光学院"
+        ],
+        [
+          "◆2022.9-2025.11 副教授 南京理工大学 微电子学院"
+        ],
+        [
+          "◆2025.12- 至今 教授 南京理工大学 微电子学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "◆2008.9-2012.6 本科 南京理工大学 电子信息工程"
+        ],
+        [
+          "◆2012.9-2019.6 硕博连读 南京理工大学 电磁场与微波技术"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "名称",
+          "年份",
+          "备注"
+        ],
+        [
+          "南京理工大学紫金青年学者",
+          "2025"
+        ],
+        [
+          "江苏省首批“U35培育”青年科技人才",
+          "2025"
+        ],
+        [
+          "中国电子学会青年人才托举工程",
+          "2025",
+          "首批"
+        ],
+        [
+          "江苏省“333工程”高层次人才培养计划",
+          "2024"
+        ],
+        [
+          "南京理工大学“五四青年”奖章",
+          "2024"
+        ],
+        [
+          "中国国际大学生创新大赛优秀指导老师",
+          "2024"
+        ],
+        [
+          "中国国际大学生创新大赛-全国金奖",
+          "2024",
+          "金奖、省冠军"
+        ],
+        [
+          "2023年度江苏省科协青年科技人才托举工程",
+          "2023"
+        ],
+        [
+          "第十八届“挑战杯”竞赛“揭榜挂帅”专项赛“擂台赛”-全国擂主-导师",
+          "2023",
+          "全国擂主"
+        ],
+        [
+          "中国电子学会自然科学二等奖",
+          "2022"
+        ],
+        [
+          "ACES-China2022 “Young Scientist Award ”",
+          "2022"
+        ],
+        [
+          "中国电子学会优秀博士学位论文优秀奖",
+          "2021"
+        ],
+        [
+          "IEEE MTT-S NEMO 2020国际会议大会最佳论文奖",
+          "2020"
+        ],
+        [
+          "全国天线年会最佳学生论文奖",
+          "2019"
+        ],
+        [
+          "第四届秦淮硅巷国际创新创业大赛“创新（潜力）组决赛”—导师",
+          "2023",
+          "入围奖"
+        ],
+        [
+          "第十七届“挑战杯”竞赛首次“揭榜挂帅”专项赛“擂台赛”-全国擂主—导师",
+          "2022",
+          "全国擂主"
+        ],
+        [
+          "2022年ICMMT国际会议最佳学生论文奖—导师",
+          "2022",
+          "最佳论文奖"
+        ],
+        [
+          "第九届“青蓝杯”大学生课外学术科技作品竞赛特等奖—导师",
+          "2022",
+          "特等奖"
+        ],
+        [
+          "2021年全国天线年会最佳学生论文奖—导师",
+          "2021",
+          "入围奖"
+        ],
+        [
+          "第十七届“挑战杯”竞赛首次“揭榜挂帅”专项赛特等奖—导师",
+          "2021",
+          "全国特等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1、江苏省青年科技工作者协会集成电路专业委员会委员;"
+        ],
+        [
+          "2、中国宇航学会电磁信息专业委员会青年委员；"
+        ],
+        [
+          "3、Electronics and Signal Processing 青年编委"
+        ],
+        [
+          "4、Electronic、IET Microwave Antenna & Propagation 期刊专栏编委"
+        ],
+        [
+          "5、电子学会高级会员、IEEE Member、通信学会会员；"
+        ],
+        [
+          "6、IEEE TAP、IEEE TMTT、AWPL、GRSL、OJAP、IET MAP、电子学报等10余个国际知名学术期刊审稿人"
+        ],
+        [
+          "7、受邀担任ICCEM、PIERS、ACES、NEMO、电磁散射与逆散射等国际/国内会议的Session Chair，并作特邀报"
+        ],
+        [
+          "告/10余次"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "项目名称",
+          "项目种类及来源",
+          "年份",
+          "经费",
+          "备注"
+        ],
+        [
+          "超宽带异形曲面阵列多物理场协同设计",
+          "国家自然科学基金重点项目",
+          "2025/01-2029/12",
+          "309",
+          "核心骨干，序2"
+        ],
+        [
+          "高通量卫星载荷（中星）",
+          "国家空间基础设施建设项目-子课题",
+          "2024/01-2027/12",
+          "320",
+          "项目负责人"
+        ],
+        [
+          "超宽带低剖面高效率曲面共形阵列天线低散射优化与非规则布阵研究",
+          "国家自然科学基金面上项目",
+          "2023/01-2026/12",
+          "69",
+          "项目负责人"
+        ],
+        [
+          "宽带宽角扫描大规模不均匀紧耦合阵列快速分析与子阵优化技术",
+          "国家自然科学基金青年项目",
+          "2021/01-2022/12",
+          "16",
+          "项目负责人"
+        ],
+        [
+          "宽带稀布阵列技术",
+          "中电科高校合作创新基金",
+          "2023/01-2024/12",
+          "104",
+          "项目负责人"
+        ],
+        [
+          "基于电控超表面的传输式波束扫描天线",
+          "空间技术微波国家重点实验室基金",
+          "2022/07-2024/07",
+          "50",
+          "项目负责人"
+        ],
+        [
+          "基于新型微波感知系统的食品质量与安全在线评估及检测方法研究",
+          "国家自然科学基金国际合作与交流项目",
+          "2021/01-2025/12",
+          "200",
+          "核心骨干，序5"
+        ],
+        [
+          "动态海面目标电磁散射特性认知与识别技术研究",
+          "国家自然科学基金重大项目子课题",
+          "2019/01-2023/12",
+          "219",
+          "主要参研人员"
+        ],
+        [
+          "宽频带宽角扫描大规模共形阵列天线的快速分析与稀布技术",
+          "国家自然科学基金面上项目",
+          "2018/01-2021/12",
+          "68",
+          "主要参研人员"
+        ],
+        [
+          "面向5G天线应用的电磁超材料高效分析与优化设计",
+          "东南大学毫米波国家重点实验室基金",
+          "2022/01-2023/12",
+          "4",
+          "项目负责人"
+        ],
+        [
+          "超宽带共口径相控阵天线技术",
+          "航天科工高校合作创新基金",
+          "2021/01-2022/12",
+          "50",
+          "项目负责人"
+        ],
+        [
+          "共形阵列波束优化",
+          "航天五院西安分院高校合作创新基金",
+          "2021/01-2022/12",
+          "40",
+          "项目负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近5年发表SCI论文40余篇，其中一区论文29篇，本领域顶刊TEEE TAP论文17篇，热点论文7篇。代表性论文如下："
+        ],
+        [
+          "1）Gu Peng-Fei, Wen Hao, He Zi, Xu Juan, Yang Nan, Kwok Wa Leung and Ding Da-Zhi, An Efficient Approach for the Synthesis of Large-Scale and Wideband Sparse Circular Planar Arrays, IEEE Transactions on Antennas and Propagation, 73(12):10216-10229, 2025"
+        ],
+        [
+          "2）Lv Mei-Qin, Gu Peng-Fei*, Li Zhao-Long, He Zi, Yang Nan, Kwok Wa Leung, Fan Zhen-Hong, Li Meng-meng and Ding Da-Zhi, Hybrid Metasurfaces with Cubic and Vortex Phase Distributions for Broadband RCS Reduction, IEEE Transactions on Antennas and Propagation, 73(8): 5961 - 5969, 2025."
+        ],
+        [
+          "3）Zhang Yue, Gu Peng-Fei*, He Zi, Bao Hua-Guang, Xu Juan, Sun Jian-Xu, Cheng Yu-Jian, Fan Zhen-Hong and Ding Da-Zhi. An Irregular Optimizing Design of Connected Vivaldi Array for Wideband and Wide-angle Scanning, IEEE Transactions on Antennas and Propagation, 73(6): 3743-3756, 2025."
+        ],
+        [
+          "4）Zhao Hui, Gu Peng-Fei*, He Zi, Yang Nan, Kwok Wa Leung and Ding Da-Zhi, Ultra Wideband and Low-Profile Circularly Polarized Waveguide Antenna Array, IEEE Transactions on Antennas and Propagation, 73(6): 3743-3756, 2025."
+        ],
+        [
+          "5）Wen Hao, Gu Peng-Fei*, He Zi, Kwok Wa Leung, Fan Zhen-Hong and Ding Da-Zhi, A Three Step Mapping Method for the Synthesis of Sparse Planar Array, IEEE Transactions on Antennas and Propagation, 73(3): 1712-1724, 2025."
+        ],
+        [
+          "6）Mei Xiao-Ming, Gu Peng-Fei*, He Zi, Cheng Yu-Jian, Yang Nan, Kwok Wa Leung, Tao Xiao, Fan Zhen-Hong and Ding Da-Zhi, Design and Optimization of a Single-Layer Dual Band Circularly Polarized Reflectarray Antenna Producing Three Beams, IEEE Transactions on Antennas and Propagation, 72(10): 7763-7773, 2024."
+        ],
+        [
+          "7）Tao Xiao, Gu Peng-Fei*, He Zi, Zhang Xin-Gang, Mei Xiao-Ming, Ding Wei and Ding Da-Zhi, Shape Optimization Design Method of High Performance Multi-beam Antenna for Mixed-payload Communication Satellite, IEEE Transactions on Antennas and Propagation, 72(5): 3974-3986, 2024."
+        ],
+        [
+          "8）Wen Hao, Gu Peng-Fei*, He Zi, Lian Ji-Wei, Wang Jian-Xiao, Song Da-Wei and Ding Da-Zhi.Frequency Diverse Array Beampattern Synthesis with Sinc and Weighted Sinc Function Based Frequency Offsets, IEEE Transactions on Antennas and Propagation, 72(2): 1694-1707, 2024."
+        ],
+        [
+          "9）Li Yue, Gu Peng-Fei*, He Zi, Cao Zi-Hao, Cao Jun, Kwok Wa Leung and Ding Da-Zhi, An Ultra Wideband Multilayer Absorber Using an Equivalent Circuit-Based Approach, IEEE Transactions on Antennas and Propagation, 70(12): 11911-11921, 2022."
+        ],
+        [
+          "10）Gu Peng-Fei, Wang Gui, Fan Zhen-Hong, Ding Da-Zhi and Chen Ru-Shan, An Effective Method for the Synthesis of Wideband and Wide-Scanning Sparse Planar Array, IEEE Transactions on Antennas and Propagation, 70(4): 3064-3069, 2022."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年6月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN3lKNxACN-uJ2B2v0MRLhMB0jgflNLOaORhxQLKSsPX",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=G1NSJaCGCkh9OJ0n2LHqmQ==&yxsh=VjcQ6IqvBH8=&zydm=r0XVbgt5k90="
+}

@@ -1,0 +1,409 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "刘明",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1201 管理科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘明"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江西"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liuming@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市南京理工大学经济管理学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315478"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "物流系统优化、应急智能决策"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020.07-至今 南京理工大学经济管理学院 教授、博士生导师"
+        ],
+        [
+          "2018.05-2020.06 南京理工大学经济管理学院 副教授、博士生导师"
+        ],
+        [
+          "2016.12-2018.01 美国匹兹堡大学KATZ商学院 访问学者"
+        ],
+        [
+          "2015.07-2015.08 美国匹兹堡大学KATZ商学院 访问学者"
+        ],
+        [
+          "2014.05-2018.04 南京理工大学经济管理学院 副教授、硕士生导师"
+        ],
+        [
+          "2010.11-2014.04 南京理工大学经济管理学院 讲师、硕士生导师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.09-2010.08 德国亚琛工业大学商学院 国家(CSC)公派联合培养"
+        ],
+        [
+          "2007.04-2010.10 东南大学 经济与管理学院 系统工程专业博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "荣誉称号："
+        ],
+        [
+          "1.江苏省第七期“333高层次人才培养工程”（2024）"
+        ],
+        [
+          "2.江苏省首批社科优青（2019）"
+        ],
+        [
+          "3.江苏省“六大人才高峰”创新人才团队高层次培养人选（2017）"
+        ],
+        [
+          "获得奖励："
+        ],
+        [
+          "1.教育部第九届高等学校科学研究优秀成果奖(人文社会科学)三等奖（2024）"
+        ],
+        [
+          "2.江苏省优秀硕士学位论文指导教师（2023）"
+        ],
+        [
+          "3.2023中国管理科最具影响力论文（2023）"
+        ],
+        [
+          "4.教育部第八届高等学校科学研究优秀成果奖(人文社会科学)二等奖（2020）"
+        ],
+        [
+          "5.江苏省第十六届哲学社会科学优秀成果奖二等奖（2020）"
+        ],
+        [
+          "6.江苏系统工程青年科技奖一等奖（2021）\n7.江苏省社科应用研究精品工程奖二等奖（2020）"
+        ],
+        [
+          "8.江苏省高校哲学社会科学研究成果奖三等奖（2018）\n9.江苏省第十四届哲学社会科学优秀成果奖一等奖（2016）\n10.江苏省高校哲学社会科学研究成果奖三等奖（2016）\n11.江苏省社科应用研究精品工程奖二等奖（2016）"
+        ],
+        [
+          "12.南京市第十届自然科学优秀学术论文奖三等奖（2013）"
+        ],
+        [
+          "校内荣誉："
+        ],
+        [
+          "1.南京理工大学科技成果奖二等奖（2020）"
+        ],
+        [
+          "2.南京理工大学优秀硕士学位论文指导教师（2014、2015、2021、2023）\n3.南京理工大学优秀本科毕业论文指导教师（2020）\n4.南京理工大学青年教师进步奖（2014）\n5.南京理工大学“科技工作先进个人”（2013）\n6.南京理工大学“优秀共产党员”（2013）\n7.南京理工大学“紫金之星”人才计划 （2013）\n8.南京理工大学青年教师授课竞赛三等奖（2011）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国系统工程学会物流系统工程专业委员会委员"
+        ],
+        [
+          "中国系统工程学会青年工作委员会委员"
+        ],
+        [
+          "中国“双法”学会高等教育管理分会理事"
+        ],
+        [
+          "中国“双法”学会应急管理分会理事"
+        ],
+        [
+          "国家自然科学基金委员会 通讯评审专家"
+        ],
+        [
+          "教育部全国研究生教育评估监测 网评专家"
+        ],
+        [
+          "江苏省科技厅、江苏省发改委评估咨询专家组成员"
+        ],
+        [
+          "江苏省系统工程学会理事、青年工作委员会副秘书长"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.国家自然科学基金项目"
+        ],
+        [
+          "2.国家社科基金重点项目（子课题负责人）"
+        ],
+        [
+          "3.江苏省社科基金重点项目"
+        ],
+        [
+          "4.教育部人文社科基金项目"
+        ],
+        [
+          "5.教育部博士点基金项目"
+        ],
+        [
+          "6.江苏省“六大人才高峰”创新人才团队项目（参与）"
+        ],
+        [
+          "7.企事业委托课题。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近5年发表录用的中文论文"
+        ],
+        [
+          "[1]刘明, 王洁, 曹杰. 基于综合匹配度的应急对口支援关系建模优化研究[J]. 中国管理科学, 2025, 已录用"
+        ],
+        [
+          "[2]汪越，刘明*，曹杰. 重大突发公共卫生事件下的政企联合打假策略分析[J]. 中国管理科学, 2025, 已在线发表."
+        ],
+        [
+          "[3]汪越，刘明*，曹杰. 不同奖惩机制下的应急物资质量监管研究[J]. 管理学报, 2025, 22(5): 938-947."
+        ],
+        [
+          "[4]开吉, 张淑华, 刘明*, 曹杰. 基于感染错峰的疫情应急资源跨区域协同调度优化研究[J]. 控制与决策, 2025, 40(6): 2003-2010."
+        ],
+        [
+          "[5]刘明，开吉，曹杰. 重大突发公共卫生事件防控策略计算实验分析[J]. 系统工程理论与实践, 2024, 44(6): 1950-1964."
+        ],
+        [
+          "[6]刘明, 连靖萱, 曹杰. 重大突发公共卫生事件中的方舱医院建设情景重建研究[J]. 管理工程学报, 2024, 38(5): 164-173."
+        ],
+        [
+          "[7]朱晓宵, 刘明*, 杜雨芮, 曹杰. 考虑社会捐赠的疫情应急预算动态分配优化研究[J]. 管理工程学报，2024, 38(1): 242-252."
+        ],
+        [
+          "[8]汪越，刘明*，曹杰. 突发公共卫生事件下政企采购策略微分博弈分析[J]. 运筹与管理, 2024, 33(5): 112-117."
+        ],
+        [
+          "[9]刘明, 王洁. 重大突发疫情中的对口支援关系匹配优化研究[J]. 南京理工大学学报（社会科学版）, 2024, 37(3): 1-11."
+        ],
+        [
+          "[10]刘明，徐锡芬，曹杰. 数据驱动环境下考虑多重干扰情景的共享单车重置优化研究 [J]. 中国管理科学，2023, 31(9): 148-158.书报资料中心全文转载）"
+        ],
+        [
+          "[11]朱晓宵, 刘明, 曹杰. 基于滚动灰色GM(1,1)修正的新冠肺炎疫情演化情景重建[J]. 运筹与管理, 2023, 32(10): 95-101."
+        ],
+        [
+          "[12]刘明，连靖萱，曹杰. 重大突发疫情下考虑攀比公平的方舱医院容量配置优化[J]. 系统管理学报, 2023, 32(2): 308-318."
+        ],
+        [
+          "[13]汪越，刘明*，曹杰.数据驱动的突发疫情传染扩散参数动态更新策略[J]. 控制与决策, 2023, 38(2): 555-561."
+        ],
+        [
+          "[14]刘明, 徐锡芬, 宁静, 曹杰. 基于订单数据分析的共享单车重置调度优化研究[J]. 中国管理科学, 2022, 30(4): 275-286. （人大书报资料中心全文转载，2023年度《中国管理科学》最具影响力论文）"
+        ],
+        [
+          "[15]刘明, 杜雨芮, 曹杰, 章定. 突发疫情环境下的应急预算分配优化模型研究[J]. 管理评论, 2022, 34(6): 350-359. （封面论文）"
+        ],
+        [
+          "[16]刘明, 李颖祖, 曹杰, 章定. 突发疫情环境下基于服务水平的应急物流网络优化设计[J]. 中国管理科学，2020, 28(3): 235-244. （人大书报资料中心全文转载，CNKI高PCSI论文、高被引论文、高下载论文）"
+        ],
+        [
+          "[17]刘明, 曹杰, 章定. 数据驱动的疫情应急物流网络动态调整优化[J]. 系统工程理论与实践, 2020，40(2): 437-448. （人大书报资料中心全文转载，CNKI高PCSI论文、高下载论文）"
+        ],
+        [
+          "近5年发表录用的英文论文"
+        ],
+        [
+          "[1]Xiaoxiao Zhu, Ming Liu*, Enrico Zio. Operations research in epidemic-logistics management: From 2012 to 2025 [J]. Annals of Operations Research, 2025, Accepted."
+        ],
+        [
+          "[2]Hassan Ali, Ming Liu*, Muhammad Shoaib. Investigating the sustainable-resilient pharmaceutical cold chain logistics service provider selection using a novel scenario-based trapezoidal fuzzy hybrid approach [J]. International Journal of Fuzzy Systems, 2025, Accepted."
+        ],
+        [
+          "[3]Hassan Ali, Ming Liu*, Muhammad Shoaib. An innovative decision-support framework for sustainable-circular supplier assessment and order allocation to optimize supply chain efficiency [J]. Environment, Development and Sustainability, 2025, Online. https://doi.org/10.1007/s10668-025-06531-7."
+        ],
+        [
+          "[4]Xiaoxiao Zhu, Ming Liu*, Ding Zhang. Uniform or demand-driven allocation? Optimal management of social donations distribution in response to sudden outbreaks [J]. Kybernetes, 2025, Vol. ahead-of-print No. ahead-of-print. https://doi.org/10.1108/K-12-2023-2738."
+        ],
+        [
+          "[5]Yue Wang, Ming Liu*, Joe Viana, Nonhlanhla Dube. How to improve the quality of emergency supplies? A tripartite evolutionary game model [J]. Kybernetes, 2025, Vol. ahead-of-print No. ahead-of-print. https://doi.org/10.1108/K-12-2023-2739."
+        ],
+        [
+          "[6]Xiaoxiao Zhu, Ming Liu*, Enrico Zio. Optimization strategy for testing resource allocation and ICU bed capacity planning during a pandemic [J]. Expert Systems With Applications, 2026, 297, 129545."
+        ],
+        [
+          "[7]Shuhua Zhang, Ming Liu*, Peng Wang. Resource allocation for Hyphantria cunea invasive management：a novel simulation-based optimization model [J]. Applied Mathematical Modelling, 2025, 138, 115771."
+        ],
+        [
+          "[8]Peng Ma, Zhen Wu, Yuzhuo Qiu, Jie Cao, Ming Liu*. Backup production decisions and financing strategies of a capital-constrained supplier with supply disruption [J]. Computers & Industrial Engineering, 2025, 207, 111311."
+        ],
+        [
+          "[9]Ming Liu, Xiaoxiao Zhu, Jingxuan Lian. A novel epidemic-logistics optimization model for Fangcang hospital allocation with fairness consideration [J]. Expert Systems with Applications, 2025, 276, 127143."
+        ],
+        [
+          "[10]Ming Liu, Xiaoxiao Zhu. Optimal emergency hospitals construction in an unexpected epidemic with considering the interactive effect [J]. International Transactions in Operational Research, 2025, 32(6): 3938-3964."
+        ],
+        [
+          "[11]Shuhua Zhang, Ming Liu*, Bingjun Li. Data-driven Dynamic Grey-Verhulst SEIRD Model for Public Health Emergencies Forecasting[J]. The Journal of Grey System, 2025, 37(1): 33-46."
+        ],
+        [
+          "[12]Xiaoxiao Zhu, Ming Liu*, Enrico Zio. Optimal allocation of emergency resources in the post-pandemic era: A continuing imperative? [J]. Journal of Industrial and Management Optimization, 2025, 21(3): 2276-2304."
+        ],
+        [
+          "[13]Ji Kai, Ming Liu*, Yue Wang, Ding Zhang. Punish or reward? How to strengthen supervision of nucleic acid testing [J]. Kybernetes, 2024, 53(11): 4283-4322."
+        ],
+        [
+          "[14]Yue Wang, Ming Liu*. Guarding the Lifeline: A Game-Theoretical Approach to Combating Emergency Supplies Counterfeits[J]. Managerial and Decision Economics, 2024, 45, 5265-5279."
+        ],
+        [
+          "[15]Ming Liu, Jiani Wu, Jing Liang, Ding Zhang. Cyanobacterial blooms management: A simulation-based optimization method [J]. Journal of Environmental Management, 2024, 370, 122639."
+        ],
+        [
+          "[16]Ming Liu, Jiani Wu, Shuhua Zhang, Jing Liang. Cyanobacterial blooms management: A modified optimization model for interdisciplinary research [J]. Ecological Modelling, 2023, 484, 110480."
+        ],
+        [
+          "[17]Ming Liu, Xifen Xu, Jie Cao, Ding Zhang. Integrated planning for public health emergencies: A modified model for controlling H1N1 pandemic [J]. Journal of the Operational Research Society, 2020, 71(5): 748-761."
+        ],
+        [
+          "[18]Ming Liu, Jing Ning, Yurui Du, Jie Cao, Ding Zhang, Jiangang Wang, Mingjun Chen. Modeling the evolution trajectory of COVID-19 in Wuhan, China: Experience and suggestions [J]. Public health, 2020, 183, 76-80."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1]刘明，朱晓宵，曹杰. 生物安全应急管理理论与方法 [M]. 科学出版社, 2024."
+        ],
+        [
+          "[2]Liu Ming, Cao Jie，Liang Jing，Chen Mingjun. Epidemic-logistics Modeling: A New Perspective on Operations Research [M]. Springer Press, 2019."
+        ],
+        [
+          "[3]刘明，曹杰. 药品物资调度优化理论与方法 [M]. 科学出版社, 2017."
+        ],
+        [
+          "[4]曹杰、朱莉、刘明、蔡玫. 应急协同决策理论与方法 [M]. 科学出版社, 2015."
+        ],
+        [
+          "[5]黄炎焱、刘明. 应急管理中的建模仿真与决策分析技术 [M]. 国防工业出版社, 2015."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "博士生：复杂系统理论与方法，Manufacturing Operations and Supply Chain Management\n研究生：物流系统工程\nMBA：管理学原理\n本科生：管理学原理、时间序列分析"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "截止2024年5月，指导毕业学术型研究生17人，其中6人获得国家奖学金，4人获校优秀毕业硕士学位论文，1人获省优秀硕士毕业论文。毕业学生多在政府相关部门以及华为、滴滴、美团、移动等机构工作。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "目前已与国内外相关教师成立课题合作小组，欢迎有志于从事物流系统优化、应急智能决策等学术研究的学生报考我的博士和硕士研究生，优先考虑数理和计算机基础较好的同学，电子信箱：liuming@njust.edu.cn"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年9月7日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIfCVOP2pVQJW-ZoQWTZ0Ahw7bCn2vfUYurUqX7Dch0T",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=QjNO1q-eF9mIfW7NJ75KJQ==&yxsh=gjNoFncFP1g=&zydm=KeRlTJb2UC8="
+}

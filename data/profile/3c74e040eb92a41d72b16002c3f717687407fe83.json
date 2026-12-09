@@ -1,0 +1,274 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "梁永顺",
+  "yxsh": "130",
+  "college": "数学与统计学院",
+  "discipline": "0701 数学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "梁永顺"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1978年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "鄞县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系副主任"
+        },
+        {
+          "label": "Email",
+          "value": "80884903@qq.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号数学与统计学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.researchgate.net/profile/Yongshun-Liang-2"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0701|数学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "分数阶微积分，分形几何，分形函数，函数逼近理论及其应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2007-至今 南京理工大学"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2004-2007 南京大学"
+        ],
+        [
+          "2001-2004 西南石油大学"
+        ],
+        [
+          "1997-2001 宁波大学"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 分数阶微积分对连续函数作用机理的进一步研究(12071218)，国家自然科学基金面上项目(2021.1.1-2024.12.31)."
+        ],
+        [
+          "2. 分数阶微积分函数的分形维数估计及其应用的进一步研究(BK20161492)，江苏省自然科学基金面上项目(2016.7.1-2019.6.30)。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Y. S. Liang, The relationship between the Box dimension of the Besicovitch functions and the orders of their fractional calculus, Applied Mathematics and Computation 200 (2008), 197-207."
+        ],
+        [
+          "K. Yao, Y. S. Liang, J. X. Fang, The fractal dimensions of graphs of the Weyl-Marchaud fractional derivative of the Weierstrass-type function, Chaos, Solitons and Fractals 35 (2008), 106-115."
+        ],
+        [
+          "Y. S. Liang, On the fractional calculus of Besicovitch function, Chaos, Solitons and Fractals 42 (2009), 2741-2747."
+        ],
+        [
+          "Y. S. Liang, Box dimensions of Riemann-Liouville fractional integrals of continuous functions of bounded variation, Nonlinear Analysis 72 (2010), 4304-4306."
+        ],
+        [
+          "Y. S. Liang, W. Y. Su, Von Koch curves and their fractional calculus, Acta Mathematica Sinica, Chinese Series 54 (2011), 227-240."
+        ],
+        [
+          "Q. Zhang, Y. S. Liang, The Weyl-Marchaud fractional derivative of a type of self-affine functions, Applied Mathematics and Computation 218 (2012), 8695-8701."
+        ],
+        [
+          "K. Yao, Y. S. Liang, W. Y. Su, Z. Q. Yao, Fractal dimension of fractional derivative of self-affine functions, Acta Mathematica Sinica, Chinese Series 56 (2013), 693-698."
+        ],
+        [
+          "Y. S. Liang, W. Y. Su, Riemann-Liouville fractional calculus of 1-dimensional continuous functions, Science of China Mathematics, Chinese Series 46 (2016), 423-438."
+        ],
+        [
+          "J. Wang, K. Yao, Y. S. Liang, On the connection between the order of Riemann-Liouvile fractional calculus and Hausdorff dimension of a fractal function, Analysis in Theory and Applications 2 (2016), 283-290."
+        ],
+        [
+          "Y. S. Liang, W. Y. Su, Fractal dimensions of fractional integral of continuous functions, Acta Mathematica Sinica, English Series 32 (2016), 1494-1508."
+        ],
+        [
+          "Y. S. Liang, W. Y. Su, Fractal dimension of certain continuous functions of unbounded variation, Fractals 25 (2017), Doi:10.1142/S021834817500098."
+        ],
+        [
+          "Y. S. Liang, Q. Zhang, K. Yao, Fractal dimension of fractional calculus of certain interpolation functions, Chinese Journal of Comtemporary Mathematics 38 (2017), 93-100."
+        ],
+        [
+          "Y. S. Liang, Fractal dimension of Riemann-Liouville fractional integral of 1-dimensional continuous functions, Fractional Calculus and Applied Analysis 21 (2018), 1651-1658."
+        ],
+        [
+          "Y. S. Liang, Q. Zhang, 1-Dimensional continuous functions with uncountable unbounded variation points, Chinese Journal of Comtemporary Mathematics 39 (2018) 129-136."
+        ],
+        [
+          "Y. S. Liang, Progress on estimation of fractal dimensions of fractional calculus of continuous functions, Fractals 27 (2019), Doi:10.1142/S0218348X19500841."
+        ],
+        [
+          "Y. S. Liang, N. Liu, Fractal dimensions of Weyl-Marchaud fractional derivative of certain one dimensional functions, Fractals 27 (2019), Doi:10.1142/S0218348X19501147."
+        ],
+        [
+          "Y. S. Liang, Estimation of fractal dimensions of Weyl fractional integral of certain continuous functions, Fractals 28 (2020), Doi:10.1142/S0218348X20500309."
+        ],
+        [
+          "Y. S. Liang, H. X. Wang, Upper Box dimension of Riemann-Liouville fractional integral of fractal functions, Fractals 29 (2021), Doi:10.1142/S0218348X21500158."
+        ],
+        [
+          "Y. S. Liang, Approximation with fractal functions by fractal dimension, Fractals 30 (2022), Doi:10.1142/S0218348X22501511."
+        ],
+        [
+          "Y. S. Liang, Approximation of the same Box dimension in continuous functions space, Fractals 30 (2022), Doi:10.1142/S0218348X22500396."
+        ],
+        [
+          "Y. S. Liang, Approximation by the linear interpolation functions with the same fractal dimension, The European Physical Journal Special Topics (2023), https://doi.org/10.1140/epjs/s11734-023-00866-w."
+        ],
+        [
+          "P. Z. Liu, Y. M. Du, Y. S. Liang, Fractal dimension of product of continuous functions with Box dimension, Fractals 31 (2023), Doi: 10.1142/S0218348X23500214."
+        ],
+        [
+          "S. Chandra, S. Abbas, Y. S. Liang, On the Box dimension of Weyl-Marchaud fractional derivative and linearity effect, Fractals 31 (2023), Doi: 10.1142/S0218348X23500585."
+        ],
+        [
+          "Y. S. Liang, W. Y. Su, A geometric based connection between fractional calculus and fractal functions, Acta Mathematica Sinica, English Series 39 (2023), https://kns.cnki.net/kcms/detail/11.2039.O1.20220706.1410.014.html."
+        ],
+        [
+          "B. Y. Yu, Y. S. Liang, Fractal dimension variation of continuous functions under certain operations, Fractals 31 (2023), Doi:10.1142/S0218348X23500445."
+        ],
+        [
+          "P. Z. L, B. Y. Yu, Y. S. Liang, A note on fractal dimensions of certain continuous functions, Chaos, Solitons and Fractals (2024), Doi:10:1016/J.chaos.2024.115413."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "从事研究生《泛函分析》、《现代分析基础》、《广义函数与索伯列夫空间》等课程的教学。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "高鸿博，博士在读"
+        ],
+        [
+          "俞斌琰，博士在读、"
+        ],
+        [
+          "刘沛智，博士在读"
+        ],
+        [
+          "任倩倩，硕士在读"
+        ],
+        [
+          "郭久荣，硕士在读"
+        ],
+        [
+          "邱 悦，硕士在读"
+        ],
+        [
+          "邱佳琪，硕士在读"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "梁永顺，研究员，博士生导师"
+        ],
+        [
+          "肖 伟，教 授，硕士生导师"
+        ],
+        [
+          "房路路，副教授，硕士生导师"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年9月2日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=gVT1q-JlTXCAUoz9RWysZg==&yxsh=zQt1Wl3TClE=&zydm=Mlm5xNQTyuc="
+}

@@ -1,0 +1,259 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "江晓红",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "江晓红"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1967年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏、盱眙"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "主任"
+        },
+        {
+          "label": "Email",
+          "value": "jiangxh24@mail.njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "13585202519"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.碳基多层膜及复合薄膜的结构设计、真空制备技术及其力学和摩擦学性能研究。 2.聚合物基载药复合薄膜的结构设计、制备技术及其生物学性能研究。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "新能源方向的功能微纳米薄膜材料的研究，如耐磨涂层、电镀、电化学储能器件中的应用研究。"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国-白俄罗斯“真空等离子体技术”国际科学实验室中方主任"
+        ],
+        [
+          "南京理工大学-俄罗斯门捷列夫化工大学创新人才培养中心主任"
+        ],
+        [
+          "南京理工大学外事工作年度人物"
+        ],
+        [
+          "南京理工大学优秀教师"
+        ],
+        [
+          "南京理工大学优秀班主任"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "(1) 科技部, 国家重点研发计划项目, 2022YFE0196800, 等离子体技术构建药物长效释放涂层体系及其在 骨肿瘤治疗中的应用, 2023-01 至 2024-12, 100万元, 在研, 主持"
+        ],
+        [
+          "(2) 科技部, 国家重点研发计划政府间重点专项, 2016YFE0111800, 人工关节功能薄膜的等离子体制备关 键技术研究, 2016-12 至 2021-08, 274万元, 结题, 主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "(1) Yiming Liu; Ao Wang; Xiaoxue Tan; A.V. Rogachev; A.A. Rogachev; I.I. Kontsevaya; A.E. Pyzh; Xiaohong Jiang; V.A. Yarmolenko; A.S. Rudenkov; M.A. Yarmolenko; D.L. Gorbachev ; Lowenergy electron beam deposition of coatings based on tannin and corn starch, their structure and properties, Applied Surface Science, 2024, 642: 158540"
+        ],
+        [
+          "(2) Zicheng Song; Yiming Liu; Yuwei Liu; Xiaohong Jiang; D.G. Pilipstou; A.V. Rogachev ; Improving the protective properties of an artificial joint friction couple by using TiN and DLCfilms, Surface and Coatings Technology, 2023, 472: 129944"
+        ],
+        [
+          "(3) Jialin Fang; Dzmitry G. Piliptsou; Raman Bekarevich; Alexander V. Rogachev; Xiaohong Jiang; E. A. Kulesh ; Effect of the Alloying Elements in TiN Sublayer on the Structure and Mechanical Properties of Carbon Coatings, Thin Solid Films, 2022, 755: 139324-139324"
+        ],
+        [
+          "(4) Tiantian Wu; Gaopeng Yang; Jinxing Cao; Zhengwei Xu; Xiaohong Jiang ; Activation and adsorption mechanisms of methylene blue removal by porous biochar adsorbent derived from eggshell membrane, Chemical engineering research & design, 2022, 188: 330-341"
+        ],
+        [
+          "(5) Jinxing Cao; Binkui Yang; M.A. Yarmolenka; Ruizhe Lian; Xiaohong Jiang; Jiangning Zhao; A.V. Rogachev ; Osteogenic potential evaluation of biotin combined with magnesium-doped hydroxyapatite sustained-release film, Materials Science and Engineering: C, 2022, 135: 112679"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1. Микро- и нанокомпозиционные полимерные покрытия, осаждаемые из активной газовой фазы. Radiotekhnika，2016.\n2. 现代仪器分析实验技术·下册.科学出版社，2015."
+        ],
+        [
+          "3. Surui Wang, A.A. Rogachev*, M.A. Yarmolenko, A.V. Rogachev, Jiang Xiaohong, M.S. Gaur, P.A. Luchnikov, O.V.Galtseva, S.A. Chizhik. Structure and properties of polyaniline nanocomposite coatings containing gold nanoparticles formed by low-energy electron beam deposition. Applied Surface Science, 2018, 428:1070-1078."
+        ],
+        [
+          "4. Jiao Liu, Pengpeng Jiang, Chun He, Xiaohong Jiang*, Lude Lu. Preparation and characterization of Ag@C composites with hexagon silver core and controllable carbon shell for surface-enhanced Raman scattering. Journal of Materials Science, 2018, 53:3443-3454."
+        ],
+        [
+          "5. Chun He, Qi Chen, M.A. Yarmolenko*, A.A. Rogachev, D.G. Piliptsou, Xiaohong Jiang*, A.V. Rogachev. Structure and antibacterial activity of PLA-based biodegradable nanocomposite coatings by electron beam deposition from active gas phase. Progress in Organic Coatings. 2018, 123: 282-291."
+        ],
+        [
+          "6. Jintao Xiao, A.V. Rogachev, V.A. Yarmolenko, A.A. Rogachev, Xiaohong Jiang*, Dongping Sun, M.A. Yarmolenko. Magnesium containing coatings formed by a low-energy electron beam. Surface & Coatings Technology, 2018, 349:61-70."
+        ],
+        [
+          "7. Chun He, A.V. Rogachev, Beibei Li, V.A. Yarmolenko, A.A. Rogachev, D.V. Tapal'skii, Xiaohong Jiang*, Dongping Sun, M.A. Yarmolenko*. Synthesis and structure of antibacterial coatings formed by electron-beam dispersion of polyvinyl chloride in vacuum, 2018, Surface & Coatings Technology 354: 38-45."
+        ],
+        [
+          "8. Xiaohong Jiang, Jiao Liu, Lude Lu. Study of preparation, growth mechanism and SERS performance of silver-carbon and gold-carbon nanocomposite materials, Uzbek Journal of Physics, 2018, 20(4):243-251."
+        ],
+        [
+          "9. Jintao Xiao, A.V. Rogachev, V.A.Yarmolenko, A.A. Rogachev, Yiming Liu, Xiaohong Jiang*, Dongping Sun, M.A.Yarmolenko*. Formation features, structure and properties of bioactive coatings based on phosphate?calcium layers, deposited by alow energy electron beam, Surface & Coatings Technology, 2019, 359: 6-15."
+        ],
+        [
+          "10. Yiming Liu, A.V. Rogachev, V.A. Yarmolenko, A.A. Rogachev, Xiaohong Jiang*, Dongping Sun, Jintao Xiao, M.A.Yarmolenko. The structure and properties of bioactive multilayer coatings applied by a low-energy electron beam on the implant surface, Surface & Coatings Technology, 2019, 359: 6-15."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1.江晓红、姜鹏鹏、孙晋国、陈琪、黄颖欣、黄敏、蔡晓霞、陆路德，一种银/碳复合空心纳米球的制备方法，中华人民共和国国家知识产权，ZL201510173671.2."
+        ],
+        [
+          "2. 江晓红、姜鹏鹏、蔡晓霞、黄颖欣、黄敏，一种持久高效的SERS基底及其制备方法，中华人民共和国国家知识产权，ZL201610066879.9, CN 105717091 B."
+        ],
+        [
+          "3.江晓红，孙晋国，姜鹏. 一种活性抗菌微球及其制备方法, 中华人民共和国国家知识产权，ZL201510557874.1, CN 106475022 B."
+        ],
+        [
+          "4.江晓红、刘姣、姜鹏鹏，一种金/碳复合微球及其制备方法，中华人民共和国国家知识产权，ZL201610629802.8, CN 106111030 B."
+        ],
+        [
+          "5.江晓红，陈琪，李洪成，马晓燕，陆路德，超双疏/抗菌功能复合涂层及其制备方法，中华人民共和国国家知识产权，ZL201611021098.4, CN 106350775 B."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本人一直承担本科生《新型碳材料化学》、《薄膜材料》和研究生《薄膜制备技术》课程教学，认真负责，教学效果优，获得学生们的一致好评。同时，开展研究生《现代仪器分析技术-拉曼光谱仪》实验教学工作，完成每年约180名研究生拉曼光谱仪的理论指导和上机培训。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "积极指导本科生和研究生科研活动，分别荣获2019年江苏省和校级优秀硕士生论文、2017第二届江苏省科协青年创新项目三等奖和2016年南京理工大学第二十五届“创新杯”大学生课外学术科技作品竞赛三等奖。2012~2016期间担任材料化学专业班导师，主动做好学生政治思想工作，培养和提升学生综合能力，该班同学表现突出，在高数竞赛、数学建模竞赛、化学化工实验竞赛及全国“挑战杯”竞赛中都取得了好成绩。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队目前共有11人，合作氛围良好，互帮互助，共同进步。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年3月7日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLcm9oX!ILFwSimYiV9u9e5AYNM6DLHjElB9enBCA1Ys",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=uu3s5WQYPmgVi5XEBH1-aQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

@@ -1,0 +1,181 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "高如如",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "高如如"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "gaorr@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0703|化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "荧光分析、DNA逻辑计算、电磁吸波材料"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2018.05-2022.07 南京理工大学 化学与化工学院 讲师"
+        ],
+        [
+          "2022.08-至今 南京理工大学 化学与化工学院 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.09-2013.06 同济大学 化学科学与工程学院 本科"
+        ],
+        [
+          "2013.09-2018.03 同济大学 化学科学与工程学院 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1.获得江苏省高校微课教学比赛一等奖（2021年）"
+        ],
+        [
+          "2.获得江苏省高校青教赛二等奖（2022年）"
+        ],
+        [
+          "3.获得南京理工大学教学创新大赛一等奖（2022年）"
+        ],
+        [
+          "4.获得南京理工大学教学竞赛一等奖（2023年）"
+        ],
+        [
+          "5.荣获南京理工大学教书育人示范岗（2022年）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1.Ruru Gao; Xiu-Shen Wei*; Zelin Chen; Aming Xie, and Wei Dong. Leveraging DNA-Based Nanostructures for Advanced Error Detection and Correction in Data Communication. ACS Nano, 2023."
+        ],
+        [
+          "2. Ruru Gao; Ruoyang Ji; Wei Dong; Catalytic hairpin assembly-assisted dual-signal amplification platform for ultrasensitive detection of tumor markers and intelligent diagnosis of gastric cancer. Talanta, 2023, 124812."
+        ],
+        [
+          "3. Ruru Gao; Xiu-Shen Wei; Wei Zhao; Aming Xie; Wei Dong ; Machine learning-assisted array from fluorescent conjugated microporous polymers for multiple explosives recognition, Analytica Chimica Acta, 2022, 1192: 339343-339343."
+        ],
+        [
+          "4.Ruru Gao; Qian Qiu; Wei Dong*; Visual Monitoring of Levofloxacin in Biofluids by Europium(III)-Functionalized Mesoporous Silica Nanoparticles. ACS Appl. Nano Mater. 2022, 5, 4, 5631-5639."
+        ],
+        [
+          "5. Ruru Gao; Junhong Wang; Han Wang; Wei Dong; Junwu Zhu; Fluorescent nucleotidelanthanide nanoparticles for highly selective determination of picric acid, Microchimica Acta, 2021, 188."
+        ],
+        [
+          "6. Ruru Gao; Wei Zhao; Qiu Qian; Aming Xie; Siyao Cheng; Yingzhi Jiao; Xihao Pan; Wei Dong ; Fluorescent conjugated microporous polymer (CMP) derived sensor array for multiple Organic/Inorganic contaminants detection, Sensors and Actuators B: Chemical, 2020, 320: 128448."
+        ],
+        [
+          "7. Ruru Gao; Wei Dong ; ATP and lanthanide ions derived coordination polymer nanoparticles as a novel family of versatile materials: Color-tunable emission, artificial tongues and logic devices, Microchemical Journal, 2020, 160: 105753."
+        ],
+        [
+          "8. Ruru Gao; Tian-Ming Yao; Xiao-Yan Lv; Yan-Yan Zhu; Yi-Wei Zhang; Shuo Shi ; Integration of G-quadruplex and DNA-templated Ag NCs for nonarithmetic information processing, Chemical Science, 2017, 8(6): 4211-4222"
+        ],
+        [
+          "9.Ruru Gao, Shuo Shi*, Yujie Li, Marhaba Wumaier, Xiaochun Hu, Tianming Yao*, Coordination Polymer Nanoparticles from Nucleotide and Lanthanide Ions as a Versatile Platform for Color-tunable Luminescence and Integrating Boolean Logic Operations, Nanoscale, 2017, 9(27), 9589-9597."
+        ],
+        [
+          "10. Ruru Gao; Shuo Shi; Ying Zhu; Hai-Liang Huang; Tian-Ming Yao ; A RET-supported logic gat e combinatorial library to enable modeling and implementation of intelligent logic functions, Chemical Science, 2016, 7(3): 1853-1861."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年3月3日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KFYcV6xlytc63bYRsIvD4Um3oYeBz2w0w!XSmzCrvM1l",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=zAvtT!Ry4-d4Eqi3HYu7JQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

@@ -1,0 +1,405 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "高冠宇",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "高冠宇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河北承德市"
+        },
+        {
+          "label": "民 族",
+          "value": "满族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "无党派人士"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "gygao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与技术学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学计算机学院2053室"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "items": [
+        [
+          "学科专业(主)",
+          "0812|计算机科学与技术",
+          "招生类别",
+          "博、硕士",
+          "所在学院",
+          "计算机科学与工程学院",
+          "研究方向",
+          "边云计算、边缘智能",
+          "多媒体系统、视频处理与分发、VR/AR、AI系统"
+        ]
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.09-",
+          "南京理工大学",
+          "教授"
+        ],
+        [
+          "2018.01-2019.08",
+          "新加坡南洋理工大学",
+          "博士后研究员"
+        ],
+        [
+          "2015.11-2016.05",
+          "加州大学圣克鲁兹分校",
+          "访问学者"
+        ],
+        [
+          "2012.07-2013.07",
+          "百度北京研发中心",
+          "系统研发工程师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013.08-2017.07",
+          "新加坡南洋理工大学",
+          "博士"
+        ],
+        [
+          "2009.09-2012.07",
+          "中国科学技术大学",
+          "硕士"
+        ],
+        [
+          "2005.09-2009.07",
+          "电子科技大学",
+          "学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家海外高层次人才计划青年项目"
+        ],
+        [
+          "国家优秀留学生奖"
+        ],
+        [
+          "江苏省双创博士"
+        ],
+        [
+          "南京市留学人员创新择优资助计划"
+        ],
+        [
+          "2025 ICPADS Best Presentation in Session Award"
+        ],
+        [
+          "2016 IEEE INFOCOM Workshops最佳论文奖"
+        ],
+        [
+          "2018 IEEE Multimedia Communications Technical Committee最佳论文奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE Transactions on Network Science and Engineering (IEEE TNSE)",
+          "Associate Editor (AE)"
+        ],
+        [
+          "IEEE MMTC Communications–Frontiers",
+          "Co-Director"
+        ],
+        [
+          "IEEE International Conference on Multimedia and Expo (ICME) 2021-2026",
+          "Area Chair"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家级人才青年项目"
+        ],
+        [
+          "国家自然科学基金面上项目"
+        ],
+        [
+          "江苏省自然科学基金"
+        ],
+        [
+          "国防杰出人才培育基金"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性期刊论文"
+        ],
+        [
+          "[J1] X.H. Wu, H. Yu, G. Casale, G.Y. Gao*, \"Towards Cost-Optimal Policies for DAGs to Utilize IaaS Clouds with Online Learning\", IEEE Transactions on Services Computing (TSC), 2026."
+        ],
+        [
+          "[J2] Y. Lyu, Z.Y. Fan, H. Ji, G.Y. Gao, X.Y. Xu, V. Chau, W.W. Wu, \"Learn to Recover: Deep Reinforcement Learning for Failure Recovery in Large Networks\", IEEE Transactions on Networking (ToN), 2026."
+        ],
+        [
+          "[J3] W.W. Zhang, S.F. Huang, Z.H. Xiao, G.Y. Gao*, \"Energy-Optimal Data Compression and Transmission under AoI Constraints in IRS-Aided Industrial Systems\", IEEE Transactions on Green Communications and Networking (TGCN), 2026."
+        ],
+        [
+          "[J4] L.T. Cao, Y. Lyu, J. Sun, Z. Wang, R. Wang, G.Y. Gao*, \"FutureView: Predictive Video Partitioning for Distributed Low-Cost Mobile AR Analytics\", IEEE Transactions on Network Science and Engineering (TNSE), 2025."
+        ],
+        [
+          "[J5] Z.Y. Huang, W.W. Wu, K. Wu, G.Y. Gao, J.P. Wang, \"Minimizing Age of Semantic Information for Analytics-Oriented Video Streaming Systems\", IEEE Transactions on Mobile Computing (TMC), 2025."
+        ],
+        [
+          "[J6] Z.W. Liu, W. Sun, T. Feng, Y.M. Sun, G.Y. Gao, D.F. Zhang, Y.B. Yang, \"TransferCam: Integrated Object Recognition and Communication via Style Transfer Camera\", IEEE Transactions on Multimedia (TMM), 2025."
+        ],
+        [
+          "[J7] L. Zhang, G.Y. Gao*, H. Zhang, \"Spatial-Temporal Federated Learning for Lifelong Person Re-identification on Distributed Edges\", IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2024."
+        ],
+        [
+          "[J8] G.Y. Gao, Y.Q. Dong, R. Wang, X. Zhou, Z.S. Yan, \"EdgeVision: Towards Collaborative Video Analytics on Distributed Edges for Performance Maximization\", IEEE Transactions on Multimedia (TMM), 2024."
+        ],
+        [
+          "[J9] G.Y. Gao, Y.G. Wen, D.C. Tao, \"Distributed Energy Trading and Scheduling among Microgrids via Multiagent Reinforcement Learning\", IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2023."
+        ],
+        [
+          "[J10] G.Y. Gao, C.R. Song, A. Bandara, M. Shen, F. Yang, W. Posdorfer, D.C. Tao, Y.G. Wen, “FogChain: a Blockchain-based Peer-to-Peer Solar Power Trading System Powered by Fog AI,” IEEE Internet of Things Journal (IEEE IoTJ), 2022."
+        ],
+        [
+          "[J11] H.Z. Zhang, L.S. Dong, G.Y. Gao, Y.G. Wen, K.C. Guan, “DeepQoE: A Novel Representation Learning Framework for Predicting Video QoE,” IEEE Transactions on Multimedia (TMM). 22(12): 3210-3223, 2020."
+        ],
+        [
+          "[J12] G.Y. Gao, J. Li, Y.G. Wen, “DeepComfort: Energy-Efficient Thermal Comfort Control in Buildings via Reinforcement Learning,” IEEE Internet of Things Journal (IEEE IoTJ). 7(9): 8472-8484, 2020."
+        ],
+        [
+          "[J13] X.H. Wu, F.D. Pellegrini, G.Y. Gao, Giuliano Casale, “A Framework for Allocating Server Time to Spot and On-demand Services in Cloud Computing,”, ACM Transactions on Modeling and Performance Evaluation of Computing Systems (ACM TOMPECS). 4(4): 20:1-20:31, 2019."
+        ],
+        [
+          "[J14] G.Y. Gao, Y.G. Wen, C. Westphal, “Dynamic Priority-based Resource Provi- sioning for Video Transcoding with Heterogeneous QoS,” IEEE Transactions on Circuits and Systems for Video Technology (TCSVT). 29(5): 1515-1529, 2019."
+        ],
+        [
+          "[J15] G.Y. Gao, H.Z. Zhang, H. Hu, Y.G. Wen and J.F. Cai, “Optimizing Quality of Experience for Adaptive Bitrate Streaming via Viewer Interest Inference,” IEEE Transactions on Multimedia (TMM) 20(12): 3399-3413, 2018."
+        ],
+        [
+          "[J16] G.Y. Gao, Y.G. Wen, J.F. Cai, “vCache: Supporting Cost-Efficient Adaptive Bitrate Streaming,” IEEE Multimedia, vol. 24, no. 3, pp. 19-27, 2017."
+        ],
+        [
+          "[J17] G.Y. Gao, H. Hu, Y.G. Wen, C. Westphal, “Resource Provisioning and Profit Maximization for Transcoding in Clouds: A Two-Timescale Approach,” IEEE Transactions on Multimedia (TMM), vol. 19, no. 4, pp. 836-848, 2017."
+        ],
+        [
+          "[J18] G.Y. Gao, W.W. Zhang, Y.G. Wen, Z. Wang, W.W. Zhu, “Towards Cost-Efficient Video Transcoding in Media Cloud: Insights Learned from User Viewing Patterns,” IEEE Transactions on Multimedia (TMM), vol. 17, no. 8, pp. 1286-1296, 2015."
+        ],
+        [
+          "[J19] G.Y. Gao, Y.G. Wen, \"Video Transcoding for Adaptive Bitrate Streaming over Edge-Cloud Continuum\", Digital Communications and Networks (DCN), 2021."
+        ],
+        [
+          "[J20] R. Wang, T.L. Xu, H. Xu, G.Y. Gao*, Y. Zhang, K. Zhu, \"Robust Multi-Objective Load Dispatch in Microgrid involving Unstable Renewable Generation\", International Journal of Electrical Power & Energy Systems (IJEPES), 2023."
+        ],
+        [
+          "代表性会议论文"
+        ],
+        [
+          "[C1] G.Z. Lu, Y. Lyu, X.H. Wu, G.Y. Gao*, \"CORAL: Federated Continual Active Learning via Graph Reinforced Policies over Drifting Non-IID Data Streams\", The AAAI Conference on Artificial Intelligence (AAAI'27)."
+        ],
+        [
+          "[C2] Z.C. Yu, Y. Lyu, C. Yang, T. Chen, Y.S. Zhang, B. Ling, P. Wang, G.Y. Gao, W.W. Wu, B. Lim, \"Learning from Human Gaze: Human-like Robot Social Navigation in Dense Crowds\", The AAAI Conference on Artificial Intelligence (AAAI'26)."
+        ],
+        [
+          "[C3] Z.R. Zhou, G.Y. Gao*, X.H. Wu, Y. Lyu, \"pFedGAT: Personalized Federated Learning via Learning Dynamic Graphs\", IEEE International Conference on Multimedia and Expo (ICME'26)."
+        ],
+        [
+          "[C4] B. Ling, Z.Y. Gan, W.Y. Wang, G.Y. Gao, W.W. Wu, Y. Lyu, \"Faithful Dynamic Imitation Learning from Human Intervention with Dynamic Regret Minimization\", Conference on Neural Information Processing Systems (NeurIPS'25)."
+        ],
+        [
+          "[C5] L. Zhang, G.Y. Gao*, H.Y. Yin, H.Z. Zhang, \"Multi-Edge Reinforced Collaborative Data Acquisition for Continuous Video Analytics by Prioritizing Quality over Quantity\", The AAAI Conference on Artificial Intelligence (AAAI'25)."
+        ],
+        [
+          "[C6] H.Y. Chen, P.Y. Sun, Q.Y. Song, W.Y. Wang, W.W. Wu, W.C. Zhang, G.Y. Gao, Y. Lyu, \"i-Rebalance: Personalized Vehicle Repositioning for Supply Demand Balance\", The AAAI Conference on Artificial Intelligence (AAAI'24)."
+        ],
+        [
+          "[C7] B. Ling, Y. Lyu, D.X. Li, G.Y. Gao, Y. Shi, X.Y. Xu, W.W. Wu, \"SocialGAIL: Faithful Crowd Simulation for Social Robot Navigation\", IEEE International Conference on Robotics and Automation (ICRA'24)."
+        ],
+        [
+          "[C8] X.Z. Wang, G.Y. Gao*, X.H. Wu, Y. Lyu, W.W. Wu, \"Dynamic DNN Model Selection and Inference Offloading for Video Analytics with Edge-Cloud Collaboration\", ACM International Workshop on Network and Operating Systems Support for Digital Audio and Video (ACM NOSSDAV'22)."
+        ],
+        [
+          "[C9] X.Z. Wang, G.Y. Gao*, \"SmartEye: An Open Source Framework for Real-Time Video Analytics with Edge-Cloud Collaboration\", ACM International Conference on Multimedia (ACM MM'21)."
+        ],
+        [
+          "[C10] Y.Z. Yao, X.S. Hua, G.Y. Gao, Z.R. Sun, Z.B. Li, J. Zhang, \"Bridging the Web Data and Fine-Grained Visual Recognition via Alleviating Label Noise and Domain Mismatch\", ACM International Conference on Multimedia (ACM MM'20)."
+        ],
+        [
+          "[C11] H.Z. Zhang, H. Hu, G.Y. Gao, Y.G. Wen, K. Guan, \"DeepQoE: A Unified Framework for Learning to Predict Video QoE\", IEEE International Conference on Multimedia and Expo (ICME'18). [IEEE MMTC 2018 Best Conference Paper Award]"
+        ],
+        [
+          "[C12] G.Y. Gao, Y.G. Wen, H. Hu, \"QDLCoding: QoS-Differentiated Low-Cost Video Encoding Scheme for Online Video Service\", IEEE International Conference on Computer Communications (INFOCOM'17). [Travel Grant Award]"
+        ],
+        [
+          "[C13] G.Y. Gao, Y.G. Wen, C. Westphal, \"Dynamic Resource Provisioning with QoS Guarantee for Video Transcoding in Online Video Sharing Services\", ACM International Conference on Multimedia (ACM MM'16). [Travel Grant Award]"
+        ],
+        [
+          "[C14] G.Y. Gao, Y.G. Wen, \"Morph: A Fast and Scalable Cloud Transcoding System\", ACM International Conference on Multimedia (ACM MM'16)."
+        ],
+        [
+          "[C15] G.Y. Gao, W.W. Zhang, Y.G. Wen, Z. Wang, W.W. Zhu, Y.P. Tan, \"Cost-Optimal Video Transcoding in Media Cloud: Insights from User Viewing Pattern\", IEEE International Conference on Multimedia and Expo (ICME'14)."
+        ],
+        [
+          "[C16] Y.F. Liang, G.Y. Gao*, \"ASDMR: Adaptive Scheduling of DNN Models and Resources for Collaborative Edge-Cloud Video Analytics\", IEEE International Conference on Parallel and Distributed Systems (ICPADS'25). [Best Presentation in Session]"
+        ],
+        [
+          "[C17] L.T. Cao, G.Y. Gao*, \"UniStream: Unifying In-Network Video Processing and Caching for Cost-Optimal Edge-Cloud Video Streaming\", ACM Multimedia Asia (ACM MM Asia'25)."
+        ],
+        [
+          "[C18] J.K. Zhou, G.Y. Gao*, \"FCLHet: Spatiotemporal Knowledge Continual Learning for Federated Heterogeneous Models\", ACM Multimedia Asia (ACM MM Asia'25)."
+        ],
+        [
+          "[C19] L. Zhang, G.Y. Gao*, H. Zhang, \"Towards Data-efficient Continuous Learning for Edge Video Analytics via Smart Caching\", International Workshop on Continual and Multimodal Learning for Internet of Things (CML-IoT), co-located with the ACM Conference on Embedded Networked Sensor Systems (SenSys'22)."
+        ],
+        [
+          "[C20] G.Y. Gao, Y.G. Wen, C. Westphal, \"Resource Provisioning and Profit Maximization for Transcoding in Information Centric Networking\", IEEE International Conference on Computer Communications Workshops (INFOCOM WKSHPS'16). [Best Paper Award]"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利："
+        ],
+        [
+          "1. 张磊，高冠宇，基于主动连续学习的边缘视频分析方法，专利号：ZL 2022 1 1300774.7"
+        ],
+        [
+          "2. 高冠宇，王学智，一种基于边云协同的实时视频分析与处理方法，专利号：ZL 2022 1 0229980.7"
+        ],
+        [
+          "开源系统:"
+        ],
+        [
+          "ActVideo: Active Continuous Learning for Video Analytics"
+        ],
+        [
+          "SmartEye: An Open Source Framework for Real-Time Video Analytics with Edge-Cloud Collaboration"
+        ],
+        [
+          "Morph: A Fast and Scalable Cloud Transcoding System"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "2023-2026年秋季《面向对象程序设计》"
+        ],
+        [
+          "2023年春季《操作系统基本原理》"
+        ],
+        [
+          "2022年秋季《操作系统》"
+        ],
+        [
+          "2022年秋季《大学计算机》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已毕业学生"
+        ],
+        [
+          "2023级：曹露婷，梁焱芬，夏宗周，周金珂"
+        ],
+        [
+          "2022级：朱颖倩，刘杰"
+        ],
+        [
+          "2021级：张磊，董煜骐，李坤坤"
+        ],
+        [
+          "2020级：王学智"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "每年计划招收硕士研究生3-4名、博士研究生1-2名。同时，欢迎各年级本科生加入实验室，参与科研训练。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年12月8日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMwRHt!cBrSrHIa4X03wH5qLE8RB0hLSkWaja!feN9Zu",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=InrsE3Zi9nWAYzZ6!4tgwg==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

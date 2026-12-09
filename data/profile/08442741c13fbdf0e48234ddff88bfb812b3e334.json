@@ -1,0 +1,306 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "石朝侠",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "石朝侠"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1974年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东阳谷县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "scx@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学计算机学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "02584317297-407"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081104|模式识别与智能系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "无人车自动驾驶；强化深度学习；地图创建；多机器人协同"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "081203|计算机应用技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "无人车自动驾驶；强化深度学习；地图创建；多机器人协同"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2007.11——至今 南京理工大学计算机学院。"
+        ],
+        [
+          "2017.9——2018.9 美国卡耐基-梅隆大学（CMU）机器人研究所访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "人工智能学会机器人文化艺术专委会委员，江苏省自动化学会大学生机器人竞赛专委会委员。"
+        ],
+        [
+          "《Robotics and Autonomous Systems》,《Journal of Information Technology》,《International Journal of Engineering and Technology Innovation》、《Discrete Event Robots》、《机器人》《哈尔滨工程大学学报》等学术期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然基金面上项目，基于场景-拓扑的多机器人协作环境搜索研究（No.61371040），2013.1—2017.12，74万元，负责人"
+        ],
+        [
+          "此外，承担其他多项国家级、省部级研究课题，包括机器人运动规划、多机器人协同环境感知、轮式机器人研制等。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1]Ningning Deng, Peixi Chen, Chaoxia Shi*, Yanqing Wang, UnicGS: High-Fidelity Multimodal 3D Reconstruction Via Uncertainty-Integrated Constrained Gaussian Splatting, 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, USA, September 27, 2026"
+        ],
+        [
+          "[2] Peixi Chen, Chaoxia Shi, Yanqing Wang. Enhanced spatial distribution for robust Gaussian SLAM with viewconsistency optimization. Autonomous Robots (2026) 50:12. https://doi.org/10.1007/s10514-025-10241-4"
+        ],
+        [
+          "[3] Naeem Fizza, Chaoxia Shi*, Yanqing Wang. EPO-ImDDPG: Evolutionary Policy Optimization Approach with Improved DDPG for Multi-Agent Exploration in Dynamic Environment. 8th International Conference on Artificial Intelligence and Big Data, ICAIBD 2025, p 831-836, 2025"
+        ],
+        [
+          "[4] Ben Amarat Samia, Chaoxia Shi*, Yanqing Wang. Generative Adversarial Imitation Learning Method Based on TD3-SAC Hybrid Algorithm for Robot Motion Control. 8th International Conference on Artificial Intelligence and Big Data, ICAIBD 2025, p 846-852, 2025"
+        ],
+        [
+          "[5] Gao Yiming, Chaoxia Shi*, Yanqing Wang. End-to-End Motion Planning Based on Visual Conditional Imitation Learning and Trajectory-guide[C]. The 2023 International Conference Artificial Intelligence Conference. 2024, Nanjing, China"
+        ],
+        [
+          "[6] Yujia Liu, Chaoxia Shi*, Yanqing Wang. Stable Monocular Visual Odometry based on Optical Flow Matching[C]. The 2023 International Conference Artificial Intelligence Conference. 2024, Nanjing, China"
+        ],
+        [
+          "[7] Guangyao Si, Chaoxia Shi*, Yanqing Wang. Enhanced and Pruned Motion Planning Based on Bird's-Eye View. Communications in Computer and Information Science, v 2215 CCIS, p 154-164, 2024"
+        ],
+        [
+          "[8] Mingsu Yan, Chaoxia Shi*, Yanqing Wang. A Monocular Visual Odometry Combining Edge Enhance with Deep Learning, 2019 IEEE International Conference on Robotics and Biomimetics (ROBIO), 2019.12"
+        ],
+        [
+          "[9] Chaoxia Shi, Yanqing Wang; Li He. Feature matching using Sequential evaluation on Sample Consensus, 2017 International Conference on Security, Pattern Analysis, and Cybernetics (SPAC), Shenzhen, China,"
+        ],
+        [
+          "[10] Chaoxia Shi, Tianheng Liu. Motion planning by adding geometric constraint of roadside to beam curvature method, IEEE-CYBER 2013, Nanjing,China"
+        ],
+        [
+          "[11] Chaoxia Shi; Yanqing Wang, Jingyu Yang. Online topological map building and qualitative localization in large-scale environment[J], Robotics and Autonomous Systems, 2010，58（5）：488-496（SCI）"
+        ],
+        [
+          "[12]Chaoxia Shi; Yanqing Wang, Jingyu Yang. A local obstacle avoidance method for mobile robots in partially known environment, Robotics and Autonomous Systems[J]，2010，58（5）：425-434（SCI）"
+        ],
+        [
+          "在《Robotics and Autonomous Systems》、《Autonomous Robot》、《计算机研究与发展》、《机器人》等国内外期刊及IROS等机器人国际会议发表论文30余篇。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 国家发明专利，CN202310155139.2，一种基于层次化深度感知的无人车运动规划方法"
+        ],
+        [
+          "2. 国家发明专利，CN202111301912.9，基于语义分割的无人驾驶车辆运动规划方法及系统"
+        ],
+        [
+          "3. 国家发明专利，CN202010360548.2，一种基于无监督深度学习的闭环检测方法"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担课程："
+        ],
+        [
+          "本科生课程：《计算思维》、《智能机器人课程设计》、《智能车无人驾驶技术前沿》"
+        ],
+        [
+          "研究生课程：《机器人自主导航与环境建模》《人工智能原理及应用》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前已指导硕士研究生38名，留学生5名，已毕业硕士研究生29名,现就职于华为、大疆、字节跳动、理想汽车等单位。"
+        ],
+        [
+          "近几年的学生就业情况如下："
+        ],
+        [
+          "2025 —— 司 * 耀（上海-华为） Fizza Naeem（南理工博）"
+        ],
+        [
+          "2024 —— 高 * 鸣（北京-理想汽车） 高 * 锋（合肥-芯碁微） 刘 * 佳（上海-华为）"
+        ],
+        [
+          "Usman （华中科大博） Hamza （南理工博）"
+        ],
+        [
+          "2023 —— 王 * 星（苏州-汇川联动） 李 * 屹（北京-理想汽车） 王 * 豪（深圳-大疆）"
+        ],
+        [
+          "2022 —— 胡 * 超（南京-华为研究所）"
+        ],
+        [
+          "2021 —— 冯 * 天（上海-华为） 张 * 波 （西安-华为） 黄 * 前（北京-字节跳动）"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队获奖情况："
+        ],
+        [
+          "1.2025年参加第27届机器人及人工智能大赛，获得\"无人室外场景\"国赛一等奖和“人工智能创新赛”国赛一等奖各一项。"
+        ],
+        [
+          "2.2023年参加江苏省研究生科研创新实践大赛，获得\"野外无人车\"项目一等奖。"
+        ],
+        [
+          "3.2022年参加第24届机器人及人工智能大赛，获得\"室外无人车智能挑战赛\"项目二等奖。"
+        ],
+        [
+          "4.2021年参加第23届机器人及人工智能大赛，获得\"室外无人车智能挑战赛\"项目冠军。"
+        ],
+        [
+          "5.2020年参加第22届机器人及人工智能大赛，获得\"室外无人车智能挑战赛\"项目冠军。"
+        ],
+        [
+          "6.2019年参加第21届机器人及人工智能大赛，获得\"室外无人车智能挑战赛\"项目冠军。"
+        ],
+        [
+          "项目团队的主要研究方向包括："
+        ],
+        [
+          "1.端到端无人驾驶"
+        ],
+        [
+          "2.基于强化深度学习的运动规划"
+        ],
+        [
+          "3.高斯泼溅SLAM"
+        ],
+        [
+          "4.多机器人协同。"
+        ],
+        [
+          "欢迎计算机、数学、自动化、机电相关专业的优秀学子加入我们团队！"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月31日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KHK4sgQmFrVobL-SGus1-1yG7lOa9waa1DTCJ14RdGwi",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=q4CVAsW8IQobbANX1u!B-A==&yxsh=z70ppxVSQAs=&zydm=eNM2K21sgHA="
+}

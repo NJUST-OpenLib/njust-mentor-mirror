@@ -1,0 +1,525 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "付永胜",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "付永胜"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "辽宁兴城"
+        },
+        {
+          "label": "民 族",
+          "value": "满族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系主任"
+        },
+        {
+          "label": "Email",
+          "value": "fuyongsheng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号化工学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315054"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "纳米功能材料的制备及其在能量存储与转化中的应用"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "纳米功能材料的制备及其在能量存储与转化中的应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2015年 - 至今，南京理工大学，软化学与功能材料教育部重点实验室，教授，博士生导师。"
+        ],
+        [
+          "2013年 – 2015年，南京理工大学，软化学与功能材料教育部重点实验室，讲师/硕士生导师。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009年 – 2013年，南京理工大学，化工学院，博士，导师：汪信 教授"
+        ],
+        [
+          "2006年 – 2009年，常州大学，石油化工学院，硕士，导师：席海涛教授，孙小强 教授"
+        ],
+        [
+          "2002年 – 2006年，沈阳师范大学，化学与生命科学学院，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1.2024年中国材料研究学会科学技术一等奖；"
+        ],
+        [
+          "2. 2022年江苏省行业领域十大科技进展；"
+        ],
+        [
+          "3. 2019年江苏省科学技术一等奖；"
+        ],
+        [
+          "4. 2015年江苏省科学技术一等奖；"
+        ],
+        [
+          "5. 2016年江苏省教育厅自然科学一等奖；"
+        ],
+        [
+          "6. 2019年江苏省颗粒学创新特等奖；"
+        ],
+        [
+          "7. 2018年江苏省杰出青年基金获得者；"
+        ],
+        [
+          "8. 2017年入选江苏省“333高层次人才培养工程”中青年学术带头人；"
+        ],
+        [
+          "9. 2018年入选江苏省“六大高峰”人才。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 江苏省颗粒学会常务理事；"
+        ],
+        [
+          "2. 《功能材料》期刊编审委员会成员"
+        ],
+        [
+          "3. 《物理化学学报》编委"
+        ],
+        [
+          "4. 中国颗粒学会第四届青年理事"
+        ],
+        [
+          "5. 化学化工学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金（面上项目），2024-2027，51万，在研，主持；"
+        ],
+        [
+          "2. 江苏省重大战略产品创新成果转化项目，2023-2026， 120万，在研，主持；"
+        ],
+        [
+          "3. 国家自然科学基金（面上项目），2022-2025，58万，在研，主持；"
+        ],
+        [
+          "4. 江苏省杰出青年基金，2018-2021，100万，结题，主持；"
+        ],
+        [
+          "5. 国家自然科学基金（面上项目），2018-2021，60万，结题，主持；"
+        ],
+        [
+          "6. 国家自然科学基金（面上项目），2015-2018，83万，结题，主持；"
+        ],
+        [
+          "7. 江苏省自然学科基金（面上项目），2017-2019，10万，结题，主持；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "2024年发表论文："
+        ],
+        [
+          "1. Wuxin Bai, Jiaqi Chen, Xin Wang, Junwu Zhu*,Yongsheng Fu*. Transformation of ZIF-67 nanocubes to ZIF-L nanoframes. Journal of the American Chemical Society, 2024, 146(1): 79-83.(封面论文)"
+        ],
+        [
+          "2. Mingliang Liu, Zhen Wu, Shujun Liu, Tong Guo, Peng Chen, Xuan Cao, ShenchengPan, Tianhong Zhou, Lea Pompizii, Murad Najafov, Ali Coskun*, Yongsheng Fu*. Accelerated Reversible Conversion of Li2S2 to Li2S by Spidroin Regulated Li+ Flux for High-performance Li-Sulfur Batteries. Angewandte Chemie-International Edition, 2024, DOI10.1002/anie.202417624. (封面论文)"
+        ],
+        [
+          "3. Zhen Wu, Mingliang Liu, Wenfeng He, Tong Guo, Wei Tong, Erjun Kan, Xiaoping Ouyang*, Fen Qiao, Junfeng Wang, Xueliang Sun, Xin Wang, Junwu Zhu*, Ali Coskun*, Yongsheng Fu*. Unveiling the Autocatalytic Growth of Li2S Crystals at the Solid-Liquid Interface in Lithium-Sulfur Batteries. Nature Communications, 2024, 15(1): 9535."
+        ],
+        [
+          "4. Zhijie Qi, Zhenjie Lu, Xiangjie Guo, Jun Jiang, Shujun Liu, Jingwen Sun, Xin Wang, Junwu Zhu, Yongsheng Fu*. Constructing directional electrostatic potential difference via Gradient Nitrogen Doping for Efficient Oxygen Reduction Reaction. Small, 2024, 20(34): 2401221. (封面论文)"
+        ],
+        [
+          "5. Shujun Liu, Tong Guo, Jun Jiang, Zhijie Qi, Yunfan Zhang, Xiangjie Guo, Tian Tang, Min Bi, Zhen Wu*, Jingwen Sun*, Pan Xiong, Wenyao Zhang, Xin Wang, Junwu Zhu, Yongsheng Fu*. Favorable Moderate Adsorption of Polysulfide on FeNi3 Intermetallic Compound Accelerating Conversion Kinetics for Advanced Lithium-Sulfur Batteries. Small, 2024, DOI10.1002/smll.202407116."
+        ],
+        [
+          "6. Zhen Wu, Wenfeng He, Jiahui Yang, Yunuo Gu, Ruiqi Yang, Yiran Sun, Jiajia Yuan, Xin Wang, Junwu Zhu, Yongsheng Fu*. Ribosome-inspired electrocatalysts inducing preferential nucleation and growth of three-dimensional lithium sulfide for high-performance lithium-sulfur batteries. Journal of Energy Chemistry, 2024, 94, 517-526."
+        ],
+        [
+          "7. Jun Jiang, Zhenjie Lu, Yanwen Ding, Shujun Liu, Zhijie Qi, Tian Tang, Yunfan Zhang, Zhiyuan Ma, Jingwen Sun, Liang Xue, Wenyao Zhang, Pan Xiong, Xin Wang, Junwu Zhu*, Yongsheng Fu*. Staged dendrite suppression for High Safe and Stable Lithium-Sulfur Batteries. Journal of Energy Chemistry, 2024, 100: 674-683."
+        ],
+        [
+          "8. Chun Li*, Zihan Song, Minliang Liu, Enrico Lepre, Markus Antonietti, Junwu Zhu, Jian Liu, Yongsheng Fu*, and Nieves López-Salas*. Template-induced graphitic nanodomains in nitrogen-doped carbons enable high-performance sodium-ion capacitors. Energy & Environmental Materials, 2024, 7(4), e12695."
+        ],
+        [
+          "9. Jun Jiang, Tong Guo, Wuxin Bai, Mingliang Liu, Shujun Liu, Zhijie Qi, Jingwen Sun, Shugang Pan*, Aleksandr L. Vasiliev, Zhiyuan Ma, Xin Wang, Junwu Zhu* Yongsheng Fu*. Modularized sulfur storage achieved by 100% space utilization host for high performance lithium-sulfur batteries. Chinese Chemical Letters, 2024, 35(4), 108565."
+        ],
+        [
+          "10. Xinchen Pan, Yunfan Zhang, Ying Zhang, Mingyu Yang, Zhanwei Yang, Yakun Liu, Ping Zhang, Zhiwei Han*, Xin Wang, Yongsheng Fu*. Monodispersed nanodiamonds for enhanced anticorrosion of waterborne epoxy coatings. Industrial & Engineering Chemistry Research, 2024, 63(1), 307-317."
+        ],
+        [
+          "11. Zhenjie Lu, Junlong Xie, Xiaolong Yang, Chenhao Wang, Wuxin Bai, Wenhao Ding, Min Bi, Ying Zhang, Junwu Zhu, Xin Wang, Yongsheng Fu*. Prompt thermal transfer across sp3-sp2 interfaces for enhanced electrochemical performance of aqueous carbon-based supercapacitors. Industrial & Engineering Chemistry Research, 2024, 2024,63(11), 4886-4896."
+        ],
+        [
+          "12. Qianqian Zhou, Zhijie Qi, Xiaolong Yang, Shugang Pan*, Yanling Hu, Alexander L. Vasiliev, Xin Wang, Yongsheng Fu*. Accelerated reconstruction from Co-ZIF-L to CoOOH via tailored electronic structure of Cobalt for oxygen evolution. Industrial & Engineering Chemistry Research, 2024, 63, 8142-8150."
+        ],
+        [
+          "13. Zhiyuan Ma, Hui Hang, Zhen Wu, Xinyuan Jiang, Lubin Ni, Guowang Diao, Qingheng Yang, Yongsheng Fu*. LFO Modified Separator for the Initial Anode Irreversibility Compensation in Lithium-Ion Rechargeable Full Cells. Electrochimica Acta, 2024, 490: 144268."
+        ],
+        [
+          "14. Shencheng Pan, Junlong Xie, Yuxin Zhang, Zhenjie Lu, Jiajia Yuan, Tian Tang, Leichao Meng, Xin Wang, Junwu Zhu, Yongsheng Fu*. Orientation-modulated oxygen evolution reaction in epitaxial SrRuO3 films. Chemical Communications, 2024, DOI10.1039/d4cc05379f."
+        ],
+        [
+          "15. Ying Zhang, Lianjin Wei, Shugang Pan, Lili Zhang, Zhanwei Yang, Yakun Liu, Ping Zhang, Yunfan Zhang, Min Bi, Jingwen Sun, Junwu Zhu, Xin Wang, Lifeng Xie, Yongsheng Fu *. Engineering loose nanofiltration membranes through amion-functionalized nanodiamonds for efficient dye/salt separation. Chemical Engineering Science, accept."
+        ],
+        [
+          "16. Wuxin Bai, Qianqian Zhou, Zhenjie Lu, Ye Song, Yongsheng Fu*. Co-Ni bimetallic zeolitic imidazolate frameworks supported on carbon cloth as free-standing electrode for highly efficient oxygen evolution. Acta Physico-Chimica Sinica, 2024, 40(3): 2305041."
+        ],
+        [
+          "持续更新中……"
+        ],
+        [
+          "2023年发表论文："
+        ],
+        [
+          "1. Shencheng Pan, Xiaolong Yang, Jingwen Sun, Xin Wang, Junwu Zhu*, Yongsheng Fu*. Competitive adsorption mechanism of defect-induced d-orbital single electrons in SrRuO3 for alkaline hydrogen evolution reaction. Advanced Energy Materials, 2023, 13: 2301779."
+        ],
+        [
+          "2. Min Bi, Ying Zhang, Xiaohong Jiang, Xin Wang, Junwu Zhu*, Yongsheng Fu*. Ruthenium-Induced Activation of Molybdenum-Cobalt Phosphide for High-Efficiency Water Splitting. Advanced Functional Materials, 2023, 33: 2309330"
+        ],
+        [
+          "3. Zhijie Qi, Yan Zhou*, Runnan Guan, Yongsheng Fu*, Jong-Beom Baek*. Tuning the Coordination Environment of Carbon-Based Single-Atom Catalysts via Doping with Multiple Heteroatoms and Their Applications in Electrocatalysis. Advanced Materials, 2023, 35: 2210575."
+        ],
+        [
+          "4. Chun Li, Enrico Lepre, Min Bi, Markus Antonietti, Junwu Zhu, Yongsheng Fu*, Nieves López-Salas*. Oxygen-Rich Carbon Nitrides from an Eutectic TemplateStrategy Stabilize Ni, Fe Nanosites for Electrocatalytic Oxygen Evolution. Advanced Science, 2023, 10: 2300526."
+        ],
+        [
+          "5. Tong Guo, Yichen Ding, Chang Xu, Wuxin Bai, Shencheng Pan, Mingliang Liu, Min Bi, Xiaoping Ouyang, Xin Wang, Yongsheng Fu*, Junwu Zhu*. High Crystallinity Two-Dimensional π-d Conjugated Conductive Metal-Organic Framework for Boosting Polysulfide Conversion in Lithium-Sulfur Batteries. Advanced Science, 2023, 10: 2302518."
+        ],
+        [
+          "6. Shencheng Pan, Lili Zhang, Mingliang Liu, Xinchen Pan, Min Bi, Tong Guo, Ying Zhang, Jingwen Sun, Aleksandr L. Vasiliev, Xiaoping Ouyang, Xin Wang, Junwu Zhu, Yongsheng Fu*. Neighboring site synergies in Co defective Ru-Co spinel oxide towards oxygen evolution reaction. ACS Sustainable Chemistry & Engineering, 2023, 11(1): 290–299."
+        ],
+        [
+          "7. Zixin Jia, Youning Wang, Jiaqi Chen, Zhijie Cao, Shugang Pan, Yan Zhou, Jingwen Sun, Junwu Zhu, Xin Wang*, Yongsheng Fu*. Metal-organic frameworks derived low-crystalline NiCo2S4/Co3S4 nanocages with dual heterogeneous interfaces for high-performance supercapacitors. Chinese Chemical Letters, 2023, 34: 107137."
+        ],
+        [
+          "8. Youning Wang, Shencheng Pan, Zhenjie Lu, Zixin Jia, Jingwen Sun, Aleksandr L. Vasiliev, Pawel J. Kulesza, Xin Wang, Junwu Zhu, Yongsheng Fu*. Boosting bifunctional oxygen electrocatalysis with atomically dispersed Fe and Co dual-metal sites for flexible zinc-air batteries. Chemical Engineering Science, 2023, 282: 119304."
+        ],
+        [
+          "9. Xiaolong Yang#, Mingya Zhang#, Chenhao Wang#, Min Bi, Junlong Xie, Wuxin Bai, Ying Zhang, Shencheng Pan, Mingliang Liu, Xinchen Pan, Zhenjie Lu*, Zhiwei Han*, Yongsheng Fu*. S, N co-doped rGO/fluorine-free Ti3C2Tx aerogels for high performance all-solid-state supercapacitors. Journal of Energy Storage, 2023, 71: 108140."
+        ],
+        [
+          "10. Yan Zhou, Yongsheng Fu*, Tingting Zhang, Chenyao Hu, Fen Qiao, Junfeng Wang,H yuk-Jun Noh, Jong-Beom Baek*. Synthesis of size-controllable, yolk-shell metal sulfide spheres for hybrid supercapacitors. Chemical Engineering Journal, 2023, 476: 146377."
+        ],
+        [
+          "11. Ying Zhang, Xinchen Pan, Min Bi, Shencheng Pan, Zaidong Zhang, Weihua Ma, Xin Wang, Yongsheng Fu*. Enhanced separation performance of polyimide ultrafiltration membranes embedded with deep eutectic solvent-coated nanodiamonds. Industrial & Engineering Chemistry Research, 2023, 62(49), 21367−21379."
+        ],
+        [
+          "2022年发表论文："
+        ],
+        [
+          "1. Mingliang Liu, Peng Chen, Xinchen Pan, Shencheng Pan, Xiang Zhang, Yan Zhou, Min Bi, Jingwen Sun, Shaolin Yang, Aleksandr L. Vasiliev, Pawel J. Kulesza, Xiaoping Ouyang, Jianbo Xu, Xin Wang, Junwu Zhu,* and Yongsheng Fu*. Synergism of Flame-Retardant, Self-Healing, High-Conductive and Polar to a Multi-Functional Binder for Lithium-Sulfur Batteries. Advanced Functional Materials, 2022, 32:2205031."
+        ],
+        [
+          "2. Chun Li, Long Zhang, Ying Zhang, Yan Zhou, Jingwen Sun, Xiaoping Ouyang, Xin Wang, Junwu Zhu*, Yongsheng Fu*. PtRu alloy nanoparticles embedded on C2N nanosheets for efficient hydrogen evolution reaction in both acidic and alkaline solutions. Chemical Engineering Journal, 2022, 428: 131085."
+        ],
+        [
+          "3. Ting Huang, Jiaqi Chen, Lili Zhang, Alireza Khataee, Qiaofeng Han, Xiaoheng Liu, Jingwen Sun, Junwu Zhu, Shugang Pan*, Xin Wang*, Yongsheng Fu*. Precursor-modified strategy to synthesize thin porous amino-rich graphitic carbon nitride with enhanced photocatalytic degradation of RhB and hydrogen evolution performances. Chinese Journal of Catalysis, 2022, 43(2): 497-506."
+        ],
+        [
+          "4. Mingliang Liu, Wuxin Bai, Hui Guo, Jingwen Sun, Yongsheng Liu, Mingkun Fang, Tong Guo, Shaolin Yang, Alexander L. Vasiliev*, Pawel J. Kulesza*, Yanling Hu, Xiaoping Ouyang, Xin Wang, Junwu Zhu, Yongsheng Fu*. A permselective and multifunctional 3D N-doped carbon nanotubes interlayer for high-performance lithium-sulfur batteries. Electrochimica Acta, 2022, 140430."
+        ],
+        [
+          "5. Jiaqi Chen, Lili Zhang*, Jingwen Sun, Junwu Zhu, Xin Wang*, Yongsheng Fu*. The Construction of Hierarchical Hollow Double-Shelled Co3O4 for the Enhanced Thermal Decomposition of Ammonium Perchlorate. Applied Surface Science, 2022, 571, 151342."
+        ],
+        [
+          "6. Yan Zhou, Liyuan Wei, Chun Li, Yingying Han, Jianbo Xu, Zixin Jia, Jingwen Sun, Haiqun Chen, Yuanqiang Song, Xiaoping Ouyang, Xin Wang*, Junwu Zhu*, Yongsheng Fu*. Nanostructure and phase engineering integration of amorphous Ni-Co sulfide/crystalline MnS/rGO cathode and ultra-small Fe2O3 nanodots/rGO anode for all-solid-state asymmetric supercapacitors. Journal of Energy Storage, 2022, 45: 103765."
+        ],
+        [
+          "7. Yongsheng Fu, Min Bi, Chun Li, Jingwen Sun, Xin Wang, Junwu Zhu*. Research Progress on Non-noble Metal/Nitrogen-doped Carbon Composite Materials in Electrocatalytic Oxygen Evolution Reaction. Journal of Inorganic Materials, 2022, 37(2): 163-172."
+        ],
+        [
+          "8. Ye Fan, Chenyao Hu, Wenyao Zhang*, Yongsheng Fu*, Xin Wang. Engineering pyridinic and pyrrolic N-enriched graphene quantum dots to strengthen metal-support interactions for highly efficient methanol oxidation. Journal of Materials Science, 2022, 57(5): 3252-3267."
+        ],
+        [
+          "2021年发表论文："
+        ],
+        [
+          "1. Peng Chen, Zhen Wu, Tong Guo, Yan Zhou, Mingliang Liu, Xifeng Xia, Jingwen Sun, Lude Lu, Xiaoping Ouyang, Xin Wang, Yongsheng Fu* and Junwu Zhu*. Strong chemical interaction between lithium polysulfides and flame-retardant polyphosphazene for lithium-sulfur batteries with the enhanced safety and electrochemical performances. Advanced Materials, 2021, 33: 2007549."
+        ],
+        [
+          "2. Chun Li, Lili Zhang* Jiaqi Chen, Xuelian Li, Jingwen Sun, Junwu Zhu, Xin Wang* and Yongsheng Fu*. Recent development and applications of electrical conductive MOFs. Nanoscale, 2021, 13(2): 485-509."
+        ],
+        [
+          "3. Yan Zhou, Zixin Jia, Yiting Shen, Liyuan Wei, Siyuan Zhao, Yingying Han, Peng Chen, Chang Xu, Xiangmei Cui, Jingwen Sun, Xiaoping Ouyang, Xin Wang, Junwu Zhu, Shugang Pan* and Yongsheng Fu*. Ingenious construction of hierarchical spherical nanostructures by in-situ confining Ni–Co–Mn hydroxide nanosheets inside/outside hollow carbon nanospheres for high-performance hybrid supercapacitors. Journal of Energy Storage, 2021, 36: 102380."
+        ],
+        [
+          "4. Yan Zhou, Zixin Jia, Siyuan Zhao, Peng Chen, Youning Wang, Tong Guo, Liyuan Wei, Xiangmei Cui, Xiaoping Ouyang, Xin Wang, Junwu Zhu, Jingwen Sun*, Shugang Pan*, Yongsheng Fu*. Construction of triple-shelled hollow nanostructure by confining amorphous Ni-Co-S/crystalline MnS on/in hollow carbon nanospheres for all-solid-state hybrid supercapacitors. Chemical Engineering Journal, 2021, 416: 129500."
+        ],
+        [
+          "5. Tong Guo, Peng Chen, Lin Liu, Juanjuan Ma, Jingwen Sun, Yichen Ding, Jianbo Xu, Yuanqiang Song*, Haiqun Chen, Xiaoping Ouyang, Xin Wang, Junwu Zhu*, Yongsheng Fu*. Covalently induced graft of C2N nanoflakes onto reduced graphene oxide with dominated pseudocapacitive behaviors for high-rate sodium-ion battery anode. ACS Sustainable Chemistry & Engineering, 2021, 9, 47, 15946-15956."
+        ],
+        [
+          "2020年发表论文："
+        ],
+        [
+          "1. Yongsheng Fu, Zhen Wua, Yifei Yuanc, Peng Chen, Lei Yu, Lei Yuan, Qiurui Han, Yingjie Lan, Wuxin Bai, Erjun Kan, Chengxi Huang, Xiaoping Ouyang, Xin Wang, Junwu Zhu, and Jun Lu. Switchable encapsulation of polysulfide in the transition between sulfur and lithium sulfide. Nature Communications, 2020, 11(1): 845."
+        ],
+        [
+          "2. Yan Zhou, Zixin Jia, Lingling Shi, Zhen Wu, Binyong Jie, Siyuan Zhao, Liyuan Wei, Aiguo Zhou, Junwu Zhu, Xin Wang*, Yongsheng Fu*. Pressure difference-induced synthesis of P-doped carbon nanobowls for high-performance supercapacitors. Chemical Engineering Journal, 2020, 385: 123858."
+        ],
+        [
+          "3. Chun Li, Lili Zhang, Lingling Shi, Peng Chen, Junwu Zhu, Xin Wang*, Yongsheng Fu*. Hierarchically Structured Two-Dimensional Bimetallic CoNi-Hexaaminobenzene Coordination Polymers Derived from Co(OH)2 for Enhanced Oxygen Evolution Catalysis. Small 2020, 16(8): 1907043."
+        ],
+        [
+          "4. Zhen Wu, Lei Yuan, Qiurui Han, Yingjie Lan, Yan Zhou, Xiaohong Jiang, Xiaoping Ouyang, Junwu Zhu, Xin Wang*, Yongsheng Fu*. Phosphorous/oxygen co-doped mesoporous carbon bowls as sulfur host for high performance lithium-sulfur batteries. Journal of power sources, 2020, 450: 227658."
+        ],
+        [
+          "5. Ting Huang, Shugang Pan, Lingling Shi, Junwu Zhu, Aiping Yu, Xin Wang*, Yongsheng Fu*.. Hollow porous prismatic graphitic carbon nitride with nitrogen vacancies and oxygen doping: a high-performance visible light-driven catalyst for nitrogen fixation. Nanoscale, 2020, 12: 1833-1841."
+        ],
+        [
+          "6. Chun Li, Lingling Shi, Lili Zhang, Peng Chen, Junwu Zhu, Xin Wang*, Yongsheng Fu*. Ultrathin two-dimensionalp–d conjugated coordination polymer Co3(hexaaminobenzene)2 nanosheets for highly efficient oxygen evolution. Journal of Materials Chemistry A, 2020, 8(1), 369-379."
+        ],
+        [
+          "7. Jiaqi Chen, Lili Zhang*, Wuxin Bai, Yan Zhou, Chun Li, Tong Guo, Peng Chen, Junwu Zhu, Xin Wang*, Yongsheng Fu*. Unique hollow-concave CoMoSx boxes with abundant mesoporous structure for high-performance hybrid supercapacitors. Electrochimica Acta, 2020, 337: 135824"
+        ],
+        [
+          "8. Ting Huang, Wenyao Zhang, Shugang Pan, Lingling Shi, Junwu Zhu, Xin Wang*, Yongsheng Fu*. General synthesis strategy for hollow porous prismatic graphitic carbon nitride: a high-performance photocatalyst for H2 production and degradation of RhB. Journal of Materials Science, 2020, 55: 6037-6050."
+        ],
+        [
+          "9. Wenyao Zhang, Yongsheng Fu*, Qiong Peng, Qiushi Yao, Xin Wang, Aiping Yu*, Zhongwei Chen*. Supramolecular preorganization effect to access single cobalt sites for enhanced photocatalytic hydrogen evolution and nitrogen fixation. Chemical Engineering Journal, 2020, 394: 124822."
+        ],
+        [
+          "10. Peng Chen, Ye Fan, Yanting Gao, Qing Liu, Yunhua Sun, Tong Guo, Binglong Huang, Xin Wang* and Yongsheng Fu*. Design and Construction of Graphitic/Amorphous Heterophase Porous Carbon with a Lotus-Leaf-like Surface Microstructure for High-Performance Li-Ion and Na-Ion Batteries. Industrial & Engineering Chemistry Research, 2020, 59, 11475−11484."
+        ],
+        [
+          "2019年发表论文："
+        ],
+        [
+          "1. Wenyao Zhang, Qiong Peng, Lingling Shi, Qiushi Yao, Xin Wang, Aiping Yu, Zhongwei Chen, Yongsheng Fu（通讯作者）. Merging Single-Atom-Dispersed Iron and Graphitic Carbon Nitride to a Joint Electronic System for High-Efficiency Photocatalytic Hydrogen Evolution. Small, 2019, 1905166."
+        ],
+        [
+          "2. Chun Li, Lingling Shi, Lili Zhang, Peng Chen, Junwu Zhu, Xin Wang, Yongsheng Fu（通讯作者）. Ultrathin two-dimensionalp–d conjugated coordination polymer Co3(hexaaminobenzene)2 nanosheets for highly efficient oxygen evolution. Journal of Materials Chemistry A, DOI: 10.1039/c9ta10644h."
+        ],
+        [
+          "3. Wenyao Zhang, Yongsheng Fu（通讯作者）, Wenwen Liu, Lucas Lim, Xin Wang, Aiping Yu. A general approach for fabricating 3D MFe2O4(M=Mn, Ni, Cu, Co)/graphitic carbon nitride covalently functionalized nitrogen-doped graphene nanocomposites as advanced anodes for lithium-ion batteries. Nano Energy, 2019, 57: 48-56."
+        ],
+        [
+          "4. Wenyao Zhang, Qiushi Yao, Gaopeng Jiang, Chun Li, Yongsheng Fu（通讯作者）, Xin Wang, Aiping Yu, Zhongwei ChenMolecular Trapping Strategy To Stabilize Subnanometric Pt Clusters for Highly Active Electrocatalysis. ACS Catalysis, 2019, 9, 11603-11613."
+        ],
+        [
+          "5. Peng Chen, Yongsheng Fu（通讯作者）, Zheng Wu, Jiawei Xia, Yan Zhou and Xin Wang. Labyrinth-inspired nitrogen-sulfur co-doped reduced holey graphene oxide/carbonized cellulose paper: A permselective and multifunctional interlayer for high-performance lithium-sulfur batteries. Journal of power sources, 2019, 434: 226728."
+        ],
+        [
+          "6. Chun Li, Yongsheng Fu（通讯作者）, Zhen Wu, Jiawei Xia and Xin Wang. Sandwich-like reduced graphene oxide/yolk–shell-structured Fe@Fe3O4/carbonized paper as an efficient freestanding electrode for electrochemical synthesis of ammonia directly from H2O and nitrogen. Nanoscale, 2019, 11: 12997-13006."
+        ],
+        [
+          "7. Ting Huang, Yongsheng Fu（通讯作者）, Qiong Peng, Chunyan Yu, Junwu Zhu, Aiping Yu, Xin Wang. Catalytic hydrogenation of p-nitrophenol using a metal-free catalyst of porous crimped graphitic carbon nitride. Applied Surface Science, 2019, 480: 888-895."
+        ],
+        [
+          "2018年发表论文："
+        ],
+        [
+          "1. Yongsheng Fu, Xiangyu Gao, Daosong Zha, Junwu Zhu, Xiaoping Ouyang, Xin Wang. Yolk-shell-structured MnO2 microspheres with oxygen vacancies for high-performance supercapacitors. Journal of Materials Chemistry A, 2018, 6: 1601-1611."
+        ],
+        [
+          "2. Yongsheng Fu, Yan Zhou, Qiong Peng, Chunyan Yu, Zhen Wu, Jingwen Sun, Junwu Zhu, Xin Wang. Hollow mesoporous carbon spheres enwrapped by small-sized and ultrathin nickel hydroxide nanosheets for high-performance hybrid supercapacitors. Journal of Power Sources, 2018, 402: 43-52."
+        ],
+        [
+          "3. Yongsheng Fu, Changqing Peng, Daosong Zha, Junwu Zhu, Lili Zhang, Xin Wang. Surface pore-containing NiCo2O4 nanobelts with preferred (311) plane supported on reduced graphene oxide: A high-performance anode material for lithium-ion batteries. Electrochimica Acta, 2018, 271: 137-145."
+        ],
+        [
+          "4. Daosong Zha, Yongsheng Fu（通讯作者）, Lili Zhang, Junwu Zhu, Xin Wang. Design and fabrication of highly open nickel cobalt sulfide nanosheets on Ni foam for asymmetric supercapacitors with high energy density and long cycle-life. Journal of Power Sources, 2018, 378: 31-39."
+        ],
+        [
+          "5. Wenyao Zhang, Yongsheng Fu（通讯作者）, Xin Wang. Co3O4 nanocrystals with exposed low-surface-energy planes anchored on chemically integrated graphitic carbon nitride-modified nitrogen-doped graphene: A high-performance anode material for lithium-ion batteries. Applied Surface Science, 2018, 439: 447-455."
+        ],
+        [
+          "6. Jiawei Xia, Yongsheng Fu（通讯作者）, Guangyu He, Xiaoqiang Sun, Xin Wang. Cost-effective nitrogen-doped carbon black supported PdCu alloy nanocatalyst for green Suzuki-Miyaura reactions under mild conditions. Materials Chemistry and Physics, 2018, 209: 86-94."
+        ],
+        [
+          "2017年发表论文："
+        ],
+        [
+          "1. Yongsheng Fu, Ting Huang, Bingquan Jia, Junwu Zhu, Xin Wang, Reduction of nitrophenols to aminophenols under concerted catalysis by Au/g-C3N4 contact system, Applied Catalysis B: Environmental, 2017, 202: 430-437."
+        ],
+        [
+          "2. Jiawei Xia, Yongsheng Fu（通讯作者）, Guangyu He, Xiaoqiang Sun, Xin Wang, Core-shell-like Ni-Pd nanoparticles supported on carbon black as a magnetically separable catalyst for green Suzuki-Miyaura coupling reactions, Applied Catalysis B: Environmental, 2017, 200: 39-46."
+        ],
+        [
+          "3. Wenyao Zhang, Yongsheng Fu（通讯作者）, Jiayu Wang, Xin Wang, 3D Hierarchically Porous Graphitic Carbon Nitride Modified Graphene-Pt Hybrid as Efficient Methanol Oxidation Catalysts, Advanced Materials Interfaces, 2017, 4: 1601219."
+        ],
+        [
+          "4. Jiayu Wang, Xianmin Zhao, Yongsheng Fu（通讯作者）, Xin Wang, A molybdenum disulfide/reduced oxide-graphene nanoflakelet-on-sheet structure for lithium ion batteries, Applied Surface Science, 2017, 399: 237-244."
+        ],
+        [
+          "5. Daosong Zha, Huanhuan Sun, Yongsheng Fu（通讯作者）, Xiaoping Ouyang, Xin Wang, Acetate anion-intercalated nickel-cobalt layered double hydroxide nanosheets supported on Ni foam for high-performance supercapacitors with excellent long-term cycling stability, Electrochimica Acta, 2017, 236: 18-27."
+        ],
+        [
+          "6. Daosong Zha, Yongsheng Fu（通讯作者）, Xin Wang, Intimately coupled hybrid of carbon black/nickel cobaltite for supercapacitors with enhanced energy-storage properties and ultra-long cycle life, Electrochimica Acta, 2017, 257: 494-503."
+        ],
+        [
+          "7. Jiayu Wang, Changqing Peng, Lili Zhang, Yongsheng Fu（通讯作者）, Hang Li, Xianmin Zhao, Junwu Zhu, Xin Wang. Construction of N-doped carbon@ MoSe2 core/branch nanostructure via simultaneous formation of core and branch for high-performance lithium-ion batteries. Electrochimica Acta, 2017, 256: 19-27"
+        ],
+        [
+          "2016-2014年发表论文："
+        ],
+        [
+          "1. Wenyao Zhang, Qiushi Yao, XiaodongWu, Yongsheng Fu（通讯作者）, Kaiming Deng, XinWang. Intimately coupled hybrid of graphitic carbon nitride nanoflakelets with reduced graphene oxide for supporting Pd nanoparticles: a stable nanocatalyst with high catalytic activity towards formic acid and methanol electrooxidation. Electrochimica Acta, 2016, 200: 131-141."
+        ],
+        [
+          "2. Huayu Qian, Shouwen Chen, Yongsheng Fu（通讯作者）, Xin Wang, Platinum-palladium bimetallic nanoparticles on graphitic carbon nitride modified carbon black: A highly electroactive and durable catalyst for electrooxidation of alcohols, Journal of power sources, 2015,300: 41-48."
+        ],
+        [
+          "3. Jingwen Sun, Yongsheng Fu（通讯作者）, Guangyu He, Xiaoqiang Sun, Xin Wang, Green Suzuki-Miyaura coupling reaction catalyzed by palladium nanoparticles supported on graphitic carbon nitride, Applied Catalysis B: Environmental, 2015, 165: 661-667."
+        ],
+        [
+          "4. Yongsheng Fu, Ting Huang, Lili Zhang, Junwu Zhu, Xin Wang, Ag/g-C3N4 catalyst with superior catalytic performance for the degradation of dyes: a borohydride-generated superoxide radical approach, Nanoscale, 2015, 7: 13723-13733."
+        ],
+        [
+          "5. Yongsheng Fu, Junwu Zhu, Chong Hu, Xiaodong Wu, Xin Wang, Covalently coupled hybrid of graphitic carbon nitride with reduced graphene oxide as a superior performance lithium-ion battery anode, Nanoscale, 2014, 6: 12555-12564."
+        ],
+        [
+          "6. Jingwen Sun, Yongsheng Fu（通讯作者）, Guangyu He, Xiaoqiang Sun, Xin Wang. Catalytic hydrogenation of nitrophenols and nitrotoluenes over a palladium/graphene nanocomposite. Catalysis Science & Technology, 2014, 4, 1742-1748."
+        ],
+        [
+          "攻读博士期间（2009-2013）发表论文"
+        ],
+        [
+          "1. Yongsheng Fu, Hui Xia, Wang Xin. Nickel Ferrite-Graphene Heteroarchitectures: Toward High-Performance Anode Materials for Lithium-Ion Batteries. Journal of power sources, 213, 338-342, 2012. （ESI高被引论文）"
+        ],
+        [
+          "2. Yongsheng Fu, Haiqun Chen, Xiaoqiang Sun, Xin Wang. Combination of Cobalt Ferrite and Graphene: High-Performance and Recyclable Visible-Light Photocatalysis. Applied Catalysis B: Environmental, 111-112, 280-287, 2012. （ESI高被引论文）"
+        ],
+        [
+          "3. Yongsheng Fu, Qun Chen, Mingyang He, Yunhai Wan, Xiaoqiang Sun, Hui Xia, Xin Wang. Copper Ferrite-Graphene Hybrid: A Multifunctional Heteroarchitecture for Photocatalysis and Energy Storage. Industrial & Engineering Chemistry Research, 51, 11700-11709, 2012.(世界化工三大主流期刊)"
+        ],
+        [
+          "4. Yongsheng Fu, Xin Wang. Magnetically Separable ZnFe2O4-graphene Catalyst and its High Photocatalytic Performance under Visible Light Irradiation. Industrial & Engineering Chemistry Research, 50, 7210-7218, 2011.（入选ESI高被引论文，世界化工三大主流期刊）"
+        ],
+        [
+          "5. Yongsheng Fu, Haiqun Chen, Xiaoqiang Sun, Xin Wang. Graphene-Supported Nickel Ferrite: A Magnetically Separable Photocatalyst with High Activity under Visible Light. AIChE Journal, 58, 3298-3305, 2012. (世界化工三大主流期刊)"
+        ],
+        [
+          "6. Yongsheng Fu, Pan Xiong, Xiaoqiang Sun, Xin Wang. High Photocatalytic Activity of Magnetically Separable Manganese Ferrite-Graphene Heteroarchitectures. Industrial & Engineering Chemistry Research, 51, 725-731, 2012.(世界化工三大主流期刊)"
+        ],
+        [
+          "7. Yongsheng Fu, Xiaoqiang Sun, Xin Wang. BiVO4-Graphene Catalyst and Its High Photocatalytic Performance under Visible Light Irradiation. Materials Chemistry and Physics, 131, 325-330, 2011."
+        ],
+        [
+          "8. Jingwen Sun, Yongsheng Fu（通讯作者）, Pan Xiong, Xiaoqiang Sun, Binhai Xu and Xin Wang. A Magnetically Separable P25/CoFe2O4/Graphene Catalyst with Enhanced Adsorption Capacity and Visible-Light-Driven Photocatalytic Activity. RSC Advances, 3, 22490-22497, 2013."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年12月8日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN5GJ5emAMF3f7UIIPXZvMORF1OPdXe6QQ2VRH5-oEmV",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=yn8zEOKrFPngUoNogUQOBA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

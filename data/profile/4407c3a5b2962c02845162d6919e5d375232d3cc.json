@@ -1,0 +1,289 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王博文",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王博文"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1996年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wangbowen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.scilaboratory.com/COSI.html"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算光电成像探测：以“计算光学远场相位反演成像”理论为基础开展新型夜视探测机制研究，致力于打破夜视成像系统灵敏度与分辨率的制约关系。提出孔径编码、复眼探测、合成孔径的计算光学远场被动反演成像理论和方法，攻克传统单孔径相机难以兼顾大范围监视搜索与目标精细感知的难题，形成自主可控的新型夜视成像器件与成像系统，推动未来光电成像技术向“高分辨、小型化、智能化”发展。 具体研究方向：超（像素/孔径）分辨成像、单光子成像、非相干全息成像、超构光学成像、多维信息协同无人/反无探测"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025年12月-至今 南京理工大学 电子工程与光电技术学院 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 2022年，第三届JKW源创杯颠覆性创新创意技术大赛“一等奖”"
+        ],
+        [
+          "2. 2022年，第47届日内瓦国际发明展“金奖”"
+        ],
+        [
+          "3. 2023年，第八届中国国际“互联网+”大学生创新创业大赛“总冠军”（江苏省首次）"
+        ],
+        [
+          "4. 2023年，中国光学学会“王大珩光学奖”"
+        ],
+        [
+          "5. 2024年，教育部全国“最美大学生”（全国10人）"
+        ],
+        [
+          "6. 2024年，作为代表之一向习近平总书记致信汇报并收到总书记回信"
+        ],
+        [
+          "7. 2025年，国际光学工程学会光学与光子学教育奖学金"
+        ],
+        [
+          "8. 2025年，军民两用技术创新应用大赛“金奖”"
+        ],
+        [
+          "9. 2025年，计算成像暨3D视觉成果展优秀成果"
+        ],
+        [
+          "10. 2025年，江苏省光学青年科技奖"
+        ],
+        [
+          "11. 2025年，2025中国光学十大进展应用研究类提名奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1.Optica（美国光学学会）、SPIE（国际光学工程学会）南理工学生分会主席"
+        ],
+        [
+          "2.第四届、第六届红外技术及其应用大会程序委员会成员与专题秘书"
+        ],
+        [
+          "3.第九届、第十届OGC（全球光电大会）技术程序委员会成员"
+        ],
+        [
+          "4.第十一届新型光电探测技术及其应用学术交流会程序委员会成员"
+        ],
+        [
+          "5.中国图像图形学会三维成像与显示专委会委员"
+        ],
+        [
+          "6.担任PhotoniX、Photonics research、Optics and Lasers in Engineering、Optics and Laser Technology、Optics Letters、Optics Express等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "相关研究成果在Science Advances、Light: Science & Applications、Optica、Defence Technology、Laser & Photonics Reviews、 ACS Photonics等国际知名期刊共发表学术论文30余篇，封面文章7篇，出版学术专著1本。研究工作入选2025中国光学十大进展应用类提名奖，研究成果得到EurekAlert!、Science Magazine、Science AAAS、AZO Optics、中国光学等学术媒体转载。研制出超高清红外热像仪、多孔径复眼阵列新体制的高分辨探测装备(入选中国国家博物馆创新成果重点展出项目)并受到央视《焦点访谈》等媒体报道。"
+        ],
+        [
+          "[1] B. Wang, Q. Chen, C. Zuo. Seeing without touching: weak-disturbance imaging and characterization of ultra-confined optical near fields. Light: Science & Applications, 2026, 15(1): 40."
+        ],
+        [
+          "[2] L. Sheng, B. Wang*, T. Guan, et al. Inverse Synthetic Aperture Macroscopic Fourier Ptychographic Imaging of Moving Targets. Laser & Photonics Reviews, 2026: e02758."
+        ],
+        [
+          "Cover Feature, Reported by EurekAlert!"
+        ],
+        [
+          "[3] B. Wang, W. Chen, J. Qian, S. Feng, Q. Chen, C. Zuo. Single-shot super-resolved fringe projection profilometry (SSSR-FPP): 100,000 frames-per-second 3D imaging with deep learning. Light: Science & Applications, 2025, 14(1), 70."
+        ],
+        [
+          "Cover Feature, Reported by EurekAlert!, Commented by LSA, Featured on LSA"
+        ],
+        [
+          "[4] X. Zhang§, B. Wang§, L. Sheng, K. Liang, T. Guan, Q. Chen, C. Zuo. Lensless Imaging with a Programmable Fresnel Zone Aperture. Science Advances, 2025, 11 (eadt3909)."
+        ],
+        [
+          "Reported by EurekAlert!, Science AAAS, Nomination Award for China’s Top 10 Optical Advances of 2025"
+        ],
+        [
+          "[5] Z. Pei, T. Guan, B. Wang*, et al. Adaptive Filtering and Sequence Estimation for High-Precision Single-Photon 3D Imaging. ACS Photonics, 2025, 12(7): 3394-3401."
+        ],
+        [
+          "Cover Feature"
+        ],
+        [
+          "[6] B. Wang, L. Li, H. Yang, J. Chen, Y. Li, Q. Chen, C. Zuo. Model-based deep learning for fiber bundle infrared image restoration. Defence Technology, 2023, 27: 38-45."
+        ],
+        [
+          "Highlighted as an Editor's Pick"
+        ],
+        [
+          "[7] B. Wang, S. Li, Q. Chen, C. Zuo. Learning-based single-shot long-range synthetic aperture Fourier ptychographic imaging with a camera array. Optics Letters, 2023, 48(2): 263-266."
+        ],
+        [
+          "Highlighted as an Editor's Pick"
+        ],
+        [
+          "[8] S Li§, B Wang§, K Liang, Q Chen, C Zuo. Far Field Synthetic Aperture Imaging via Fourier Ptychography with Quasi‐Plane Wave Illumination[J]. Advanced Photonics Research, 2023, 4(10): 2300180."
+        ],
+        [
+          "Cover Feature, Top Viewed Article"
+        ],
+        [
+          "[9] B. Wang, Y. Zou, L. Zhang, Y. Li, Q. Chen, C. Zuo. Multimodal super-resolution reconstruction of infrared and visible images via deep learning. Optics and Lasers in Engineering, 2022, 156: 107078."
+        ],
+        [
+          "[10] B. Wang, K. Ni, P. Wang, Q. Ma, W. Tian, L. Tan. A CNT-coated refractive index sensor based on Michelson interferometer with thin-core fiber[J]. Optical Fiber Technology, 2018, 46: 302-305."
+        ],
+        [
+          "[11] B. Wang, Y. Zou, L. Zhang, Y. Hu, H. Yan, C. Zuo, and Q. Chen. Low-light-level image super-resolution reconstruction based on a multi-scale features extraction network. Photonics, 2021, 8(8): 321."
+        ],
+        [
+          "[12] Y. Zou, L. Zhang, C. Liu, B. Wang*, Y. Hu, Q. Chen. Super-resolution reconstruction of infrared images based on a convolutional neural network with skip connections. Optics and Lasers in Engineering, 2021, 146: 106717."
+        ],
+        [
+          "[13] J. Zhang, S. Li, W. Wei, B. Wang, K. Yang, H. Wang, Q. Zhou, H. Ma, G. Ren, C. Zuo, Z. Xie. Turbulence-resilient macroscopic Fourier ptychography. Optica, 2026, 13(4): 771-785."
+        ],
+        [
+          "[14] B. Wang, X. Zhang, H. Guan, K. Liang, C. Zuo. Computational Imaging Based on Focal Plane-Coded Modulation: A Review. Acta Optica Sinica (Online), 2024, 1(1): 0111001-0111001-46. (in chinese)"
+        ],
+        [
+          "[15] M. Cao, B. Wang, J. Qing, F. Wu, Y. Sang, S. Li, Q. Chen, C. Zuo. Dynamic Panoramic Image Synthesis Technology Using Compound Eye Camera Array. Laser & Optoelectronics Progress, 2024, 61(16): 1611016-1611016-10. (in chinese)"
+        ],
+        [
+          "[16] S. Li, B. Wang, H. Guan, G. Zheng, Q. Chen, C. Zuo. Snapshot macroscopic Fourier ptychography: far-field synthetic aperture imaging via illumination multiplexing and camera array acquisition. Advanced Imaging, 2024, 1(1): 011005."
+        ],
+        [
+          "[17] S. Li, B. Wang, H. Guan, Q. Chen, C. Zuo. Far-field computational optical imaging techniques based on synthetic aperture: a review. Opto-Electronic Engineering, 2023, 50(10): 230090-1-230090-27. (in chinese)"
+        ],
+        [
+          "[18] S. Li, B. Wang, H. Guan, Q. Shen, Q. Chen, C. Zuo. Non-iterative far-field synthetic aperture imaging via space-domain Kramers–Kronig relations. Optics Letters, 2025, 50(5): 1457-1460."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "邹燕，王博文（主编）基于深度学习的红外与微光图像处理，国防工业出版社，2025"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "从2022年起，主要负责指导实验室的硕士研究生10余名、博士研究生6名；另外每年指导本科毕设1-3名。从2026年起，获得硕士生导师资格。"
+        ],
+        [
+          "学术会议报告/海报："
+        ],
+        [
+          "国际防务技术大会（ICDT 2024）最佳口头报告奖2人次（李晟、裴子豪）；第五届计算光学测量及其教育国际研讨会（COME 2023）最佳学生报告奖一等奖（李晟）；光学工程前沿交叉科学大会优秀报告奖（李晟、管海涛）；第七届光学青年科学家学术年会优秀学生报告奖（梁坤瑶）；第四届红外技术及其应用大会优秀青年论文奖（张许）；2025中国光学十大进展高峰论坛优秀张贴报告奖、第二届新材料及光电器件发展论坛“学术新锐奖”（曾敏）；Light Conference 2024 最佳海报奖（管海涛）。"
+        ],
+        [
+          "学生奖学金："
+        ],
+        [
+          "研究生国家奖学金3人次（张林飞，2022；李乐，2022；张许，2024）；小米特等奖学金/小米奖学金2人次（王敏祺，2023；张许，2023）；国睿奖学金1人次（王敏祺，2022）。"
+        ],
+        [
+          "科创竞赛："
+        ],
+        [
+          "指导团队获得第二十一届中国研究生电子设计竞赛全国总决赛一等奖（研电之星，全国三项，华东赛区唯一），参赛学生：李洪春、鲍尚、曾敏；指导教师：王博文。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本人所在的南京理工大学智能计算成像实验室是南京理工大学“光谱成像与信息处理”科研团队的一个分支方向。依托于“极限环境光电动态测试技术与仪器”全国重点实验室、江苏省视觉传感与智能感知重点实验室等多个高层次研究平台以及先进光电探测成像理论与技术“111计划”创新引智基地，“图像测量技术研究国家科技部国际科技合作基地”两个高层次国际合作交流平台。实验室已先后已投入3500万元建设先进的硬件实验平台，为科学研究、工程应用、人才培养和国际交流提供了重要保障。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KINsvU!RHgLjfMHqQgnPZFEpuZrKitFkvOXhZIwmorUe",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=EsdSL3-jltsUwkijg-lB9g==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

@@ -1,0 +1,188 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "余超",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0702 物理学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "余超"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏南京市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chaoyu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "超快超强光物理 光与物质相互作用 微纳光学"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020-7至现在, 南京理工大学, 理学院应用物理系, 副教授"
+        ],
+        [
+          "2017-4至2020-6, 南京理工大学, 理学院应用物理系, 讲师"
+        ],
+        [
+          "2014-1至2015-1, 美国堪萨斯州立大学, 物理系, 研究助理(Research Assistant)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "作为项目负责人主持国家自然科学基金面上项目等国家及省部级项目6项，作为项目骨干参与国家重点项目和国家重点研发计划等项目5项，到账经费超过500万元。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "（#为同等贡献，* 为通讯作者）"
+        ],
+        [
+          "Yanming Xu#, Yi Liu#, Chao Yu#, Jinlong Xu*, Wenqi Huang, Weichu Mo, Canhua Xu, Zhihua Sun*, Yantang Huang, Xun Cao*, Zhenda Xie*, Ruifeng Lu*, “Giant anomalous exciton-multiphoton nonlinearities in layered hybrid perovskites”, Light: Science & Applications 15, 360 (2026)"
+        ],
+        [
+          "Ke Chen#, Chao Yu#, Xiaowei Wang#, Shenghan Zhou, Li Wang, Yusong Qu, Aiwei Wang, Fan Xiao, Zhenjun Li, Chi Li*, Jiayu Dai*, Xiangang Wan*, Ruifeng Lu*, Qing Dai*, “A carbon-nanotube-based electron source with a 0.3eV energy spread and an unconventional time delay”, Nature Materials 24, 1773 (2025)"
+        ],
+        [
+          "Zihan Yi, Zishao Wang, Xiangyu Zhang, Kai Luo*, Tong Wu*, Chao Yu*, “High harmonic generation in graphene/boron nitride lateral heterostructures” Scientia Sinica Physica, Mechanica & Astronomica 55, 214207 (2025)"
+        ],
+        [
+          "Chen Qian, Tong Wu, Hongming Weng*, Shicheng Jiang, Chao Yu*, Ruifeng Lu*, Solid-state harmonic generation governed by crystal symmetry, Physical Review B 109, 205401 (2024)"
+        ],
+        [
+          "Lihan Chi, Yigeng Peng*, Chao Yu*, Ruifeng Lu*, High-order harmonic signal of bond length-variable cyclo[18]carbon and its application in optical logic gates, Physical Review A 109, 023526 (2024)"
+        ],
+        [
+          "Zhendong Guo, Jiayuan Fu, Gaoyuan Chen, Feng Liu*, Chao Yu*, Ruifeng Lu* and Wan-Jian Yin*, “First Domino in the Structural Collapse of Perovskite CsPbI3 and Its Stabilizing Strategies” Advanced Functional Materials 34, 2308246 (2024)"
+        ],
+        [
+          "Yigeng Peng, Tong Wu, Guanglu Yuan, Lihan Chi, Shicheng Jiang, Konstantin Dorfman*, Chao Yu*, Ruifeng Lu*, “Solid state–like high harmonic generation from cluster molecules with rotational periodicities”, Science Advances 9, eadd6810 (2023)"
+        ],
+        [
+          "Tong Wu, Guanglu Yuan, Xiangyu Zhang, Zishao Wang, Zihan Yi, Chao Yu*, Ruifeng Lu*, “Effect of stacking configuration on high harmonic generation from bilayer hexagonal boron nitride” Optics Express 31, 9817 (2023)"
+        ],
+        [
+          "Tong Wu, Guanglu Yuan, Zishao Wang, Xiangyu Zhang, Chao Yu*, Ruifeng Lu*, “Carrier-envelope phase-controlled residual current in semiconductors” Symmetry 15, 784 (2023)"
+        ],
+        [
+          "Tong Wu, Chen Qian, Zishao Wang, Xiangyu Zhang, Chao Yu*, Ruifeng Lu*, “High harmonic generation from solids：the phenomena, mechanisms and applications (invited)” Acta Photonica Sinica 51, 0851515 (2022)"
+        ],
+        [
+          "Huidong Yao, Bo Cui, Siqi Ma, Chao Yu*, Ruifeng Lu*, “Enhancing high harmonic generation in bilayer MoS2 byinterlayer atomic dislocation”, Acta Physica Sinica 70, 134207 (2021)"
+        ],
+        [
+          "Chao Yu, Shicheng Jiang, Tong Wu, Guanglu Yuan, Yigeng Peng, Cheng Jin, and Ruifeng Lu, “Higher harmonic generation from bilayer nanostructures assisted by electron backscattering”, Physical Review B 102, 241407(R) (2020)"
+        ],
+        [
+          "Ziwen Wang, Shicheng Jiang, Guanglu Yuan, Tong Wu, Cheng Li, Chen Qian, Cheng Jin, Chao Yu*, Weijie Hua*, Ruifeng Lu*, “Strain effect on the orientation-dependent harmonic spectrum of monolayer aluminum nitride”, Science China Physics, Mechanics & Astronomy 63, 257311 (2020)"
+        ],
+        [
+          "Chao Yu, Shicheng Jiang, and Ruifeng Lu*, “High order harmonic generation in solids: a review on recent numerical methods”, Advances in Physics-X 4, 1562982 (2019)"
+        ],
+        [
+          "Chao Yu, Shicheng Jiang, Tong Wu, Guanglu Yuan, Ziwen Wang, Cheng Jin*, and Ruifeng Lu*, “Two-dimensional imaging of energy bands from crystal orientation dependent higher-order harmonic spectra in h-BN”, Physical Review B 98, 085439 (2018)"
+        ],
+        [
+          "Chao Yu, Xirui Zhang, Shicheng Jiang, Xu Cao, Guanglu Yuan, Tong Wu, Lihua Bai, and Ruifeng Lu*, “Dependence of high-order-harmonic generation on dipole moment in SiO2 crystals” , Physical Review A 94, 013846 (2016)"
+        ],
+        [
+          "Chao Yu, Shicheng Jiang, Xu Cao, Yunhui Wang, Guanglu Yuan, Tong Wu, Lihua Bai, and Ruifeng Lu*, “Interference effects on harmonic generation from H2+ in nonhomogeneous laser field” , Optics Express 24, 19736 (2016)"
+        ],
+        [
+          "Chao Yu, Hui Wei, Xu Wang, Anh-Thu Le, Ruifeng Lu* and C. D. Lin*, “Reconstruction of two-dimensional molecular structure with laser-induced electron diffraction from laser-aligned polyatomic molecules”, Scientific Reports 5, 15753 (2015)"
+        ],
+        [
+          "Chao Yu, Haixiang He, Yunhui Wang, Qi Shi, Yadong Zhang and Ruifeng Lu*, “Intense attosecond pulse generated from a molecular harmonic plateau of H2+ in mid-infrared laser fields”, Journal of Physics B: Atomic, Molecular and Optical Physics 47, 055601 (2014)"
+        ],
+        [
+          "Chao Yu, Yunhui Wang, Xu Cao, Shicheng Jiang and Ruifeng Lu*, “Isolated few-attosecond emission in a multi-cycle asymmetrically nonhomogeneous two-color laser field”, Journal of Physics B: Atomic, Molecular and Optical Physics 47, 225602 (2014)"
+        ],
+        [
+          "Ruifeng Lu*, Chao Yu*, Yunhui Wang, Qi Shi and Yadong Zhang, “Control of electron localization to isolate and enhance molecular harmonic plateau in asymmetric HeH2+ system”, Physics Letters A 378, 90 (2014)"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月31日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkCK2radpnUjgMAWfs0TiaKVqMesee1Bar",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=-k1uILJWXJ1Jv7uWrqFJXA==&yxsh=NdvS6jFHEMk=&zydm=us2YWEyBrnc="
+}

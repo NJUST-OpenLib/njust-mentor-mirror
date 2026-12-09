@@ -1,0 +1,106 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "江卫东",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1202 工商管理",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "江卫东"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1967年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "用QQ"
+        },
+        {
+          "label": "工作单位",
+          "value": "经济管理学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "120202|企业管理"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "人力资源管理（1.绩效管理。2.薪酬管理。3.组织行为）"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金项目：绩效评估公正感的结构、前因及效应研究。"
+        ],
+        [
+          "主持教育部人文社会科学规划项目：企业基层管理者工作倦怠与工作满意度关系研究"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在系统工程理论与实践、中国软科学、南开经济研究、科学学与科学技术管理、经济管理、数理统计与管理、南京理工大学学报自然科学版、中国人力资源开发、统计与决策、软科学、现代管理科学、科技进步与对策等学术期刊发表论文30余篇。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月19日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-kSwKjGgFoEfwbKah78zqNT7OSaClRk2C-v2hHqWmX",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=pVxNHediUX-4xEIeKTybqA==&yxsh=gjNoFncFP1g=&zydm=RBSZLzbVGMA="
+}

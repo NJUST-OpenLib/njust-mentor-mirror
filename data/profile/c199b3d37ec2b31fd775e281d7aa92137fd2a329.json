@@ -1,0 +1,547 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "於东军",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0831 生物医学工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "於东军"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1975年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "njyudj@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏南京孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://csbio.njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081104|模式识别与智能系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 模式识别 2. 机器学习 3. 生物信息学 更多访问: http://csbio.njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 计算机应用 2. 人工智能 3. 生物信息学 更多访问: http://csbio.njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0831|生物医学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "於东军, 工学博士, 南京理工大学计算机科学与工程学院智能科学与技术系教授, 博士生导师。主要研究方向为生物信息学、机器学习、模式识别与智能系统。累计主持国家自然科学基金面上项目4项，主持省部级项目12项，参与多项国家自然科学基金及省部级项目。在模式识别、生物信息学、神经网络、智能计算等领域有一定的研究积累，累计发表学术论文150篇，授权国家发明专利16件，主编21世纪高校应用型规划教材《Java程序设计与应用开发》。近年来主要从事生物信息学及模式识别领域相关的课题研究，相关成果已发表在Nature Machine Intelligence、Genome Biology、Briefings in Bioinformatics、PLoS Computational Biology、Bioinformatics、Journal of Chemical Information and Modeling、Pattern Recognition、Machine Learning、IEEE Transactions on Knowledge and Data Engineering、IEEE/ACM Transactions on Computational Biology and Bioinformatics、IEEE Transactions on NanoBioscience、Journal of Computational Chemistry、BMC Bioinformatics、Amino Acids、计算机学报、计算机研究与发展、软件学报等国内外刊物上。曾获江苏省科技进步三等奖、江苏省优秀硕士论文、南京理工大学董事会奖教金一等奖、教育部科技进步(推广类)二等奖以及教育部科技进步二等奖。入选江苏省博士集聚计划、江苏省“333高层次人才培养工程”中青年科学技术带头人、江苏省“六大人才高峰”以及南京理工大学“科技工作先进个人”。英国The University of York计算机系访问学者(2008)，美国The University of Michigan (Ann Arbor)计算医学与生物信息学系访问学者(2016)。连"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省科技进步三等奖(2001)"
+        ],
+        [
+          "江苏省优秀硕士论文(2002)"
+        ],
+        [
+          "南京理工大学董事会奖教金一等奖 (2007)"
+        ],
+        [
+          "教育部科技进步(推广类)二等奖(2009)"
+        ],
+        [
+          "教育部科技进步二等奖(2012)"
+        ],
+        [
+          "江苏省博士集聚计划(2013)"
+        ],
+        [
+          "江苏省“333高层次人才培养工程”中青年科学技术带头人(2013)"
+        ],
+        [
+          "江苏省“六大人才高峰”(2013)"
+        ],
+        [
+          "南京理工大学“科技工作先进个人”(2014)"
+        ],
+        [
+          "英国The University of York计算机系访问学者(2008)"
+        ],
+        [
+          "美国The University of Michigan (Ann Arbor)计算医学与生物信息学系访问学者(2016)。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国际计算生物学学会中国理事会(ISCB-China)理事"
+        ],
+        [
+          "中国计算机学会(CCF)生物信息学专业委员会执行委员"
+        ],
+        [
+          "中国人工智能学会(CAAI)生物信息学与人工生命专业委员会委员"
+        ],
+        [
+          "中国自动化学会(CAA)智能健康与生物信息学专业委员会委员"
+        ],
+        [
+          "江苏省生物医学工程学会生物信息专业委员会委员"
+        ],
+        [
+          "中国人工智能学会(CAAI)第七届理事会会员"
+        ],
+        [
+          "江苏省计算机学会高级会员"
+        ],
+        [
+          "中国计算机学会(CCF)高级会员"
+        ],
+        [
+          "中国人工智能学会(CAAI)高级会员"
+        ],
+        [
+          "国际电气和电子工程师协会(IEEE)会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金-面上项目",
+          "高精度多视角蛋白质功能预测研究(No. 62372234)",
+          "2024.01-2027.12"
+        ],
+        [
+          "国家自然科学基金-面上项目",
+          "高精度多尺度蛋白质残基接触图及距离图预测研究(No. 62072243)",
+          "2021.01-2024.12"
+        ],
+        [
+          "国家自然科学基金-面上项目",
+          "大规模多源异质蛋白质数据挖掘中的若干关键问题研究 (No. 61772273)",
+          "2018.01-2021.12"
+        ],
+        [
+          "国家自然科学基金-面上项目",
+          "蛋白质-配体绑定区域预测的特征抽取及学习算法研究 (No. 61373062)",
+          "2014.01-2017.12"
+        ],
+        [
+          "江苏省自然科学基金-面上项目",
+          "蛋白质残基接触图预测中的若干关键问题研究(No. BK20201304)",
+          "2020.07-2023.06"
+        ],
+        [
+          "江苏省产学研联合创新资金项目",
+          "城市光伏电站发电能力建模预测与运行控制研究 (No. BY2012022)",
+          "2012.07-2014.06"
+        ],
+        [
+          "江苏省自然科学基金-面上项目",
+          "融合形变模型与辐照约束机制的人脸三维形状恢复研究 (No. BK2011371)",
+          "2011.08-2013.12"
+        ],
+        [
+          "江苏省自然科学基金-面上项目",
+          "面向蛋白质生物计算的特征抽取及动态学习模型研究 (No. BK20141403)",
+          "2014.07-2017.06"
+        ],
+        [
+          "江苏省“博士集聚计划”项目",
+          "信息化多层次呼吸系统慢性病诊疗与实时监管",
+          "2013.10-2015.09"
+        ],
+        [
+          "江苏省“六大人才高峰”项目",
+          "蛋白质结构与功能预测中的几个关键问题研究 (No. 2013-XXRJ-022)",
+          "2013.08-2016.07"
+        ],
+        [
+          "江苏省科技支撑计划-工业部分",
+          "基于三维仿真技术的精度造船数据实时过程管理系统 (No. BE2011158)",
+          "2010.05-2013.05"
+        ],
+        [
+          "江苏省科技支撑计划-工业部分",
+          "大规模分布式光伏电站组实时远程智能运行控制系统 (No. BE2010166)",
+          "2010.05-2012.12"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Book Chapter: Yi-Heng Zhu, Zi Liu, Yu Ding, Zhiwei Ji*, and Dong-Jun Yu*. Machine Learning for Protein Function Prediction, Chapter in the book of \"Protein Function Prediction\" [M], Elsevier, 2025, DOI: 10.1007/978-1-0716-4662-5."
+        ],
+        [
+          "Book Chapter: Yang Li, Yan Liu, and Dong-Jun Yu*. Machine Learning for Protein Inter-Residue Interaction Prediction, Chapter 7 in the book of \"Machine Learning in Bioinformatics of Protein Sequences\" [M]: 183-203, World Scientific Publishing Company, 2023, DOI: 10.1142/9789811258589_fmatter."
+        ],
+        [
+          "Long-Chen Shen, Dong-Jun Yu*, Jiangning Song*. Learning comformational flexibility of immune receptors [J]. Nature Machine Intelligence, 2025, In press."
+        ],
+        [
+          "Ying Zhang, Hong-Jun Yu, Zi-Hao Yan, Tong Pan, Yiwen Zhang, Yan Liu, Shanshan Li, Yuming Guo, Jiangning Song*, and Dong-Jun Yu*. Integrating Graph Convolutional Networks for Missing Gene Expression Imputation [J]. IEEE Transactions on Computational Biology and Bioinformatics, 2025, In press."
+        ],
+        [
+          "Yu-Hang Yin, Fang Wang, Wei Li, Qiaoming Li, Shengming Zhou, Murong Zhou, Zhongjun Jiang, Dong-Jun Yu, GuoHua Wang. Comparative benchmarking of single-cell clustering algorithms for transcriptomics and proteomic data [J]. Genome Biology, 2025, In press."
+        ],
+        [
+          "Long-Chen Shen, Yumeng Zhang, Zhikang Wang, Dene R. Littler, Yan Liu, Jinhui Tang, Jamie Rossjohn, Dong-Jun Yu*, and Jiangning Song*. Self-iterative multiple instance learning enables the prediction of CD4+ T cell immunogenic epitopes [J]. Nature Machine Intelligence (NMI), 2025, 7: 1250-1265. Download Paper. Recent News & Views from NMI."
+        ],
+        [
+          "Zi-Hao Yan, Fang Ge, Ying Zhang, He Yan, Yi-Heng Zhu, Jiangning Song*, and Dong-Jun Yu*. MutPIN: a unified model architecture for accurately predicting the effects of mutations on protein-nucleic acid interactions [J]. Journal of Chemical Information and modeling, 2025, 65, 8335-8344."
+        ],
+        [
+          "Yi-Heng Zhu, Xuan Yu, He Yan, Yan Liu, Xiaojun Xie, Dong-Jun Yu*, and Rui Ye*. MKFGO: Integrating Multi-Source Knowledge Fusion with Pre-Trained Language Model for High-Accuracy Protein Function Prediction [J]. Briefings in Bioinformatics, 2025, 26 (4): bbasf420."
+        ],
+        [
+          "Guanghao Shen, Ziqi Zhang, Zhaohong Deng, Xiaoyong Pan, Hong-Bin Shen, Dong-Jun Yu, Shudong Hu, Yuxi Ge. ASCE-PPIS: a protein-protein interaction sites predictor based on equivariant graph neural network with fusion of structure-aware pooling and graph collapse [J]. Bioinformatics, 2025, In press."
+        ],
+        [
+          "Wei Zhang, Ziqi Zhang, Hailong Yang, Te Zhang, Shu Jiang, Qiao Ning, Zhaohong Deng, Yaoyong Pan, Hong-Bin Shen, Dong-Jun Yu, Shitong Wang. m2ST: dual multi-scale graph clustering for spatially resolved transcriptomics [J]. Bioinformatics, 2025, In press."
+        ],
+        [
+          "Youwei Sun, Zhifei Wang, Ying Zhang, Jiangning Song*, Dong-Jun Yu*. Dual-Branch Contrastive Network with Deep Separable Convolution for Enhanced 6mA Site Identification [J]. Journal of Chemical Information and Modeling, 2025, 65, 7325-7335."
+        ],
+        [
+          "Cui-Feng Li, Zi-Hao Yan, Fang Ge, Xuan Yu, Jing Zhang, Ming Zhang*, Dong-Jun Yu*. TransABSeq: A Two-Stage Approach for Predicting Antigen-Antibody Binding Affinity Changes upon Mutation Based on Protein Sequences [J]. Journal of Chemical Information and Modeling, 2025, 65 (10): 5188-5204."
+        ],
+        [
+          "Letao Gao, Yumeng Zhang, Fang Ge, Shanshan Li, Yu ming Guo, Jiangning Song*, and Dong-Jun Yu*. Structure-directed pan-specific TCR-pMHC interaction prediction [J]. Journal of Chemical Information and Modeling, 2025, 65 (9): 4674-4686."
+        ],
+        [
+          "Shenjian Gu, Matee Ullah, Jiangning Song*, and Dong-Jun Yu*. PScL-SDNNMAE: protein subcellular localization prediction using classical and masked autoencoder-based multi-view features with ensemble feature selection [J]. IEEE/ACM Transactions on Computational Biology and Bioinformatics, 2025, 22 (4): 1606-1614."
+        ],
+        [
+          "Liu Yan, Chen Li, Long-Chen Shen, He Yan, Guo Wei, Robin B. Gasser, Xiaohua Hu, Jiangning Song*, and Dong-Jun Yu*. scRCA: a Siamese network-based pipeline for annotating cell types using noisy single-cell RNA-seq reference data [J]. Computers in Biology and Medicine, 2025, 190: 110068."
+        ],
+        [
+          "Jia-Shun Wu, Yan Liu, Shanruo Xu, Jiangning Song*, and Dong-Jun Yu*. Identification of Protein-Nucleotide Binding Residues with Deep Multi-Task and Multi-Scale Learning [J]. IEEE Journal of Biomedical and Health Informatics, 2025, 29 (7): 5329-5338."
+        ],
+        [
+          "Long-Chen Shen, Yan Liu, Zi Liu, Yumeng Zhang, Zhikang Wang, Yuming Guo, Jamie Rossjohn, Jiangning Song*, Dong-Jun Yu*. Supervised contrastive learning enhances MHC-II peptide binding affinity prediction [J]. Expert Systems with Applications, 2025, 269: 126463."
+        ],
+        [
+          "Fang Ge, Jianren Zhou, Ming Zhang, and Dong-Jun Yu*. MFP-MFL: Leveraging Graph Attention and Multi-Feature Integration for Superior Multifunctional Bioactive Peptide Prediction [J]. International Journal of Molecular Sciences, 2025, 26 (3): 1317."
+        ],
+        [
+          "Jia-Shun Wu, Yan Liu, Ying Zhang, Xiaoyu Wang, He Yan, Yi-Heng Zhu, Jiangning Song*, and Dong-Jun Yu*. Identifying Protein-Nucleotide Binding Residues via Grouped Multi-Task Learning and Pre-Trained Protein Language Models [J]. Journal of Chemical Information and Modeling, 2025, 65 (2): 1040-1052."
+        ],
+        [
+          "Yan Liu, Guo Wei, Jia-Shun Wu, Chen Li, He Yan, Long-Cheng Shen, Robin B Gasser, Jiangning Song*, Dijun Chen*, Dong-Jun Yu*. MUSIC-GCN: a novel multi-tasking pipeline for analyzing single-cell transcriptomic data using residual graph convolution network [J]. IEEE/ACM Transactions on Computational Biology and Bioinformatics, 2025, In press."
+        ],
+        [
+          "Yuhan Wang, Zhikang Wang, Xuan Yu, Xiaoyu Wang, Jiangning Song*, Dong-Jun Yu*, and Fang Ge*. MORE: a multi-omics data-driven hypergraph integration network for biomedical data classification and biomarker identification [J]. Briefings in Bioinformatics, 2025, 26 (1): bbae658."
+        ],
+        [
+          "Cheng Cai, Zhaohong Deng, Andong Li, Yun Zuo, Haoran Chen, Zhisheng Wei, Lei Wang, Xiaoyong Pan, Hong-Bin Shen, and Dong-Jun Yu. CATransUnetLBP: Accurate prediction of protein-ligand binding pockets using a hybrid network [J]. IEEE/ACM Transactions on Computational Biology and Bioinformatics. 2025, In press."
+        ],
+        [
+          "Xiaohua Wang, MingZhang, Xibei Yang, Dong-Jun Yu, Fang Ge*. GPTrans: A Biological Language Model-Based Approach for Predicting Disease-Associated Mutations in G Protein-Coupled Receptors [J]. Journal of Chemical Information and Modeling, 2024, 64 (24): 9626-9642."
+        ],
+        [
+          "Jia-Shun Wu, Yan Liu, Yiheng Zhu, Dong-Jun Yu*. Improving Antifreeze Proteins Prediction with Protein Language Models and Hybrid Feature Extraction Network [J]. IEEE/ACM Transactions on Computational Biology and Bioinformatics, 2024, 21 (6): 2349-2358."
+        ],
+        [
+          "Fang Ge, Cui-Feng Li, Chao-Ming Zhang, Ming Zhang, and Dong-Jun Yu*. PRITrans: A Transformer-based Approach for the Prediction of the Effectes of Missense Mutation on Protein-RNA Interactions [J]. International Journal of Molecular Sciences, 2024, 25 (22): 12348."
+        ],
+        [
+          "Yang Hua, Zhenhua Feng, Xiao-Ning Song, Hui Li, Tianyang Wu, Xiao-Jun Wu, Dong-Jun Yu. APMG: 3D Molecule Generation Driven by Atomic Chemical Properties [J]. IEEE/ACM Transactions on Computational Biology and Bioinformatics, 2024, In press."
+        ],
+        [
+          "Yuchuan Zhang, Zhikang Wang, Fang Ge, Xiaoyu Wang, Yiwen Zhang, Shanshan Li, Yuming Guo, Jiangning Song*, and Dong-Jun Yu*. MLSNet: a deep learning model for predicting transcription factor binding sites [J]. Briefings in Bioinformatics, 2024, 25 (6): bbae489."
+        ],
+        [
+          "Yunpeng Xia, Ying Zhang, Dian Liu, Yi-Heng Zhu, Zhikang Wang, Jiangning Song*, and Dong-Jun Yu*. BLAM6A-Merge: Leveraging Attention Mechanisms and Feature Fusion Strategies to Improve the Identification of RNA N6-methyladenosine Sites [J]. IEEE/ACM Transactions on Computational Biology and Bioinformatics. 2024, 21 (6): 1803-1815."
+        ],
+        [
+          "Ming Zhang, Xiaohua Wang, Shanruo Xu, Fang Ge, Ian Paixao, Jiangning Song*, and Dong-Jun Yu*. MetalTrans: A Biological Language Model-Based Approach for Predicting Disease-Associated Mutations in Protein Metal-Binding Sites [J]. Journal of Chemical Information and Modeling, 2024, 64 (15): 6216-6229."
+        ],
+        [
+          "Dian Liu, Zi Liu, Yunpeng Xia, Zhikang Wang, Jiangning Song*, and Dong-Jun Yu*. TransC-ac4C: Identification of N4-acetylcytidine (ac4C) sites in mRNA using deep learning [J]. IEEE/ACM Transactions on Computational Biology and Bioinformatics, 2024, 21 (5): 1403-1412."
+        ],
+        [
+          "Hailong Yang, Yue Chen, Yun Zuo, Zhaohong Deng, Xiaoyong Pan, Hong-Bin Shen, Kup-Sze Choi, and Dong-Jun Yu. MINDG: A Drug-Target Interaction Prediction Method based on An Integrated Learning Algorithm [J]. Bioinformatics, 2024, 40 (4): btae147."
+        ],
+        [
+          "Jia-Shun Wu, Yan Liu, Fang Ge, and Dong-Jun Yu*. Prediction of Protein-ATP Binding Residues Using Multi-view Feature Learning via Contextual-based Co-attention Network [J]. Computers in Biology and Medicine, 2024, 172: 108227."
+        ],
+        [
+          "Zi-Hao Yan, Fang Ge, Yan Liu, Yumeng Zhang, Fuyi Li, Jiangning Song*, and Dong-Jun Yu*. TransEFVP: a two-stage approach for the prediction of human pathogenic variants based on protein sequence embedding fusion [J]. Journal of Chemical Information and Modeling, 2024, 64 (4): 1407-1418."
+        ],
+        [
+          "Ming Zhang, Chao Gong, Fang Ge, Dong-Jun Yu*. FCMTrans: Accurate Prediction of Disease-Associated nsSNPs by Utilizing Multi-Scale Convolution and Deep Feature Combination within a Transformer Framework [J]. Journal of Chemical Information and Modeling, 2024, 64 (4): 1047-1418."
+        ],
+        [
+          "Yi-Heng Zhu, Zi Liu, Yan Liu, Zhiwei Ji*, and Dong-Jun Yu*. ULDNA: Integrating Unsupervised Multi-Source Language Models with LSTM-Attention Network for High-Accuracy Protein-DNA Binding Site Prediction [J]. Briefings in Bioinformatics, 2024, 25 (2): bbae040."
+        ],
+        [
+          "Zi Liu, Chengxin Zhang, Qidi Zhang, Yang Zhang*, and Dong-Jun Yu*. TM-search: an efficient and effective tool for protein structure database search [J]. Journal of Chemical Information and Modeling, 2024, 64 (3): 1043-1049."
+        ],
+        [
+          "Shuo Li, Yan Liu, Long-Chen Shen, He Yan, Jiangning Song*, and Dong-Jun Yu*. GMFGRN: a matrix factorization and graph neural network approach for gene regulatory network inference [J]. Briefings in Bioinformatics, 2024, 25 (2): bbad529."
+        ],
+        [
+          "He Yan, Yan Liu, Yanmeng Li, Qiaolin Ye, Dong-Jun Yu*, and Yong Qi*. Robust GEPSVM Classifier: An Efficient Iterative Optimization Framework [J]. Information Sciences, 2024, 657: 119986."
+        ],
+        [
+          "Ying Zhang, Zhikang Wang, Yiwen Zhang, Shanshan Li, Yuming Guo, Jiangning Song*, and Dong-Jun Yu*. Interpretable prediction models for widespread m6A RNA modification across cell lines and tissues [J]. Bioinformatics, 2023, 39 (12): btad709."
+        ],
+        [
+          "Zi Liu, Yi-Heng Zhu, Long-Chen Shen, Xuan Xiao, Wang-Ren, Dong-Jun Yu*. Integrating unsupervised language model with multi-view multiple sequence alignments for high-accuracy inter-chain contact prediction [J]. Computers in Biology and Medicine, 2023, 166: 107529."
+        ],
+        [
+          "Qunzhou Wu, Zhaohong Deng*, Wei Zhang, Xiaoyong Pan, Kup-Sze Choi, Yun Zou, Hong-Bin Shen, Dong-Jun Yu. MLNGCF: circRNA-disease associations prediction with multilayer attention neural graph-based collaborative filtering [J]. Bioinformatics, 2023, 39 (8): btad499."
+        ],
+        [
+          "Ying Zhang, Fang Ge, Fuyi Li, Xibei Yang, Jiangning Song*, Dong-Jun Yu*. Prediction of multiple types of RNA modifications via biological language model [J]. IEEE/ACM Transactions on Computational Biology and Bioinformatics, 2023, 20 (5): 3205-3214."
+        ],
+        [
+          "He Yan, Li Cheng, Qiaolin Ye, Dong-Jun Yu*, Yong Qi*. Robust Generalized Canonical Correlation Analysis [J]. Applied Intelligence, 2023, 53: 21140-21155."
+        ],
+        [
+          "Yan Liu, Guo Wei, Chen Li, Long-Cheng Shen, Robin B. Gasser, Jiangning Song*, Dijun Chen*, and Dong-Jun Yu*. TripletCell: a deep metric learning framework for accurate annotation of cell types at the single-cell level [J]. Briefings in Bioinformatics, 2023, 24 (3): bbad132."
+        ],
+        [
+          "Jun Hu*, Wen-Wu Zeng, Ning-Xin Jia, Muhammad Arif, Dong-Jun Yu*, and Gui-Jun Zhang*. Improving DNA-Binding Protein Prediction Using Three-Part Sequence-Order Feature Extraction and a Deep Neural Network Algorithm [J]. Journal of Chemical Information and Modeling, 2023, 63 (3): 1044-1057."
+        ],
+        [
+          "Yi-Heng Zhu, Chengxin Zhang, Dong-Jun Yu*, Yang Zhang*. Integrating Unsupervised Language Model with Triplet Neural Networks for Protein Gene Ontology Prediction [J]. PLoS Computational Biology, 2022, 18 (12): e1010793."
+        ],
+        [
+          "Fang Ge, Chen Li, Shahid Iqbal, Arif Muhammand, Fuyi Li, Maha A. Thafar, Zihao Yan, Apilak Worachartcheewan, Xiaofei Xu, Jiangning Song*, Dong-Jun Yu*. VPatho: a deep learning-based two-stage approach for accurate prediction of gain-of-function and loss-of-function variants [J]. Briefings in Bioinformatics, 2023, 24 (1): bbac535."
+        ],
+        [
+          "Jing Ba, Pingxin Wang, Xibei Yang, Hualong Yu, and Dong-Jun Yu. GLEE: a granularity filter for feature selection [J]. Engineering Application of Artificial Intelligence, 2023, 122:106080."
+        ],
+        [
+          "Yan Liu, He Yan, Long-Chen Shen, Dong-Jun Yu*. Learning Cell Annotation under Multiple Reference Datasets by Multi-source Domain Adaptation [J]. Journal of Chemical Information and Modeling, 2022, 63 (1): 397-405."
+        ],
+        [
+          "Peng-Hao Wang, Yi-Heng Zhu, Xibei Yang, Dong-Jun Yu*. GCmapCrys: Integrating graph attention network with predicted contact map for multi-stage protein crystallization propensity prediction [J]. Analytical Biochemistry, 2023, 663: 115020."
+        ],
+        [
+          "Matee Ullah, Fazal Hadi, Jiangning Song*, Dong-Jun Yu*. PScL-2LSAESM: bioimage-based prediction of protein subcellular localization by integrating heterogenous features with the two-level SAE-SM and mean ensemble method [J]. Bioinformatics, 2023, 39 (1): btac727."
+        ],
+        [
+          "Xue-Qiang Fan, Jun Hu*, Yu-Xuan Tang, Ning-Xin Jia, Dong-Jun Yu* and Gui-Jun Zhang*. Predicting RNA solvent accessibility from multi-scale context feature via multi-shot neural network [J]. Analytical Biochemistry, 2022, Vol. 654: 114802."
+        ],
+        [
+          "Yu-Hang Yin, Long-Chen Shen, Yuanhao Jiang, Shang Gao*, Jiangning Song*, and Dong-Jun Yu*. Improving the prediction of DNA-protein binding by integrating multi-scale dense convolutional network with fault-tolerant coding [J]. Analytical Biochemistry, 2022, Vol. 656: 114878."
+        ],
+        [
+          "Guan-Yu Zhu, Yan Liu, Peng-Hao Wang, Xibei Yang, Dong-Jun Yu*. Learning Protein Embedding to Improve Protein Fold Recognition Using Deep Metric Learning [J]. Journal of Chemical Information and Modeling, 2022, 62 (17): 4283-4291."
+        ],
+        [
+          "Shahid Iqbal, Fang Ge, Fuyi Li, Tatsuya Akutsu, Yuanting Zheng, Robin B. Gasser, Dong-Jun Yu*, Geoffery Webb*, and Jiangning Song*. PROST: AlphaFold2-aware sequence-based predictor to estimate protein stability changes upon missense mutations [J]. Journal of Chemical Information and Modeling, 2022, 62 (17): 4270-4282."
+        ],
+        [
+          "Qunzhuo Wu, Zhaohong Deng, Xiaoyong Pan, Hong-Bin Shen, Kup-Sze Choi, Shitong Wang, Jing Wu, and Dong-Jun Yu. MDGF-MCEC: A multi-view dual attention embedding model with cooperative ensemble learning for CircRNA-disease association prediction [J]. Briefings in Bioinformatics, 2022, 23 (5): bbac289."
+        ],
+        [
+          "Matee Ullah, Fazal Hadi, Jiangning Song*, and Dong-Jun Yu*. PScL-DDCFPred: an ensemble deep learning-based approach for characterizing multiclass subcellular localization of human proteins from bioimage data [J]. Bioinformatics, 2022, 38 (16): 4019-4026."
+        ],
+        [
+          "He Yan, Liyong Fu, Yong Qi, Dong-Jun Yu, Qiaolin Ye. Robust ensemble method for short-term traffic flow prediction based on a hybrid optimization algorithm [J]. Future Generation Computer Systems, 2022, 133:395-410."
+        ],
+        [
+          "Yang Li, Chengxin Zhang, Dong-Jun Yu*, Yang Zhang*. Deep learning geometrical potential for high-accuracy ab initio protein structure prediction [J]. iScience, 2022: 104425."
+        ],
+        [
+          "He Yan, Liyong Fu, Tian'an Zhang, Jun Hu, Qiaolin Ye, Yong Qi, and Dong-Jun Yu*. Robust distance metric optimization driven GEPSVM classifier for pattern classification [J], Pattern Recognition, 2022, 129: 108779."
+        ],
+        [
+          "Ke Han, Yan Liu, Jian Xu, Jiangning Song*, and Dong-Jun Yu*. Performing protein fold recognition by exploiting a stack convolutional neural network with the attention mechanism [J], Analytical Biochemistry, 2022, Vol. 651: 114695."
+        ],
+        [
+          "Yi-Heng Zhu, Chengxin Zhang, Yan Liu, Gilbert S. Omenn, Peter L. Freddolino, Dong-Jun Yu*, and Yang Zhang*. TripletGO: Integrating Transcript Expression Profiles with Protein Homology Inferences for Gene Function Prediction [J], Genomics, Proteomics and Bioinformatics, 2022, 20 (5): 1013-1027."
+        ],
+        [
+          "Lu-Xing Zhang, He Yan, Yan Liu, Jian Xu, Jiangning Song*, Dong-Jun Yu*. Enhancing characteristic gene selection and tumor classification by the robust Laplacian supervised discriminative sparse PCA [J], Journal of Chemical Information and Modeling, 2022, 62 (7): 1794-1807."
+        ],
+        [
+          "He Yan, Liyong Fu, Yong Qi, Li Cheng, Qiaolin Ye and Dong-Jun Yu*. Learning a Robust Classifier for Short-Term Traffic State Prediction [J], Knowledge-based Systems, 2022, 242: 108368."
+        ],
+        [
+          "Yang Hua, Xiaoning Song*, Zhenhua Feng*, Xiao-Jun Wu, Josef Kittler, Dong-Jun Yu. CPInformer for Efficient and Robust Compound-Protein Interaction Prediction [J], IEEE/ACM Transactions on Computational Biology and Bioinformatics, 2022, In Press."
+        ],
+        [
+          "He Yan, Yong Qi, Qiaolin Ye, and Dong-Jun Yu*. Robust least squares twin support vector regression with adaptive FOA and PSO for short-term traffic flow prediction [J], IEEE Transactions on Intelligent Transportation Systems, 2022, 23 (9): 14542-14556."
+        ],
+        [
+          "Fang Ge, Ying Zhang, Jian Xu, Arif Muhammad, Jiangning Song*, and Dong-Jun Yu*. Prediction of disease-associated nsSNPs by integrating multi-scale ResNet models with deep feature fusion [J], Briefings in Bioinformatics, 2022, 23 (1): bbab530."
+        ],
+        [
+          "Fang Ge, Yi-Heng Zhu, Jian Xu, Arif Muhammad, Jiangning Song*, and Dong-Jun Yu*. MutTMPredictor: robust and accurate cascade XGBoost classifier for prediction of disease-associated mutations in transmembrane proteins [J], Computational and Structural Biotechnology Journal, 2021, 19: 6400-6416."
+        ],
+        [
+          "Muhammad Arif, Saeed Ahmed, Fang Ge, Muhammad Kabir*, Yaser Daanial Khan, Dong-Jun Yu*, Maha Thafar*. Prediction of anticancer peptides by integrating optimized multiple feature descriptors with stacked ensemble approach [J], Chemometrics and Intelligent Laboratory Systems, 2022, 220: 104458."
+        ],
+        [
+          "Jun Hu, Yan-Song Bai, Lin-Lin Zheng, Ning-Xin Jia, Dong-Jun Yu*, and Gui-Jun Zhang*. Protein-DNA Binding Residue Prediction via Bagging Strategy and Sequence-based Cube-Format Feature [J], IEEE/ACM Transactions on Computational Biology and Bioinformatics, 2021, 19 (6): 3635-3645."
+        ],
+        [
+          "He Yan, Tian’an Zhang, Yong Qi, and Dong-Jun Yu*. Short-term traffic flow prediction based on hybrid optimization algorithm [J], Applied Mathematical Modelling, 2022, Vol. 102: 385-404."
+        ],
+        [
+          "Ke Han#, Long-Chen Shen#, Yi-Heng Zhu, Jian Xu, Jiangning Song*, and Dong-Jun Yu*. MAResNet: predicting transcription factor binding sites by combining multi-scale bottom-up and top-down attention and residual network [J], Briefings in Bioinformatics, 2022, 23 (1): bbab445."
+        ],
+        [
+          "Liang Rao, Ning-xin Jia, Jun Hu*, Dong-Jun Yu*, and Gui-jun Zhang*. ATPdock: a template-based method for ATP-specific protein-ligand docking [J], Bioinformatics, 2022, 38 (2):556-558."
+        ],
+        [
+          "Ying Zhang, Yan Liu, Jian Xu, Xiaoyu Wang, Xinxin Peng, Jiangning Song*, and Dong-Jun Yu*. Leveraging the attention mechanism to improve the identification of DNA N6-methyladenine sites [J], Briefings in Bioinformatics, 2021, 22 (6): bbab351."
+        ],
+        [
+          "Yang Li, Chengxin Zhang, Wei Zheng, Xiaogen Zhou, Eric W. Bell, Dong-Jun Yu*, Yang Zhang*. Protein inter-residue contact and distance prediction by coupling complementary coevolution features with deep residual networks in CASP14 [J], Proteins: Structure, Function, and Bioinformatics, 2021, 89 (12): 1911-1921. [TripletRes - the second best predictor in RR group in CASP 14]"
+        ],
+        [
+          "Muhammad Arif, Muhammad Kabir, Saeed Ahmad, Fang Ge, Adel Khelifi, Dong-Jun Yu*. DeepCPPred: a deep learning framework for the discrimination of cell-penetrating peptides and their uptake efficiencies [J], IEEE/ACM Transactions on Computational Biology and Bioinformatics, 2021, 19 (5): 2749-2759."
+        ],
+        [
+          "Matee Ullah, Ke Han, Fazal Hadi, Jian Xu, Jiangning Song*, and Dong-Jun Yu*. PScL-HDeep: image-based prediction of protein subcellular location in human tissue using ensemble learning of handcrafted and deep learned features with two-layer feature selection [J]. Briefings in Bioinformatics, 2021, 22 (6): bbab278."
+        ],
+        [
+          "华阳, 李金星, 冯振华, 宋晓宁*, 孙俊, 於东军. 基于注意力机制与特征融合的蛋白质-药物相互作用预测[J], 计算机研究与发展, 2022, 59 (9): 2051-2065."
+        ],
+        [
+          "Yan Liu#, Ke Han#, Yi-Heng Zhu, Ying Zhang, Long-Chen Shen, Jiangning Song*, and Dong-Jun Yu*. Improving protein fold recognition using triplet network and ensemble deep learning [J]. Briefings in Bioinformatics, 2021, 22 (6): bbab248."
+        ],
+        [
+          "Yang Li, Chengxin Zhang, Eric Bell, Wei Zheng, Xiaogen Zhou, Dong-Jun Yu*, Yang Zhang*. Deducing high-accuracy protein contact-maps from a triplet of coevolutionary matrices through deep residual convolutional networks [J], PLoS Computational Biology. 2021, 17 (3): e1008865. [TripletRes - the best predictor in RR group in CASP 13]"
+        ],
+        [
+          "Long-Chen Shen, Yan Liu, Jiangning Song*, and Dong-Jun Yu*. SAResNet: self-attention residual network for predicting DNA-protein binding [J], Briefings in Bioinformatics, 2021, 22 (5): bbab101."
+        ],
+        [
+          "Jing Xu, Fuyi Li, André Leier, Dongxu Xiang, Hsin-Hui Shen, Tatiana T. Marquez Lago, Jian Li, Dong-Jun Yu*, and Jiangning Song*. Comprehensive assessment of machine learning-based methods for predicting antimicrobial peptides [J], Briefings in Bioinformatics, 2021, 22 (5): bbab083."
+        ],
+        [
+          "Yan Liu, Yi-Heng Zhu, Xiaoning Song, Jiangning Song*, Dong-Jun Yu*. Why can deep convolutional neural networks improve protein fold recognition? A visual explanation by interpretation [J]. Briefings in Bioinformatics, 2021, 22 (5): bbab001."
+        ],
+        [
+          "Yi-Heng Zhu, Jun Hu, Fang Ge, Fuyi Li, Jiangning Song*, Yang Zhang*, Dong-Jun Yu*. Accurate Multistage Prediction of Protein Crystallization Propensity Using Deep-Cascade Forest with Sequence-Based Features [J]. Briefings in Bioinformatics, 2021, 22 (3): bbaa076."
+        ],
+        [
+          "Jun Hu*, Lin-Lin Zheng, Yan-Song Bai, Ke-Wen Zhang, Dong-Jun Yu*, and Gui-Jun Zhang*. Accurate prediction of protein-ATP binding residues solely using sequence information [J]. Analytical Biochemistry. 2021, Vol. 626: 114241."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年12月16日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIA8aeBsWC1GG7alrCP8erTIo5Ie-xOM!37d4qE24IVS",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=-Lv9As4xf!nTm!aPuqgyNg==&yxsh=z70ppxVSQAs=&zydm=I!uHDbqrTpo="
+}

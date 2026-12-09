@@ -1,0 +1,213 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张文耀",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张文耀"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wenyao.zhang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/hgxy/zwy1/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 纳米碳材料的多尺度结构调控和能源高效利用性能研究 2. 水系金属离子电池核心材料研发及电化学界面动态重构机制 3. 碳中和CO2转化技术研究及器件开发"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.01~至今 南京理工大学，化学与化工学院，青年教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2020.08~2021.12 博士后，加拿大阿尔伯塔大学University of Alberta，化学与材料工程，合作导师：Ken Cadien教授，李智 兼职教授"
+        ],
+        [
+          "2017.10~2020.07: 博士后，加拿大滑铁卢大学University of Waterloo，化学工程，合作导师：陈忠伟 教授，余爱萍副教授"
+        ],
+        [
+          "2012.09~2017.06: 博士，南京理工大学，化工学院，材料科学与工程，导师：汪信 教授"
+        ],
+        [
+          "2015.12~2017.05: 联合培养博士，德国马普学会胶体与界面所，胶体化学，导师：Markus Antonietti 教授"
+        ],
+        [
+          "2008.09~2012.06: 本科，南京理工大学，化工学院，材料化学"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2022年 江苏省科协青年科技人才托举工程，排名：1\n2021年 国家海外高层次人才计划（青年项目），排名：1"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Wenyao Zhang, Muyao Dong, Keren Jiang, Diling Yang, Xuehai Tan, Shengli Zhai, Renfei Feng, Ning Chen, Graham King, Hao Zhang, Hongbo Zeng, Hui Li, Markus Antonietti & Zhi Li *, Self-repairing interphase reconstructed in each cycle for highly reversible aqueous zinc batteries. Nature Communications, 2022, 13(1) 5348."
+        ],
+        [
+          "2. Wenyao Zhang, Jesús Barrio, Christel Gervais, Andra? Kocjan, Aiping Yu, Xin Wang*, and Menny Shalom*, Synthesis of carbon-nitrogen-phosphorous materials with unprecedented high phosphorous amount toward an efficient fire-retardant material. Angewandte Chemie International Edition, 2018, 57(31): 9764-9769."
+        ],
+        [
+          "3. Wenyao Zhang, Qiushi Yao, Gaopeng Jiang, Chun Li, Yongsheng Fu*, Xin Wang, Aiping Yu*, Zhongwei Chen*, Molecular trapping strategy to stabilize subnanometric Pt clusters for highly active electrocatalysis. ACS Catalysis 2019, 9(12) 11603-11613."
+        ],
+        [
+          "4. Wenyao Zhang, Yongsheng Fu*, Wenwen Liu, Lucas Lim, Xin Wang, and Aiping Yu*, A general approach for fabricating 3D MFe2O4 (M= Mn, Ni, Cu, Co)/graphitic carbon nitride covalently functionalized nitrogen-doped graphene nanocomposites as advanced anodes for lithium-ion batteries. Nano Energy 2019, 57: 48-56."
+        ],
+        [
+          "5. Wenyao Zhang, Qiong Peng, Lingling Shi, Qiushi Yao, Xin Wang, Aiping Yu*, Zhongwei Chen*, Yongsheng Fu*, Merging single-atom-dispersed iron and graphitic carbon nitride to a joint electronic system for high-efficiency photocatalytic hydrogen evolution. Small, 2019, 15(50), 1905166."
+        ],
+        [
+          "6. Wenyao Zhang, Yongsheng Fu, Qiong Peng, Qiushi Yao, Xin Wang, Aiping Yu*, Zhongwei Chen*, Supramolecular preorganization effect to access single cobalt sites for enhanced photocatalytic hydrogen evolution and nitrogen fixation. Chemical Engineering Journal, 2020, 394: 124822."
+        ],
+        [
+          "7. Wenyao Zhang, Huajie Huang, Feng Li, Kaiming Deng* and Xin Wang*, Palladium nanoparticles supported on graphitic carbon nitride-modified reduced graphene oxide as highly efficient catalysts for formic acid and methanol electrooxidation. Journal of Materials Chemistry A, 2014, 2(44): 19084-19094."
+        ],
+        [
+          "8. Wenyao Zhang, Josep Albero, Lifei Xi, Kathrin M Lange, Hermenegildo Garcia, Xin Wang* and Menny Shalom*, One-pot Synthesis of Nickel-Modified Carbon Nitride Layers Toward Efficient Photoelectrochemical Cells. ACS Applied Materials & Interfaces, 2017, 9(38), 32667-32677."
+        ],
+        [
+          "9. Wenyao Zhang, Maiwen Zhang, Wenwen Liu, Aiping Yu*, Molten-based defect engineering polymeric carbon nitride quantum dots with enhanced hole extraction: an efficient photoelectrochemical cell for water oxidation. Carbon; 2021, 173, 339-349."
+        ],
+        [
+          "10. Wenyao Zhang, Yongsheng Fu*, Jiayu Wang, Xin Wang*. 3D hierarchically porous graphitic carbon nitride modified graphene-Pt hybrid as efficient methanol oxidation catalysts. Advanced Materials Interfaces, 2017, 4(12), 1601219."
+        ],
+        [
+          "11. Wenyao Zhang, Qiushi Yao, Xiaodong Wu, Yongsheng Fu, Kaiming Deng, Xin Wang*. Intimately coupled hybrid of graphitic carbon nitride nanoflakelets with reduced graphene oxide for supporting Pd nanoparticles: A stable nanocatalyst with high catalytic activity towards formic acid and methanol electrooxidation. Electrochimica Acta, 2016, 200: 131-141."
+        ],
+        [
+          "12. Huajie Huang1, Wenyao Zhang1, Yongsheng Fu* and Xin Wang*. Controlled growth of nanostructured MnO2 on carbon nanotubes for high-performance electrochemical capacitors. Electrochimica Acta, 2015, 152: 480-488."
+        ],
+        [
+          "13. Wenyao Zhang, Yongsheng Fu, Xin Wang, Co3O4 nanocrystals with exposed low-surface-energy planes anchored on chemically integrated graphitic carbon nitride-modified nitrogen-doped graphene: a high-performance anode material for lithium-ion batteries. Applied Surface Science, 2018, 439, 447-455."
+        ],
+        [
+          "14. Wenyao Zhang, Xin Wang*, Recent progress in nitrogen-doped carbon materials for electrocatalysts of direct methanol fuel cells, China Sciencepaper, 2015, 10, 2815-2822."
+        ],
+        [
+          "15. Ye Fan, Chenyao Hu, Wenyao Zhang*, Yongsheng Fu*, Xin Wang, Engineering pyridinic and pyrrolic N-enriched graphene quantum dots to strengthen metal-support interactions for highly efficient methanol oxidation, Journal of Materials Science, 2022, 57, 3252."
+        ],
+        [
+          "16. Fanglei Yao, Chenchen Fang, Junjie Cui, Liming Dai, Xiaoyuan Zhang, Liang Xue, Pan Xiong, Yongsheng Fu, Wenyao Zhang*, Jingwen Sun*, Junwu Zhu, Supramolecular assembly-derived carbon-nitrogen-based functional materials for photo/electrochemical applications: Progress and challenges, National Science Open, 2022, https://doi.org/10.1360/nso/20220032."
+        ],
+        [
+          "17. He Xiao, Wenyao Zhang, Qiushi Yao, Liulian Huang, Lihui Chen, Bruno Boury*, Zhongwei Chen*, Zn-free MOFs like MIL-53 (Al) and MIL-125 (Ti) for the preparation of defect-rich, ultrafine ZnO nanosheets with high photocatalytic performance. Applied Catalysis B: Environmental 2019, 244, 719-731."
+        ],
+        [
+          "18. Wenwen Liu, Bohua Ren, Wenyao Zhang, Maiwen Zhang, Gaoran Li, Meiling Xiao, Jianbing Zhu, Aiping Yu*, Luis Ricardez-Sandoval, Zhongwei Chen*, Defect-enriched nitrogen doped-graphene quantum dots engineered NiCo2S4 nanoarray as high-efficiency bifunctional catalyst for flexible Zn-air battery. Small, 2019, 15(44), 1903610."
+        ],
+        [
+          "19. Xiaoyuan Dou, Gaoran Li, Wenyao Zhang, Fei Lu, Dan Luo, Wenwen Liu, Aiping Yu*, Zhongwei Chen*. Fast production of zinc–hexamethylenetetramine complex microflowers as an advanced sulfur reservoir for high-performance lithium–sulfur batteries. Journal of Materials Chemistry A, 2020, 8(10), 5062-5069."
+        ],
+        [
+          "20. He Xiao, Yiwei Shan, Wenyao Zhang, Liulian Huang, Lihui Chen, Yaohao Ni, Bruno Boury*, Hui Wu*, C-nanocoated ZnO by TEMPO-oxidized cellulose templating for improved photocatalytic performance. Carbohydrate Polymers 2020, 235, 115958."
+        ],
+        [
+          "21. Wenwen Liu, Maiwen Zhang, Matthew Li, Brenda Li, Wenyao Zhang, Gaoran Li, Meiling Xiao, Jianbing Zhu, Aiping Yu*, Zhongwei Chen*. Advanced Electrode Materials Comprising of Structure-Engineered Quantum Dots for High-Performance Asymmetric Micro-Supercapacitors. Advanced Energy Materials, 2020, 1903724."
+        ],
+        [
+          "22. Yue Niu, Meiling Xiao, Jianbing Zhu, Taotao Zeng, Jingde Li, Wenyao Zhang, Song Su, Aiping Yu*, Zhongwei Chen*. A\" trimurti\" heterostructured hybrid with an intimate CoO/CoxP interface as a robust bifunctional air electrode for rechargeable Zn–air batteries. Journal of Materials Chemistry A, 2020 8(18), 9177-9184."
+        ],
+        [
+          "23. Pan Xiong, Chenyao Hu, Ye Fan, Wenyao Zhang, Junwu Zhu, Xin Wang, Ternary manganese ferrite/graphene/polyaniline nanostructure with enhanced electrochemical capacitance performance. Journal of Power Sources, 2014, 266, 384-392."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2022年11月11日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOi8gw9KyA84mt6PyviQUY5wNxXjGJfPkJqMmq47YcYe",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=yTmB!5l1qGF93LHqQ!UvIQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

@@ -1,0 +1,222 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "周侠",
+  "yxsh": "133",
+  "college": "安全科学与工程学院（应急管理学院）",
+  "discipline": "0837 安全科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周侠"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1994年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhouxia@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "安全科学与工程"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0837|安全科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "安全科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "面向火灾、爆炸等灾害事故防治的重大需求，研究高效、环境友好的新型防治安全材料及技术原理；建立火灾、爆炸防治关键技术和应急处置技术。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.08-2024.07 南京理工大学 博士后"
+        ],
+        [
+          "2024.08- 至今 南京大学 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2016.09-2021.07 中国科学技术大学 火灾科学国家重点实验室 博士"
+        ],
+        [
+          "2012.09-2016.07 山东大学 材料科学与工程学院 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2023.08 香江学者"
+        ],
+        [
+          "2022.05 江苏省卓越博士后"
+        ],
+        [
+          "2020.10 宝钢教育奖优秀学生奖"
+        ],
+        [
+          "2017.06 中国科学技术大学硕士研究生国家奖学金"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任Chemical Engineering Journal、Composites Part B-Engineering等多个期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金青年项目，2025.1-2027.12，30万，主持"
+        ],
+        [
+          "江苏省自然科学基金青年基金项目，2023.9-2026.8，20万，主持"
+        ],
+        [
+          "国家重点研发计划子课题，2023.10-2025.10，126.7万，主持"
+        ],
+        [
+          "江苏省卓越博士后资助，2022.7-2024.7，30万，主持"
+        ],
+        [
+          "横向课题，2024.01-2027.12，60万，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "围绕新型安全材料与安全技术，以第一/通讯作者发表本领域期刊论文30余篇。申请/授权相关专利6项。"
+        ],
+        [
+          "5篇代表作如下："
+        ],
+        [
+          "1. Zhou, X.; Qiu, S.; Chu, F.; Xu, Z.; Hu, Y., An integrated intumescent flame retardant of bismaleimide from novel maleimide-functionalized triazine-rich polyphosphazene microspheres. Chemical Engineering Journal 2022, 450, 138083."
+        ],
+        [
+          "2. Liu, Z.; Li, Y.; Li, Q.; Fei, B.; Pan, R.; Zhou, X. Water-resistant and flame-retardant waterborne polyurethane coating based on hydrophobic SiO2 and microcapsule perfluorohexanone: With automated intelligent fire early warning and fire protection. Progress in Organic Coatings 2026, 210, 109659"
+        ],
+        [
+          "3. Sun, H.; Bao, Y.; Wang, L.; Liu, Y.; Pan, R.; Zhou, X*,. Unraveling combustion dynamics of small-quantity mixed ester propellants: Insights into ignition strategies and packing architectures. Fuel 2026, 405, 136474"
+        ],
+        [
+          "4. Wang, J.; Wang, L.; Zhang, J.; Wang, Z.; Liu, Y.; Cai, W.; Fei, B.; Pan, R.; Zhou, X.*, Inhibition effect on gas explosion of NCM pouch cell during thermal runaway by a novel efficient and economical aerosol explosion suppression agent. Process Safety and Environmental Protection 2024, 188, 275-286."
+        ],
+        [
+          "5. Wang, J.; Wang, L.; Liu, J.; Wang, Z.; Fei, B.; Zhu, C.; Pan, R.; Zhou, X.*, Investigation of gas explosion hazards and characteristics during overcharged behavior of nickel-cobalt-manganese (523) lithium-ion battery. Journal of Energy Storage 2024, 86, 111436."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 温度敏感型泡沫灭火剂、制备方法及其应用，申请号202310977452.4"
+        ],
+        [
+          "2.疏水疏油型干粉灭火剂及其制备方法，申请号202310839708.5"
+        ],
+        [
+          "3.有机-无机化合物杂化微胶囊全氟己酮灭火剂及其制备方法，申请号202211115568.9"
+        ],
+        [
+          "4. 多壁材微胶囊全氟己酮灭火剂及其制备方法，已授权"
+        ],
+        [
+          "5. 一 种 干 粉 灭 火 剂 及 其 制 备 方 法 ， 申 请 号202310680889.1"
+        ],
+        [
+          "6. 可降解疏水疏油型干粉灭火剂的制备方法，已授权"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "协助指导硕/博研究生6名"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "应急保障系"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月20日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=1a26plOqmB2w4PXIlP!LJQ==&yxsh=CI6NskFnyVQ=&zydm=8NratLj9loI="
+}

@@ -1,0 +1,185 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "刘媛",
+  "yxsh": "127",
+  "college": "网络空间安全学院",
+  "discipline": "0839 网络空间安全",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘媛"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liuyuan-1011@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学-网络空间安全学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "后量子密码学、数据安全与隐私保护、区块链技术、零信任网络安全等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.7-至今 南京理工大学 网络空间安全学院 讲师（硕导）"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2018.9-2022.6 北京邮电大学 网络空间安全 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任IEEE Transactions on Dependable and Secure Computing、IEEE Transactions on Information Forensics & Security、IEEE Internet of Things Journal、Frontiers of Computer Science、计算机学报等期刊匿名审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持："
+        ],
+        [
+          "1. 国家自然科学基金青年项目"
+        ],
+        [
+          "2. 国家重点研发计划“区块链”重点专项项目子课题"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一作者或通信作者在IEEE TDSC、Information Sciences、Cybersecurity、 电子与信息学报、通信学报、IEEE TrustCom等重要学术期刊和会议发表学术论文20余篇。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权发明专利5项，申请发明专利6项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "硕士研究生课程：密码分析、应用密码学"
+        ],
+        [
+          "本科生课程：操作系统原理及安全、操作系统原理、数据分析与可视化"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "硕士研究生（已毕业）："
+        ],
+        [
+          "2022级：白天锐、韩博"
+        ],
+        [
+          "2023级：刘玉靓、马彦奇、张富源、黄雨晨"
+        ],
+        [
+          "分别入职国家无线电监测中心、华为、南瑞等单位，或考博至武汉大学"
+        ],
+        [
+          "本科生（已毕业）："
+        ],
+        [
+          "2022级：钱嘉睦、李思儒、管昱涵、葛正宇、杨丹晔"
+        ],
+        [
+          "2021级：苗吉祥（保研中科院软件所）、李皓（考研中科大）、林瑞呈（考研北京电子科技学院）、周新源（考研南理工）、孙子涵"
+        ],
+        [
+          "2020级：朱文韬（考研南理工）、王志远"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月24日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAFchDE6-ZZvRrihtqDY3BRnlVd!oH!5YrdQ1aU8FDaZ",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=fBHX-Z-I7RHt4epJmRMBlA==&yxsh=VPIfiCKNxmw=&zydm=KOa4tmKZCW4="
+}

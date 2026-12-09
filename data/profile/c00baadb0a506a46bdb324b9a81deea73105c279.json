@@ -1,0 +1,171 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王栋",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0825 航空宇航科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王栋"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1972年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河北"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "副院长"
+        },
+        {
+          "label": "Email",
+          "value": "wangdong@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学微电子学院（集成电路学院）"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学机械工程学院（学科所在）"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315797"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "082502|航空宇航推进理论与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、飞行器动力装置研究；2、飞行器CAD/CAE技术研究与应用；3、飞行器测试技术研究与应用。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "082501|飞行器设计"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "参加多项科研项目，研究和教学经费充足。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "软件著作权登记："
+        ],
+        [
+          "RocOPT总体优化设计软件"
+        ],
+        [
+          "Mask（蒙纱）CAI软件"
+        ],
+        [
+          "RocBalli外弹道计算软件"
+        ],
+        [
+          "Smile斯迈尔短信平台"
+        ],
+        [
+          "DAMS实验数据采集与管理系统"
+        ],
+        [
+          "专利："
+        ],
+        [
+          "多功能健身办公椅"
+        ],
+        [
+          "炮管内壁擦洗机器人"
+        ],
+        [
+          "一种探入式的旋转爆震波发动机单向起爆装置"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2022年12月14日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAHczt68HAvvM4vfoLgwsumD9PBsoX3tt1Ve4QG7a1xV",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=HFG6rvyBxblzskYhMMJtlA==&yxsh=h0hmWxvmvA0=&zydm=3Irxp9QFS9M="
+}

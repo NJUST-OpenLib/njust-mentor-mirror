@@ -1,0 +1,253 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "杨国",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0810 信息与通信工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨国"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江西泰和县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yangguo@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电光学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84314940"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081001|通信与信息系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "微波毫米波近程探测和通信"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2007.01-2009.09 南京理工大学 博士后"
+        ],
+        [
+          "2009.10-2011.04 南京理工大学 讲师"
+        ],
+        [
+          "2011.05-至今 南京理工大学 副研究员"
+        ],
+        [
+          "其中2018.9-2019.9 美国路易斯安那州立大学 访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1995.09 - 1999.07 南京理工大学本科"
+        ],
+        [
+          "1999.09 - 2002.03 南京理工大学硕士"
+        ],
+        [
+          "2002.03 - 2007.01 南京理工大学博士"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Guo Yang, Chunhong Chen, and Wen Wu, \"A novel dual frequency defected ground structure and its application to filter”, Proceedings of 2008 Asia Pacific Microwave Conference(APMC 2008), 2008."
+        ],
+        [
+          "2.Yinghao Zhang, Wen Wu, Guo Yang, and Jianzhong Zhao, \"DDS-PLL phased source for beam control active phased array”, Proceedings of 2008 Asia Pacific Microwave Conference(APMC 2008), 2008."
+        ],
+        [
+          "3. Guo Yang, Jinping Yang, and Wen Wu, \"Design of even-order dual-behavior resonators bandpass filter”, 2008 8th International Symposium on Antennas, Propagation & EM Theory (ISAPE - 2008), 2008."
+        ],
+        [
+          "4.Xuelin Li, and Guo Yang, \"Information Fused Technique of MillimeterWave Radiometer/ InfraredSensor/ LaserRadar and Its Application”, Journal of Nanjing University of Science and Technology, 2008."
+        ],
+        [
+          "5. Rongrong Xu, Zhiyuan Zong, Guo Yang, and Wen Wu, \"Loaded frequency selective surfaces using substrate integrated waveguide technology”, Microwave and Optical Technology Letters, 2008."
+        ],
+        [
+          "6. Jianzhong Zhao, Jinping Yang, Guo Yang, and Wen Wu, \"Design of a compact narrow band-pass filter with harmonics suppression”, Journal of Xidian University, 2009."
+        ],
+        [
+          "7.Yinghao Zhang, Guo Yang, Wen Wu , \"Temperature Compensation of Millimeter-wave Direct Detection Radiometer ”, Journal of Nanjing University of Science and Technology, 2009."
+        ],
+        [
+          "8.Hui Wang, Guo Yang, Wei Kang, Chen Miao, and Wen Wu, \"Application of cross-shaped resonator to the ultra wideband bandpass filter design”, IEEE Microwave and Wireless Components Letters, 2011."
+        ],
+        [
+          "9.Hui Wang, Guo Yang, Wen Wu, and Sheng Ge, \"Dual mode wideband band-pass filter with notched band for communication system”, Journal of Electronics, 2011."
+        ],
+        [
+          "10.Wei Kang, Hui Wang, Guo Yang, Chen Miao, and Wen Wu, \"Dual-band Coupler Links With CRLH Lines”, Microwaves & RF, 2012."
+        ],
+        [
+          "11.Wei Kang, Chen Miao, Guo Yang, and Wen Wu, \"Filter's Multiple TZs Afford Flexible Tuning”, Microwaves & RF, 2012."
+        ],
+        [
+          "12.Yiming Niu, Can Cui, Guo Yang, and Wen Wu, \"RL Algorithm for Passive Millimeter Wave Imaging Based on BM3D\" , 2nd International Conference on Information Technology and Management Innovation (ICITMI 2013), 2013."
+        ],
+        [
+          "13.Hui Wang, Bi Huan Yin, Wei Kang, Guo Yang, and Wen Wu,\" Investigation of dual-band balun bandpass filters based on coupled ring resonators\", Progress In Electromagnetics Research Letters, 2013."
+        ],
+        [
+          "14.Hui Wang, Wei Kang, Guo Yang, and Wen Wu,\"A wideband differential bandpass filter based on T-shaped stubs and single ring resonator\", Progress In Electromagnetics Research Letters, 2013."
+        ],
+        [
+          "15.Hui Wang, Xuan Li, Wei Kang, Chen Tan, Wen Wu, and Guo Yang,\"Compact differential bandpass filter with improved in-band common-mode suppression with loaded T-shaped resonators”, Progress In Electromagnetics Research C, 2013."
+        ],
+        [
+          "16.Yiming Niu, Can Cui, Guo Yang, and Wen Wu, \"Super-resolution algorithm for passive millimeter wave imaging based on maximum likelihood and neighbor wavelet transform”, Sensors and Transducers, 2013."
+        ],
+        [
+          "17.Yiming Niu, Guo Yang, and Wen Wu, \"A novel dual-polarization total power radiometer with single channel based on TSPW technique”, Sensors and Transducers, 2013."
+        ],
+        [
+          "18. Ziyue Yuan, Yiming Niu, Guo Yang, and Wen Wu, \"A Calibration Method for Sensor Gain/Phase and Position Errors of Array Antenna”, Journal of Electronics & Information Technology, 2014."
+        ],
+        [
+          "19.Zenan Liu, Ruqi Xiao, Guo Yang, and Wen Wu, \"Design of A Tunable Filter Based on Stub-Loaded Resonator”, Journal of Microwaves, 2017."
+        ],
+        [
+          "20.Hongyuan Peng, Zhenyuan, Sun, Guo Yang, and Wen Wu, \" Adaptive stochastic resonance algorithm based on optimal matching principle”, Journal of Telemetry, Tracking and Command, 2017."
+        ],
+        [
+          "21. Ru-qi Xiao，Guo Yang, Yi Wang, Wen Wu, “Compact and high performance UWB band-pass filter based on parallel coupled line”, 2017 7th IEEE International Symposium on Microwave, Antenna, Propagation, and EMC Technologies (MAPE), 2017."
+        ],
+        [
+          "22. Qiang Wang, Ruqi Xiao, Guo Yang, Wen Wu, “A Novel Compact Wide-Band Dual-Mode Bandpass Filter with Slotline Resonator”, 2018 International Conference on Microwave and Millimeter Wave Technology (ICMMT), 2018."
+        ],
+        [
+          "23. Bing Wang, Guo Yang, Ruqi Xiao, Wen Wu, “A Wideband Substrate Integrated Waveguide Filtering Power Divider”, 2019 International Conference on Microwave and Millimeter Wave Technology (ICMMT), 2019."
+        ],
+        [
+          "24. Guo Yang, Qi Liu, Xiangwei Zhou, Yuwen Qian, Wen Wu, “Two-Tier Resource Allocation in Dynamic Network Slicing Paradigm with Deep Reinforcement Learning”, 2019 IEEE Global Communications Conference (GLOBECOM), 2019."
+        ],
+        [
+          "25. Xunnan Zheng, Guo Yang, Yuwen Qian, Wen Wu, “PAPR Reduction with Compressive Sensing for Joint Radar and Communication System”, 2022 7th International Conference on Signal and Image Processing (ICSIP), 2022."
+        ],
+        [
+          "26. Xiacong Li, Lei Ge, Zhi Hou, Guo Yang, Wen Wu, “Low-Profile Wideband Filtering Dipole Antenna with Controllable Frequency Nulls”， 2022 IEEE MTT-S International Microwave Workshop Series on Advanced Materials and Processes for RF and THz Applications (IMWS-AMP), 2022."
+        ],
+        [
+          "27. Guo Yang, Mengjie Li, Lei Xiang, Ruqi Xiao, Yuwen Qian, Shishan Qi, Wen Wu, ” A slotline-fed wideband dipole with filtering gain response”, IET Microwaves Antennas & Propagation, 2022."
+        ],
+        [
+          "28. Guo Yang, Ruqi Xiao, Piaopiao Shen, Mengjie Li, Wen Wu, “Design of Wideband and Multi-resonant Dipole” , Journal of electronic measurement and instrumentation, 2023."
+        ],
+        [
+          "29. Guo Yang, Yuwen Qian, Ke Ren, Zhen Mei, Feng Shu, Xiangwei Zhou, Wen Wu, “Covert Wireless Communications for Augmented Reality Systems with Dual Cooperative UAVs”，IEEE Journal of Selected Topics in Signal Processing，2023."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 杨国、肖如奇、王奕、吴文，“基于平行耦合线的超宽带带通滤波器”，发明专利，201710501039.5，2017.9.8。"
+        ],
+        [
+          "2. 杨国、王强、肖如奇、吴文、朱逸飞、彭泓渊. \" 基于槽线谐振器的宽带双模带通滤波器\"，发明专利， 201711358837.3，2018.6.19。"
+        ],
+        [
+          "3. 杨国、李杨、吴文、钱玉文、刘奇. “基于加速近似梯度算法优化 TR 方法抑制 PAPR 过程的方法”，发 明专利，201911114412.7，2020.2.25。"
+        ],
+        [
+          "4. 杨国、王子坤、吴文、钱玉文. “基于深度学习的脉冲噪声削减方法”，发明专利，202010898378.3， 2021.1.5。"
+        ],
+        [
+          "5. 杨国、向磊、吴文、肖如奇. “基于槽线馈电枝节的宽带滤波全向天线”，发明专利，202010891425.1， 2021.1.1。"
+        ],
+        [
+          "6. 杨国、任可、吴文、钱玉文. “双无人机协作的隐蔽通信系统及其最大化平均隐蔽速率的方法”，发明专 利，202210736413.0，2022.12.27。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士研究生30余名，其中已毕业20余名。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年9月20日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMReFM6s3a5Kifc-xHjD04x1xpP87J30P8gxa7n0!oeZ",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=9uBmY97iJp44JqxVOcOKuw==&yxsh=nViOLrEun5w=&zydm=Ua!A8sJvASs="
+}

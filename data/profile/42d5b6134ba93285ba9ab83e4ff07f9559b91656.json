@@ -1,0 +1,860 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "章成志",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1205 信息资源管理",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "章成志"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年9月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "管理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhangcz@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学经济管理学院信息管理系"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315963"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://chengzhizhang.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.信息组织与文本挖掘， 2.智能信息处理与检索。 注：在管理科学与工程学科只招收博士研究生，每年1~2个名额。 研究领域主要包括信息组织、信息检索、文本挖掘及自然语言处理等，目前的研究方向主要包括学术文本挖掘、知识实体抽取与评估、社交媒体挖掘等，主要围绕语义化、多语言化、社会化三个角度对信息组织、检索与挖掘进行研究。 曾参与或主持的项目包括“十一五”国家科技支撑计划重点项目子课题、国家社科重大项目、国家自然科学基金项目，国家社科基金项目、教育部人文社科项目、中国博士后科学基金特别资助项目、中国博士后科学基金面上资助项目等。 详细研究情况请参见学术主页：https://chengzhizhang.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "120502|情报学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "信息组织、信息检索、文本挖掘与自然语言处理。 注：在情报学（学硕）、图书情报（专硕）上接收硕士研究生，每年共2~3个硕士生名额。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "● 2007年至今，在南京理工大学历任讲师、副研究员、教授、博士生导师"
+        ],
+        [
+          "● 2013年11~12月，在匹兹堡大学信息学院访问，从事社会化标注行为与社会化标签挖掘的研究工作"
+        ],
+        [
+          "● 2010年至2011年，在香港城市大学访问，从事平行语料采集与挖掘的研究工作"
+        ],
+        [
+          "● 2007年至2009年，在中国科学技术信息研究所做博士后，从事多语言领域本体自动构建的研究工作"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "● 江苏省第十三届哲学社会科学优秀成果奖三等奖（2014）"
+        ],
+        [
+          "● 江苏省第十五届哲学社会科学优秀成果奖三等奖（2018）"
+        ],
+        [
+          "● 江苏发展研究奖二等奖（2018）"
+        ],
+        [
+          "● 江苏高校第九届哲学社会科学研究优秀成果奖二等奖（2014）"
+        ],
+        [
+          "● 江苏省科技情报成果二等奖（2016、2019）"
+        ],
+        [
+          "● 中国科学技术情报学会“青年情报科学家奖”（2017）"
+        ],
+        [
+          "● 江苏社科英才（2019）"
+        ],
+        [
+          "● 江苏高校青蓝工程中青年学术带头人（2017）"
+        ],
+        [
+          "● 江苏省第四（2012）、五期（2016）“333工程”第三层次培养对象"
+        ],
+        [
+          "● Highly Commended paper in Emerald Literati Network Awards（2017）"
+        ],
+        [
+          "● Outstanding Reviewer of The Electronic Library（2018）"
+        ],
+        [
+          "● Outstanding reviewer of Technological Forecasting & Social Change (May 2018)"
+        ],
+        [
+          "● 江苏省优秀博士学位论文指导老师（2020）"
+        ],
+        [
+          "● 江苏省优秀学术学位硕士学位论文指导老师（2017）、江苏省优秀专业学位硕士学位学位论文指导老师（2016、2018）"
+        ],
+        [
+          "● 江苏省高校本科优秀毕业论文指导教师（2018、2020）"
+        ],
+        [
+          "● 中国科学技术情报学会《情报学报》优秀审稿人（2012-2016年度、2017-2018年度）、优秀作者（2017-2018年度）"
+        ],
+        [
+          "● 南京理工大学“卓越计划”首批青年拔尖人才（2014）"
+        ],
+        [
+          "● 南京理工大学优秀研究生指导教师（2017、2018、2019）、优秀研究生授课教师（2016）"
+        ],
+        [
+          "● 南京理工大学“卓越计划”紫金之星与创新团队成员"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "● 中国中文信息学会社会媒体处理专委会常委、中国系统工程学会数据科学与知识系统工程专委会常委、中国科学技术情报学会知识组织专委会委员、中国中文信息学会信息检索专委会委员、中国索引学会理事、江苏省科技期刊学会科技评价专委会委员、江苏省人工智能学会知识工程与智能服务专委会委员、江苏省人工智能学会自然语言处理专委会委员、中国人工智能学会青年工作委员会委员等"
+        ],
+        [
+          "● Membership of International Society for Knowledge Organization、ASIST会员、ACM会员、CCF杰出会员等"
+        ],
+        [
+          "● Patterns编委、Online Information Review编委、The Electronic Library编委与客座编辑、Information Discovery and Delivery编委与客座编辑、International Journal of Knowledge Content Development and Technology编委, Data Science and Informetrics编委、Journal of Natural Language Engineering (JNLE)客座编委、Frontiers in Research Metrics and Analytics编委、Data Intelligence编委、Scientometrics客座编辑、Journal of Data and Information Science (JDIS)客座编辑, Data and Information Management (DIM)客座编辑、《文献与数据学报》编委、《科技情报研究》编委、《情报工程》编委、《农业图书情报学报》编委"
+        ],
+        [
+          "● Co-Chair of Workshop on Extraction and Evaluation of Knowledge Entities from Scientific Documents (EEKE2020)."
+        ],
+        [
+          "● Co-Chair of Workshop on AI + Informetrics: Multi-disciplinary Interactions in the Era of Big Data (AII2021)."
+        ],
+        [
+          "● PC Member of IJCAI, ACL, EMNLP, NAACL, AACL, IJCNLP, NLPCC, ASIS&T, JCDL, iConference, ISSI, STI, GTM, SDP, ICEBE, SMP, CCIR, NLPOE, IWWIP, COINFO, etc."
+        ],
+        [
+          "● Journal of the American Society for Information Science and Technology(JASIST)、Information Processing and Management、aslib Journal of Information Management、Journal of Informetrics、Scientometrics、Internet Research、Journal of Information Science、Neurocomputing、Journal of Natural Language Engineering (JNLE)、Knowledge-Based Systems、Computer Speech and Language、Transactions on Asian and Low-Resource Language Information Processing、Behaviour & Information Technology、Information Communication and Society、Scientific Reports、IEEE Transactions on Computational Social Systems、IEEE Access、PLOS ONE、Diagnostics、Aphasiology、Healthcare、Data Technologies and Applications、Library Hi Tech、The Electronic Library、Social Network Analysis and Mining、Algorithms、BMJ Open、Frontiers in Neuroinformatics、International Journal of Geo-Information、Journal of Database Management、Electronic Commerce Research、Technological Forecasting & Social Change、Information Discovery and Delivery、Frontiers in Research Metrics and Analytics、Data、Journal of Data and Information Science、情报学报、中文信息学报、计算机学报、复杂系统与复杂性科学、系统科学与数学、数据分析与知识发现（原：现代图书情报技术）、情报理论与实践、图书情报工作、图书情报知识、情报杂志、图书馆论坛、中国科技论坛、现代情报、情报工程等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "● 主持国家自然科学基金面上项目(No.72074113)：“基于学术文献全文内容的细粒度算法实体抽取与评估研究”(2021.01~2024.12）"
+        ],
+        [
+          "● 主持江苏省社科基金重点项目(No. 20TQA001)：“智能化驱动的学者细粒度画像构建研究” (2021.01~2023.12）"
+        ],
+        [
+          "● 主持国家社科基金重大项目(No. 16ZDA224，负责人：王曰芬教授)：“面向知识创新服务的数据科学理论与方法研究”子课题（面向知识创新服务的数据科学方法研究：信息采集与知识抽取）（2017.01~2020.12）"
+        ],
+        [
+          "● 主持国家社科重大项目(No.17ZDA291，负责人：苏新宁教授）：“情报学学科建设与情报工作未来发展路径研究”子课题（情报学方法与技术体系）（2017.10~2019.12)，已结项"
+        ],
+        [
+          "● 主持2018年度江苏省第五期“333工程”科研资助项目(No. BRA2018352)：科技文本大数据的知识挖掘与发现技术研究(2019.01-2020.12)"
+        ],
+        [
+          "● 主持富媒体数字出版内容组织与知识服务重点实验室开放基金项目（No. ZD2018-07/01)：富媒体数字出版内容的知识挖掘及发现技术研究(2018.12~2019.12), 已结项"
+        ],
+        [
+          "● 主持国家社会科学基金项目(No. 14BTQ033)：在线社交网络中基于用户的知识组织模式研究（2014.06-2016.06），已结项"
+        ],
+        [
+          "● 主持国家自然科学基金青年项目(No. 70903032)：基于可比语料的多语言文本聚类研究(2010.01~2012.12)，已结项 (结项评估：优秀)"
+        ],
+        [
+          "● 主持教育部人文社科基金规划项目(No.13YJA870020)：多语言社会化标签质量评估及其聚类研究 (2013.06~2015.06)，已结项"
+        ],
+        [
+          "● 主持教育部人文社会科学研究一般项目(No. 08JC870007)：多语领域本体的自动构建研究 (2008.12~2010.12)，已结项"
+        ],
+        [
+          "● 主持中国博士后科学基金特别资助(No. 200801105)：多语领域本体学习研究 (2008.09~2010.06)，已结项"
+        ],
+        [
+          "● 主持中国博士后基金面上项目 (No. 20080430463)：多语领域本体学习关键技术研究(2007.09~2010.06)，已结项"
+        ],
+        [
+          "● 参加国家社科重大项目（No. 19ZDA341）：面向三大公共数字文化工程资源融合的多语言信息组织与检索研究（2020.1~2023.12）（负责人：吴丹教授）"
+        ],
+        [
+          "● 参加国家社科重大项目（No. 13&ZD174）：面向突发事件应急决策的快速响应情报体系研究（2013.10~2017.10）（负责人：苏新宁教授），已结项"
+        ],
+        [
+          "● 参加国家社科重点项目(No. 14AZD084)：大数据环境下社会舆情与决策支持方法体系研究（2014.10~2017.10）（负责人：王曰芬教授）"
+        ],
+        [
+          "● 参加“十一五”国家科技支撑计划重点项目：科技文献信息服务系统关键技术研究及应用示范(No. 2006BAH03B02)子课题“多语言信息服务环境关键技术研究” (2007.1~2009.12) (负责人：宗成庆研究员、王惠临研究员)，已结项"
+        ],
+        [
+          "● 参加国家社科基金项目(No.02BTQ012)：基于知识库的网页自动标引和自动分类研究(2002－2004) (负责人：侯汉清教授)，已结项"
+        ],
+        [
+          "● 参加上海图书馆合作研究课题：《全国报刊索引》自动标引与自动分类系统(2004－2005) (负责人：侯汉清教授)，已结项"
+        ],
+        [
+          "● 参加教育部人文社会科学研究项目：电子报纸内容深加工研究(2009-2012)(负责人：薛春香副教授)，已结项"
+        ],
+        [
+          "● 参加江苏省社会科学基金项目：数字报纸的自动标引(2009-2011) (负责人：薛春香副教授)，已结项"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近年来主要对学术文本挖掘、知识实体抽取与评估、社交媒体挖掘等方向进行研究，在国内外期刊和会议上发表学术论文130余篇。 研究成果与进展情况可见: https://chengzhizhang.github.io，具体研究成果如下："
+        ],
+        [
+          "(*=corresponding author)"
+        ],
+        [
+          "2021年"
+        ],
+        [
+          "● Yingyi Zhang, Chengzhi Zhang*. Enhancing Keyphrase Extraction from Microblogs using Human Reading Time. Journal of the Association for Information Science and Technology, 2021. (in press) [doi] [arxiv]"
+        ],
+        [
+          "● Chengzhi Zhang, Lifan Liu, Yuzhuo Wang. Characterizing References from Different Disciplines: A Perspective of Citation Content Analysis. Journal of Informetrics, 2021, 15(2):101134. [doi] [arxiv]"
+        ],
+        [
+          "● Shutian Ma, Heng Zhang, Chengzhi Zhang*, Xiaozhong Liu. Chronological Citation Recommendation with Time Preference. Scientometrics. 2021 (in press) [doi] [arxiv]"
+        ],
+        [
+          "● Xiaolan Wu, Chengzhi Zhang*, NingNing Song, Weiwei Zhang and Yaya Bian. Psychological Health Status Evaluation of the Public in Different Areas under the Outbreak of Novel Coronavirus Pneumonia. International Journal of Computational Intelligence Systems, 2021, 14(1):978-990. [doi]"
+        ],
+        [
+          "● Heng Zhang, Chengzhi Zhang*. Using Full-text Content of Academic Articles to Build a Methodology Taxonomy of Information Science in China. Knowledge Organization, 2021. (in press) [[doi]] [arxiv] [Demo: Methodology Taxonomy of Information Science in China]"
+        ],
+        [
+          "● Yi Zhao, Haixu Xi, Chengzhi Zhang*. Exploration of Occupation Differences in Reactions to COVID-19 Pandemic on Twitter. Data and Information Management, 2021, 5(1): 110-118. [doi] [video]"
+        ],
+        [
+          "● Bowen Ma, Chengzhi Zhang*, Yuzhuo Wang. Exploring Significant Characteristics and Models for Classification of Structure Function of Academic Documents. Data and Information Management, 2021, 5(1): 65-74. [doi] [video]"
+        ],
+        [
+          "● Li Yang, Jianfei Yu, Chengzhi Zhang, Jin-Cheon Na. Fine-Grained Sentiment Analysis of Political Tweets with Entity-Aware Multimodal Network. In: Proceedings of iConference2021. Virtual, March 17-31, 2021, Online. [doi]"
+        ],
+        [
+          "● 卢超, 章成志*, 王玉琢, Ying Ding. 语义特征分析的深化——学术文献的全文计量分析研究综述. 中国图书馆学报 .2021 (in press)."
+        ],
+        [
+          "● 章成志, 胡少虎, 张颖怡. 通用语料的眼动数据对微博关键词抽取的性能提升探究. 情报学报. 2021 (in press)."
+        ],
+        [
+          "● 李博闻, 章成志*. \"大情报观重述\"表象之下的真实——基于研究方法演进与范式转换视角. 情报学报. 2021 (in press)."
+        ],
+        [
+          "● 章成志, 童甜甜, 周清清. 基于细粒度评论挖掘的书评自动摘要研究. 情报学报, 2021, 40(2): 163-172."
+        ],
+        [
+          "2020年"
+        ],
+        [
+          "● Chengzhi Zhang, Qinqqing Zhou. Assessing Books' Depth and Breadth via Multi-level Mining on Tables of Contents. Journal of Informetrics, 2020, 14(2): 101032. https://doi.org/10.1016/j.joi.2020.101032"
+        ],
+        [
+          "● Yingyi Zhang, Chengzhi Zhang*, Jing Li. Joint Modeling of Characters, Words, and Conversation Contexts for Microblog Keyphrase Extraction. Journal of the Association for Information Science and Technology, 2020, 71(5):553-567. https://onlinelibrary.wiley.com/doi/full/10.1002/asi.24279"
+        ],
+        [
+          "● Yuzhuo Wang, Chengzhi Zhang*. Using the Full-text Content of Academic Articles to Identify and Evaluate Algorithm Entities in the Domain of Natural Language Processing. Journal of Informetrics, 2020, 14(2): 101091. https://doi.org/10.1016/j.joi.2020.101091 [Demo: Algorithm Influence in NLP (1979~2015)]"
+        ],
+        [
+          "● Lei Li, Chengzhi Zhang*, Daqing He, Jia Tina Du. Researchers’ Judgment Criteria of High-quality Answers on Academic Social Q&A Platforms. Online Information Review. 2020, 44(3): 603-623. https://doi.org/10.1108/OIR-05-2019-0186"
+        ],
+        [
+          "● Lei Li, Chengzhi Zhang*, Daqing He. Factors influencing the importance of criteria for judging answer quality on academic social Q&A platforms. Aslib Journal of Information Management, 2020. https://doi.org/10.1108/AJIM-03-2020-0085"
+        ],
+        [
+          "● Shutian Ma, Chengzhi Zhang*, Xiaozhong Liu. A Review of Citation Recommendation: From Textual Content to Enriched Context. Scientometrics, 2020, 122(3): 1445-1472. https://doi.org/10.1007/s11192-019-03336-0"
+        ],
+        [
+          "● Qingqing Zhou, Chengzhi Zhang*. Evaluating wider impacts of books via fine-grained mining on citation literatures. Scientometrics, 2020, 125: 1923–1948. https://doi.org/10.1007/s11192-020-03676-2"
+        ],
+        [
+          "● Qingqing Zhou, Chengzhi Zhang*. Measuring book impact via content-level academic review mining. The Electronic Library, 2020, 38(1): 138-154. https://doi.org/10.1108/EL-08-2019-0184"
+        ],
+        [
+          "● Bikun Chen, Dannan Deng, Zhouyan Zhong, Chengzhi Zhang. Exploring Linguistic Characteristics of Highly Browsed and Downloaded Academic Articles. Scientometrics. 2020, 122(3): 1769-1790. https://doi.org/10.1007/s11192-020-03361-4"
+        ],
+        [
+          "● Shuyi Wang, Chengzhi Zhang, Alexis Palmer. On Information Discovery with Machine Intelligence for Language. Information Discovery and Delivery, 2020, 48(3): 113-116. https://doi.org/10.1108/IDD-08-2020-090"
+        ],
+        [
+          "● Chengzhi Zhang, Philipp Mayr, Wei Lu, Yi Zhang. 2020. Extraction and Evaluation of Knowledge Entities from Scientific Documents: EEKE2020. In: Proceedings of the 20th ACM/IEEE Joint Conference on Digital Libraries (JCDL2020), Wuhan, China, 2020. https://doi.org/10.1145/3383583.3398504"
+        ],
+        [
+          "● Wenke Hao, Zhicheng Li, Yuchen Qian, Yuzhuo Wang, Chengzhi Zhang*. The ACL FWS-RC: A Dataset for Recognition and Classification of Sentence about Future Works. In: Proceedings of the 20th ACM/IEEE Joint Conference on Digital Libraries (JCDL2020), Wuhan, China, 2020. https://doi.org/10.1145/3383583.3398526"
+        ],
+        [
+          "● Bowen Ma, Yuzhuo Wang, Chengzhi Zhang*. CSAA: An Online Annotating Platform for Classifying Sections of Academic Articles. In: Proceedings of the 20th ACM/IEEE Joint Conference on Digital Libraries (JCDL2020), Wuhan, China, 2020. https://doi.org/10.1145/3383583.3398592"
+        ],
+        [
+          "● Ruping Wang, Chengzhi Zhang*, Yingyi Zhang, Jinzhu Zhang. Extracting Methodological Sentences from Unstructured Abstracts of Academic Articles. In: Proceedings of iConference2020, Borås, Sweden, 23th-26th March, 2020. https://doi.org/10.1007/978-3-030-43687-2_66"
+        ],
+        [
+          "● Heng Zhang, Lifan Liu, Ruping Wang, Shaohu Hu, Shutian Ma, Chengzhi Zhang*. IR&TM-NJUST@CLSciSumm 20. In: Proceedings of the First Workshop on Scholarly Document Processing(SDP2020). 2020, Online. http://dx.doi.org/10.18653/v1/2020.sdp-1.33"
+        ],
+        [
+          "● Yi Zhao, Haixu Xi, Chengzhi Zhang*. Exploration of Occupation Differences in Reactions to COVID-19 Pandemic on Twitter. In: Proceedings of ASIS&T Asia-Pacific Regional Conference 2020, 2020, Wuhan, China."
+        ],
+        [
+          "● Bowen Ma, Chengzhi Zhang*, Yuzhuo Wang. Exploring Significant Characteristics and Models for Classification of Structure Function of Academic Documents. In: Proceedings of ASIS&T Asia-Pacific Regional Conference 2020, 2020, Wuhan, China."
+        ],
+        [
+          "● 章成志, 李卓, Chu Heting. 基于全文内容的学术论文研究方法自动分类研究. 情报学报, 2020, 39(8): 852-862. [PDF]"
+        ],
+        [
+          "● 章成志, 张颖怡. 基于学术论文全文的研究方法实体自动识别研究.情报学报, 2020, 39(6): 589-600. [PDF]"
+        ],
+        [
+          "● 张颖怡, 章成志*. 基于学术论文全文的研究方法句自动抽取研究.情报学报, 2020, 39(6): 640-650. [PDF]"
+        ],
+        [
+          "2019年"
+        ],
+        [
+          "● Chengzhi Zhang, Tiantian Tong, Yi Bu. Examining Differences among Book Reviews from Various Online Platforms. Online Information Review. 2019, 43(7): 1169-1187. https://doi.org/10.1108/OIR-01-2019-0037"
+        ],
+        [
+          "● Chengzhi Zhang, Zijing Yue, Qingqing Zhou, Shutian Ma, Zike Zhang. Using social media to explore regional cuisine preferences in China. Online Information Review. 2019, 43(7): 1098-1114. https://doi.org/10.1108/OIR-08-2018-0244"
+        ],
+        [
+          "● Chao Lu, Yi Bu, Jie Wang, Ying Ding, Vetle Torvik, Matthew Schnaars, Chengzhi Zhang*. Examining scientific writing styles from the perspective of linguistic complexity. Journal of the Association for Information Science and Technology, 2019, 70(5):462-475. https://onlinelibrary.wiley.com/doi/10.1002/asi.24126"
+        ],
+        [
+          "● Chao Lu, Yi Bu, Xianlei Dong, Jie Wang, Ying Ding, Vincent Larivière, Cassidy R. Sugimoto, Logan Paul, Chengzhi Zhang*. Analyzing Linguistic Complexity and Scientific Impact. Journal of Informetrics, 2019，13(3): 817-829. https://doi.org/10.1016/j.joi.2019.07.004"
+        ],
+        [
+          "● Chengzhi Zhang, Hua Zhao, Xuehua Chi, Shuitian Ma. Information Organization Patterns from Online Users in a Social Network. Knowledge Organization. 2019, 46(2): 90-103. [PDF]"
+        ],
+        [
+          "● Xiaolan Wu, Chengzhi Zhang*. Finding High-Impact Interdisciplinary Users Based on Friend Discipline Distribution in Academic Social Networking Sites. Scientometrics, 2019, 119(2): 1017-1035. https://doi.org/10.1007/s11192-019-03067-2"
+        ],
+        [
+          "● Yuzhuo Wang, Chengzhi Zhang*. Examining similarities and differences of citation patterns between monographs and papers: A Case in Biology and Computer Science. Information Discovery and Delivery. 2019, 47(4): 229-241. https://doi.org/10.1108/IDD-09-2019-0064"
+        ],
+        [
+          "● Yingyi Zhang, Chengzhi Zhang*. Using Human Attention to Extract Keyphrase from Microblog Post. In: Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics (ACL2019). Florence, Itlay, 2019. [PDF]"
+        ],
+        [
+          "● Jin Xu, Chengzhi Zhang*, Shutian Ma. Similarity-based Feature Construction for Identification of Cited Text Spans. In: Proceedings of 2019 ASIST Workshop on Informetrics and Scientometrics Research (SIGMET2019), Melbourne, Australia, 2019."
+        ],
+        [
+          "● Shutian Ma, Heng Zhang, Tianxiang Xu, Jin Xu, Shaohu Hu, Chengzhi Zhang*. IR&TM-NJUST @ CLSciSumm-19. In: Proceedings of the 4th Joint Workshop on Bibliometric-enhanced Information Retrieval and Natural Language Processing for Digital Libraries (BIRNDL 2019), Paris, France, July, 2019. [PDF]"
+        ],
+        [
+          "● Lifan Liu, Yuzhuo Wang, Chengzhi Zhang*. Does Citation Content of References from Different Disciplines Demonstrate Same Distribution Pattern?. In: Proceedings of 2019 Annual Meeting of the Association for Information Science and Technology (ASIST’2019). Melbourne, Australia, October, 2019. https://doi.org/10.1002/pra2.147"
+        ],
+        [
+          "● Lei Li, Kun Huang, Edwin Mouda Ye, Chengzhi Zhang. Questions or Questioners: Factors Affecting Response Quantity on Academic Social Q&A Sites. In: Proceedings of 2019 Annual Meeting of the Association for Information Science and Technology (ASIST’2019). Melbourne, Australia, October, 2019. https://doi.org/10.1002/pra2.144"
+        ],
+        [
+          "● Heng Zhang, Shutian Ma, Chengzhi Zhang*. Using Full-text of Academic Articles to Find Software Clusters. In: Proceedings of the 17th International Conference on Scientometrics and Informetrics (ISSI 2019), Rome, Italy, 2019. [PDF]"
+        ],
+        [
+          "● Ruiyi Ding, Yuzhuo Wang, Chengzhi Zhang*. Investigating Citation of Algorithm in Full-text of Academic Articles: A Preliminary Study. In: Proceedings of the 17th International Conference on Scientometrics and Informetrics (ISSI 2019), Rome, Italy, 2019. [PDF]"
+        ],
+        [
+          "● Yuzhuo Wang, Chengzhi Zhang*. Finding More Methodological Entities from Academic Articles via Iterative Strategy: A Preliminary Study. In: Proceedings of the 17th International Conference on Scientometrics and Informetrics (ISSI 2019), Rome, Italy, 2019. [PDF]"
+        ],
+        [
+          "● Lei Li, Daqing He, Chengzhi Zhang*. Characterizing High-Quality Answers for Different Question Types on Academic Social Q&A Site. In: Proceedings of the 17th International Conference on Scientometrics and Informetrics (ISSI 2019), Rome, Italy, 2019. [PDF]"
+        ],
+        [
+          "● Qingqing Zhou, Chengzhi Zhang*. Using Citation Contexts to Evaluate Impact of Books. In: Proceedings of the 17th International Conference on Scientometrics and Informetrics (ISSI 2019), Rome, Italy, 2019. [PDF]"
+        ],
+        [
+          "● Yingyi Zhang, Chengzhi Zhang*. Unsupervised Keyphrase Extraction in Academic Publications Using Human Attention. In: Proceedings of the 17th International Conference on Scientometrics and Informetrics (ISSI 2019), Rome, Italy, 2019. [PDF]"
+        ],
+        [
+          "● Bikun Chen, Dannan Deng, Zhouyan Zhong, Chengzhi Zhang. Exploring Linguistic Characteristics of Highly Browsed and Downloaded Academic Articles. In: Proceedings of the 17th International Conference on Scientometrics and Informetrics (ISSI 2019), Rome, Italy, 2019. [PDF]"
+        ],
+        [
+          "● Jin Xu, Chengzhi Zhang*, Shutian Ma. Ensemble System for Identification of Cited Text Spans: Based on Two Steps of Feature Selection. In: Proceedings of the 25th China Conference on Information Retrieval (CCIR2019). Fuzhou, China, September, 2019. https://doi.org/10.1007/978-3-030-31624-2_8"
+        ],
+        [
+          "● Lele Kang, Bei Luo, Chao Min, Qingqing Zhou, Chengzhi Zhang, Jiang Li. Which measurements are most relevant to peer review? ASIS&T Regional Conference 2019, Phnom Penh, Kingdom of Cambodia, 3-4 January, 2019."
+        ],
+        [
+          "● 张颖怡, 章成志*, 陈果. 基于关键词的学术文本聚类集成研究. 情报学报, 2019, 38(8): 860-871. [PDF]"
+        ],
+        [
+          "● 章成志, 李卓, 赵梦圆, 柳嘉昊, 周清清. 基于引文内容的图书被引行为研究. 中国图书馆学报, 2019,45(3):96-109. [PDF]"
+        ],
+        [
+          "● 卢超, 侯海燕, 丁颖, 章成志*. 国外新兴研究话题发现研究综述. 情报学报, 2019, 38(1): 97-110. [PDF]"
+        ],
+        [
+          "2018年"
+        ],
+        [
+          "● Chengzhi Zhang, Qingqing Zhou. Online Investigation of users’ attitudes using automatic question answering. Online Information Review. 2018, 42(3): 419-435. https://doi.org/10.1108/OIR-10-2016-0299"
+        ],
+        [
+          "● Shutian Ma, Jin Xu, Chengzhi Zhang*. Automatic Identification of Cited Text Spans: A Multi-Classifier Approach over Imbalanced Dataset. Scientometrics, 2018, 116(2): 1303-1330. https://doi.org/10.1007/s11192-018-2754-2"
+        ],
+        [
+          "● Lei Li, Daqing He, Chengzhi Zhang*, Li Geng, Ke Zhang. Characterizing Peer-Judged Answer Quality on Academic Q&A Sites: A Cross-Disciplinary Case Study on ResearchGate. Aslib Journal of Information Management, 2018, 70(3):269-287. https://doi.org/10.1108/AJIM-11-2017-0246"
+        ],
+        [
+          "● Qingqing Zhou, Chengzhi Zhang. Detecting Users’ Dietary Preferences and Their Evolutions via Chinese Social Media. Journal of Database Management. 2018, 29(3): 89-110. https://doi.org/10.4018/JDM.2018070105"
+        ],
+        [
+          "● Shutian Ma, Yingyi Zhang, Chengzhi Zhang*. Using Multiple Web Resources and Inference Rules to Classify Chinese Word Semantic Relation. Information Discovery and Delivery.2018, 46(2): 120-126. https://doi.org/10.1108/IDD-03-2018-0010"
+        ],
+        [
+          "● Jie Wang, Chengzhi Zhang*, Mengying Zhang, Sanhong Deng. CitationAS: A Tool of Automatic Survey Generation Based on Citation Content. Journal of Data and Information Science. 2018, 3 (2): 20-37. (Note: This paper is an extended version of the article in CLBib 2017 proceedings) [PDF]"
+        ],
+        [
+          "● Shutian Ma, Heng Zhang, Jin Xu, Chengzhi Zhang*. NJUST @ CLSciSumm-18. In: Proceedings of the 3nd Joint Workshop on Bibliometric-enhanced Information Retrieval and Natural Language Processing for Digital Libraries (BIRNDL 2018), Ann Arbor, MI, USA, July, 2018.（Runner-up in Task 1B of CL-SciSumm2018) [PDF]"
+        ],
+        [
+          "● Yuzhuo Wang, Chengzhi Zhang*. What Type of Domain Knowledge is Cited by Articles with High Interdisciplinary Degree? In: Proceedings of 2018 Annual Meeting of the Association for Information Science and Technology (ASIST’2018), Vancouver, BC, Canada, 2018."
+        ],
+        [
+          "● Heng Zhang, Qingqing Zhou, Chengzhi Zhang*. Multi-discipline Correlation Analysis between Citations and Features of Library Holdings. In: Proceedings of 2018 Annual Meeting of the Association for Information Science and Technology (ASIST’2018), Vancouver, BC, Canada, 2018."
+        ],
+        [
+          "● Shutian Ma, Chengzhi Zhang*. Using Full-text Academic Articles and Wikipedia to Find Alternative Free Bioinformatics Software. In: Proceedings of 2018 ASIST Workshop on Informetrics and Scientometrics Research (SIGMET2018), Vancouver, BC, Canada, 2018. [PDF] [Slide]"
+        ],
+        [
+          "● Tiantian Tong, Chengzhi Zhang*, Lin Zhang. Using WoS Keywords to Analyze Topic of Articles Collection with Different Interdisciplinary Degree. In: Proceedings of 2018 ASIST Workshop on Informetrics and Scientometrics Research (SIGMET2018), Vancouver, BC, Canada, 2018. [PDF] [Slide]"
+        ],
+        [
+          "● Yingyi zhang, Jing Li, Yan Song, Chengzhi Zhang. Encoding Conversation Context for Neural Keyphrase Extraction from Microblog Posts. In: Proceedings of the 16th Annual Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL HLT 2018), New Orleans, USA, 1st-6th June, 2018. [PDF] [Dataset]"
+        ],
+        [
+          "● Yuzhuo Wang, Chengzhi Zhang*. Using Full-text of Research Articles to Analyze Academic Impact of Algorithms. In: Proceedings of iConference2018, Sheffield, UK, 25th-28th March, 2018. [PDF]"
+        ],
+        [
+          "● Yingyi Zhang, Chao Lu, Chengzhi Zhang*. The Impact of Byline Order of Corresponding Author -A Preliminary Study. In: Proceedings of iConference2018, Sheffield, UK, 25th-28th March, 2018."
+        ],
+        [
+          "● Chao Lu, Ying Ding, Yingyi Zhang, Yi Bu, Chengzhi Zhang*. Types of Scientific Collaborators: A Perspective of Author Contribution Network. In: Proceedings of iConference2018, Sheffield, UK, 25th-28th March, 2018."
+        ],
+        [
+          "● 章成志, 丁睿祎, 王玉琢. 基于学术论文全文内容的算法使用行为及其影响力研究. 情报学报, 2018, 37(12): 1175-1187. [PDF]"
+        ],
+        [
+          "● 章成志, 童甜甜, 周清清. 整合不同评论平台的图书综合影响力评价研究. 情报学报，2018, 37(9): 861-873. [PDF]"
+        ],
+        [
+          "● 章成志, 马舒天, 揭春雨, 姚旭晨. 基于双语URL匹配模式可信度的平行网页识别研究. 中文信息学报, 2018, 32(3): 91-100. [PDF] [Source code & Dataset]"
+        ],
+        [
+          "● 余厚强, 董克, 王曰芬, 章成志 基于科学推文视角的非正式科学交流语言分布研究.中国图书馆学报, 2018, 44(2):86~96."
+        ],
+        [
+          "2017年"
+        ],
+        [
+          "● Xinning Su, Chengzhi Zhang, Daqing He. Guest editorial: managing bigger online data. The Electronic Library. 2017, 35(4): 622-625. https://doi.org/10.1108/EL-08-2017-0187"
+        ],
+        [
+          "● Chao Lu, Ying Ding, Chengzhi Zhang*. Understanding the impact change of a highly cited article: a content-based citation analysis. Scientometrics. 2017, 112(2): 927-945. https://doi.org/10.1007/s11192-017-2398-7"
+        ],
+        [
+          "● Qingqing Zhou, Chengzhi Zhang*. Emotion evolutions of sub-topics about popular events on microblogs. The Electronic Library. 2017, 35(4): 770-782. https://doi.org/10.1108/EL-09-2016-0184"
+        ],
+        [
+          "● Qiangbing Wang, Shutian Ma, Chengzhi Zhang*. Predicting Users' Demographic Characteristics in a Chinese Social Media Network. The Electronic Library. 2017, 35(4): 758-769. https://doi.org/10.1108/EL-09-2016-0203"
+        ],
+        [
+          "● Jie Wang, Shutian Ma, Chengzhi Zhang*. CitationAS: A Summary Generation Tool Based on Clustering of Retrieved Citation Content. In: Proceedings of Second Workshop on Mining Scientific Papers: Computational Linguistics and Bibliometrics (CLBib-2017), Wuhan, China, 2017."
+        ],
+        [
+          "● Shutian Ma, Jin Xu, Jie Wang and Chengzhi Zhang*. NJUST @ CLSciSumm-17. In: Proceedings of the 2nd Joint Workshop on Bibliometric-enhanced Information Retrieval and Natural Language Processing for Digital Libraries (BIRNDL 2017), Tokyo, Japan, Aug, 2017. (Winner of CL-SciSumm 2017 ) [PDF]"
+        ],
+        [
+          "● Qingqing Zhou, Chengzhi Zhang*. Detecting dietary preference of social media users in China via sentiment analysis. In: Proceedings of 2017 Annual Meeting of the Association for Information Science and Technology (ASIST’2017), Washington, DC, USA, 2017."
+        ],
+        [
+          "● Shutian Ma, Chengzhi Zhang*. Document Representation and Clustering Models for Bilingual Documents Clustering. In: Proceedings of 2017 Annual Meeting of the Association for Information Science and Technology (ASIST’2017), Washington, DC, USA, 2017."
+        ],
+        [
+          "● Chao Lu, Yi Bu, Chenwei Zhang, Ying Ding, Torvik VI, Chengzhi Zhang*. Does Collaboration Bring High-impact Studies? A Preliminary Study. In: Proceedings of 2017 Annual Meeting of the Association for Information Science and Technology (ASIST’2017), Washington, DC, USA, 2017."
+        ],
+        [
+          "● Chengzhi Zhang*, Shurui Xu. Using Readership to Measure Interdisciplinarity. In: Proceedings of the 16th International Conference on Scientometrics and Informetrics (ISSI 2017), Wuhan, China, 2017."
+        ],
+        [
+          "● Qingqing Zhou, Shenghui Wang, Chengzhi Zhang*. Alternative Metrics Correlations: Do Academic Reviews Correlate with Library Holdings? In: Proceedings of the 16th International Conference on Scientometrics and Informetrics (ISSI 2017), Wuhan, China, 2017."
+        ],
+        [
+          "● Yuzhuo Wang, Chengzhi Zhang*. A Comparative Investigation of Citation Content Characteristics between Academic Monographs and Papers. In: Proceedings of the 16th International Conference on Scientometrics and Informetrics (ISSI 2017), Wuhan, China, 2017."
+        ],
+        [
+          "● Shutian Ma, Chengzhi Zhang*. Using Full-text to Evaluate Impact of Different Software Groups information. In: Proceedings of the 16th International Conference on Scientometrics and Informetrics (ISSI 2017), Wuhan, China, 2017."
+        ],
+        [
+          "● Yingyi Zhang, Chao Lu, Chengzhi Zhang*. Always Gold Glitters: When Accepted Papers Meet Processing Delay information. In: Proceedings of the 16th International Conference on Scientometrics and Informetrics (ISSI 2017), Wuhan, China, 2017."
+        ],
+        [
+          "● Chao Lu, Yi Bu, Xianlei Dong, Jie Wang, Ying Ding，Chengzhi Zhang*. To Be or Not to Be: Will Scientific Writing Affect Scientific Impact? In: Proceedings of the 16th International Conference on Scientometrics and Informetrics (ISSI 2017), Wuhan, China, 2017."
+        ],
+        [
+          "● Lei Li, Daqing He, Danchen Zhang, Yu Chi, Chengzhi Zhang*. The Types of Tags for Annotating Academic Blogs. In: Proceedings of iConference2017, Wuhan, China, March 22-25, 2017."
+        ],
+        [
+          "● Chao Lu, Yi Bu, Ying Ding, Chengzhi Zhang*. Understanding Academic Writing Style from the Perspective of Linguistic Closeness of the Speaker’s Native Language to English. In: Proceedings of iConference2017, Wuhan, China, March 22-25, 2017."
+        ],
+        [
+          "● Shutian Ma, Chengzhi Zhang*. Documents Representation for Comparable Corpora Clustering: A Preliminary Study. In: Proceedings of iConference2017, March 22-25, Wuhan, China, 2017."
+        ],
+        [
+          "● Yingyi Zhang, Guo Chen, Chengzhi Zhang*, Shutian Ma. Analyzing scientific user tagging behavior on academic blogs according to tag’s content characteristics - a preliminary study. In: Proceedings of iConference2017, Wuhan, China, March 22-25, 2017."
+        ],
+        [
+          "● 徐庶睿, 卢超, 章成志*. 术语引用视角下的学科交叉测度——以PLOS ONE上六个学科为例, 情报学报, 2017, 36(8): 809-820."
+        ],
+        [
+          "● 吴小兰, 章成志*. 基于社交媒体的高影响力跨学科用户发现研究, 情报学报, 2017, 36(6): 618-627."
+        ],
+        [
+          "● 章成志, 吴小兰. 跨学科研究综述, 情报学报, 2017, 36(5): 523-535."
+        ],
+        [
+          "● 周清清, 章成志*. 在线用户评论细粒度属性抽取, 情报学报, 2017, 36(5): 484-493."
+        ],
+        [
+          "● 章成志, 王玉琢, 卢超. 学术专著引用行为研究——基于引文内容特征分析的视角, 情报学报, 2017, 36(3):319-330."
+        ],
+        [
+          "2016年"
+        ],
+        [
+          "● Qingqing Zhou, Rui Xia, Chengzhi Zhang*. Online shopping behavior study based on multi-granularity opinion mining: China vs. America. Cognitive Computation. 2016, 8(4): 587-602. https://doi.org/10.1007/s12559-016-9384-x"
+        ],
+        [
+          "● Qingqing Zhou, Chengzhi Zhang*, Star X. Zhao, Bikun Chen. Measuring Book Impact Based on the Multi-granularity Online Review Mining. Scientometrics. 2016, 107(3): 1435-1455. https://doi.org/10.1007/s11192-016-1930-5"
+        ],
+        [
+          "● Chao Lu, Chengzhi Zhang*, Daqing He. Comparative analysis of book tags: a cross-lingual perspective. The Electronic Library. 2016, 34(4):666-682. https://doi.org/10.1108/EL-03-2015-0042 (Highly Commended Paper in the 2017 Emerald Literati Network Awards for Excellence)"
+        ],
+        [
+          "● Lu Xiao, Guo Chen, Jianjun Sun, Shuguang Han, Chengzhi Zhang. Exploring the topic hierarchy of digital library research in China using keyword networks: a K-core decomposition approach. Scientometrics, 2016, 108(3): 1085–1101."
+        ],
+        [
+          "● Shutian Ma, Xiaoyong Zhang, Chengzhi Zhang*. NLPCC 2016 Shared Task: Chinese Words Similarity Measure via Ensemble Learning based on Multiple Resources. In: Proceedings of the Fifth Conference on Natural Language Processing and Chinese Computing & The Twenty Fourth International Conference on Computer Processing of Oriental Languages (NLPCC-ICCPOL 2016). Kunming, China, 2016: 862–869."
+        ],
+        [
+          "● Shutian Ma, Chengzhi Zhang*, Daqing He. Document Representation Methods for Clustering Bilingual Documents. In: Proceedings of the 2016 Annual Meeting of the Association for Information Science and Technology (ASIST’2016), Copenhagen, Denmark, 2016."
+        ],
+        [
+          "● Lei Li and Chengzhi Zhang*. Characterizing Users Tagging Behavior in Academic Blogs. In: Proceedings of ACM/IEEE Joint Conference on Digital Libraries 2016 (JCDL2016). Newark, NJ, 2016."
+        ],
+        [
+          "● Lei Li, Daqing He, Chengzhi Zhang. Measurement of academic answer quality :a Case Study on ResearchGate Q&A. In: Proceedings of HCI International 2016, Toronto, Canada."
+        ],
+        [
+          "● Lei Li, Ke Zhang, Qingqing Zhou, Chengzhi Zhang*. Toward Understanding Review Usefulness: A Case Study on Yelp Restaurants.In: Proceedings of iConferrence2016, March 20-23, Philadelphia, PA, 2016."
+        ],
+        [
+          "● 张颖怡, 章成志*，陈果.学术博客用户的博文分类行为研究——以科学网博客为例. 情报学报, 2016, 35(11): 1223-1232."
+        ],
+        [
+          "● 周清清, 章成志*. 基于迁移学习微博情绪分类研究——以H7N9微博为例, 情报学报, 2016, 35(4): 339-348."
+        ],
+        [
+          "2015年"
+        ],
+        [
+          "● Chao Lu, Shutian Ma, Chengzhi Zhang*. How Does Citing Behavior for a Scientific Article Change over Time? A Preliminary Study. In: Proceedings of the 2015 Annual Meeting of the Association for Information Science and Technology (ASIST’2015), St. Louis, Missouri, USA, 2015."
+        ],
+        [
+          "● Qingqing Zhou, Chengzhi Zhang*. Can Book Reviews Be Used to Evaluate Books’ Influence? In: Proceedings of the 15th International Conference on Scientometrics and Informetrics (ISSI2015). Istanbul, Turkey, 2015 : 105-106."
+        ],
+        [
+          "● Xiaolan Wu, Chengzhi Zhang*. Multi-Label Propagation for Overlapping Community Detection Based on Connecting Degree. In: Proceedings of the 15th International Conference on Scientometrics and Informetrics (ISSI2015). Istanbul, Turkey, 2015: 1099-1100."
+        ],
+        [
+          "● Jinzhu Zhang, Chengzhi Zhang, Bikun Chen. Uncovering the Mechanisms of Co-authorship Network Evolution by Multirelations-based Link Prediction. In: Proceedings of the 15th International Conference on Scientometrics and Informetrics (ISSI2015). Istanbul, Turkey, 2015: 1105-1106."
+        ],
+        [
+          "● Lei Li, Daqing He, Wei Jeng, Spencer Goodwin, Chengzhi Zhang. Answer Quality Characteristics and Prediction on an Academic Q&A Site: A Case Study on ResearchGate. In: Proceedings of the 22nd international conference on World Wide Web companion (WebQuality2015). Florence, Italy, 18 May, 2015,."
+        ],
+        [
+          "● 吴小兰, 章成志*. 基于贡献度的多标签传播重叠社区发现研究, 情报学报, 2015, 34(9): 949-957."
+        ],
+        [
+          "● 吴小兰, 章成志*. 结合用户关系网和标签共现网的微博用户标签推荐研究, 情报学报, 2015, 34(5):459-465."
+        ],
+        [
+          "2014年"
+        ],
+        [
+          "● Qingqing Zhou, Chengzhi Zhang*. Relationship between Reviews Polarities, Helpfulness, Stars and Sales Rankings of Products: A Case Study in Books. In: Proceedings of the 3rd National Conference of Social Media Processing (SMP2014), Beijing, China, 2014: 175-186."
+        ],
+        [
+          "● Shutian Ma, Chengzhi Zhang*. Automatic Collection of the Parallel Corpus with Little Prior Knowledge.In: Proceedings of the 13th China National Conference on Computational Linguistics (CCL2014), Wuhan, China, 2014: 95-106."
+        ],
+        [
+          "● Lei Li, Chengzhi Zhang. Quality Evaluation of Social Tags according to Web Resource Types. In: Proceedings of the 22nd international conference on World Wide Web companion (WebQuality2014). Seoul, Korea, 7 April, 2014."
+        ],
+        [
+          "● 李蕾, 章成志*.社会化标注系统中用户标注动机差异分析, 情报学报, 2014, 33(6):633-643."
+        ],
+        [
+          "● 吴小兰, 章成志*. 基于优化标签传播算法的社区发现方法研究, 情报学报, 2014, 33(5):538-548."
+        ],
+        [
+          "2013年"
+        ],
+        [
+          "● Qingqing Zhou & Chengzhi Zhang*.Relationship between scores and tags for Chinese books—In the case of Douban Book. Chinese Journal of Library and Information Science, 2013,6(4): 40-54."
+        ],
+        [
+          "● Chengzhi Zhang, Xuchen Yao and Chunyu Kit.Finding More Bilingual Web Pages with High Credibility via Link Analysis. In: Proceedings of the 6th Workshop on Building and Using Comparable Corpora (BUCC2013). 8 August 2013, Sofia, Bulgaria."
+        ],
+        [
+          "● Sa Liu, Chengzhi Zhang. Termhood-Based Comparability Metrics of Comparable Corpus in Special Domain. In: Proceedings of The 14th Chinese Lexical Semantics Workshop (CLSW2012), LNAI,Volume 7717/2013, Springer, 2013: 134–144."
+        ],
+        [
+          "2012年及之前"
+        ],
+        [
+          "● Chengzhi Zhang, Dan Wu. Bilingual Terminology Extraction Using Multi-level Termhood. The Electronic Library. 2012, 30(2): 295-308."
+        ],
+        [
+          "● Chengzhi Zhang, Wang Huilin, Wu Dan. Clustering Description Learning: A Comparative Study. Journal of Information and Computation Science, 2009, 6(3): 1181-1192."
+        ],
+        [
+          "● Chengzhi Zhang,Wang Huilin, Yao Liu, Wu Dan, Wang Bo, Liao Yi. Automatic Keyword Extraction from Documents Using Conditional Random Fields. Journal of Computational Information Systems, 2008, 4(3): 1169-1180."
+        ],
+        [
+          "● Chengzhi Zhang. Bilingual Topic Taxonomy Generation Based on Bilingual Document Clustering. In: Proceedings of 2011 International Conference on Machine Learning and Cybernetics (The Second International Workshop on Web Information Processing), Guilin, Guangxi, China. 2011: 1889-1895."
+        ],
+        [
+          "● Chengzhi Zhang. Extracting Chinese-English Bilingual Core Terminology from Parallel Classified Corpora in Special Domain. In: Proceedings of Workshop on Natural Language Processing and Ontology Engineering (NLPOE 2009) in conjunction with Conference on Web Intelligence (WI/IAT-09). Milan, Italy, 2009: 271-274."
+        ],
+        [
+          "● Chengzhi Zhang, Huilin Wang, Yao Liu. Document Clustering Deion Extraction and Its Application. In: Proceedings of the 22nd International Conference on the Computer Processing of Oriental Languages (ICCPOL2009). Lecture Notes in Computer Science, 5459/2009. Springer Berlin / Heidelberg, Hong Kong, China, 2006: 370-377."
+        ],
+        [
+          "● Chengzhi Zhang, Xiaoqing Xu, Xinning Su. Query Similarity Computing Based on System Similarity Measurement. In: Proceedings of the 21st International Conference on the Computer Processing of Oriental Languages (ICCPOL2006), Lecture Notes in Computer Science, Volume 4285/2006, Springer Berlin / Heidelberg, Singapore, 2006: 42-50."
+        ],
+        [
+          "● 章成志. 基于多层术语度的一体化术语抽取研究, 情报学报, 2011, 30 (3): 275-285."
+        ],
+        [
+          "● 章成志. 基于主题聚类的学科研究热点与研究趋势监测方法, 情报学报, 2010, 29 (2): 342-349."
+        ],
+        [
+          "● 章成志. 基于集成学习的自动标引方法研究, 情报学报, 2010, 29(01) : 3-8."
+        ],
+        [
+          "● 陆勇, 章成志, 侯汉清. 基于百科资源的多策略中文同义词自动抽取研究, 中国图书馆学报, 2010, 36 (01): 56-62."
+        ],
+        [
+          "● 章成志. 基于机器学习的文本聚类描述算法研究, 情报学报, 2009, 28(02): 225-232."
+        ],
+        [
+          "● 章成志, 周冬敏. 自动标引通用评价模型研究, 情报学报, 2009, 28(01): 40-47."
+        ],
+        [
+          "● 张庆国, 章成志, 薛德军. 适用于隐含主题抽取的K最近邻关键词自动抽取, 情报学报, 2009, 28(02): 163-168."
+        ],
+        [
+          "● 藕军, 任明仑, 左春荣, 章成志. 中文Deep Web的大小、质量及分布. 情报学报，2008, 27（2）:256-260."
+        ],
+        [
+          "● 章成志, 师庆辉, 薛德军. 基于样本加权的文本聚类算法研究, 情报学报, 2008, 27 (01): 42-48."
+        ],
+        [
+          "● 章成志, 苏新宁. 基于条件随机场的自动标引模型研究, 中国图书馆学报, 2008, 34 (05): 89-94,99."
+        ],
+        [
+          "● 章成志 , 张庆国 , 师庆辉基于主题聚类的主题数字图书馆构建. 中国图书馆学报，2008, 34(6): 64-69."
+        ],
+        [
+          "● 章成志, 侯汉清. 面向概念挖掘的文本层次模型研究, 中国图书馆学报, 2005, 31(02): 58-61."
+        ],
+        [
+          "● 章成志. 基于多层特征的中文字符串相似度计算模型, 情报学报, 2005, 24(06): 696-701."
+        ],
+        [
+          "● 侯汉清, 章成志, 郑红. Web概念挖掘中标引源加权方案初探, 情报学报, 2005, 24 (01): 87-92."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "● Yi Zhang, Chengzhi Zhang, Philipp Mayr, and Arho Suominen.. Proceedings of the 1st Workshop on AI + Informetrics (AII2021). co-located with the iConference2021, Virtual Event, China, March 17, 2021."
+        ],
+        [
+          "● Chengzhi Zhang, Philipp Mayr, Wei Lu, Yi Zhang. Proceedings of the 1st Workshop on Extraction and Evaluation of Knowledge Entities from Scientific Documents co-located with the ACM/IEEE Joint Conference on Digital Libraries in 2020 (JCDL 2020), Virtual Event, China, August 1st, 2020. [Proceedings]"
+        ],
+        [
+          "● 章成志（等）. 情报学研究方法与技术体系. 科学技术文献出版社, 2021. （《新时代情报学与情报工作论丛》之一，获2020年度国家科学技术学术著作出版基金资助）"
+        ],
+        [
+          "● 吴小兰, 章成志. 社交媒体上跨学科用户发现及其知识传播研究. 南京: 江苏人民出版社, 2020年."
+        ],
+        [
+          "● 章成志（等）. 双语语料构建与双语文本聚类研究. 南京: 南京大学出版社, 2019年6月."
+        ],
+        [
+          "● 章成志（等）. 多语言社会化标签质量评估及其聚类研究. 北京: 科学出版社, 2019年3月."
+        ],
+        [
+          "● 章成志. 主题聚类及其应用研究. 北京: 国家图书馆出版社, 2013年6月. (江苏省第十三届哲学社会科学优秀成果奖三等奖, 2014）"
+        ],
+        [
+          "● 章成志. 多语言领域本体学习研究. 南京: 南京大学出版社, 2012年10月. (江苏高校第九届哲学社会科学研究优秀成果奖二等奖, 2014)"
+        ],
+        [
+          "● 章成志, 白振田(侯汉清主编). 文本自动标引与自动分类研究. 南京: 东南大学出版社, 2009年12月."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "● 博士生：信息管理专题\n● 硕士生：文本信息处理、信息检索技术（与外教合作）\n● 本科生：Web程序设计技术、网页制作与网站建设"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "● 研究生指导情况"
+        ],
+        [
+          "● 先后指导研究生22名，目前指导在读博士生8名、在读硕士生8名。"
+        ],
+        [
+          "● 学生获资助情况"
+        ],
+        [
+          "● 江苏省研究生创新工程项目（吴小兰、李蕾、周清清、马舒天、汤丽娟、张晓勇、池雪花、秦成磊、张颖怡、张恒、徐津、丁睿祎、王玉琢、王茹萍、刘丽帆、胡少虎、赵毅、谢雨欣、孟明慧）\n● 南京理工大学优秀博士培养基金（周清清（2017））\n● 学生获奖情况\n● Winner of CL-SciSumm 2017（马舒天，徐津，王杰，2017）、Runner-up in Task1b of CL-SciSumm2018（马舒天、张恒、徐津）\n● Highly Commended paper in Emerald Literati Network Awards（卢超，2017）\n● 第一届文本溯源技术评测（SMP ETST 2018）比赛二等奖（第三名）（马舒天、张恒、徐津，2018）、第二届文本溯源技术评测（SMP 2019 ETST ）比赛二等奖（第三名）（张恒、胡少虎、刘丽帆、王汝萍，2019）\n● 江苏省优秀博士学位论文：周清清，2020.\n● 江苏省优秀硕士学位论文：江苏省优秀学术学位硕士学位论文（邵健，2017）、江苏省优秀专业学位硕士学位论文（张晓勇, 2018；顾晓雪，2016）\n● 江苏省高校本科优秀毕业论文（李卓, 2020；王杰，2018）\n● 国家奖学金：李蕾（2013）、汤丽娟（2013）、吴小兰(2015)、邵健（2015）、周清清（2016、2017）、张晓勇（2016）、卢超（2017）、徐庶睿（2017）、马舒天（2018）、徐津（2018）、张颖怡（2019）、丁睿祎（2019）\n● 工信研究生创新奖学金：周清清（2017）、卢超（2017、2018）、马舒天（2018）\n● 南京理工大学优秀博士学位论文（周清清）\n● 南京理工大学优秀硕士学位论文（刘飒、汤丽娟、顾晓雪、邵健、张晓勇、岳子静，童甜甜）\n● 中国情报学年会暨情报学与情报工作发展论坛优秀论文奖一等奖（张颖怡，2019）\n● 图书情报与档案管理青年学者论坛优秀论文奖三等奖（张颖怡，2019）\n● 全国情报学博士生论坛优秀论文奖（李蕾、卢超、周清清、马舒天、张颖怡、秦成磊、吴小兰、李博闻）\n● 南京理工大学校长奖章（周清清（2017））"
+        ],
+        [
+          "● 学生出国留学情况\n● 王玉琢（韩国延世大学博士生联培，合作导师：Professor Min Song，2021~2022）\n● 张颖怡（美国匹兹堡大学博士生联培，合作导师：何大庆教授，2019~2020）\n● 马舒天（美国印第安纳大学博士生联培，合作导师：刘晓钟副教授，2017~2018）\n● 卢超（美国印第安纳大学博士生联培，合作导师：丁颖教授，2016~2018）\n● 李蕾（美国匹兹堡大学博士生联培，合作导师：何大庆教授，2014~2016）"
+        ],
+        [
+          "● 毕业学生就业情况\n● 马舒天（2020年博士毕业，现在工作单位：腾讯，工程师）\n● 卢超（2019年博士毕业，现在工作单位：河海大学，讲师）\n● 吴小兰（2018年博士毕业，现在工作单位：南京师范大学，讲师）\n● 周清清（2018年博士毕业，现在工作单位：南京师范大学，讲师）\n● 李蕾（2018年博士毕业，现在工作单位：北京师范大学，讲师）"
+        ],
+        [
+          "● 招生情况说明"
+        ],
+        [
+          "● 博士生招生专业：管理科学与工程，研究方向包括：1.信息组织与文本挖掘， 2.智能信息处理与检索。"
+        ],
+        [
+          "● 硕士生招生专业：情报学、图书情报，研究方向为：信息组织、信息检索、文本挖掘与自然语言处理。"
+        ],
+        [
+          "欢迎对情报学、管理科学与工程及计算机应用（主要是自然语言处理、信息检索、文本挖掘）交叉方向感兴趣的学生报考硕士生(每年2~3个名额）、博士生（每年1~2个名额），欢迎即将或新近毕业的博士申请博士后合作研究，可以email与我联系。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "南京理工大学IR&TM研究组，具体情况可访问: https://chengzhizhang.github.io/collaborators/"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2021年3月19日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLJc0W7cPogw!B!!Wn0tUSSVaXIBJzHG9xJ4wrRb5XgC",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=tTlfEzDt1z!S5FWQuBHzNg==&yxsh=gjNoFncFP1g=&zydm=KnRS9qhA3e4="
+}

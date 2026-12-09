@@ -1,0 +1,509 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "贾鑫",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0825 航空宇航科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "贾鑫"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "天水"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "处长"
+        },
+        {
+          "label": "Email",
+          "value": "jiaxin@mail.njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315649"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0825|航空宇航科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "特种飞行器设计，高效毁伤与能量控制、战斗部技术、材料冲击动力学行为"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "高效毁伤与防护技术，弹药工程设计，战斗部工程设计，飞行器设计、磁爆加载技术，材料动态力学行为等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014年6月-2018年6月，南京理工大学机械工程学院，讲师"
+        ],
+        [
+          "2018年7月-2023年7月，南京理工大学机械工程学院，副教授"
+        ],
+        [
+          "2023年8月- ，南京理工大学机械工程学院，教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005年9月-2009年6月，南京理工大学，学士"
+        ],
+        [
+          "2009年9月-2014年6月，南京理工大学，博士（硕博连读）"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 中组部国家级青年人才，2024年;"
+        ],
+        [
+          "2.江苏省“333高层次人才工程”第三层次，江苏省人才工作领导小组办公室，2022.01;"
+        ],
+        [
+          "3.南京理工大学“青年紫金学者”，2023年;"
+        ],
+        [
+          "4.南京理工大学“紫金特聘教授”，2025年;"
+        ],
+        [
+          "5. 聚能XXX技术，国防技术发明一等奖，工信部，2025;"
+        ],
+        [
+          "6.复合XXXXX技术，国防科技进步一等奖，工信部，2023.01，"
+        ],
+        [
+          "7.XXXXX技术，国防技术发明奖二等奖，工信部，2022.01"
+        ],
+        [
+          "8.反XXX技术,军队科技进步二等奖，军委科技委，2017.12;"
+        ],
+        [
+          "9. 新军事变革下兵器类专业人才创新能力培养模式构建与实践，江苏省教学成果奖二等奖，江苏省教育厅，2022.03;"
+        ],
+        [
+          "10.《弹药设计概论》，兵工高校精品教材奖，中国兵工学会，2019年;"
+        ],
+        [
+          "11.《弹药设计概论》，优秀教材二等奖，南京理工大学，2019年;"
+        ],
+        [
+          "12.织物纤维增强橡胶复合装甲抗射流侵彻机理研究, 江苏省优秀博士论文，2015年;"
+        ],
+        [
+          "13.织物纤维增强橡胶复合装甲抗射流侵彻机理研究, 中国兵工学会全国优秀博士论文提名，2017年."
+        ],
+        [
+          "14.“优秀教师”先进个人,南京理工大学，2022年;"
+        ],
+        [
+          "15.“优秀教师”先进个人,南京理工大学，2020年."
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国兵工学会会员、国际弹道学会会员、International Conference on Plastics and Rubber Technology组委会成员、IEEE-MTNM 2022组委会成员、《Defence Technology》《Plastic, Rubber and Composite》《Polymer Testing》《Heliyon》《兵工学报》《哈尔滨工业大学学报》《含能材料》《爆破器材》等期刊特邀审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "非理想爆轰条件下的微小型聚能射流成型及侵彻机理研究.2023-2027.国家自然科学基金面上项目，主持.（国家级项目）"
+        ],
+        [
+          "新型水下XXX技术，国家级重点项目，2025-2026.主持（国家级项目）"
+        ],
+        [
+          "XXXXXX技术，XXX工程，2022.11-2025.12，主持.（国家级项目）"
+        ],
+        [
+          "XXXXXX技术, 国家级重点项目，分系统副总师， 某课题负责人.（国家级项目）"
+        ],
+        [
+          "城市XXXXX技术，国家级重点项目，分系统副总师，某课题负责人.（国家级项目）"
+        ],
+        [
+          "基于XXX效应研究，xxx基金，20xxx20.08-2023.08，主持.（国家级项目）"
+        ],
+        [
+          "基于弹XXXXX战斗部技术，XXX项目，2022.11-2024.10， 主持.（国家级项目）"
+        ],
+        [
+          "杆式XXXX技术，XXX预研项目， 2018.-20218， 主持.（国家级项目）"
+        ],
+        [
+          "XXX战斗部技术，XXX预研项目， 2018-2018，主持.（国家级项目）"
+        ],
+        [
+          "强磁加载金属药型罩屈曲变形机制及射流成型机理研究，国家自然科学基金青年项目. 2017.01-2019.12，主持. （国家级项目）"
+        ],
+        [
+          "定向能XXX，XX科学院XXX研究院，2023.05-2024.09，主持.（军队科研项目）"
+        ],
+        [
+          "混凝土XXXX，XX科学院XXX研究院，2020.10-2021.10. 主持.（军队科研项目）"
+        ],
+        [
+          "XXXXXX试验，XX科学院XXX研究院，2018.01-2019.12，主持. （军队科研项目）"
+        ],
+        [
+          "试验结构XXXX，XX科学院XXX研究院，2022.04-2022.10，主持. （军队科研项目）"
+        ],
+        [
+          "典型XXXXX数值模拟，XXX事学院XXX研究院，2019.11-2020.06，主持 .（军队科研项目）"
+        ],
+        [
+          "某弹XXX模型构建，XX科学院XXX研究院，2022.12-2023.10, 主持. （军队科研项目）"
+        ],
+        [
+          "动能弹丸XXXXX模型研究，中XXXXXX部队，2021.10-2022.04，主持. （军队科研项目）"
+        ],
+        [
+          "加氢站临氢模块燃爆防控技术，中石化重点研发计划项目，2022.01-2023.09，主持. （省部级项目）"
+        ],
+        [
+          "杆式XXXX理论研究，某重点实验室基金，2021.01-2022.12，主持. （省部级项目）"
+        ],
+        [
+          "XX战斗部设计，XXX联合基金，2018.03-2018.10，主持. （省部级项目）"
+        ],
+        [
+          "某型XXXX试验，重庆长安工业（集团）有限责任公司，2021.12-2022.01，主持."
+        ],
+        [
+          "战斗部XXX仿真分析，哈尔滨工程大学，2022.09-2023.11，主持."
+        ],
+        [
+          "XXXXX设计，西安现代控制技术研究所，2020.12-2021.02，主持."
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Jia Xin, Haohan Zeng, Zhengxiang Huang, et al. Impact resistance and structural optimization of POZD coated composite plates. International Journal of Crashworthiness. 2022, SCI收录, IF:1.472."
+        ],
+        [
+          "2. Jia Xin, Mengwen Xu, Zhengxiang Huang, et al. Theoretical analysis and experimental study of the performance of shaped charge jet penetration into thick-walled moving target by rocket sled testing method. International Journal of Impact Engineering. 2021, 155:103894, SCI收录, IF: 4.592."
+        ],
+        [
+          "3. Jia Xin ,Jianhao Dou, Zhengxiang Huang, et al. Study on the Influence of Liner Structure on Jet Forming Driven by Electromagnetic Loading. IEEE Transactions on Plasma Science, 2021, SCI收录, IF:1.368."
+        ],
+        [
+          "4. Jia Xin, Zheng‐Xiang Huang, Meng‐wen Xu, et al. Study on Interaction Mechanism between the Shaped Charge Jet and Thick Moving Target. Propellants, Explosives, Pyrotechnics, 2019, 44, 1-17, SCI收录, IF:2.134."
+        ],
+        [
+          "5. Long Ji, Xin Jia*, Jiahui Guo, et.al. Simulation and Experimental Study on Jetting Projectile Charge Penetrating Multi-Layer Spaced Targets with Large Spacing. Machines, 2023, 11, 526, SCI收录, IF:2.899."
+        ],
+        [
+          "6. Derong Tang, Jia Xin*, Zheng‐Xiang Huang, et al. Distribution of shear fragments classified by morphology. International Journal of Impact Engineering. 2022, 165, SCI收录, IF:4.592"
+        ],
+        [
+          "7. Chaozhi Yang, Jia Xin*, Zheng‐Xiang Huang, et al. Damage of full?scale reinforced concrete beams under contact explosion. International Journal of Impact Engineering. 2022, 163, SCI收录, IF:4.592"
+        ],
+        [
+          "8. Wang Yu, Jia Xin*, et al.Polyurea-coated ceramic-aluminum composite plates subjected to low velocity large fragment impact. Materials Today Communications. 2022, 33, SCI收录, IF:3.662."
+        ],
+        [
+          "9. Chen Si-min, Jia Xin*, et al.Initiation of a Confined Finite-Thickness Explosive under the Impact of Shaped Charge Jet. Propellants, Explosives, Pyrotechnics. 2022, 47,SCI收录, IF:2.134."
+        ],
+        [
+          "10.Dou Jian-hao, Jia Xin*, et al. Theoretical and numerical simulation study on jet formation and penetration of different liner structures driven by electromagnetic pressure. Defence Technology. 2021, 17, SCI收录, IF:4.035."
+        ],
+        [
+          "11. Chen Si-min, Jia Xin*, et al. Critical Initiation Threshold of Covered Finite Thickness Explosive under Impact of Shaped Charge Jet. Propellants, Explosives, Pyrotechnics. 2021, 46, 1572-1580, SCI收录, IF:2.134."
+        ],
+        [
+          "12. Dou Jian-hao, Jia Xin*, Zheng‐Xiang Huang, et al. Theoretical and experimental study on jet formation and penetration of the liner loaded by electromagnetic force. International Journal of Mechanical Sciences. 2020, SCI收录, IF:6.772."
+        ],
+        [
+          "13. Dou Jian-hao, Jia Xin*, et al. Theoretical Study of the Jet Formation of a Shaped Charge Liner Driven by Strong Electromagnetic Energy. IEEE Transactions on Plasma Science, 2019, SCI收录, IF:1.325."
+        ],
+        [
+          "14. Jia Xin, Huang Zheng-xiang, et al.Research on the Penetration Law of Jet to High-speed Thick-wall Ammunition. Proceedings of the 31th International Symposium on Ballistics, 2019, EI收录."
+        ],
+        [
+          "15. Jia Xin, Zheng‐Xiang Huang, et al. Research on kinetic charateristic and dynamic simulation of direction controllable active armor. Proceedings of the 30th International Symposium on Ballistics, 2018, EI收录."
+        ],
+        [
+          "16. 贾鑫, 黄正祥等.聚能射流对厚壁移动靶的侵彻理论与数值模拟分析.《兵工学报》, 2019, 40,(8), 1553-1561, EI收录."
+        ],
+        [
+          "17. 豆剑豪, 贾鑫*等.电磁能与炸药联合加载药型罩基础理论研究. 兵工学报, 2022, 17(3), 846-858, EI收录."
+        ],
+        [
+          "18. 陶金鑫, 贾鑫*, 黄正祥等, POZD涂层对防护门抗冲击性能影响研究. 振动与冲击. 2022,4,041, EI收录."
+        ],
+        [
+          "19. Dou Jian-hao, Jia Xin*, et al. The Effect of Current Waveform on Shaped Liner Driven by Electromagnetic Energy. Proceedings of the 31th International Symposium on Ballistics, 2019, EI收录."
+        ],
+        [
+          "20. GUO Min, JIA Xin*, A numerical study of the flow characteristics of liquid in single-cell structure subjected to shaped charge jet impact. Proceedings of the 2018 7th International Conference on Sustainable Energy and Environment Engineering. EI收录 ."
+        ],
+        [
+          "21. 戴国诚,贾鑫*,黄正祥等, 破片头部系数对TNT冲击起爆临界速度影响规律研究.爆破器材, 2020, 49(02):34-39. 中文核心."
+        ],
+        [
+          "22. Jia X, Huang Z X , Yin D S , et al. Research on Kinetic Characteristic and Dynamic Simulation of Direction Controllable Active Electromagnetic Armor[C]. International Symposium on Ballistics. 2017. （EI收录）"
+        ],
+        [
+          "23. Xin Jia, Zhengxiang Huang, Xudong Zu, Xiaohui Gu, Qiangqiang Xiao. Theoretical analysis of the disturbance of shaped charge jet penetrating a woven fabric rubber composite armor. International Journal of Impact Engineering, 65, 2014, 69-78. (SCI收录 )"
+        ],
+        [
+          "24. Xin Jia, Zheng-xiang Huang, Xu-dong Zu, Xiao-hui Gu, Qiang-qiang Xiao. “Experimental study on the performance of woven fabric rubber composite armor subjected to shaped charge jet impact”. International Journal of Impact Engineering, 57, (2013), 134-144. (SCI收录)"
+        ],
+        [
+          "25. Xin Jia, Zhengxiang Huang, Xudong Zu, Xiaohui Gu, Qiangqiang Xiao. Effect of mesoscale and multiscale modeling on the performance of Kevlar woven fabric subjected to ballistic impact: A numerical study. Applied composite material. 6, 2013, 1-20. (SCI收录）"
+        ],
+        [
+          "26. Xin Jia, Zhengxiang Huang, Xudong Zu, Qiangqiang Xiao. Theoretical and experimental study on the effects of impact angle on the performance of Kevlar woven fabric rubber composite armor against shaped charge jet impact. Propellants, Explosives, Pyrotechnics. 5, 2015，(SCI收录）"
+        ],
+        [
+          "27. Xin Jia, Zhengxiang Huang, Xudong Zu, Qiangqiang Xiao. Study on impact response of laminated woven fabric rubber composite armour against shaped charge jet. Plastics Rubber and Composites. 2015.07.，(SCI收录）"
+        ],
+        [
+          "28. X.Jia, Z.X.Huang, X. D. Zu, Analysis of impact of the shaped charge jet against the woven fabric reinforced composite armor [C]. In: Proceedings of the 27th international symposium on ballistics. 2013,April, 17-18, pp.1692-1697. (EI收录)"
+        ],
+        [
+          "29. X. Jia，Z.X. Huang， X.D. Zu, X.H. Xiao. An experiment study on woven fiber reinforced rubber composite armor against shaped charge jet．Advanced Materials Research．Vol. 418-420，2012，593-596．(EI收录)"
+        ],
+        [
+          "30. Xin Jia, Zhengxiang Huang, Xudong Zu, Xiaohui Gu. Computational Analysis of Woven Fabric Impact based on Hybrid Element Analysis. Advanced Materials Research．Vol. 680, 2013, 119-123. (EI收录)"
+        ],
+        [
+          "31. Xin Jia, Zhengxiang Huang, Xudong Zu, Qiangqiang Xiao。Research on Kinetic Charateristic and Dynamic Simulation of Direction Controllable Active Armor. In: Proceedings of the 30th international symposium on ballistics.2017.09."
+        ],
+        [
+          "32. 贾鑫，黄正祥，聚能装药对新型反应装甲的起爆特性研究.第十一届爆炸力学会议,2016."
+        ],
+        [
+          "33. 贾鑫，黄正祥，祖旭东，顾晓辉．聚能装药垂直侵彻橡胶复合装甲的变形研究[J]．工程力学．2013年2月，30卷第2期，451-457. (EI收录)."
+        ],
+        [
+          "34. 贾鑫，黄正祥，祖旭东，顾晓辉．织物纤维增强橡胶复合板抗射流侵彻的防护效能．复合材料学报．2012年第6期，29卷，66-72. (EI收录)."
+        ],
+        [
+          "35. Xudong Zu, Zhengxiang Huang, Xin Jia, Study on Rubber Composite Armor Anti-Shaped Charge Jet Penetration. Propellants, Explosives, Pyrotechnics. 38, 2013, 695-702. (SCI收录)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《聚能装药理论与实践》,专著，2015；"
+        ],
+        [
+          "《弹药设计概论》,教材，2016"
+        ],
+        [
+          "《弹丸毁伤参数三维重构技术》，专著，2017"
+        ],
+        [
+          "《战斗部工程设计》，编著，2023"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 一种用于形成金属射流的电磁加载系统，英国发明专利，2022，专利号：WO2021/184687，人数：5，排名第1."
+        ],
+        [
+          "2. 一种用于形成金属射流的电磁加载系统, PCT国际检索，2020，检索号：PCT/CN2020/111586，人数：5，排名第1."
+        ],
+        [
+          "3. 一种模块化XX复合装甲，国防发明专利，2022，授权专利号：ZL.201818005472.5，人数：8，排名第1."
+        ],
+        [
+          "4. 一种多XXXX复合装甲，国防发明专利，2022，授权专利号：ZL.201818005474.4，人数：8，排名第1."
+        ],
+        [
+          "5. 一种用于XXXX内衬结构，国防发明专利，2022，授权专利号：：ZL.201818000219.0，人数：7，排名第1."
+        ],
+        [
+          "6. 一种带XXX装药，国防发明专利，2020，授权专利号：ZL.201618008804.6，人数：6，排名第1."
+        ],
+        [
+          "7. 一种用于XXX装甲，国防发明专利，2020，授权专利号：ZL.201618002884.4，人数：8，排名第1."
+        ],
+        [
+          "8. 一种用XXX合装甲，国防发明专利，2020，授权专利号：ZL.201618002883.x，人数：8，排名第1."
+        ],
+        [
+          "9. 一种XXXX战斗部，国防发明专利，2020，授权专利号：ZL.201618008803.1，人数：6，排名第1."
+        ],
+        [
+          "10. 一种用于XXX隔爆装置，国防发明专利，2019，授权专利号：ZL.201618008802.7，人数：6，排名第1."
+        ],
+        [
+          "11. 一种用于XXX的装置，国防发明专利，2020，授权专利号：ZL.201818000217.1，人数：5，排名第1."
+        ],
+        [
+          "12. 一种用于XXXX稳定装置，国防发明专利，2020，授权专利号：ZL.201818000218.6，人数：5，排名第1."
+        ],
+        [
+          "13. 兼备XXXX弹药，国防发明专利，2020，授权专利号：ZL.201918002119.6，人数：5，排名第1."
+        ],
+        [
+          "14. 一种电磁增强的破甲弹装置，民用发明专利，2022，授权专利号：ZL.2020109204141，人数：7，排名第1."
+        ],
+        [
+          "15. 一种电磁驱动石油射孔弹装置，民用发明专利，2020, 授权专利号：ZL.201810573949.9，人数：3，排名第1."
+        ],
+        [
+          "16. 一种强磁驱动的射流成型装置，民用发明专利，2019，授权专利号：ZL.201810574687.8，人数：3，排名第1."
+        ],
+        [
+          "17. 一种XXX拦截装置，其他发明专利，2021，申请号：202118000871.4，人数：6，排名第1."
+        ],
+        [
+          "一种XXX战斗部，2021，申请号：202118009331.2，人数：8，排名第1."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前工指导硕士研究生25人，指导博士研究生5人，协助指导博士研究生十余人。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队成员如下："
+        ],
+        [
+          "黄正祥，教授（团队负责人）"
+        ],
+        [
+          "祖旭东，教授"
+        ],
+        [
+          "肖强强，副教授"
+        ],
+        [
+          "马 彬，副教授"
+        ],
+        [
+          "岳连永，高工"
+        ],
+        [
+          "郑应民，工程师"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年5月6日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOviKBHEXa25ctE-4uioKYTvvqhaicVJGbf7MJfFzk4X",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=XBerHTC8Hhh!nMzZyrVXhg==&yxsh=h0hmWxvmvA0=&zydm=3Irxp9QFS9M="
+}

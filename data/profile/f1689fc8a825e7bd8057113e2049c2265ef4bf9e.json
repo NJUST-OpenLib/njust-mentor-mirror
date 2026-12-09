@@ -1,0 +1,183 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张先锋",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0801 力学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张先锋"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1978年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "重庆市潼南县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lynx@mail.njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学机械工程学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315149"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业",
+          "value": "082603|火炮、自动武器与弹药工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.高效毁伤与防护技术； 2.弹药的新概念、新结构研究； 3.弹头与战斗部技术。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.爆炸力学；2.冲击动力学；3.材料动力学行为与损伤；4.炸药爆轰；5.高速冲击与侵彻"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业",
+          "value": "082601|武器系统与运用工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.弹药总体技术； 2.新概念弹药及毁伤技术。"
+        }
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "本人长期从事高效毁伤与防护技术、爆炸力学、材料冲击本构及损伤行为、弹药的新概念、新结构的研究，先后完成或正在承担了国家重大专项、973 项目、国家自然科学基金、国家重点实验室基金、南京理工大学青年学者基金项目、中国博士后基金项目等项目。参与了多项国家自然科学基金项目、国家高新工程、重点基础、重点预研和省部级型号的研究与研制工作，2007年以来在国内外学术刊物及国际会议上发表论文90 余篇，其中SCI 收录21 篇、EI 收录40余 篇。代表论文如下："
+        ],
+        [
+          "[1]X.F. Zhang, A.S. Shi, J. Zhang, L. Qiao, Y. He and Z.W. Guan. Thermochemical modeling of temperature controlled shock-induced chemical reactions in multifunctional energetic structural materials under shock compression, JOURNAL OF APPLIED PHYSICS ,2012,111, 123501."
+        ],
+        [
+          "[2]X. F. Zhang, L. Qiao, A. S. Shi, J. Zhang, and Z. W. Guan. A cold energy mixture theory for the equation of state in solid and porous metal mixtures, JOURNAL OF APPLIED PHYSICS, JOURNAL OF APPLIED PHYSICS ,2011,110, 013506."
+        ],
+        [
+          "[3]Xian-feng Zhang, Zheng-xiang Huang, Liang Qiao, Detonation wave propagation in double- layer cylindrical high explosive charges, Propellants Explos. Pyrotech. 2011, 36, 210."
+        ],
+        [
+          "[4]Zhang Xian-feng and Qiao Liang, Studies on jet formation and penetration for a double-layer shaped charge, Combustion, Explosion, and Shock Waves, 2011, 47:241."
+        ],
+        [
+          "[5]X.F. Zhang, F. Andrieux, D.Z. Sun, Pseudo-elastic description of polymeric foams at finite deformation with stress softening and residual strain effects, Materials and Design 2011,32,877."
+        ],
+        [
+          "[6]X.F. Zhang, Y.C. Li. On comparison of the ballistic performance of 10% zirconia toughened alumina and 95% alumina ceramic target. Material and Design, 2010, 31(4): 1945."
+        ],
+        [
+          "[7]Xianfeng Zhang, Yongchi Li, Niansong Zhang, Numerical study on anti-penetration process of alumina ceramic (AD95) to tungsten long rod projectiles. International Journal of Modern Physics B.25: 2091-2103, 2009."
+        ],
+        [
+          "[8]Yi Wang, Wei Jiang, Xianfeng Zhang, Hongying Liu et al. Energy release characteristics of impact-initiated energetic aluminum-magnesium mechanical alloy particle with nanometer-scale structure. Thermochimica Acta 512 (2011) 233–239."
+        ],
+        [
+          "[9]张先锋 赵晓宁.夹层装药的超压爆轰研究综述. 含能材料,2011,3: 352-360"
+        ],
+        [
+          "[10]张先锋，赵晓宁，乔良,反应金属冲击反应过程理论分析, 爆炸与冲击, 2010, 30(2):143-151"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年3月1日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-u787C5vOwFlbK0KuZNP!CEBew5hqMdIlH9N-YpUj2",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=mL3bH3F1UajkCZpAJFpLEg==&yxsh=h0hmWxvmvA0=&zydm=eSzLbFSLgRw="
+}

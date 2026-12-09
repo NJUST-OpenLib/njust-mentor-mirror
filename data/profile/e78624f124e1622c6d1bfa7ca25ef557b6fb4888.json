@@ -1,0 +1,315 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "苏剑",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "苏剑"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽宿松县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "sujian@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学化学与化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0703|化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.框架材料电化学（电催化、能源化学）； 2.新型自由基框架材料（有机合成、网格化学）。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.智能晶态多孔材料（MOF, HOF, COF）； 2.光电功能配合物。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019/07-2021/08 南京大学 化学化工学院 博士后"
+        ],
+        [
+          "2021/09-至今 南京理工大学 化学与化工学院 教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2016/09-2019/06 南京大学 化学 博士"
+        ],
+        [
+          "2013/09-2016/06 安徽大学 无机化学 硕士"
+        ],
+        [
+          "2009/09-2013/06 安徽大学 材料化学 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国化学会高级会员"
+        ],
+        [
+          "英国皇家化学会会员"
+        ],
+        [
+          "Front. Chem.期刊副主编"
+        ],
+        [
+          "Nano-Micro Lett.期刊青年编委"
+        ],
+        [
+          "Smart Mol.期刊青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "作为负责人主持多项国家级、省级科研项目："
+        ],
+        [
+          "国家自然科学基金面上项目，主持，2026-2029；"
+        ],
+        [
+          "国家自然科学基金青年项目，主持，2024-2026；"
+        ],
+        [
+          "江苏省自然科学基金青年项目，主持，2022-2025；"
+        ],
+        [
+          "南京理工大学自主科研经费青年人才培育专项，主持，2022-2025；"
+        ],
+        [
+          "GF杰出人才培育基金，主持，2024；"
+        ],
+        [
+          "南京理工大学科研启动经费，主持，2021-2024；"
+        ],
+        [
+          "配位化学国家重点实验室开放课题，主持，2022-2024。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "累计发表第一或通讯作者（含共同）SCI 论文70余篇，包括 J. Am. Chem. Soc.（3 篇）、Angew. Chem. Int. Ed.（3 篇）、Nat. Commun.、Matter、Acc. Chem. Res.、Chem. Sci.（3 篇）和 Adv. Funct. Mater.（2 篇），其中入选ESI 高被引论文 4 篇。"
+        ],
+        [
+          "28. Qing-Lang Li, Fan Ji, Ya-Ru Meng, Zhong-Yuan Cai, Gen Zhang, Jian Su*, “Divergent Radical Quenching versus Diradical Stabilization in MOFs: Geometric Confinement Dictates Bistriarylamine Redox Pathways and Favors Monoradicals for Photothermal Conversion” Angew. Chem. Int. Ed., 2026, 65, e7611412. DOI: 10.1002/anie.7611412."
+        ],
+        [
+          "27. Bocong Li, Baokai Xia, Miaomiao Wu, Zhen Shan, Pengcheng Bao, Zhenghe Gong, Tongtong Liu, Jiawei Ma, Hongwen Huang, Jian Su*, Sheng Chen,* Yiqun Chen,* and GenZhang*, “Mo?bius Aromatic Figure-Eight Knotted Three-Dimensional Covalent Organic Frameworks” J. Am. Chem. Soc., 2026, 148, 47435-47444. DOI: 10.1021/jacs.6c17010."
+        ],
+        [
+          "26. Jiawei Ma, Yixuan Wang, Miaomiao Wu, Bocong Li, Fan Ji, Zheng Li, Jian Su*, Xinyi Yang*, Bo Zou, Gen Zhang*, “Pressure‐Switchable Lanthanide Metal–Organic Frameworks With Dynamic Fluorescent Response” Adv. Funct. Mater., 2026, 36, e78008. DOI: 10.1002/adfm.78008."
+        ],
+        [
+          "25. Jiayue Li, Congjie Chen, Yuexia Dong, Jiawei Ma, Xiangyu Gao, Jian Su*, Gen Zhang*, “Magnetoelectric synergistic heterostructured metal-organic frameworks for low-frequency electromagnetic wave absorption” Sci. China Chem., 2026, 6456-6465. DOI:10.1007/s11426-026-3478-6."
+        ],
+        [
+          "24. Miao Wang‡, Ya-Ru Meng‡, Wenjie Xu‡, Tianyu Shen‡, Yunhao Wang, Qianchuan Yu, Chongjing Liu, Yuming Gu, Zuoxiu Tie, Zhanxi Fan, Jing-Lin Zuo* Jian Su*, and Zhong Jin*, “Square-Planar Tetranuclear Cluster-Based High-Symmetry Coordination Metal−Organic Polymers for Efficient Electrochemical Nitrate Reduction to Ammonia” J. Am. Chem. Soc., 2025, 147, 18327-18337. DOI: 10.1021/jacs.5c06650."
+        ],
+        [
+          "23. Zhi-Mei Yang‡, Yaoda Wang‡, Meng-Hang Zhang, Zhe-Yuan Hou, Shu-Peng Zhao, Xiao Han, Shuai Yuan, Jian Su*, Zhong Jin*, and Jing-Lin Zuo*, “Electroactive tetrathiafulvalene-based covalent organic framework with thiophene units as anode for high-performance hybrid lithium-ion capacitors” Energy Storage Mater., 2025, 75, 104038. DOI: 10.1016/j.ensm.2025.104038."
+        ],
+        [
+          "22. Bojun Tan‡,* Jian Su‡, Jing Zhang‡, Changwei Tang‡, Jinkang Dou, Xiong Yang, Minghui Xu, Shu Zeng, Wenjie Li, Jieyu Luan, Gen Zhang,* Siwei Song, Qinghua Zhang,* Xianming Lu, Bozhou Wang and Ning Liu*, “A bistriazolotetrazine zwitterionic architecture: mitigating the pervasive energy-stability antagonism in bistable energetic matrices” J. Mater. Chem. A, 2025, 13, 25103-25109. DOI: 10.1039/D5TA04520G."
+        ],
+        [
+          "21. Congjie Chen‡, Zhen Shan‡, Bocong Li, Jinjian Wang, Tongtong Liu, Shu-Fan Li, Hongwei Yang, Jian Su*, and Gen Zhang*, “Construction of 1D Molecular Conductive Wires Through a Polarized Gene Weaving Strategy for Efficient Electromagnetic Wave Absorption” Small, 2025, 21, 2409786. DOI: 10.1002/smll.202409786."
+        ],
+        [
+          "20. Miao Wang‡, Shufan Li‡, Yuming Gu‡, Wenjie Xu, Huaizhu Wang, Jingjie Sun, Shuangming Chen, Zuoxiu Tie, Jinglin Zuo, Jing Ma,* Jian Su*, and Zhong Jin*, “Polynuclear Cobalt Cluster Based Coordination Polymers for Efficient Nitrate‐to‐Ammonia Electroreduction” J. Am. Chem. Soc., 2024, 146, 20439-20448. DOI: 10.1021/jacs.4c06098."
+        ],
+        [
+          "19. Hai-Ying Wang‡, Jian Su‡, Jing-Lin Zuo*, “Porous Crystalline Materials Based on Tetrathiafulvalene and Its Analogues: Assembly, Charge Transfer, and Applications” Acc. Chem. Res., 2024, 57, 1851-1869. DOI: 10.1021/acs.accounts.4c00228."
+        ],
+        [
+          "18. Zhi-Mei Yang‡, Xiao Han‡, Meng-Hang Zhang, Cheng Liu, Qing-Long Liu, Lingyu Tang, Fei Gao, Jian Su*, Mengning Ding*, and Jing-Lin Zuo*, “Dynamic Interchain Motion in 1D Tetrathiafulvalene-Based Coordination Polymers for Highly Sensitive Molecular Recognition” Small, 2024, 20, 2402255. DOI: 10.1002/smll.202402255."
+        ],
+        [
+          "17. Wei-Miao Zhang, Zhan Shen, Miaomiao Wu, Xu-Feng Luo, Jian Su*, and Gen Zhang*, “Dynamic Fluorescent Metal–Organic Frameworks Utilizing a Flexible Saddle-Like 3D Linker” Adv. Opt. Mater., 2024, 12, 2303126. DOI: 10.1002/adom.202303126."
+        ],
+        [
+          "16. Shu-Fan Li‡, Si-Wen Ke‡, Miaomiao Wu, Jing-Lin Zuo*, Jian Su*, and Gen Zhang*, “Crystallographic and Spectroscopic Snapshots of Multi-Stimuli-Responsive Dinuclear Cobalt Metal−Organic Frameworks” Adv. Opt. Mater., 2024, 12, 2302309. DOI: 10.1002/adom.202302309."
+        ],
+        [
+          "15. Zhangjie Gu, Zhen Shan, Yulan Wang, Jinjian Wang, Tongtong Liu, Xiaoming Li, Zhiyang Yu, Jian Su*, and Gen Zhang*, “Tuning the exciton binding energy of covalent organic frameworks for efficient photocatalysis” Chin. Chem. Lett., 2024, 35, 108356. DOI: 10.1016/j.cclet.2023.108356."
+        ],
+        [
+          "14. Congjie Chen, Zhen Shan, Shifei Tao, Aming Xie, Hongwei Yang, Jian Su*, Satoshi Horke, Susumu Kitagawa, Gen Zhang*, “Atomic Tuning in Electrically Conducting Bimetallic Organic Frameworks for Controllable Electromagnetic Wave Absorption” Adv. Funct. Mater., 2023, 33, 2305082. DOI: 10.1002/adfm.202305082."
+        ],
+        [
+          "13. Zhen Shan, Miaomiao Wu, Tongtong Liu, Jinjian Wang, Congjie Chen, Shufan Li, Jian Su*, and Gen Zhang*, “Adjusting the Stacking Model of Two-Dimensional Covalent Organic Frameworks for Volatile Acid Sensing via Spatial Effects” ACS Appl. Mater. Interfaces, 2023, 15, 35350-35357. DOI: 10.1021/acsami.3c05702."
+        ],
+        [
+          "12. Zhi-Mei Yang‡, Shu-Peng Zhao‡, Meng-Hang Zhang‡, Ze-Dong Zhang, Tian-Rui Ma, Shuai Yuan, Jian Su*, Cheng-Hui Li*, Jing-Lin Zuo*, “Coordination-Modulated Metal Tetrathiafulvalene Octacarboxylate Frameworks for High-Performance Lithium-Ion Battery Anodes” Angew. Chem. Int. Ed., 2023, 62, e202304183. DOI: 10.1002/anie.202304183."
+        ],
+        [
+          "11. Zhangjie Gu, Jinjian Wang, Zhen Shan, Miaomiao Wu, Tongtong Liu, Liang Song, Guixiang Wang, Xuehai Ju, Jian Su*, and Gen Zhang*, “Modulating electronic structure of triazine-based covalent organic frameworks for photocatalytic organic transformations” J. Mater. Chem. A, 2022, 10, 17624-17632. DOI: 10.1039/D2TA04541A."
+        ],
+        [
+          "Before NJUST"
+        ],
+        [
+          "10. Jin-Li Qiu‡, Jian Su‡, Nisar Muhammad, Wen-Ting Zheng, Cai-Liang Yue, Fu-Qiang Liu*, Jing-Lin Zuo*, Ze-Jun Ding , “Facile encapsulating Ag nanoparticles into a Tetrathiafulvalene-based Zr-MOF for enhanced Photocatalysis” Chem. Eng. J., 2022, 427, 131970. DOI: 10.1016/j.cej.2021.131970."
+        ],
+        [
+          "9. Minghang Jiang‡, Jian Su‡, Xinmei Song, Pengbo Zhang, Mengfei Zhu, Lina Qin, Zuoxiu Tie, Jing-Lin Zuo*, Zhong Jin,* “Interfacial Reduction Nucleation of Noble Metal Nanodots on Redox-Active Metal–Organic Frameworks for High-Efficiency Electrocatalytic Conversion of Nitrate to Ammonia” Nano Lett., 2022, 22, 2529-2537. DOI: 10.1021/acs.nanolett.2c00446."
+        ],
+        [
+          "8. Yang Lv‡, Jian Su‡, Yuming Gu, Bailin Tian, Jing Ma*, Jing-Lin Zuo*, Mengning Ding*, “Atomically Precise Integration of Multiple Functional Motifs in Catalytic Metal–Organic Frameworks for Highly Efficient Nitrate Electroreduction” JACS Au, 2022, 2, 2765-2777. DOI: 10.1021/jacsau.2c00502."
+        ],
+        [
+          "7. Wen Yan‡, Jian Su‡, Zhi-Mei Yang, Sen Lv, Zhong Jin*, Jing-Lin Zuo*, “High Performance Lithium-Ion Capacitors Based on Porosity-Regulated Zirconium Metal−Organic Frameworks” Small, 2021, 2005209. DOI: 10.1002/smll.202005209."
+        ],
+        [
+          "6. Jian Su, Peiyu Cai, Tong Yan, Zhi-Mei Yang, Shuai Yuan, Jing-Lin Zuo*, Hong-Cai Zhou*, “Enhancing the photothermal conversion of tetrathiafulvalene-based MOFs by redox doping and plasmon resonance” Chem. Sci., 2022, 13, 1657-1664. DOI: 10.1039/D1SC07001K."
+        ],
+        [
+          "5. Jian Su, Shuai Yuan, Yi-Xun Cheng, Zhi-Mei Yang, Jing-Lin Zuo*, “Coordination-bond-directed synthesis of hydrogen-bonded organic frameworks from metal–organic frameworks as templates” Chem. Sci., 2021, 12, 14254-14259. DOI: 10.1039/D1SC03962H."
+        ],
+        [
+          "4. Jian Su‡, Ning Xu‡, Ryuichi Murase, Zhi-Mei Yang, Deanna M. D’Alessandro, Jing-Lin Zuo*, Jia Zhu*, “Persistent Radical Tetrathiafulvalene-based 2D Metal−Organic Frameworks and their Application in Efficient Photothermal Conversion” Angew. Chem. Int. Ed., 2021, 60, 4789-4795. DOI: 10.1002/anie.202013811."
+        ],
+        [
+          "3. Jian Su‡, Wen He‡, Xiao-Min Li‡, Lei Sun, Hai-Ying Wang, Ya-Qian Lan*, Mengning Ding*, Jing-Lin Zuo*, “High Electrical Conductivity in a 2D MOF with Intrinsic Superprotonic Conduction and Interfacial Pseudo-capacitance” Matter, 2020, 2, 711–722. DOI: 10.1016/j.matt.2019.12.018."
+        ],
+        [
+          "2. Jian Su‡, Shuai Yuan‡, Tao Wang, Christina Tori Lollar, Jing-Lin Zuo*, Jiangwei Zhang*, Hong-Cai Zhou*, “Zirconium metal–organic frameworks incorporating tetrathiafulvalene linkers: robust and redox-active matrices for in situ confinement of metal nanoparticles” Chem. Sci., 2020, 11, 1918–1925. DOI: 10.1039/C9SC06009J."
+        ],
+        [
+          "1. Jian Su‡, Shuai Yuan‡, Hai-Ying Wang, Lan Huang, Jing-Yuan Ge, Elizabeth Joseph, Junsheng Qin, Tahir Cagin, Jing-Lin Zuo*, Hong-Cai Zhou*, “Redox-switchable breathing behavior in tetrathiafulvalene-based metal–organic frameworks” Nat. Commun., 2017, 8: 2008. DOI: 10.1038/s41467-017-02256-y."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生：《工科大学化学》、《大学化学I》"
+        ],
+        [
+          "研究生：《配位化学》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导本科生省级科研训练和毕业设计多人；"
+        ],
+        [
+          "指导博士研究生3人，硕士研究生10余人。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年12月4日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLJc0W7cPogwrK0-pNGr3utQvu1UuPR7v0noiLsMwykk",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Mks0kfoQSn4wJc4bZiSHvQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

@@ -1,0 +1,57 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "周頔",
+  "yxsh": "109",
+  "college": "设计科学与艺术学院",
+  "discipline": "1305 设计学",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周頔"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1305|设计学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "设计科学与艺术学院"
+        }
+      ]
+    }
+  ],
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=cTpdKp4zFADV2tzlATrR1Q==&yxsh=16yIAnw0NvQ=&zydm=fCs!aktZ-EA="
+}

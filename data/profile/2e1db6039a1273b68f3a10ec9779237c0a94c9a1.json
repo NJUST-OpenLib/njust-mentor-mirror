@@ -1,0 +1,268 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "时岩",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "时岩"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东省潍坊市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系总支书记"
+        },
+        {
+          "label": "Email",
+          "value": "peter19799275@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "13914778653"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080204|车辆工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.两栖无人机动平台 2.以直线电机为特色的振动主动控制 3.以主动悬架与轮毂电机为特色的线控底盘动力学与智能控制"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "080202|机械电子工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.以线控底盘与智能驾驶为特色的机电一体化技术 2.以仓储物流为特色的智能机器人技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2007~至今：南京理工大学，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2002~2007：南京理工大学，车辆工程专业，博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家自然科学基金委员会同行评议专家"
+        ],
+        [
+          "江苏省汽车工程学会会员"
+        ],
+        [
+          "《Electric Power Components and Systems》、《Applied Energy》期刊审稿专家"
+        ],
+        [
+          "江苏省六大人才高峰高层次人才"
+        ],
+        [
+          "教育部学位中心学位论文评审专家"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "(1) 江苏省人力资源和社会保障厅，江苏省“六大人才高峰”高层次人才项目，2015-JXQC-004，汽车主动悬架用电磁直线作动器的研究，2016-01至2018-12，5万元，已结题，主持"
+        ],
+        [
+          "(2)国家自然科学基金委员会, 面上项目, 52372431, 特种车辆方舱复合材料夹芯结构电磁-热-力多学科 设计方法研究, 2024-01-01 至 2027-12-31, 54万元, 在研, 参与"
+        ],
+        [
+          "(3)横向，特种车辆轮胎疲劳分析与结构设计改进，2014-05至2014-12,40万元，已结题，主持"
+        ],
+        [
+          "(4) 某领域基金, 两栖无人平台, 2023-11 至 2025-11, 130万元, 在研, 主持"
+        ],
+        [
+          "(5)某领域基金项目, 80911020306, 两栖平台设计与控制 技术, 2022-09 至 2023-08, 44万元, 结题, 主持"
+        ],
+        [
+          "(6) 西安近代化学研究所, 开放合作创新基金, SYJJ03, 炸药装药损伤及演化规律研究, 2019-03 至 2021-03, 20万元, 结题, 主持"
+        ],
+        [
+          "(7)江苏省自然资源厅，江苏省海洋科技创新专项，面向海洋数据收集的能源自持型智能控制无人潜航器（JSZRHYKJ202219），2022-07至2024-06,60万元，已结题，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "共发表学术论文20余篇："
+        ],
+        [
+          "GAO Q, LU Y P, SHI Y*, et al. Enhancing the Output Performance of Energy Harvesters Using Hierarchical Auxetic Structure and Optimization Techniques [J]. IEEE Trans Ind Electron, 2023, 71(9): 11641-11649.（SCI）\nNan Li, Yan Shi*. Adaptive endocrine PID control for active suspension based on reinforcement learning [J]. Proc IMechE Part D: J Automobile Engineering, Online, DOI: 10.1177/09544070241262354.（SCI）\nNan Li, Changming Zhao, Yan Shi*. Single degree of freedom control based on deep reinforcement learning for underwater unmanned vehicle [J]. Transactions of the Institute of Measurement and Control, Online, DOI: 10.1177/01423312241292851.（SCI）\nNan Li, Zhenjie Huang, Yan Shi*. Trajectory tracking control of underwater tracked vehicle considering ICR longitudinal deviation compensation [J]. Transactions of the Institute of Measurement and Control, Online, DOI: 10.1177/01423312241279487.（SCI）\n陆亚平, 时岩*, 李文彬, 高强. 一种增强负泊松比结构的压电俘能器的设计与分析[J]. 振动工程学报, 2024, 37(7): 1182-90.（EI）\n史文辉, 时岩, 高强. 受“切蛋糕问题”启发的新型多胞管耐撞性研究[J]. 工程力学, 2024, 41: 1-10.（EI）\n颜建虎,李彪,时岩*,张凌宇,衡培然.主动悬架用非均匀齿圆筒型永磁直线电机多目标分层优化设计[J].兵工学报,2023,44(01):40-50（EI）\n黄垂艺,时岩*,金朋刚,陈凯.PBX炸药损伤本构模型及其工程运用[J].含能材料,2022,30(3):188-196（EI）\n孙国轩,宫新宇, 时岩*,谢继鹏,鲁斌.基于差分进化算法的自行高炮随动系统PID参数整定[J].兵工学报,2021,42(05):903-912（EI）\nYin Rui, Shi Yan*, Di Changan. Design and analysis of an electromagnetic linear actuator for SUV active suspension [J]. International journal of applied electromagnetics and mechanics, 2020, 62(1): 1-12（SCI）\nShi Yan*, Lin Cong, Lu Bin. Design and experiments of a feedback energy circuit for the active suspensions with an electromagnetic linear actuator [J]. International journal of applied electromagnetics and mechanics, 2020, 62(2): 267-281（SCI）\n林聪, 时岩*.基于非线性有源自回归神经网络的路面不平度识别[J].南京理工大学学报,2020,44(03):296-302\n秦诗牧,秦俊奇,杨玉良,时岩*,韩浩亮,狄长春.枪虾夹螯的结构特性、运动特性与射流聚焦机理研究[J].振动与冲击,2019,38(21):202-209（EI）\n王萌, 张合, 王晓锋,何云峰, 时岩, 何博侠.响应面法复合车身结构优化 [J]. 南京理工大学学报（自然科学版）, 2017, 41(2): 145-51.\n乐文超,时岩*,李守成,彭安琪.基于主动油气悬架的某重型车平顺性研究[J].振动与冲击,2016,35(24):183-187（EI）\nShi Yan*, Peng Anqi, Jing Yuan, Xu Jiajun. Design and analysis of novel moving-coil linear compressor for air brake system in electric vehicles [J]. International journal of applied electromagnetics and mechanics, 2015, 49(4): 505-512（SCI）\n时岩*,徐世龙,李守成,殷健.某紧耦合式排气歧管的热负荷分析[J].汽车工程,2014,36(7):838-842（EI）\n时岩*,常思勤.发动机喷油器用电磁直线执行器动态建模与试验[J].农业机械学报,2013,44(1):21-26（EI）\n时岩*,常思勤,唐玉梅.内燃-直线发电集成动力系统的喷油器流量特性[J].农业机械学报,2009,40(2):50-53（EI）\n时岩*,常思勤.选择性声强技术的研究及其在噪声控制中的应用,噪声与振动控制[J].2007,3:103-105\n时岩*,常思勤.基于小波包分析的声强计算方法[J].振动与冲击，2006，25(5)：77-80（EI）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "(1) 时岩; 尹瑞; 狄长安 ; 一种集成式电磁减振器, 2020-10-2, 中国, CN201910235054.9 (专利)"
+        ],
+        [
+          "(2) 狄长安; 宋炜; 时岩; 乔治旺; 彭澎; 孙强飞; 周钇捷 ; 一种远距离高精度的对中调试装置及其调试"
+        ],
+        [
+          "方法, 2020-6-19, 中国, CN201711245950.0 (专利)"
+        ],
+        [
+          "(3) 时岩; 孙平 ; 一种电磁直线作动器试验台, 2019-2-22, 中国, ZL201710038355.3 (专利)"
+        ],
+        [
+          "(4) 时岩; 彭安琪; 井源; 徐家骏; 王凯; 孙平 ; 电动直线压缩机, 2017-11-28, 中国,ZL201510749837.0 (专利)"
+        ],
+        [
+          "(5) 鲁斌; 时岩 ; 一种六向穿梭车的三维运动机构及立体货架, 2023-4-7, 中国, 202110564700.3 (专利)"
+        ],
+        [
+          "(6) 时岩; 冒志恒 ; 一种基于修正技术和试验的尿素喷雾模型标定方法, 2023-8-25, 中国, 202210188472 .9 (专利)"
+        ],
+        [
+          "(7) 钟汉贵; 时岩; 王霞 ; 一种压差控制的高流量通气方法和系统, 2021-12-28, 中国, 202010600323.X (专利)"
+        ],
+        [
+          "(8) 时岩; 谢继鹏 ; 机械产品CADCAE集成设计与分析系统, 2023SR0149221, 原始取得, 全部权利, 2022- 9-30 (软件著作权)"
+        ],
+        [
+          "(9) 谢继鹏; 方煜; 时岩 ; 基于CADCAE集成环境的项目数据管理平台, 2023SR0156266, 原始取得, 全部 权利, 2022-9-30 (软件著作权)"
+        ],
+        [
+          "(10) 方煜; 谢继鹏; 时岩 ; 发动机典型零部件CAD/CAE集成设计系统, 2023SR0129273, 原始取得, 全部 权利, 2022-9-30 (软件著作权)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士研究生共28人。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本团队紧密围绕智能无人车辆（平台），开展其构型设计、动力与驱动、导航定位、高精度运动控制等方面的研究，招生要求如下："
+        ],
+        [
+          "1、在上述研究方向具备一定专业基础；"
+        ],
+        [
+          "2、具备ROS、C++、Python等软件编程能力者优先；"
+        ],
+        [
+          "3、在车辆动力学建模与控制方面具有一定理论基础者优先。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年4月3日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEXUGbyqEulV40SzNuhxPqZfVb!d9AD9DTFHG68vjFwC",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=6bqgvFo8Sx3c1UOn180wPQ==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

@@ -1,0 +1,175 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "罗凯",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0702 物理学",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "罗凯"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏南京市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "kluo@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "凝聚态计算物理、密度泛函理论等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.01--present 副教授, 南京理工大学(Nanjing University of Science and Technology)"
+        ],
+        [
+          "2019.09--2021.01 博士后研究员, 卡内基科学研究所(Carnegie Institution for Science)\n合作导师: Ronald E. Cohen and Peter Driscoll"
+        ],
+        [
+          "2017.01--2019.09 博士后研究员, 佛罗里达大学(University of Florida)\n合作导师: Samuel B. Trickey and James Dufty"
+        ],
+        [
+          "2015.07--2016.07 博士后研究员, 康奈尔大学(Cornell University)\n合作导师: Robert Di Stasio"
+        ],
+        [
+          "2010.08--2015.06 博士生研究助理, 纽约城市大学(The City University of New York)"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2006-2010, 南京大学(Nanjing University) 物理学本科"
+        ],
+        [
+          "2010-2015, 纽约城市大学(The City University of New York)，物理学博士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家青年科学基金项目 温稠密物质研究中无轨道密度泛函理论及其有限温度扩展的发展（12104230）2022.01-2024.12 30万元"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "KL, Tingguan Wang, Xinguo Ren, Direct minimization on the complex Stiefel manifold in Kohn-Sham density functional theory for finite and extended systems, (2025)"
+        ],
+        [
+          "Tingwei Wang, KL, Ruifeng Lu, Semilocal Kinetic Energy Density Functionals on Atoms and Diatoms, J. Chem. Theory Comput. (12), 5176-5187 (2024) [link]"
+        ],
+        [
+          "W. Mi, KL, SB Trickey, M Pavanello, Orbital-Free Density Functional Theory: An Attractive Electronic Structure Method for Large-Scale First-Principles Simulations, Chemical Reviews 123 (21), 12039-12104 (2024) [link]"
+        ],
+        [
+          "KL, Ruifeng Lu, and R. E. Cohen, First-principles thermal equation of state of fcc iridium, Phys. Rev. B 107, 014106 (2023) [link]"
+        ],
+        [
+          "Y. Zhang,KL, M. Hou, et al.,Thermal conductivity of Fe-Si alloys and thermal stratification in Earth's core, Proceedings of the National Academy of Sciences 119(1) (2022) [link]"
+        ],
+        [
+          "Jiang, Yucheng and He, Anpeng and Luo, Kai and Zhang, Jinlei and Liu, Guozhen and Zhao, Run and Zhang, Qing and Wang, Zhuo and Zhao, Chen and Wang, Lin and Qi, Yaping and Gao, Ju and Loh, Kian Ping and Wee, Andrew T. S. and Qiu, Cheng-Wei, Giant bipolar unidirectional photomagnetoresistance, Proceedings of the National Academy of Sciences 119 (27), e2115939119 (2022) [link]"
+        ],
+        [
+          "KL, V. V. Karasiev, and S.B. Trickey, A simple generalized gradient approximation for the noninteracting kinetic energy density functional, Phys. Rev. B 98, 041111(R) (2018) [link]"
+        ],
+        [
+          "KL, V. V. Karasiev, and S.B. Trickey, Towards accurate orbital-free simulations: A generalized gradient approximation for the noninteracting free energy density functional, Phys. Rev. B 101, 075116 (2020) [link]"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《大学物理》《数学物理方法》"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年3月27日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkQ!qNbkNLL2O69TgWRlLpm3tc3zkMzF7X",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Ap!TNy9DvUmNIJaTaj2rmg==&yxsh=NdvS6jFHEMk=&zydm=us2YWEyBrnc="
+}

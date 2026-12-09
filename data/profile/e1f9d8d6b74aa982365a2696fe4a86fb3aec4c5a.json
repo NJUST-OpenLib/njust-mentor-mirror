@@ -1,0 +1,241 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "殷明慧",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "殷明慧"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1978年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏南京"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "副院长"
+        },
+        {
+          "label": "Email",
+          "value": "ymhui@vip.163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://jszy.njust.edu.cn/zdh/ymh/list.psp"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "080802|电力系统及其自动化"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "风力发电技术；智能电网；电力系统分析"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2002.4-2004.9，国网电力科学研究院/南瑞集团公司电网控制公司"
+        ],
+        [
+          "2007.7-2008.7，香港理工大学电机工程学系"
+        ],
+        [
+          "2009.6-2012.3，江苏省电力公司博士后工作站"
+        ],
+        [
+          "2009.5-至今，南京理工大学自动化学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1995.9-1999.7，南京理工大学动力工程学院，本科生\n1999.9-2002.4，南京理工大学动力工程学院，硕士研究生\n2004.9-2009.4，南京理工大学自动化学院，博士研究生\n2007.7-2008.7，香港理工大学，研究助理\n2016.1-2017.1，悉尼大学电气与信息工程学院，访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1、2017年度江苏省电力科学技术进步奖一等奖"
+        ],
+        [
+          "2、2018年度江苏省电力科学技术进步奖一等奖"
+        ],
+        [
+          "3、2018年度江苏省科学技术奖三等奖"
+        ],
+        [
+          "4、2021年度国家电网有限公司科学技术进步奖一等奖"
+        ],
+        [
+          "5、第49届日内瓦国际发明展金奖"
+        ],
+        [
+          "6、2022年度江苏省科学技术奖一等奖"
+        ],
+        [
+          "7、江苏省第十六批“六大人才高峰”高层次人才"
+        ],
+        [
+          "8、江苏省“青蓝工程”中青年学术带头人"
+        ],
+        [
+          "9、江苏省第七期“333工程”第二层次中青年领军人才"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1、《电力工程技术》期刊编辑委员会委员\n2、中国电力教育协会电气工程学科教学委员会委员\n3、IEEE PES智能电网与新技术委员会（中国）智能电网与新技术集成应用分委会常务理事\n4、Applied Energy、IEEE Transactions on Power Systems、IEEE Transactions on Sustainable Energy审稿人\n5、《中国电机工程学报》、《电力系统自动化》、《电网技术》审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "以下为近五年负责或参与的主要科研项目："
+        ],
+        [
+          "1、国家重点研发计划子课题：海上风电场直流集电系统及其关键装备的运行测试与性能评估技术研究，2023.12-2027.11\n2、国家重点研发计划课题：大功率中速永磁风电机组地面验证测试技术研究，2022.09-2025.08"
+        ],
+        [
+          "3、国家自然科学基金面上项目：风轮被动变速运行机理及其与变桨协调的风电机组AGC控制方法研究，2020.01-2023.12"
+        ],
+        [
+          "4、国家自然科学基金面上项目：跟踪效益问题中伺服控制的新思路：一种“参考输入-伺服控制器一体化设计”方法，2018.01-2021.12\n5、国家自然科学基金面上项目：受控对象结构与控制器一体化设计：低风速风机气动参数与MPPT控制的关联协调优化方法，2017.01-2020.12"
+        ],
+        [
+          "6、江苏省科技成果转化专项资金项目：6.X-8MW超大型直驱永磁海上智能化风电机组测试与调频控制技术研发，2020.01-2021.12\n7、国家电网有限公司总部科技项目：含多构网型变流器的中远海风电场经柔直并网主动频率支撑关键技术，2022.10-2025.10\n8、国家电网有限公司总部科技项目：岸-场协同动态低频海上风电系统研究，2022.05-2024.12\n9、国网江苏省电力有限公司电力科学研究院科技项目："
+        ],
+        [
+          "国网江苏电科院考虑疲劳载荷的海上风电机组调频控制技术研究服务，2022.06-2023.11"
+        ],
+        [
+          "10、国网江苏省电力有限公司电力科学研究院科技项目：国网江苏电科院深远海柔性直流系统与风机暂稳态协同控制技术研究服务，2022.05-2024.06"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以下为近五年发表的主要学术论文："
+        ],
+        [
+          "[1] Song Dandan, Yin Minghui, Chen Zaiyu, Zhou Lianjun, Zou Yun. Maximum power point tracking control of wind turbines based on speed hysteresis loop to reduce drive-train loads[J]. Electric Power Systems Research, 2024, 238: 111110.\n[2] Guo Liansong, Chen Zaiyu, Yin Minghui, Cai Chenxiao, Zou Yun. Maximum power point tracking control of wind turbine generators based on high-order torque curve[J/OL ]. Journal of Modern Power Systems and Clean Energy, 2024.\n[3] Gu Wei, Chen Zaiyu, Li Qun, Yin Minghui, Li Qiang, Zou Yun. Torque limit-based inertial control method based on delayed support for primary frequency control of wind turbines[J]. Journal of Modern Power Systems and Clean Energy, 2024, 12(2): 561-570.\n[4] Huo Yuchong, Xu Chang, Li Qun, Li Qiang, Yin Minghui. Maximizing wind farm production through pitch control using graph neural networks and hybrid learning methods[J]. IET Renewable Power Generation, 2024, 18(15): 3301-3316.\n[5] Huo Yuchong, Chen Zaiyu, Li Qun, Li Qiang, Yin Minghui. Graph neural network based column generation for energy management in networked microgrid[J]. Journal of Modern Power Systems and Clean Energy, 2024, 12(5): 1506-1519.\n[6] Guo Liansong, Yin Minghui, Cai Chenxiao, Xie Yunyun, Zou Yun. Optimal decreased torque gain control for maximizing wind energy extraction under varying wind speed[J]. Journal of Modern Power Systems and Clean Energy, 2023, 11(3): 853-862.\n[7] Xu Chang, Yin Minghui, Li Qun, Huo Yuchong, Li Qiang, Zou Yun. Wind farm power maximization based on analytical sensitivity model considering wake effect[J]. Electric Power Systems Research, 2023, 224: 109734.\n[8] Zhou Lianjun, Yin Minghui, Sun Xuekun, Song Dandan. Maximum power point tracking control of wind turbines based on equivalent sinusoidal wind[J]. Electric Power Systems Research, 2023, 223: 109534.\n[9] Zhang Xiaolian, Lin Baocong, Yin Minghui, Hao Sipeng, Zhang Chaohai, Zuo Tengjun. A novel frequency control method for smart buildings with wind power system integration considering turbulence characteristics[J]. IEEE Transactions on Industry Applications, 2023, 59(1): 15-25.\n[10] Gu Huimin, Chen Zaiyu, Li Qun, Yin Minghui, Huo Yuchong, Zou Yun. Active power control of wind turbine generators considering equilibrium point optimization under passive rotor speed variation mode[J]. IEEE Transactions on Sustainable Energy, 2023, 14(4): 2327-2337.\n[11] Li Peishuai, Shen Jiawei, Wu Zaijun, Yin Minghui, Dong Yanhao, Han Jing. Optimal real-time Voltage/Var control for distribution network: Droop-control based multi-agent deep reinforcement learning[J]. International Journal of Electrical Power & Energy Systems, 2023, 153: 109370.\n[12] Bu Jing, Li Qun, Li Qiang, Chen Zaiyu, Huo Yuchong, Yin Minghui. Inertia compensation for wind turbine emulator based on anticipation deviation suppression[J]. Electric Power Systems Research, 2023, 224: 109751.\n[13] Gu Wei, Yin Minghui, Chen Zaiyu, Zou yun. Active power control of wind turbine generators based on the maximum disturbance range of nonpitch regulation[J]. IEEE Transactions on Sustainable Energy, 2022, 13(1): 170-181.\n[14] Zhang Zhengyang, Yin Minghui, Chen Zaiyu, Gu Wei, Zou Yun. Rotor speed recovery strategy for inertial response control of wind turbine generators with consideration of turbulent wind[J/OL]. CSEE Journal of Power and Energy Systems, 2022.\n[15] Xia Yaping, Li Ruiyu, Yin Minghui, Zouyun. A quantitative measure of the degree of output controllability for output regulation control systems: Concept, approach, and applications[J]. Journal of Vibration and Control, 2022, 28(19-20): 2803-2815.\n[16] Kheshti Mostafa, Lin Shuyue, Zhao Xiaowei, Ding Lei, Yin Minghui, Terzija Vladimir. Gaussian distribution-based inertial control of wind turbine generators for fast frequency response in low inertia systems[J]. IEEE Transactions on Sustainable Energy, 2022, 13(3): 1641-1653.\n[17] Xie Yunun, Li Dezheng, Xu Yan, Wu Wiuwei, Yin Minghui. A MILP-based restoration planning method for generator start-up considering flexible re-energizing times of transmission lines[J]. International Journal of Electrical Power & Energy Systems, 2021, 124: 106357.\n[18] Liao Kai, Xu Yan, Yin Minghui, Chen Zaiyu. A virtual filter approach for wind energy conversion systems for mitigating power system frequency fluctuations[J]. IEEE Transactions on Sustainable Energy, 2020, 11(3): 1268-1277.\n[19] Kheshti Mostafa, Ding Lei, Bao Weiyu, Yin Minghui, Wu Qiuwei, Terzija Vladimir. Toward intelligent inertial frequency participation of wind farms for the grid frequency control[J]. IEEE Transactions on Industrial Informatics, 2020, 16(11): 6772-6786.\n[20] 李群, 殷明慧, 刘昆龙, 陈载宇, 李强, 邹云. 面向构网永磁风电机组惯量支撑的物理转子绑定方法[J/OL]. 电力系统自动化, 1-16.\n[21] 李阳, 李群, 陈载宇, 殷明慧, 邹云. 面向电网最大频率偏差的风电机组短时频率支撑最优策略与机理[J]. 中国电机工程学报, 2024, 44(3): 1020-1035.\n[22] 张正阳, 殷明慧, 李阳, 陈载宇, 李强, 邹云. 考虑机组稳定约束的风机一次调频控制策略[J]. 中国电机工程学报, 2023, 43(4): 1471-1481.\n[23] 顾伟, 陈载宇, 殷明慧, 李群, 李强, 邹云. 考虑不变桨风速范围的风电机组有功功率控制[J]. 电力系统自动化, 2023, 47(3):40-48.\n[24] 周连俊, 李群, 殷明慧, 杨炯明, 邹云. 面向风电机组最大功率点跟踪的转矩曲线增益动态优化方法[J]. 电工技术学报, 2023, 38(13): 3447-3458.\n[25] 殷明慧, 顾伟, 陈载宇, 邹云. 面向风电机组有功功率控制的风轮变速运行模式比较研究[J]. 中国电机工程学报, 2022, 42(12): 4419-4430.\n[26] 陈载宇, 李阳, 殷明慧, 顾伟峰, 刘建坤, 邹云. 基于参考输入优化的变速风电机组最大化风能捕获方法[J]. 控制理论与应用, 2022, 39(7): 1219-1228.\n[27] 张小莲, 石春晖, 郝思鹏, 殷明慧, 张俊芳, 陈冲. 基于动态一致性算法的微电网无功功率分布式二级控制策略[J]. 可再生能源, 2022, 40(3): 368-376.\n[28] 谢云云, 严欣腾, 桑梓, 袁晓舒, 殷明慧, 邹云. 面向交直流混联系统的虚假数据注入攻击方法[J]. 电力工程技术, 2022, 41(1): 165-172.\n[29] 周连俊, 殷明慧, 杨炯明, 邹云, 张刘冬. 考虑变化湍流风速条件的风电机组改进自适应转矩控制[J]. 电力系统自动化, 2021, 45(1): 184-191.\n[30] 沈珺, 柳伟, 李虎成, 李娜, 温镇, 殷明慧. 基于强化学习的多微电网分布式二次优化控制[J]. 电力系统自动化, 2020, 44(5): 198-206."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] Yin Minghui, Chen Zaiyu, Zhou Lianjun, Xu Yan, Zou yun. Utility-scale wind turbines and wind farms/Chapter 7: Innovative control strategies for wind turbines[M]. The Institution of Engineering and Technology: 2021.\n[2] 殷明慧, 陈载宇, 夏亚平, 李群, 邹云. 大型风力发电机组风能捕获广义跟踪控制技术[M]. 中国电力出版社: 2019."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "以下为近五年授权的主要发明专利："
+        ],
+        [
+          "[1] 殷明慧, 盛天情, 李群, 李强, 徐胜元, 卜京, 周连俊, 陈载宇, 汪成根, 韩华春, 邹云. 基于转动惯量补偿策略的风电机组试验台失稳辨识方法[P]. ZL202211002178.0, 2024-11-29.\n[2] 殷明慧, 罗森华, 陈载宇, 李群, 张刘冬, 李强, 吉大鹏, 夏士兵, 孙蓉, 汪成根, 刘建坤, 朱冉, 周连俊, 卜京, 邹云, 谢云云. 一种基于执行依赖启发式动态规划的风电机组变下垂控制方法[P]. ZL202110787678.9, 2024-06-07.\n[3] 殷明慧, 顾伟, 李群, 陈载宇, 李强, 刘建坤, 张刘冬, 卜京, 周连俊, 邹云, 汪成根. 考虑不变桨风速范围的风电机组有功功率控制方法及系统[P]. ZL202111543163.0, 2024-02-13.\n[4] 殷明慧, 周连俊, 魏超, 陈载宇, 徐胜元, 邹云, 卜京, 瞿佳刘, 彭云, 杨炯明, 蔡晨晓, 谢云云. 综合收缩跟踪区间和减小转矩增益的风机转矩曲线法[P]. ZL202010898624.5, 2023-03-31.\n[5] 殷明慧, 卜京, 顾伟, 陈载宇, 周连俊, 张刘冬, 杨炯明, 汪成根, 邹云, 孙蓉, 刘建坤, 李强, 彭云. 基于最大不变桨风速范围指标的风机有功功率控制方法[P]. ZL202011535198.5, 2023-01-20.\n[6] 殷明慧, 沈烨, 张节潭, 李静怡, 杨军, 李延和, 宋晓芳, 谢东亮, 金慧, 胡珊珊, 向真, 卜京, 邹云. 考虑风电功率波动和切机切负荷干扰下一次调频的调速器参数优化方法[P]. ZL201910459504.2, 2022-10-21.\n[7] 殷明慧, 向真, 顾伟, 陈载宇, 周连俊, 卜京, 邹云, 谢云云, 蔡晨晓. 一种考虑延迟支撑的风电机组一次调频控制策略[P]. ZL202110561780.7, 2022-09-20.\n[8] 殷明慧, 王静波, 陈思瑾, 张刘冬, 汪成根, 吉大鹏, 孙蓉, 李强, 夏士兵, 刘建坤, 朱冉, 陈载宇, 卜京, 邹云, 谢云云. 限制转速恢复阶段功率变化率的风电机组限功率控制方法[P]. ZL202010785228.1, 2022-09-20.\n[9] 殷明慧, 高一帆, 陈载宇, 邹云, 卜京, 王静波, 葛嵩林, 徐畅, 李阳. 基于运行攻角偏差修正的低风速风力机叶片气动设计方法[P]. ZL202010055001.1, 2022-09-20.\n[10] 殷明慧, 洪婷, 陈载宇, 周影, 邹云, 卜京, 翟佳刘, 王静波, 谢云云. 考虑风速变化的模糊变参数虚拟惯性控制方法[P]. ZL201910985347.9, 2022-09-13.\n[11] 殷明慧, 葛嵩林, 陈载宇, 瞿佳刘, 邹云, 卜京, 李志翔, 徐畅, 罗森华, 谢云云. 基于工业变频器实现的主动式能量回馈型负载及控制方法[P]. ZL201910962979.3, 2022-09-13.\n[12] 殷明慧, 陈载宇, 王静波, 周连俊, 张刘冬, 孙蓉, 李强, 周前, 汪成根, 刘建坤, 卜京, 邹云. 基于风机和同步机协调配合的电网频率控制方法[P]. ZL202110572948.4, 2022-09-09.\n[13] 殷明慧, 张欢, 周连俊, 陈载宇, 彭云, 杨炯明, 卜京, 邹云, 顾伟, 徐畅, 李阳. 基于转矩增益系数优化的风电机组最大功率点跟踪控制方法[P]. ZL202010205696.7, 2022-03-22.\n[14] 殷明慧, 陈载宇, 张正阳, 卜京, 周连俊, 邹云. 考虑湍流风速对转速恢复影响的风机惯性响应控制方法及系统[P]. ZL202011504391.2, 2022-03-18.\n[15] 殷明慧, 金慧, 高一帆, 杨晶, 范颖, 谢云云, 卜京, 邹云. 一种风电场参与自动发电控制的有功分配方法[P]. ZL201810422066.8, 2021-07-06.\n[16] 殷明慧, 沈力, 杨志强, 李政轩, 高一帆, 李玉龙, 卜京, 谢云云, 邹云. 一种变速风机叶片的多工况气动优化的改进方法[P]. ZL201710483684.9, 2021-01-15.\n[17] 殷明慧, 李冬运, 顾伟, 瞿佳刘, 李群, 刘建坤, 周前, 陈兵, 汪成根, 卜京, 谢云云, 邹云, 陈哲, 张宁宇, 卫鹏. 基于斜线平滑功率控制的风机变桨优化方法[P]. ZL201810417972.9, 2020-10-02.\n[18] 殷明慧, 李冬运, 陈思瑾, 张欢, 李群, 刘建坤, 周前, 陈兵, 汪成根, 卜京, 谢云云, 邹云, 陈哲, 张宁宇, 卫鹏. 基于限转速平滑功率控制的风机变桨优化方法[P]. ZL201810417781.2, 2020-09-11.\n[19] 殷明慧, 周影, 金慧, 瞿佳刘, 李群, 刘建坤, 周前, 陈兵, 汪成根, 卜京, 谢云云, 邹云, 陈哲, 张宁宇, 卫鹏. 基于风轮动能平滑功率控制的风机变桨优化方法[P]. ZL201810417856.7, 2020-07-31.\n[20] 殷明慧, 陈小阳, 杨志强, 沈力, 李政轩, 李玉龙, 卜京, 谢云云, 邹云, 姚娟. 考虑设计叶尖速比风轮静、动态影响的风力机气动设计方法[P]. ZL201611050056.3, 2020-07-31."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年3月2日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkwXlaM399snA!PJpggLzjPL7Lj9aGnzz4",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=rshAHFuhRYbZ9NQVGwoj8w==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

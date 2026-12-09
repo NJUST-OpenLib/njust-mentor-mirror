@@ -1,0 +1,306 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "高飞",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "高飞"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏扬州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "gaofei5257@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "13951673370"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "（1）爆炸与冲击动力学 （2）武器毁伤效应与防护技术 （3）新材料新结构动态力学行为"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.06~至今 南京理工大学，机械工程学院，副教授"
+        ],
+        [
+          "2021.09~2023.06 南京理工大学，机械工程学院，讲师"
+        ],
+        [
+          "2019.09~2021.09 南京理工大学，机械工程学院，力学博士后流动站，导师：杨秀敏院士"
+        ],
+        [
+          "2019.01~2019.08 中材科技股份有限公司，创新中心，工程师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012.09~2018.11， 南京理工大学，机械工程学院，兵器科学与技术，博士，导师：王明洋院士"
+        ],
+        [
+          "2016.10~2017.09， 德国弗劳恩霍夫材料力学研究所，工程力学，联合培养博士生，导师：Dongzhi Sun"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1、国防科学技术进步一等奖，工业和信息化部，2026.04"
+        ],
+        [
+          "2、南京理工大学“青年五四奖章”团体荣誉称号，2022.11"
+        ],
+        [
+          "3、《陆军工程大学学报》“2024年度优秀审稿专家”，2025.01"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《弹道学报》、《弹箭与制导学报》、《高压物理学报》青年编委"
+        ],
+        [
+          "中国兵工学会会员、中国力学学会会员"
+        ],
+        [
+          "担任《Defence Technology》、《International Journal of Structural Stability and Dynamics》、《International Journal of Protective Structures》、《Journal of Composite Materials》、《振动与冲击》、《陆军工程大学学报》、《高压物理学报》、《弹箭与制导学报》、《爆破器材》等期刊审稿专家。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、超高速动能弹对混凝土毁伤机理及安全防护层厚度研究，国家自然科学基金，2021.01-2023.12，30万元，主持。"
+        ],
+        [
+          "2、某重点项目课题，2022.08-2026.08，500万元，子课题负责人。"
+        ],
+        [
+          "3、某重点项目课题，2026.04-2027.12，主任设计师。"
+        ],
+        [
+          "4、某工程科研项目，2021.04-2022.04，398万元，主持。"
+        ],
+        [
+          "5、中高层结构时序爆炸倒塌模型试验，2024.01-2025.06，95万元，主持。"
+        ],
+        [
+          "6、冲击波加载技术及验证试验研究，2026.01-2026.12，100万元，主持。"
+        ],
+        [
+          "7、水下隧道结构爆炸试验，2024-2024，65.6万元，主持。"
+        ],
+        [
+          "8、弹道炮试验技术，2024-2024，36万元，主持。"
+        ],
+        [
+          "9、侵彻爆炸毁伤模型实验，2022-2023，46万元，主持。"
+        ],
+        [
+          "10、侵彻爆炸耦合作用下混凝土损伤破坏机理研究，中央高校基本科研业务费，2025.06-2027.06，10万元，主持。"
+        ],
+        [
+          "主持或参与其他高层次科研项目多项，承担科研经费1000余万元。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Chenkang Liu, Fei Gao*, Shuxin Deng, Guokai Zhang, Heow Pueh Lee, Mingyang Wang. Damage characteristics and evaluation investigation of rigid projectiles penetrating steel-concrete-steel composite targets based on AHP-TOPSIS method [J]. International Journal of Impact Engineering, 2024, 185, 104860."
+        ],
+        [
+          "[2] Chenkang Liu, Hongxiao Wu, Fei Gao*, Zhen Wang*, Shuxin Deng, Guokai Zhang, Siyuan Yu, Jie Li, Mingyang Wang. Damage characteristics and dynamic response of steel-concrete-steel composite targets penetrated by a rigid projectile[J]. Engineering Structures, 2023, 282, 115773."
+        ],
+        [
+          "[3] Chenkang Liu, Fei Gao*, Shuxin Deng, Zhen Wang, Hao Lu, Guoqiang Deng, Mingyang Wang. Investigation on the damage and assessment of steel-concrete-steel composite structures subjected penetration and explosive loadings [J]. Structures, 2026, 83, 110841."
+        ],
+        [
+          "[4] Fei Gao, Chunming Song, Gan Li, Guokai Zhang, Shuxin Deng, Zhen Wang, Chenkang Liu. Experimental and analytical study on the penetration depth of mortar targets subjected to projectile impact in the hypervelocity regime[J]. International Journal of Structural Stability and Dynamics, 2022, 22(6), 2250069."
+        ],
+        [
+          "[5] Fei Gao, Zhen Wang, Zhu Wen, Yuguo Ji. A dynamic cavity expansion model for rigid projectile penetration into concrete considering the compressibility and nonlinear constitutive relations[J]. Geofluids, 2021, Article ID 6664882."
+        ],
+        [
+          "[6] Gao Fei, Zhang Xianfeng, Serjouei Ahmad, Wang Mingyang, Li Lei, Xiong Wei, Zhang Jiang. Dynamic behavior and constitutive model for two tantalum-tungsten alloys under elevated strain rates[J]. Rare Metal Materials and Engineering, 2017, 46(10), 2753-2762."
+        ],
+        [
+          "[7] Fei Gao, Xianfeng Zhang, Mingyang Wang, Liang Qiao, Jiang Zhang. Constitutive behavior of Ta-2.5W and the application to liner for explosively formed projectile[C]. 28th ISB. Atlanta, GA, 2014. p. 96-107."
+        ],
+        [
+          "[8] Guokai Zhang, Fei Gao, Zhen Wang, Songlin Yue and Shuxin Deng. Quantifying the progressive fracture damage of granite rocks by stress–strain, acoustic emission, and active ultrasonic methods[J]. Journal of Materials in Civil Engineering, 2021, 33(12): 04021353."
+        ],
+        [
+          "[9] 祝飞翔，高飞*，刘晨康，邓树新. 带壳装药在混凝土中爆炸毁伤效果的影响规律研究[J]. 振动与冲击，2025, 44(5), 278-288."
+        ],
+        [
+          "[10] 于多, 高飞*, 都子军, 王振, 张国凯. 考虑头部磨蚀的动能弹超高速侵彻混凝土靶临界转变速度研究[J]. 兵工学报, 2025, 46(12), 250396."
+        ],
+        [
+          "[11] 张臣，高飞*，何睿，王振，张国凯. 高温与冲击耦合作用下超高性能混凝土的动态力学特性与本构方程[J]. 爆炸与冲击, 2026, 46(2), 023102."
+        ],
+        [
+          "[12] 都子军，高飞*，于多，王思凯，邓树新. 几何相似弹体侵彻混凝土深度的尺寸效应分析[J]. 弹箭与制导学报, 2026, 46(1), 49-60."
+        ],
+        [
+          "[13] 高飞，邓树新，张国凯，纪玉国，刘晨康，王明洋. 缩比模型弹侵彻岩石靶尺寸效应试验研究与理论分析[J]. 兵工学报，2023，44(12): 3601-3612."
+        ],
+        [
+          "[14] 高飞，张国凯，纪玉国，陈建宇. 卵形弹体超高速侵彻砂浆靶的响应特性[J]. 兵工学报，2020，41(10): 1979-1987."
+        ],
+        [
+          "[15] 高飞，王明洋，张先锋，熊玮，邹慧辉，文祝. 水泥砂浆的平板撞击实验与高压状态方程研究[J]. 振动与冲击，2018，37(12): 41-47."
+        ],
+        [
+          "[16] 高飞，王明洋，张先锋，何勇，李猛深. 强动载荷下钢筋混凝土结构计算模型简评[J]. 爆炸与冲击，2017， 37(2): 365-376."
+        ],
+        [
+          "[17] 高飞，邱艳宇，王明洋，张先锋，程怡豪. 基于孔隙演化的砂土冲击绝热关系研究[J]. 振动与冲击，2017，36(17): 134-140."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《超高速动能弹对混凝土侵彻效应》，专著，2022"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请发明专利25余项，已授权10余项，参编团体标准1项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程《工程制图》，32学时"
+        ],
+        [
+          "本科生课程《图学基础与计算机绘图》，32学时"
+        ],
+        [
+          "研究生课程《防护工程技术基础》，32学时"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导本科生科研训练和毕业设计20余人次。"
+        ],
+        [
+          "指导硕士研究生11人，协助指导博士研究1人。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "工程安全防护技术研究所依托南京理工大学国家“兵器科学与技术”一流学科、国家级重点实验室，在国家重大任务的牵引下，充分发挥学科“矛与盾、攻与防”交叉的独特优势。团队建立了冲击爆炸效应与防护理论技术，智能防护材料、结构与装备，地下工程防灾减灾安全防护技术体系以及综合防护理论与发展战略4个稳定研究方向。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月28日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KXev59RC4K0qlua!a!zihZdsm6rAdMVNG5",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=l4xwP9IX-VZSDCzVNlsi8g==&yxsh=h0hmWxvmvA0=&zydm=ZIZsr0qYD8I="
+}

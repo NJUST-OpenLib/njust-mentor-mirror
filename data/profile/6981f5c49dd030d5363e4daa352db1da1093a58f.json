@@ -1,0 +1,200 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "马立丰",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "马立丰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1982年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏无锡市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "malifeng@njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "系统科学 非线性系统控制与状态估计； 网络化系统建模与控制； 多智能体； 传感器网络； 人工智能 神经网络； 深度学习。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017年5月至今，南京理工大学，自动化学院，教授"
+        ],
+        [
+          "2015年3月—2017年2月，英国King’s College London，博士后研究员"
+        ],
+        [
+          "2013年1月—2016年4月，南京理工大学，自动化学院，讲师"
+        ],
+        [
+          "2012年1月—2012年12月，中电二十八所，第一研究部，工程师"
+        ],
+        [
+          "2011年5月—2011年9月，2010年1月—2010年3月, 香港大学，机械工程系，助理研究员"
+        ],
+        [
+          "2008年8月—2009年2月，英国Brunel University London，计算机科学学院，访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "目前主持如下在研科研项目："
+        ],
+        [
+          "国家自然科学基金面上项目"
+        ],
+        [
+          "江苏省杰出青年基金项目"
+        ],
+        [
+          "六大人才高峰项目"
+        ],
+        [
+          "企业横向项目"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近五年代表作"
+        ],
+        [
+          "一、分布式滤波与控制"
+        ],
+        [
+          "[1] Lifeng Ma*, Z. Wang and H.-K. Lam, ''Event-triggered mean-square consensus control for time-varying stochastic multi-agent system with sensor saturations'', IEEE Transactions on Automatic Control, 62(7):3524-3531, 2017."
+        ],
+        [
+          "[2] Lifeng Ma*, Z. Wang, Y. Chen and X. Yi, ''Probability-guaranteed distributed filtering for nonlinear systems with innovation constraints over sensor networks'', IEEE Transactions on Control of Network Systems Control, 2020, DOI: 10.1109/TCNS.2021.3049361."
+        ],
+        [
+          "[3] Lifeng Ma*, Z. Wang, H.-K. Lam, and N. Kyriakoulis, ''Distributed event-based set-membership filtering for a class of nonlinear systems with sensor saturations over sensor networks'', IEEE Transactions on Cybernetics, 47(11):3772-3783, 2017."
+        ],
+        [
+          "[4] Lifeng Ma*, Z. Wang, Q.-L. Han and Y. Liu, ''Consensus control of stochastic multi-agent systems: A survey'', SCIENCE CHINA Information Sciences, 60(12), 2017, Art. No. 120201."
+        ],
+        [
+          "二、非线性系统控制与滤波"
+        ],
+        [
+          "[5] Lifeng Ma*, Z. Wang, J. Hu and Q-L. Han, ''Probability-guaranteed envelope-constrained filtering for nonlinear systems subject to measurement outliers'', IEEE Transactions on Automatic Control, 2020, DOI: 10.1109/TAC.2020.3016767"
+        ],
+        [
+          "[6] Lifeng Ma*, Z. Wang and H.-K. Lam, ''Envelope-constrained $H_\\infty$ filtering for nonlinear systems with quantization effects: the finite horizon case'', Automatica, 93:527-534, 2018."
+        ],
+        [
+          "[7] Lifeng Ma*, Z. Wang, Q.-L. Han and Y. Liu, ''Dissipative control for nonlinear Markovian jump systems with actuator failures and mixed time-delays'', Automatica, 98:358-362, 2018."
+        ],
+        [
+          "三、信息物理系统安全"
+        ],
+        [
+          "[8] L. Liu, H. Sun, Lifeng Ma*, J. Zhang and Y. Bo, ''Quasi-consensus control for a class of time-varying stochastic nonlinear time-delay multi-agent systems subject to deception attacks'', IEEE Transactions on Systems, Man and Cybernetics: Systems, 2019, DOI: 10.1109/TSMC.2020.2964826."
+        ],
+        [
+          "[9] L. Liu, H. Sun, Lifeng Ma*, J. Zhang and Y. Bo, ''Sliding mode control for nonlinear Markovian jump systems with Denial-of-Service attacks'', IEEE/CAA Journal of Automatica Sinica, 2019, DOI: 10.1109/JAS.2019.1911531."
+        ],
+        [
+          "[10] Lifeng Ma*, Z. Wang, Q.-L. Han and H.-K. Lam, ''Variance-constrained distributed filtering for time-varying systems with multiplicative noises and deception attacks over sensor networks'', IEEE Sensors Journal, 17(7):2279-2288, 2017."
+        ],
+        [
+          "其余代表论文见"
+        ],
+        [
+          "https://scholar.google.co.uk/citations?user=tujZQyMAAAAJ&hl=zh-CN"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "出版英文专著两部："
+        ],
+        [
+          "[1] L. Ma, Z. Wang and Y. Bo, Nonlinear Control and Filtering for Stochastic Networked Systems, CRC Press, London, 226 Pages, 2018. (ISBN 978-1-138-38657-0)"
+        ],
+        [
+          "[2] L. Ma, Z. Wang and Y. Bo, Variance-Constrained Multi-Objective Stochastic Control and Filtering, John Wiley & Sons, Chichester, 336 pages, 2015. (ISBN: 978-1-118-92949-0)"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年5月16日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=71l0PBOgbbVgoBDfe3h60w==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

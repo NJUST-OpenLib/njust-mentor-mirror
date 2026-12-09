@@ -1,0 +1,336 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "汪诚",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0808 电气工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "汪诚"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽安庆"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系总支书记"
+        },
+        {
+          "label": "Email",
+          "value": "chw714@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "孝陵卫200号南京理工大学自动化学院5024"
+        },
+        {
+          "label": "单位电话",
+          "value": "17327080512"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/zdh/wc/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "新型电力系统（电力电子化）、高压直流输电系统、新能源（光伏、风电）发电与并网、交/直流电网分布式控制、人工智能在功率电子变换中的应用（招收电力系统、电力电子、人工智能等方向的研究生，名额充足）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "•2018.12-2022.12 南京理工大学自动化学院，副教授"
+        ],
+        [
+          "•2023.1至今 南京理工大学自动化学院，副教授，副系主任"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "•2012-2018 华中科技大学，电气工程，博士"
+        ],
+        [
+          "•2014-2018 Lehigh University(美国)，电气与计算机工程，联合培养博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "•入选江苏省省级人才计划"
+        ],
+        [
+          "•江苏省科技进步三等奖（排名第2）"
+        ],
+        [
+          "•中科院一区SCI期刊IEEE Transactions on Smart Grid最佳审稿人"
+        ],
+        [
+          "•IEEE ICIA 最佳论文奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "•IEEE Member, IEEE 电力电子与分布式能源系统国际技术路线图ITRD成员"
+        ],
+        [
+          "•江苏省电机工程学会会员、单位联络员"
+        ],
+        [
+          "•江苏省电源学会青工委委员"
+        ],
+        [
+          "•中科院一区TOP SCI期刊Protection and Control of Modern Power Systems副编辑（AE）"
+        ],
+        [
+          "•中科院一区TOP SCI期刊IEEE Transactions on Power Elelctronics专刊编辑,Top期刊Journal of Emerging and Selected Topics in Power Electronics专刊编辑"
+        ],
+        [
+          "•电力电子专业A类会议IEEE ECCE的分会场主席"
+        ],
+        [
+          "•EI期刊《电力保护与控制》青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持和参与江苏省自然科学基金、重点实验室开放基金、军民品横向课题在内的项目逾10项，经费充足。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "已发表学术论文约50篇，其中第一作者与通讯作者发表的SCI期刊论文约30篇、EI期刊论文约30篇，部分代表期刊论文如下："
+        ],
+        [
+          "[0]DC infeed fault ride-through operation of cascaded H-bridge multilevel inverter based on DC-coupled thyristors [J]. International Journal of Electrical Power & Energy Systems, 2026,177: 111796. (中科院2区SCI,电力系统老牌权威期刊)"
+        ],
+        [
+          "[1]High-Precision Fundamental Harmonic Modeling and Parameter Design of Low-Capacitance Voltage Doubler-Based LCC Converter [J]. IEEE Transactions on Industrial Electronics, 2026,73(2): 1921-1932. (中科院1区SCI，Top期刊，通讯)"
+        ],
+        [
+          "[2]Enhanced Submodule Selection Algorithm for Mitigating FB-SM Overvoltage and HB-SM Undervoltage in Hybrid MMCs During DC Faults [J]. IEEE Transactions on Industrial Electronics, 2025:72(12):14959-14962. (中科院1区SCI，Top期刊，通讯)"
+        ],
+        [
+          "[3]Enhanced MMC With Mechanical Disconnectors for DC Fault Blocking and Reduced Power Losses [J]. IEEE Transactions on Power Electronics, 2025,40(9):12038-12042. (中科院1区SCI，Top期刊，通讯)"
+        ],
+        [
+          "[4]An Input-Coupling LLC Converter with Wide Input Voltage Range and High Efficiency[J]. IEEE Transactions on Power Electronics, doi: 10.1109/TPEL.2024.3418512, 2024, Early access. (中科院1区SCI，Top期刊，通讯)"
+        ],
+        [
+          "[5]Hierarchical Control and Stability Analysis for a Non-isolated Grid-Tied DC Energy Router Integrating Energy Storage and Partial Distributed Generation[J]. IEEE Journal of Emerging and Selected Topics in Power Electronics, 2024, 12(2): 1485-1502.（SCI，Top期刊）"
+        ],
+        [
+          "[6]A Reverse-Biased Voltage Controlling Method for Mitigating Arm Overcurrent and Submodule Overvoltage in Hybrid MMCs During DC Faults[J]. IEEE Transactions on Power Electronics, 2023, 38(12): 15147-15151.（中科院1区SCI，Top期刊，通讯）"
+        ],
+        [
+          "[7]A Coordinated Compensation Strategy for Module-mismatch of CHB-PV Systems Based on Improved LS-PWM and Reactive Power Injection[J]. IEEE Transactions on Industrial Electronics, 2019, 66(4): 2825-2836. （中科院1区SCI，Top期刊）"
+        ],
+        [
+          "[8]Decentralized High-Performance Control of DC Microgrids[J]. IEEE Transactions on Smart Grid, 2019, 10(3): 3355-3363.（中科院1区SCI，Top期刊）"
+        ],
+        [
+          "[9]Operation of Dual-T-Type Modular Multilevel Converter for Uninterrupted Power Supply Under Bridge Failures[J]. IEEE Transactions on Industrial Electronics, 2023,70(12): 11876-11886.（中科院1区SCI，Top期刊）"
+        ],
+        [
+          "[10]Efficient DC Voltage Balancing of Cascaded Photovoltaic System Based on Predictive Modulation Strategy[J]. IEEE Transactions on Industrial Electronics, 2024,71(2): 1514-1524.（中科院1区SCI，Top期刊）"
+        ],
+        [
+          "[11]Neural-network estimation coordinated state feedback control for parallel inverters considering filter parameter variation[J]. CSEE Journal of Power and Energy Systems, Online Publication, 2023, doi: 10.17775/CSEEJPES.2022.01340. （SCI，影响因子6.014）"
+        ],
+        [
+          "[12]Segmented Energy Routing for a Modular AC/DC Hybrid System[J]. IEEE Journal of Emerging and Selected Topics in Power Electronics, 2022, 10(2): 2463-2482.（SCI，Top期刊）"
+        ],
+        [
+          "[13]Coupled-dc Module Based Photovoltaic System with Power Mismatch Tolerated Modulation[J]. IEEE Journal of Emerging and Selected Topics in Power Electronics, 2022, 10(6): 6687-6704.（SCI，Top期刊）"
+        ],
+        [
+          "[14]Modulation Coordinated Voltage Balance Strategy for a Dual-T-Type Modular Multilevel Converter[J]. IEEE Journal of Emerging and Selected Topics in Power Electronics, 2022, 10 (6):6648-6660.（SCI，Top期刊）"
+        ],
+        [
+          "[15]An efficient modulation strategy for cascaded photovoltaic systems suffering from module mismatch[J]. IEEE Journal of Emerging and Selected Topics in Power Electronics, 2019, 6 (2), 941-954.（SCI，Top期刊）"
+        ],
+        [
+          "[16]Distributed control of inverter-interfaced microgrids based on consensus algorithm with improved transient performance[J]. IEEE Transactions on Smart Grid, 2018, 10 (2), 1303-1312.（中科院1区SCI，Top期刊）"
+        ],
+        [
+          "[17]Performance guaranteed control of flywheel energy storage system for pulsed power load accommodation[J]. IEEE Transactions on Power Systems, 2018, 33 (4), 3994-4004.（中科院1区SCI期刊）"
+        ],
+        [
+          "[18]Distributed control of inverter-interfaced microgrids with bounded transient line currents[J]. IEEE Transactions on Industrial Informatics, 2019, 14 (5), 2052-2061.（中科院1区SCI期刊）"
+        ],
+        [
+          "[19]Power converters based advanced experimental platform for integrated study of power and controls[J]. IEEE transactions on industrial informatics, 2018, 14 (11), 4940-4952.（中科院1区SCI期刊）"
+        ],
+        [
+          "[20]Double-scale Convolutional Autoencoder and Extreme Learning Machine for Parameter Identification of DC Bus Capacitor in Power Electronic Transformer[J]. IEEE Transactions on Industrial Informatics, Online Publication, 2022, doi: 10.1109/TII.2022.3224968.（中科院1区SCI期刊）"
+        ],
+        [
+          "[21]Decoupling Control of an LLC-Quad-Active-Bridge Cascaded Power Electronic Transformer Based on Accurate Small-Signal Modeling[J]. IEEE Journal of Emerging and Selected Topics in Power Electronics, 2022, 10 (4), 4115-4127.（SCI，Top期刊）"
+        ],
+        [
+          "[22]Cooperative Controls for Pulsed Power Load Accommodation in a Shipboard Power System[J]. IEEE Transactions on Power Systems, 2016, 31(6), 5181-5189. （中科院1区SCI期刊）"
+        ],
+        [
+          "[23]基于有源耦合单元的级联光伏系统直流电压传感器故障穿越策略.中国电机工程学报，2023，43（24）：9594-9608.（EI）"
+        ],
+        [
+          "[24]一种单输入双输出高增益DCDC变换器.电力系统保护与控制，2024，52（01）：44-58.（EI）"
+        ],
+        [
+          "..."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 汪诚，李磊，彭合，孙乐. 一种分裂电容功率单元多电平变换器的调制方法, 2021.9, 中国发明专利, ZL202010358297.4. (授权)"
+        ],
+        [
+          "[2] 汪诚，李磊，彭合. 一种微型光伏/储能智能电站拓扑结构, 2021.9, 中国发明专利, ZL202010358297.4. (授权)"
+        ],
+        [
+          "[3] 汪诚，彭合，李磊. 一种微型智能电站电路拓扑结构及其能量管理策略, 2021.9, 中国发明专利, ZL202010425947.2. (授权)"
+        ],
+        [
+          "[4] 汪诚，李磊，彭合. 一种直流侧电压自动平衡的电路拓扑结构及其控制方法, 2021.11, 中国发明专利, ZL202010266099.5. (授权)"
+        ],
+        [
+          "[5] 汪诚，李磊，彭合，孙乐. 基于分裂功率单元的多电平变换器的拓扑结构及控制策略, 2022.8, 中国发明专利, ZL202010223925.8. (授权)"
+        ],
+        [
+          "[6] 汪诚，赵振南.一种LCC谐振变换器状态轨迹启动逻辑电路控制方法, 2022.6, 中国发明专利, ZL202110592427.5. (授权)"
+        ],
+        [
+          "[7] 汪诚，张善路，赵振南，李磊.一种 LCC 谐振变换器启动速率优化控制方法, 2022.5, 中国发明专利, ZL202110591148.7. (授权)"
+        ],
+        [
+          "[8] 汪诚，宁仲凯，李磊. 一种MMC-HVDC的电流型虚拟惯量控制策略，2025.3，中国发明专利，ZL202210404155.6. (授权)"
+        ],
+        [
+          "[9] 李磊，张云飞, 张善路, 汪诚, 张昕, 张晋川, 万承志, 管月. 一种升压型开关电容九电平逆变器, 2022.11，中国发明专利，ZL111030490B. (授权)"
+        ],
+        [
+          "[10] 李磊，张云飞, 张善路, 汪诚, 张昕, 张晋川, 万承志, 管月. 一种升降压型开关电容九电平逆变器，2022.11，中国发明专利，ZL111049403B. (授权)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科课程《信号与系统分析》与《电力电子装置与系统》，研究生课程《高压大功率变换器及其应用》与《Modern Power Electronics Technology》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "“智慧电能变换技术研究组（IPC）”是南京理工大学优秀导学团队，科研氛围优良，研究方向可选度高，毕业生就业面广、就业自由度高（对口电力系统、电力电子等方向企事业单位）。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "每年招收电气工程、智能电网与控制、电力电子以及相近专业研究生4-5名，可推荐优秀毕业生至华中科技大学电气与电子工程学院攻读博士学位、海外留学等。“智慧电能变换技术研究组（IPC）”是南京理工大学优秀导学团队，科研氛围优良，欢迎有意“新型电力系统（电力电子化）”、“新能源发电与并网”、“交/直流电网分布式控制”、“人工智能在功率电子变换中的应用”等研究方向的青年才俊加入IPC团队。"
+        ],
+        [
+          "学生就业面广、自由度高（对口电力系统、电力电子等方向企事业单位），往届研究生毕业去向：胡少强（2021）：阳光电源，彭合（2022）：航空工业贵阳航空电机，赵振南（2022）：攻读博士研究生，王琦（2023）：江苏曙光光电，华红婷（2023）：汇川技术，周俊池（2023）：上能电气，李星星（2023）：国网浙江电力公司，宁仲恺（2023）：国网安徽电力公司，杨宏康（2024）：中航华东光电，张浩东（2024）：国网安徽电力公司，许寰宇（2025）：中车株洲电力机车研究所有限公司，张佳琪（2025）：国网山西电力公司，陈微（2025）:国电南瑞科技股份有限公司，王志伟（2026）：特变电工，张帅帅（2026）：台达，李昊原（2026）：台达，闫仪斐（2026）：台达，张凯明（2026）：固德威，王恒（2026）：国网安徽电力，曹廉升（2026）：国网湖北电力，郑钻雄（2026）：大唐发电厂，..."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年3月31日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLJc0W7cPogw4S9fhSd6CX0jufxeqtToXgDhqYntHWrx",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=MNZ3z3l2R!FM5MXPHosQOQ==&yxsh=wx3VkFtexLA=&zydm=C0KH!bYnMa0="
+}

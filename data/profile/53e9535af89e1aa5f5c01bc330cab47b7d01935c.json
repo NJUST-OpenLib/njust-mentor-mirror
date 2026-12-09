@@ -1,0 +1,191 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "甘霖",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "甘霖"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "南京"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lingan@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "激光探测制导与控制，超近程方位复合探测技术，机械测试与测量。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014年6月-2019年4月，南京理工大学，讲师"
+        ],
+        [
+          "2019年5月-至今，南京理工大学，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005年9月-2009年6月，南京理工大学，学士"
+        ],
+        [
+          "2009年9月-2014年6月，南京理工大学，博士（硕博连读）"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "获得“国防科技进步二等奖”一项；"
+        ],
+        [
+          "获得“全国高校教师教学创新大赛”二等奖一项。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国家自然科学基金通讯评议专家，《Defence Technology》、《Applied Optics》《仪器仪表学报》、《中国激光》等多个SCI、EI期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "作为项目负责人承担国家级、省部级科研项目10余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一作者在《Defence Technology》、《Applied Optics》、《兵工学报》、《仪器仪表学报》等期刊发表SCI/EI收录论文27篇。代表作如下："
+        ],
+        [
+          "1、Gan L, Zhang H, Liu B, et al. Influence of high overload on the collimating lenses of laser ranging systems[J]. Defence Technology, 2020,16（2）:354-361."
+        ],
+        [
+          "2、Gan L, Zhang H. Short-range azimuth measurement method based on the adaptive filtering mechanism using laser and magnetism[J]. Applied optics, 2018, 57(20): 5749-5757."
+        ],
+        [
+          "3、Gan L, Zhang H, Zhou C, et al. Impact Load Buffering Method Based on Stress Wave Attenuation Principle[J]. International Journal of Applied Mechanics, 2019, 11(02): 1950019."
+        ],
+        [
+          "4、甘霖, 张合. 光-磁复合方位动态探测概率密度统计分布[J]. 兵工学报, 2018, 39(12): 2338-2344."
+        ],
+        [
+          "5、甘霖,张合. 基于光锥扩束机理的单脉冲激光近程静态探测方法[J]. 仪器仪表学报,2023,44(5):150-159."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权/申请国防发明专利10余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导研究生年均获“国家奖学金”、各类“企业奖学金”超两项；指导学生参加“中国机器人大赛”、“国际飞行器设计挑战赛”等多种学生竞赛并获奖；指导学生就业单位包括中电28所、航天25所、航天802所等各大研究所和华为、中兴、阿里巴巴等优质企业。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "归属张合教授团队，学术氛围良好，资源丰富。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年3月9日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkYH1etKxpHscBb1Z4NeXTNiNoFv3YY2S2",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=mW9YpZIuIK8OxsOBp0!f0g==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

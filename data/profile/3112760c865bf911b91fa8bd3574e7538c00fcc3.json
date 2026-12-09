@@ -1,0 +1,110 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "董雪花",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0814 土木工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "董雪花"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1966年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河北邯郸市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "副主任"
+        },
+        {
+          "label": "Email",
+          "value": "dongxh@njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081402|结构工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "工程结构检测、监测 与评估"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国力学学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.轻武器动态优化及仿真技术 2.黄河公路桥拉索动应力监测系统设计 3.高性能链条研究 4.含损复合材料性能研究 5.钢桥沥青疲劳性能研究"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2018年5月22日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=-fRItKayn5ogNtVZYhp7Mg==&yxsh=NdvS6jFHEMk=&zydm=FOXEAZglTTg="
+}

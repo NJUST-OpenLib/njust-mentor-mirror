@@ -1,0 +1,103 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "丁晟春",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1205 信息资源管理",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "丁晟春"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1971年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "todingding@163.com"
+        },
+        {
+          "label": "单位电话",
+          "value": "13851874136"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "120502|情报学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "数据挖掘与知识工程；电子商务；信息系统分析与设计"
+        }
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "目前在《情报学报》、《中国图书馆学报》和ICALP自然语言处理、ICMLC机器学习等核心期刊和国际会议上发表论文30多篇，软件著作权2项，申请专利1项，出版教材、著作6部。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "计算机网络（本科必修）、数据库原理与应用（本科必修）\n信息系统开发技术与商务智能 （研究生限修）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2017年9月21日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkWa0gymnuc4mOcBte7lE2yxDT-RvmPnwE",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=JBnamisMsIUv!gvRfHPE0Q==&yxsh=gjNoFncFP1g=&zydm=KnRS9qhA3e4="
+}

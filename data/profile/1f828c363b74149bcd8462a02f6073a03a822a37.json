@@ -1,0 +1,282 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "杨杨",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨杨"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yyang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://www.njustkmg.cn/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "招收专业：计算机科学与技术、计算机技术、模式识别与智能系统； 研究方向：机器学习、数据挖掘、模式识别 具体详见：http://www.njustkmg.cn/ *将依据学生的未来规划，进行全方位的科研指导和实践培养，提升专业技术能力，产出高质量研究成果。与知名国企、互联网公司有长期合作关系，可提供科研实践机会。欢迎有较好的数学、英语基础和较强编程能力，对数据挖掘、机器学习等领域感兴趣的同学与我联系。*"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020.1 至今: 南京理工大学 教授\n2018.10-2019.10: 美国罗格斯大学 访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2016.09-2019.12: 南京大学 计算机系LAMDA研究所 博士"
+        ],
+        [
+          "2013.09-2016.7: 南京大学 计算机系LAMDA研究所 硕士"
+        ],
+        [
+          "2009.09-2013.7: 南京师范大学 强化培养学院 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024 国家青年拔尖人才"
+        ],
+        [
+          "2024 人工智能学会吴文俊青年科技奖"
+        ],
+        [
+          "2021 中国科协青年人才托举工程"
+        ],
+        [
+          "2017 ACML’17 最佳论文奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "现任Frontiers of Computer Science青年编委"
+        ],
+        [
+          "现任中国计算机学会大数据专委会执行委员、人工智能与模式识别专委会执行委员、中国人工智能学会机器学习专委会委员、中国教育发展战略学会理事"
+        ],
+        [
+          "审稿人：TPAMI、TKDE、TIST、TNNLS、NN等顶级期刊\n高级程序委员会委员: ICML, NuerIPS, AAAI, IJCA, ICDM等顶级会议"
+        ],
+        [
+          "PRAI'23 publicity chairs"
+        ],
+        [
+          "ICDM'23 International Workshop on Complex Heterogeneous Data Mining，主席"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持项目："
+        ],
+        [
+          "•国家重点研发项目"
+        ],
+        [
+          "•国家自然科学基金面上项目等"
+        ],
+        [
+          "•江苏省杰出青年基金"
+        ],
+        [
+          "•多项企业、研究所联合项目等"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "研究方向是面向开放环境下大数据的自主学习，包括基于复杂多模态数据的稳健学习和基于动态演化数据的可适增量学习。论文发表于TPAMI、TKDE、NeurIPS、KDD等计算机国际顶级期刊和会议50余篇。"
+        ],
+        [
+          "Selected Publications:"
+        ],
+        [
+          "Yang Yang, Hongpeng Pan, Qing-Yuan Jiang, Yi Xu, and Jinghui Tang. Learning to Rebalance Multi-Modal Optimization by Adaptively Masking Subnetworks. IEEE TPAMI, 2025. (CCF-A)"
+        ],
+        [
+          "Yang Yang, Nan Jiang, Yi Xu, De-Chuan Zhan. Robust Semi-supervised Learning by Wisely Leveraging Open-set Data. IEEE TPAMI, 2024. (CCF-A)"
+        ],
+        [
+          "Yang Yang, Chubing Zhang, Xin Song, Zheng Dong, Hengshu Zhu, Wenjie Li. Contextualized Knowledge Graph Embedding for Explainable Talent Training Course Recommendation. (ACM TOIS), 2023. (CCF-A)"
+        ],
+        [
+          "Yang Yang, Da-Wei Zhou, De-Chuan Zhan, Hui Xiong, Yuan Jiang, Jian Yang. Cost-Effective Incremental Deep Model: Matching Model Capacity with The Least Sampling. IEEE Transactions on Knowledge and Data Engineering (IEEE TKDE), 2022. (CCF-A)"
+        ],
+        [
+          "Yang Yang, Zhen-Qiang Sun, Hengshu Zhu, Yanjie Fu, Yuanchun Zhou, Hui Xiong, Jian Yang. Learning Adaptive Embedding Considering Incremental Class. IEEE Transactions on Knowledge and Data Engineering (IEEE TKDE), 2021. (CCF-A)"
+        ],
+        [
+          "Yang Yang, Jia-Qi Yang, Ran Bao, De-Chuan Zhan, Hengshu Zhu, Xiao-Ru Gao, Hui Xiong, Jian Yang. Corporate Relative Valuation using Heterogeneous Multi-Modal Graph Neural Network. IEEE Transactions on Knowledge and Data Engineering (IEEE TKDE), 2021. (CCF-A)."
+        ],
+        [
+          "..."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "模式识别与大数据分析"
+        ],
+        [
+          "大数据与云计算"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导博士生、研究生及本科生获得20余项国内外竞赛冠军,代表性成果如下："
+        ],
+        [
+          "研究生组队获得2024 CVPR 5th CLVISION Challenge冠军"
+        ],
+        [
+          "研究生组队获得2024 ISPRS 多模态遥感应用算法智能解译大赛-SAR多尺度海洋大气环境与目标分类冠军"
+        ],
+        [
+          "研究生组队获得2023 ICCV Point tracking冠军"
+        ],
+        [
+          "研究生组队进入ATEC2023精英赛，参与《燃烧吧！天才程序员》节目录制"
+        ],
+        [
+          "研究生组队获得2023百度商业AIGC推理性能优化赛道冠军 (奖金10万)"
+        ],
+        [
+          "研究生组队获得2023全球人工智能技术创新大赛算法挑战赛医疗影像报告生成赛道冠军(奖金15万)"
+        ],
+        [
+          "研究生组队获得2023 CVPR foundation model challenge-Cross-Modal Retrieval冠军"
+        ],
+        [
+          "本科生组队获得2024 ISPRS 多模态遥感应用算法智能解译大赛-面向多场景的典型目标遥感图像真伪鉴别季军"
+        ],
+        [
+          "本科生组队获得2024 CVPR DataCV Challenge第四名"
+        ],
+        [
+          "本科生组队获得2022全国大学生计算机设计大赛二等奖"
+        ],
+        [
+          "研究生、本科生组队获得2022 百度“AI创意派”二等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "2024： 张宇萱（南理工博士,NeurIPS'23,竞赛：2冠2亚）黄禹睿（金山,AAAI'23,竞赛：2冠2亚）傅中添（中兴,AAAI'24,竞赛：1冠）王鑫炎（研究所，竞赛：1亚）"
+        ],
+        [
+          "2023： 魏红陈（武汉大学，TCYB'24，TKDD'22） 张初兵（华为南研所，TOIS'23,IJCAI'21）郭金一（快手,FCS'24）"
+        ],
+        [
+          "2022： 鲍然（阿里,Science China'22）"
+        ],
+        [
+          "本科生："
+        ],
+        [
+          "彭阳（南大LAMDA）、张宸恺（北航）、程建弘（东南）、江楠（南大LAMDA）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年2月26日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KBWy4Tz5KBYjpkQsY-IUw!axqGEAfxXDepOg8uE6jtlI",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=KRCktKdhugFyptSFE9ocvQ==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

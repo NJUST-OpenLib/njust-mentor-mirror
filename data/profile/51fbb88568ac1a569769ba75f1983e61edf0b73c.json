@@ -1,0 +1,219 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "韦辉亮",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "韦辉亮"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年4月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hlwei@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.researchgate.net/profile/Huiliang_Wei2"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "招生方向： 学术博士：机械工程（机械制造及其自动化、机械设计及理论、机械电子工程） 学术硕士：机械电子工程、机械制造及其自动化、机械设计及理论 专业硕士：机械工程 主要研究方向： 1. 航空航天装备轻量化结构增材制造工艺与应用 2. 智能化增材制造关键技术与基础科学问题研究 3. 增材制造熔池、微观组织与应力变形多物理场模拟仿真 4. 增材制造在线监测、质量诊断与缺陷控制 5. 增材制造多源数据深度学习与数字孪生系统 6. 高性能材料增材制造形性组织一体化调控"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 国家优青"
+        ],
+        [
+          "2. 江苏省“双创人才”"
+        ],
+        [
+          "3. 江苏省“六大人才高峰”"
+        ],
+        [
+          "4. 江苏省科学技术一等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 增材制造SCI顶刊副主编(Associate Editor): Additive Manufacturing (一区, IF: 11.0)"
+        ],
+        [
+          "2. 国际SCI期刊编委(Editorial Board): Science and Technology of Welding and Joining"
+        ],
+        [
+          "3. 国际增材制造期刊编委(Editorial Board): Additive Manufacturing Letters"
+        ],
+        [
+          "4. 材料信息学期刊青年编委(Editorial Board): Journal of Materials Informatics"
+        ],
+        [
+          "5. 中国主办期刊青年编委(Editorial Board): Acta Metallurgica Sinica (English Letters)"
+        ],
+        [
+          "6. 20余种学术期刊审稿人：Acta Materialia, Materials & Design, International Journal of Heat and Mass Transfer, Journal of Materials Processing Technology等"
+        ],
+        [
+          "7. 国际会议组委会委员(Organizing Committee): International Conference on Research Advances in Additive Manufacturing (RAAM)"
+        ],
+        [
+          "8. 国际会议科学委员会委员(International Scientific Committee): International Conference on Additive Manufacturing for a Better World"
+        ],
+        [
+          "9. 国家自然科学基金重大项目同行评议专家"
+        ],
+        [
+          "10. 南京理工大学科协委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金优青、面上、江苏省杰青等项目。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表论文60余篇，引用8000余次，部分代表性论文如下:"
+        ],
+        [
+          "[1] Zhao M, Wei H, Mao Y, Zhang C, Liu T, Liao W. Predictions of Additive Manufacturing Process Parameters and Molten Pool Dimensions with a Physics-Informed Deep Learning Model, Engineering, 2023, 23: 181-195. (影响因子: 12.8，一区)"
+        ],
+        [
+          "[2] Mao Y, Wei H, Chang L, Yue J, Liu T, Xing F, Liao W. Origin of deposition errors and layer-wise control strategies during laser additive manufacturing, Virtual and Physical Prototyping, 2023, 18: e2173615. (影响因子: 10.6，一区)"
+        ],
+        [
+          "[3] Zhu X, Zhu Z, Liu T, Liao W, Du Y, Wei H. Crack-free and high-strength AA2024 alloy obtained by additive manufacturing with controlled columnar-equiaxed-transition, Journal of Materials Science & Technology, 156 (2023) 183–196. (影响因子: 10.9，一区)"
+        ],
+        [
+          "[4] Wei HL, Mukherjee T, Zhang W, Zuback JS, Knapp GL, De A, DebRoy T. Mechanistic models for additive manufacturing of metallic components, Progress in Materials Science, 2021, 116: 100703. (影响因子: 37.4，一区)"
+        ],
+        [
+          "[5] DebRoy T, Mukherjee T, Wei HL, Elmer JW, Milewski JO. Metallurgy, mechanistic models and machine learning in metal printing, Nature Reviews Materials, 2020, 1-21. (影响因子: 83.5，一区)"
+        ],
+        [
+          "[6] Wei HL, Cao Y, Liao WH, Liu TT. Mechanisms on inter-track void formation and phase transformation during laser Powder Bed Fusion of Ti-6Al-4V, Additive Manufacturing, 2020, 34: 101221. (影响因子: 11.0，一区)"
+        ],
+        [
+          "[7] Liu FQ, Wei L, Shi SQ, Wei HL. On the varieties of build features during multi-layer laser directed energy deposition, Additive Manufacturing, 2020, 101491. (影响因子: 11.0，一区)"
+        ],
+        [
+          "[8] Wei HL, Liu FQ, Liao WH, Liu TT. Prediction of spatiotemporal variations of deposit profiles and inter-track voids during laser directed energy deposition, Additive Manufacturing, 2020, 34: 101219. (影响因子: 11.0，一区)"
+        ],
+        [
+          "[9] Wei HL, Knapp GL, Mukherjee T, DebRoy T. Three-dimensional grain growth during multi-layer printing of a nickel-based alloy Inconel 718, Additive Manufacturing, 2019, 25: 448-459. (影响因子:11.0，一区)"
+        ],
+        [
+          "[10]Wei HL, Elmer JW, DebRoy T. Origin of grain orientation during solidification of an aluminum alloy, Acta Materialia, 2016, 115: 123-131. (影响因子: 9.4，一区)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "团队优秀研究生获国家奖学金、南京理工大学学生最高荣誉-校长奖章。研究团队与美国宾夕法尼亚州立大学、比利时鲁汶大学等著名国际高校与研究机构保持紧密合作，可推荐优秀博、硕士研究生赴合作研究单位进行学术交流、学位攻读。欢迎有志进行增材制造(3D打印)前沿科学研究与工业技术应用的同学报考，相关信息请发邮件至 hlwei@njust.edu.cn"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "1. 数控成形技术与装备国家地方联合工程实验室"
+        ],
+        [
+          "2. 难成形材料增材制造技术与装备学科创新引智基地"
+        ],
+        [
+          "3. 南京理工大学微纳卫星与整体增材制造科研创新领军团队"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年10月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KFDpzfnoNy3vNLrNy32x!RIZ0zyHsgolZ4iGRHS!ijWf",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=hLYGFgRHFe30!47V8UPwwg==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

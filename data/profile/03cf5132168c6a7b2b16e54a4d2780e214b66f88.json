@@ -1,0 +1,159 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张玉珍",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张玉珍"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1973年7月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽祁门县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "479608575@qq.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学电光学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "图像与视频处理；光电信号处理;动态光学三维测量与成像"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2003.3-至今 南京理工大学 教师，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008/3 - 2012/4，南京理工大学，数字图像与视频处理，博士；"
+        ],
+        [
+          "2000/9 - 2003/3，东南大学，控制理论与控制工程，硕士；"
+        ],
+        [
+          "1992/9 - 1996/6，安徽工业大学，工业自动化仪表，学士。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] S. Feng, Y. Zhang, Q. Chen, C. Zuo, R. Li, and G. Shen, \"General solution for high dynamic range three-dimensional shape measurement using the fringe projection technique,\" Opt Laser Eng 59 (2014), 56-71(SCI 收录)"
+        ],
+        [
+          "[2] C. Zuo, Y. Zhang, Q. Chen, G. Gu, W. Qian, X. Sui, J. Ren, A two-frame approach for scene-based nonuniformity correction in array sensors, Infrared Phys Techn, 60 (2013) 190-196. (SCI 收录)(Y. Zhang is corresponding author) ."
+        ],
+        [
+          "[3] C. Zuo, Q. Chen, G. Gu, J. Ren, X. Sui, Y. Zhang, Optimized three-step phase-shifting profilometry using the third harmonic injection, Opt Appl, 43 (2013) 393-408. (SCI 收录)"
+        ],
+        [
+          "[4] 张玉珍,孙佳嵩,等. 基于相位一致性的结构相似度图像融合质量评价方法,兵工学报,2013,34(12):1554-1560 (EI 源刊)"
+        ],
+        [
+          "[5] 张玉珍,丁思捷 ,王建宇,戴跃伟. 基于HMM 的融合多模态的事件检测.系统仿真学报,2012,24(8):1638-1642."
+        ],
+        [
+          "[6] .Zhang Y Z , Dong Q , Wang J Y , Dai Y W. Court View Shots Detection Based on Hough Transform and SVM. International Workshop on Multi-platform Multi-sensor Remote Sensing and Mapping(M2RSM), Jan., 2011, Xiamen, China,pp：1-4. (EI 收录)"
+        ],
+        [
+          "[7] Sun J, Zhang Y, Zuo C, et al. Coded multi-angular illumination for Fourier ptychography based on Hadamard codes[C]//International Conference on Optical and Photonic Engineering (icOPEN2015). International Society for Optics and Photonics, 2015: 95242C-95242C-5. (Accession number: 20153501210725)"
+        ],
+        [
+          "[8] Sun J, Zhang Y, Zuo C, et al. Optimum defocus planes selection method for transport of intensity phase imaging based on phase transfer function[C]//International Conference on Optical and Photonic Engineering (icOPEN2015). International Society for Optics and Photonics, 2015: 952413-952413-5. (Accession number: 20153501210673)"
+        ],
+        [
+          "[9] Sun J, Chen Q, Zhang Y, et al. Optimized multiplexing super resolution imaging based on a Fourier ptychographic microscope[C]//Applied Optics and Photonics China (AOPC2015). International Society for Optics and Photonics, 2015: 967219-967219-4. (Accession number: 20155201717820)"
+        ],
+        [
+          "[10] Sun J, Zhang Y, Chen Q, et al. Spatial-spectral data redundancy requirement for Fourier ptychographic microscopy[C]//SPIE/COS Photonics Asia. International Society for Optics and Photonics, 2016: 100200C-100200C-4."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2017年2月23日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=wvW4prtSa49BtPmeXrEkJw==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

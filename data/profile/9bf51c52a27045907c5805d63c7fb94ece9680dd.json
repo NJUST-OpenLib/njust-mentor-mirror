@@ -1,0 +1,269 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "朱鹏",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1201 管理科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "朱鹏"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "盐城市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "管理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "pzhu\"at\"njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学经济管理学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "人工智能与智能系统，高阶复杂网络，信息安全，智慧医疗等"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "120502|情报学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "信息融合，高阶复杂网络，群体智能，智能系统等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "南京理工大学，经济管理学院，教授，博士生导师；"
+        ],
+        [
+          "新加坡南洋理工大学，黄金辉传播与信息学院，访问学者；"
+        ],
+        [
+          "美国杜克大学，福库商学院，高级访问学者；"
+        ],
+        [
+          "美国北卡罗来纳大学教堂山分校，信息与图书馆学院，访问学者。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "南京师范大学，本科、硕士；"
+        ],
+        [
+          "南京大学，博士。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "科睿唯安（Clarivate）全球高被引科学家；"
+        ],
+        [
+          "中国商业联合会科学技术奖科技进步奖一等奖；"
+        ],
+        [
+          "江苏省高层次人才培养计划“333工程”培养对象；"
+        ],
+        [
+          "国家级一流本科课程；"
+        ],
+        [
+          "国家精品在线开放课程；"
+        ],
+        [
+          "江苏省高等学校重点教材；"
+        ],
+        [
+          "江苏省教学成果奖一等奖；"
+        ],
+        [
+          "江苏省优秀多媒体教学课件一类奖；"
+        ],
+        [
+          "江苏科技智库青年人才计划杰出青年专项获得者；"
+        ],
+        [
+          "江苏省计算机学会优秀科技工作者；"
+        ],
+        [
+          "南?京理工大学优秀硕士专业学位论文指导老师；"
+        ],
+        [
+          "南京理工大学教学成果奖特等奖；"
+        ],
+        [
+          "南京理工大学卓越计划“紫金之星”培养对象；"
+        ],
+        [
+          "南京理工大学青年教师讲课竞赛二等奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《Information Processing & Management》期刊编委；"
+        ],
+        [
+          "《科技情报研究》编委；"
+        ],
+        [
+          "中国计算机学会计算机安全专业委员会执行委员；"
+        ],
+        [
+          "中国计算机学会数据治理与发展技术委员会委员；"
+        ],
+        [
+          "江苏省计算机学会网络空间治理专委员会委员。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.国家自然科学基金面上项目: 基于单纯复形和超图的信息级联建模与计算实验(72474103), 主持, 2025.01-2028.12."
+        ],
+        [
+          "2.国家自然科学基金面上项目: 复杂时空变域信息级联预测与控制(72174087), 主持, 2022.01-2025.12."
+        ],
+        [
+          "3.国家自然科学基金面上项目: 个体调节定向与信息瀑布演进交互作用机制研究(71874082), 主持, 2019.01-2022.12."
+        ],
+        [
+          "4.国家自然科学基金青年项目: 基于调节定向的移动互联网服务使用偏好演化机理研究(71403121), 主持, 2015.01-2017.12."
+        ],
+        [
+          "5.江苏省社科基金一般项目: 基于区块链的数字经济背景下数据安全保障体系研究(22TQB004), 主持, 2022.06-2025.12."
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1.Improving the local diagnostic explanations of diabetes mellitus with the ensemble of label noise filters. Information Fusion, 117, 102928. (IF: 15.5, 中科院1区, Top期刊)；"
+        ],
+        [
+          "2.Digital CEOs in Digital Enterprises: Automating, Augmenting, and Parallel in Metaverse/CPSS/TAOs. IEEE/CAA Journal of Automatica Sinica, 11(4), 820–823. (IF: 19.2, 中科院1区, Top期刊)；"
+        ],
+        [
+          "3.Meta-learning-based sample discrimination framework for improving dynamic selection of classifiers under label noise. Knowledge-Based Systems, 295, 111811. (IF: 7.6, 中科院1区, Top期刊)；"
+        ],
+        [
+          "4.How do e-commerce anchors’ characteristics influence consumers’ impulse buying? An emotional contagion perspective. Journal of Retailing and Consumer Services, 76, 103587. (IF: 13.1, 中科院1区, Top期刊)；"
+        ],
+        [
+          "5.A Patent Registration and Trading System Based on Blockchain. Expert Systems with Applications, 201, 117094. (IF: 7.5, 中科院1区, Top期刊)。"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "李莉，朱鹏，吴鹏，张哲. 信息分析：数据、方法与应用的视角. 北京：机械工业出版社，2022年8月。(江苏省高校重点教材)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "研究生获国家奖学金5人，校优秀硕士专业学位论文1篇，省研究生科研实践创新项目11项，挑战杯等省级学术科技竞赛奖5项。"
+        ],
+        [
+          "毕业同学去向，南京理工大学留校，西安石油大学，南京市政府机关，华为、美团、OPPO、国防科工单位等。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年9月12日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=kaB8W6nYd58sQNEOiZcq5A==&yxsh=gjNoFncFP1g=&zydm=KeRlTJb2UC8="
+}

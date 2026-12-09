@@ -1,0 +1,169 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "周晓丽",
+  "yxsh": "102",
+  "college": "环境与生物工程学院",
+  "discipline": "0830 环境科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周晓丽"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽阜南县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xlzhou@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "环境与生物工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0830|环境科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 环境功能材料的设计与反应机制研究 2. 水污染控制过程的微观解析"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.10-至今，南京理工大学，环境与生物工程学院，副教授"
+        ],
+        [
+          "2019.11-2021.09，中国科学技术大学，环境科学与工程系，特任副研究员"
+        ],
+        [
+          "2016.12-2019.10，中国科学技术大学，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011.09-2016.06，中国科学技术大学，博士"
+        ],
+        [
+          "2007.09-2011.06，安徽师范大学，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金委面上项目，插层赝电容型脱盐电极的构建及其电化学脱盐机制的原位表征，60万元，2022.01-2025.12，主持，在研"
+        ],
+        [
+          "2. 国家自然科学基金委青年基金，电催化还原降解芳香硝基类污染物的原位成像和机理研究，23万元，2018.01-2020.12，主持，已结题"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Gang Wu†, Xiao-Li Zhou† (共同一作), Wen-Li Lv, Chen Qian*, and Xian-Wei Liu*. Real-time plasmonic imaging of the compositional evolution of single nanoparticles in electrochemical reactions. Nano Letters, 2022, 22, 11, 4383-4391."
+        ],
+        [
+          "Xiaoli Zhou†, He Hao†, Ying-Jie Zhang, Qijing Zheng, Shijing Tan*, Jin Zhao, Hai-Bo Chen, Jie-Jie Chen, Ying Gu*, Han-Qing Yu, and Xian-Wei Liu*. Patterning of transition metal dichalcogenides catalysed by surface plasmons with atomic precision. Chem, 2021, 7, 1626-1638."
+        ],
+        [
+          "Xiaoli Zhou†, Yunze Yang†, Shaopeng Wang* and Xian-Wei Liu*. Surface plasmon resonance microscopy: From single-molecule sensing to single-cell imaging. Angew. Chem. Int. Ed., 2020, 59, 1776-1785."
+        ],
+        [
+          "周晓丽, 赵小娜, 刘贤伟*. 基于局域等离子体纳米材料的水环境中重金属离子可视化监测, 环境化学, 2020, 39(3), 569-580."
+        ],
+        [
+          "Xiaoli Zhou, Yun Liu, Huanxin Ju, Bicai Pan, Junfa Zhu, Tao Ding, Chunde Wang, Qing Yang*. Design and epitaxial growth of MoSe2-NiSe vertical heteronanostructures with electronic modulation for enhanced hydrogen evolution reaction. Chem. Mater., 2016, 28, 1838-1846. (ESI高被引论文)"
+        ],
+        [
+          "Xiaoli Zhou, Jun Jiang, Tao Ding, Jiajia Zhang, Bicai Pan, Jian Zuo and Qing Yang*. Fast colloidal synthesis of scalable Mo-rich hierarchical ultrathin MoSe2-x nanosheets for high-performance hydrogen evolution. Nanoscale, 2014, 6, 11046-11051. (ESI高被引论文)"
+        ],
+        [
+          "Yun Liu†, Xiaoli Zhou† (共同一作), Tao Ding, Chunde Wang and Qing Yang*. 3D architecture constructed via the confined growth of MoS2 nanosheets in nanoporous carbon derived from metal-organic frameworks for efficient hydrogen production. Nanoscale, 2015, 7, 18004-18009."
+        ],
+        [
+          "Xiangshun Geng†, Yongqiang Yu†*, Xiaoli Zhou† (共同一作), Chunde Wang, Kewei Xu, Linbao Luo, Yan Zhang, Chunyan Wu, Li Wang, Yang Jiang* and Qing Yang*. Design and construction of ultra-thin MoSe2 nanosheet-based heterojunction for high speed and low noise photodetection. Nano Research, 2016, 9, 2641-2651."
+        ],
+        [
+          "Hai-Bo Chen, Di Jiang, Xiao-Li Zhou, Chen Qian, Yunze Yang, and Xian-Wei Liu*. Tracking interfacial dynamics of a single nanoparticle using plasmonic scattering interferometry. Anal. Chem., 2020, 92, 19, 13327-13335."
+        ],
+        [
+          "Hai-Bo Chen, Di Jiang, Yi-Nan Liu, Chen Qian, Xiao-Li Zhou, and Xian-Wei Liu*. Probing the deposition kinetics of nanoparticles by plasmonic imaging and counting single nanoparticles. Environ. Sci. Technol. Lett., 2020, 7, 5, 298-302."
+        ],
+        [
+          "Di Jiang, Hai-Bo Chen, Chen Qian, Xiao-Li Zhou, and Xian-Wei Liu*. Determining the aggregation kinetics of nanoparticles by single nanoparticle counting. ACS EST Water, 2021, 1, 672-679."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年3月3日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KGu8aEUHJEUF!Wn0G5IW9qZKo0CVtNeKJNMwROLvVlhV",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=sDYMOuYO9XbnW692EZTCmQ==&yxsh=RbLgfe3wnYE=&zydm=2s6FlpXG84M="
+}

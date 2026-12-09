@@ -1,0 +1,294 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "刘源",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘源"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏扬州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lyuan90_eo@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0305|马克思主义理论"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "马克思主义学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "光电探测信号处理、深度学习等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021/01 - 至今 南京理工大学，副研究员、紫金博士后（合作导师：陈钱 教授）；"
+        ],
+        [
+          "2012/07 - 2013/05 中电55所，职工；"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013/09 - 2021/01 南京理工大学，电子工程与光电技术学院，博士，导师：隋修宝 教授；"
+        ],
+        [
+          "2019/02 - 2020/02 新加坡国立大学，电子与计算机工程系，访学；"
+        ],
+        [
+          "2008/09 - 2012/06 南京理工大学，电子工程与光电技术学院，学士；"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 入选国家级青年人才（2026）;"
+        ],
+        [
+          "2. 中国电子学会技术发明二等奖（2025，2/6）;"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "期刊Remote Sensing客座编辑；"
+        ],
+        [
+          "30余种国际知名SCI期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金、科技委、华为技术有限公司等国家和企业横向课题10余项，近五年科研经费总额超1000万元。"
+        ],
+        [
+          "一、人才类项目"
+        ],
+        [
+          "1. KGJ，青年人才计划项目，2027-2029，200万，主持；"
+        ],
+        [
+          "二、GF类项目"
+        ],
+        [
+          "1. 科技委，基础加强重点项目课题，某识别研究，2025-2027，220万，主持；"
+        ],
+        [
+          "2. 科技委，创新特区项目，某成像系统，2022-2024，300万，主持；"
+        ],
+        [
+          "三、基金类项目"
+        ],
+        [
+          "1. 国家自然科学基金，联合基金重点项目，2027-2030，258万，主持；"
+        ],
+        [
+          "2. 国家自然科学基金，青年基金，2024-2026，30万，主持；"
+        ],
+        [
+          "3. 空间目标感知全国重点实验室基金，2026-2027，20万，主持；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "第一或者通讯作者发表包括IEEE TGRS、Neural Networks等本领域知名期刊论文20余篇。详见如下："
+        ],
+        [
+          "Google Scholar：https://scholar.google.com/citations?user=JYsCSqwAAAAJ&hl=zh-CN?"
+        ],
+        [
+          "Researchgate: https://www.researchgate.net/profile/Yuan-Liu-127?ev=hdr_xprf"
+        ],
+        [
+          "代表性论文如下："
+        ],
+        [
+          "2026年"
+        ],
+        [
+          "[1] DPUS-Net: Dynamic Physics-Guided Unfolding with Subpixel Refinement for Sequential Infrared Dense Small Target Unmixing[C]. AAAI2027. （Accept）"
+        ],
+        [
+          "[2] Foreground-Edge Collaborative-Driven Network for Remote Sensing Image Forgery Localization[J]. IEEE Transactions on Geoscience and Remote Sensing, 2026.（中科院1区Top，IF: 8.6）"
+        ],
+        [
+          "[3] Multi-Scale Pattern-Aware Task-Gating Network for Aerial Small Object Detection[J]. Neural Networks, 2026, 199: 108680.（中科院2区Top，IF: 6.3）"
+        ],
+        [
+          "[4] FMC-DETR: Frequency-Decoupled Multi-Domain Coordination for Aerial-View Object Detection[J]. IEEE Transactions on Geoscience and Remote Sensing, 2026.（中科院1区Top，IF: 8.6）"
+        ],
+        [
+          "2025年"
+        ],
+        [
+          "[1] Hyperspectral Image Super-Resolution based on Mamba and Bidirectional Feature Fusion Network[J]. Expert Systems With Applications, 2025, 285: 127905. （中科院1区Top, IF: 7.5）"
+        ],
+        [
+          "[2] A Band Grouping-based Hybrid Convolution for Hyperspectral Image Super-Resolution[J]. Neurocomputing, 2025, 647: 130510.（中科院2区, IF: 6.5）"
+        ],
+        [
+          "[3] Adversarial network for unsupervised infrared image colorization based on full-scale feature fusion and cosine contrastive learning[J]. Neurocomputing, 2025, 649: 130713.（中科院2区, IF: 6.5）"
+        ],
+        [
+          "[4] SFNet: A Dual-Enhanced RGBT Tracker via Global-Local Modality Refinement and Frequency-Spatial Cross-Modal Fusion[J]. Optics and Lasers in Engineering. 2025, 194: 109201.(中科院2区, IF: 3.7)"
+        ],
+        [
+          "[5] Infrared and visible image fusion via pre-fusion compensation and visual-gradient saliency detection[J]. Infrared Physics and Technology, 2025, 150: 106000.（中科院2区, IF: 3.4）"
+        ],
+        [
+          "[6] SPGFuse: A dual-task semantic perception guided network for infrared and visible image fusion[J]. Optics and Lasers in Engineering, 2025, 195: 109240.（中科院2区, IF: 3.7）"
+        ],
+        [
+          "[7] Multiscale Spatial Frequency Fusion and Prior Change Guidance Network for Remote Sensing Change Detection[J]. IEEE Transactions on Instrumentation & Measurement, 2025, 74: 5044513.（中科院2区, IF: 5.9）"
+        ],
+        [
+          "[8] DMSA-Net: Dual-Domain Multiscale Attentive Network for Robust SAR Ship Detection[J]. IEEE Transactions on Aerospace and Electronic Systems, 2025.（中科院2区, IF: 5.7）"
+        ],
+        [
+          "[9] 红外图像彩色化技术进展（特邀）[J]. 光学学报, 2025,45 (17): 1720017.（中科院2区）"
+        ],
+        [
+          "2024年"
+        ],
+        [
+          "[1] Spatio-temporal Feature Fusion and Guide Aggregation Network for Remote Sensing Change Detection[J]. IEEE Transactions on Geoscience and Remote Sensing, 2024.（中科院1区，IF: 8.6，ESI高被引）"
+        ],
+        [
+          "[2] Hyperspectral Image Super-Resolution via Dual-domain Network Based on Hybrid Convolution[J]. IEEE Transactions on Geoscience and Remote Sensing, 2024, 62: 1-18.（中科院1区，IF: 8.6，ESI高被引）"
+        ],
+        [
+          "[3] Cross-Domain Colorization of Unpaired Infrared Images through Contrastive Learning Guided by Color Feature Selection Attention[J]. Optics Express, 2024, 32(9): 15008-15024.（中科院2区TOP，IF: 3.3）"
+        ],
+        [
+          "[4] DLB-CNet: Difference Learning-Based Convolution Network for Building Change Detection[J]. IEEE Transactions on Very Large Scale Integration (VLSI) Systems, 2024.（中科院2区，IF: 3.1）"
+        ],
+        [
+          "[5] Scene-based dual domain non-uniformity correction algorithm for stripe and optics-caused fixed pattern noise removal[J]. Optics Express, 2024, 32(10): 16591-16610.（中科院2区TOP, IF: 3.3）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "现有在读硕士研究生十余名，已协助培养博士研究生3名、硕士研究生9名，毕业去向包含中国航天科技集团研究所、中国航天科工集团研究所、兵器工业集团研究所、中兴等院所与企业。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "属于陈钱教授、隋修宝教授团队，团队老师十余名，博士、硕士百余名；详情敬请查阅“智能光电探测与信号处理实验室”公众号。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年12月3日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KXcxWMQm2qjtQ9oYkWpj6961wk0Kk9KkZV",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=pOm9hQCRi3erA-QLX6rvmA==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

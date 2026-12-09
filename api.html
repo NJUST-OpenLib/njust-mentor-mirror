@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开发接口 南京理工大学 研究生导师信息</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="crumbs"><a href="./">导师信息镜像</a> / 开发接口</nav>
+
+<header class="top">
+  <h1>开发接口</h1>
+  <p class="lede">全部为静态文件，无鉴权，无限流。详情页只有两个固定的 HTML 外壳，按地址里的参数读取对应 JSON 渲染。</p>
+</header>
+
+<section class="card">
+  <h2>调用方式</h2>
+  <div class="table-wrap"><table class="grid">
+    <thead><tr><th>资源</th><th>JSON</th><th>HTML</th><th>说明</th></tr></thead>
+    <tbody><tr><td>总索引</td><td><a href="data/index.json"><code>data/index.json</code></a></td><td><a href="./"><code>/</code></a></td><td>学院目录与全部导师的扁平索引</td></tr><tr><td>学院名单</td><td><code>data/roster/{yxsh}.json</code></td><td><code>data/roster.html?yxsh={yxsh}</code></td><td>一个学院的全部学科与导师</td></tr><tr><td>导师档案</td><td><code>data/profile/{key}.json</code></td><td><code>data/profile.html?key={key}</code></td><td>一位导师的完整档案</td></tr><tr><td>照片</td><td><code>data/photo/{key}.webp</code></td><td>无</td><td>WebP，最长边不超过 720 像素，没有照片时不产出文件</td></tr><tr><td>原始存档</td><td><code>{名字}.source.html</code></td><td>无</td><td>抓取时的原始 HTML，未经解析，用于逐字对照</td></tr></tbody>
+  </table></div>
+  <pre><code>curl -s https://example.com/data/index.json | head -c 400</code></pre>
+</section>
+
+<section class="card">
+  <h2>字段说明</h2>
+  <div class="table-wrap"><table class="grid">
+    <thead><tr><th>index.json 字段</th><th>类型</th><th>说明</th></tr></thead>
+    <tbody><tr><td><code>generatedAt</code></td><td>字符串</td><td>本次生成时间，ISO 8601，不带时区</td></tr><tr><td><code>colleges</code></td><td>数组</td><td>学院列表，元素字段见下表</td></tr><tr><td><code>people</code></td><td>数组</td><td>全部导师的扁平索引，元素字段见下表</td></tr></tbody>
+  </table></div>
+  <div class="table-wrap"><table class="grid">
+    <thead><tr><th>colleges 元素</th><th>类型</th><th>说明</th></tr></thead>
+    <tbody><tr><td><code>yxsh</code></td><td>字符串</td><td>学院编号，与源页面 query 参数一致</td></tr><tr><td><code>name</code></td><td>字符串</td><td>学院名称</td></tr><tr><td><code>disciplines</code></td><td>数字</td><td>一级学科数量</td></tr><tr><td><code>supervisors</code></td><td>数字</td><td>导师数量</td></tr><tr><td><code>url</code></td><td>字符串</td><td>学院名单的源页面地址</td></tr></tbody>
+  </table></div>
+  <div class="table-wrap"><table class="grid">
+    <thead><tr><th>people 元素</th><th>类型</th><th>说明</th></tr></thead>
+    <tbody><tr><td><code>name</code></td><td>字符串</td><td>姓名，原文保留</td></tr><tr><td><code>yxsh</code></td><td>字符串</td><td>所属学院编号</td></tr><tr><td><code>college</code></td><td>字符串</td><td>所属学院名称</td></tr><tr><td><code>discipline</code></td><td>字符串</td><td>一级学科名称</td></tr><tr><td><code>doctoral</code></td><td>布尔</td><td>是否博导</td></tr><tr><td><code>url</code></td><td>字符串</td><td>档案的源页面地址</td></tr><tr><td><code>key</code></td><td>字符串</td><td>档案键，档案地址的 SHA-1。档案没取到时不存在</td></tr></tbody>
+  </table></div>
+  <div class="table-wrap"><table class="grid">
+    <thead><tr><th>roster 字段</th><th>类型</th><th>说明</th></tr></thead>
+    <tbody><tr><td><code>fetchedAt</code></td><td>字符串</td><td>该学院内容最后一次变化的时间</td></tr><tr><td><code>yxsh</code></td><td>字符串</td><td>学院编号</td></tr><tr><td><code>name</code></td><td>字符串</td><td>学院名称</td></tr><tr><td><code>disciplines</code></td><td>数组</td><td>学科列表，元素字段见下</td></tr><tr><td><code>sourceUrl</code></td><td>字符串</td><td>学院名单的源页面地址</td></tr><tr><td><code>disciplines[].department</code></td><td>字符串</td><td>院系名称</td></tr><tr><td><code>disciplines[].discipline</code></td><td>字符串</td><td>一级学科名称</td></tr><tr><td><code>disciplines[].supervisors</code></td><td>数组</td><td>导师列表，元素字段见下</td></tr><tr><td><code>disciplines[].supervisors[].name</code></td><td>字符串</td><td>姓名</td></tr><tr><td><code>disciplines[].supervisors[].doctoral</code></td><td>布尔</td><td>是否博导</td></tr><tr><td><code>disciplines[].supervisors[].url</code></td><td>字符串</td><td>档案的源页面地址</td></tr><tr><td><code>disciplines[].supervisors[].key</code></td><td>字符串</td><td>档案键。档案没取到时不存在</td></tr></tbody>
+  </table></div>
+  <div class="table-wrap"><table class="grid">
+    <thead><tr><th>profile 字段</th><th>类型</th><th>说明</th></tr></thead>
+    <tbody><tr><td><code>fetchedAt</code></td><td>字符串</td><td>该档案内容最后一次变化的时间</td></tr><tr><td><code>name</code></td><td>字符串</td><td>姓名</td></tr><tr><td><code>yxsh</code></td><td>字符串</td><td>所属学院编号</td></tr><tr><td><code>college</code></td><td>字符串</td><td>所属学院名称</td></tr><tr><td><code>discipline</code></td><td>字符串</td><td>一级学科名称</td></tr><tr><td><code>doctoral</code></td><td>布尔</td><td>是否博导</td></tr><tr><td><code>sections</code></td><td>数组</td><td>档案小节，元素含 caption、fields、items</td></tr><tr><td><code>fields</code></td><td>数组</td><td>键值对，元素含 label、value</td></tr><tr><td><code>items</code></td><td>数组</td><td>二维字符串数组，一行一条，段落只有一个元素</td></tr><tr><td><code>updatedAt</code></td><td>字符串</td><td>源页面标注的更新日期，没有该标注时不存在</td></tr><tr><td><code>photoUrl</code></td><td>字符串</td><td>照片的源地址。镜像里的照片是 data/photo/{key}.webp</td></tr><tr><td><code>sourceUrl</code></td><td>字符串</td><td>档案的源页面地址</td></tr></tbody>
+  </table></div>
+</section>
+
+<section class="card">
+  <h2>使用约定</h2>
+  <ol class="rules">
+    <li><code>generatedAt</code> 是本次生成时间；<code>fetchedAt</code> 是该条内容最后一次变化的时间，内容没变时沿用旧值。</li>
+    <li>全部为静态文件，建议客户端缓存 JSON 五分钟。</li>
+    <li>详情页需要 HTTP 环境。以 <code>file://</code> 直接打开时浏览器会拦住 JSON 读取，此时应当打开 <code>.source.html</code> 原始存档。</li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>数据完整度</h2>
+  <ul class="plain">
+    <li>学院目录 22 个，名单解析成功 22 个。</li>
+    <li>导师索引 2,636 条，档案 2,629 份。</li>
+    <li>缺地址跳过的档案 0 份，名单里已不存在的档案 0 份。</li>
+    <li>没有照片的档案 942 份，照片合计 32.0 MB。</li>
+  </ul>
+  <p class="note">档案数少于导师数时，差额对应的导师在源页面仍有档案，只是这次没有取到，可用 <code>url</code> 直接打开原页。</p>
+</section>
+
+<footer class="foot">
+  非官方镜像，数据版权归南京理工大学。<br>
+  生成器版本 1.1.0。
+</footer>
+</div>
+</body>
+</html>

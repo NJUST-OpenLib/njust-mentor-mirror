@@ -1,0 +1,229 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张宇",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张宇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "福建龙岩市"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "y_zhang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫街200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.8~2022.6：南京大学现代工程与应用科学学院，从事博士后研究"
+        ],
+        [
+          "2022.7~至今：南京理工大学化学与化工学院制药与精细化工系，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010.9~2014.6：南京理工大学化学与化工学院，获工学学士学位"
+        ],
+        [
+          "2014.9~2019.6：南京理工大学化学与化工学院，获工学博士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "获江苏省颗粒学会青年颗粒学奖，入选江苏省青年科技人才托举工程。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国化学学会会员、中国化工学会会员、江苏省颗粒学会青年理事、江苏省生物物理学会会员。是Science Advances、Biomaterials、Exploration等10多个国内外期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "为项目负责人承担国家自然科学基金、江苏省自然科学基金、企业委托项目项目等5项科研项目。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Shujun Feng, Yu Zhang*, Chunyuan Hou, Yuta Liu, Yanfeng Gao*, Yujun Song*, Jun Luo*. A temperature-responsive dual-hormone foam nanoengine improves rectal absorptivity of insulin-pramlintide for diabetes treatment. Science Advances, 2024, 10(35): eadn8659."
+        ],
+        [
+          "Shujun Feng†, Yu Zhang†, Yanfeng Gao, Yuta Liu, Yanyi Wang, Xin Han, Tao Zhang, Yujun Song*. A gene-editable palladium-based bioorthogonal nanoplatform facilitates macrophage phagocytosis for tumor therapy. Angewandte Chemie International Edition, 2023, 62(50), e202313968."
+        ],
+        [
+          "Yu Zhang†, Shujun Feng†, Getian Hu, Tianliang Fang, Deqiao Xie, Qiangbing Lu, Yurui Xu*, Lida Shen*, Xinghai Ning*. An adenovirus-mimicking photoactive nanomachine preferentially invades and destroys cancer cells through hijacking cellular glucose metabolism. Advanced Functional Materials, 2022, 32, 2110092."
+        ],
+        [
+          "Huan Li, Qi Zhou, Tianjiao Hou, Zhenxin Yi, Guixiang Wang, Long Zhu, Yuan Gao, Yu Zhang*, Jun Luo*. Impact of Stereochemistry in 3D Energetic Materials Science: A Case Based on Peripheral Editing of 2,4,10-Trioxaadamantane Backbone. Chemical Science, 2025, 16(34), 15587–15596."
+        ],
+        [
+          "Ziyao Zhao, Yu Zhang†*, Chunyuan Hou, Jun Wan, Peicheng Wang, Xijie Feng, Jun Luo*. Enhancing anticancer efficacy of nitric oxide and formaldehyde co-donor through isotope substitution. Journal of Materials Chemistry B, 2026, 26(3): 1127-1134."
+        ],
+        [
+          "Chunyuan Hou†, Yu Zhang†*, Bin Zhu, Nan Han, Ziyao Zhao, Jun Wan, Shujun Feng *, Jun Luo*. A dual enzyme-mimicking COF sonosensitizer potentiates cancer sonodynamic therapy via cascade oxygenation and ROS storm. Science China Materials, 2026, DOI: 10.1007/s40843-025-3806-0."
+        ],
+        [
+          "Nan Han,† Yu Zhang,†* Chunyuan Hou, Jun Gu, Jun Luo*. Peripheral Tailoring of Pentacene: Developing Next-Generation Organic Sonosensitizers for Cancer Sonodynamic Therapy. RSC Medicinal Chemistry, 2026, 17(1): 411-421."
+        ],
+        [
+          "Yunzhi Liu†, Yu Zhang†, Qi Zhou†, Huan Li, Long Zhu, Bing Li, Zequan Zhao, Guixiang Wang, Yuan Gao, Jun Luo*. Synthesis of a Cage-like High Energy Density Compound with the 2-Azaadamantane Skeleton Containing Seven Nitro Groups at All-Bridge Positions. Organic Letters, 2025, 27(33), 9161–9166."
+        ],
+        [
+          "Huan Li, Long Zhu, Zhenxin Yi, Yuan Gao, Tianjiao Hou, Bing Li, Guixiang Wang, Yu Zhang*, Jun Luo*. Promising Cage-Like Energetic Compounds Based on Dioxaadamantane and Dioxaprotoadamantane Backbones: Facile Synthesis and Energetic Performance. ACS Applied Materials & Interfaces, 2025, 17(32), 45816–45825."
+        ],
+        [
+          "Shujun Feng†, Chunyuan Hou†, Yu Zhang†*, Nan Han, Bin Zhu, Yujun Song*, Minghui Lu* and Jun Luo*. A Biological Channel-Inspired Ultrasound-Responsive Metabolism Nanoswitch for Unleashing Cancer Sonometabolism Therapy. Small, 2025, 21, 2412281."
+        ],
+        [
+          "Yunzhi Liu, Jinyuan Wang, Zhenxin Yi, Qi Zhou, Tianjiao Hou, Guixiang Wang, Yu Zhang*, Jun Luo*. An efficient synthetic method for cage-like energetic frameworks with high-energy density and appropriate oxygen balance. Journal of Materials Chemistry A, 2025, 13(26), 20562–20567."
+        ],
+        [
+          "Yu Zhang, Chunyuan Hou, Bin Zhu, Nan Han, Jun Wan, Shujun Feng*, Jun Luo*. Ultrasound-responsive nanoweapons: covalent organic frameworks for cancer sonodynamic therapy. Journal of Materials Chemistry B, 2025, 13, 6896 – 6915."
+        ],
+        [
+          "Qi Zhou, Huan Li, Long Zhu, Bing Li, Yunzhi Liu, Guixiang Wang, Yu Zhang*, Jun Luo*. Construction of An All-bridge carbon-oxidized 2-Azaadamantane Skeleton and Synthesis of Two Energetic Derivatives. Organic Letters, 2025, 27(13): 3164-3169."
+        ],
+        [
+          "Chunyuan Hou, Nan Han, Bin Zhu, Xinming Li, Junmin Xi, Jianguo Fang*, Yu Zhang*, and Jun Luo*. Editing Benzotrithiophene‐Based Covalent Organic Frameworks for Developing New Sonosensitizers. ACS Applied Materials & Interfaces, 2025, 17(10): 15109–15120."
+        ],
+        [
+          "Nan Han, Chunyuan Hou, Zhuofei Duan, Jun Gu, Yu Zhang*, and Jun Luo*. 2,9-Diaryl-6,13-bs(triisopropylsilylethynyl)pentacene drivatives: synthesis and application in cancer sonodynamic therapy. Chemical Communications, 2025, 61(27): 5174–5177."
+        ],
+        [
+          "Bin Zhu, Rengan Luo, Chunyuan Hou, Yuan Gao, Yu Zhang*, Kai Wang, Lin Zhang, Jun Luo*. Two-step post-synthetic modification of bipydine-based sp2c-COF for stepwise gold recovery. Chemical Engineering Journal, 2024, 497: 154885."
+        ],
+        [
+          "Shujun Feng†, Yu Zhang†, Yanyi Wang, Yanfeng Gao*, Yujun Song*. Harnessing gene editing technology for tumor microenvironment modulation: An emerging anticancer strategy. Chemistry-A European Journal, 2024, e202402485."
+        ],
+        [
+          "Qi Zhou, Rongbin Cai, Huan Li, Yunzhi Liu, Bing Li, Tianjiao Hou, Long Zhu, Guixiang Wang, Yu Zhang*, and Jun Luo*. Introduction of seven nitro groups on 2-azaadamantane scaffold via a two-shell arrangement strategy. Organic Chemistry Frontiers, 2023, 10(10), 2551–2555."
+        ],
+        [
+          "Yu Zhang, Shujun Feng, Xia Meng, Jun Luo, Yurui Xu and Xinghai Ning. Identifying urotropine derivatives as co-donors of formaldehyde and nitric oxide for improving antitumor therapy. Chemical Communications, 2021, 57, 7581-7584."
+        ],
+        [
+          "Yu Zhang, Zishuai Xu, Luyao Zhang, Guangyuan Zhang, Dan He, Xiaolong Wang, Jian Ruan, Delong Zhang, Guoliang Jin, Xiaoping Ma, Xiaoliang He, Yanming Xu, Ying He, Jun Luo*. Investigation of the key active intermediate for the synthesis of 1,3,5,7-tetranitro-1,3,5,7-tetraazacyclooctane: Hydrolysis and nitrolysis of 1-acetoxymethyl-3,5,7-trinitro-1,3,5,7-tetraazacyclooctane. Energetic Materials Frontiers, 2020, 1: 67-73."
+        ],
+        [
+          "Yu Zhang, Guoli Chi, Ying He, Zishuai Xu, Luyao Zhang, Jun Luo* and Baojing Zhou*. In situ generated amine as a Lewis base catalyst in the reaction of 3,7-dinitro-1,3,5,7-tetraazabicyclo[3.3.1]nonane in nitric acid: experimental and DFT study. Journal of Physical Organic Chemistry, 2019, 32(8), e3598."
+        ],
+        [
+          "Yu Zhang, Zishuai Xu, Luyao Zhang, Ying He and Jun Luo*. Kinetic and experimental study on the reaction of 3,7-dinitro-1,3,5,7-tetraazabicyclo[3.3.1]nonane in nitric acid. Reaction Chemistry & Engineering, 2019, 4: 610-617."
+        ],
+        [
+          "Yu Zhang, Po Zou, Yingbin Han, Yongliang Geng, Jun Luo* and Baojing Zhou*. A Combined Experimental and DFT Mechanistic Study for the Unexpected Nitrosolysis of N-hydroxymethyldialkylamines in Fuming Nitric Acid. RSC Advances, 2018, 8(34): 19310-19316."
+        ],
+        [
+          "Yu Zhang, Zishuai Xu, Jian Ruan, Xiaolong Wang, Luyao Zhang, Jun Luo*. A Stepwise Strategy for the Synthesis of HMX from 3,7-Dipropionyl-1,3,5,7-tetraazabicyclo[3.3.1]nonane. Propellants, Explosives, Pyrotechnics, 2018, 43(12): 1287–1295."
+        ],
+        [
+          "Yu Zhang, Po Zou, Jun Luo*. A groundbreaking stepwise protocol to prepare HMX from DPT: New mechanism hypothesis and corresponding process study. Propellants, Explosives, Pyrotechnics, 2017, 42(10): 1208-1213."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "当代药物工艺研发和生产，研究生专业选修课，2学分"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月10日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDl8cfczIwpd8W15dmjIsV1zicu8-s33AS2XwJJmF!DT",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Fyt5o0dFVfad0tMynuOMGg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

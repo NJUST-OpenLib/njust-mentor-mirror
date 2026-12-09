@@ -1,0 +1,415 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "孙乐",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0808 电气工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙乐"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏南京市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系副主任"
+        },
+        {
+          "label": "Email",
+          "value": "sunle@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210096"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区 孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "13655188081"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、高性能电机驱动控制; 2、伺服运动控制； 3、机器人运动控制系统。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.电机及其驱动系统：新型电机结构设计与工程化，新型转子、动子位置测量系统； 2.电力电子与电力传动：交流电机驱动逆变、调制、电流控制，无位置传感器电机控制技术； 3.伺服控制与人工智能：新型机电液驱动传动系统设计与控制、视觉辅助伺服运动控制； 4.火炮电气化系统：上述研究内容在新一代火炮电动化中的实现。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024.5 - 至今 南京理工大学 教授"
+        ],
+        [
+          "2018.12 - 2024.5 南京理工大学 副教授"
+        ],
+        [
+          "2016.12 - 2018.12 加拿大麦克马斯特大学 博士后研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "东南大学 电气工程学院 电气工程专业 工学博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2025年 南京理工大学 紫金特聘教授；"
+        ],
+        [
+          "2024年 国家级高层次青年人才（DF计划）；"
+        ],
+        [
+          "2024年 江苏省青蓝工程 优秀青年骨干教师；"
+        ],
+        [
+          "2024年 南京理工大学 “2022~2023年度 优秀教师”；"
+        ],
+        [
+          "2023年 国防技术发明一等奖 6/6；"
+        ],
+        [
+          "2022年 教育部自然科学一等奖 4/6；"
+        ],
+        [
+          "2022年 南京理工大学 “2022年度科技新锐”；"
+        ],
+        [
+          "2020年 江苏省双创博士；"
+        ],
+        [
+          "2018 IECON（电气领域A类会议，美国，华盛顿）最佳论文二等奖；"
+        ],
+        [
+          "2016 博士生国家奖学金。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "SCI一区期刊 IEEE Transactions on Transportation Electrification 编委AE；"
+        ],
+        [
+          "SCI期刊CES Transactions on Electrical Machines and Systems编委AE;"
+        ],
+        [
+          "SCI期刊Chinese Journal of Electrical Engineering编委AE;"
+        ],
+        [
+          "中文核心期刊《电气工程学报》编委AE;"
+        ],
+        [
+          "中国电工技术学会磁场调制电机专委会 委员；"
+        ],
+        [
+          "北方机械制造有限责任公司武器装备系统领域导师；"
+        ],
+        [
+          "航空航天电机系统技术教育部工程研究中心“空天电驱”青年技术委员会委员。"
+        ],
+        [
+          "IEEE 会员；"
+        ],
+        [
+          "2019年国际交通电气化大会ITEC2019，美国底特律，分会场主席；"
+        ],
+        [
+          "多个SCI期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "截止2024年12月，个人近五年累计承担科研经费1600余万元，其中以纵向课题为主："
+        ],
+        [
+          "1. JKW 173基础加强项目课题负责人 在研；"
+        ],
+        [
+          "2. 国家自然科学基金面上项目负责人 在研；"
+        ],
+        [
+          "3. 某新一代自行炮——火力系统主任设计师 在研；"
+        ],
+        [
+          "4. 国家自然科学基金青年项目负责人 已结题；"
+        ],
+        [
+          "5. 江苏省自然科学基金青年项目负责人 已结题；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "截止2025年，发表SCI论文三十余篇，其中重要论文如下，详见IEEE Xplore。"
+        ],
+        [
+          "1. L. Qian, L. Sun, K. Wang and M. Tong, \"Fusion of Position Estimation Techniques for a Swing Servo by a Permanent-Magnet Synchronous Machine,\" in IEEE Transactions on Industrial Electronics, vol. 70, no. 7, pp. 6551-6562, July 2023, doi: 10.1109/TIE.2022.3204955."
+        ],
+        [
+          "2. 钱林方,孙乐,陈光宋,佟明昊,邹权.无位置传感器电机控制在火炮装填应用的关键技术[J/OL].兵工学报:1-10[2022-09-09].http://kns.cnki.net/kcms/detail/11.2176.TJ.20220722.1715.027.html，第二作者，兵器类中文顶级期刊，南理工高水平期刊B类"
+        ],
+        [
+          "3.K. Wang, L. Sun, L, Chen and J. Dong, \"Online Energy-Optimal Trajectory Planning for Servomotor Systems with Nonlinear Dynamics,\" in IEEE Transactions on Industrial Electronics, 2025, early access."
+        ],
+        [
+          "4.Y. Ding, L. Sun and R. Cao, \"Design of a Linear PCB Winding Resolver with Longitudinal End Effect Suppression,\" in IEEE Transactions on Industrial Electronics, 2025, early access."
+        ],
+        [
+          "5.L. Sun, J. Deng and D. Xu, \"Split-Yoke Axial-Flux PM Machine with Ultra-Low Rotor Inertia for Enhanced Servo Dynamic Performance,\" in IEEE Transactions on Energy Conversion, doi: 10.1109/TEC.2025.3613935."
+        ],
+        [
+          "6.K. Wang, L. Sun, L. Chen and J. Dong, \"Energy-Optimal Motion Trajectory Accounting for Machine Efficiency for a Servo Motor Drive,\" in IEEE Transactions on Energy Conversion, doi: 10.1109/TEC.2025.3598123."
+        ],
+        [
+          "7.T. Kong, L. Sun, Y. Ding, S. Ding and W. Wang, \"Investigation of a Low-Power Consumption Decoding Method in an Axial Field Variable Reluctance Resolver,\" in IEEE Transactions on Transportation Electrification, vol. 11, no. 1, pp. 3433-3441, Feb. 2025, doi: 10.1109/TTE.2024.3442375."
+        ],
+        [
+          "8.L. Sun, T. Kong, C. Wu, L. Zhang, W. Wang and S. Ding, \"The Leaf-Style Axial Field Variable Reluctance Resolver With an Efficient Decoding System,\" in IEEE Transactions on Industrial Electronics, vol. 71, no. 9, pp. 11581-11591, Sept. 2024, doi: 10.1109/TIE.2023.3332965."
+        ],
+        [
+          "9.G. Zhou, L. Sun, L. Qian and Q. Zou, \"Sensorless Predictive Control With Fusion Position Estimation Technology for PMSM Drives,\" in IEEE Transactions on Transportation Electrification, vol. 10, no. 3, pp. 5026-5036, Sept. 2024, doi: 10.1109/TTE.2023.3321369."
+        ],
+        [
+          "10.L. Sun, X. Li, L. Chen, H. Shi and Z. Jiang, \"Dual-Motor Coordination for High-Quality Servo With Transmission Backlash,\" in IEEE Transactions on Industrial Electronics, vol. 70, no. 2, pp. 1182-1196, Feb. 2023, doi: 10.1109/TIE.2022.3156154."
+        ],
+        [
+          "11.L. Sun, Z. Luo, J. Hang, S. Ding and W. Wang, \"A Slotless PM Variable Reluctance Resolver With Axial Magnetic Field,\" in IEEE Transactions on Industrial Electronics, vol. 69, no. 6, pp. 6329-6340, June 2022, doi: 10.1109/TIE.2021.3090704."
+        ],
+        [
+          "12.L. Sun, X. Li and L. Chen, \"Motor Speed Control With Convex Optimization-Based Position Estimation in the Current Loop,\" in IEEE Transactions on Power Electronics, vol. 36, no. 9, pp. 10906-10919, Sept. 2021, doi: 10.1109/TPEL.2021.3068309."
+        ],
+        [
+          "13.L. Sun, Z. Luo, K. Wang, R. Cao and S. Ding, \"A Stator-PM Resolver With Field Modulation Principle,\" in IEEE Transactions on Energy Conversion, vol. 36, no. 1, pp. 159-172, March 2021, doi: 10.1109/TEC.2020.3001655."
+        ],
+        [
+          "14.L. Sun, J. Taylor, X. Guo, M. Cheng and A. Emadi, \"A Linear Position Measurement Scheme for Long-Distance and High-Speed Applications,\" in IEEE Transactions on Industrial Electronics, vol. 68, no. 5, pp. 4435-4447, May 2021, doi: 10.1109/TIE.2020.2984447."
+        ],
+        [
+          "15.L. Sun, J. Taylor, A. D. Callegaro and A. Emadi, \"Stator-PM-Based Variable Reluctance Resolver With Advantage of Motional Back-EMF,\" in IEEE Transactions on Industrial Electronics, vol. 67, no. 11, pp. 9790-9801, Nov. 2020, doi: 10.1109/TIE.2019.2955410."
+        ],
+        [
+          "16.L. Sun, S. Nalakath, A. D. Callegaro and A. Emadi, \"Investigation of a Practical Convex-Optimization-Based Sensorless Scheme for IPMSM Drives,\" in IEEE Transactions on Power Electronics, vol. 34, no. 12, pp. 12437-12452, Dec. 2019, doi: 10.1109/TPEL.2019.2906557."
+        ],
+        [
+          "17.L. Sun, M. Cheng and M. Tong, \"Key Issues in Design and Manufacture of Magnetic-Geared Dual-Rotor Motor for Hybrid Vehicles,\" in IEEE Transactions on Energy Conversion, vol. 32, no. 4, pp. 1492-1501, Dec. 2017, doi: 10.1109/TEC.2017.2697758."
+        ],
+        [
+          "18.L. Sun, M. Cheng, H. Wen and L. Song, \"Motion Control and Performance Evaluation of a Magnetic-Geared Dual-Rotor Motor in Hybrid Powertrain,\" in IEEE Transactions on Industrial Electronics, vol. 64, no. 3, pp. 1863-1872, March 2017, doi: 10.1109/TIE.2016.2627018."
+        ],
+        [
+          "19.L. Sun, M. Cheng, J. Zhang and L. Song, \"Analysis and Control of Complementary Magnetic-Geared Dual-Rotor Motor,\" in IEEE Transactions on Industrial Electronics, vol. 63, no. 11, pp. 6715-6725, Nov. 2016, doi: 10.1109/TIE.2016.2581768."
+        ],
+        [
+          "20.L. Sun, M. Cheng and H. Jia, \"Analysis of a Novel Magnetic-Geared Dual-Rotor Motor With Complementary Structure,\" in IEEE Transactions on Industrial Electronics, vol. 62, no. 11, pp. 6737-6747, Nov. 2015, doi: 10.1109/TIE.2015.2437361."
+        ],
+        [
+          "21.孔天翔，孙乐*.基于低能量载波的伺服电机旋转变压器解码系统[J/OL].中国电机工程学报:1-10[2025-07-16].DOI:10.13334/j.0258-8013.pcsee.240557. 通讯作者，学生一作，电机领域中文顶级期刊，南理工高水平期刊B类"
+        ],
+        [
+          "22. 石欢,孙乐*,李志刚,常皓,姜旭阳. 基于模型预测的双电机驱动系统协调控制方法[J/OL].中国电机工程学报:1-10[2022-02-22].DOI:10.13334/j.0258-8013.pcsee.211824. 通讯作者，学生一作，电机领域中文顶级期刊，南理工高水平期刊B类"
+        ],
+        [
+          "23.肖鑫，孙乐*，甘辉. 基于抗扰扩展卡尔曼滤波的摇臂伺服控制[J/OL].中国电机工程学报: [2023-08-04]. 通讯作者，学生一作，电机领域中文顶级期刊，南理工高水平期刊B类"
+        ],
+        [
+          "24. “Advanced Electrical Machines and Machine-Based Systems for Electric and Hybrid Vehicles”, Energies, 2015, 8(9), 9541-9564. 综述论文，程明，孙乐。"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "参与撰写专著《电机气隙磁场调制统一理论及应用》，程明等，2021年，机械工业出版社，第六章相关内容，贡献详见该书序言。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 基于高压离线供电的悬浮作业系统，发明专利，2019年申请，审稿中，CN201910965247.X，共2人，本人排名第一；"
+        ],
+        [
+          "2. 一种连续矢量控制的高速同步磁阻电机系统，发明专利，2019年申请，已授权，CN201910984694.X，共3人，本人排名第一；"
+        ],
+        [
+          "3. 一种轴向磁通永磁旋转变压器，发明专利，2019年申请，已授权，CN201911113980.5，共3人，本人排名第一；"
+        ],
+        [
+          "4. 一种无槽式轴向磁通永磁旋转变压器，发明专利，2020年申请，已授权，CN202010092854.2，共4人，本人排名第一；"
+        ],
+        [
+          "5. 一种集成外转子电机的泵控液压缸，发明专利，2020年申请，已授权，CN202010498768，共3人，本人排名第一；"
+        ],
+        [
+          "6.一种基于电机轭部焊槽配置的辅助定位力矩设计方法，发明专利，2020年申请，已授权，2022104851318，共3人，本人排名第一；"
+        ],
+        [
+          "7.一种基于自适应修正的电机转子温度实时估计方法，发明专利，2020年申请，已授权，2022105069332，共3人，本人排名第一；"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "电机学I 大二下学期"
+        ],
+        [
+          "电机学II 大三上学期"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "每届本科毕业设计2-3人；"
+        ],
+        [
+          "每届硕士研究生3-4人；"
+        ],
+        [
+          "每届博士研究生1-2个名额。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "办公室：兵器科学大楼618 / 自动化学院5020 / 火炮楼436栋104；"
+        ],
+        [
+          "实验条件："
+        ],
+        [
+          "校内：电工电子实验室：兵器科学大楼616；火炮楼436栋109；伺服电驱测试平台：兵器实验楼2号工房；（校内最优实验条件，欢迎同学们来参观交流）"
+        ],
+        [
+          "汤山：火炮台架试验：汤山军工实验中心101工作大楼（校内最优实验条件，欢迎同学们来参观交流）；"
+        ],
+        [
+          "外场：各地靶场、实验中心。"
+        ],
+        [
+          "团队带头人：中国科学院院士 钱林方 教授"
+        ],
+        [
+          "本人在团队中主持电动化技术研究，包括军用电源系统（电力电子与供配电）、火炮 ZT系统、SD系统（电机、电驱、运控）创新技术的研发。欢迎有志于投身国防，或者对先进电力电子与电力传动技术感兴趣的同学加入。"
+        ],
+        [
+          "团队资源丰富，院士领衔国内顶尖平台，全面支撑从本科到博士全阶段项目式培养，和高水平论文发表。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年1月4日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkB3TqfuPVgnteYBqtLAU4D08WMWFyI6Wv",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=UoSo3!1B7P4BVdmhJPLcfg==&yxsh=wx3VkFtexLA=&zydm=C0KH!bYnMa0="
+}

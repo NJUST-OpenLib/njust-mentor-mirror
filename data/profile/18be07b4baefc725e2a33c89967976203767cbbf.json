@@ -1,0 +1,381 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "周威",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周威"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1996年7月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "weizhou@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院9046"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://weizhou96.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.04-至今 南京理工大学 自动化学院 自动控制系 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015.09-2019.06 南京理工大学自动化学院 学士学位 （保研）"
+        ],
+        [
+          "2019.09-2025.03 东南大学 工学博士学位（硕博连读）"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2026.03 东南大学优秀博士论文"
+        ],
+        [
+          "2025.06 东南大学优秀毕业生"
+        ],
+        [
+          "2024.11 东南大学首届研究生校长奖学金（东南大学研究生学术最高荣誉称号之一）\n2023.10 东南大学学业奖学金一等奖（排名：1/92）\n2024.05 东南大学正青年年度优秀研究生（东南大学研究生最高荣誉称号之一）\n2023.10 研究生国家奖学金（博士）\n2023.10 东南大学学术创新先进个人\n2023.10 东南大学学业奖学金一等奖（排名：1/92）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国际期刊《Journal of Intelligent and Connected Vehicles》 (JCR Q1 影响因子=7.8,中科院一区TOP） 青年编委"
+        ],
+        [
+          "国际期刊《Intelligence & Robotics》 (JCR Q2 影响因子=2.3） 青年编委"
+        ],
+        [
+          "国际期刊《Human-Centric Intelligent Systems》 (EI检索)， 青年编委"
+        ],
+        [
+          "国际期刊《Robot Learning》，青年编委"
+        ],
+        [
+          "国际期刊《Digital Transportation and Safety》 青年编委"
+        ],
+        [
+          "交通运输工程与信息学报（中文核心） 编委"
+        ],
+        [
+          "智能交通顶级期刊《IEEE Transactions on Intelligent Transportation Systems》 中科院一区 Top 审稿人"
+        ],
+        [
+          "智能汽车顶级期刊《IEEE Transactions on Intelligent Vehicles》 中科院一区 Top 审稿人"
+        ],
+        [
+          "汽车技术顶级期刊《IEEE Transactions on Vehicular Technology》 中科院二区 Top 审稿人"
+        ],
+        [
+          "交通安全顶级期刊《Accident Analysis and Prevention》 中科院一区 Top 审稿人"
+        ],
+        [
+          "工业信息化顶级期刊《Advanced Engineering Informatics》 中科院一区 Top 审稿人"
+        ],
+        [
+          "人工智能应用顶级期刊《Engineering Applications of Artificial Intelligence》 中科院一区 Top 审稿人"
+        ],
+        [
+          "神经网络顶级期刊《Neural Networks》 中科院一区 Top 审稿人"
+        ],
+        [
+          "清洁生产/环境科学顶级期刊《Journal of Cleaner Production》 中科院一区 Top 审稿人"
+        ],
+        [
+          "人工智能顶级期刊《Knowledge-based Systems》 中科院一区 Top 审稿人"
+        ],
+        [
+          "工业信息化顶刊《IEEE Transactions on Industrial Informatic 》 中科院一区 Top 审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "智能制造系统和机器人国家科技重大专项子课题 179.55w 2026.01-2028.12 项目负责人（主持）"
+        ],
+        [
+          "国家自然科学基金青年科学基金项目（C类） 30w 2026.01-2028.12 项目负责人（主持）"
+        ],
+        [
+          "江苏省自然科学基金青年基金项目 20w 2025.07-2028.06 项目负责人（主持）"
+        ],
+        [
+          "江苏省科技重大专项 150w/1500w 2025.10-2028.10 子课题负责人（主持）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "学术论文（近3年共发表/接收学术论文50余篇，以第一作者发表SCI论文15篇（发表当年一作累计影响因子总和>160），其中一作中科院一区13篇。）"
+        ],
+        [
+          "发表/接收论文（第一/通讯作者）"
+        ],
+        [
+          "[1] Zhou Wei, et al. Vision Technologies with Applications in Traffic Surveillance Systems: A Holistic Survey. ACM Computing Surveys (2025). （中科院一区TOP/JCR Q1，计算机旗舰期刊 | IF=30.4）（第一作者，发表）"
+        ],
+        [
+          "[2] Zhou Wei, et al. Synthesizing Realistic Traffic Events from UAV Perspectives: A Mask-guided Generative Approach Based on Style-modulated Transformer. IEEE Transactions on Intelligent Vehicles (2024). （中科院一区TOP/JCR Q1 | IF=14）（第一作者，发表）"
+        ],
+        [
+          "[3] Zhou Wei, et al. Road Defect Detection from On-board Cameras with Scarce and Cross-domain Data. Automation in Construction (2022). （中科院一区TOP/JCR Q1 | IF=12.6）（第一作者，发表）"
+        ],
+        [
+          "[4] Zhou Wei*, et al. Closed-Loop Intelligent Quality Control for Robotic Welding: A Survey on Architecture, Technologies, and System Integration. Robotics and Computer-Integrated Manufacturing (2026). （中科院一区TOP/JCR Q1 | IF=12.3）（通讯/二作，发表）"
+        ],
+        [
+          "[5] Zhou Wei, et al. Data-efficient Object Detection on Construction Sites Using Reweighting Mechanism and Cross-batch Contrastive Learning. IEEE Transactions on Industrial Informatics (2025). （中科院一区TOP/JCR Q1 | IF=11.7）（第一作者，发表）"
+        ],
+        [
+          "[6] Zhou Wei, et al. Knowledge-Guided Soft-Consensus Learning for Ambiguity-Aware Pavement Crack Inspection. Advanced Engineering Informatics (2026). （中科院一区TOP/JCR Q1 | IF=11.5）（第一作者，发表）"
+        ],
+        [
+          "[7] Zhou Wei, et al. A Fast and Data-Efficient Deep Learning Framework for Multi-Class Fruit Blossom Detection. Computers and Electronics in Agriculture (2024). （中科院一区TOP/JCR Q1 | IF=10.3）（第一作者，发表）"
+        ],
+        [
+          "[8] Zhou Wei, et al. Teaching Segment-Anything-Model Domain-specific Knowledge for Road Crack Segmentation from On-board Cameras. IEEE Transactions on Intelligent Transportation Systems (2024). （中科院一区TOP/JCR Q1 | IF=9.1）（第一作者，发表）"
+        ],
+        [
+          "[9] Zhou Wei, et al. All-day Vehicle Detection from Surveillance Videos Based on Illumination-adjustable Generative Adversarial Network. IEEE Transactions on Intelligent Transportation Systems (2023). （中科院一区TOP/JCR Q1 | IF=9.1）（第一作者，发表）"
+        ],
+        [
+          "[10] Zhou Wei, et al. An Appearance-Motion Network for Vision-based Crash Detection: Improving the Accuracy in Congested Traffic. IEEE Transactions on Intelligent Transportation Systems (2023). （中科院一区TOP/JCR Q1 | IF=9.1）（第一作者，发表）"
+        ],
+        [
+          "[11] Zhou Wei, et al. Monitoring-based Traffic Participants Detection in Mixed Urban Traffic. IEEE Transactions on Intelligent Transportation Systems (2023). （中科院一区TOP/JCR Q1 | IF=9.1）（第一作者，发表）"
+        ],
+        [
+          "[12] Zhou Wei, et al. Pedestrian Crossing Intention Prediction from Surveillance Videos for Over-the-horizon Safety Warning. IEEE Transactions on Intelligent Transportation Systems (2023). （中科院一区TOP/JCR Q1 | IF=9.1）（第一作者，发表）"
+        ],
+        [
+          "[13] Zhou Wei, et al. An Automated Learning Framework with Limited and Cross-domain Data for Traffic Equipment Detection from Surveillance Videos. IEEE Transactions on Intelligent Transportation Systems (2022). （中科院一区TOP/JCR Q1 | IF=9.1）（第一作者，发表）"
+        ],
+        [
+          "[14] Zhou Wei, et al. Automatic Waste Detection with Few Annotated Samples: Improving Waste Management Efficiency. Engineering Applications of Artificial Intelligence (2023). （中科院一区TOP/JCR Q1 | IF=9）（第一作者，发表）"
+        ],
+        [
+          "[15] Zhou Wei, et al. A Vision-based Abnormal Trajectory Detection Framework for Online Traffic Incident Alert on Freeways. Neural Computing and Applications (2022). （Q1/二区 | IF=6）（第一作者，发表）"
+        ],
+        [
+          "[16] Zhou Wei*, et al. CrashExpert: Expert-Rationale Supervised Fine-Tuning for Traffic Accident Type Classification in Surveillance Scenes. 2026 International Conference on Image, Signal Processing and Pattern Recognition (ISPP) (2026). （EI会议）（通讯，发表）"
+        ],
+        [
+          "[17] ZhouWei, et al. SynCrash: Scene-Conditioned Video Synthesis for Long-Tail Traffic Accident Detection. IEEE ITSC.（国际会议）（第一作者，发表）"
+        ],
+        [
+          "还有一作/通讯在投顶刊/顶会10余篇（全部围绕机器人、大模型、人工智能方向）"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1.《智能制造大模型技术与应用》 主编"
+        ],
+        [
+          "2.《道路交通视觉感知技术应用和实战》 主编"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利"
+        ],
+        [
+          "[1] 基于不确定性全链路贯穿的语言引导机器人抓取方法及系统，授权，2026"
+        ],
+        [
+          "[2] 基于时空注意力域适应的视角鲁棒交通事故检测方法，授权，2026"
+        ],
+        [
+          "[3] 一种基于YOLO V4和DeepSORT的分车道车辆自动计数方法，授权，2024"
+        ],
+        [
+          "[4] 基于视觉注意力机制和ConvLSTM网络的道路交通事故检测方法，授权，2024"
+        ],
+        [
+          "[5] 一种改进的双流交通事故检测方法，授权，2024"
+        ],
+        [
+          "[6] 一种复杂交通环境下基于监控视频的交通参与者检测方法，授权"
+        ],
+        [
+          "[7] 一种基于人工磁场的车辆检测装置及方法，授权，2021"
+        ],
+        [
+          "[8] 基于气流变化的隧道车辆检测装置及方法，授权，2021"
+        ],
+        [
+          "[9] 一种基于一到多对抗网络的全天候车辆检测方法，授权"
+        ],
+        [
+          "[10] 一种基于多权重图三维卷积的路网交通拥堵，授权"
+        ],
+        [
+          "[11] 一种基于少量跨域数据学习的道路缺陷检测方法，授权"
+        ],
+        [
+          "[12] 一种融合演化博弈与机器学习的多风格驾驶者强制换道预测方法，授权"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "2025年已带4名研究生+1名准保研生+2名本科生，预计2026年开始招收3-5名硕士研究生！"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队目前含一名直博生+4名研二+5名研一+本科生10余人。"
+        ],
+        [
+          "其中：所有研究生在顶刊/CCF A顶会均有1-5篇发表/投稿。"
+        ],
+        [
+          "亲自指导的本科生保研清华大学自动化、自动化所（北京）等高校。"
+        ],
+        [
+          "喜报："
+        ],
+        [
+          "2026.09 指导研一学生在NeurIPS (AI领域三大顶会之首）发表论文！"
+        ],
+        [
+          "2026.09 指导研一学生在Advanced Engineering Informatics （IF=11.5，中科院一区TOP）发表论文！"
+        ],
+        [
+          "2026.07 指导大三本科生（学生第一作者）在Robotics and Computer-Integrated Manufacturing（IF=12.3，中科院一区TOP）发表论文！"
+        ],
+        [
+          "2026.04 指导大三本科生（学生第一作者）在ISPP会议（EI会议）发表论文！"
+        ],
+        [
+          "---"
+        ],
+        [
+          "本科生以第一作者在投/已完成 SCI论文超过5篇"
+        ],
+        [
+          "研究生以第一作者在投/已完成 SCI顶刊论文超过10篇"
+        ],
+        [
+          "---"
+        ],
+        [
+          "我能提供给你："
+        ],
+        [
+          "（1）全心全意的科研指导+“技术+科研”武功秘籍（详细的学习路线规划和教程）；"
+        ],
+        [
+          "（2）依托团队充足的计算资源（L40 GPU (48G)*8+ RTX 5880 (48G)*24），助你早日成为炼丹大师！"
+        ],
+        [
+          "（3）实习就业机会提供（认识很多大厂HR，可以协助内推，也放实习，前提是做的好）；"
+        ],
+        [
+          "（4）升学机会提供（如果你想要走科研/读博，我可以推清华、东南、北理等985高校，或者UCLA、KTH、香港理工等海外高校）"
+        ],
+        [
+          "加入我们，让TPAMI/CVPR接收变成你朋友圈最有价值的炫耀资本！"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月7日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJmuPunW4W!zDSXKYBf3xTsdz6s4XkrSDjsrudDKJnr!",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=A0w8uEwYXeJsG!CPd!oJTw==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

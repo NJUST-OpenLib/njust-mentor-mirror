@@ -1,0 +1,413 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "任永信*",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0831 生物医学工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "任永信*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1974年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "黑龙江讷河市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "医学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "行政职务",
+          "value": "副主任"
+        },
+        {
+          "label": "Email",
+          "value": "123@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "江苏省人民医院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210029"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市鼓楼区广州路300号"
+        },
+        {
+          "label": "单位电话",
+          "value": "68303191"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0831|生物医学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "从事脊柱外科基础与临床研究，目前研究还包括骨再生和骨修复"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2003-2008年，南京医科大学第一临床医学院，讲师；"
+        ],
+        [
+          "2008-2016年，南京医科大学第一临床医学院，副教授，硕士生导师；"
+        ],
+        [
+          "2016年-至今，南京医科大学第一临床医学院，教授，博士生导师。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1992-1997年，哈尔滨医科大学，临床医学，学士；"
+        ],
+        [
+          "1997-2000年，成都中医药大学，骨科，硕士；"
+        ],
+        [
+          "2000-2003年，四川大学，外科学，博士；"
+        ],
+        [
+          "2007-2010年，南京医科大学，博士后。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2014年江苏省医学科技奖一等奖"
+        ],
+        [
+          "2020年江苏省科技进步奖一等奖"
+        ],
+        [
+          "2023年教育部科学技术进步奖一等"
+        ],
+        [
+          "江苏省333高层次人才"
+        ],
+        [
+          "江苏省十二五兴卫工程医学重点人才"
+        ],
+        [
+          "江苏省“六大高峰人才”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省医学会骨科分会微创学组副组长"
+        ],
+        [
+          "江苏省康复医学会修复重建专委会主任委员"
+        ],
+        [
+          "江苏省中西医结合学会脊柱医学专委会首届脊柱内镜学组组长"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "项目、课题名称",
+          "项目来源",
+          "项目级别",
+          "（国家、省部级、一般）",
+          "经费总额",
+          "起止时间",
+          "本人排序",
+          "完成经费"
+        ],
+        [
+          "基于创伤后骨关节炎防治分子网络调控机制的高水平中德研究平台建设",
+          "中德科学基金",
+          "国家级",
+          "60",
+          "2021.1-2023.12",
+          "1",
+          "50"
+        ],
+        [
+          "PTHrP不同片段在PTH和CaR双基因缺失中的代偿作用及机制研究",
+          "国家自然基金面上项目",
+          "国家级",
+          "70",
+          "2012.3-2018.1",
+          "1",
+          "62"
+        ],
+        [
+          "印第安豪猪（Ihh）信号通路介导甲状旁腺激素（PTH）促进骨折愈合过程中软骨内成骨的机制研究",
+          "国家自然基金面上项目",
+          "国家级",
+          "54.8",
+          "2016.2-2019.12",
+          "1",
+          "47"
+        ],
+        [
+          "Bmal1/p16正反馈环路调控椎间盘退变的机制研究",
+          "国家自然基金面上项目",
+          "国家级",
+          "49",
+          "2024.1-2027.12",
+          "1",
+          "1"
+        ],
+        [
+          "脊柱发育与稳态维持的分子机制调控研究",
+          "国家重点研究计划子课题（973计划）",
+          "省部级",
+          "14",
+          "2014.9-2019.1",
+          "1",
+          "13"
+        ],
+        [
+          "印第安豪猪(Ihh)信号通路介导甲状旁腺激素(PTH)促进骨折愈合过程中软骨内成骨的机制研究",
+          "省“333”项目工程",
+          "省部级",
+          "5",
+          "2017.1-2022.1",
+          "1",
+          "3.6"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "①Jiang T, Qin T, Gao P, Tao Z, Wang X, Wu M, Gu J, Chu B, Zheng Z, Yi J, Xu T, Huang Y, Liu H, Zhao S, Ren Y, Chen J, Yin G. SIRT1 attenuates blood-spinal cord barrier disruption after spinal cord injury by deacetylating p66Shc. Redox Biol. 2023 Apr;60:102615."
+        ],
+        [
+          "② Ma C, Qi X, Wei YF, Li Z, Zhang HL, Li H, Yu FL, Pu YN, Huang YC, Ren YX. Amelioration of ligamentum flavum hypertrophy using umbilical cord mesenchymal stromal cell-derived extracellular vesicles. Bioact Mater. 2022 Apr 8;19:139-154."
+        ],
+        [
+          "③ Ma C, Liu H, Wei Y, Li H, Miao D, Ren Y. Exogenous PTH 1-34 Attenuates Impaired Fracture Healing in Endogenous PTH Deficiency Mice via Activating Indian Hedgehog Signaling Pathway and Accelerating Endochondral Ossification. Front Cell Dev Biol. 2022 Jan 5;9:750878"
+        ],
+        [
+          "④ Shi Y, Zhao F, Dou W, Ding H, Zou Y, Feng Y, Wang C, Shi H, Ren Y. Quantitative Evaluation of Intraspinal Lumbar Disc Herniation-related Lumbosacral Radiculopathy Before and After Percutaneous Transforaminal Endoscopic Discectomy Using Diffusion Tensor Imaging. Spine (Phila Pa 1976). 2021 Jul 1;46(13):E734-E742."
+        ],
+        [
+          "⑤ Che H, Li J, Li Y, Ma C, Liu H, Qin J, Dong J, Zhang Z, Xian CJ, Miao D, Wang L, Ren Y. p16 deficiency attenuates intervertebral disc degeneration by adjusting oxidative stress and nucleus pulposus cell cycle. Elife. 2020 Mar 3;9:e52570. doi: 10.7554/eLife.52570."
+        ],
+        [
+          "⑥Qin H, Liu X, Ding Q, Liu H, Ma C, Wei Y, Lv Y, Wang S, Ren Y. Astaxanthin reduces inflammation and promotes a chondrogenic phenotype by upregulating SIRT1 in osteoarthritis. Knee. 2024 Jun;48:83-93."
+        ],
+        [
+          "⑦ Wang P, Yang C, Lu J, Ren Y, Goltzman D, Miao D. Sirt1 protects against intervertebral disc degeneration induced by 1,25-dihydroxyvitamin D insufficiency in mice by inhibiting the NF-κB inflammatory pathway. J Orthop Translat. 2023 May 5;40:13-26."
+        ],
+        [
+          "⑧ Chang J, Yu L, Li Q, Wang B, Yang L, Cheng M, Wang F, Zhang L, Chen L, Li K, Liang L, Zhou W, Cai W, Ren Y, Hu Z, Huang Z, Sui T, Fan J, Wang J, Li B, Cao X, Yin G. Development and Clinical Trial of a New Orthopedic Surgical Robot for Positioning and Navigation. J Clin Med. 2022 Nov 30;11(23):7091."
+        ],
+        [
+          "⑨ Ma C, Li H, Zhang T, Wei Y, Zhang H, Yu F, Lv Y, Ren Y. Comparison of Percutaneous Endoscopic Interlaminar Discectomy and Open Fenestration Discectomy for Single-Segment Huge Lumbar Disc Herniation: A Two-year Follow-up Retrospective Study. J Pain Res. 2022 Apr 13;15:1061-1070."
+        ],
+        [
+          "⑩ Wang Q, Gao P, Liu H, Chen J, Tang P, Zhao S, Fan J, Ren Y, Yin G. GIT1 Promotes Axonal Growth in an Inflammatory Environment by Promoting the Phosphorylation of MAP1B. Oxid Med Cell Longev. 2022 Mar 16;2022:7474177."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "书 名",
+          "出版单位",
+          "出版时间",
+          "本人排序"
+        ],
+        [
+          "临床应用局部解剖学",
+          "人民卫生出版社",
+          "2023.7",
+          "编者"
+        ],
+        [
+          "骨科手术精要-脊柱",
+          "辽宁科学技术出版社",
+          "2022.3",
+          "编者"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "目名称",
+          "奖励名称等级",
+          "授奖单位",
+          "获奖时间",
+          "本人排名"
+        ],
+        [
+          "一种脊柱路径手术转换装置",
+          "实用新型专利",
+          "国家知识产权局",
+          "2022",
+          "1/3"
+        ],
+        [
+          "一种椎间孔镜手术椎板间距测量贴膜",
+          "实用新型专利",
+          "国家知识产权局",
+          "2018",
+          "1/3"
+        ],
+        [
+          "一种椎间孔镜手术抗菌引流贴膜",
+          "实用新型专利",
+          "国家知识产权局",
+          "2018",
+          "1/3"
+        ],
+        [
+          "脊柱脊髓损伤微创治疗的体系建立和基础研究",
+          "江苏省科技进步一等奖",
+          "江苏省人民政府",
+          "2020",
+          "7/11"
+        ],
+        [
+          "一种椎间孔镜手术贴膜",
+          "实用新型专利",
+          "国家知识产权局",
+          "2017",
+          "1/5"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "课程名称：临床应用解剖学"
+        ],
+        [
+          "课程总课时：52课时"
+        ],
+        [
+          "主讲课时：2课时"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导或协助指导博士研究生毕业6人，在读11人"
+        ],
+        [
+          "指导硕士研究生毕业18人，在读9人"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "姓 名",
+          "职 称",
+          "学 历",
+          "主 要 研 究 领 域"
+        ],
+        [
+          "马成",
+          "助理研究员",
+          "博士",
+          "椎间盘退变的机制和生物性治疗研究、黄韧带肥厚及骨再生与修复的相关机制研究、腰椎退行性病变微创治疗的临床研究"
+        ],
+        [
+          "车荟",
+          "助理研究员",
+          "博士",
+          "椎间盘髓核细胞衰老的机制研究；骨关节炎生物力学与细胞形态的相关机制研究、胸腰椎爆裂性骨折微创治疗的临床研究"
+        ],
+        [
+          "丁其瑞",
+          "助理研究员",
+          "博士",
+          "骨折与衰老的机制研究、胸腰椎骨折植骨内固定的临床研究"
+        ],
+        [
+          "江涛",
+          "助理研究员",
+          "博士",
+          "脊髓损伤与血脑屏障的机制和生物性治疗研究"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年9月10日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNeNqYyGeTXDmdLkwaA1baipifN1gkoQZvzCEOct3shk",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=sXlOGXbkMHH9UsIayHxXJA==&yxsh=nViOLrEun5w=&zydm=I!uHDbqrTpo="
+}

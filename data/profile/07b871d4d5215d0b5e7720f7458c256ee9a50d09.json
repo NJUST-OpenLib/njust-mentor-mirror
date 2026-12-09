@@ -1,0 +1,196 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王风贺",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王风贺"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wangfenghe@njust.edu.cn"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/hgxy/wfh/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "(1)荧光分子探针及其传感系统：围绕重金属等污染物快速检测及公共安全保障重大需求，开展化学技术和信息技术的交叉融合研究。 (2)化学品环境风险防控及应急响应：基于有毒有害、易燃易爆、新污染物等化学品及其废弃物安全处置现实需求，开展新型环境功能材料研发、化学品快速检测、废弃物安全处置、撬装式应急技术装备研制。 (3)化工行业退役场地土壤污染控制与绿色修复：针对化工行业退役场地污染控制与修复难题，开展水土环境中典型污染物的快速识别、风险控制、修复技术及装备研发。"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1]国家重点研发计划项目子课题：锂云母提锂全过程铊代谢规律与跨介质物相形态转变机制研究，2023YFC3904101，2023-2027，主持；"
+        ],
+        [
+          "[2]科技部高端外国专家引进计划项目：长江经济带重金属污染土壤环境风险防控与安全利用NQI关键技术研究，2022-2023，主持；"
+        ],
+        [
+          "[3]江苏省高等学校自然科学研究重大项目：退役靶场土壤中锑的污染特征及其修复技术研究，21KJA610005，2021-2024，主持；"
+        ],
+        [
+          "[4]国家重点研发计划项目：冶金行业选冶渣场典型重金属污染识别与防控NQI技术体系研究及应用，2020YFF0218300，2020-2022，主持；"
+        ],
+        [
+          "[5]国家重点研发计划项目：疫情医疗废物应急处置关键技术应用示范，2020YFF0426522，2020-2022，主持；"
+        ],
+        [
+          "[6]江苏省高校自然科学研究重大项目：设施蔬菜地土壤重金属污染特征与风险防控技术研究，16KJA610001，2016-2018，主持；"
+        ],
+        [
+          "[7]国家自然科学基金面上项目：太湖沉积物中典型抗生素与重金属的耦合作用及其环境行为，41473071，2015-2018，主持；"
+        ],
+        [
+          "[8]江苏省“六大人才高峰”(节能环保产业)高层次人才资助项目：饮用水源中痕量抗生素的高效富集与在线监控关键装备研发，JNHB-008，2015-2018，主持；"
+        ],
+        [
+          "[9]常州市杰出创新人才云计划(创新人才合作项目)：制药行业溶剂废液的污染控制关键技术研发与工程示范，CQ20152009，2015-2017，主持；"
+        ],
+        [
+          "[10]江苏省太湖水环境治理科研项目：金属表面处理行业氮磷污染控制技术研究与示范，TH20130208，2013-2014，技术负责人；"
+        ],
+        [
+          "[11]国家自然科学基金项目：仿生巯基固化剂对土壤重金属污染的修复机制及生态评估，41101287，2012-2014，主持；"
+        ],
+        [
+          "[12]江苏省重大科技支撑与自主创新项目：重度污染土壤重金属污染控制和修复关键技术应用研究，BE2012758，2012-2014，主持；"
+        ],
+        [
+          "[13]江苏省环保科研课题：电镀废水重金属螯合捕集技术研发与应用示范，201107，2011-2013，主持；"
+        ],
+        [
+          "[14]江苏省建设系统科技项目：城市景观水体及河道整治与生态修复技术研究，JS2011JH25，2011-2013，主持；"
+        ],
+        [
+          "[15]住房和城乡建设部科技项目：用于城市黑臭河流水质改善的太阳能曝气增氧技术与装置研发，2010-K7-7，2010-2012，主持；"
+        ],
+        [
+          "[16]江苏省环境工程重点实验室开放基金课题：电镀废水重金属污染物的螯合控制研究，KF2010005，2010-2012，主持；"
+        ],
+        [
+          "[17]江苏省科技计划项目：污泥减量化处理的环境功能材料开发研究，BC2009019，2009-2012，主持；"
+        ],
+        [
+          "[18]国家水体污染控制与治理科技重大专项专题：电镀行业废水分质处理与回用技术研究与示范，2008ZX07101-003-004，2008-2010，主持；"
+        ],
+        [
+          "[19]江苏省高校自然科学基础研究面上项目：用于中央空调通风系统的纳米复合材料及其应用基础研究，07KJD610118，2007-2009，主持。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "2024年"
+        ],
+        [
+          "[1] Xinyan Zong, Yongqiang Liu, Xinying Lin, Ding He, Zhongtian Dong, Ting Guo, Jining Li, Hongbo Li, Fenghe Wang*. Foliar spraying of lanthanum activates endocytosis in lettuce (Lactuca sativa L.) root cells, increasing Cd and Pb accumulation and their bioaccessibility[J]. Science of the Total Environment, 2024, 908:168374."
+        ],
+        [
+          "[2] Ting Guo, Ding He, Yongqiang Liu, Jining Li, Fenghe Wang*. Lanthanum promotes Solanum nigrum L. growth and phytoremediation of cadmium and lead through endocytosis: Physiological and biochemical response, heavy metal uptake and visualization[J]. Science of the Total Environment, 2024, 912:168915."
+        ],
+        [
+          "2023年"
+        ],
+        [
+          "[1] Jiahe Miao, Jiarong Hao, Ruijie Che, Fenghe Wang*, Jining Li, Lei Liu, Xinyu Li, Haoyu Wang. A double-edged sword: Reductive soil disinfestation changes the fates of trace metal elements in soil[J]. Science of the Total Environment, 2023, 872: 162307"
+        ],
+        [
+          "[2] Yuan Yao, Ruolin Zhao, Qianhui Wang Jinli Qiu, Fenghe Wang*, Jining Li*, Yifan Yan, Yue He, Shuqin Li. Leaching of heavy metal(loid)s from historical Pb-Zn mining tailing in abandoned tailing deposit: Up-flow column and batch tests[J]. Journal of Environmental Management, 2023, 325:116572"
+        ],
+        [
+          "[3] Biyang Tu, Jiarong Hao, Fenghe Wang*, Yafei Li, Jining Li, Jinli Qiu. Element doping adjusted the built-in electric field at the TiO2/CdS interface to enhance the photocatalytic reduction activity of Cr(VI)[J]. Chemical Engineering Journal,2023, 456:141103"
+        ],
+        [
+          "[4] Biyang Tu, Ruijie Che, Fenghe Wang*, Yafei Li, Jining Li, Jinli Qiu. New insights into the enhancement of TiO2/ZnIn2S4 heterojunction via cerium doping[J].Applied Surface Science, 2023, 629:157451"
+        ],
+        [
+          "[5] Ding He, Ting Guo, Jining Li, Fenghe Wang*. Optimize lettuce washing methods to reduce the risk of microplastics ingestion: the evidence from microplastics residues on the surface of lettuce leaves and in the lettuce washing wastewater[J].Science of the Total Environment, 2023, 868:161726"
+        ],
+        [
+          "[6] Ding He, Ting Guo, Chunqing Peng, Jining Li, Fenghe Wang*. Foliar application of lanthanum promotes growth and phytoremediation potential Solanum nigrum L.[J].Journal of Environmental Management, 2023,334:117259"
+        ],
+        [
+          "[7] Keyu Yao, Anjuan Cai, Jin Han, Ruijie Che, Jiarong Hao, Fenghe Wang*, Mao Ye*, Xin Jiang. The characteristics and metabolic potentials of the soil bacterial community of two typical military demolition ranges in China[J]. Science of the Total Environment, 2023, 874:162562."
+        ],
+        [
+          "[8] Yongqiang Liu, Yue Ben, Ruijie Che, Chunqing Peng, Jining Li, Fenghe Wang*. Uptake, transport and accumulation of micro- and nano-plastics in terrestrial plants and health risk associated with their transfer to food chain - A mini review[J]. Science of the Total Environment, 2023, 902:166045."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "[1] 指导本科生参加全国大学生创业大赛、全国大学生节能减排社会实践与科技竞赛、全国大学生环境生态科技创新大赛竞赛等，累计获得一等奖、二等奖和三等奖10余项。"
+        ],
+        [
+          "[2] 指导博士和硕士研究生20余人。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年7月24日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=H7hDZWjqC0cZubw5eGg2Lg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

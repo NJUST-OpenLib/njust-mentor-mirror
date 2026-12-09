@@ -1,0 +1,318 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "袁群",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "袁群"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "扬州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yuanqun@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学电光学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "210094"
+        },
+        {
+          "label": "单位电话",
+          "value": "02584303050"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要从事先进光学设计理论与方法、大口径激光干涉测试技术、低相干宽谱显微干涉测试技术、光学系统与仪器等方面的研究工作，聚焦新型光学面型/系统设计、半实物仿真系统研制、复杂微结构参数测试与评价、空间载荷的地面模拟测试与评估等方向。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014-现在，南京理工大学电光学院光学工程系，讲师、副教授、教授；"
+        ],
+        [
+          "2014-现在，光学工程学科，硕士生导师、博士生导师；"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2004-2008，南京理工大学，光电信息工程，本科；"
+        ],
+        [
+          "2008-2014，南京理工大学，光学工程，博士研究生；"
+        ],
+        [
+          "2013-2014，美国罗切斯特大学，光学系，访学；"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "省部级二等奖，排名2，2018"
+        ],
+        [
+          "南京理工大学青年教师讲课比赛，一等奖，2019"
+        ],
+        [
+          "国家级高层次青年人才，2023"
+        ],
+        [
+          "省级人才，2019, 2023"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国光学学会全息与光信息处理专委会委员"
+        ],
+        [
+          "中国光学学会光学测试专委会委员"
+        ],
+        [
+          "《红外与激光工程》编委"
+        ],
+        [
+          "《应用光学》编委"
+        ],
+        [
+          "《Chinese Optics Letters》青年编委"
+        ],
+        [
+          "《光学学报》青年编委"
+        ],
+        [
+          "《光子光学》青年编委"
+        ],
+        [
+          "《兵工学报》青年编委"
+        ],
+        [
+          "Optica, SPIE, 中国激光杂志社多个期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "作为项目负责人承担国家级、省部级科研项目10余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一作者或通信作者发表SCI三区以上论文如下："
+        ],
+        [
+          "Surface topography measurement of microstructures near the lateral resolution limit via coherence scanning interferometry. Optics and Lasers in Engineering, 2022, 152: 106949."
+        ],
+        [
+          "Generalized phase profile design method for tunable devices using bilayer metasurfaces. Optics Express, 2021, 29(26): 44214-44226."
+        ],
+        [
+          "Spurious fringe processing for dielectric metasurface profile measurement using white-light scanning interferometry. Applied Optics, 2021, 60(2): 215-223."
+        ],
+        [
+          "Construction of freeform mirrors for an off-axis telecentric scanning system through multiple surfaces expansion and mixing. Results in Physics, 2020, 19: 103354."
+        ],
+        [
+          "Subaperture stitching interferometry based on the combination of the phase correlation and iterative gradient methods. Applied Optics, 2020, 59(13): 4176-4182."
+        ],
+        [
+          "Construction method through multiple off-axis parabolic surfaces expansion and mixing to design an easy-aligned freeform spectrometer. Optics Express, 2019, 27(18): 25994-26013."
+        ],
+        [
+          "Wavefront propagation based on the ray transfer matrix and numerical orthogonal Zernike gradient polynomials. Journal of the Optical Society of America A, 2019, 36(6): 1072-1078."
+        ],
+        [
+          "Partial null astigmatism-compensated interferometry for a concave freeform Zernike mirror. Journal of Optics, 2018, 20(5): 065702."
+        ],
+        [
+          "Phase retrieval from the phase-shift moiré fringe patterns in simultaneous dual-wavelength interferometry. Journal of Optics, 2018, 20(2): 025701."
+        ],
+        [
+          "Mapping geometry in Fizeau transmission spheres with a small f-number. Applied Optics, 2018, 57(2): 263-267."
+        ],
+        [
+          "Comparative assessment of astigmatism-corrected Czerny-Turner imaging spectrometer using off-the-shelf optics. Optics Communications, 2017, 388: 53-61."
+        ],
+        [
+          "Large radius of curvature measurement based on virtual quadratic Newton rings phase-shifting moiré-fringes measurement method in a nonnull interferometer. Applied Optics, 2016, 55(17): 4769-75."
+        ],
+        [
+          "Carrier squeezing interferometry with π/4 phase shift: phase extraction in the presence of multi-beam interference. Applied Optics, 2016, 55(8): 1920-28."
+        ],
+        [
+          "Alignment analyses of galvanometer based scanner in free space Fourier domain optical coherence tomography. Applied Optics, 2015, 54(32): 9554-62."
+        ],
+        [
+          "Absolute ultra-precision measurement of high-numerical-aperture spherical surface by high-order shift-rotation method using Zernike polynomials. Optics Communications, 2015, 355: 191-199."
+        ],
+        [
+          "Modal wavefront estimation from its slopes by numerical orthogonal transformation method over general shaped aperture. Optics Express, 2015, 20(23): 26208-20."
+        ],
+        [
+          "Applying slope constrained Qbfs aspheres for asphericity redistribution in the design of infrared transmission spheres. Applied Optics, 2015, 54(22): 6857-64."
+        ],
+        [
+          "An infrared interferometer with a broadband wavelength channel. Optics and Lasers in Engineering, 2013, 51(11): 1283-90."
+        ],
+        [
+          "Calibration of phase-step nonuniformity in sub-nanometer-accuracy testing of high-numerical-aperture spherical surfaces. Optics and Lasers in Engineering, 2012, 50(11): 1568-74."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "江苏省重点教材 《现代光学设计实用方法》 高志山 袁群 马骏 北京理工大学出版社 2022-01"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "已获授权发明专利23项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程《应用光学》、《光学系统设计》"
+        ],
+        [
+          "研究生课程《现代光学设计与制造技术》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "年招收博士研究生1~2名，硕士研究生3~5名"
+        ],
+        [
+          "担任电子信息大类本科班班导师、光电信息科学与工程专业班导师、钱学森学院学习导师,多次获得优秀班导师"
+        ],
+        [
+          "指导学生参加全国大学生光电设计竞赛、“挑战杯”全国大学生创业计划竞赛"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "先进光学设计与精密光学测试技术项目团队：教授2名，副教授1名，博士后1名，科研助理2名，博士/硕士研究生40名。"
+        ],
+        [
+          "项目团队诚聘教师（紫金特聘教授50W起薪、紫金青年学者30W-40W起薪、优秀青年师资20W-30W起薪），博士后（鼎新博士后40W起薪、常规博士后30W起薪），科研助理（光机结构、软件编程，B岗、C岗）。支持申报各类型人才。在学校政策基础上叠加团队科研奖励。"
+        ],
+        [
+          "南理工师资招聘 https://rs.njust.edu.cn/ab/af/c13149a240559/page.htm"
+        ],
+        [
+          "南理工博士后招聘 https://rs.njust.edu.cn/a7/ea/c13149a305130/page.htm"
+        ],
+        [
+          "南理工科研助理招聘 https://rs.njust.edu.cn/90/04/c13149a299012/page.htm"
+        ],
+        [
+          "有意者邮件联系yuanqun@njust.edu.cn，邮件主题：XX+师资/博士后/科研助理应聘"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月31日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KXJIAn37jfQT6z4okdvaiDVjmgD5qXYAYy",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=5EYIV6PvJTfWUDQtlWHthg==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

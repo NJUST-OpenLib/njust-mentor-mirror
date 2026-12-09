@@ -1,0 +1,294 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "吴祥",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "吴祥"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "如皋"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wuxiang1@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "控制科学与工程； 研究兴趣包括：神经网络、模式识别、时序分析、机器学习等。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.12-至今：南京理工大学自动化学院 副教授"
+        ],
+        [
+          "2019.5-2023.11：南京理工大学自动化学院 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2020.12-至今：南京理工大学 | 计算机科学与技术 博士后 导师：金忠教授"
+        ],
+        [
+          "2012.9-2019.4：南京理工大学 | 控制科学与工程 硕博连读 导师：薄煜明研究员"
+        ],
+        [
+          "2016.1-2017.8：密歇根州立大学 | 计算机科学与工程 CSC联合培养 合作导师：Juyang Weng教授（IEEE fellow）"
+        ],
+        [
+          "2008.9-2012.6：南京理工大学 | 电气工程及其自动化 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "入选2022年江苏省科协青年科技人才托举工程"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE Member、中国自动化学会会员、中国计算机学会会员、江苏省系统工程学会会员"
+        ],
+        [
+          "国家自然科学基金通讯评审专家"
+        ],
+        [
+          "兵工学会自动控制zhuan专委会总干事"
+        ],
+        [
+          "?International Journal of Humanoid Robotics期刊的Associate Editor"
+        ],
+        [
+          "IEEE Transactions on Neural Networks and Learning Systems、IEEE Transactions on Industrial Electronics、IEEE/ACM Transactions on Audio, Speech, and Language Processing等多个SCI期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.复杂开放环境中内在动机驱动行为决策的强化学习算法研究. 国家自然科学基金青年科学基金项目, 2022-2024, 项目经费: 30万元, 主持."
+        ],
+        [
+          "2.面向复杂场景行为决策的自主式发育网络模型研究. 中国博士后基金面上项目, 2021-2022, 项目经费: 8万元, 主持."
+        ],
+        [
+          "3.面向视觉感知行为决策的自主发育网络模型研究. 中央高校基本科研业务费专项资金资助, 2022-2025, 项目经费: 15万元, 主持."
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Xiang Wu, Jihuan Ren, Yi Liu, Boyang Fan, Jiacun Wang and Yuming Bo. SSTwS: Specialized sparse transformer without shortcuts for short-term multivariate time-series prediction. IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2026, 56(3): 2117-2131."
+        ],
+        [
+          "Xiang Wu, Qingzhong Yan, Jiacun Wang, Yuhang Zhou, Qilong Huang and Changhui Jiang. Dynamic task allocation for UAV swarms in maritime rescue scenarios based on PG-MAPPO. IEEE Internet of Things Journal, 2025,12(18): 38073-38087."
+        ],
+        [
+          "Xiang Wu and Juyang Weng. Developmental Networks with Foveation. IEEE Transactions on Cognitive and Developmental Systems, 2025, 17(3): 592-605."
+        ],
+        [
+          "Xiang Wu, Zejiazheng, Juyang Weng. On Skull-Closed Machine Thinking Based on Emergent Turing Machines. IEEE Transactions on Artificial Intelligence, 2024, 5(6):3057-3071."
+        ],
+        [
+          "Xiang Wu, Zejiazheng, Juyang Weng. Developmental network-2: the autonomous generation of optimal internal-representation hierarchy. IEEE Transactions on Neural Networks and Learning Systems, 2022, 33(11): 6867-6880. (SCI,IF=10.451)"
+        ],
+        [
+          "Xiang Wu, Juyang Weng. Learning to recognize while learning and developing a speaking motor. Neural Networks. 2021, 143:28-41. (SCI, IF=8.05)"
+        ],
+        [
+          "Xiang Wu, Juyang Weng. Neuron-wise inhibitions zones and auditory experiments, IEEE Transactions on Industrial Electronics, 2019, 66(12):9581-9590. (SCI, IF=8.236)"
+        ],
+        [
+          "Zejia Zheng, Xiang Wu, Juyang Weng. Emergent neural turing machine and its visual navigation, Neural Networks 2019, 110: 116-130. (SCI, IF=8.05)"
+        ],
+        [
+          "Xiang Wu, Yuming Bo, Juyang Weng. Information-dense actions as contexts, Neurocomputing, vol.311, 2018, 311: 164–175. (SCI, IF=5.719)"
+        ],
+        [
+          "Xiang Wu, Zejia Zheng, Juyang Weng.On machine thinking, International Joint Conference on Neural Networks 2021 Shenzhen, China, pp: 1-8. (会议论文, EI收录)"
+        ],
+        [
+          "Xiang Wu, Juyang Weng. Muscle vectors as temporally dense labels, International Joint Conference on Neural Networks 2020 Edinburgh, Scotland, pp: 1-8. (会议论文, EI收录)"
+        ],
+        [
+          "Xiang Wu, Juyang Weng. The emergent-context emergent-input framework for temporal processing, International Joint Conference on Neural Networks 2019, Budapest, Hungary, pp: 1-8. (会议论文, EI收录)"
+        ],
+        [
+          "Juyang Weng, Juan L. Castro-Garcia, Xiang Wu, Zejia Zheng. Task-Nonspecific and Modality-Nonspecific AI, Human IJCAI Brain and Artificial Intelligence Workshop 2019, Macao, China, pp: 133-150. (会议论文, EI收录)"
+        ],
+        [
+          "学生期刊论文"
+        ],
+        [
+          "Yuhang Zhou, Xiang Wu, Jiacun Wang, Yuan Li, Dejin Tao, Lifeng Ma and Yuming Bo. Autonomous path planning for USV swarm based on dual-module learning MATD3. IEEE Transactions on Cybernetics, 2026, 1-14."
+        ],
+        [
+          "Yuan Li, Xiang Wu, Jiacun Wang, Yuming Bo, Feng Ni and Changhui Jiang. Differential attention vision transformer with adaptive spatial feature conditioning for remote sensing scene classification. Pattern Recognition, 2026, 178: 113461."
+        ],
+        [
+          "王腾跃, 廖明瑞, 吴祥, 沈港, 张宝恒, 赵高鹏. 面向GEO卫星集群追逃的多智能体任务分配与动作决策方法. 宇航学报, 2026, 47(09): 2304-2320."
+        ],
+        [
+          "Jihuan Ren, Xiang Wu, Yi Liu, Yuming Bo, Mingfeng Yin and Shuhao Xu. Confrontational flight trajectory prediction for decision aid in close-range air combat. IEEE Transactions on Aerospace and Electronic Systems, 2026, 62: 3229-3241."
+        ],
+        [
+          "Qingzhong Yan, Xiang Wu, Jiacun Wang, G. Fortino, F. Pupo and Mingfeng Yin. EGCARL: A PPO based reinforcement learning method with expert guidance and dynamic rewards for autonomous driving. Information Fusion, 2026, 126: 103606."
+        ],
+        [
+          "Yi Liu, Xiang Wu, Jihuan Ren, Jiacun Wang, Yuming Bo and Yuanhao Wang. A hierarchical ViT with dynamic window shift unit and curriculum learning for remote sensing image scene classification."
+        ],
+        [
+          "IEEE Journal of Selected Toptics in Applied Earth Observations and Remote Sensing, 2025, 18: 8011-8024."
+        ],
+        [
+          "Yuhang Zhou, Xingchen Zhang, Yukuang Shen, Qingzhong Yan, Zhipeng Cheng and Xiang Wu. GLE-YOLO: A lightweight and efficient defect detection model for power inspection. Engineering Research Express, 2025, 7(4): 045238."
+        ],
+        [
+          "Yi Liu, Xiang Wu, Yuming Bo, Jiacun Wang. Lifeng Ma. A Transfer Learning Framework for Deep Multi-Agent Reinforcement Learning. IEEE/CAA Journal of Automatica Sinica, 2024, 11(11):2346-2348."
+        ],
+        [
+          "Jihuan Ren, Xiang Wu, Yi Liu, Feng Ni, Yuming Bo and Changhui Jiang. Long-Term Trajectory Prediction of Hypersonic Glide Vehicle Based on Physics-Informed Transformer. IEEE Transactions on Aerospace and Eletronic Systems, 59(6):9551-9561."
+        ],
+        [
+          "刘懿, 任济寰, 吴祥, 薄煜明. 基于集成迁移学习的新装备装甲车辆分类. 兵工学报, 2023, 44(8): 2319-2328."
+        ],
+        [
+          "任济寰, 吴祥, 薄煜明, 吴盘龙, 何山. 基于增强上下文信息长短期记忆网络的弹道轨迹预测. 兵工学报, 2023,44 (2): 462-471."
+        ],
+        [
+          "Chen Chen, Xiang Wu, Yuming Bo, Yuwei Chen, Fuad E. Alsaadi. SARSA in extended Kalman Filter for complex urban environments positioning. International Journal of Systems Science. 2021, 52(14): 3044-3059."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《智能传感器技术》（第2版，排名第3）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "吴祥, 薄煜明, 赵高鹏等. 基于轨道移动双麦克风阵列的声源定位装置及方法.中国发明专利ZL20140768544.2."
+        ],
+        [
+          "刘懿, 吴祥, 薄煜明等. 一种控制车辆行驶行为的路障单元及其任意组合尺寸的路障装置. 中国发明专利ZL202010366129.X."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《先进传感技术》（本科生）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "自2019年开始，指导控制理论与控制工程、控制工程等专业的多名研究生。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月20日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7xqbbAuM1F0AIFp-pBpWW!MPULfrSLawy",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=fFpN8LTAPBXzcmayis-Mxw==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

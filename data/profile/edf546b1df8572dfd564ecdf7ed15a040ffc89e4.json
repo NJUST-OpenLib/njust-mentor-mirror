@@ -1,0 +1,215 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "章晓勇",
+  "yxsh": "116",
+  "college": "材料科学与工程学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "章晓勇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年7月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "所长"
+        },
+        {
+          "label": "Email",
+          "value": "xiaoyongnlg@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.02-2023.11 南京理工大学 博士后"
+        ],
+        [
+          "2023.11-2025.05 南京理工大学 副研究员"
+        ],
+        [
+          "2025.06-至今 南京理工大学 研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008.09-2012.06 南京理工大学 本科"
+        ],
+        [
+          "2012.09-2021.01 南京理工大学 硕博连读"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "省部级技术发明一等奖1项（第三）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "增材技术，重大工程课题，510万"
+        ],
+        [
+          "增材工艺与过程控制，重大工程课题，500万"
+        ],
+        [
+          "低应力制造技术，重大项目课题，305万"
+        ],
+        [
+          "超高氮钢弱活性等离子氮弧增材氮行为机制与组织性能强化工艺研究，国家自然科学基金（青年），30万"
+        ],
+        [
+          "四通结构增材制造，企业横向，100.14万"
+        ],
+        [
+          "耐高温核电构件电弧增材专用丝材研发，企业横向，40万"
+        ],
+        [
+          "孔道换热器增材制造工艺研究，企业横向，80.5万"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Study on microstructure and tensile properties of high nitrogen Cr-Mn steel processed by CMT wire and arc additive manufacturing, Materials & Design 2019 166,Xiaoyong Zhang, Qi Zhou, Kehong Wang, et al."
+        ],
+        [
+          "[2] Microstructure evolution and the corresponding varieties of mechanical properties in the TOPTIG Wire and Arc Additive Manufactured wall, Materials Science and Engineering A 2019 762,Xiaoyong Zhang, Kehong Wang, Qi Zhou, et al."
+        ],
+        [
+          "[3] Element partitioning and electron backscatter diffraction analysis from feeding wire to as-deposited microstructure of wire and arc additive manufacturing with super duplex stainless steel, Materials Science and Engineering A 2020 773,Xiaoyong Zhang,Kehong Wang, Qi Zhou, et al."
+        ],
+        [
+          "[4] Precipitation characteristics and tensile properties of high-nitrogen chromium-manganese steel fabricated by wire and arc additive manufacturing with isothermal post-heat treatment, Materials & Design 2023 225,Xiaoyong Zhang, Yong Peng, Kehong Wang, et al."
+        ],
+        [
+          "[5] Effect of droplet transition on Arc Morphology, Mn Evaporation and Microstructure during the CMT wire and arc additive manufacturing with high nitrogen Cr-Mn steel, Journal of Manufacturing Process, 2023 85,Xiaoyong Zhang, Huajun Dai, Xiaoyu Wang, et al."
+        ],
+        [
+          "[6]基于PTA工艺的高氮钢熔滴过渡特性,焊接学报，20245，程中光,章晓勇,贾冬生， 王克鸿,王敬，孙志磊，doi：10.12073/j.hjxb.20230314002."
+        ],
+        [
+          "[7] On the formation of oxide inclusions in the high nitrogen chromium-manganese steel produced by the Wire and Arc Additive Manufacturing，Journal of Materials Research and Technology，2024 33: 3852–3863，Xiaoyong Zhang, Qiushi Zhao, Chenyu Liu，et al."
+        ],
+        [
+          "[8] Dynamic mechanical properties and strengthening mechanism of Co-free maraging steel manufactured by wire-arc additive manufacturing，Materials Science and Engineering A，2025926, Jingjing Cheng, Tianyang Zhang, Cheng Xu, Zhenwen Chen, Xiaoyong Zhang*,"
+        ],
+        [
+          "Yong Peng, Kehong Wang，et al."
+        ],
+        [
+          "等数十篇"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "一种大型构件增材尺寸精度控制装置及方法,发明专利ZL 2022 1 0626616.4, 2024"
+        ],
+        [
+          "一种在线送丝微调的非熔化极高精度电弧增材装置及方法,发明专利ZL 2022 1 0626617.9, 2024"
+        ],
+        [
+          "等十余项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "入职以来，讲授多门本科生及研究生课程《材料加工工艺》、《近代表面技术》、《无损检测》及《智能增材与焊接工程》等，通过课堂教学、实践环节和课题研究，引导学生由浅入深逐步了解学科知识点、背后科学问题以及应用情况。同时，积极申报并获批本科生创新工程实践课程《多物理场泛在感知与分层数字孪生技术应用工程实践》，推动课程改革，培养学生对本专业领域的认识，提高实践能力和团队协作精神。此外，在课堂中融入思想政治教育，培养学生正确的世界观、价值观和人生观。通过课堂教学、实践环节和课题研究，引导学生坚定理想信念，树立远大抱负。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "迄今为止，指导多届本科毕业生以及硕士研究生，定期组织小组会议，在指导本科毕业设计期间，针对不同学生的特点和需求，制定个性化试验以及培养方案，助力他们开展试验、分析数据。作为研究生导师，坚持以面向国家重大工程的科学问题为导向，开展本领域前沿技术的深耕及探索，针对学生在科研工作中的问题，积极做好引导及辅助，激发研究生的自主能动性与探索欲，极大调动学生的自主科研精神。工作期间，以身作则，树立良好的师德师风。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年6月5日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7pYgPSfYFOyI-R2zNb-fDClGxL7Z6DeQ6",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Fy1Z8Mv-F0Cs-ksFc6snXg==&yxsh=KuMKlhrvnHk=&zydm=hqcUY5OLMGc="
+}

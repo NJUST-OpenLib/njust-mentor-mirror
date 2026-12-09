@@ -1,0 +1,135 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "何非",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "何非"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1982年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hefei_njust@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "工业大数据、智能制造、制造业信息化、设备故障诊断、质量预测及工艺优化 ★★★ 招收学生专业：1、机械制造及其自动化；2、机械电子工程专业学硕；3、机械工程；4、工业工程"
+        }
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Ning Kunpeng, Li Dongbo, He Fei, Tong Yifei. Research on the Structural Optimization Design of ER300 Palletizing Robot[J]. The Open Automation and Control Systems Journal, 2015,7,1405-1414.\n[2] Fei He, Haiping Zhu. The complexity in assembly manufacturing system[J]. Advanced Material Research, 2014, 834-836:1770-1775.\n[3] 何非，饶云清，邵新宇. 基于装配关系复杂性的装配线动态平衡问题[J]. 计算机集成制造系统，2013,19（1）：29-38.\n[4] ZHU Liang, HE Fei, TONG Yifei, LI Dongbo. Fault detection and diagnosis of belt weigher using improved DBSCAN and Bayesian regularized neural network[J]. MECHANIKA, 2015，2（1）：70-77."
+        ],
+        [
+          "[5] 朱亮，李东波，何非，童一飞. 采用改进型DENCLUE 和SVM 的电子皮带秤故障诊断[J]. 哈尔滨工业大学学报，2015,47（7）：122-128\n[6] 何非，李东波. 基于BOM 的可配置制造执行系统研究[J]. 制造业自动化，2015,37（1）：23-28\n[7] 何非，张敏，黄川，李东波. 包装线码垛吊具电路控制系统设计[J]. 计算机设计与制造工程，2014,43（12）：48-52\n[8] 何非，黄川，张敏，李东波. 基于单片机的啤酒灌装机控制系统设计[J]. 计算机设计与制造工程，2014,43（11）：58-62"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] 发明专利：双列旋转式灌装机，2015102601260900（已授权）\n[2] 实用新型专利：一种单节拍钢筋桁架自动生成线的腹筋折弯机构，ZL 2013 2 0180414.8\n[3] 实用新型专利：单节拍钢筋桁架专用焊接机，ZL 2013 2 0206928.6"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "教授课程："
+        ],
+        [
+          "1、质量管理与可靠性"
+        ],
+        [
+          "2、企业管理学"
+        ],
+        [
+          "3、智能制造与智能工厂（研究生课程）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已指导8届硕士研究生，近30人。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2022年3月21日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN3lKNxACN-uU3qDKCU09RCWLkGGw0VfLfmUycsFBOzB",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Q13!MeXOzdFaNvZF3XFLZw==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

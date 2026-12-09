@@ -1,0 +1,356 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "戎保",
+  "yxsh": "108",
+  "college": "能源与动力工程学院",
+  "discipline": "0801 力学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "戎保"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1984年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽阜南县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "rongbao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫街200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315901"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/nydl/rb/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "多体系统动力学与控制、动力学设计优化及其软件研发、高分子材料制备工艺动力学"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020.08-至今",
+          "南京理工大学"
+        ],
+        [
+          "2017.02-2020.08",
+          "中科院合肥物质科学研究院"
+        ],
+        [
+          "2011.07-2017.01",
+          "南昌陆军学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "起止时间",
+          "毕业学校",
+          "专业"
+        ],
+        [
+          "2005.09-2011.11",
+          "南京理工大学",
+          "力学（硕博连读）"
+        ],
+        [
+          "2001.09-2005.06",
+          "南京理工大学",
+          "武器系统与工程"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "序号",
+          "获奖时间",
+          "奖项名称"
+        ],
+        [
+          "1",
+          "2021.10",
+          "江苏省“双创人才”（编号：JSSCRC2021505）"
+        ],
+        [
+          "2",
+          "2013.06",
+          "江苏省优秀博士学位论文"
+        ],
+        [
+          "3",
+          "2010.11",
+          "国家科技进步二等奖（编号：2010-J-24501-2-08-R07）"
+        ],
+        [
+          "4",
+          "2011.08",
+          "中国青少年科技创新奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1) 国际学术期刊编委"
+        ],
+        [
+          "SN Applied Sciences（ISSN：2523-3971, EI）"
+        ],
+        [
+          "2) 国际学术会议Session Organizer/Chair"
+        ],
+        [
+          "ASME 14th International Conference on Multibody Systems, Nonlinear Dynamics, and Control (MSNDC), Quebec, Canada, 2018"
+        ],
+        [
+          "3) 国际学术会议Session Co-Organizer/Co-Chair"
+        ],
+        [
+          "ASME 15th International Conference on Multibody Systems, Nonlinear Dynamics, and Control (MSNDC), Anaheim, USA, 2019"
+        ],
+        [
+          "4) 多个国际顶级SCI学术期刊审稿人"
+        ],
+        [
+          "Ø Mechanical Systems and Signal Processing (ISSN: 0888-3270)"
+        ],
+        [
+          "Ø Mechanism and Machine Theory (ISSN: 0094-114X)"
+        ],
+        [
+          "Ø Ocean Engineering (ISSN: 0029-8018)"
+        ],
+        [
+          "Ø Applied Mathematical Modelling (ISSN: 0307-904X)"
+        ],
+        [
+          "Ø Journal of Sound and Vibration (ISSN：0022-460X)"
+        ],
+        [
+          "Ø International Journal for Numerical Methods in Engineering (ISSN: 0029-5981)"
+        ],
+        [
+          "Ø International Journal of Non-Linear Mechanics ( ISSN: 0020-7462)"
+        ],
+        [
+          "Ø Meccanica (ISSN：0025-6455)"
+        ],
+        [
+          "Ø International Journal of Advanced Manufacturing Technology (ISSN: 0268-3768)"
+        ],
+        [
+          "Ø Earthquake Engineering and Engineering Vibration (ISSN: 1671-3664)"
+        ],
+        [
+          "Ø International Journal of Precision Engineering and Manufacturing (ISSN: 1229-8557)"
+        ],
+        [
+          "Ø Shock and Vibration (ISSN: 1070-9622)"
+        ],
+        [
+          "5) 多个EI学术期刊审稿人"
+        ],
+        [
+          "Ø Journal of Low Frequency Noise Vibration and Active Control (ISSN: 1461-3484)"
+        ],
+        [
+          "Ø Recent Patents on Engineering (ISSN: 1872-2121)"
+        ],
+        [
+          "Ø 振动工程学报 (ISSN: 1004-4523)"
+        ],
+        [
+          "Ø 振动与冲击 (ISSN: 1000-3835)"
+        ],
+        [
+          "6) 中国力学学会会员"
+        ],
+        [
+          "7) 中国振动工程学会动力学载荷与设计专业委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Bao Rong, Xiaoting Rui, Ling Tao, et al., Efficient dynamics modeling and analysis for probabilistic uncertain beam systems with geometric nonlinearity and thermal coupling effect, Nonlinear Dynamics, 2023, 111(1): 39-66. (SCI: 000878470200001, EI: 20224513062498)"
+        ],
+        [
+          "[2] Da Li, Bao Rong, Xiaoting Rui, et al., Study on the solid-liquid separation mechanism of the inverting filter centrifuge's dewatering process, Drying Technology, 2023, https://doi.org/10.1080/07373937.2023.2229896. (SCI: 001020316000001, EI: 20232814391989)"
+        ],
+        [
+          "[3] Anwen Zhao, Xiaoting Rui, Bao Rong (通讯), Non-equilibrium heat exchange and multi-coupled nature of mass transfer in solvent removal of propellant grains, International Journal of Heat and Mass Transfer, 2022, 197: 123314. (SCI: 000863058900009, EI: 20223312578557)"
+        ],
+        [
+          "[4] Anwen Zhao, Xiaoting Rui, Bao Rong (通讯), Multi-coupled mass transfer mechanisms during solvent removal of nitrocellulose-based propellant, International Journal of Heat and Mass Transfer, 2022, 196: 123324. (SCI: 000862875900005, EI: 20223412596457)"
+        ],
+        [
+          "[5] Anwen Zhao, Xiaoting Rui, Bao Rong (共同通讯), et al., Conjugate modeling of flow and simultaneous heat and mass transfer in convective drying of porous substances, Applied Thermal Engineering, 2021, 199: 117571. (SCI: 000705627100002, EI: 20213910954169)"
+        ],
+        [
+          "[6] Mingming Shi, Yong Cheng, Bao Rong (通讯), Research on vibration suppression and trajectory tracking control strategy of a flexible link manipulator, Applied Mathematical Modelling, 2020, 77(1): 169-181. (SCI: 000808573500006, EI: 20222312189957)"
+        ],
+        [
+          "[7] Bao Rong, Kun Lu, Xiaojun Ni, et al., Hybrid finite element transfer matrix method and its parallel solution for fast calculation of large-scale structural eigenproblem, Applied Mathematical Modelling, 2020, 77(1): 169-181. (SCI: 000503316200010, EI: 20193107259449)"
+        ],
+        [
+          "[8] Bao Rong, Xiaoting Rui, Ling Tao, et al., Theoretical modeling and numerical solution methods for flexible multibody system dynamics, Nonlinear Dynamics, 2019, 98(2): 1519–1553 (SCI: 000496808000040, EI: 20193507367338)"
+        ],
+        [
+          "[9] Bao Rong, Xiaoting Rui, Kun Lu, et al., Dynamics analysis and wave compensation control design of ship's seaborne supply by discrete time transfer matrix method of multibody system, Mechanical Systems and Signal Processing, 2019, 128: 50-68 (SCI: 000471361600004, EI: 20191306711309)"
+        ],
+        [
+          "[10] Bao Rong, Kun Lu, Xiaoting Rui, et al., Nonlinear dynamics analysis of pipe conveying fluid by Riccati absolute nodal coordinate transfer matrix method, Nonlinear Dynamics, 2018, 92(2): 699-708. (SCI: 000428445700039, EI: 20181304968553)"
+        ],
+        [
+          "[11] Bao Rong, Xiaoting Rui, Kun Lu, et al., Transfer matrix method for dynamics modeling and independent modal space vibration control design of linear hybrid multibody system, Mechanical Systems and Signal Processing, 2018, 104(1): 589–606. (SCI: 000423652800037, EI: 20175104547396)"
+        ],
+        [
+          "[12] Bao Rong, Xiaoting Rui, Ling Tao, et al., Dynamics analysis and fuzzy anti- swing control design of overhead crane system based on Riccati discrete time transfer matrix method, Multibody System Dynamics, 2018, 43(3): 279-295. (SCI: 000436255400005, EI: 20174404321333)"
+        ],
+        [
+          "[13] Bao Rong, Efficient dynamics analysis of large-deformation flexible beams by using the absolute nodal coordinate transfer matrix method, Multibody System Dynamics, 2014, 32(4): 535-549. (SCI: 000344609000005, EI: 20143600044530)"
+        ],
+        [
+          "[14] Bao Rong, Xiaoting Rui, Ling Tao, Discrete Time Transfer Matrix Method for Launch Dynamics Modeling and Cosimulation of Self-Propelled Artillery System, Journal of Applied Mechanics, 2013, 80(1): 011008. (SCI: 000313029400008, EI: 20124515653099)"
+        ],
+        [
+          "[15] Bao Rong, Xiao-Ting Rui, Ling Tao, Dynamics and Genetic Fuzzy Neural Network Vibration Control Design of a Smart Flexible Four-Bar Linkage Mechanism, Multibody System Dynamics, 2012, 28(4): 291-311. (SCI: 000309864800001, EI: 20124715681585)"
+        ],
+        [
+          "[16] Bao Rong, Xiaoting Rui, Ling Tao, et al. Perturbation Finite Element Transfer Matrix Method for Random Eigenvalue Problems of Uncertain Structures. Journal of Applied Mechanics, 2012, 79(2): 021005 (SCI: 000302580000005, EI: 20121714963490)"
+        ],
+        [
+          "[17] Xiaoting Rui, Edwin Kreuzer, Bao Rong (通讯), et al. Discrete Time Transfer Matrix Method for Dynamics of Multibody System with Flexible Beams Moving in Space. Acta Mechanica Sinica, 2012, 28(2): 490-504 (SCI: 000303861000028, EI: 20122215064939)"
+        ],
+        [
+          "[18] Bao Rong, Xiaoting Rui, Guoping Wang, et al. Modified Finite Element Transfer Matrix Method for Eigenvalue Problem of Flexible Structures. Journal of Applied Mechanics, 2011, 78(2): 021016 (SCI: 000298381300016, EI: 20104713417849)"
+        ],
+        [
+          "[19] Bao Rong, Xiaoting Rui, Guoping Wang, et al. Dynamic Modeling and H∞ Independent Modal Space Vibration Control of Laminate Plates. SCIENCE CHINA Physics, Mechanics & Astronomy, 2011, 54(9): 1638-1650 (SCI: 000293797100014, EI: 20115114628802)"
+        ],
+        [
+          "[20] Xiaoting Rui, Bao Rong (共同通讯), Guoping Wang, et al. Discrete time transfer matrix method for dynamics analysis of complex weapon systems. SCIENCE CHINA Technological Sciences, 2011, 54(5): 1061-1071 (SCI: 000289737300002, EI: 20112114003418)"
+        ],
+        [
+          "[21] Bao Rong, Xiaoting Rui, Guoping Wang, et al. Discrete Time Transfer Matrix Method for Dynamic Modeling of Complex Spacecraft with Flexible Appendages. Journal of Computational and Nonlinear Dynamics, 2011, 6(1): 011013 (SCI: 000283183700013, EI: 20105013483880)"
+        ],
+        [
+          "[22] Bao Rong, Xiaoting Rui, Fufeng Yang, et al. Discrete Time Transfer Matrix Method for Dynamics of Multibody System with Real-time Control. Journal of Sound and Vibration, 2010, 329(6): 627-643 (SCI: 000273134400001, EI: 20094912526206)"
+        ],
+        [
+          "[23] Bao Rong, Xiaoting Rui, Guoping Wang, et al. New Efficient Method for Dynamics Modeling and Simulation of Flexible Multibody Systems Moving in Plane. Multibody Syst. Dyn., 2010, 24(2): 181-200 (SCI: 000279505800003, EI: 20103813238616)"
+        ],
+        [
+          "[24] Bao Rong, Xiaoting Rui, Guoping Wang. New Method for Dynamics Modelling and Analysis on Flexible Plate Undergoing Large Overall Motion. Proc. Inst. Mech. Eng. Part K J. Multi-body Dyn., 2010, 224(K1): 33-44 (SCI: 000276092700003, EI: 20101512837115)"
+        ],
+        [
+          "[25] 戎保, 芮筱亭, 王国平, 等. 参数不确定性细长弹箭随机特征值问题研究. 工程力学, 2012, 29(7): 341-346 (EI: 20123515382299)"
+        ],
+        [
+          "[26] 戎保, 芮筱亭, 朱利刚. 闭链刚柔连杆机构动力学建模与仿真研究. 振动工程学报, 2011, 24(2): 146-150 (EI: 20112214022197)"
+        ],
+        [
+          "[27] 戎保, 芮筱亭, 王国平, 等. 多体系统动力学研究进展. 振动与冲击, 2011, 30(7): 178-187 (EI: 20113314243292)"
+        ],
+        [
+          "[28] 戎保, 芮筱亭, 杨富锋, 等. 受控柔性机械臂动力学建模仿真. 振动工程学报, 2009, 22(2): 168-174 (EI: 20092112092905)"
+        ],
+        [
+          "[29] Bao Rong, Kun Lu, Xiaoting Rui, et al., Parallel discrete time transfer matrix method for flexible multibody dynamics with geometric nonlinearity and thermal coupling effect, the First International Nonlinear Dynamics Conference (NODYCON 2019), 2019, Rome, Italy."
+        ],
+        [
+          "[30] Bao Rong, Xiaoting Rui, Guoping Wang. Dynamics Modelling and Simulation of Spacecraft with Flexible Solar Panel. The 3rd International Conference on Mechanical Engineering and Mechanics, 2009, Beijing, China (ISTP: 000276388000143)"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年9月11日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKyLhUSV5aQ-ERf-91aGXWIB2yKCPto6PpaxkwHkxH2x",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=SupYrZHbBfuYgN6Ds5pn1A==&yxsh=z0ZhFq3CtZw=&zydm=eSzLbFSLgRw="
+}

@@ -1,0 +1,127 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "范一强",
+  "yxsh": "128",
+  "college": "智能科学与技术学院",
+  "discipline": "1405 智能科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "范一强"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "重庆"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系主任"
+        },
+        {
+          "label": "Email",
+          "value": "yiqiang.fan@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "智能科学与技术学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "microfluidics.com.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025年5月至今，南京理工大学智能制造学院，教授，博士生导师\n2015年9月至2024年4月，北京化工大学机电工程学院，见习副教授、副教授、见习教授\n2019年7月至2020年8月，哈佛大学，工程学院，访问学者(David A. Weitz组)"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005-2009，天津大学，热能与动力工程，本科；\n2009-2010，沙特国王科技大学（KAUST）,机械工程，硕士研究生；\n2010-2014年5月，沙特国王科技大学（KAUST）电气工程，博士研究生，2014年5月随导师转学；\n2014年5月至2015年5月，加拿大英属哥伦比亚大学（UBC），电气工程，博士研究生。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Microsystem Technologies 期刊（SCI）副主编"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Li, Yusheng, Xiaoyang Wang, Yaohua Wang, and Fan, Y . \"Low-cost hybrid bonding between thermoplastics and PDMS with differential adhesive tape for microfluidic devices.\" Journal of Materials Science: Materials in Electronics 34, no. 6 (2023): 565.（通信，SCI）\n[2] Li, Yusheng, Xiaoyang Wang, Shuo Yang, Jing Liu, Qi Zhang, and Fan, Y . \"Reversible bonding of thermoplastic-based microfluidics with freeze-release adhesive.\" Microfluidics and Nanofluidics 27, no. 5 (2023): 33.（通信，SCI）\n[3] Wang, Yaohua, Fan Xu, and Fan, Y . \"Thermoplastic-based microfluidic chip bonding with PES hot melt adhesive film.\" The Journal of Adhesion (2023): 1-8.（通信，SCI）\n[4] Sun, Kaixin, Ben Whiteside, Michael Hebda, Fan, Y , Yajun Zhang, Yumeng Xie, and KunMing Liang. \"A low-cost and hand-hold PCR microdevice based on water-cooling technology.\" Biomedical Microdevices 25, no. 2 (2023): 12.（通信，SCI）\n[5] Zhang, Y., K. Sun, Y. Xie, and Fan, Y . \"Reversible bonding of microfluidics: Review and applications.\" Review of Scientific Instruments 94, (2023).（通信，SCI）\n[6] Zhang, M., Wang, X., Zhang, Y. and Fan, Y .,. Integrated sample processing and counting microfluidic device for microplastics analysis. Analytica Chimica Acta, 1261, 2023.（通信，SCI）\n[7] Zhang, J., Chen, H., He, X., Luo, Q. and Fan, Y., 2023. Biodegradable PLA nonwoven fabric-based microfluidic devices. Applied Physics A, 129(8), p.572.（通信，SCI）\n[8] Zhang Y, Zhang M, Fan Y. Assessment of microplastics using microfluidic approach. Environmental Geochemistry and Health. 2022. （通信，SCI）\n[9] Yao Y, Li L, Jiang JX, Zhang YJ, Chen GH, Fan Y.. Reversible bonding for microfluidic devices with UV release tape. Microfluidics and Nanofluidics. 2022;26(3). （通信，SCI）\n[10] Sun KX, Xu F, Liu JJ, Zhang YJ, Fan Y.. Low-cost and Rapid Fabrication of Paper-based Microfluidic Devices with Stencil Film. Chemistry Letters. 2022;51(8):844-7. （通信，SCI）\n[11] Sun K, Fan Y., Hebda M, Zhang Y. Origami Microfluidics: A Review of Research Progress and Biomedical Applications. Biomedical Materials & Devices. 2022. （通信，SCI）\n[12] Liu J, Gao K, Zhang Y, Fan Y.. Bacillus subtilis-based microbial enhanced oil recovery (MEOR) in polymer microfluidic chip. The Canadian Journal of Chemical Engineering. 2022; （通信，SCI）.\n[13] Lin-Long X, Zhi-Ming J, Fan Y.. Research Progress and Application of Microneedle and Microfluidics Integration. CHINESE JOURNAL OF ANALYTICAL CHEMISTRY. 2022;50(4):506-15. （通信，SCI）\n[14] Li L, Huang Y, Fan Y.. Low-cost irreversible blue diode laser transmission welding of poly(methyl methacrylate)-based microfluidics. Applied Physics A. 2022;128(12):1098. （通信，SCI）\n[15] Chai MH, Cui RB, Liu JJ, Zhang YJ, Fan Y.. Polyformaldehyde-based microfluidics and application in enhanced oil recovery. Microsystem Technologies-Micro-and Nanosystems-Information Storage and Processing Systems. 2022;28(4):947-54. （通信，SCI）\n[16] Chai DP, Jiang JX, Fan Y.. Low-cost digital microfluidic approach on thin and pliable polymer films. Instrumentation Science & Technology. 2022;50(5):496-506. （通信，SCI）\n[17] Cai JC, Jiang JX, Jiang JY, Tao Y, Gao X, Ding MY, Fan Y.. Fabrication of Transparent and Flexible Digital Microfluidics Devices. Micromachines. 2022;13(4). （通信，SCI）\n[18] 徐林龙, 金志明, 范一强. 微针与微流控芯片的结合应用研究进展. 分析化学. 2022;50(04):506-15. （通信，EI）\n[19] 刘竞技, 张亚军, 范一强. 聚合物微流控芯片消毒灭菌技术研究进展. 微生物学通报. 2022;49(05):1902-11. （通信，核心）\n[20] 李璐, 冯鑫, 范一强. 微流控芯片生物相容性的研究进展. 微纳电子技术. 2022;59(07):625-35+709. （通信，核心）\n[21] 柴孟豪, 董力群, 张亚军, 范一强. 微流控芯片接口的标准化探索与研究. 分析试验室. 2022:1-16. （通信，EI）\n[22] Zhang J, Fan Y, Zhang L, Xu C, Dong X, Liu L, et al. Seepage Time Soft Sensor Model of Nonwoven Fabric Based on the Extreme Learning Machine Integrating Monte Carlo. Sensors. 2021;21(7):2377. （通信，SCI）\n[23] Yao Y, Fan Y. CO2 laser fabrication of hydrogel-based open-channel microfluidic devices. Biomedical Microdevices. 2021;23(4). （通信，SCI）\n[24] Liu JJ, Zhang BY, Zhang YJ, Fan Y. Fluid control with hydrophobic pillars in paper-based microfluidics. Journal of Micromechanics and Microengineering. 2021;31(12). （通信，SCI）\n[25] Fan Y, Zhang J, Wei B, Drinkwater BW. Controllable patterns and streaming of plane acoustic vortex with annular piezoelectric arrays excitation. Physics of Fluids. 2021;33(3). （一作，SCI）\n[26] 马秀清, 孙凯欣, 李瑞, 张亚军, 范一强. PMMA微流控芯片最佳注射成型工艺的实验研究. 中国塑料. 2021;35(04):47-52. （通信，核心）\n[27] Zhang J, Qiu XB, Huang L, Fan YQ, Miao GJ, Zhang LL, Fan Y. Non-woven fabric-based microfluidic devices with hydrophobic wax barrier. Microsystem Technologies-Micro-and Nanosystems-Information Storage and Processing Systems. 2020;26(5):1637-42. （通信，SCI）\n[28] Zhang J, Huang L, Fan Y, Zhang LL, Miao GJ, Xu C, et al. Programmable thermally actuated wax valve for low-cost nonwoven-based microfluidic systems. Microsystem Technologies-Micro-and Nanosystems-Information Storage and Processing Systems. 2020;26(12):3847-53. （通信，SCI）\n[29] Ma XQ, Li R, Jin ZM, Fan Y, Zhou XC, Zhang YJ. Injection molding and characterization of PMMA-based microfluidic devices. Microsystem Technologies-Micro-and Nanosystems-Information Storage and Processing Systems. 2020;26(4):1317-24. （通信，SCI）\n[30] Liu JJ, Kong XP, Wang HL, Zhang YJ, Fan Y. Roll-to-roll wax transfer for rapid and batch fabrication of paper-based microfluidics. Microfluidics and Nanofluidics. 2020;24(1). （通信，SCI）\n[31] Fan Y, Kong XP, Chai DP, Wei B, Zhang YJ. Low-cost and flexible film-based digital microfluidic devices. Micro & Nano Letters. 2020;15(3):163-5. （一作，SCI）\n[32] Fan Y, Huang L, Cui RB, Zhou XC, Zhang YJ. Thermoplastic polyurethane-based flexible multilayer microfluidic devices. Journal of Micro-Nanolithography Mems and Moems. 2020;19(2). （一作，SCI）\n[33] Fan Y, Kong X, Chai D, Wei B, Zhang Y. Low-cost and flexible film-based digital microfluidic devices. Micro Nano Lett. 2020;15:165-7. （一作，SCI）\n[34] Fan Y, Huang L, Cui R, Zhou X, Zhang Y. Thermoplastic polyurethane-based flexible multilayer microfluidic devices. Journal of Micro/Nanolithography, MEMS, and MOEMS. 2020;19(2):024501. （一作，SCI）\n[35] 张静, 黄磊, 张璐璐, 范一强, 邱宪波. 基于无纺布检测浓度的微流控装置. 自动化与仪器仪表. 2020(02):1-3. （通信，核心）\n[36] 马秀清, 孙凯欣, 范一强. 磁控微流控芯片中磁场产生方式的研究进展与应用. 微纳电子技术. 2020;57(10):810-7+22. （通信，核心）\n[37] Zhuang J, Hu W, Fan Y, Sun JY, He XX, Xu H, et al. Fabrication and testing of metal/polymer microstructure heat exchangers based on micro embossed molding method. Microsystem Technologies-Micro-and Nanosystems-Information Storage and Processing Systems. 2019;25(2):381-8. （通信，SCI）\n[38] Zhang YJ, Liu JJ, Wang HL, Fan Y. Laser-induced selective wax reflow for paper-based microfluidics. Rsc Advances. 2019;9(20):11460-4. （通信，SCI）\n[39] Zhang YJ, Liu JJ, Wang HL, Fan Y. PDMS-based microfluidic devices with shrinkable wax molds printed on biaxially orientated polystyrene film. Materials Research Express. 2019;6(7). （通信，SCI）\n[40] Zhang YJ, Gao KX, Fan Y. Application of a new UV curable adhesive for rapid bonding in thermoplastic-based microfluidics. Micro & Nano Letters. 2019;14(2):211-4. （通信，SCI）\n[41] Zhang Y, Liu J, Wang H, Fan Y. Laser-induced selective wax reflow for paper-based microfluidics. RSC Advances. 2019;9(20):11460-4. （通信，SCI）\n[42] Zhang Y, Liu J, Wang H, Fan Y. PDMS-based microfluidic devices with shrinkable wax molds printed on biaxially orientated polystyrene film. Materials Research Express. 2019;6(7):075329. （通信，SCI）\n[43] Zhang Y, Gao K, Fan Y. Application of a new UV curable adhesive for rapid bonding in thermoplastic-based microfluidics. Micro & Nano Letters. 2019;14(2):211-4. （通信，SCI）\n[44] Liu J, Kong X, Wang H, Zhang Y, Fan Y. Roll-to-roll wax transfer for rapid and batch fabrication of paper-based microfluidics. Microfluidics and Nanofluidics. 2019;24(1):6. （通信，SCI）\n[45] Jianyun H, Changsong Z, Fan Y, Jinghui Z, Jinge T, Weimin Y. UV-curable micro-imprinting method for the fabrication of microstructure arrays. Microsystem Technologies. 2019;25(9):3311-6. （通信，SCI）\n[46] Gao KX, Liu JJ, Fan Y, Zhang YJ. Ultra-low-cost fabrication of polymer-based microfluidic devices with diode laser ablation. Biomedical Microdevices. 2019;21(4). （通信，SCI）\n[47] Gao KX, Cui RB, Fan Y, Zhou XC, Zhang YJ. Low-cost pyrophyllite-based microfluidic device for the study of enhanced oil recovery. Micro & Nano Letters. 2019;14(13):1349-54. （通信，SCI）\n[48] 马秀清, 李瑞, 张文静, 范一强. 基于PMMA材料的微流控芯片批量注塑技术研究. 塑料工业. 2019;47(07):41-4+99. （通信，核心）\n[49] 范一强, 王洪亮, 张亚军. 低成本聚合物微流控芯片加工技术综述. 传感器与微系统. 2019;38(05):1-5. （一作，核心）\n[50] 范一强, 柴东平, 黄磊, 崔汝兵, 张亚军. 微流控芯片的标准化探索与展望. 标准科学. 2019(07):46-52. （一作，核心）\n[51] 柴东平, 范一强, 张亚军. 基于丝网印刷技术的微流控芯片研究进展. 网印工业. 2019(03):25-30. （通信，核心）\n[52] 柴东平, 范一强. 基于丝网印刷电极的低成本柔性数字微流控芯片. 中国化学会第十二届全国微全分析系统学术会议、第七届全国微纳尺度生物分离分析学术会议、第七届国际微流控学学术论坛、The 11th International Symposium on Microchemistry and Microsystems; 2019; 中国陕西西安. （通信，核心）\n[53] Liu S, Fan Y, Gao K, Zhang Y. Fabrication of Cyclo-olefin polymer-based microfluidic devices using CO2 laser ablation. Materials Research Express. 2018;5(9):095305. （通信，SCI）\n[54] Gao K, Fan Y, Jin Z, Liu S, Zhang Y. Application of microfluidic chip in enhanced oil recovery technology. Journal of Fault-Block Oil and Gas Fields. 2018;25(2):269-72. （通信，SCI）\n[55] Fan Y, Wang HL, Liu SC, Zhang BY, Zhang YJ. Milk carton with integrated paper-based microfluidics for milk quality rapid test. Journal of Food Safety. 2018;38(6). （一作，SCI）\n[56] Fan Y, Wang HL, Liu SC, Liu JJ, Gao KX, Zhang YJ. Rapid prototyping of shrinkable BOPS-based microfluidic devices. Microfluidics and Nanofluidics. 2018;22(12). （一作，SCI）\n[57] Fan Y, Liu SC, Zhang YJ. Direct bonding of polymer/glass-based microfluidic chips with dry film photoresist. Microsystem Technologies-Micro-and Nanosystems-Information Storage and Processing Systems. 2018;24(3):1659-65. （一作，SCI）\n[58] Fan Y, Liu SC, He JY, Gao KX, Zhang YJ. Rapid and low-cost hot-embossing of polycaprolactone microfluidic devices. Materials Research Express. 2018;5(1). （一作，SCI）\n[59] Fan Y, Liu SC, He JY, Gao KX, Zhang YJ. Rapid prototyping of flexible multilayer microfluidic devices using polyester sealing film. Microsystem Technologies-Micro-and Nanosystems-Information Storage and Processing Systems. 2018;24(6):2847-52. （一作，SCI）\n[60] Fan Y, Liu SC, Gao KX, Zhang YJ. Fully enclosed paper-based microfluidic devices using bio-compatible adhesive seals. Microsystem Technologies-Micro-and Nanosystems-Information Storage and Processing Systems. 2018;24(4):1783-7. （一作，SCI）\n[61] Fan Y, Gao KX, Chen J, Li WG, Zhang YJ. Low-cost PMMA-based microfluidics for the visualization of enhanced oil recovery. Oil & Gas Science and Technology-Revue D Ifp Energies Nouvelles. 2018;73. （一作，SCI）\n[62] Fan Y. Low-cost microfluidics: materials and methods. Micro & Nano Letters. 2018;13(10):1367-72. （一作，SCI）\n[63] Fan Y, Wang H-L, Gao K-X, Liu J-J, Chai D-P, Zhang Y-J. Applications of Modular Microfluidics Technology. Chinese Journal of Analytical Chemistry. 2018;46(12):1863-71. （一作，SCI）\n[64] Fan Y, Wang H, Liu S, Liu J, Gao K, Zhang Y. Rapid prototyping of shrinkable BOPS-based microfluidic devices. Microfluidics and Nanofluidics. 2018;22(12):136. （一作，SCI）\n[65] Fan Y, Liu S, Zhang Y. Direct bonding of polymer/glass-based microfluidic chips with dry film photoresist. Microsystem Technologies. 2018;24(3):1659-65. （一作，SCI）\n[66] 王玫, 董力群, 范一强, 张亚军, 庄俭. 镀有石墨烯层微热压模具电热耦合作用数值仿真. 机械科学与技术. 2018;37(01):120-4. （通信，核心）\n[67] 高克鑫, 王磊, 张亚军, 范一强. 微流控芯片领域专利信息分析. 中国发明与专利. 2018;15(06):65-72. （通信，核心）\n[68] 高克鑫, 范一强, 金志明, 刘士成, 张亚军. 微流控芯片在提高石油采收率技术中的应用. 断块油气田. 2018;25(02):269-72. （通信，核心）\n[69] 范一强, 王洪亮, 高克鑫, 刘竞技, 柴东平, 张亚军. 模块化微流控系统与应用. 分析化学. 2018;46(12):1863-71. （一作，EI）\n[70] 范一强, 贺建芸, 刘士成, 高克鑫, 张亚军. 制冷与制热空调服的研究进展. 纺织学报. 2018;39(07):174-80. （一作，EI）\n[71] 陈龙, 董力群, 张亚军, 范一强. 基于SolidWorks API的异向双螺杆的参数化设计. 中国塑料. 2018;32(01):120-4. （通信，核心）\n[72] Cai JC, Jiang JY, Gao F, Jia GN, Zhuang J, Tang G, Fan Y. Rapid prototyping of cyclic olefin copolymer based microfluidic system with CO2 laser ablation. Microsystem Technologies-Micro-and Nanosystems-Information Storage and Processing Systems. 2017;23(10):5063-9. （通信，SCI）\n[73] 高峰, 石则满, 冯鑫, 张亚军, 范一强. 微流控芯片中电渗流的数值模拟与仿真研究. 传感器与微系统. 2017;36(11):53-5+9. （通信，核心）\n[74] 范一强, 刘士成, 金玉洁, 张亚军. 整合纸基微流控检测芯片的食药纸包装. 包装工程. 2017;38(15):5-8. （核心）\n[75] 范一强, 高峰, 王玫, 庄俭, 唐刚, 张亚军. 可穿戴式微流控芯片在体液检测和药物递送中的研究进展. 分析化学. 2017;45(03):455-63. （一作，EI）\n[76] Zhuang J, Huang CQ, Zhou G, Liu ZM, Xu H, Wu DM, Fan Y. Influence of factors on heat dissipation performance of composite metal-polymer heat exchanger with rectangular microstructure. Applied Thermal Engineering. 2016;102:1473-80. （通信，SCI）\n[77] Fan Y, Gao F, Li HW, Tang G, Zhuang J, Yu B. Continuous Size-Dependent Sorting of Ferromagnetic Nanoparticles in Laser-Ablated Microchannel. Journal of Nanomaterials. 2016. （一作，SCI）\n[78] 范一强, 王玫, 张亚军. 3D打印微流控芯片技术研究进展. 分析化学. 2016;44(04):551-61. （一作，EI）\n[79] 范一强, 王玫, 高峰, 庄俭, 唐刚, 张亚军. 液滴微流控系统在数字聚合酶链式反应中的应用研究进展. 分析化学. 2016;44(08):1300-7. （一作，EI）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年6月8日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJJO8XxALPLH9POX5R0ORaEs0RJ0pl1o9gif7UStEjPB",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=WeWyYfXD02v8Dui34EWmEA==&yxsh=vzUb2Xv4MT0=&zydm=COBJf0NuRzI="
+}

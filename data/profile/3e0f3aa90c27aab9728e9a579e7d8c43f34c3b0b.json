@@ -1,0 +1,204 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "翟明清",
+  "yxsh": "130",
+  "college": "数学与统计学院",
+  "discipline": "0701 数学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "翟明清"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽滁州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "mqzhai@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫街道200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0701|数学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "图论及其应用；极值图论；图谱理论。"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "省级教学名师（2019）；"
+        ],
+        [
+          "省教育工委优秀共产党员（2013）。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国工业与应用数学学会图论组合及应用专委会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1 主持在研国家自然科学基金面上项目：基于谱极值问题的子图计数与稳定性结构研究。"
+        ],
+        [
+          "2. 主持完成国家自然科学基金面上项目：谱极值图论中的若干经典问题和新问题。"
+        ],
+        [
+          "3. 主持完成国家自然科学基金青年项目、省自然科学基金面上项目、省教育厅自然科学重大研究项目、省自然科学基金青年项目、中国博士后科学基金等项目。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近年来，围绕特征值极值、特征值与图子式，特征值与子结构计数等课题，在图论领域权威期刊 J. Combin. Theory A / B, J. Graph Theory, European J. Combin., Adv. in Appl. Math.，Electron. J. Combin.，Discrete Math. 等发表多篇学术论文。"
+        ],
+        [
+          "[1] Zhai Mingqing, Fang Longfei, Lin Huiqiu*, Extremal eigenvalues with respect to graph minors, J. Combin. Theory Ser. A 222 (2026), Paper No. 106164, 34 pp."
+        ],
+        [
+          "[2] Zhai Mingqing, Li Rui, Lou Zhenzhen*, Advances on two spectral conjectures regarding booksize of graphs, European J. Combin. 138 (2026), Paper No. 104431, 13 pp."
+        ],
+        [
+          "[3] Feng Min, Zhai Mingqing*, Maximum spread of graphs with the Hereditarily Bounded Property, J. Algebaric Combin. 64 (2026), no.1, Paper No. 4, 23 pp."
+        ],
+        [
+          "[4] Fang Longfei, Lin Huiqiu, Zhai Mingqing*, Stable structure and extremal eigenvalues of degenerate Turán problems, Discrete Math. 349 (2026), no. 11, Paper No. 115299, 17 pp."
+        ],
+        [
+          "[5] Zhai Mingqing, Lin Huiqiu*, Shu Jinlong, Maximal spectral radius of minimally k‐(edge)‐connected graphs, J. Graph Theory 110 (2025), 468–482."
+        ],
+        [
+          "[6] Ning Bo, Zhai Mingqing*, Counting substructures and eigenvalues II, quadrilaterals, Electron. J. Combin. 32 (2025), no. 4, Paper No. 4.1, 15 pp."
+        ],
+        [
+          "[7] Fang Longfei, Tait Michael, Zhai Mingqing*, Decomposition family and spectral extremal problems on non-bipartite graphs, Discrete Math. 348 (2025), no. 10, Paper No. 114527, 16 pp."
+        ],
+        [
+          "[8] Lou Zhenzhen, Lu Lu, Zhai Mingqing*, A refinement on spectral Mantel's theorem, European J. Combin. 127 (2025), Paper No. 104142, 14 pp."
+        ],
+        [
+          "[9] Fang Longfei, Zhai Mingqing*, Lin Huiqiu, Spectral extremal problem on t copies of l-cycles, Electron. J. Combin. 31 (2024), no. 4, Paper No. 4.17, 30 pp."
+        ],
+        [
+          "[10] Zhai Mingqing, Liu Muhuo*, Extremal problems on planar graphs without k edge-disjoint cycles, Adv. in Appl. Math. 157 (2024), Paper No. 102701, 16 pp."
+        ],
+        [
+          "[11] Li Xin, Zhai Mingqing*, Shu Jinlong, A Brualdi-Hoffman-Turán problem on cycles, European J. Combin. 120 (2024), Paper No. 103966, 13 pp."
+        ],
+        [
+          "[12] Zhai Mingqing, Lin Huiqiu*, A strengthening of the spectral chromatic critical edge theorem: Books and theta graphs, J. Graph Theory 102 (2023), no. 3, 502–520."
+        ],
+        [
+          "[13] Ning Bo, Zhai Mingqing*, Counting substructures and eigenvalues I: triangles, European J. Combin. 110 (2023), Paper No. 103685, 12 pp."
+        ],
+        [
+          "[14] Fang Longfei, Zhai Mingqing*, Outerplanar Turán numbers of cycles and paths, Discrete Math. 346 (2023), no. 12, Paper No. 113655, 12 pp."
+        ],
+        [
+          "[15] Zhai Mingqing, Lin Huiqiu*, Spectral extrema of Ks,t-minor free graphs—on a conjecture of M. Tait, J. Combin. Theory Ser. B 157 (2022), 184–215."
+        ],
+        [
+          "[16] Zhai Mingqing, Liu Ruifang*, Xue Jie, A unique characterization of spectral extrema for friendship graphs, Electron. J. Combin. 29 (2022), no. 3, Paper No. 3.32, 17 pp."
+        ],
+        [
+          "[17] Zhai Mingqing, Shu Jinlong*, A spectral version of Mantel's theorem, Discrete Math. 345 (2022), no. 1, Paper No. 112630, 10 pp."
+        ],
+        [
+          "[18] Fang Longfei, Wang Bing, Zhai Mingqing*, Planar Turán number of intersecting triangles, Discrete Math. 345 (2022), no. 5, Paper No. 112794, 10 pp."
+        ],
+        [
+          "[19] Zhai Mingqing, Lin Huiqiu, Shu Jinlong, Spectral extrema of graphs with fixed size: cycles and complete bipartite graphs, European J. Combin. 95 (2021), Paper No. 103322, 18 pp."
+        ],
+        [
+          "[20] Lou Zhenzhen, Zhai Mingqing*, Proof of a conjecture on extremal spectral radii of blow-up graphs, Linear Algebra Appl. 617 (2021) 168–178."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月24日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIL6SIz4iWzjd9bb0rhxbBN0QXoR-llfUcd9R7fSWGXm",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ZJaOuredqW4gmap7Zic19g==&yxsh=zQt1Wl3TClE=&zydm=Mlm5xNQTyuc="
+}

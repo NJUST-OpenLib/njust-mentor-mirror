@@ -1,0 +1,252 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "杨东青",
+  "yxsh": "116",
+  "college": "材料科学与工程学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨东青"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽巢湖市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yangdq@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫街200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "高效电弧增材、智能焊接工艺"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017.11—至今 南京理工大学材料科学与工程学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013.09—2017.10 哈尔滨工业大学材料加工工程（焊接） 博士"
+        ],
+        [
+          "2011.09—2013.07 哈尔滨工业大学材料加工工程（焊接） 硕士"
+        ],
+        [
+          "2007.09—2011.07 河海大学 金属材料工程 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "主要从事超高强钢、铝合金等金属材料高效电弧增材及智能焊接工艺的研究，先后主持参加各类科研项目10余项，其中主持JW科技委前沿创新重大项目（合同）、基础科研项目、国家自然科学基金、中国博士后基金面上项目各1项。以第一作者或通讯作者发表SCI/EI论文30多篇，申请/授权发明专利10余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "2022年-至今"
+        ],
+        [
+          "SCI论文："
+        ],
+        [
+          "[1] Yang Dongqing, Feng Jun, Qin Zehui, et al. Microstructure and mechanical properties of 2219 aluminum alloy fabricated by dual ultrasonic impact treatment-assisted wire-arc directed energy deposition[J]. Materials Science & Engineering A, 2026, 955: 149885."
+        ],
+        [
+          "[2] Zhen Su, Dongqing Yang*, Chunpan Yang, Jikang Fan, Dejun Yan, Yong Peng, Kehong Wang. The influence of different ultrasonic impact treatment modes on microstructure and mechanical properties of 18Ni-300 steel fabricated by wire arc additive manufacturing[J]. Virtual and Physical Prototyping, 2025, 19(1): e2362424."
+        ],
+        [
+          "[3] Zhen Su, Daoen Wang, Xiaopeng Li, Dongqing Yang*. The effect of UIT on WAAM of UHSS[J]. Materials and Manufacturing Processes, 2025, 40(12): 1546-1560."
+        ],
+        [
+          "[4] Jiang Zhongliang, Zhang Jiaheng, Li Xiaopeng, Huang Yong, Feng Yuehai, Liu Jie, Yang Dongqing*. Microstructure and properties of 316L stainless steel fabricated by ultrasonic impact and external wire feeding-assisted tandem wire and arc additive manufacturing[J]. Journal of Materials Engineering and Performance, 2025."
+        ],
+        [
+          "[5] Gaige Chang, Dongqing Yang*, Xiaopeng Li, et al. The influence of external wire on microstructure evolution and mechanical properties of Co-free maraging steel produced by double-wire double-arc directed energy deposition[J]. Materials Science & Engineering A, 2025, 927: 148021."
+        ],
+        [
+          "[6] Gaige Chang, Dongqing Yang*, Pengfei Gao, et al. Microstructure and mechanical properties of Co-free maraging steel fabricated by double-wire CMT plus P arc-directed energy deposition[J]. Materials Characterization, 2025, 229: 115564."
+        ],
+        [
+          "[7] Ge Rupeng, Yang Dongqing*, Yang Chunpan, et al. Effect of heat treatment on microstructure and mechanical properties of 18Ni-350 maraging steel fabricated by Wire and Arc Additive Manufacturing[J]. Materials Today Communications, 2024,40: 109793"
+        ],
+        [
+          "EI 论文："
+        ],
+        [
+          "[1]葛如鹏,张世伟,李晓鹏,杨东青*等. 基于锌中间层的镁/铝异种金属电弧增材制造工艺 [J]. 中国有色金属学报, 2025, 35 (6): 1942-1952."
+        ],
+        [
+          "[2]杨东青,谢高齐,郭顺,等. 排列角度对高氮钢双丝GMAW熔滴过渡行为及成形特性的影响 [J]. 机械工程学报, 2024, 60 (16): 171-179."
+        ],
+        [
+          "[3]梁晖,李攀,沈鑫,杨东青*等. 超声冲击对电弧增材制造铝合金应力影响的有限元分析 [J]. 焊接学报, 2023, 44 (10): 79-85+119+137."
+        ],
+        [
+          "[4]李攀,郭顺,杨东青*,等. 超声振动辅助电弧增材制造2219铝合金的显微组织及力学性能 [J]. 中国有色金属学报, 2023, 33 (7): 2081-2089."
+        ],
+        [
+          "[5]杨东青,张建,范霁康,等. 高氮奥氏体不锈钢与603马氏体高强钢焊接接头组织及性能 [J]. 兵工学报, 2022, 43 (8): 1990-1997."
+        ],
+        [
+          "2021年"
+        ],
+        [
+          "[1] Yang Dongqing, Huang Yong, Fan Jikang, Jin Ming, Peng Yong, Wang Kehong. Effect of N2 content in shielding gas on formation quality and microstructure of high nitrogen austenitic stainless steel fabricated by wire and arc additive manufacturing[J]. Journal of Manufacturing Processes, 2021, 61: 261-269."
+        ],
+        [
+          "[2] Yang Dongqing, Xiong Hanying, Huang Yong, Yan Dejun, Li Dong, Peng Yong, Wang Kehong. Droplet transfer behavior and weld formation of gas metal arc welding for high nitrogen austenitic stainless steel[J]. Journal of Manufacturing Processes, 2021, 65: 491-501."
+        ],
+        [
+          "[3] Yang Dongqing, Fang Hui, Peng Yong, Fan Jikang, Huang Yong, Wang Kehong, Yan Dejun, Li Dong. Investigation of Spatters in Cold Metal Transfer +Pulse-Based Wire and Arc Additive Manufacturing of High Nitrogen Austenitic Stainless Steel[J]. Journal of Materials Engineering and Performance, 2021, 30: 6881-6894."
+        ],
+        [
+          "[4] Wang Xiaowei, Yang Dongqing*, Huang Yong, Li Xiaopeng, Wang Lei, Zhang Guangjun. Microstructure and Mechanical Properties of NiCrMoV Steel Fabricated by Double-Electrode Gas Metal Arc Additive Manufacturing[J]. Journal of Materials Engineering and Performance, 2021, 30: 6656-6666."
+        ],
+        [
+          "[5] Wang Xiaowei, Yang Dongqing*, Huang Yong, Zhou Qi, Fan Jikang, Wang Kehong. Microstructure and Mechanical Properties of As-Deposited and Heat-Treated 18Ni (350) Maraging Steel Fabricated by Gas Metal Arc-Based Wire and Arc Additive Manufacturing[J]. Journal of Materials Engineering and Performance, 2021, 30: 6972-6981."
+        ],
+        [
+          "[6]王小伟,杨东青*,李晓鹏,王磊,王克鸿.AZ31Mg/2A12Al爆炸复合板界面组织与性能[J].焊接学报,2021,42(05):14-17."
+        ],
+        [
+          "2020年"
+        ],
+        [
+          "[1] Yang Dongqing, Xiong Jun, Li Rong. Numerical study of heat transfer characteristics in positional wire and arc additive manufacturing[J]. Rapid Prototyping Journal, 2020, 26(9): 1627-1635."
+        ],
+        [
+          "[2]杨东青,熊涵英,黄勇,彭勇,王克鸿.高氮奥氏体焊丝焊接超高强钢接头组织和性能[J].焊接学报,2020,41(12):44-48."
+        ],
+        [
+          "[3]杨东青,王小伟,黄勇,李晓鹏,王克鸿.熔化极电弧增材制造18Ni马氏体钢组织和性能[J].焊接学报,2020,41(08):6-9."
+        ],
+        [
+          "[4]杨东青,王小伟,王奕楷,范霁康,王克鸿.高氮钢CMT电弧增材制造多道搭接表面质量评价[J].焊接学报,2020,41(04):73-76."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1]杨东青,王小伟,金鸣,李晓鹏,范霁康,黄勇,彭勇,王克鸿,周琦. 一种热输入可调的熔化极电弧增材的方法及装置[P]. 江苏省：CN112139630B,2022-05-13."
+        ],
+        [
+          "[2]杨东青,谢高齐,黄俊,范霁康,彭勇,王克鸿,黄勇,王磊. 高频TIG辅助双丝小电流熔化极电弧增材高氮钢的装置及方法[P]. 江苏省：CN114160932A,2022-03-11."
+        ],
+        [
+          "[3]杨东青,王小伟,范霁康,彭勇,李晓鹏,黄勇,王克鸿,周琦. 一种定量修复增材件表面缺陷的方法[P]. 江苏省：CN111266575B,2022-03-08."
+        ],
+        [
+          "[4]杨东青,熊涵英,廖文健,彭勇,黄勇,王克鸿,王磊,王小伟,郑仁宗. 一种可自适应调节的双丝熔化极电弧焊接装置及方法[P]. 江苏省：CN112756752A,2021-05-07."
+        ],
+        [
+          "[5]杨东青,廖文健,彭勇,王磊,黄勇,王小伟,熊涵英,王克鸿,郑仁宗. 一种用于高氮钢的外送粉电弧增材装置及方法[P]. 江苏省：CN112404668A,2021-02-26."
+        ],
+        [
+          "[6]杨东青,王小伟,金鸣,李晓鹏,范霁康,黄勇,彭勇,王克鸿. 一种高氮钢电弧增材直壁体侧向保护装置[P]. 江苏省：CN112077421A,2020-12-15."
+        ],
+        [
+          "[7]杨东青,熊俊,施孟含,王克鸿,彭勇,王小伟,黄勇. 基于弱弧光特征提取的GTA熔丝增材制造过程稳态判定方法[P]. 江苏省：CN111626988A,2020-09-04."
+        ],
+        [
+          "[8]杨东青,王小伟,范霁康,彭勇,李晓鹏,黄勇,王克鸿,周琦. 一种控制熔化极电弧增材直壁体侧壁成形的装置[P]. 江苏省：CN111266705A,2020-06-12."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已指导硕士研究生16名，其中毕业10名；协助指导博士研究生2名。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年6月2日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJmuPunW4W!zCFbfS4Nd2HUFI-kcnDpo!7uprOJmsPZr",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ajCBCIsfNq6HqOlfsl5rHw==&yxsh=KuMKlhrvnHk=&zydm=hqcUY5OLMGc="
+}

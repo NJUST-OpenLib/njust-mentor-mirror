@@ -1,0 +1,129 @@
+name: 抓取导师信息
+
+# 手动触发，只出 artifact，不提交、不定时。正式更新在服务器上由 cron 执行
+# （deploy/update.sh），这条工作流是备用通道兼冒烟测试。
+#
+# 2026-12-09 实测：GitHub 托管 runner 可以跑通抓取，出口在 AWS 网段。
+# 早先的失败不是网络不通，而是 Node 的地址族自动选择：校内站点同时有 A 与
+# AAAA 记录，runner 到 IPv6 没有路由，默认每次尝试只等 250 毫秒，于是先撞
+# ENETUNREACH 再对 IPv4 报 ETIMEDOUT。同一时刻 curl 连 IPv4 只要 0.3 秒。
+# fetch.js 已固定 family=4 并关闭自动选择。
+#
+# 物资落地策略（关系到仓库体积与配额）：
+#   raw/ 是中间文件，不进仓库，走 actions/cache 复用，避免每次重下 200 MB 照片；
+#   data/ 不进仓库：镜像产物在自己服务器上发布，仓库只留代码。
+#   这里手动触发时只把产物打成 artifact，供下载后自行上传。
+on:
+  workflow_dispatch:
+    inputs:
+      yxsh:
+        description: 学院编号，逗号分隔；留空抓全部
+        required: false
+        default: ''
+      max_profiles:
+        description: 档案数量上限，0 表示不限；默认 3，只验证链路
+        required: false
+        default: '3'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mentor-mirror-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v5
+
+      - name: 准备 Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+
+      # 先做一次语法检查：解析器改过之后最容易出的问题是某个文件写坏了，
+      # 让它在装依赖之前就失败，日志更好读。
+      - name: 语法检查
+        run: |
+          set -e
+          for f in fetch.js src/*.js src/parse/*.js; do
+            node --check "$f"
+            echo "ok $f"
+          done
+
+      # 原始页面按时间复用：照片与档案页很少变，复用后 fetch.js 会跳过已有档案。
+      - name: 复用上次的原始页面
+        uses: actions/cache@v4
+        with:
+          path: raw
+          key: raw-${{ github.run_id }}
+          restore-keys: |
+            raw-
+
+      # --ignore-scripts 跳过 canvas 的编译，脚本会自己补 documentAll 垫片。
+      - name: 安装 Node 依赖
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      # 校内站点从机房访问不稳定，每次先量一次连通性，便于区分网络问题与脚本问题。
+      - name: 网络自检
+        run: |
+          echo "出口地址: $(curl -sS --max-time 15 https://api.ipify.org || echo 取不到)"
+          for i in 1 2 3; do
+            curl -sS -o /dev/null -w "curl 第 $i 次: %{http_code} connect=%{time_connect}s total=%{time_total}s\n" \
+              --ipv4 --max-time 20 "https://gsmis.njust.edu.cn/open/DsDir_View.aspx?yxsh=101" \
+              || echo "curl 第 $i 次失败"
+          done
+          node -e "const https=require('https');const t=Date.now();https.get('https://gs.njust.edu.cn/dsjs/list.htm',{family:4,autoSelectFamily:false},(r)=>{console.log('node 状态',r.statusCode,'耗时',Date.now()-t);r.resume();}).on('error',(e)=>console.log('node 错误',e.code,Date.now()-t));"
+
+      - name: 抓取原始页面
+        env:
+          YXSH: ${{ inputs.yxsh }}
+          MAX_PROFILES: ${{ inputs.max_profiles }}
+          # runner 没有 IPv6 路由，让域名优先解析成 IPv4。
+          NODE_OPTIONS: --dns-result-order=ipv4first
+        run: |
+          args=()
+          if [ -n "$YXSH" ]; then args+=(--yxsh "$YXSH"); fi
+          if [ -n "$MAX_PROFILES" ]; then args+=(--max-profiles "$MAX_PROFILES"); fi
+          node fetch.js --out . "${args[@]}"
+
+      - name: 生成镜像产物
+        id: gen
+        env:
+          YXSH: ${{ inputs.yxsh }}
+          MAX_PROFILES: ${{ inputs.max_profiles }}
+        run: |
+          # 手动指定学院或数量时按试跑处理：产物写到 data-preview，不覆盖仓库里的镜像。
+          # 试跑时站点根目录设为 data-preview 的上一级，避免覆盖仓库根的门户首页。
+          if [ -n "$YXSH" ] || { [ -n "$MAX_PROFILES" ] && [ "$MAX_PROFILES" != "0" ]; }; then
+            echo "试跑模式，产物写入 data-preview/"
+            echo "mode=preview" >> "$GITHUB_OUTPUT"
+            mkdir -p data-preview/site
+            node src/gen.js --in raw --out data-preview/site/data --site data-preview/site --force
+          else
+            echo "mode=full" >> "$GITHUB_OUTPUT"
+            node src/gen.js --in raw --out data --site .
+          fi
+
+      - name: 打包产物（全量）
+        if: steps.gen.outputs.mode == 'full'
+        uses: actions/upload-artifact@v5
+        with:
+          name: data-${{ github.run_id }}
+          path: data/
+          retention-days: 3
+          if-no-files-found: warn
+
+      - name: 打包产物（试跑）
+        if: steps.gen.outputs.mode == 'preview'
+        uses: actions/upload-artifact@v5
+        with:
+          name: data-preview-${{ github.run_id }}
+          path: data-preview/
+          retention-days: 3
+          if-no-files-found: warn

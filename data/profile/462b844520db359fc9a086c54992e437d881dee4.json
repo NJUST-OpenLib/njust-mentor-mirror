@@ -1,0 +1,214 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "孙波",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0825 航空宇航科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙波"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1980年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东平邑"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hypersun@126.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "082502|航空宇航推进理论与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、高超声速飞行器进气道一体化设计； 2、高马赫数飞行器进排气系统高温非平衡特性及其设计方法； 3、组合循环发动机进气系统设计； 4. 爆震发动机进气系统设计。."
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2011.05-2012.05 德国亚琛工业大学 访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Dengke Li (李登科),1 Chunliang Dai (代春良), Bo Sun (孙波) and Xiong Chen. Method of characteristics with thermo-chemical non-equilibrium for high Mach number inlet. Phys. Fluids 37, 026112 (2025)"
+        ],
+        [
+          "Dengke Li, Bo Sun*, Chunliang Dai, Xiong Chen, Xiang Zhang, Yanjin Man. Influences of thermochemical non-equilibrium effects on Type III shock/shock interaction at Mach 10. Acta Astronautica, 214 (2024) 553–566."
+        ],
+        [
+          "王奕凯, 孙波*, 李登科, 等. 基于Zukauskas关系式的预冷发动机进气道流动特性研究[J]. 推进技术. 2024, 45（1）：2208079."
+        ],
+        [
+          "Chunliang Dai, Bo Sun, Dan Zhao, Weixuan Li, Xiran Liu, Yue Zhang, Hexia Huang, Xu Dong. Mode identification and decomposition analysis of self-excited thermodynamic oscillations in hypersonic inlet/isolator of a scramjet. Aerospace Science and Technology, 144 (2024) :108820."
+        ],
+        [
+          "Chunliang Dai , Bo Sun*, Dan Zhao, Shengbing Zhou, Changsheng Zhou, Yanjin Man High temperature non-equilibrium flow characteristics of impinging shock/flat-plate turbulent boundary layer interaction at Mach 8.42 [J]. Physics of Fluids, 2023, 35, 095128.\nChunliang DAI, Bo SUN*, Lianjie YUE, Shengbing ZHOU, Changfei ZHUO, Changsheng ZHOU, Jianyi YU. Thermochemical non-equilibrium flow characteristics of high Mach number inlet in a wide operation range [J]. Chinese Journal of Aeronautics, 2023."
+        ],
+        [
+          "代春良，孙波，卓长飞，等. 前缘钝化和化学非平衡效应对斜爆震发动机进气道特性的影响［J］. 推进技术，2022，43（1）：200751."
+        ],
+        [
+          "Chunliang Dai, Bo Sun*, Changfei Zhuo, et al. Numerical study of high temperature non-equilibrium effects of double-wedge in hypervelocity flow. AerospaceScienceandTechnology124, 2022, 107526."
+        ],
+        [
+          "XIA Feng，SUN Bo*，YU Jianyi, et al. Flow and leakage characteristics in sealing chamber of a variable geometry hypersonic inlet［J］. Transactions of Nanjing University of Aeronautics and Astronautics，2022,39(6)：663?671."
+        ],
+        [
+          "Chunliang Dai, Bo Sun∗, Shengbing Zhou, et al . Influence of high temperature non-equilibrium effects on Mach 12 scramjet inlet. Acta Astronautica 193 (2022) 237–254."
+        ],
+        [
+          "丁宋毅，孙波，卓长飞，等. 高超声速进气道内粉末燃料喷注及流动控制特性研究［J］. 推进技术，2022，43（12）：210489."
+        ],
+        [
+          "Chunliang Dai, Bo Sun∗, Changsheng Zhou, et al . Numerical investigation of real-gas effect of inward-turning inlet at Mach12. Aerospace Science and Technology,115 (2021):106786."
+        ],
+        [
+          "孙波,卓长飞. 内流激波边界层干扰非对称特性研究综述[J]. 气动研究与实验, 2021, 33(04): 15-22."
+        ],
+        [
+          "王海，孙波*，卓长飞，满延进，李宏东. 预冷发动机进气道节流特性数值研究. 航空动力学报. 2021,36(03)."
+        ],
+        [
+          "杜磊，孙波*，代春良，卓长飞. 壁面温度对斜爆震发动机进气道流动特性影响的数值研究. 推进技术. 2021,42(04)."
+        ],
+        [
+          "代春良，孙波，梁晓扬，卓长飞，张堃元．真实气体效应下高马赫数内转进气道特性研究．推进技术,2020."
+        ],
+        [
+          "Sun, B.; Wang, C.; Zhuo, C. Theoretical Model and Numerical Analysis for Asymmetry of Shock Train in Supersonic Flows. Symmetry 2020, 12, 518. SCIE"
+        ],
+        [
+          "SUN Bo，XIANG Cuiling，ZHUO Changfei. Back Pressure Characteristics for Turbine Channel of External?Parallel TBCC Inlet. Transactions of Nanjing University of Aeronautics and Astronautics，2019，36（5）：808?816."
+        ],
+        [
+          "代春良，孙波*，张堃元．马赫数３～６宽速域内转进气道优化设计．航空动力学报，2019, 34(10)."
+        ],
+        [
+          "闵浩，孙波，李嘉新，邬凤林，张堃元.一种内并联型内转进气道通道间干扰特性研究.推进技术，2018,39(12)."
+        ],
+        [
+          "Xiaoqian Chen, Bo Sun*, Chunliang Dai, and Xiangang Wang. Wind energy harvesting using jet-edge flow oscillations. AIP Advances,2018,8, 095018.SCI"
+        ],
+        [
+          "Luo Xiaochen, Sun Bo*, Wang Xiang'ang. Experimental investigation on a cavity-step-actuated supersonic oscillating jet. Chinese Journal of Aeronautics, 2017, 30(1): 274–281.SCI"
+        ],
+        [
+          "孙波,邵庆龄,倪凯捷,卓长飞,张堃元.并联TBCC可调进气道并联方案.航空动力学报，2017,32（12）."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权GF发明专利9项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：流体力学基础；"
+        ],
+        [
+          "研究生课程：Gasdynamics; 高超声速空气动力学"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已毕业硕士研究生35名。博士研究生一名。"
+        ],
+        [
+          "主要就业单位：厦门大学，航天科工31所、中国商飞、奥克斯、比亚迪、航天8511研究所、航天科技六院11所、航空624所、兵器213所、洪都飞机所、航天806所等。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本团队以吸气式可复用天地往返飞行器为长期研究目标，以培养培养适应未来智能时代科研工作的卓越工程师为根本目标。"
+        ],
+        [
+          "目前共有硕士研究生7名，博士研究生1名。热忱欢迎有志于航空航天事业的同学加入南理工进排气团队！"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年7月27日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=28DqdacstDhHbqRZ!2edAQ==&yxsh=h0hmWxvmvA0=&zydm=3Irxp9QFS9M="
+}

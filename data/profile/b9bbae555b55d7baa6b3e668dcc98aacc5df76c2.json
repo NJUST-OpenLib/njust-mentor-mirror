@@ -1,0 +1,393 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张树鹏",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张树鹏"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "中国"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "副处长"
+        },
+        {
+          "label": "Email",
+          "value": "shupeng_2006@126.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "13851842495"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://bbs.sciencenet.cn/home.php?mod=space&uid=311896&view=shupeng2009"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "081704|应用化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.面向毒害有机物的电化学传感器 2. 高效低能耗锌空电池的组装与性能 3. 电化学高级氧化降解与电吸附脱盐 详细信息，请关注小组主页:/http://bbs.sciencenet.cn/home.php?mod=space&uid=311896&view=shupeng2009"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.二维材料的自组装构筑及电化学性能 2. 有机金属框架衍生碳的高效活化与电化学催化 详细信息，请关注小组主页:/http://bbs.sciencenet.cn/home.php?mod=space&uid=311896&view=shupeng2009"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "（32）张树鹏老师获得首届江苏省教师教学创新大赛特等奖，2021；"
+        ],
+        [
+          "（31）张树鹏老师获得南京理工大学第十二届校园十佳歌手大赛“新时代 织音人”教职工赛道“十佳歌手”荣誉称号，2021；"
+        ],
+        [
+          "（30）张树鹏老师获得首届教师教学创新大赛校级选拔赛一等奖，2020；"
+        ],
+        [
+          "（29）张树鹏老师申报的微党课作为被评为学校警示教育月活动纪律教育党课二等奖，2020；"
+        ],
+        [
+          "（28）张树鹏老师申报的作品获得江苏省微课大赛一等奖，2020；"
+        ],
+        [
+          "（27）张树鹏老师获得南京理工大学优秀教师荣誉称号，2020；"
+        ],
+        [
+          "（26）张树鹏老师获得南京理工大学工会工作积极分子称号，2018；"
+        ],
+        [
+          "（25）张树鹏老师申报的教学成果获得南京理工大学校级一类奖励二等奖（排名第一），2018；"
+        ],
+        [
+          "（24）张树鹏老师被评为中共南京市玄武区委孝陵卫“钟山先锋党员”称号，2018；"
+        ],
+        [
+          "（23）张树鹏老师申报的作品获得江苏省微课大赛三等奖，2018；"
+        ],
+        [
+          "（22）张树鹏等老师的教改论文被评为江苏省高等学校教学管理研究会2015-2016年度优秀论文三等奖（排名第一），2017；"
+        ],
+        [
+          "（21）入选江苏省青蓝工程“优秀青年骨干教师”人才计划，2017；"
+        ],
+        [
+          "（20）获得南京理工大学2015-2016党内“优秀共产党员标兵”荣誉称号，2017；"
+        ],
+        [
+          "（19）入选南京理工大学2016年度十大新闻人物，2016；"
+        ],
+        [
+          "（18）获得“江南化工”创新基金奖二等奖，2016；"
+        ],
+        [
+          "（17）南京理工大学校工会工作积极分子称号，2016；"
+        ],
+        [
+          "（16）南京理工大学“两学一做”学习教育教职工党员主题演讲比赛一等奖，2016；"
+        ],
+        [
+          "（15）第三届全国青年教师讲课比赛决赛二等奖，2016；"
+        ],
+        [
+          "（14）获得南京理工大学工会理论研究与创建活动三等奖，2015；"
+        ],
+        [
+          "（13）获得江苏省高校青年教师讲课比赛一等奖，2014；"
+        ],
+        [
+          "（12）南京理工大学“立德树人 铸魂圆梦”教职工演讲比赛中获得特等奖，2014；"
+        ],
+        [
+          "（11）张树鹏，董伟，彭新华，刘卉，南京理工大学教学成果奖，二等奖，2014；"
+        ],
+        [
+          "（10）张树鹏，入选南京理工大学“卓越计划”“紫金之星”人才计划，2014；"
+        ],
+        [
+          "（9）指导的3名本科生在“北盛荣杯”江苏省高校化学化工竞赛中获特等奖1人，一等奖2人，2013；"
+        ],
+        [
+          "（8）获得南京理工大学安全生产先进个人称号，2012；"
+        ],
+        [
+          "（7）获得南京理工大学青年教师进步奖， 2012；"
+        ],
+        [
+          "（6）获得南京理工大学校级教学成果二等奖一项，排名第三；2011，04；"
+        ],
+        [
+          "（5）获得化工学院“唱支红歌给党听”教职工红歌演唱选拔赛特等奖；2011，05；"
+        ],
+        [
+          "（4）指导的6名本科生在“北盛荣杯”江苏省高校化学化工竞赛中均获一等奖，2011；"
+        ],
+        [
+          "（3）获得南京理工大学第七届青年教师讲课竞赛一等奖（最高奖项），2010，09；"
+        ],
+        [
+          "（2）获得南京理工大学过教学关试讲竞赛优秀奖（最高奖项）；2010，05；"
+        ],
+        [
+          "（1）与汪信教授合作指导的一名本科毕业设计荣获江苏省优秀毕业论文二等奖，2010；"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.南京理工大学科研启动基金 负责人"
+        ],
+        [
+          "2.中国博士后面上项目 负责人"
+        ],
+        [
+          "3.江苏省博士后面上项目 负责人"
+        ],
+        [
+          "4.江苏省自然科学基金面上项目 负责人"
+        ],
+        [
+          "5.江苏省教改项目 负责人"
+        ],
+        [
+          "6.工信部科研项目，负责人"
+        ],
+        [
+          "7. 国家自然科学基金，负责人"
+        ],
+        [
+          "8.自主科研项目，负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "(1) Liu, Y.; Pang, D.; Wang, L.Y.; Song, H.O.; Liu, R.M.; Hu, S.; Shen, Y.L.; Li, A.M.; Zhang, S.P.*; Electrochemically reduced phytic acid-doped TiO2 nanotubes for the efficient electrochemical degradation of toxic pollutants. Journal of Hazardous Materials, 2021, 414, 125600."
+        ],
+        [
+          "(2) Xie, K.J1.; Yu, J1.; Zhang, X.M.; Hu, S.; Liu, R.M.; Song, H.O.; Shen, J.Y.; Wang, Y.H.; Li, A.M.; Zhang, S.P*.; Capacitive desalination of a low concentration aqueous sodium chloride solution based on a SnO2 and polystyrene co-functionalized graphene oxide electrodes. Chemical Engineering Journal, 2021, 414 , 128747."
+        ],
+        [
+          "(3) Lu, C.; Lu, X.Y,; Yang, K.; Song, H.O.; Zhang, S.P.; Li, A.M*.; Cu, Ni and multi-walled carbon-nanotube-modified graphite felt electrode for nitrate electroreduction in water. Journal of Materials Science, 2021, 56(12): 7357-7371."
+        ],
+        [
+          "(4) Chen, K.; Han, N.; Shao, W.T.; Xiao, J.; Zhang, S.P.; Zheng, Z.Y.; Shao, G.; Fang, J.K.; Building double branch dyes with acetylenic bonds: an effective strategy to enhance the efficiency of dye-sensitized solar cells. Solar RPL, 2021, 5: 2000622."
+        ],
+        [
+          "(5) Pang, D1.; Liu, Y1.; Song, H.O*.; Chen, D.Z.; Zhu, W.Q.; Liu, R.M.;Yang, H.; Li, A.M.*; Zhang, S.P*.; Trace Ti3+ and N-codoped TiO2 nanotube array anode for significantly enhanced electrocatalytic degradation of tetracycline and metronidazole. Chemical Engineering Journal, 2021, 405 , 126982."
+        ],
+        [
+          "(6) Tian, Y1.; Ying, X.T1.; Zhou, C.L.; Zhang, S.P.; Zhao, S.Y.; Li, K.; Xu, MC.; Yu, H.J.; Shao, G.*; Fang, J.K*.; Novel organic dyes for dye-sensitized solar cells based on 1-(2-ethylhexyl)pyrrole as a π-bridge. Dyes and Pigments, 2020, 182 , 108655."
+        ],
+        [
+          "(7) Shen, Y.L1.; Ma, C1.; Zhang, S.P*.; Li, P.C*.; Zhu, W.Q.; Zhang, X.M.; Gao, J.J; Song, H.O*.; Chen, D.Z.; Pang, D.; Li, A.M*.; Nanosilver and protonated carbon nitride co-coated carbon cloth fibers based non-enzymatic electrochemical sensor for determination of carcinogenic nitrite. Science of The Total Environment, 2020, 742 , 140622."
+        ],
+        [
+          "(8) Gao, J.J1.; Mao, M.X1.; Li, P.W1.; Liu, R.M1.; Song, H.O*.; Sun, K.; Zhang, S.P*.;Segmentation and re-encapsulation of porous PtCu nanoparticles by generated carbon shell for enhanced ethylene glycol oxidation and oxygen-reduction reaction. ACS Applied Materials & Interfaces, 2020, 12(5), 6298-6308."
+        ],
+        [
+          "(9) Chen, D.Z.; Pang, D.; Zhang, S.P*.; Song, H.O*.; Zhu, W.Q.; Zhu, J.W*.,Synergistic coupling of NiCo2O4 nanorods onto porous Co3O4 nanosheet surface for tri-functional glucose, hydrogen-peroxide sensors and supercapacitor. Electrochimica Acta, 2020, 330, 135326."
+        ],
+        [
+          "(10) Hu, S1.; Xie, K.J1.;Zhang, X.M.; Zhang, S.P*.; Gao, J.J; Song, H.O*.; Chen, D.Z., Significantly enhanced capacitance deionization performance by coupling activated carbon with triethyltetramine-functionalized graphene. Chemical Engineering Journal, 2020, 384 , 123317."
+        ],
+        [
+          "(11) Chen, D.Z1.; Wang, S1.; Liu, M.X.; Gao, J.J.; Song, H.O*.; Zhang, S.P*.; Bionics-Inspired Strong Coupling of Streptococcus-Like NiCo2O4 to Needle-Like MnO2 for Enhanced Electrocatalytic Determination of Glucose. Journal of The Electrochemical Society, 2019, 166(15), B1653-B1659."
+        ],
+        [
+          "(12) Zhu, W.Q.; Gao, J.J.; Song, H.O.; Lin, X.Z.; Zhang, S.P*.; Nature of the synergistic effect of N and S co-doped graphene for the enhanced simultaneous determination of toxic pollutants. ACS Applied Materials & Interfaces, 2019, 11(47): 44545-44555."
+        ],
+        [
+          "(13) Pang, D1.; Ma, C1.; Chen, D.Z.; Shen, Y.L.; Zhu, W.Q. Gao, J.J.; Song, H.O.; Zhang, X.M. Zhang, S.P*., Silver nanoparticle-functionalized poly (3,4–ethylene dioxy thiophene ): Polystyrene film on glass substrate for electrochemical determination of nitrite. Organic Electronics, 2019, 75 , 105374."
+        ],
+        [
+          "(14) Gan, L.; Wu, Y.F.; Song, H.O*.; Lu, C.; Zhang, S.P; Li, A.M*., Self-doped TiO2 nanotube arrays for electrochemical mineralization of phenols. Chemosphere, 2019, 226 , 329-339."
+        ],
+        [
+          "(15) Gao, J.J.; Shen, Y.L.; Fang, J.K.; Zhu, W.Q; Lin, X.Z.; Song, H.O*.; Zhang, S.P*; Wang, X*., Heterojunctions derived by integrating arylene-ethynylene nanobelts and N-doped graphene for molecular sensing. ACS Applied Nano Materials, 2019, 2(4), 2336-2346."
+        ],
+        [
+          "(16) Gao, J.J1.; Zhu, W.Q1.; Song, H.O*.; Zhang, S.P*.; Highly-sensitive simultaneous determination of p-phenylenediamine and hydroquinone by recognizing electrochemical reduction responses on bare GCE. Journal of The Electrochemical Society, 2019 ,166(2), B35-B41."
+        ],
+        [
+          "(17) Gan, L; Wu, Y.F.; Song, H.O*.; Zhang, S.P.; Lu, C.; Yang, S.; Wang, Z.; Jiang, B.C.; Wang, C.M.; Li, A.M*., Selective removal of nitrate ion using a novel activated carbon composite carbon electrode in capacitive deionization. Separation and Purification Technology, 2019, 212, 728-736."
+        ],
+        [
+          "(18) Zhang, X.M.; Xie, K.J.; Gao, J.J.; Zhang, S.P*.; Wang, S.; Ma, C.; Song, H.O*., Highly pore-expanded benzidine-functionalized graphene framework for enhanced capacitive deionization. Desalination, 2018, 445, 149-158."
+        ],
+        [
+          "(19) Ma, C1.; Qian, Y.Y1.; Zhang, S.P*.; Song, H.O*.; Gao, J.J.; Wang, S.; Liu, M.X.; Xie, K.J.; Zhang, X.M., Temperature-controlled ethanolamine and Ag-nanoparticle dual-functionalization of graphene oxide for enhanced electrochemical nitrite determination. Sensors and Actuators B: Chemical, 2018, 274, 441-450."
+        ],
+        [
+          "(20) Wu, Y.F.; Gan, L.; Zhang, S.P.; Song, H.O*.; Lu, C.; Li, W.T.; Wang, Z.; Jiang, B.C.; Li, A.M*., Carbon-nanotube-doped Pd-Ni bimetallic three-dimensional electrode for electrocatalytic hydrodechlorination of 4-chlorophenol: Enhanced activity and stability. Journal of Hazardous Materials, 2018, 356 , 17-25."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "化学与化工学院教授，四川大学博士、南京理工大学博士后，新加坡国立大学国家公派访问学者，南京大学国内访问学者，香港中文大学短期访问学者。南京理工大学卓越计划“紫金之星”（2014），江苏省“青蓝工程”优秀青年骨干教师（2017），南京理工大学优秀共产党员标兵（2017），中共南京市玄武区孝陵卫钟山先锋党员（2018），南京理工大学优秀教师（2020）。获得首届江苏省教师教学创新大赛特等奖（2021），江苏省微课比赛一等奖（2020），全国青年教师讲课比赛决赛理科组二等奖（2016），江苏省青年教师讲课比赛理科组一等奖（2014）。主持教学改革项目6项，以第一作者发表教改论文4篇，其中一篇教改论文被评为江苏省高等学校教学管理研究会优秀论文，获得南京理工大学教学成果奖二等奖2项（排名第一）。基于有机合成技术，设计构建了一系列杂化功能材料并应用于环境和能源领域。近年，作为负责人主持了包括国家自然科学基金，江苏省自然科学基金在内的科研项目有8项；以第一作者及通讯作者共发表SCI学术论文29篇，其中一区TOP论文17篇，二区论文8篇；其中，影响因子大于6的17篇，影响因子大于10的4篇；指导4名硕博研究生获得国家级奖学金等。2021年2篇硕士论文获得校级优秀毕业论文，2名本科生毕业论文获得校级优秀毕业论文。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1. 2016年，高娟娟同学获得博士国家级奖学金；"
+        ],
+        [
+          "2. 2017年，王霜同学获得硕士国家级奖学金；"
+        ],
+        [
+          "3. 2018年，王霜同学获得南京理工大学优秀毕业研究生；"
+        ],
+        [
+          "4. 2018年，刘茂祥同学硕士论文评为南京理工大学优秀硕士论文；"
+        ],
+        [
+          "5. 2018年，马闯同学获得硕士国家级奖学金"
+        ],
+        [
+          "6. 2019年，马闯同学获得南京理工大学优秀硕士毕业研究生；"
+        ],
+        [
+          "7. 2019年，王霜同学硕士论文评为南京理工大学优秀硕士论文；"
+        ],
+        [
+          "8. 2020年，喻舰同学获批江苏省研究生培养创新工程项目资助；"
+        ],
+        [
+          "9. 2020年，胡绅同学获得硕士国家级奖学金；"
+        ],
+        [
+          "10. 2021年，胡绅同学被评为南京理工大学优秀毕业研究生；"
+        ],
+        [
+          "11. 2021年，庞迪、陈多哲同学毕业论文获得南京理工大学优秀毕业论文；"
+        ],
+        [
+          "12. 2021年，何天乐、王浩、孟梓樵、崔弘团队获得校“创新杯”大赛三等奖；"
+        ],
+        [
+          "13. 2021年，李蒲滢、林佳阳同学本科论文评为校级优秀论文；"
+        ],
+        [
+          "14. 2021年，杨奇同学获批江苏省研究生创新工程项目；"
+        ],
+        [
+          "15. 2021年，喻舰同学获得硕士国家级奖学金；"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "范扬 讲师"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年3月31日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMvnqH-XNwz3UTQXsVmcAWzW!6H6yvdMHbLW6vVWpQHX",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=aOLfNYMUycnRvmLRT1dJdg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

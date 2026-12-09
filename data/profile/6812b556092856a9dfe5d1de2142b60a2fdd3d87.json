@@ -1,0 +1,374 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "袁夏",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "袁夏"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yuanxia@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081104|模式识别与智能系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "智能机器人视觉感知，自主导航，具身智能"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "081203|计算机应用技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "智能机器人视觉感知，自主导航，具身智能"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2011.03-2017.02,南京理工大学计算机学院，讲师"
+        ],
+        [
+          "2017.03 至今，南京理工大学计算机学院，副教授"
+        ],
+        [
+          "2024.09-2025.08，江苏省第十七批科技镇长团（挂职）"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "部委科技进步二等奖（第2完成人）"
+        ],
+        [
+          "中国指挥与控制学会科学技术二等奖"
+        ],
+        [
+          "部委科技进步三等奖"
+        ],
+        [
+          "宁夏回族自治区科技进步三等奖"
+        ],
+        [
+          "南京理工大学科技成果特等奖"
+        ],
+        [
+          "南京理工大学优秀教师"
+        ],
+        [
+          "教育部-华为智能基座“栋梁之师”"
+        ],
+        [
+          "计算机科学与工程学院优秀教育教学教师奖-青橙奖"
+        ],
+        [
+          "教育部-华为智能基座产教融合协同育人基地优秀课件"
+        ],
+        [
+          "南京理工大学-华为智能基座产教融合协同育人优秀教师"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国人工智能学会智能机器人专委会委员，江苏省人工智能学会机器人专委会委员，江苏省计算机学会青少年人工智能专委会委员。"
+        ],
+        [
+          "IJCV，IEEE T-ITS/T-CSVT/RA-L，Pattern Recognition，CVPR，ICCV，ICRA，IROS，ACM MM，计算机学报，自动化学报，机器人等学术期刊和会议审稿人。"
+        ],
+        [
+          "高新技术企业认定专家库技术专家，南京市工业和信息化专家库专家。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主要研究方向为基于主被动视觉的智能机器人环境理解技术、计算机视觉。主持国家自然基金、江苏省自然科学基金，教育部博士点基金等多项科研项目。主持/参与省部级智能机器人领域项目多项；参与国家自然科学基金项目重大研究计划重点项目，面上项目等基金项目的研究工作。近年来承担科研项目如下："
+        ],
+        [
+          "一、主持项目"
+        ],
+        [
+          "1、酿酒葡萄智慧种植装备研发与应用，研究所纵向"
+        ],
+        [
+          "2、废渣外运机器人定位导航技术开发，企业横向"
+        ],
+        [
+          "3、天空地一体化酿酒葡萄长势及病虫害智能诊断技术研究，研究所纵向"
+        ],
+        [
+          "4、10kg级无人车加改装、集成与试验试用，研究所横向"
+        ],
+        [
+          "5、特种履带机器人研制，企业横向"
+        ],
+        [
+          "6、三维场景中未知对象主动发现与选择性关注方法研究，国家自然科学基金"
+        ],
+        [
+          "7、基于三维彩色点云的复杂自然场景特征抽取技术研究，江苏省自然科学基金"
+        ],
+        [
+          "8、基于超体素的彩色点云3D显著性层次化分析方法研究，校级自主科研"
+        ],
+        [
+          "9、彩色点云数据的3D显著性分析方法研究，教育部重点实验室课题"
+        ],
+        [
+          "10、应用于机器人导航的三维彩色点云特征抽取技术研究，博士点基金"
+        ],
+        [
+          "11、视觉显著性引导的RGB-D视频目标主动提取方法研究，江苏省重点实验室课题"
+        ],
+        [
+          "二、作为主要参研人员参与项目"
+        ],
+        [
+          "1、基于多源视觉信息和眼动模拟的机器人主动视觉方法研究，国家自然科学基金"
+        ],
+        [
+          "2、基于辅助信息学习的无标签行人再识别方法研究，国家自然科学基金"
+        ],
+        [
+          "3、动态环境下的行为规划技术，部委基金"
+        ],
+        [
+          "4、基于多模型嵌入技术的复杂环境感知研究，国家自然科学基金"
+        ],
+        [
+          "5、乡村道路环境下无人驾驶车辆的关键技术与集成验证平台研究，国家自然科学基金"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近年来发表的部分论文："
+        ],
+        [
+          "会议论文"
+        ],
+        [
+          "[1] Guoting Wei (†), Xia Yuan (†), Yu Liu, et al. Open-Text Aerial Detection: A Unified Framework For Aerial Visual Grounding And Detection. International Conference on Machine Learning (ICML), 2026."
+        ],
+        [
+          "[2] Di Hu, Xia Yuan (*), Chunxia Zhao. GeoISF: Instance Semantic Forest Inspired Large-Scale Cross-View Geo-Localization via Ground LiDAR-to-Satellite Image. IEEE/RSJ International Conference on Robotics and Automation (ICRA), 2026."
+        ],
+        [
+          "[3] Wei Wang, Yunfeng Qian, Yaozong Zhu, Heng Zhang, Xia Yuan (*). Distance–Direction Constrained Grey Wolf Optimization Method for Targetless Camera–LiDAR Extrinsic Calibration. IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026."
+        ],
+        [
+          "[4] Heng Zhang, Wei Wang, Xia Yuan (*). Cov-TV: 3D Gaussian Splatting with Covariance-Induced Tensor Voting for Grape Stem Reconstruction in Autonomous Harvesting. IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026."
+        ],
+        [
+          "[5] Zhenyu Yang, Gensheng Pei, Tao Chen, Xia Yuan, Haofeng Zhang, Xiangbo Shu, Yazhou Yao. Beyond Quadratic: Linear-Time Change Detection with RWKV. AAAI Conference on Artificial Intelligence (AAAI), 2026."
+        ],
+        [
+          "[6] Riyu Qin, Zhengyu Liu, Kaiyang Wang, Xia Yuan(*). Focusing on Projection-Stable Patch: Cross-view Localization with Geometric-Semantic Alignment. IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2025, oral."
+        ],
+        [
+          "[7] Xia Yuan, Yanrui Zhai, Zihui Jing. BEVPointNet3D: Fusing Bird's Eye View and Point Cloud Features for Robust 3D Lane Detection. IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2025, oral."
+        ],
+        [
+          "[8] Huiying Xi, Xia Yuan(*), Shiwei Wu, Runze Geng, Kaiyang Wang, Yongshun Liang, ChunXia Zhao. FOTV-HQS: A Fractional-Order Total Variation Model for LiDAR Super-Resolution with Deep Unfolding Network. Asian Conference on Computer Vision (ACCV), 2024."
+        ],
+        [
+          "[9] Jie Li, Peng Wang, Kai Han, Yu Liu, Xia Yuan. Anisotropic Convolutional Networks for 3D Semantic Scene Completion. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2020."
+        ],
+        [
+          "[10] Jie Li, Yu Liu, Dong Gong, Qinfeng Shi, Xia Yuan, Chunxia Zhao, Ian Reid. RGBD Based Dimensional Decomposition Residual Network for 3D Semantic Scene Completion. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2019."
+        ],
+        [
+          "期刊论文"
+        ],
+        [
+          "[1] Guoting Wei (†), Xia Yuan (†), Yu Liu (†), et al. ITC-OVAD: An Image-Text Collaborative Strategy for Open-Vocabulary Aerial Detection. IEEE Transactions on Geoscience and Remote Sensing, 2026."
+        ],
+        [
+          "[2] Wei Wu, Zhengyu Liu, Shuting Yang, Dong Sun, Cong Ma, Xia Yuan (*). Structure-Guided Aerial Image Stitching via Road Semantic Topology. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 2026."
+        ],
+        [
+          "[3] Hao Qian, Ziqi Wang, Zhengyu Liu, Xia Yuan (*). Bridging Spectral Analysis and Spatial Reasoning for Camouflaged Object Detection with Edge Guidance. Knowledge-Based Systems, 2026."
+        ],
+        [
+          "[4] Kai Zhang, Xia Yuan (*), Chunxia Zhao. Objectness Scan for Efficient Vision Mamba. Knowledge-Based Systems, 2025, 330:114573."
+        ],
+        [
+          "[5] Xia Yuan, Kaiyang Wang, Riyu Qin, Jiachen Xu. A Multi-modality Ground-to-air Cross-view Pose Estimation Dataset for Field Robots. Scientific Data, 2025, 12:754."
+        ],
+        [
+          "[6] Di Hu, Xia Yuan(*), Chunxia Zhao. Active Layered Topology Mapping Driven by Road Intersection. Knowledge-Based Systems, 2025, 315:113305."
+        ],
+        [
+          "[7] Kai Zhang, Xia Yuan(*), Jiachen Xu, Kaiyang Wang, Shiwei Wu, Chunxia Zhao. A Travelable Area Boundary Dataset for Visual Navigation of Field Robots. Scientific Data, 2025, 12:164."
+        ],
+        [
+          "[8] Di Hu, Xia Yuan(*), Huiying Xi, Jie Li, Zhenbo Song, Fengchao Xiong, Kai Zhang, and Chunxia Zhao. Road Structure Inspired UGV-Satellite Cross-View Geo-Localization. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing. 2024, 17:16767-16786."
+        ],
+        [
+          "[9] Xia Yuan, Xinyi Wu, Yanchao Cui, Chunxia Zhao. RGB-D Road Segmentation Based on Cross-Modality Feature Maintenance and Encouragement. IET Intelligent Transport Systems. 2024, 18:1355-1368."
+        ],
+        [
+          "[10] Haoyan Ma, Xiang Li, Xia Yuan(*), Chunxia Zhao. Two-phase Self-supervised Pretraining for Object Re-identification. Knowledge-Based Systems, 2023, 261:110220."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "参与编写专著：《人工智能-智能机器人》，电子工业出版社，2020"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请发明专利39件，已授权24件。"
+        ],
+        [
+          "登记软件著作权6件。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲本科生课程：人工智能与智能机器人，智能科学技术导论。"
+        ],
+        [
+          "主讲研究生课程：智能机器人系统与设计。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "（1）指导硕士研究生30余人，协助指导博士研究生8人。"
+        ],
+        [
+          "毕业生去向：华为、腾讯、大疆创新、字节跳动、海思半导体、比亚迪、荣耀、拼多多、海康威视、大华、东方财富、华泰证券、美团、国家教育部、省厅部门等。"
+        ],
+        [
+          "（2）指导学生竞赛所获主要奖项："
+        ],
+        [
+          "“挑战杯”全国大学生课外学术科技作品竞赛“揭榜挂帅”专项赛全国总决赛特等奖。"
+        ],
+        [
+          "“挑战杯”全国大学生课外学术科技作品竞赛“人工智能+”专项赛全国总决赛一等奖。"
+        ],
+        [
+          "中国研究生人工智能创新大赛一等奖。"
+        ],
+        [
+          "中国研究生数学建模竞赛一等奖。"
+        ],
+        [
+          "全国人工智能应用场景创新挑战赛全国总决赛一等奖。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月23日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIEoVKmLQHVAtLEJlm!-sI7D6Quj91LrKkMwCG6UKRyK",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=YinaPRmVEwhKsKWY5F4cBA==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

@@ -1,0 +1,148 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "马义中",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1201 管理科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "马义中"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1964年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南泌阳"
+        },
+        {
+          "label": "民 族",
+          "value": "回族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yzma-2004@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学经济管理学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "84303268"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "质量管理与质量工程（统计过程控制、稳健参数设计等）。有志于从事上述研究方向的学子们可email或电话联系。 1、质量管理与质量工程"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "管理科学与工程学科带头人； 中国管理科学与工程学会常务理事； 美国质量协会（ASQ)成员； 中国质量协会理事； 全国六西格玛推进委员会，专家委员会成员。"
+        ],
+        [
+          "编著的学术专著《复杂产品的质量控制理论与方法》获江苏省第十七届哲学社会科学优秀成果奖二等奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、国家自然科学基金重点项目“基于全生命周期质量工程理论与方法”（71931006），研究周期2020.1.1---2014.12.31;"
+        ],
+        [
+          "2. 国家自然科学基金面上项目“基于计算试验的质量设计的理论和应用研究”（71871119），研究周期2019.1.1-2022.12.31"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "多年来一直从事质量工程、质量管理等相关领域的研究，在《European Journal of Operational Research》、《International Journal of Production Research》、《Quality and Reliability Engineering International》、《Structrual Multidisciplinary and Optimization》、《Computers & Industrial Engineering》、《Communications in Statistics-Theory and Method》、《Communications in Statistics-Simulation and Computation》、《管理科学学报》、《系统工程理论与实践》等国内外重要期刊上公开发表科研论文90余篇。并主持完成多项国家自然科学基金项目，其中包括国家自然科学基金重点项目、国家自然科学基金面上项目和国家自然科学基金国际合作交流项目。 部分已发表论文（*表示本人培养的博士生/硕士生） [1] Liping Liu*, Miaomiao Yu, Yizhong Ma, Yiliu Tu, Economic and economic-statistical design of X-bar control chart for two-unit series system with condition-based maintenance, European Journal of Operational Research, 226(3): 491-499, 2013 (SCI) [2] Liping Liu*, Yizhong Ma, Yiliu Tu, Multivariate setup adjustment with fixed adjustment cost, International Journal of Production Research, 51(5): 1392-1404, 2013 (SCI) [3] Xiaojian Zhou*, Yizhong Ma, Yiliu Tu, Ying Feng, Ensemble of surrogates for dual response surface modeling in robust parameter design, Quality and Reliability Engineering International, 29(2): 173-197, 2013(SCI) [4] Linhan Ouyang*, Yizhong Ma, Jai-hyun Byun, An integrative loss function approach to multi‐response optimization, Quality and Reliability Engineering International, doi: 10.1002/qre.1571, 2013(SCI) [5] Xiaojian Zhou*, Yizhong Ma, A study on SMO algorithm for solving ε-SVR with non-PSD kernels, Communications in Statistics - Simulation and Computation, 42(10): 2175-2196, 2013(SCI) [6] Haisong Deng*, Wenze Shao, Yizhong Ma, Zhihui Wei, Bayesian metamodeling for computer experiments using the Gaussian kriging models, Quality and Reliability Engineering International, 28(4): 455-466, 2012(SCI) [7] Wenze Shao, Haisong Deng*, Yizhong Ma, Zhihui Wei, Extended Gaussian kriging for computer experiments in engineering design, Engineering with Computers, 28(2): 161-178, 2012(SCI) [8] Haisong Deng*, Yizhong Ma, Wenze Shao, Yiliu Tu, A Bayesian meta-modeling approach for Gaussian stochastic process models using a noninformative prior, Communications in Statistics-Theory and Method, 41(5): 829-850, 2012(SCI) [9] Xiaojian Zhou*, Yizhong Ma, Xufang Li, Ensemble of surrogates with recursive arithmetic average, Structrual Multidisciplinary and Optimization, 44(5): 651-671, 2011 (SCI) [10] Zhiqiang Cheng*, Yizhong Ma, Jing Bu, Variance shifts identification model of bivariate process based on LS-SVM pattern recognizer, Communications in Statistics-Simulation and Computation, 40(2): 286-296, 2011(SCI) [11] 欧阳林寒*，马义中，汪建均，吴锋，基于熵权理论与双响应曲面的稳健设计，管理工程学报，第28卷， 第2期，191-196页， 2014 [12] 顾晓光*，马义中，汪建均，吴锋，多元质量特性的满意参数设计，控制与决策，第29卷， 第6期，1064-1070页， 2014 [13] 欧阳林寒*，马义中，刘利平，汪建均，基于改进贝叶斯方法的稳健性设计建模技术，计算机集成制造系统，第19卷，第8期，1967-1974页，2013 (EI) [14] 马义中，汪建均，苏国进，动态多响应系统的稳健参数设计，系统工程理论与实践，第32卷，第8期，1831-1840页，2012 (国家自然科学基金委管理学部指定A类重要期刊） [15] 马义中，田甜，刘利平，自相关过程协方差阵的残差MEWMA控制图，系统工程学报，第27卷，第2期，279-286页，2012(国家自然科学基金委管理学部指定A类重要期刊） [16] 刘利平*，马义中, 多变量过程的边界调整策略，系统工程理论与实践，第30卷，第3期，538-542页，2010(国家自然科学基金委管理学部指定A类重要期刊） [17] 刘利平*，马义中, 周晓剑, 汪建均，基于序贯蒙特卡洛法的自相关过程控制，高技术通讯，第20卷，第6期，647-650页，2010 (EI) [18] 邓海松*，马义中，邵文泽, 基于非信息超先验的Bayesian Kriging元建模算法，系统工程与电子技术, 第32卷, 第11期, 2341-2345页, 2010 (EI) [19] 邓海松*，马义中，邵文泽，基于多层稀疏先验的回归样条变量选择算法，系统工程与电子技术，第32卷，第12期，2725-2729页，2010 (EI) [20] 周晓剑*，马义中，朱嘉钢，刘利平， 汪建均，求解非半正定核Huber-支持向量回归机问题的序列最小最优化算法研究，控制理论与应用，第27卷，第9期，1178–1184页，2010 (EI)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1.编著研究生教材《试验设计分析与改进》，科学出版社，2023年6月"
+        ],
+        [
+          "2.编著学术专著《复杂产品的质量控制理论与方法》，科学出版社，2021年9月"
+        ],
+        [
+          "3. 编著研究生教材《现代质量工程》，科学出版社，2018年9月"
+        ],
+        [
+          "4.编著精品教材《质量管理学》（第二版），机械工业出版社，2019.7"
+        ],
+        [
+          "5.译《组织自我评价》，中国标准出版社，2006。8"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年10月17日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=IcvaImI9pv7zCFLSq3QCBg==&yxsh=gjNoFncFP1g=&zydm=KeRlTJb2UC8="
+}

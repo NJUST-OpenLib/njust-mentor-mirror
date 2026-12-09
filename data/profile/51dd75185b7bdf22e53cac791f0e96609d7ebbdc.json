@@ -1,0 +1,463 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李盎",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0702 物理学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李盎"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "菏泽"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liang2100@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.09 - 至今，南京理工大学，教授"
+        ],
+        [
+          "2018.09 - 2019.09，德国马克斯普朗克研究所（马普所），博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.09 - 2018.06，天津大学，博士研究生"
+        ],
+        [
+          "2012.09 - 2014.06，天津大学，硕士研究生"
+        ],
+        [
+          "2008.09 - 2012.06，中国石油大学（华东），本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2016年 博士研究生国家奖学金"
+        ],
+        [
+          "2016年 天津大学博士生论坛“优秀报告奖”"
+        ],
+        [
+          "2017年 天津大学优博基金"
+        ],
+        [
+          "2019年 南京理工大学“青年拔尖人才选聘计划”获得者"
+        ],
+        [
+          "2023年 江苏省“333”高层次人才"
+        ],
+        [
+          "2023年 天津市自然科学奖一等奖"
+        ],
+        [
+          "2024年 江苏省优秀青年基金"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "任江苏省颗粒学会能源颗粒专业委员会委员"
+        ],
+        [
+          "SCI一区期刊 Chinese Chemical Letters‌iversity‌ 青年编委"
+        ],
+        [
+          "SCI期刊 Transactions of Tianjin University‌ 青年编委"
+        ],
+        [
+          "江苏苏泽环保能源公司技术顾问"
+        ],
+        [
+          "上海汉傲科技有限公司技术顾问"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家级项目："
+        ],
+        [
+          "(1) 二氧化碳光还原催反应中载流子行为限制步骤的定量研究与整体优化"
+        ],
+        [
+          "国家自然科学基金（青年科学基金项目, 22008121），30万，项目负责人"
+        ],
+        [
+          "(2) 基于传质优化的高效光催化二氧化碳全还原反应的实现与机制研究"
+        ],
+        [
+          "国家自然科学基金（面上基金项目,22378204），50万，项目负责人"
+        ],
+        [
+          "省部级项目："
+        ],
+        [
+          "（1）光催化二氧化碳还原反应中微观“三传一反”过程强化及其机理研究"
+        ],
+        [
+          "江苏省自然科学基金（优秀青年基金项目），50万，项目负责人"
+        ],
+        [
+          "（2）高熵金属氧化物光热化学循环直接分解水制氢前沿技术"
+        ],
+        [
+          "科技部重点专项（2023YFB4004800），300万，项目骨干"
+        ],
+        [
+          "（3）光催化CO2 全还原过程中微观传质的机制研究，"
+        ],
+        [
+          "省部共建煤炭高效利用与绿色化工国家重点实验室（2023YFB4004800），6万，项目骨干"
+        ],
+        [
+          "市级项目："
+        ],
+        [
+          "(1) 超疏水材料在二氧化碳光还原反应中的应用"
+        ],
+        [
+          "南京留学人员科技创新项目（AD41979）3万，项目负责人"
+        ],
+        [
+          "校级项目："
+        ],
+        [
+          "(1) 光催化反应中载流子行为的整体优化"
+        ],
+        [
+          "校自主科研专项（“杰青 /优青”培育专项，30920021307），20万，项目负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Three-Phase Photocatalysis for the Enhanced Selectivity and Activity of CO2 Reduction on Hydrophobic Surface"
+        ],
+        [
+          "Ang Li, Qian Cao, Guangye Zhou, Bernhard V. K. J. Schmidt, Wenjin Zhu, Xintong Yuan, Hailing Huo, Jinlong Gong*, Markus Antonietti*, Angew. Chem. Int. Ed., 2019, 58, 14549-14555"
+        ],
+        [
+          "(SCI一区，IF = 12.959) (VIP 论文) (ESI 热点论文）"
+        ],
+        [
+          "[2] Adjusting the Reduction Potential of Electrons by Quantum Confinement for Selective Photoreduction of CO2 to Methanol"
+        ],
+        [
+          "Ang Li, Tuo Wang, Chengcheng Li, Zhiqi Huang, Zhibin Luo, Jinlong Gong*, Angew. Chem. Int. Ed., 2019, 58, 3804-3808"
+        ],
+        [
+          "(SCI一区，IF = 12.959)"
+        ],
+        [
+          "[3] Rational Design of Yolk-shell Nanostructures for Photocatalysis"
+        ],
+        [
+          "Ang Li, Wenjin Zhu, Chengcheng Li, Tuo Wang, Jinlong Gong*,"
+        ],
+        [
+          "Chem. Soc. Rev. 2019, 48, 1874-1907"
+        ],
+        [
+          "(SCI一区，IF = 42.846) (封面论文) (ESI高被引论文)"
+        ],
+        [
+          "[4] Thin Heterojunctions and Spatially Separated Cocatalysts to Simultaneously Reduce Bulk and Surface Recombination in Photocatalysts"
+        ],
+        [
+          "Ang Li, Xiaoxia Chang, Zhiqi Huang, Chengcheng Li, Yijia Wei, Lei Zhang, Tuo Wang, and Jinlong Gong*, Angew. Chem. Int. Ed., 2016, 55, 13734-13738"
+        ],
+        [
+          "(SCI一区，IF = 12.959) (封面论文) (Highlighted by \"Materials Views\": \"Synergism of Thin Heterojunctions and Spatially Separated Cocatalysts for Solar Water Splitting,” October 12, 2016)"
+        ],
+        [
+          "[5] Tunable Syngas Production from Photocatalytic CO2 Reduction with Mitigated Charge Recombination Driven by Spatially Separated Cocatalysts"
+        ],
+        [
+          "Ang Li+, Tuo Wang+, Xiaoxia Chang, Zhi-Jian Zhao, Chengcheng Li, Zhiqi Huang, Piaoping Yang, Guangye Zhou, and Jinlong Gong*, Chem. Sci., 2018, 9, 5334 - 5340."
+        ],
+        [
+          "(SCI一区，IF = 9.346) (封面论文) (热点文章) (Highlighted by \"Chemistry World\": \"Carbon dioxide recycling on the ball,” June 14, 2018)"
+        ],
+        [
+          "[6] Spatial Separation of Oxidation and Reduction Co-catalysts for Efficient Charge Separation: Pt@TiO2@MnOx Hollow Spheres for Photocatalytic Reactions"
+        ],
+        [
+          "Ang Li, Tuo Wang, Xiaoxia Chang, Weiting Cai, Peng Zhang, Jijie Zhang, and Jinlong Gong*, Chem. Sci., 2016, 7, 890–895"
+        ],
+        [
+          "(SCI一区，IF = 9.346) (封面论文) (Highlighted by \"Materials Views\": \"Novel Photocatalytic System with Remarkably High Activity,” January 11, 2016) (Highlighted by \"Chemical & Engineering News\": \"Fine Control of Catalyst Structure,” January 18, 2016, p. 32-33)"
+        ],
+        [
+          "[7] Gold Nanorod@TiO2 Yolk-shell Nanostructures for Visible-Light-Driven Photocatalytic Oxidation of Benzyl Alcohol"
+        ],
+        [
+          "Ang Li, Peng Zhang, Xiaoxia Chang, Weiting Cai, Tuo Wang, and Jinlong Gong*, Small, 2015, 11, 1892-1899"
+        ],
+        [
+          "(SCI一区，IF = 11.459) (封面论文) (Highlighted by \"Materials Views China\": “金纳米棒@二氧化钛空心核壳结构的醇类可见光光氧化催化剂,” January 16, 2015)"
+        ],
+        [
+          "[8] Double-shelled Cu2O/MnOx mesoporous hollow structure for CO2 photoreduction with enhanced stability and activity"
+        ],
+        [
+          "Hailing Huo, Dong Liu, Hao Feng, Zhihong Tian, Xuan Liu and Ang Li*, Nanoscale, 2020, 12, 13912–13917"
+        ],
+        [
+          "(SCI一区，IF = 6.895)"
+        ],
+        [
+          "[9] Surviving High Temperature Calcination: ZrO2-induced Hematite Nanotubes for Photoelectrochemical Water Oxidation"
+        ],
+        [
+          "Chengcheng Li, Ang Li, Zhibin Luo, Jijie Zhang, Xiaoxia Chang, Zhiqi Huang, Tuo Wang*, and Jinlong Gong*, Angew. Chem. Int. Ed., 2017, 56, 4150-4155"
+        ],
+        [
+          "(SCI一区，IF = 12.959) (封面论文)"
+        ],
+        [
+          "[10] The Electronic Effect between Neighboring Zn/Co Monomers Boosts CO2 Electroreduction"
+        ],
+        [
+          "Wenjin Zhu, Lei Zhang, Sihang Liu, Ang Li, Xintong Yuan, Congling Hu, Gong Zhang, Wanyu Deng, Ketao Zang, Jun Luo, Zhi-Jian Zhao, and Jinlong Gong*, Angew. Chem. Int. Ed., 2020, 59, 12664-12668"
+        ],
+        [
+          "(SCI一区，IF = 12.959)"
+        ],
+        [
+          "[11] Collapsed Polymer-directed Synthesis of Multicomponent Coaxial- like Nanostructures"
+        ],
+        [
+          "Zhiqi Huang, Yijing Liu, Qian Zhang, Xiaoxia Chang, Ang Li, Lin Deng, Chenglin Yi, Yang Yang, Niveen M. Khashab, Jinlong Gong*, and Zhihong Nie*, Nature Commun., 2016, 7, 12147"
+        ],
+        [
+          "(SCI一区，IF = 12.121)"
+        ],
+        [
+          "[12] Synergism of Geometric Construction and Electronic Regulation: 3D Se-(NiCo)Sx/(OH)x Nanosheets for Highly Efficient Overall Water Splitting"
+        ],
+        [
+          "Congling Hu, Lei Zhang, Zhi-Jian Zhao, Ang Li, and Jinlong Gong*, Adv. Mater., 2018, 30, 1705538"
+        ],
+        [
+          "(SCI一区，IF = 27.398) (封面论文)"
+        ],
+        [
+          "[13] Promoted Fixation of Molecular Nitrogen with Surface Oxygen Vacancies on Plasmon-Enhanced TiO2 Photoelectrodes"
+        ],
+        [
+          "Chengcheng Li, Tuo Wang, Zhi-Jian Zhao, Weimin Yang, Jianfeng Li, Ang Li, Zhilin Yang, Geoffrey A. Ozin, and Jinlong Gong*, Angew. Chem. Int. Ed., 2018, 57, 5278-5282"
+        ],
+        [
+          "(SCI一区，IF = 12.959) (封面论文)"
+        ],
+        [
+          "[14] Enhanced Surface Reaction Kinetics and Charge Separation of p-n Heterojunction Co3O4/BiVO4 Photoanodes"
+        ],
+        [
+          "Xiaoxia Chang, Tuo Wang, Peng Zhang, Jijie Zhang, Ang Li, and Jinlong Gong*, J. Am. Chem. Soc., 2015, 137, 8356-8359"
+        ],
+        [
+          "(SCI一区，IF = 14.612) (ESI高被引论文)"
+        ],
+        [
+          "[15] Fabrication of Porous Nanoflake BiMOx (M=W, V, and Mo) Photoanodes via Hydrothermal Anion Exchange"
+        ],
+        [
+          ".Jijie Zhang, Tuo Wang, Xiaoxia Chang, Ang Li, and Jinlong Gong*, Chem. Sci., 2016, 7, 6381-6386"
+        ],
+        [
+          "(SCI一区，IF = 9.346) (封面论文)"
+        ],
+        [
+          "[16] Mesoporous Anatase TiO2 Nanocups with Plasmonic Metal Decoration for Highly Active Visible-light Photocatalysis"
+        ],
+        [
+          "Jianwei Lu, Peng Zhang, Ang Li, Fengli Su, Tuo Wang, Yuan Liu, and Jinlong Gong*, Chem. Commun., 2013, 49, 5817-5819"
+        ],
+        [
+          "(SCI二区，IF = 5.996) (封面论文)"
+        ],
+        [
+          "[17] Controllable Synthesis of Nanotube-type Graphitic C3N4 and Their Visible-light Photocatalytic and Fluorescent Properties"
+        ],
+        [
+          "Shengping Wang, Changjiang Li, Tuo Wang, Peng Zhang, Ang Li, Rui Lv, and Jinlong Gong*, J. Mater. Chem. A, 2014, 2, 2885-2890"
+        ],
+        [
+          "(SCI一区，IF = 11.301) (封面论文)"
+        ],
+        [
+          "[18] Morphological and Compositional Design of Pd-Cu Bimetallic Nanocatalysts with Controllable Product Selectivity towards CO2 Electroreduction"
+        ],
+        [
+          "Wenjin Zhu, Lei Zhang, Piaoping Yang, Xiaoxia Chang, Hao Dong, Ang Li, Congling Hu, Zhiqi Huang, Zhi-Jian Zhao, and Jinlong Gong*, Small, 2018, 14, 1703314"
+        ],
+        [
+          "(SCI一区，IF = 11.459) (封面论文)"
+        ],
+        [
+          "[19] Spatial Control of Cocatalysts and Elimination of Interfacial Defects towards Efficient and Robust CIGS Photocathodes for Visible-light Driven Water Splitting"
+        ],
+        [
+          "Mengxin Chen, Yang Liu, Chengcheng Li, Ang Li, Xiaoxia Chang, Wei Liu, Yun Sun, Tuo Wang*, and Jinlong Gong*, Energy Environ. Sci., 2018, 11, 2025-2034"
+        ],
+        [
+          "(SCI一区，IF = 30.289) (封面论文)"
+        ],
+        [
+          "[20] WO3 Photoanodes with Controllable Bulk and Surface Oxygen Vacancies for Photoelectrochemical Water Oxidation"
+        ],
+        [
+          "Jijie Zhang, Xiaoxia Chang, Chengcheng Li, Ang Li, Shanshan Liu, Tuo Wang, and Jinlong Gong*, J. Mater. Chem. A, 2018, 6, 3350-3354"
+        ],
+        [
+          "(SCI一区，IF = 11.301) (封面论文)"
+        ],
+        [
+          "[21] Homogeneous Cu2O p-n junction Photocathodes for Solar Water Splitting,"
+        ],
+        [
+          "Tuo Wang, Yijia Wei, Xiaoxia Chang, Chengcheng Li, Ang Li, Shanshan Liu, Jijie Zhang, and Jinlong Gong*, Appl. Catal. B, 2018, 226, 31-37"
+        ],
+        [
+          "(SCI一区，IF = 16.683)"
+        ],
+        [
+          "[22] Photoelectrochemical CO2 Reduction to Adjustable Syngas on Grain-boundary-mediated a-Si/TiO2/Au Photocathodes with Low Onset Potentials"
+        ],
+        [
+          "Chengcheng Li, Tuo Wang, Bin Liu, Mengxin Chen, Ang Li, Minyong Du, Hui Wang, Shengzhong Frank Liu, and Jinlong Gong*, Energy Environ. Sci., 2019, 12, 923-928"
+        ],
+        [
+          "(SCI一区，IF = 30.289) (封面论文)"
+        ],
+        [
+          "[23] Hollow Spherical Titanium Dioxide Nanoparticles for Energy and Environmental Applications"
+        ],
+        [
+          "Peng Zhang, Ang Li, and Jinlong Gong*, Particuology, 2015, 22, 13-23"
+        ],
+        [
+          "(SCI三区，IF = 2.787)"
+        ],
+        [
+          "[24] Pt modified TiO2/NiO pn junction with enhanced surface reaction and charge separation for efficient photocatalytic hydrogen evolution"
+        ],
+        [
+          "Zikun Liang, Bo Ouyang, Tongyu Wang, Xuan Liu, Hailing Huo, Dong Liu, Hao Feng, Jingjing Ma, Kaiming Deng*, Ang Li*, Erjun Kan, Int. J. Hydrog. Energy, 2022, 47, 10868-10876"
+        ],
+        [
+          "(SCI二区，IF = 7.139)"
+        ],
+        [
+          "[25] Enhancement of Mass and Charge Transfer during Carbon Dioxide Photoreduction by Enhanced Surface Hydrophobicity without a Barrier Layer"
+        ],
+        [
+          "Xuan Liu, Chengxi Huang, Bo Ouyang, Yongping Du, Boyu Fu, Zhengwei Du,Qiang Ju, Jingjing Ma, Ang Li*, Erjun Kan*, Chem. Eur. J., 2022, e202201034"
+        ],
+        [
+          "(SCI二区，IF = 5.236)"
+        ],
+        [
+          "[26] Enabling High Loading in Single-Atom Catalysts on Bare Substrate with Chemical Scissors by Saturating the Anchoring Sites"
+        ],
+        [
+          "Ang Li*, Erjun Kan*, Shuangming Chen, Zhengwei Du, Xuan Liu, Tongyu Wang, Wenjin Zhu, Hailing Huo, Jingjing Ma, Dong Liu, Li Song,* Hao Feng, Markus Antonietti, and Jinlong Gong*, Small, 2022, 2200073"
+        ],
+        [
+          "(SCI一区，IF = 15.153)"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月6日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOpsmml6Ha1B3WKhWbUVF9ivSEqgaWAHS-ejUZAi1B-l",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=e28JtZV4NNL8NSqVD1tYrQ==&yxsh=NdvS6jFHEMk=&zydm=us2YWEyBrnc="
+}

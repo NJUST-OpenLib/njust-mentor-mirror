@@ -1,0 +1,98 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陆继根*",
+  "yxsh": "102",
+  "college": "环境与生物工程学院",
+  "discipline": "0830 环境科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陆继根*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1972年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏兴化市"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "行政职务",
+          "value": "处长"
+        },
+        {
+          "label": "Email",
+          "value": "lujigen@jshb.gov.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "江苏省环境保护厅"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210036"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市江东北路176号"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-86266029"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "083002|环境工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2018年5月14日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=tMwyfAKsFt4=&yxsh=RbLgfe3wnYE=&zydm=2s6FlpXG84M="
+}

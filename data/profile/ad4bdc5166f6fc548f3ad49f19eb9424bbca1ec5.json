@@ -1,0 +1,281 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陈漪恺",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0803 光学工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈漪恺"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年10月"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系总支书记"
+        },
+        {
+          "label": "Email",
+          "value": "ykchen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "纳米光子学，表面等离激元学，显微成像系统开发，光谱测试与表征"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017-至今 南京理工大学 理学院"
+        ],
+        [
+          "2015-2016 华盛顿大学 化学系"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010-2015 博士， 中国科学技术大学 光学"
+        ],
+        [
+          "2006-2010 学士， 哈尔滨工业大学 光电信息科学与技术"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2018年江苏省“双创计划”"
+        ],
+        [
+          "2015年中科院院长奖"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金-青年基金（11804161），项目负责人，2018.1-2021.12. 结题"
+        ],
+        [
+          "江苏省自然科学基金-青年基金（BK20170818），项目负责人，2017.1-2019.7. 结题"
+        ],
+        [
+          "先进固体激光工业和信息化部重点实验室-开放项目（30918014115），项目负责人，2018.7-2019.12. 结题"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Z. Wang, Y. Chen, W. Sun, J. Li, X. An, and Z. Shen, Optical Materials 148, 114863 (2024)."
+        ],
+        [
+          "W. Sun, Y. Chen, X. Liu, J. Li, Z. Wang, S. Zhu, and Z. Shen, Applied Physics Express 16, 122001 (2023)."
+        ],
+        [
+          "J. Li, Z. Wei, and Y. Chen, Applied Physics Letters 123 (2023)."
+        ],
+        [
+          "Y. Chen, Z. Fan, and D. Zhang, ACS Photonics 10, 1608-1617 (2023)."
+        ],
+        [
+          "Z. Wei, Y. Chen, J. Li, Z. Wang, X. Wu, J. Zheng, X. Liu, W. Lan, Y. Song, Z. Shen, and Q. Fu, Review of Scientific Instruments 94, 043101 (2023)."
+        ],
+        [
+          "W. Kan, C. Tian, and Y. Chen, Frontiers in Physics 10 (2022)."
+        ],
+        [
+          "Z. Shen, H. D. Yu, L. Zhang, and Y. K. Chen, Optics letters 47, 5068-5071 (2022)."
+        ],
+        [
+          "Y. Chen, Z. Kong, W. Sun, J. Liang, J. Xing, S. Lin, S. Zhu, H. Zhang, Z. Shen, and J. Lu, Optics Express 30, 34510 (2022)."
+        ],
+        [
+          "Y. Chen, Z. Kong, W. Sun, H. Zhang, S. Zhu, Z. Shen, and J. Lu, Journal of Anqing Normal University（Natural Science Edition） 22, 28-34 (2022)."
+        ],
+        [
+          "Y. Chen, Z. Kong, F. Chen, B. Ding, L. Zhang, S. Cui, and H. Zhang, Applied Optics 60, 6155 (2021)."
+        ],
+        [
+          "R. Wang, S. Zhu, Y. Chen, H. Huang, Z. Li, and Y. Cai, Optics letters 45, 1874-1877 (2020)."
+        ],
+        [
+          "Y. Chen, S. Zhu, W. Kan, F. Chen, L. Zhang, B. Ding, and Z. Shen, Results in Physics 16, 102938 (2020)."
+        ],
+        [
+          "Y. Chen, L. Zhang, B. Ding, and F. Chen, Results in Physics 17, 103030 (2020)."
+        ],
+        [
+          "Y. Chen, W. Kan, S. Zhu, F. Chen, L. Zhang, B. Ding, Z. Shen, and K. Liu, Optics Communications 475, 126290 (2020)."
+        ],
+        [
+          "Y. Chen, and Z. Shen, Nanophotonics 9, 235-243 (2019)."
+        ],
+        [
+          "D. Zhang, D. Qiu, Y. Chen, R. Wang, L. Zhu, P. Wang, H. Ming, R. Badugu, U. Stella, E. Descrovi, and J. R. Lakowicz, The Journal of Physical Chemistry C 123, 1413-1420 (2018)."
+        ],
+        [
+          "J. Wang, H. Huang, Y. Chen, H. Wang, S. Zhu, Z. Li, and Y. Cai, Opt Express 26, 25974-25988 (2018)."
+        ],
+        [
+          "A. Francis, K. Berry, Y. Chen, B. Figueroa, and D. Fu, PloS one 12, e0178750 (2017)."
+        ],
+        [
+          "B. Figueroa, Y. Chen, K. Berry, A. Francis, and D. Fu, Analytical chemistry (2017)."
+        ],
+        [
+          "C. Liu, C. Zhang, H. Wang, Y. Chen, X. Lei, D. Zhang, Y. Lu, and P. Wang, Journal of Optics 17, 085001 (2015)."
+        ],
+        [
+          "L. Zhu, D. Zhang, X. Wang, Y. Chen, D. Qiu, P. Wang, and H. Ming, Applied Optics 53, 6091 (2014)."
+        ],
+        [
+          "D. Zhang, R. Badugu, Y. Chen, S. Yu, P. Yao, P. Wang, H. Ming, and J. R. Lakowicz, Nanotechnology 25, 145202 (2014)."
+        ],
+        [
+          "H. Xia, Y. Chen, G. Yang, G. Zou, Q. Zhang, D. Zhang, P. Wang, and H. Ming, ACS applied materials & interfaces 6, 15466-15471 (2014)."
+        ],
+        [
+          "D. Qiu, D. Zhang, Y. Chen, L. Zhu, L. Han, P. Wang, H. Ming, R. Badugu, and J. R. Lakowicz, Optics letters 39, 4341-4344 (2014)."
+        ],
+        [
+          "W. Hu, Y. Chen, H. Jiang, J. Li, G. Zou, Q. Zhang, D. Zhang, P. Wang, and H. Ming, Advanced materials 26, 3136-3141 (2014)."
+        ],
+        [
+          "L. Han, D. Zhang, Y. Chen, R. Wang, L. Zhu, P. Wang, H. Ming, R. Badugu, and J. R. Lakowicz, Appl Phys Lett 104, 061115 (2014)."
+        ],
+        [
+          "Y. Chen, D. Zhang, L. Zhu, R. Wang, P. Wang, H. Ming, R. Badugu, and J. R. Lakowicz, Optica 1, 407-413 (2014)."
+        ],
+        [
+          "Y. Chen, D. Zhang, L. Zhu, Q. Fu, R. Wang, P. Wang, H. Ming, R. Badugu, and J. R. Lakowicz, Physical chemistry chemical physics : PCCP 16, 25523-25530 (2014)."
+        ],
+        [
+          "Y. Chen, D. Zhang, D. Qiu, L. Zhu, S. Yu, P. Yao, P. Wang, H. Ming, R. Badugu, and J. R. Lakowicz, Laser & photonics reviews 8, 933-940 (2014)."
+        ],
+        [
+          "X. Wang, D. Zhang, Y. Chen, L. Zhu, W. Yu, P. Wang, P. Yao, H. Ming, W. Wu, and Q. Zhang, Applied Physics Letters 102, 031103 (2013)."
+        ],
+        [
+          "Q. Fu, D. Zhang, Y. Chen, X. Wang, L. Han, L. Zhu, P. Wang, and H. Ming, Applied Physics Letters 103, 041122 (2013)."
+        ],
+        [
+          "Y. Chen, D. Zhang, L. Han, X. Wang, L. Zhu, P. Wang, and H. Ming, Appl Opt 52, 8117-8121 (2013)."
+        ],
+        [
+          "Y. Chen, D. Zhang, L. Han, G. Rui, X. Wang, P. Wang, and H. Ming, Optics letters 38, 736-738 (2013)."
+        ],
+        [
+          "D. G. Zhang, Q. Fu, M. F. Yi, X. X. Wang, Y. K. Chen, P. Wang, Y. H. Lu, P. J. Yao, and H. Ming, Plasmonics 7, 309-312 (2012)."
+        ],
+        [
+          "D. G. Zhang, Q. Fu, X. X. Wang, Y. K. Chen, P. Wang, and H. Ming, Journal of Optics 14, 015003 (2012)."
+        ],
+        [
+          "Q. Fu, D. G. Zhang, M. F. Yi, X. X. Wang, Y. K. Chen, P. Wang, and H. Ming, Journal of Optics 14, 085001 (2012)."
+        ],
+        [
+          "Y. K. Chen, D. G. Zhang, X. X. Wang, C. Liu, P. Wang, and H. Ming, Nanotechnology 23, 475202 (2012)."
+        ],
+        [
+          "D. Zhang, Q. Fu, M. Yi, X. Wang, Y. Chen, P. Wang, and H. Ming, Plasmonics 7, 209-214 (2011)."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "现持有发明专利授权书10余项"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年3月25日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=kZPENG3PSdr9dC5Exn7Zwg==&yxsh=NdvS6jFHEMk=&zydm=Teq9QL5fm90="
+}

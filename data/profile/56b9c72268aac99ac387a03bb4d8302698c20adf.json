@@ -1,0 +1,390 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "苏铓",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0835 软件工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "苏铓"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "内蒙古翁牛特旗"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "军事学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "sumang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫路200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0835|软件工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "隐私保护、国密算法安全实现与测评、软件安全、云计算安全"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "云计算、边缘计算环境下的访问控制、代理重加密、隐私保护等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2015-至今 南京理工大学计算机科学与工程学院 讲师、副教授、教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009年08月-2014年12月 西安电子科技大学 密码学 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "获奖:"
+        ],
+        [
+          "[1]第三届全国高等教师教学创新大赛 一等奖"
+        ],
+        [
+          "[2]第七届全国高校青年教师教学竞赛 二等奖"
+        ],
+        [
+          "[3]第三届江苏省高校教学创新大赛特等奖"
+        ],
+        [
+          "[4]第五届江苏省高校青年教师教学竞赛特等奖"
+        ],
+        [
+          "[5]泽山育才基金 教学新秀奖"
+        ],
+        [
+          "[6]2021年江苏省高校微课教学比赛 二等奖"
+        ],
+        [
+          "[7]2022年度南京理工大学教学成果特等奖"
+        ],
+        [
+          "[8]2022年 第二届教学创新大赛选拔赛 特等奖"
+        ],
+        [
+          "[9]2021年江苏省高校微课教学比赛校赛 二等奖"
+        ],
+        [
+          "[10]2020年度 第三届江苏省本科高校青年教师教学竞赛选拔赛 一等奖"
+        ],
+        [
+          "[11]2020年度 首届教师教学创新大赛校级选拔赛 二等奖"
+        ],
+        [
+          "[12]南京理工大学教学成果一等奖"
+        ],
+        [
+          "[13]2018年 “兰杉杯”青年教师教学明星赛 一等奖"
+        ],
+        [
+          "[14]2016年度 南京理工大学青年教师讲课竞赛 一等奖"
+        ],
+        [
+          "[15]2017-2018年度考核优秀、2015-2016年度考核优秀"
+        ],
+        [
+          "[16] 第五届全国密码技术竞赛 三等奖（优秀指导教师）"
+        ],
+        [
+          "[17] 2021年全国大学生信息安全大赛 三等奖（指导教师）"
+        ],
+        [
+          "[18]第五届密码技术大赛 三等奖（指导教师）"
+        ],
+        [
+          "[19]第四届研究生移动终端大赛全国总决赛 二等奖 （指导教师）"
+        ],
+        [
+          "荣誉称号："
+        ],
+        [
+          "[1]2019-2020年度 南京理工大学优秀共产党员"
+        ],
+        [
+          "[2]2020年度 南京理工大学研究生优秀授课教师"
+        ],
+        [
+          "[3]2020年度南京理工大学优秀班导师"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国计算机教育学会教育专业委员会执行委员；"
+        ],
+        [
+          "中国计算机学会（CCF）会员；"
+        ],
+        [
+          "中国密码学会（CACR）会员、IEEE会员、ACM会员；"
+        ],
+        [
+          "国家自然科学基金函评专家；"
+        ],
+        [
+          "全国大学生信息安全竞赛网评专家。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、国家自然科学基金-青年基金，61702266，混合云环境下密文数据的访问控制技术研究，2018/01-2020/12"
+        ],
+        [
+          "2、江苏省自然科学基金青年基金，BK20150787，面向多要素访问控制的云端代理重加密技术研究，2015/07-2018/06"
+        ],
+        [
+          "3、教育部协同育人项目 3项"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在Information Sciences、KSII Transaction、Chinese Journal of Electronics、软件学报、电子学报、通信学报、计算机研究与发展等国内外知名期刊与TrustCom、SecureComm等有影响力的国际会议发表学术论文20余篇。"
+        ],
+        [
+          "近五年主要论文成果如下："
+        ],
+        [
+          "[1] PRTA: A Proxy Re-encryption based Trusted Authorization scheme for nodes on CloudIoT.Information Sciences, 2020, 527:533-547.(CCF B类推荐，一区，SCI)"
+        ],
+        [
+          "[2] Verifiable Privacy-preserving Scheme based on Vertical Federated Random Forest. IEEE Internet of Things Journal,2021.（一区，SCI）"
+        ],
+        [
+          "[3] A User-centric data secure creation scheme in cloud computing. Chinese Journal of Electronics.Volume 25, Issue 4, July 2016:753-760（SCI）."
+        ],
+        [
+          "[4] PreBAC: a novel Access Control scheme based Proxy Re-Encryption for cloud computing. KSII Transactions on Internet and Information Systems, 13, 5, (2019), 2754-2767.（SCI）."
+        ],
+        [
+          "[5] Access Control Policy Maintenance in IoT Based on Machine Learning. Journal of Circuits, Systems, and Computers.(2020年录用待发表,SCI源期刊)"
+        ],
+        [
+          "[6] 基于代理重加密的云数据访问授权确定性更新方案.软件学报,2020, 31(05):1563-1572."
+        ],
+        [
+          "[7] 基于代理重加密的云端多要素访问控制方案. 通信学报, 2018, 39(2): 96-104."
+        ],
+        [
+          "[8] 面向代理重加密算法的程序设计语言研究.通信学报，2018,39(6):89-97."
+        ],
+        [
+          "[9] Proxy Re-Encryption Based Multi-Factor Access Control for Ciphertext in Cloud. Journal of Shanghai Jiaotong University, 2018, 23(05):76-80."
+        ],
+        [
+          "[10] 基于代理重加密的物联网云节点授权可信更新机制[J]. 计算机研究与发展, 2018, 55(7): 1479-1487."
+        ],
+        [
+          "[11]面向移动云计算的多要素代理重加密方案，通信学报，2015.11.25，（11）：73 - 79"
+        ],
+        [
+          "[12]Resource-centric Dynamic Access Control in Cloud，2016 IEEE TrustCom/ BigData SE/ISPA，Tianjin，2016.8.23-2016.8.26 CCF C类"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请发明专利9项目，其中已经授权5项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "博士生课程：云计算安全原理与应用"
+        ],
+        [
+          "硕士生课程：Trust Computing Technologies；网络攻防技术与实践"
+        ],
+        [
+          "本科生课程：网络编程技术；数据恢复与计算机取证；信息安全技术及应用；操作系统；"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "欢迎做事认真，英语、数学较好或编程能力较强，并对网络安全感兴趣的同学与我联系！"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "在读硕士生："
+        ],
+        [
+          "2023级："
+        ],
+        [
+          "李辰豪、柏杨、李睿、李发军"
+        ],
+        [
+          "2024级："
+        ],
+        [
+          "杨星豪、张旭、许泰瑞"
+        ],
+        [
+          "毕业硕士生："
+        ],
+        [
+          "赵银艳（大华）"
+        ],
+        [
+          "梅东（熊猫电子）"
+        ],
+        [
+          "侯金鹏（硕博连读）"
+        ],
+        [
+          "臧彬"
+        ],
+        [
+          "徐玉婷"
+        ],
+        [
+          "聂冲"
+        ],
+        [
+          "黄宇煌"
+        ],
+        [
+          "刘天"
+        ],
+        [
+          "赵家雪"
+        ],
+        [
+          "吕航"
+        ],
+        [
+          "桂怡婷"
+        ],
+        [
+          "符誉宝"
+        ],
+        [
+          "朱焱"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年10月27日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPHgfCDxFftdLn9xvfkJzKVz8!Owz!kHMhGvS!s8lrH6",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=5WvNpSd98FtjxcS7c72nAQ==&yxsh=z70ppxVSQAs=&zydm=wRjd14Qd3Zc="
+}

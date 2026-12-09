@@ -1,0 +1,390 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "姚佳",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "姚佳"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1980年7月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yaojia@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向：电力电子技术，包括高增益直流电源，开关电容变换器，开关电源的建模及控制器设计。 招收硕士研究生,博士研究生，欢迎优秀学生报考。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020.7-迄今 南京理工大学 自动化学院电气工程系 副教授"
+        ],
+        [
+          "2015.12-2020.6 南京理工大学 自动化学院电气工程系 讲师，"
+        ],
+        [
+          "2005.5- 2010.5 迈瑞生物医疗电子有限公司 资深硬件研发工程师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012-2014 加州大学欧文分校 电气工程 联合培养博士"
+        ],
+        [
+          "2011-2015 东南大学 电气工程 博士研究生"
+        ],
+        [
+          "2002-2005 东南大学 测控技术与仪器 硕士"
+        ],
+        [
+          "1998-2002 东南大学 测控技术与仪器 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "优秀班导师。"
+        ],
+        [
+          "英文授课竞赛校二等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE 高级会员"
+        ],
+        [
+          "电源学会高级会员"
+        ],
+        [
+          "电源学会女科学家委员会委员"
+        ],
+        [
+          "IEEE trans. on PE, IEEE trans On Industrial Electronics等期刊审稿人"
+        ],
+        [
+          "ECCE Asia， IECON等 国际会议 分会场主席"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "部分项目如下："
+        ],
+        [
+          "•国家自然科学基金面上项目：“....高功率密度逆变器关键技术研究....”（主持）"
+        ],
+        [
+          "•国家自然科学基金青年项目：“基于通用开关耦合电感单元的PWM型高变比DC/DC变换器建模方法研究”（主持）"
+        ],
+        [
+          "•中央高校基本科研基金：“基于PWM型电力电子变换器的通用非线性组件构造及漏感动态特性分析和建模” （（主持）"
+        ],
+        [
+          "•国家自然科学基金青年项目：“低载波比大功率电压型变流器离散域建模与控制研究” （主研）"
+        ],
+        [
+          "•国家自然科学基金面上项目：“电力电子变换器输出电解电容ESR和C的非侵入式在线辨识关键技术研究” （参与）"
+        ],
+        [
+          "•“高可靠SiC固态功率控制器技术研究”（参与）"
+        ],
+        [
+          "•”射频前端电源“ （主持）"
+        ],
+        [
+          "•”计及暂态频率电压耦合特性的高比例新能源电力系统半实物模拟环境设计“ （主持）"
+        ],
+        [
+          "科技部外专专项：多端口开关电容变换器研究 （主持）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "第一作者，部分论文如下："
+        ],
+        [
+          "J. Yao*, Z. Zhang, X. Zheng and A. Ioinovici, “A Common Ground Switched Capacitor Multilevel Inverter (SCMLI) with A Low Components Count,” in IEEE Transactions on Aerospace and Electronic Systems, accepted, 2024.（SCI，一区）"
+        ],
+        [
+          "J. Yao*, X. Zheng, Z. Luo, Z. Zhang and A. Ioinovici, “A Switched Capacitor Modified Fibonacci Cell Used for a DC–AC Circuit Supplied by Solar Energy,” in IEEE Transactions on Circuits and Systems I: Regular Papers, early access, Jan. 2024, doi: 10.1109/TCSI.2023.3349184. （SCI，一区）"
+        ],
+        [
+          "J. Yao*, K. Li, K. Zheng and A. Abramovitz, \"A Unified Modeling Approach to Tapped Inductor Converters Accounting for the Leakage Inductance Effects,\" in IEEE Transactions on Power Electronics, vol. 37, no. 11, pp. 13047-13059, Nov. 2022.（SCI，一区）"
+        ],
+        [
+          "J. Yao,, Kaisheng Zheng, A. Abramovitz, Small signal model of switched inductor boost converter, IEEE trans. on power electron., 2018, DOI:10.1109/TPEL.2018.2875438 （SCI 一区）"
+        ],
+        [
+          "J. Yao*, P. Jiang, T. Lin and A. Abramovitz, \"Extension of OCC Controller for High-Voltage-Gain PFC Applications,\" in IEEE Transactions on Circuits and Systems II: Express Briefs, vol. 70, no. 9, pp. 3449-3453, Sept. 2023 （SCI，二区）"
+        ],
+        [
+          "J. Yao*, A. Abramovitz, Fast SFG Modeling of Integrated Converters，IEEE Journal of Emerging and Selected Topics in Power Electronics, 2017,5(3):1008-1019."
+        ],
+        [
+          "J. Yao*, Jiang Ping , Kaisheng Zheng, Alexander Abramovitz, \" Generalised Tapped Inductor Switcher (GTIS) approach to modelling of high-order converters, IET power electronics, vol.14, no.4, pp.775-784, Dec. 2020（SCI）"
+        ],
+        [
+          "Yao J., Abramovitz A., Smedley K.M. Analysis and design of charge pump assisted high step-up tapped inductor Sepic converter with an “Inductor-less” regenerative snubber [J]. IEEE transaction on power electron, 2015, 30(10):5565-5580（SCI 一区）"
+        ],
+        [
+          "Yao J., Abramovitz A., Smedley K.M. Steep gain bi-directional converter with a regenerative snubber [J]. IEEE transaction on power electron, 2015, 30(12): 6845-6856. （SCI 一区）"
+        ],
+        [
+          "Yao J., Abramovitz A., Zhao, J.F. el. Safe-triggering-region control scheme for suppressing cross current in static transfer switch [J]. Electric power systems research, 2015, 125:245-253. (SCI)"
+        ],
+        [
+          "J. Yao,, K. Zheng and A. Abramovitz, Dynamic Analysis of the Switched Inductor Buck Converter[C] IECON 2019 - 45th Annual Conference of the IEEE Industrial Electronics Society, Lisbon, Portugal, 2019."
+        ],
+        [
+          "J. Yao, K.W. Li, K. Zheng, A. Abramovitz \"On the Equivalence of the Switched Inductor and the Tapped Inductor Converters and its Application to Small Signal Modelling,\" in Energies, vol. 12, No.24, pp. 4806-4818, Sept. 2019."
+        ],
+        [
+          "J. Yao,, A. Abramovitz, Fast SFG Modeling of Integrated Converters，IEEE Journal of Emerging and Selected Topics in Power Electronics, 2017,5(3):1008-1019. （SCI，二区）"
+        ],
+        [
+          "Yao J., Abramovitz A., Smedley K.M. High step-up tapped inductor Sepic converter with charge pump cell [C]. 2014 ECCE conference, Pittsburgh, 2014:2303-2309. (EI)"
+        ],
+        [
+          "Yao J., Zhao, J.F., Abramovitz A.. Modeling of tapped inductor based Sepic converter by using TIS-SFG method [J]. 2015 IECON conference, Yokohama, 2015. (EI)."
+        ],
+        [
+          "指导学生部分论文、通作论文："
+        ],
+        [
+          "Luo Z, J. Yao*, Sang Y and Ioinovici A. Photovoltaic-Powered High-Performance Common-Ground Switched-Capacitor Inverter with Ultra-Wide Input Voltage Range and Constant RMS Output Voltage and Level Count[J]. IEEE Transactions on Industrial Electronics, early access （SCI，一区）"
+        ],
+        [
+          "X. Zheng, J. Yao*, Z. Xu and A. Ioinovici, “Multioutput Switched-Capacitor Multilevel Inverter With Intrinsic Elimination of the Photovoltaics Induced Leakage Current and High Boost Factor,” in IEEE Transactions on Industrial Electronics, vol. 70, no. 6, pp. 5850-5861, June 2023. （SCI，一区）"
+        ],
+        [
+          "Z. Zhang, J. Yao* and A. Ioinovici, “Switched-capacitor multilevel inverter with input source-load common ground for applications supplied by green energy,” in IEEE Transactions on Circuits and Systems II: Express Briefs, vol. 71, no. 1, pp. 186-190, Jan. 2024. （SCI，二区）"
+        ],
+        [
+          "林通、江平、姚佳*，一种基于耦合电感的零电流纹波功率因数校正变换器，电工技术学报，2022，录用。（EI）"
+        ],
+        [
+          "J. Zhang, X. Li, J. Yao*, Q. Qian and A. Ioinovici, “A Common Ground (CG) Switched Capacitor Multilevel Inverter (SCMLI) with An Additional Charge Pump Cell Fitted for Photovoltaics - Supplied Energy Systems,” 2023 25th European Conference on Power Electronics and Applications (EPE'23 ECCE Europe), Aalborg, Denmark, 2023, pp. 1-8."
+        ],
+        [
+          "Z. Luo, J. Yao*, Z. Zhang and A. Ioinovici, “Versatile Photovoltaics-Supplied Common-Ground Switched-Capacitor Multilevels Inverters with Low Total Standing Voltage,” IECON 2023- 49th Annual Conference of the IEEE Industrial Electronics Society, Singapore, Singapore, 2023, pp. 1-7."
+        ],
+        [
+          "X. Li, J. Zhang, J. Yao*, Z. Zhang and A. Ioinovici, “A Common Ground Switched-Capacitor Multilevel Inverter Using Capacitors of Small Value and Featuring a Continuous Input Current,” 2023 IEEE 3rd International Conference on Industrial Electronics for Sustainable Energy Systems (IESES), Shanghai, China, 2023, pp. 1-6."
+        ],
+        [
+          "Y. Yang, Z. Luo, M. Cui, J. Yao and B. Ji, \"A switched capacitor multilevel inverter with high power density for photovoltaic applications,\" 2024 IEEE 10th International Power Electronics and Motion Control Conference (IPEMC2024-ECCE Asia), Chengdu, China, 2024, pp. 3694-3699"
+        ],
+        [
+          "Z. Xu, J. Yao* and A. Ioinovici, “Switched-Capacitor Two-Output Multilevel Inverter (SCMLI) with Common Ground for Photovoltaic Applications,” IECON 2021 – 47th Annual Conference of the IEEE Industrial Electronics Society, Toronto, ON, Canada, 2021, pp. 1-6."
+        ],
+        [
+          "Z. Xu, X. Zheng, T. Lin, J. Yao* and A. Ioinovici, “Switched-capacitor multi-level inverter with equal distribution of the capacitors discharging phases,” in Chinese Journal of Electrical Engineering, vol. 6, no. 4, pp. 42-52, Dec. 2020"
+        ],
+        [
+          "合作导师一作论文"
+        ],
+        [
+          "Abramovitz A., Yao J., Smedley K.M.. Derivation of a family of high step-up tapped inductor Sepic converter [J]. Electronics letters, 2014, 50(22):1626-1628 (SCI)"
+        ],
+        [
+          "Abramovitz A., Yao J., Smedley K.M.. Unified modeling of PWM converters with regular or tapped inductors using TIS-SFG approach [J]. IEEE transaction on power electron, 2016, 31(2):1702-1716. (SCI)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "部分授权发明专利如下"
+        ],
+        [
+          "发明专利 《一种可拓展共地型开关电容多电平逆变器》，中国 2023103151337"
+        ],
+        [
+          "发明专利 《一种应用于开关电源的非线性电流控制器 》中国 2022116167269"
+        ],
+        [
+          "发明专利 《一种输入电流连续的共地型开关电容逆变器及其控制方法》 中国 2023103150777"
+        ],
+        [
+          "发明专利 《一种双端口多电平逆变器的控制方法》 中国 2022116167273"
+        ],
+        [
+          "发明专利 《一种通用开关电容建模模块及其建模方法》 中国 202210952831"
+        ],
+        [
+          "发明专利 《一种改进单周期PFC控制器及其控制方法》 CN201811423779.2 姚佳等"
+        ],
+        [
+          "发明专利 《一种软启动电路及方法》CN201910594735.4 姚佳等"
+        ],
+        [
+          "发明专利 《一种应用于开关电源的通用非线性建模模块及其建模方法》 CN201910834023.5 姚佳等"
+        ],
+        [
+          "发明专利 《一种具有故障环流抑制作用的固态开关切换控制方法》 201210083841.4，赵剑锋，姚佳。"
+        ],
+        [
+          "发明专利 《一种基于级联型变流器的多功能快速开关装置》201110341235.3，赵剑锋，姚佳，王梦蔚。"
+        ],
+        [
+          "发明专利 《一种基于双微处理器架构的固态开关控制系统》201210067928.2，赵剑锋，姚佳，徐海华。"
+        ],
+        [
+          "实用新型 《一种基于级联型变流器的多功能快速开关装置》201120428084.0，赵剑锋，姚佳，王梦蔚。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程《电力电子器件》《开关电源设计》"
+        ],
+        [
+          "研究生课程《数字电源及其嵌入式系统》"
+        ],
+        [
+          "留学生课程《电力电子技术》（英）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士生获江苏省优秀硕士学位论文 (2024)"
+        ],
+        [
+          "指导硕士获国家奖学金多名（毕业年份：2021，2023，2024,2025,2026）"
+        ],
+        [
+          "指导硕士自动化学院优秀毕业生多名（毕业年份：2019-2026）"
+        ],
+        [
+          "校优秀学生干部多名（毕业年份：2018-2024）"
+        ],
+        [
+          "工作单位：各省市电力公司、研究院所、中兴、华为、台达电子、汇川等，如："
+        ],
+        [
+          "2026: 华为，南瑞，国网济南，国网重庆"
+        ],
+        [
+          "2025：南方电网深圳分公司，国网绍兴分公司华为数字电源"
+        ],
+        [
+          "2024：苏州汇川，国网宁波，南京中兴"
+        ],
+        [
+          "2023，2022：台达电源，华为，国网南昌分公司，汇川等"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月17日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkCD64EL9sBUoTruskLfwOXOUHlqDwvQyA",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=vqFHFhS3ONssXds0GY!lsA==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

@@ -1,0 +1,193 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "刘婷",
+  "yxsh": "108",
+  "college": "能源与动力工程学院",
+  "discipline": "0801 力学",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘婷"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "tingliu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "海洋新能源装备、海洋柔性管缆、大跨悬浮隧道等海工装备的力学响应及优化设计。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.06-至今，南京理工大学，能源与动力工程学院，副教授"
+        ],
+        [
+          "2023.01-2025.03，挪威船级社（DNV）技术总部，Riser & Cable Section，高级工程师"
+        ],
+        [
+          "2020.10-2022.12，挪威科技大学（NTNU），土木与海洋工程学院，博士后"
+        ],
+        [
+          "2019.11-2020.09，挪威科技大学（NTNU），海洋工程学院，访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013.09-2018.06，浙江大学，建筑工程学院，博士"
+        ],
+        [
+          "2016.10-2017.04， 挪威科技大学，海洋工程，联合培养博士"
+        ],
+        [
+          "2009.09-2013.06， 郑州大学，土木工程，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家海外高层次青年人才"
+        ],
+        [
+          "南理工能动学院明德奖章，青年教师进步奖"
+        ],
+        [
+          "南理工能动学院“引航计划” 奖励"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家级海外引才计划青年项目，2026.01-2028.12，主持"
+        ],
+        [
+          "江苏省自然科学基金青年项目，2025.9-2028.08，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "部分代表性文章："
+        ],
+        [
+          "1. Liu, T., Yue, X., et al., 2025. Numerical and experimental study on the wave-induced hydro-elastic response of a submerged floating tunnel. Ocean Engineering, 342, p.122799. (JCR Q1，Top 期刊)"
+        ],
+        [
+          "2. Liu, T., Halse, K. H., et al. (2023). Dynamic response of a SWATH vessel for installing pre-assembled floating wind turbines. Marine Structures, 88, 103341. (JCR Q1，Top 期刊)"
+        ],
+        [
+          "3. Liu, T*, Halse, K. H., Leira, B. J., & Jiang, Z. (2023). Comparative study of the mating process for a spar-type floating wind turbine using two alternative installation vessels. Applied Ocean Research, 132, 103452. (JCR Q1，Top 期刊)"
+        ],
+        [
+          "4. Liu T*, Viuff T. H., et al. Response validation of a submerged floating tunnel segment [J], Ocean Engineering, 2022, 264: 112396. (JCR Q1，Top 期刊)"
+        ],
+        [
+          "5. Liu T*, Leira B. J., et al. Reliability-based safety factor for metallic strip flexible pipe subjected to external pressure[J], Ocean Engineering, 2018, 148:48-52. (JCR Q1，Top 期刊)"
+        ],
+        [
+          "6. Gao, L, Liu, T*, et al, Burst pressure of steel reinforced flexible pipe[J]. Marine Structures, 2020. 71, p.102704. (通讯作者, JCR Q1，Top 期刊)"
+        ],
+        [
+          "7. Gao L, Liu T*, Halse K H, et al. Numerical analysis of the offshore wind turbine pre-mating process using a low-height lifting system for a nonconventional installation vessel[J]. Ocean Engineering, 2023, 286: 115555. (通讯作者, JCR Q1，Top 期刊)"
+        ],
+        [
+          "8. Cornacchia F, Liu T*, et al. Tensile strength of the unbonded flexible pipes [J], Composite Structures, 2019, 218:142-151. (通讯作者, JCR Q1，Top 期刊，第一作者为本人指导的意大利交换生)"
+        ],
+        [
+          "9. Bai Y, Liu T, et al. Buckling stability of steel strip reinforced thermoplastic pipe subjected to external pressure [J], Composite Structures, 2016, 152: 528-537.（JCR Q1，Top 期刊）"
+        ],
+        [
+          "10. Bai Y, Liu T, et al. Mechanical behavior of metallic strip flexible pipe subjected to tension [J], Composite Structures, 2017, 170: 1- 10.（JCR Q1，Top 期刊）"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本团队研究方向紧密围绕海洋能源开发、海洋强国建设、交通强国战略等国家重大需求，立足海洋工程与海洋新能源技术，聚焦前沿交叉学科。\n我们诚邀富有科研热情的同学加入，共同探索“AI+能源+海洋”的无限可能，积极拥抱新一轮科技革命浪潮。\n团队科研经费充足，坚持理论创新与工程实践并重，为学生提供参与国家级、省部级等项目的机会以及与国外学者交流学习的机会，助力成长为具有国际视野的复合型人才。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月20日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KI4xeEuBHvk5RJWHH7FwzzsfS-rIQnsXFUVJfwNMynrR",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=RbxPFNveg5fDLdqStZVbGA==&yxsh=z0ZhFq3CtZw=&zydm=eSzLbFSLgRw="
+}

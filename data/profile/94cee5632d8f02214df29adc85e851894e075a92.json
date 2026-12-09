@@ -1,0 +1,344 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "周明",
+  "yxsh": "127",
+  "college": "网络空间安全学院",
+  "discipline": "0839 网络空间安全",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周明"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "mingzhou@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "网络空间安全学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算机系统与软件安全：操作系统/嵌入式固件安全、漏洞利用与修复自动化、嵌入式系统调试 网络安全：入侵诱捕与取证、入侵检测与防御、网络与协议安全、网络攻防（CTF）"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2017/09～2023/01 中国科学院大学，网络空间安全，博士"
+        ],
+        [
+          "2019/10～2020/11 弗吉尼亚理工，网络空间安全，联合培养博士（国家留学基金委资助）"
+        ],
+        [
+          "2014/09～2017/03 中国科学技术大学，软件工程（信息安全方向），硕士"
+        ],
+        [
+          "2009/09～2013/07 西北工业大学，软件工程，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "ACM专业会员、IEEE专业会员、CCF专业会员、CCF物联网专委会执行委员"
+        ],
+        [
+          "TPC member："
+        ],
+        [
+          "ICPADS'25 ISPA'25 AIoTSys'25"
+        ],
+        [
+          "期刊审稿人："
+        ],
+        [
+          "ACM Transactions on Privacy and Security"
+        ],
+        [
+          "Journal of Computer Security"
+        ],
+        [
+          "Cybersecurity"
+        ],
+        [
+          "信息网络安全"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 国家自然科学基金（62402225），在线PLC固件漏洞动态修复关键技术研究，2025.01-2027.12，主持"
+        ],
+        [
+          "[2] 国家XXX信息安全专项，入侵诱捕与漏洞验证，2025.01-2025.12，主持"
+        ],
+        [
+          "[3] XXX国家项目，安全大模型，2024.12-2025.12，技术负责人"
+        ],
+        [
+          "[4] XXX国家项目，工业控制器固件安全，2024.12-2025.12，参与"
+        ],
+        [
+          "[5] XXX项目，物联网固件漏洞挖掘，2024.09-2026.09，参与"
+        ],
+        [
+          "[6] XXX国家项目，分布式控制系统安全，2023.12-2024.11，参与"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "* 通信作者"
+        ],
+        [
+          "[1] Ming Zhou, Xupu Hu, Zhihao Wang, Haining Wang, Hui Wen, Limin Sun, Peng Zhang. Dynamic Vulnerability Patching for Heterogeneous Embedded Systems Using Stack Frame Reconstruction. In the 32nd ACM Conference on Computer and Communications Security (CCS), October 13-17, 2025, Taipei, China. ACM, 15 pages. https://doi.org/10.1145/3719027.3765200 CCF-A (AR: 14.4%, 316 out of 2202)"
+        ],
+        [
+          "[2] Xupu Hu, Zhongfeng Jin, Tongjie Wei, Peng Zhang, Chonghua Wang, Ming Zhou*. BluePLP: Dynamic Vulnerability Patching for Heterogeneous BLE Devices. International conference on Artificial Intelligence of Things and Systems (AIoTSys), August 15-17, 2025, Lanzhou, China. Accepted (AR: 38.9%; Best paper finalists: 8 out of 95)"
+        ],
+        [
+          "[3] Ming Zhou, Yunjun Ma, Xupu Hu, Ran Lin, Qiwen Wang, Weixuan Mao, Chengxiang Si. Characterizing Network Threats Against Industrial Control Systems Using Honeypot Technology. International Conference on Networking and Network Applications (NaNA), August 8-11, 2025, Tashkent City, Uzbekistan. Springer, pp. 454-460, https://doi.org/10.1109/NaNA66698.2025.00078 (EI)"
+        ],
+        [
+          "[4] 王海波，王其文，郭燕，张巧遇，王冲华，周明*. 面向攻防对抗的自动化漏洞利用研究综述[J], 网络空间安全科学学报, 2025，3（0）: 1-19."
+        ],
+        [
+          "[5] Ming Zhou, Zhijian Zheng, Peng Zhang, Sixue Lu, Yamin Xie, and Zhongfeng Jin. SecureNet-AWMI: Safeguarding Network with Optimal Feature Selection Algorithm. In the 23rd IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom), December 17-21, 2024, Sanya, China. IEEE, pp. 1506-1511, https://doi.org/10.1109/TrustCom63139.2024.00208 (CCF-C)"
+        ],
+        [
+          "[6] Zhijian Zheng, Weilin Gai, Peng Zhang, and Ming Zhou*. Enhancing Feature Selection in IoT Intrusion Detection Using the Ensemble Stacking. In the 22nd IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA), October 29–Nov 2, 2024, Kaifeng, China. IEEE, pp.2151-2156. https://doi.org/10.1109/ISPA63168.2024.00293 (CCF-C)"
+        ],
+        [
+          "[7] Kai Huang, Ming Zhou*, Peng Zhang, Xugong Qin, Xiaohu Hu. Enhancing VPN Traffic Recognition through CatBoost Feature Extraction and Stacking Ensemble Learning. In the 58th IEEE International Conference on Communications (ICC), June 9-13, 2024, Denver, USA. IEEE, pp.79-84. https://doi.org/10.1109/ICC51166.2024.10622256 (CCF-C)"
+        ],
+        [
+          "[8] Ming Zhou, Haining Wang, Ke Li, Hongsong Zhu, and Limin Sun. Save the Bruised Striver: A Reliable Live Patching Framework for Protecting Real-World PLCs. In the 19th European Conference on Computer Systems (EuroSys), April 22–25, 2024, Athens, Greece. ACM, pp.1192-1207. https://doi.org/10.1145/3627703.3650068 CCF-A (AR: 14.7%, 71 out of 484)"
+        ],
+        [
+          "[9] 周明, 吕世超, 游建舟, 朱红松, 石志强, 孙利民. 工业控制系统安全态势感知技术研究[J], 信息安全学"
+        ],
+        [
+          "报, 2022, 7 (02):101-119. https://doi.org/10.19363/J.cnki.cn10-1380/tn.2022.03.07 （CCF-中文T2）"
+        ],
+        [
+          "[10] Ming Zhou, Shichao Lv, Libo Yin, Xin Chen, Hong Li, and Limin Sun. SCTM: A Multi-View Detecting"
+        ],
+        [
+          "Approach Against Industrial Control Systems Attacks. In 53rd IEEE International Conference on Communications (ICC), May 20-24, 2019, Shanghai, China. IEEE, pp.1- 6. https://doi.org/10.1109/ICC.2019.8761918 (CCF-C)"
+        ],
+        [
+          "[11] Ke Li, Haining Wang, Ming Zhou, Hongsong Zhu, and Limin Sun. \"Cascading Threat Analysis of IoT Devices in Trigger-Action Platforms.\" In IEEE Internet of Things Journal, 2023, 11(7), pp. 12240-12251. https://doi.org/10.1109/JIOT.2023.3335279 （CCF-C/JCR Q1）"
+        ],
+        [
+          "[12] Jianzhou You, Shichao Lv, Yichen Hao, Xuan Feng, Ming Zhou, and Limin Sun. Characterizing Internet-scale ICS Automated Attacks through Long-term Honeypot Data. In the 21st International Conference on Information and Communications Security (ICICS), December 15-17, 2019, Beijing, China. Springer, pp.71-88. http://dx.doi.org/10.1007/978-3-030-41579-2_5 (CCF-C)"
+        ],
+        [
+          "[13] Chen Gao, Xugong Qin, Peng Zhang, Yongquan He, Xinjian Huang, Ming Zhou, Liehuang Zhu, and Qingfeng Tan. MHPS: Multimodality-guided Hierarchical Policy Search for Knowledge Graph Reasoning. In the 49th IEEE International Conference on Acoustics, Speech, & Signal Processing (ICASSP), April 14-19, 2024, Seoul, Korea. IEEE, pp. 11096-11100. https://doi.org/10.1109/icassp48485.2024.10447436 (CCF-B)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "?专利"
+        ],
+        [
+          "[1] 黄刘生, 周明, 肖?汉, 沈瑶, 杨威, 一种基于PE文件的隐蔽信道的检测和限制方法[P], CN201510097664.9，2017-12-08."
+        ],
+        [
+          "[2] 黄刘生, 肖?汉, 周明, 沈瑶, 杨威, 基于神经网络的时序型隐信道检测方法[P], CN201510113893.5，2015-07-01."
+        ],
+        [
+          "软著"
+        ],
+        [
+          "[1] 南京理工大学，周明，郑子汉，黄俊豪，高彤彤，王莱特，黄逊. IoTSec-Lab攻防演练靶场系统[Z], 软著登字第15693682号."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程"
+        ],
+        [
+          "入侵检测与网络防护技术，2024年秋，2025年春"
+        ],
+        [
+          "网络安全编程及协议分析，2024年春"
+        ],
+        [
+          "计算机系统安全实训，2023年秋，2025年秋"
+        ],
+        [
+          "软件架构与建模，2023年秋"
+        ],
+        [
+          "研究生课程"
+        ],
+        [
+          "Cyber and Network Security: Principles and Techniques，Spring 2025"
+        ],
+        [
+          "移动云计算技术，2024年秋（联合授课）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "学生信息（含联合培养）"
+        ],
+        [
+          "2020级"
+        ],
+        [
+          "肖群，博士，中国科学院信息工程研究所"
+        ],
+        [
+          "2021级"
+        ],
+        [
+          "程嘉兴，博士，中国科学院信息工程研究所"
+        ],
+        [
+          "2022级"
+        ],
+        [
+          "郑智健，硕士，南京理工大学，霍尼韦尔综合科技（中国）有限公司"
+        ],
+        [
+          "2023级"
+        ],
+        [
+          "呼栩朴，硕士，南京理工大学"
+        ],
+        [
+          "2024级"
+        ],
+        [
+          "韦童杰，硕士，南京理工大学"
+        ],
+        [
+          "李浩明，硕士，南京理工大学"
+        ],
+        [
+          "王昊天，硕士，南京理工大学"
+        ],
+        [
+          "魏蒋华，硕士，南京理工大学"
+        ],
+        [
+          "万旭森，博士，南京理工大学"
+        ],
+        [
+          "秦 颖， 博士，南京理工大学"
+        ],
+        [
+          "2025级"
+        ],
+        [
+          "潘天赐，硕士，南京理工大学"
+        ],
+        [
+          "王 帆，硕士，南京理工大学"
+        ],
+        [
+          "胡值闻，硕士，南京理工大学"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "智源物联网安全实验室 (AIoT-Sec Lab)"
+        ],
+        [
+          "功夫炼到家，公心系天下"
+        ],
+        [
+          "负责人：周明"
+        ],
+        [
+          "科研助理：李颖"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年9月12日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KD9ij6vNwmxQxnh11TdQF2lVY-nfYbPW!ANYmfkyg77x",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Faodzr42Alw55cG468Pahg==&yxsh=VPIfiCKNxmw=&zydm=KOa4tmKZCW4="
+}

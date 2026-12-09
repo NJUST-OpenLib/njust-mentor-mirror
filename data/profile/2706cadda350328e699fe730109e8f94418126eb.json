@@ -1,0 +1,701 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张保勇",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张保勇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东临清"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "baoyongzhang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "自动化学院5069房间"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://scholar.google.com/citations?user=BX0ETJ0AAAAJ&hl=zh-CN&oi=ao"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081101|控制理论与控制工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.时滞系统和不确定系统的鲁棒控制 2.非线性系统分析与控制 3.复杂网络及其相关控制问题"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2015年06月至今：南京理工大学控制科学与工程学科博士生导师"
+        ],
+        [
+          "2014年08月至今：南京理工大学自动化学院 教授"
+        ],
+        [
+          "2011年09月至今：南京理工大学控制科学与工程学科硕士生导师"
+        ],
+        [
+          "2013年05月至2014年07月：南京理工大学自动化学院 副教授"
+        ],
+        [
+          "2011年03月至2013年04月：南京理工大学自动化学院 讲师"
+        ],
+        [
+          "2011年12月至2012年12月：香港大学机械工程系，Post-doctoral Fellow，导师为James Lam教授"
+        ],
+        [
+          "2008年11月至2009年07月：澳大利亚西悉尼大学计算与数学学院，Visiting Fellow，合作者为Wei Xing Zheng教授"
+        ],
+        [
+          "2008年03月至2008年06月：香港大学机械工程系，Research Associate，合作者为James Lam教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2006年09月至2011年03月：南京理工大学自动化学院控制理论与控制工程专业，获工学博士学位，导师为徐胜元教授"
+        ],
+        [
+          "2003年09月至2006年06月：曲阜师范大学自动化研究所运筹学与控制论专业，获理学硕士学位，导师为周绍生教授"
+        ],
+        [
+          "1999年09月至2003年07月：曲阜师范大学数学科学学院数学与应用数学专业，获理学学士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省自然科学一等奖（排名第五），2026.1"
+        ],
+        [
+          "山东省自然科学二等奖（排名第三），2025.4"
+        ],
+        [
+          "江苏省高层次人才培养计划第七期培养对象，2024.11-2029.10"
+        ],
+        [
+          "江苏省高等学校科学技术研究成果奖自然科学二等奖（排名第四），2024.4"
+        ],
+        [
+          "江苏省优秀博士学位论文指导教师（博士生：宋帅），2022.12"
+        ],
+        [
+          "科睿唯安高被引学者，2022"
+        ],
+        [
+          "中国自动化学会自然科学二等奖（排名第五），2022"
+        ],
+        [
+          "江苏省科学技术二等奖（排名第二），2021.1"
+        ],
+        [
+          "首批国家级一流本科课程负责人，2020.11"
+        ],
+        [
+          "国家自然科学二等奖（排名第二），2019.12"
+        ],
+        [
+          "国家优秀青年科学基金获得者，2019"
+        ],
+        [
+          "教育部高等学校优秀科研成果奖自然科学奖一等奖（排名第二），2016.2"
+        ],
+        [
+          "江苏省杰出青年基金获得者，2015"
+        ],
+        [
+          "南京理工大学“卓越计划”青年拔尖人才选聘计划首批校内人选，2014"
+        ],
+        [
+          "Excellence in Reviewing, Journal of the Franklin Institute, 2013"
+        ],
+        [
+          "全国百篇优秀博士学位论文提名，2013"
+        ],
+        [
+          "教育部“新世纪优秀人才支持计划”，2013"
+        ],
+        [
+          "江苏省优秀博士学位论文奖，2012"
+        ],
+        [
+          "山东高等学校优秀科研成果奖自然科学一等奖（排名第二），2010"
+        ],
+        [
+          "山东高等学校优秀科研成果奖自然科学二等奖（排名第三），2007"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Editorship"
+        ],
+        [
+          "Ø Associate Editor, Journal of the Franklin Institute, 2017-"
+        ],
+        [
+          "Ø Member, IEEE CSS Conference Editorial Board (CEB) , 2015-"
+        ],
+        [
+          "Ø 编委，南京理工大学学报（自然科学版），2022.5-"
+        ],
+        [
+          "Membership"
+        ],
+        [
+          "Ø IEEE Member, 2014-2024；IEEE Senior Member, 2024-"
+        ],
+        [
+          "Ø IEEE Control System Society (CSS) Member, 2014-"
+        ],
+        [
+          "Ø 中国自动化学会高级会员, 2025.4-"
+        ],
+        [
+          "Ø 中国自动化学会控制理论委员会随机控制研究组成员, 2015-"
+        ],
+        [
+          "Ø 中国自动化学会信息物理系统控制与决策专业委员会委员, 2016-"
+        ],
+        [
+          "Ø 中国自动化学会空间无人系统自主运行技术专业委员会委员，2022-"
+        ],
+        [
+          "Ø 中国指挥与控制学会网络科学与工程专业委员会委员，2016-"
+        ],
+        [
+          "Ø 中国指挥与控制学会智能控制与系统专业委员会委员，2022-"
+        ],
+        [
+          "Ø 中国人工智能学会智能自适应协同优化控制专业委员会委员，2022-"
+        ],
+        [
+          "Ø 江苏省自动化学会理事, 2016-"
+        ],
+        [
+          "Ø 江苏省自动化学会青年工作委员会副主任委员, 2017-2022；主任委员，2022-"
+        ],
+        [
+          "Conference TPC Member and/or Associate Editor"
+        ],
+        [
+          "Ø Chinese Control Conference (CCC), 2014, 2015"
+        ],
+        [
+          "Ø IEEE Conference on Decision and Control (IEEE CDC), 2016-"
+        ],
+        [
+          "Ø American Control Conference (ACC), 2016-"
+        ],
+        [
+          "Ø Chinese Control and Decision Conference (CCDC), 2016-"
+        ],
+        [
+          "Ø World Congress on Intelligent Control and Automation (WCICA), 2016"
+        ],
+        [
+          "Ø The 2017 Asian Control Conference (ASCC), Australia, 2017"
+        ],
+        [
+          "Ø The 10th International Conference on Advanced Computational Intelligence (ICACI), Xiamen, 2018"
+        ],
+        [
+          "Ø 17th IEEE International Conference on Networking, Sensing and Control (ICNSC), Nanjing, 2020"
+        ],
+        [
+          "Ø The Conference on Fully Actuated System Theory and Applications (FASTA), 2023-"
+        ],
+        [
+          "Ø The 2024 International Conference on Guidance, Navigation and Control (ICGNC), Changsha, 2024"
+        ],
+        [
+          "Reviewer"
+        ],
+        [
+          "Ø More than 30 journals including 中国科学、自动化学报、控制理论及应用、控制与决策、Automatica and IEEE Transactions."
+        ],
+        [
+          "Ø CCC, CCDC, CDC, ACC, ICCA, ASCC, et al."
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "在研国家自然科学基金1项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "A full list of my publications can be found at Google Scholar: Click Me"
+        ],
+        [
+          "Monograph"
+        ],
+        [
+          "李涛，张保勇. 时滞系统分析、控制及诊断. 北京：科学出版社，2015.11"
+        ],
+        [
+          "Book Chapters"
+        ],
+        [
+          "Baoyong Zhang and Guangming Zhuang. Extended dissipative control and filtering for singular time-delay systems with Markovian jumping parameters. Chapter 11 in Stability, Control and Application of Time-Delay Systems, pp. 227-255, 2019. Elsevier."
+        ],
+        [
+          "Surveys"
+        ],
+        [
+          "Jun Chen, Ju H. Park, Shengyuan Xu, and Baoyong Zhang. A survey of inequality techniques for stability analysis of time-delay systems. International Journal of Robust and Nonlinear Control. DOI: 10.1002/rnc.6151"
+        ],
+        [
+          "陈军，徐胜元，张保勇. 线性时滞系统稳定性最新研究综述. 信息与控制, 49(1): 36-46, 2020."
+        ],
+        [
+          "张保勇，夏卫锋，李永民. 时滞马尔科夫跳变系统的分析与综合研究综述（英文）. 安徽大学学报（自然科学版）, 42(2): 3-17, 2018."
+        ],
+        [
+          "Selected Journal Papers"
+        ],
+        [
+          "Wentao Zhang, Baoyong Zhang, Deming Yuan, Shengyuan Xu, and Vincent K. N. Lau. Distributed online stochastic convex-concave optimization: dynamic regret analyses under single and multiple consensus steps. IEEE Transactions on Signal Processing, Vol. 74, pp. 2258-2272, 2026."
+        ],
+        [
+          "Honglei Liu, Baoyong Zhang, Zhan Yu, Deming Yuan, and Mingcheng Dai. Decentralized online optimization with compressed communication over directed graphs. IEEE Transactions on Neural Networks and Learning Systems, Vol. 37, No. 4, pp. 1533-1545, 2026."
+        ],
+        [
+          "Lan Liao, Deming Yuan, Daniel W. C. Ho, Wei Xing Zheng, Baoyong Zhang, and Zhan Yu. Distributed dynamic no-regret learning in two-network zero-sum games. IEEE Transactions on Automatic Control, Vol. 71, No. 1, pp. 183-197, 2026."
+        ],
+        [
+          "Yi Cheng,Baoyong Zhang, and Shengyuan Xu. Distributed continuous-discrete state observer with discrete output measurements and communication. IEEE Transactions on Automatic Control, Vol. 71, No. 1, pp. 668-675, 2026."
+        ],
+        [
+          "Lan Liao, Daniel W. C. Ho, Deming Yuan, Zhan Yu, Baoyong Zhang, and Shengyuan Xu. Dynamic regret of quantized distributed online bandit optimization in zero-sum games. IEEE Transactions on Cybernetics, Vol. 56, No. 1, pp. 192-199, 2026."
+        ],
+        [
+          "廖岚，于湛，袁德明，张保勇，徐胜元. 通信受限的双网络零和博弈分布式在线优化. 自动化学报, Vol. 52, No. 1, pp. 108-120, 2026."
+        ],
+        [
+          "Wentao Zhang, Yang Shi, Baoyong Zhang, and Deming Yuan. Distributed mirror descent for online bandit saddle point problem. Automatica, Vol. 181, 112499, 10 pages, 2025."
+        ],
+        [
+          "Mingcheng Dai, Daniel W.C. Ho, Baoyong Zhang, Deming Yuan, and Shengyuan Xu. Distributed online convex optimization with statistical privacy. IEEE Transactions on Neural Networks and Learning Systems, Vol. 36, No. 6, pp. 9919-9932, 2025.."
+        ],
+        [
+          "Mingcheng Dai, Baoyong Zhang, Deming Yuan, and Xianju Fang. Distributed online optimization with differential privacy over time-varying unbalanced digraphs. IEEE Transactions on Information Forensics & Security, Vol. 20, pp. 13251-13263, 2025."
+        ],
+        [
+          "Honglei Liu, Deming Yuan, and Baoyong Zhang. Decentralized online strongly convex optimization with general compressors and random disturbances. Journal of Optimization Theory and Applications, Vol. 204, No. 1, 6(22 pages), Jan. 2025."
+        ],
+        [
+          "Wentao Zhang, Yang Shi, Baoyong Zhang, Deming Yuan, and Shengyuan Xu. Dynamic regret of distributed online saddle point problem. IEEE Transactions on Automatic Control, Vol. 69, No. 4, pp. 2522-2529, April 2024."
+        ],
+        [
+          "Menghui Xiong, Daniel W.C. Ho, Baoyong Zhang, Deming Yuan, and Shengyuan Xu. Distributed online mirror descent with delayed subgradient and event-triggered communications. IEEE Transactions on Network Science and Engineering, Vol. 11, No. 2, pp.1702-1715, March/April 2024."
+        ],
+        [
+          "Shuai Feng, Maopeng Ran, Baoyong Zhang, Lihua Xie, and Shengyuan Xu. The bottleneck and ceiling effects in quantized tracking control of heterogeneous multi-agent systems under DoS attacks. Automatica, Vol. 160, pp. 111424:1-10, 2024."
+        ],
+        [
+          "Wentao Zhang, Yang Shi, Baoyong Zhang, and Deming Yuan. Improved dynamic regret of distributed online multiple Frank-Wolfe convex optimization. Science China: Information Sciences, Vol. 67, No. 11, 212201(16 pages), November 2024."
+        ],
+        [
+          "Wentao Zhang, Yang Shi, Baoyong Zhang, Kaihong Lu, and Deming Yuan*. Quantized distributed online projection-free convex optimization. IEEE Control Systems Letter, Vol. 7, pp. 1837-1842, June 2023."
+        ],
+        [
+          "Menghui Xiong, Baoyong Zhang, Daniel W. C. Ho, Deming Yuan, and Shengyuan Xu. Event-triggered distributed stochastic mirror descent for convex optimization. IEEE Transactions on Neural Networks and Learning Systems, Vol. 34, No. 9, pp. 6480-6491, 2023."
+        ],
+        [
+          "Cong Wang, Shengyuan Xu, Deming Yuan, Baoyong Zhang, and Zhengqiang Zhang. Push-sum distributed dual averaging for convex optimization in multi-agent systems with communication delays. IEEE Transactions on Systems, Man and Cybernetics: Systems, Vol. 53, No.3, pp. 1420-1430, 2023."
+        ],
+        [
+          "Deming Yuan, Baoyong Zhang, Daniel W.C. Ho, Wei Xing Zheng, and Shengyuan Xu. Distributed online bandit optimization under random quantization. Automatica. Vol. 146, pp. 110590: 1-11, 2022."
+        ],
+        [
+          "Shaosheng Zhou, Yingying Han, and Baoyong Zhang. New results on Hessian matrices and stabilization for stochastic T-S models via line integral. Automatica, Vol 142, pp. 110337:1-7, August 2022."
+        ],
+        [
+          "Menghui Xiong, Baoyong Zhang, Deming Yuan, and Shengyuan Xu. Distributed quantized mirror descent for strongly convex optimization over time-varying directed graph. SCIENCE CHINA Information Sciences, Vol. 65, pp. 202202:1-15, 2022."
+        ],
+        [
+          "Shuai Song, Ju H. Park, Baoyong Zhang, and Xiaona Song. Adaptive NN finite-time resilient control for nonlinear time-delay systems with unknown false data injection and actuator faults. IEEE Transactions on Neural Networks and Learning Systems, Vol. 33, No. 10, pp. 5416-5428, 2022."
+        ],
+        [
+          "Shuai Song, Ju H. Park, Baoyong Zhang, and Xiaona Song. Event-based adaptive fuzzy fixed-time secure control for nonlinear CPSs against unknown false data injection and backlash-like hysteresis. IEEE Transactions on Fuzzy Systems, Vol. 30, No. 6, pp. 1939-1951, 2022."
+        ],
+        [
+          "Shuai Song, Ju H. Park, Baoyong Zhang, and Xiaona Song. Composite adaptive fuzzy finite-time quantized control for full state constrained nonlinear systems and its application. IEEE Transactions on Systems, Man and Cybernetics: Systems, Vol. 52, No. 4, pp. 2479-2490, April 2022."
+        ],
+        [
+          "Cong Wang, Shengyuan Xu, Deming Yuan, Baoyong Zhang, and Zhengqiang Zhang. Push-sum distributed online optimization with bandit feedback. IEEE Transactions on Cybernetics, Vol. 52, No. 4, pp. 2263-2273, 2022."
+        ],
+        [
+          "Shuai Song, Ju H. Park, Baoyong Zhang, Xiaona Song, and Zhengqiang Zhang. Adaptive command filtered neuro-fuzzy control design for fractional-order nonlinear systems with unknown control directions and input quantization. IEEE Transactions on Systems, Man and Cybernetics: Systems, Vol. 51, No. 11, pp. 7238-7249, Nov. 2021."
+        ],
+        [
+          "Ting Wang, Baoyong Zhang, Deming Yuan, and Yijun Zhang. Event-based extended dissipative state estimation for memristor-based markovian neural networks with hybrid time-varying delays. IEEE Transactions on Circuits and Systems-I: Regular Systems, Vol. 68, No. 11, 4520-4533, November 2021."
+        ],
+        [
+          "Shuai Song, Baoyong Zhang, Xiaona Song, and Zhengqiang Zhang. Neuro-fuzzy-based adaptive dynamic surface control for fractional-order nonlinear strict-feedback systems with input constraint. IEEE Transactions on Systems, Man and Cybernetics: Systems, Vol. 51, No. 6, pp. 3575-3586, June 2021."
+        ],
+        [
+          "Shuai Song, Ju H. Park, Baoyong Zhang, and Xiaona Song. Observer-based adaptive hybrid fuzzy resilient control for fractional-order nonlinear systems with time-varying delays and actuator failures. IEEE Transactions on Fuzzy Systems, Vol. 29, No. 3, pp. 471-485, March 2021."
+        ],
+        [
+          "Shuai Song, Ju H. Park, Baoyong Zhang, and Xiaona Song. Event-triggered adaptive practical fixed-time trajectory tracking control for unmanned surface vehicle. IEEE Transactions on Circuits and Systems II: Express Briefs, Vol. 68, No. 1, pp. 436-440, Jan. 2021."
+        ],
+        [
+          "Ziran Chen, Baoyong Zhang, Yijun Zhang, Qian Ma, and Zhengqiang Zhang. Event-based control for networked T-S fuzzy systems via auxiliary random series approach. IEEE Transactions on Cybernetics, Vol. 50, No. 5, pp. 2166-2175, May 2020."
+        ],
+        [
+          "Ziran Chen, Baoyong Zhang, Yijun Zhang, and Zhengqiang Zhang. Dissipative fuzzy filtering for nonlinear networked systems with limited communication links. IEEE Transactions on Systems, Man, and Cybernetics: Systems, Vol. 50, No. 3, pp. 962-971, March 2020."
+        ],
+        [
+          "Shuai Song, Baoyong Zhang, Jianwei Xia, and Zhengqiang Zhang. Adaptive backstepping hybrid fuzzy sliding mode control for uncertain fractional-order nonlinear systems based on finite-time scheme. IEEE Transactions on Systems, Man and Cybernetics: Systems, Vol. 50, No. 4, pp. 1559-1569, April 2020."
+        ],
+        [
+          "Baoyong Zhang, Shengyuan Xu, Qian Ma, and Zhengqiang Zhang. Output-feedback stabilization of singular LPV systems subject to inexact scheduling parameters. Automatica. Vol. 104, pp. 1-7, June 2019."
+        ],
+        [
+          "Jun Chen, Shengyuan Xu, Baoyong Zhang, and Guobao Liu. A note on relationship between two classes of integral inequalities. IEEE Transactions on Automatic Control, Vol. 62, No. 8, pp. 4044-4049, August 2017."
+        ],
+        [
+          "Jun Chen, Shengyuan Xu, and Baoyong Zhang. Single/multiple integral inequalities with applications to stability analysis of time-delay systems. IEEE Transactions on Automatic Control, Vol. 62, No. 7, pp. 3488-3493, July 2017."
+        ],
+        [
+          "Ziran Chen, Baoyong Zhang, Zhengqiang Zhang, and Qi Zhou. Guaranteed cost fuzzy tracking control for nonlinear polynomial systems with input saturation. Journal of the Franklin Institute, Vol.354, No. 18, pp. 8293-8311, December 2017."
+        ],
+        [
+          "Baoyong Zhang, James Lam, and Shengyuan Xu. Relaxed results on reachable set estimation of time-delay systems with bounded peak inputs. International Journal of Robust and Nonlinear Control, Vol. 26, No. 9, pp. 1994-2007, June 2016."
+        ],
+        [
+          "Yong Chen, James Lam, and Baoyong Zhang. Estimation and synthesis of reachable set for switched linear systems. Automatica, Vol. 63, pp. 122-132, January 2016."
+        ],
+        [
+          "Baoyong Zhang, James Lam, and Shengyuan Xu. Stability analysis of distributed delay neural networks based on relaxed Lyapunov-Krasovskii functionals. IEEE Transactions on Neural Networks and Learning Systems, Vol. 26, No. 7, pp. 1480-1492, July 2015."
+        ],
+        [
+          "Zhengqiang Zhang, Shengyuan Xu, and Baoyong Zhang. Exact tracking control of nonlinear systems with time delays and dead-zone input. Automatica, Vol. 52, No. 2, pp. 272-276, February 2015."
+        ],
+        [
+          "James Lam, Baoyong Zhang, Yong Chen, and Shengyuan Xu. Reachable set estimation for discrete-time linear systems with time delays. International Journal of Robust and Nonlinear Control, Vol. 25, No. 2, pp. 269-281, 25 January 2015."
+        ],
+        [
+          "Baoyong Zhang, James Lam, and Shengyuan Xu. Reachable set estimation and controller design for distributed delay systems with bounded disturbances. Journal of the Franklin Institute, Vol. 351, No. 6, pp. 3068-3088, June 2014."
+        ],
+        [
+          "Zhengqiang Zhang, Shengyuan Xu, Baoyong Zhang. Asymptotic tracking control of uncertain nonlinear systems with unknown actuator nonlinearity. IEEE Transactions on Automatic Control, Vol. 59, No. 5, pp. 1336-1341, May 2014."
+        ],
+        [
+          "Baoyong Zhang, Wei Xing Zheng, and Shengyuan Xu. Filtering of Markovian jump delay systems based on a new performance index. IEEE Transactions on Circuits and Systems-I: Regular Papers, Vol. 60, No. 5, pp. 1250-1263, May 2013."
+        ],
+        [
+          "Baoyong Zhang and Yongmin Li. Exponential L2-L8 filtering for distributed delay systems with Markovian jumping parameters. Signal Processing, Vol. 93, No. 1, pp. 206-216, January 2013."
+        ],
+        [
+          "Baoyong Zhang, Wei Xing Zheng, and Shengyuan Xu. Delay-dependent passivity and passification for uncertain Markovian jump systems with time-varying delays. International Journal of Robust and Nonlinear Control, vol. 22, no. 16, pp. 1837–1852, Nov. 2012."
+        ],
+        [
+          "Baoyong Zhang, Wei Xing Zheng, and Shengyuan Xu. On robust H-infinity filtering of uncertain Markovian jump time-delay systems. International Journal of Adaptive Control and Signal Processing, Vol. 26, No. 2, pp. 138-157, Feb. 2012."
+        ],
+        [
+          "Baoyong Zhang and Wei Xing Zheng. H-infinity filter design for nonlinear networked control systems with uncertain packet-loss probability. Signal Processing, Vol. 92, No. 6, pp. 1499-1507, 2012."
+        ],
+        [
+          "Jianping Zhou, Shengyuan Xu, Baoyong Zhang, Yun Zou, and Hao Shen. Robust exponential stability of uncertain stochastic neural networks with distributed delays and reaction-diffusions. IEEE Transactions on Neural Networks and Learning Systems, Vol. 23, No. 9, pp. 1407-1416, Sept. 2012."
+        ],
+        [
+          "Baoyong Zhang, Wei Xing Zheng, and Shengyuan Xu. Passivity analysis and passive control of fuzzy systems with time-varying delays. Fuzzy Sets and Systems, Vol. 174, No. 1, pp. 83-98, July 2011."
+        ],
+        [
+          "Baoyong Zhang and Shengyuan Xu. Delay-dependent robust H-infinity control for uncertain discrete-time fuzzy systems with time-varying delays. IEEE Transactions on Fuzzy Systems, Vol. 17, No. 4, pp. 809-823, 2009."
+        ],
+        [
+          "Baoyong Zhang, Shengyuan Xu, Guangdeng Zong, and Yun Zou. Delay-dependent exponential stability for uncertain stochastic Hopfield neural networks with time-varying delays. IEEE Transactions on Circuits and Systems-I: Regular Papers, Vol. 56, No. 6, pp. 1241-1247, 2009."
+        ],
+        [
+          "Baoyong Zhang, James Lam, Shengyuan Xu, and Zhan Shu. Robust stabilization of uncertain T-S fuzzy time-delay systems with exponential estimates. Fuzzy Sets and Systems, Vol. 160, No. 12, pp. 1720-1737, 2009."
+        ],
+        [
+          "Baoyong Zhang, James Lam, and Shengyuan Xu. Deconvolution filtering for stochastic systems via homogeneous polynomial Lyapunov functions. Signal Processing, Vol. 89, No. 4, pp. 605-614, 2009."
+        ],
+        [
+          "Baoyong Zhang, Shengyuan Xu, and Yun Zou. Improved stability criterion and its applications in delayed controller design for discrete-time systems. Automatica, Vol. 44, No. 11, pp. 2963-2967, 2008."
+        ],
+        [
+          "Baoyong Zhang and Shengyuan Xu. Robust H8 filtering for uncertain discrete piecewise time-delay systems. International Journal of Control, Vol. 80, No. 4, pp. 636-645, 2007."
+        ],
+        [
+          "Baoyong Zhang, Shengyuan Xu, and Yongmin Li. Delay-dependent robust exponential stability for uncertain recurrent neural networks with time-varying delays. International Journal of Neural Systems, Vol. 17, No. 3, pp. 207-218, 2007."
+        ],
+        [
+          "Baoyong Zhang, Shengyuan Xu, Yongmin Li, and Yuming Chu. On global exponential stability of high-order neural networks with time-varying delays. Physics Letters A, Vol. 366, Nos. 1-2, pp. 69-78, 2007."
+        ],
+        [
+          "Baoyong Zhang, Shaosheng Zhou, and Tao Li. A new approach to robust and non-fragile H-infinity control for uncertain fuzzy systems. Information Sciences, Vol. 177, No. 22, pp. 5118-5133, 2007."
+        ],
+        [
+          "Baoyong Zhang, Shengyuan Xu, and Yun Zou. Relaxed stability conditions for delayed recurrent neural networks with polytopic uncertainties. International Journal of Neural Systems, Vol. 16, No. 6, pp. 473-482, 2006."
+        ],
+        [
+          "Baoyong Zhang, Shaosheng Zhou, and Dongsheng Du. Robust H8 filtering of delayed singular systems with linear fractional parametric uncertainties. Circuits Systems and Signal Processing, Vol. 25, No. 5, pp. 627-647, 2006."
+        ],
+        [
+          "Shaosheng Zhou, Baoyong Zhang, and Wei Xing Zheng. Gain-scheduled H-infinity filtering of parameter-varying systems. International Journal of Robust and Nonlinear Control, Vol. 16, No. 8, pp. 397-411, 2006."
+        ],
+        [
+          "Selected Conference Papers"
+        ],
+        [
+          "Mingcheng Dai, Deming Yuan, and Baoyong Zhang. Differentially private distributed online linear regression over a time-varying network. In Proc. the 2021 5th Chinese Conference on Swarm Intelligence and Cooperative Control, pp. 752-763, July 2022."
+        ],
+        [
+          "Tiantian Xia, Baoyong Zhang, Yongmin Li, and Mingcheng Dai. H∞ state-feedback control for coupled differential-difference T-S fuzzy systems with input saturation. IFAC PapersOnLine, Vol. 54, No 18, pp. 12-17, November 2021. (16th IFAC Workshop on Time Delay Systems, Guangzhou, China, Sept 29- Oct 1, 2021)"
+        ],
+        [
+          "Menghui Xiong, Baoyong Zhang, and Deming Yuan. Quantizer-based distributed mirror descent for multi-agent convex optimization. In Proc. 33rd Chinese Control and Decison Conference, Kunming, China, 22-24 May, 2021, pp. 3485-3490."
+        ],
+        [
+          "Tiantian Xia, Baoyong Zhang, and Yongmin Li. Fuzzy control of coupled differential-difference nonlinear systems with input saturation and time-varying delays. In Proc. 39th Chinese Control Conference, Shenyang, China, July 27-29, 2020, pp. 2187-2192."
+        ],
+        [
+          "Zhoutong Gu, Baoyong Zhang, Yingjing Yan, and Yijun Zhang. Delay-dependent stabilization of singular Markovian jump systems with distributed delays. In Proc. the 45th Annual Conference of the IEEE Industrial Electronics Society, Lisbon, Portugal, Oct. 14-17, 2019, pp. 6521-6526."
+        ],
+        [
+          "Cong Wang, Deming Yuan, and Baoyong Zhang. Distributed push-sum algorithm for multi-agent optimization via one-point gradient estimator. In Proc. 38th Chinese Control Conference, Guangzhou, China, July 27-30, 2019, pp. 6013-6018."
+        ],
+        [
+          "Chao Xu, Baoyong Zhang, Yingkang An, and Yongmin Li. State-feedback stabilization for delayed singular LPV systems based on parameter-dependent L-K functional. In Proc. the 37th Chinese Control Conference, Wuhan, China, July 25-27, 2018, pp. 2548-2553."
+        ],
+        [
+          "Ziran Chen and Baoyong Zhang. Event-triggered filtering for networked systems under unreliable communication links. In Proc. The 29th Chinese Control and Decision Conference, Chongqing, China, May 28-30, 2017, pp. 6413-6418."
+        ],
+        [
+          "Xianglei Jia and Baoyong Zhang. Semi-global finite-time stabilization of feedforward nonlinear systems by output feedback. In Proc. The 35th Chinese Control Conference, Chengdu, China, July 27-29, 2016, pp. 365-370."
+        ],
+        [
+          "Guozeng Cui and Baoyong Zhang. Adaptive fuzzy tracking control for switched stochastic nonlinear systems with input constraint. In Proc. The 12th World Congress on Intelligent Control and Automation, June 12-17, Guilin, China, pp. 114-119, 2016."
+        ],
+        [
+          "Jing Zhang, Baoyong Zhang, and Yijun Zhang. Dynamic output-feedback gain-scheduled control for LPV systems with time-varying delays. In Proc. The 34th Chinese Control Conference, Hangzhou, China, July 28-30, pp. 2961-2966, 2015."
+        ],
+        [
+          "Baoyong Zhang and Yijun Zhang. Relaxed stability criteria for linear neutral systems with constant delays. In Proc. The 27th Chinese Control and Decision Conference, Qingdao, China, May 23-May 25, 2015, pp. 2798-2803."
+        ],
+        [
+          "Baoyong Zhang, Jing Zhang, and Yongmin Li. On delay-dependent asymptotic stability of polytopic time-varying systems with delays. In Proc. The 33rd Chinese Control Conference, Nanjing, China, July 28-30, 2014, pp. 6000-6005."
+        ],
+        [
+          "Baoyong Zhang and Jianwei Xia. Passivity analysis for fuzzy time-delay systems based on fuzzy Lyapunov-Krasovskii functional. In Proc. The 33rd Chinese Control Conference, Nanjing, China, July 28-30, 2014, pp. 4440-4445."
+        ],
+        [
+          "Jing Zhang and Baoyong Zhang. Gain-scheduled state-feedback control for LPV time-delay systems based on multiple performances. In Proc. The 11th World Congress on Intelligent Control and Automation, Shenyang, China, June 29 to July 4, 2014, pp. 4405-4410."
+        ],
+        [
+          "Baoyong Zhang and Yongmin Li. Model reference tracking control for discrete stochastic bilinear systems with time-varying delays. In Proc. The 10th IEEE International Conference on Control and Automation, Hangzhou, China, June 2013, pp. 1009-1014."
+        ],
+        [
+          "Baoyong Zhang, Shengyuan Xu, and Baozhu Du. Fuzzy tracking control for nonlinear time-delay systems subject to actuator saturation. In Proc. The 31th Chinese Control Conference, Hefei, China, July 2012, pp. 648-653."
+        ],
+        [
+          "Baoyong Zhang, Shengyuan Xu, and Yongmin Li. H8 tracking control for time-delay systems with Markovian jumping parameters. In Proc. The 12th International Conference on Control, Automation, Robotics and Vision, Guangzhou, China, December 2012, pp. 1501-1506."
+        ],
+        [
+          "Baoyong Zhang, Shengyuan Xu, Yashun Zhang, and Yuming Chu. Delay-dependent stabilization for delayed Markovian jump systems subject to input saturation. In Proc. The 29th Chinese Control Conference, Beijing, China, July 2010, pp. 5981-5986."
+        ],
+        [
+          "Baoyong Zhang, Shengyuan Xu, Yongmin Li, and Ze Li. A descriptor system approach to stabilization of fuzzy systems with state and input delays. In Proc. The 7th World Congress on Intelligent Control and Automation, Chongqing, China, June 25-27, 2008, pp. 5564-5568."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程"
+        ],
+        [
+          "Ø 控制工程基础，2014年秋季, 2015年秋季， 2017年秋季～2026年秋季"
+        ],
+        [
+          "Ø Control Engineering Fundamentals（留学生），2016年秋季, 2017年秋季, 2020年秋季"
+        ],
+        [
+          "Ø 现代控制理论基础，2015年春季～2024年春季"
+        ],
+        [
+          "Ø 控制系统案例分析，2015年秋季～2021年秋季"
+        ],
+        [
+          "研究生课程"
+        ],
+        [
+          "Ø 自适应控制，2023年春季～2026年春季"
+        ],
+        [
+          "Ø 应用H∞控制，2018年春季，2019年春季"
+        ],
+        [
+          "Ø Time-Delay Systems（留学生），2015年秋季"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导的博士研究生及研究方向："
+        ],
+        [
+          "Ø 陈自然（2016级博士）：网络化模糊系统."
+        ],
+        [
+          "Ø 宋 帅（2017级博士）：分数阶非线性系统"
+        ],
+        [
+          "Ø 王 婷（2018级博士）：忆阻神经网络"
+        ],
+        [
+          "Ø 熊梦辉（2019级博士）：网络通信受限下的分布式优化"
+        ],
+        [
+          "Ø 戴明成（2020级博士）：基于差分隐私的分布式优化"
+        ],
+        [
+          "Ø 张文韬（2020级硕博）：在线分布式优化的动态遗憾分析"
+        ],
+        [
+          "Ø 方贤举（2020级硕博）：异步分布式优化"
+        ],
+        [
+          "Ø 廉玉晓（2022级博士）：分布式连续优化与控制"
+        ],
+        [
+          "Ø 李圆圆（2022级博士，袁德明联合指导）：分布式凸优化"
+        ],
+        [
+          "Ø 刘宏磊（2022级硕博）：异步分布式优化"
+        ],
+        [
+          "Ø 姚 垚（2023级硕博）：分布式连续优化"
+        ],
+        [
+          "Ø 杜桂香（2024级博士）：分布式连续优化"
+        ],
+        [
+          "Ø 朱 岩（2025级博士）：分布式优化与控制"
+        ],
+        [
+          "Ø 解音娥（2025级硕博）：分布式在线优化"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在团队荣誉"
+        ],
+        [
+          "Ø 第二批全国高校黄大年式教师团队，2022"
+        ],
+        [
+          "Ø 江苏省工人先锋号，2021"
+        ],
+        [
+          "Ø 江苏省“十佳研究生导师团队”提名，2020"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月14日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMufIjoqwFGMQDKIFXBav9hcBNz8ss6XE1woK9B7kt5n",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=0D3-LXR5GJDQHYq2VrbWFg==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

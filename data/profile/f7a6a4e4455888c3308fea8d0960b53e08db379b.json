@@ -1,0 +1,401 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "吴鹏",
+  "yxsh": "128",
+  "college": "智能科学与技术学院",
+  "discipline": "1405 智能科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "吴鹏"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "院长"
+        },
+        {
+          "label": "Email",
+          "value": "wupeng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "智能科学与技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "智能信息处理、多模态机器学习、大模型与智能设计（该学科招收博士生、学硕和专硕）"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "智能信息处理、多模态机器学习、大模型与智能设计（该学科招收博士生和图情专硕）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "南京理工大学智能科学与技术学院教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005年南京大学情报学博士毕业"
+        ],
+        [
+          "2014-2015年 匹兹堡大学计算机与信息科学学院访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "作为项目主持人承担4项国家自然科学基金项目，以及作为团队负责人承担诸多国防和企事业委托项目，获得发明专利授权二项。部分项目如下："
+        ],
+        [
+          "国家自然科学基金面上项目，72274096， 突发事件应急情报数字孪生研究，2023.01-2026.12，45万元，在研，主持"
+        ],
+        [
+          "国家自然科学基金面上项目，71774084，突发事件网民负面情感的模型检测研究，2018.01-2021.12，48万元，结题，评价为“优”，主持"
+        ],
+        [
+          "国家自然科学基金面上项目，71273132，突发事件网络舆情演变过程中的人群仿真研究，2013.01-2016.12，56万元，结题，主持"
+        ],
+        [
+          "国家自然科学基金青年项目，71003049 ，网站用户信息获取中的心智模型研究- - -以政府网站为例，2010.01-2013.12，结题，评价为“优”，主持"
+        ],
+        [
+          "系统研发技术服务项目，郑州埃文科技有限公司，2024.07-2029.08，120万，在研，主持"
+        ],
+        [
+          "TCMS 软件代码自动生成方法研究,2026.06-2027.12，中车南京浦镇车辆，200万，在研，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近期发表的部分代表性论文如下："
+        ],
+        [
+          "[1] Chang Yinxin, Cheng Xiaojuan, Wu Yalun, Wu, Peng,et al. Coevolution modeling for network public opinion with bidirectional feedback mechanism [J]. Applied Mathematics and Computation, 2026, 522: 130008. （中科院二区，JCR Q1，通讯作者，WOS:001686739100001）"
+        ],
+        [
+          "[2] Ma Yu, Mao Rui, Wu Peng, et al. Public Opinion Crisis Management via Social Media Mining [J]. IEEE Transactions on Affective Computing, 2025, 16(4): 3014-27. （中科院一区Top，JCR Q1，通讯作者，WOS:001626640700017）"
+        ],
+        [
+          "[3] Wu Peng, Lin Jiahong, Ma Zhiyuan, et al. Enhancing Interpretability: A Hierarchical Belief Rule-Based (HBRB) Method for Assessing Multimodal Social Media Credibility [J]. International Journal of Intelligent Systems, 2025, 2025(1): 7184626. （中科院二区，JCR Q1，WOS:001462206200001）"
+        ],
+        [
+          "[4] Wan Bingtao, Wu Peng, Han Pu, et al. Aspect-based sentiment analysis by knowledge and attention integrated graph convolutional network [J]. Applied Soft Computing, 2025, 171: 112763. （中科院二区Top，JCR Q1，通讯作者，WOS:001407984000001）"
+        ],
+        [
+          "[5] Wan Bingtao, Wu Peng, Yeo Chai Kiat, et al. Emotion-cognitive reasoning integrated BERT for sentiment analysis of online public opinions on emergencies [J]. Information Processing & Management, 2024, 61(2): 103609. （中科院一区Top，JCR Q1，通讯作者, WOS:001141665100001）"
+        ],
+        [
+          "[6] Mu Heng, Wu Peng, Su Wenyi. Construction of Knowledge Graph for Emergency Resources [J]. International Journal of Intelligent Systems, 2024, 2024: 6668559. （中科院二区，JCR Q1，通讯作者, WOS:001169834800002）"
+        ],
+        [
+          "[7] Ma Yu, Wu Peng, Ling Chen, et al. Research on public opinion effecting on stock price during crises based on model checking [J]. Expert Systems with Applications, 2024, 249: 123442. （中科院一区Top，JCR Q1，通讯作者, WOS:001198185500001）"
+        ],
+        [
+          "[8] Ma Yu, Mao Rui, Lin Qika,Wu Peng, et al. Quantitative stock portfolio optimization by multi-task learning risk and return [J]. Information Fusion, 2024, 104: 102165. （中科院一区Top, WOS:001130348200001）"
+        ],
+        [
+          "[9] Chen Danlei, Su Wang, Wu Peng, et al. Joint multimodal sentiment analysis based on information relevance [J]. Information Processing & Management, 2023, 60(2): 103193. （中科院一区Top，JCR Q1，通讯作者, WOS:000901771300006）"
+        ],
+        [
+          "[10] Ma Yu, Mao Rui, Lin Qika, Wu Peng, et al. Multi-source aggregated classification for stock price movement prediction [J]. Information Fusion, 2023, 91: 515-28. （中科院一区TOP期刊，JCR Q1, WOS:000891912000002）"
+        ],
+        [
+          "[11] Wu Peng, Li Xiaotong, Ling Chen, et al. Sentiment classification using attention mechanism and bidirectional long short-term memory network [J]. Applied Soft Computing, 2021, 112: 107792. （中科院二区Top期刊，JCR Q1，WOS:000729956400017）"
+        ],
+        [
+          "[12] Wu Peng, Li Xiaotong, Shen Si, et al. Social media opinion summarization using emotion cognition and convolutional neural networks [J]. International Journal of Information Management, 2020, 51: 101978. （中科院一区Top，JCR Q1，WOS:000516835200010）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "著作："
+        ],
+        [
+          "吴鹏、沈思、钱敏、王佳敏.网站用户信息获取中的心智模型研究[D].科学出版社，北京：2016."
+        ],
+        [
+          "发明专利、软件著作权："
+        ],
+        [
+          "序号",
+          "成果名称",
+          "成果类型"
+        ],
+        [
+          "1",
+          "一种基于日志挖掘的网站分类目录优化分析方法（已授权, 第一作者）",
+          "发明专利，20.18.09（No.2018062800756250）"
+        ],
+        [
+          "2",
+          "一种基于心智模型的网站分类优化分析方法（已授权, 第一作者）",
+          "发明专利，2016.04（No.2016032800462190）"
+        ],
+        [
+          "3",
+          "基于SOAR模型的突发事件网络舆情的预测与仿真方法（申请中，第三作者，指导本科生为第一、第二作者）",
+          "发明专利，2017.04（No.201710266970.X）"
+        ],
+        [
+          "4",
+          "突发事件应急响应仿真系统（已授权, 第一作者）",
+          "软件著作权，2018.06（No. 2018SR458561）"
+        ],
+        [
+          "5",
+          "突发事件网民负面情绪调节仿真系统（已授权, 第一作者）",
+          "软件著作权，2018.06（No. 2018SR455473）"
+        ],
+        [
+          "6",
+          "舆情情感计算与分析系统（已授权, 第一作者）",
+          "软件著作权（No. 2016SR044325）"
+        ],
+        [
+          "7",
+          "网页资源自动采集系统（已授权, 第一作者）",
+          "软件著作权（No. 2016SR11S053034）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已经毕业博士4名，毕业硕士研究生20余名，工作在高校、银行、移动通信、相关政府部门和央企、华为、百度等单位。"
+        ],
+        [
+          "主持过江苏省高等教育教学改革研究重点课题1次，并获得江苏省教学成果一等奖1次，作为指导老师指导的学生获得过江苏省优秀毕业论文团队2次、国家一等奖1次、二等奖6次、三等奖9次，省级特等奖 1次、一等奖3次。"
+        ],
+        [
+          "序号",
+          "名称",
+          "时间",
+          "成员",
+          "获奖名称",
+          "获奖级别"
+        ],
+        [
+          "SNUG音悦",
+          "2022",
+          "蔡梓润、陈家乐、蒋棋旋",
+          "2022年中国大学生计算机设计大赛国赛三等奖",
+          "国家级三等奖"
+        ],
+        [
+          "网络舆情可视化与分析系统",
+          "2021",
+          "陈浩琨、李煜、龙翔",
+          "2021年中国大学生计算机设计大赛国赛三等奖",
+          "国家级三等奖"
+        ],
+        [
+          "视界（Visual Field）--网络舆情分析与决策系统",
+          "2020",
+          "陈丹蕾、苏旺、江天玥",
+          "2020年中国大学生计算机设计大赛国赛二等奖、省赛特等奖",
+          "国家级二等奖"
+        ],
+        [
+          "“华为杯”第十六届研究生数学建模大赛",
+          "2019",
+          "肖维聪",
+          "“华为杯”第十六届研究生数学建模大赛国赛二等奖",
+          "国家级二等奖"
+        ],
+        [
+          "“华为杯”第十六届研究生数学建模大赛",
+          "2019",
+          "万兵涛",
+          "“华为杯”第十六届研究生数学建模大赛国赛二等奖",
+          "国家级二等奖"
+        ],
+        [
+          "“华为杯”第十六届研究生数学建模大赛",
+          "2019",
+          "姬忠田",
+          "“华为杯”第十六届研究生数学建模大赛国赛二等奖",
+          "国家级二等奖"
+        ],
+        [
+          "“华为杯”第十六届研究生数学建模大赛",
+          "2019",
+          "范涛",
+          "“华为杯”第十六届研究生数学建模大赛国赛三等奖",
+          "国家级三等奖"
+        ],
+        [
+          "“华为杯”第十六届研究生数学建模大赛",
+          "2019",
+          "周慧妮",
+          "“华为杯”第十六届研究生数学建模大赛国赛三等奖",
+          "国家级三等奖"
+        ],
+        [
+          "金融事件发现系统",
+          "2019",
+          "石若琪、蒋雨肖、任炯铭",
+          "2019年中国大学生计算机设计大赛国赛三等奖",
+          "国家级三等奖"
+        ],
+        [
+          "财经舆情检测系统",
+          "2018",
+          "张研、谢秋杰、徐莉君",
+          "2018年第11届中国计算机设计大赛国赛三等奖、省赛一等奖",
+          "国家级三等奖、省级一等奖"
+        ],
+        [
+          "基于深度学习的金融舆情信息事件及时序关系抽取和分类研究",
+          "2018",
+          "赵新琴、刘银哲、李玉玲",
+          "2018年第11届中国计算机设计大赛国赛二等奖、省赛一等奖",
+          "国家级二等奖、省级一等奖"
+        ],
+        [
+          "电视产品的营销推荐",
+          "2018",
+          "应杨 黄文明 胡家珩",
+          "2018年第六届泰迪杯全国数据挖掘挑战赛国赛一等奖、省赛一等奖",
+          "国家级一等奖、省级一等奖"
+        ],
+        [
+          "基于大数据分析的企业信用与预测系统",
+          "2017",
+          "仲晓文、罗云鹿、黄颖",
+          "2017年第10届中国计算机设计大赛国赛二等奖、省赛二等奖",
+          "国家级二等奖、省级二等奖"
+        ],
+        [
+          "突发事件中基于Act-R模型的网民群体行为转换规则及其仿真研究",
+          "2015",
+          "蔡瑶，李昭颖，杨柳",
+          "2015年第8届中国计算机设计大赛国赛三等奖",
+          "国家级三等奖、省级三等奖"
+        ],
+        [
+          "“武大吉奥杯”全国研究生智慧城市技术与创意设计大赛",
+          "2015",
+          "高庆宁，张晶晶，伍薇",
+          "“武大吉奥杯”全国研究生智慧城市技术与创意设计大赛三等奖",
+          "国家级三等奖"
+        ],
+        [
+          "网络舆情中网民群体行为虚拟仿真实验平台",
+          "2014",
+          "刁立国，张展笑，王丹诗",
+          "2014年第7届中国计算机设计大赛国赛三等奖",
+          "国家级三等奖、省级特等奖"
+        ],
+        [
+          "第十一届“华为杯”全国研究生数学建模竞赛二等奖",
+          "2014",
+          "高庆宁",
+          "第十一届“华为杯”全国研究生数学建模竞赛二等奖",
+          "国家级二等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本团队长期致力智能信息处理、多模态机器学习、大模型与智能设计研发。例如对社交媒体、装备研发、工业控制系统多模态数据的感知、分类、融合、预测等智能信息处理，以及相关生成式人工智能工作；例如对复杂系统用户行为进行特征建模、主题分析、情感计算和博弈推理，以及这些现象背后的人机交互机理、用户行为决策过程建模与仿真、人工智能算法的设计与系统开发；例如对复杂装备的多学科优化设计、智能设计辅助系统开发，以及垂直大模型的研发与PLC代码自动生成。本团队对学生要求非常严格，希望学生能够参与智能算法优化设计与系统开发相关的研究项目。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年7月6日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJmuPunW4W!zTPp3jNrh5MXdA0Ekoub5thHTppZef-Hv",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=N1Hze1UOHiS6yLAFIX4GIQ==&yxsh=vzUb2Xv4MT0=&zydm=COBJf0NuRzI="
+}

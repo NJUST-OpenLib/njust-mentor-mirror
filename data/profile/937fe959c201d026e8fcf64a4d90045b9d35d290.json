@@ -1,0 +1,356 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "孙富春*",
+  "yxsh": "128",
+  "college": "智能科学与技术学院",
+  "discipline": "1405 智能科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙富春*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1964年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "fcsun@tsinghua.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1989.03-1993.09"
+        ],
+        [
+          "海军航空工程学院自动控制系 讲师"
+        ],
+        [
+          "1997.11-2000.02"
+        ],
+        [
+          "清华大学自动控制博士后流动站 博士后"
+        ],
+        [
+          "2000.03-2003.10"
+        ],
+        [
+          "清华大学计算机科学与技术系 副教授"
+        ],
+        [
+          "2003.11-2017.05"
+        ],
+        [
+          "计算机科学与技术系智能技术与系统国家重点实验室教授，副主任"
+        ],
+        [
+          "2015.06-2021.05"
+        ],
+        [
+          "清华大学校学术委员会委员，计算机科学与技术系学术委员会主任，智能技术与系统国家重点实验常务副主任，长聘教授"
+        ],
+        [
+          "2021.06-至今"
+        ],
+        [
+          "清华大学计算机科学与技术系长聘教授委员会副主任"
+        ],
+        [
+          "2019.08-至今"
+        ],
+        [
+          "中国人工智能学会 副理事长"
+        ],
+        [
+          "2018.12-至今"
+        ],
+        [
+          "中国自动化学会和中国认知科学学会 常务理事"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1982.09-1989.03"
+        ],
+        [
+          "海军航空工程学院（海军航空大学） 学士、硕士"
+        ],
+        [
+          "1993.09-1997.10"
+        ],
+        [
+          "清华大学计算机科学与技术系 博士生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "吴文俊人工智能科学技术奖科技贡献奖、2025年"
+        ],
+        [
+          "动态重构高可靠飞行控制技术与应用 、陕西省发明一等奖、 2025年"
+        ],
+        [
+          "知识驱动的 3C 虚实迁移智能装配系统 、第 49 届日内瓦国际发明展金奖、 2024年"
+        ],
+        [
+          "大语言模型驱动的主动式辅助机器人 、第 50 届日内瓦国际发展金奖、 2025年"
+        ],
+        [
+          "面向机器人灵巧操作的视触觉融合感知与学习理论与方法 、中国自动化学会自然科学奖一等奖、 2023 年"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国人工智能学会副理事长"
+        ],
+        [
+          "认知系统与信息处理专业委员会主任"
+        ],
+        [
+          "中国自动化学会常务理事"
+        ],
+        [
+          "认知计算与系统专业委员会主任"
+        ],
+        [
+          "中国认知科学学会常务理事"
+        ],
+        [
+          "中国计算机学会理事"
+        ],
+        [
+          "智能机器人专委会主任"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、XXXX认知学习与决策操控关键技术、JKW重大项目、2019/01-2022/09 、排名第一"
+        ],
+        [
+          "2、自主智能体的灵巧精准操作学习与典型场景验证、国家科技部人工智能2030重大专项项目、2019/11-2024/11 、排名第一"
+        ],
+        [
+          "3、人机共融多模态传感软体操作理论与应用、国家自然科学基金委重点项目、2018/10 -2022/12 、排名第一"
+        ],
+        [
+          "4、XX巡诊机器人和咽拭子机器人研制、JKW创新特区、2020/06 -2020/12、排名第一"
+        ],
+        [
+          "5、跨模态学习的自适应、预测和交互、国家自然科学基金委重大国际合作项目、2021/01 -2023/12 、排名第一"
+        ],
+        [
+          "6、自主智能体的灵巧精准操作学习与典型场景验证、 重点研发计划、2019/12-2024/11、排名第一"
+        ],
+        [
+          "7、面向 3C 电子制造场景的机器人自主灵巧操作系统、北京市自然科学基金、 2023/10-2027/12、排名第一"
+        ],
+        [
+          "8、多源异构信息融合驱动的安全要素智能识别技术、广西科技重大专项、 2024/10-2027/10、排名第一"
+        ],
+        [
+          "9、面向柔性装配的类人形机器人具身感知与认知 、重点研发计划、 2025/01-2027/12、排名第一"
+        ],
+        [
+          "10、基于多模态大模型的智能精准控制与优化系统研发及应用、广东省重点领域研发计划“新一代人工智能”重大专项 、2025/11-2028/11、排名第一"
+        ],
+        [
+          "11、智能化网络通信学科突破先导项目、教育部学科突破先导、2025/09-2030/08、排名第一"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "A spike–language dual framework bridges fast perception and deep reasoning in artificial tactile somatosensory systems. Nature Sensors 2026年"
+        ],
+        [
+          "“Robot cognitive learning by considering physical properties,”Engineering 2025年"
+        ],
+        [
+          "“Manipulation skill representation and knowledge reasoning for 3Cassembly,” IEEE/ASME Transactions on Mechatronics 2025年"
+        ],
+        [
+          "“Digital-twin-assisted skill learning for 3C assembly tasks，” IEEETransactions on Cybernetics 2024年"
+        ],
+        [
+          "“Channel exchanging networks for multimodal and multitask denseimage prediction,” IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) 2023年"
+        ],
+        [
+          "1. 孙富春，刘华平等, “Multimodal Continual Learning Using Online Dictionary Updating”, IEEE Trans. on Cognitive and Development Systems, 2021, 13(1):171-178."
+        ],
+        [
+          "2. 孔涛,孙富春*, 刘华平等, “FoveaBox: beyound anchor-based object detection,” IEEE Transactions on Image Processing, 2020, 29: 7389-7398. （二作，通讯作者，一作为申请人博士生，该文SCI他引超400次）"
+        ],
+        [
+          "3. 孙富春, 孔涛, 黄文炳等, “Feature pyramid reconfiguration with consistent loss for object detection,” IEEE Trans. on Image Processing，2019，28(10): 5041-5051."
+        ],
+        [
+          "4. 王一凯,孙富春等“Deep cannel exchanging networks for multimodal and multitask dese image prediction,”IEEE Trans. On Pattern Analysis and Machine Intelligence 录用。（二作，通讯作者，一作为申请人博士生）"
+        ],
+        [
+          "5. 孙富春，刘华平，胡叶楠，李莉，多时标非线性系统的鲁棒与自适应控制，科学出版社，2022。"
+        ],
+        [
+          "6. 许斌，史忠科，孙富春, “Barrier lyapunov function-based learning control of hypersonic flight vehicle with AOA constraint and actuator faults,” IEEE Trans. on Cybernetics, 2019, 49(3), pp.1047-1057."
+        ],
+        [
+          "7. 袁源,孙富春*, 刘华平, “Low-frequency robust control for singularly perturbed system,”IET Control Theory and Applications, 2015, 9(2): 203-210."
+        ],
+        [
+          "8. 孙富春，刘春芳等, “Object classification and grasp planning using visual and tactile sensing,” IEEE Trans. Systems, Man, and Cybernetics: Systems, 2016，46(7): 969-979."
+        ],
+        [
+          "9.荆明轩，马晓健，黄文炳，孙富春*, “Reinforcement learning with demonstration by mimicry constraint,” International Conference on Artificial Intelligence, 2109."
+        ],
+        [
+          "10. 稽天颖，罗宇，孙富春*，“When to update you model: constrained model-based reinforcement learning,” NIPS 2022."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1 《空间信息网络传输协议》 2020 人民邮电出版社，排名第四"
+        ],
+        [
+          "2 《机器人触觉感知的原理与方法》 2021 国防工业出版社，排名第一"
+        ],
+        [
+          "3 《多时标非线性系统的鲁棒控制与自适应控制》 2021 科学出版社，排名第一"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1 一种用于二指机械手抓取操作的自适应控制方法 2020/10/27 201911142974.2"
+        ],
+        [
+          "2 一种基于多模态融合深度学习的人体步态预测装置 2020/7/10 201910464986.0"
+        ],
+        [
+          "3 一种用于机械手抓取任务的触觉伺服控制方法 2020/10/27 201910355418.7"
+        ],
+        [
+          "4 一种多模态触觉感知装置 2020/7/10 201711385291.0"
+        ],
+        [
+          "5 基于层次化自动编码器的SAR图像分类方法及装置 2020/10/16 201710527209.7"
+        ],
+        [
+          "6 一种可自动调节松紧度的线驱灵巧手用张紧器 2020/12/11 201911094366.9"
+        ],
+        [
+          "7 多模态机器学习目标识别的犹豫迭代计算方法及装置 2021/5/4 202010191723.X"
+        ],
+        [
+          "8 基于编码孔成像技术的触觉传感装置 2021/4/16 202010193504.5"
+        ],
+        [
+          "9 一种咽拭子自动采样系统 2021/7/9 202010452755.0"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "刘华平 教授 博士研究生 机器人主动感知"
+        ],
+        [
+          "宋亦旭 副研究员 博士研究生 机器人智能导航与操作"
+        ],
+        [
+          "方斌 助理研究员 博士研究生 灵巧手与智能操作"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月28日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE2u8bWmuV3Z!xjJ5y5AgAI=",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4lfDTMv24gvlpiSASDSUIg==&yxsh=vzUb2Xv4MT0=&zydm=COBJf0NuRzI="
+}

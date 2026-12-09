@@ -1,0 +1,218 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陈光霁",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0810 信息与通信工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈光霁"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年4月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "guangjichen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫街200号南京理工大学电光学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "6G无线通信、智能反射面/智能超表面、可重构天线系统、通信感知一体化等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023. 07 - 至今，南京理工大学， 副教授"
+        ],
+        [
+          "2021. 06 - 2023. 06， 澳门大学，智慧城市与物联网国家重点实验室，博士后研究员，合作导师：Qingqing Wu 教授"
+        ],
+        [
+          "2020. 08- 2021. 05， 华为2012网络技术实验室，高级工程师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015.06 – 2020.07 中国科学技术大学 信息与通信工程 博士，导师：邱玲教授"
+        ],
+        [
+          "2011.09 – 2015.06 华中师范大学 电子信息科学与技术 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024，入选第十五批江苏特聘教授(省高层次人才计划)；"
+        ],
+        [
+          "2024，Exemplary Reviewer, IEEE Vehicular Technology Society"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "学会会员：中国电子学会会员、IEEE Member;"
+        ],
+        [
+          "组织IEEE VTC 2025-Fall Workshop: Multi-functional 6G networks: Solution Shaped by Smart Radio Enviironment;"
+        ],
+        [
+          "国际知名期刊审稿人：IEEE Transations on Wireless Communication (TWC), IEEE Transations on Communication (TCOM), iIEEE Journal Selected Areas in Communictions (JSAC);"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金青年基金项目 主持 30万元；"
+        ],
+        [
+          "2. 江苏特聘教授（省高层次人才项目）主持 200万元；"
+        ],
+        [
+          "3. 江苏省自然科学基金青年基金项目 主持 20万元；"
+        ],
+        [
+          "4. 东南大学移动通信国家重点实验室开放研究基金 主持 6万元"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "部分一作期刊论文："
+        ],
+        [
+          "[1] Guangji Chen, Qingqing Wu, Shihang Lu, and Wen Chen, \"Multi-IRS-Aided ISAC System: Multi-Path Exploitation Versus Reduction\" Accepted by IEEE Transactions on Wireless Communications, 2026, available: http://arxiv.org/abs/2506,21968."
+        ],
+        [
+          "[2] Guangji Chen, et al., \"IRS Aided Federated learning: Multiple Access and Fundamental tradeoff\" early access, IEEE Transactions on Mobile Computing, 2026, doi: .10. 1109/TMC. 2026. 3665183."
+        ],
+        [
+          "[3] Guangji Chen, Qingqing Wu, Kangda Zhi, Xidong Mu, and Yuanwei Liu, “Sum Capacity Characterization of Pinching Antennas-assisted Multiple Access Channel” early access, IEEE Transactions Vehicular Technology, 2025, doi: 10.1109/TVT. 2026. 3651770."
+        ],
+        [
+          "[4] Guangji Chen, Jun Li, Qingqing Wu, Meng Hua, Kaitao Meng, and Zhonghao Lyu, \"Intelligent Reflecting Surface Aided AirComp: Multi-Timescale Design and Performance Analysis,\" IEEE Transactions on Vehicular Technology, vol. 74, no. 4, pp. 6644-6649, Apr. 2025."
+        ],
+        [
+          "[5] Guangji Chen, Qingqing Wu, Wen Chen, Yanzhao Hou, Mengnan Jian, Shunqing Zhang, and Jun Li “Intelligent Reflecting Surface Aided MIMO Networks: Distributed or Centralized Architecture?”, IEEE Transactions on Wireless Communications, vol. 23, no. 12, pp. 18969-18986, Dec. 2024."
+        ],
+        [
+          "[6] Guangji Chen, Qingqing Wu, Celimuge Wu, Mengnan Jian, Yijian Chen, and Wen Chen, \"Static IRS Meets Distributed MIMO: A New Architecture for Dynamic Beamforming,\" IEEE Wireless Communications Letters, vol. 12, no. 11, pp. 1866-1870, Nov. 2023."
+        ],
+        [
+          "[7] Guangji Chen and Qingqing Wu, \"Fundamental Limits of Intelligent Reflecting Surface Aided Multiuser Broadcast Channel,\" IEEE Transactions on Communications, vol. 71, no. 10, pp. 5904-5919, Oct. 2023."
+        ],
+        [
+          "[8] Guangji Chen, Qingqing Wu, and Wen Chen, \"IRS Aided Energy-Constrained Uplink Transmission: How Many IRS Patterns Are Needed?\" IEEE Transactions on Vehicular Technology. vol. 72, no. 4, pp. 5361-5366, Apr. 2023."
+        ],
+        [
+          "[9] Guangji Chen, Qingqing Wu, Chong He, Wen Chen, Jie Tang, and Shi Jin, \"Active IRS Aided Multiple Access for Energy-Constrained IoT Systems,\" IEEE Transactions on Wireless Communications, vol. 22, no. 3, pp. 1677-1694, March 2023. (ESI highly cited paper)"
+        ],
+        [
+          "[10] Guangji Chen, Qingqing Wu, Wen Chen, Derrick Wing Kwan Ng, and Lajos Hanzo, \"IRS-aided Wireless Powered MEC Systems: TDMA or NOMA for Computation Offloading? \" IEEE Transactions on Wireless Communications, vol. 22, no. 2, pp. 1201-1218, Feb. 2023. (ESI highly cited paper)"
+        ],
+        [
+          "[11] Guangji Chen, Qingqing Wu, Ruiqi Liu, Jingxian Wu, and Chao Fang, \"IRS Aided MEC Systems with Binary Offloading: A Unified Framework for Dynamic IRS Beamforming,\" IEEE Journal of Selected Areas in Communications. vol. 41, no. 2, pp. 349-365, Feb. 2023."
+        ],
+        [
+          "[12] Guangji Chen, Ling Qiu, and Chenhao Ren, \"On the Performance of Cluster-Based MIMO-NOMA in Multi-Cell Dense Networks,\" IEEE Transactions on Communications, vol. 68, no. 8, pp. 4773-4787, Aug. 2020."
+        ],
+        [
+          "[13] Guangji Chen, Ling Qiu, and Chenhao Ren, \"Throughput Analysis of Dense Multi-Antenna Downlink Cellular Networks with CSIT Errors,\" IEEE Communications Letters, vol. 23, no. 8pp. 1446-1450, Aug. 2019."
+        ],
+        [
+          "[14] Guangji Chen, Ling Qiu, and Yuanjie Li, \"Stochastic Geometry Analysis of Coordinated Beamforming Small Cell Networks with CSI Delay,\" IEEE Communications Letters, vol. 22, no. 5, pp. 1066-1069, May 2018."
+        ],
+        [
+          "[15] Guangji Chen, Ling Qiu, and Zheng Chen, \"Area Spectral Efficiency Analysis of Multi-Antenna Networks Modeled by Ginibre Point Process,\" IEEE Wireless Communications Letters, vol. 7, no. 1, pp. 6-9, Feb. 2018."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年3月11日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Jf4ctCyP!m8TyKeIs7NuNw==&yxsh=nViOLrEun5w=&zydm=Ua!A8sJvASs="
+}

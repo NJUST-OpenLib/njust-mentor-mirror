@@ -1,0 +1,219 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "黄伟",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "黄伟"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "哈尔滨"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "huang_wei@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学 化学系"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210096"
+        },
+        {
+          "label": "通讯地址",
+          "value": "Xiaolingwei 200"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "电化学合成、金属配位化合物制备、含能材料检测、含能材料设计与合成"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "南京理工大学 讲师 2019.11-2022.06"
+        ],
+        [
+          "南京理工大学 副教授 2022.06-至今"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "博士： 德国海德堡大学 2015.10-2019.06"
+        ],
+        [
+          "专业：有机化学 导师：Prof. Dr. Uwe H. F. Bunz"
+        ],
+        [
+          "硕士：中科院青岛生物能源与过程研究所 2012.09-2015.06"
+        ],
+        [
+          "专业：材料工程与技术 导师：阳仁强 教授"
+        ],
+        [
+          "学士：中国海洋大学 (985, 211重点高校) 2008.09-2012.06"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省世界名校类“双创博士”"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金委员会, 青年科学基金项目, 22007047, 聚集诱导型荧光传感阵列高通量指纹检测杂环爆炸物，2021-01至2023-12, 24万元, 主持"
+        ],
+        [
+          "江苏省科学技术厅，青年科学基金项目，BK20200474，荧光传感阵列的构建及富氮杂环爆炸物的高通量检测，2020-07至2023-06，20万元，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Liu, Lei; Huang, Wengzhe; Yuan, Ye; Lu, Lu; Tang, Yongxing; Huang, Wei; Site-selective electrochemical synthesis of nitrogen-enriched bis-pyrazole derivatives: a sustainable approach for N-N versus N=N bond formation, Green Chemistry, 2025, 27(无): 3727-3732. (通讯作者)"
+        ],
+        [
+          "Wang, Zetao; Liu, Lei; Yuan, Ye; Tang, Yongxing; Huang, Wei; Electrochemical Synthesis of a Nitrogen-Rich Imidazolylpyrazine for Selective \"Turn-On\" Fluorescent Detection of Lanthanum Ions, Chemistry-an Asian Journal, 2025, 20(无): 1-10.(通讯作者)"
+        ],
+        [
+          "Li, Miao; Dong, Yaqun; Gao, Qi; Liu, Yuji; Yang, Hongwei; Cheng, Guangbin; Han, Jie; Huang, Wei; Xie, Jin; Tang, Yongxing; One-Pot Synthesis of Triazolo[5,5]-Fused Heterocycles via Heteroaryl Diazonium Salts, JACS Au, 2025, 5(无): 5648-5655. (通讯作者)"
+        ],
+        [
+          "Chen, Chunhui; Tang, Mingjie; Zeng, Zhiwei; Liu, Yuji; Huang, Wei; Tang, Yongxing;Synthesis and Properties of Thermostable Energetic Benzotriazines, The Journal of Organic Chemistry, 2024, 90(1).(通讯作者)"
+        ],
+        [
+          "Yin, Zhaoyang; Huang, Wei; Dong, Yaqun; Li, Miao; Sun, Zhongyu; Liu, Yuji; Tang,Yongxing; From Tetranitromethane to Gem-Dinitro-Bridged Nitrogen-Rich Heterocyclic Compound: Achieving High Heat of Detonation, The Journal of Organic Chemistry, 2023, 88(19) (通讯作者)"
+        ],
+        [
+          "Wei Huang(第一作者), Yongxing Tang*, Gregory H. Imler, Damon A. Parrish, and Jean’ne M. Shreeve*. Nitrogen-Rich Tetrazolo[1,5?b]pyridazine: Promising Building Block for Advanced Energetic Materials. Journal of the American Chemical Society, 2020, 412, 7, 3652-3657. IF = 14.6"
+        ],
+        [
+          "Zhaoyang Yin#, Wei Huang (共同一作) #, Ajay Kumar Chinnam, Jean’ne M. Shreeve*, Yongxing Tang*. Bilateral modification of FOX-7 towards an enhanced energetic compound with promising performances. Chemical Engineering Journal, 2021, 415, 128990 (1-7). IF = 10.7"
+        ],
+        [
+          "Yongxing Tang#, Wei Huang (共同一作) #, Ajay Kumar Chinnam, Jatinder Singh, Richard J. Staples, Jean’ne M. Shreeve*. Energetic Tricyclic Polynitropyrazole and Its Salts: Proton-Locking Effect of Guanidium Cations. Inorganic Chemistry, 2021, 60, 8339-8345. IF = 4.8"
+        ],
+        [
+          "Wei Huang(第一作者), Emanuel Smarsly, Jinsong Han, Markus Bender, Kai Seehafer, Irene Wacker, Rasmus R. Schroder, and Uwe H. F. Bunz*. Truxene-Based Hyperbranched Conjugated Polymers: Fluorescent Micelles Detect Explosives in Water. ACS Applied Materials & Interfaces, 2017, 9, 3068-3074. IF = 8.456"
+        ],
+        [
+          "Wei Huang(第一作者), Markus Bender, Kai Seehafer, Irene Wacker, Rasmus R. Schroder, and Uwe H. F. Bunz*. A Tetraphenylethene-Based Polymer Array Discriminates Nitroarenes. Macromolecules, 2018, 51, 1345-1350. IF = 5.997"
+        ],
+        [
+          "Wei Huang(第一作者), Markus Bender, Kai Seehafer, Irene Wacker, Rasmus R. Schröder and Uwe H. F. Bunz*. Novel Functional TPE Polymers: Aggregated Induced Emission, pH Response and Solvatochromic Behavior. Macromolecular Rapid Communications, 2019, 40, 1800774 (1-6). IF = 4.078"
+        ],
+        [
+          "Wei Huang(第一作者), Kai Seehafer, and Uwe H. F. Bunz*. Discrimination of Flavonoids by a Hypothesis Free Sensor Array, ACS Applied Polymer Materials, 2019, 1, 1301-1307."
+        ],
+        [
+          "Shengliang Zhang, # Wei Huang (共同一作), # Pu Hu, Changshui Huang, Chaoqun Shang, Chuanjian Zhang, Renqiang Yang* and Guanglei Cui*. Conjugated Microporous Polymers with Excellent Electrochemical Performance for Lithium and Sodium Storage, Journal of Materials Chemistry A, 2015, 3, 1896-1901. IF = 10.733"
+        ],
+        [
+          "Wei Huang(第一作者), Chuantao Gu, Ting Wang, Chunyang Gu, Shanlin Qiao, and Renqiang Yang*. Effect of Two Facile Synthetic Strategies with Alterable Polymerization Sequence on the Micropore Structure of (N-vinyl Carbazole)-Based Novel Conjugated Porous Materials, RSC Advances, 2014, 4, 62525-62531. IF = 3.049"
+        ],
+        [
+          "Shanlin Qiao, # Wei Huang (共同一作), # Zhengkun Du, Xianghui Chen and Renqiang Yang*. Phosphine Oxide-based Conjugated Microporous Polymers with Excellent CO2 Capture Properties. New Journal of Chemistry, 2015, 1, 136-141. IF = 3.069"
+        ],
+        [
+          "Shanlin Qiao, # Wei Huang(共同一作), # Huan Wei, Ting Wang, Renqiang Yang*. Fine tailoring the steric con?guration of initial building blocks to construct ultramicroporous polycarbazole networks with high CO2 uptake and selectivity of CO2 over N2. Polymer, 2015, 70, 52-58. IF = 3.771"
+        ],
+        [
+          "李柯佳，汤永兴，黄伟(通讯作者)*. 亚胺基桥连的平面型富氮含能化合物的合成与性能，含能材料，DOI：10.11943/CJEM2020321."
+        ],
+        [
+          "Zhaoyang Yin, Wei Huang(通讯作者)*, Yongxing Tang*. Synthesis and Properties of Lead-Free Primary Explosive: Potassium 5-(2,2-Diamino-1-nitrovinyl)tetrazolate, Propellants, Explosives, Pyrotechnics, 2021, DOI: 10.1002/prep.202100079. IF = 1.5"
+        ],
+        [
+          "Zhaoyang Yin, Yaqun Dong, Zhiwei Zeng, Wei Huang(通讯作者)*, Yongxing Tang*. Crystal structures and properties of high-nitrogen energetic salts based (Z)-1,1-diamino-2-nitro-2-(1H-tetrazol-5-yl)ethene. New Journal of Chemistry, 2021, DOI: 10.1039/d1nj01751a. IF = 3.3"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲 本科生专业课 《分析化学》"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年3月6日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDzFjGfmbt6Jvjn0wMJXtCZW8wZ-uNklsX!KrQk2nHEh",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Na6WRsfRT74Fejvs!DgMjA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

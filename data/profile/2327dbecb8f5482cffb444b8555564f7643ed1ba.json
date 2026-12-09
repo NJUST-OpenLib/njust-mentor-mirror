@@ -1,0 +1,207 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "武郁文",
+  "yxsh": "121",
+  "college": "瞬态物理国家重点实验室",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "武郁文"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "南京市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "y.wu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "单位电话",
+          "value": "13675144332"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.高超声速推进技术； 2.空天爆轰组合推进技术； 3.空间低温推进技术； 4.内流流体力学与燃烧学。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "南京理工大学瞬态物理全国重点实验室，研究员，博导"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005.9-2009.6，南京航空航天大学，飞行器动力工程，学士"
+        ],
+        [
+          "2009.9-2016.5, 南京航空航天大学, 航空宇航推进理论与工程, 博士"
+        ],
+        [
+          "2014.1-2015.1, McGill University, Shock Wave Physics Laboratory, 联培博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "获得省部级科技进步二等奖4项"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《Propulsion&Energy》青年编委"
+        ],
+        [
+          "AIAA J、CJA、POF、AST、ECM、FUEL、《物理学报》等多个国内外期刊审稿人"
+        ],
+        [
+          "中国力学学会、兵工学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持和承担国家自然科学基金面上项目等高层次科研课题10余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近年来在CNF、POF、Shock Waves、Energy等国际国内核心期刊发表论文30余篇。"
+        ],
+        [
+          "Yuwen Wu*, Gao Xu, Chenwei Ding, Chunsheng Weng. On the wave propagation modes and operation range in rotating detonation combustor with varied injection and outlet throat. Physics of Fluids, 2023, 35(1): 016128."
+        ],
+        [
+          "Yuwen Wu*, Chunsheng Weng, Quan Zheng, Wanli Wei, Qiaodong Bai. Experimental research on the performance of a rotating detonation combustor with a turbine guide vane. Energy, 2021, 218: 119580."
+        ],
+        [
+          "Wanli Wei, Yuwen Wu*, Chunsheng Weng, Quan Zheng. Influence of propagation direction on operation performance of rotating detonation combustor with turbine guide vane. Defence Technology, 2021, 17(5): 1617-1624."
+        ],
+        [
+          "Yuwen Wu*, Qixiang Han, Guangyuan Yang. Effects of an acoustic atomizer upon liquid-fueled detonation initiations in a detonation tube. Experimental Thermal and Fluid Science, 2019, 109: 109863."
+        ],
+        [
+          "Baoxing Li, Yuwen Wu*, Chunsheng Weng, Quan Zheng, Wanli Wei. Influence of equivalence ratio on the propagation characteristics of rotating detonation wave. Experimental Thermal and Fluid Science, 2018, 93: 366-378."
+        ],
+        [
+          "Yuwen Wu*, Quan Zheng, Chunsheng Weng. An experimental study on the detonation transmission behaviours in acetylene-oxygen-argon mixtures. Energy, 2018, 143: 554-561."
+        ],
+        [
+          "Yuwen Wu, John HS Lee*, Chunsheng Weng. Detonation re-initiation in a concentric tube arrangement for C2H2/O2/Ar mixtures. Shock Waves, 2017, 27(3): 375-381."
+        ],
+        [
+          "Yuwen Wu, John HS Lee*. Stability of spinning detonation waves. Combustion and Flame, 2015, 162(6): 2660-2669."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "受理/授权发明专利十余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前指导博士生3人，指导硕士生6人。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "隶属于瞬态物理国家重点实验室翁春生教授团队。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPWn08!4a8lceZC-Ko3R8Zn1UEMx1QXyAuQ5i6OAvKu4",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=x-zeEO77vR3zzUCoUrHlQg==&yxsh=QzH4oUyuFJQ=&zydm=ZIZsr0qYD8I="
+}

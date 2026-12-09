@@ -1,0 +1,156 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张毅",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张毅"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "无锡"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yzhang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "云计算、边缘计算、边缘智能、分布式计算、优化理论和方法"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014.12-现在，南京理工大学，计算机科学与工程学院"
+        ],
+        [
+          "2011.9-2014.12，华为技术有限公司"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2001.09-2011.06，东南大学，计算机科学与工程学院，学士、博士（硕博连读）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 主持国家自然科学基金青年基金项目一项；"
+        ],
+        [
+          "2. 参与江苏省重点研发计划一项；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Yi Zhang, Yu Liu, Junlong Zhou, Jin Sun, Keqin Li. Slow-movement particle swarm optimization algorithms for scheduling security-critical tasks in resource-limited mobile edge computing. Future Generation Computer Systems, 2020, 112: 148-161."
+        ],
+        [
+          "Yi Zhang, Junlong Zhou, Jin Sun. Scheduling bag-of-tasks applications on hybrid clouds under due date constraints. Journal of System Architecture, 2019, 101."
+        ],
+        [
+          "Yi Zhang, Zebin Wu, Jin Sun, Yan Zhang, Yaoqin Zhu, Jun Liu, Qitao Zang, Antonio Plaza. A Distributed Parallel Algorithm Based on Low-Rank and Sparse Representation for Anomaly Detection in Hyperspectral Images. Sensors, 2018, 18(11): 3627."
+        ],
+        [
+          "Yi Zhang, Jin Sun, Zebin Wu, Shuangyu Xie, Ruitao Xu. Scheduling Parallel Intrusion Detecting Applications on Hybrid Clouds. Security Communication Networks, 2018, 2863793:1-12."
+        ],
+        [
+          "Yu Liu, Xiaoting Wang, Min Cheng, Jie Wang, Yi Zhang. An Efficient Task Offloading Strategy in Cloud-Edge Computing Under Deadline Constraints. IEEE 22nd International Conference on High Performance Computing and Communications (HPCC). 2020, 661-667."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：J2EE【英】（留学生课程），软件课程设计（I）【英】（留学生课程）"
+        ],
+        [
+          "研究生课程：Distributed System and Parallel Computing"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年10月24日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-RwJY-gyGaUCAdlMCuOMW14BZZjyeGNTyyu9YrFIMD",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=SteOGV7J8rQMMEXTiRkYMA==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

@@ -1,0 +1,218 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张辉",
+  "yxsh": "121",
+  "college": "瞬态物理国家重点实验室",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张辉"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏徐州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国民主促进会会员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhanghui1902@hotmail.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.流固耦合及其减阻减振理论与技术；2.水中弹道理论与技术；3.噪声及其控制技术。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.电磁流动控制理论与技术；2.湍流边界层及控制；3.水动力及空化效应。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017.08~2018.08 帝国理工学院 (英国)"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国力学学会会员，中国空气动力学会CFD专委会委员。"
+        ],
+        [
+          "AIA、力学学报、空气动力学报、实验流体力学期刊青年编委。"
+        ],
+        [
+          "2013年获全国百篇优秀博士学位论文奖。"
+        ],
+        [
+          "2015年入选江苏省“六大人才高峰”计划。"
+        ],
+        [
+          "2016年入选江苏省“333高层次人才”计划。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "承担项目："
+        ],
+        [
+          "1.国家自然科学基金重点项目《复杂壁湍流相干结构时空发展演化机理与人工智能高效复合减阻策略的实验研究》2024.1～2028.12"
+        ],
+        [
+          "2.国家自然科学基金面上项目《圆球涡激振动的电磁控制机理与优化研究》2024.1～2027.12"
+        ],
+        [
+          "3.国家自然科学基金面上项目《湍流边界层的电磁-沟槽复合控制与优化机理研究》2017.1～2020.12"
+        ],
+        [
+          "4.全国优博作者专项基金《不同来流条件下电磁力减阻减振的机理研究》2014.1～2018.12"
+        ],
+        [
+          "5.国家自然科学基金青年基金《涡生摆线振荡的电磁优化控制》2013.1～2015.12"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近年以第一作者出版专著一部，以第一/通讯作者身份，在国内外期刊上发表论文40余篇，其中被SCI收录27篇，EI收录近10篇。"
+        ],
+        [
+          "代表性论著："
+        ],
+        [
+          "[1] 张辉, 范宝春, 《涡生振荡及其电磁优化控制》[M], 科学出版社, 2022.（获国家科学技术学术著作出版基金资助）"
+        ],
+        [
+          "[2] Yao W.G., Jia X.Y., Zhang H.*, Gui M.Y., Suppression of vortex-induced vibration of an elastically mounted sphere by electromagnetic force[J], Physics of Fluids, 2023, 35, 093604.(中科院Top期刊, IF:4.98)"
+        ],
+        [
+          "[3] Yao W.G., Zhang H.*, Jiang D.W., Gui M.Y., Zhao Z.J., Chen Z.H., The transformation mechanisms of vortex structures on vortex-induced vibration of an elastically mounted sphere by Lorentz force[J], Ocean Engineering, 2023, 280,114436. (中科院Top期刊, IF:4.372)"
+        ],
+        [
+          "[4] Yao W.G., Zhang H.*, Jiang D.W., Gui M.Y., Zhao Z.J., Chen Z.H., Drag reduction and optimization on a sphere with the effect of Lorentz force[J], Ocean Engineering, 2023, 280,114836. (中科院Top期刊, IF:4.372)"
+        ],
+        [
+          "[5] Jiang D.W., Zhang H.*, Yao W.G., Zhao Z.J., Gui M.Y., Chen Z.H., The control mechanisms of electromagnetic force for turbulent channel flow with sinusoidal wall deformation[J], Ocean Engineering, 2022, 260, 112069.(中科院Top期刊, IF:4.372)"
+        ],
+        [
+          "[6] Yao W.G., Zhang H.*, Jiang D.W., Gui M.Y., Zhao Z.J., Chen Z.H., Mode transformations of vortex shedding behind a sphere with the effect of Lorentz force[J], Physics of Fluids, 2021, 33, 123601. (中科院Top期刊, IF:4.98)"
+        ],
+        [
+          "[7] Qin J.H., Dong G.D.*, Zhang H.*, Control of a sedimenting elliptical particle by electromagnetic forces[J], Physics of Fluids, 2021, 33, 033305. (中科院Top期刊, IF:4.98)"
+        ],
+        [
+          "[8] Jiang D.W., Zhang H.*, Fan B.C., Zhao Z.J., Gui M.Y., Chen Z.H., Vortex structures and drag reduction in turbulent channel flow with the effect of space-dependent electromagnetic force[J], Ocean Engineering, 2019, 176, 74-83. (中科院Top期刊, IF:4.372)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "近5年培养博士生4名，硕士生5名。学生获得首届ICDT国际会议青年作者奖1人次，南京理工大学优秀学位论文2人次，江苏省三好学生1人次，国家奖学金4人次，工信部奖学金1人次，航天科技CASC奖学金1人次。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年9月7日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN!jkQKthOaXrPP0pIVhePDwXuc!h8EfPRu6pcdPrUcX",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=jLRsiImxVANJjj5UOUEBPg==&yxsh=QzH4oUyuFJQ=&zydm=ZIZsr0qYD8I="
+}

@@ -1,0 +1,437 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "高宜文",
+  "yxsh": "127",
+  "college": "网络空间安全学院",
+  "discipline": "0839 网络空间安全",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "高宜文"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山西朔州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "gaoyiwen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "214443"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫200号；江苏省江阴市福星路8号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "招收【学术型/专业型】硕士/博士研究生，招生方向包括： （1）硬件安全（侧信道分析、微架构安全等） （2）后量子密码算法的软件实现与性能优化 欢迎拟2027年9月入学的推免生联系我。 e-mail: gaoyiwen [at] njust.edu.cn 另，请在邮件中附个人简历及本科成绩单。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025/06～Current，南京理工大学，网络空间安全学科，博导"
+        ],
+        [
+          "2022/06～Current，南京理工大学，网络空间安全学科，硕导"
+        ],
+        [
+          "2021/10～Current，南京理工大学，网络空间安全专业，副教授"
+        ],
+        [
+          "2019/08～2021/08，新加坡国立大学-新电信网络安全实验室，博士后研究人员"
+        ],
+        [
+          "2019/08～2021/08，Singtel/Trustwave, 高级研究工程师"
+        ],
+        [
+          "2014/09～2019/07，中国科学院信息工程研究所/信息安全国家重点实验室，博士生研究助理"
+        ],
+        [
+          "2012/04～2014/04，青岛海信网络科技股份有限公司，软件研发工程师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014/09～2019/06，中国科学院大学，信息安全专业，博士生"
+        ],
+        [
+          "2009/09～2012/01，天津大学，计算机科学与技术专业，硕士生"
+        ],
+        [
+          "2005/09～2009/06，沈阳师范大学，计算机科学与技术专业，本科生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2022年江苏省“双创博士”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国计算机学会、密码学会、通讯学会会员"
+        ],
+        [
+          "IEEE Member"
+        ],
+        [
+          "无锡九三学社智库 特聘专家"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "CCF-腾讯犀牛鸟科研基金项目，“后量子签名算法Dilithium的侧信道攻击与防御”，2023-2024，PI"
+        ],
+        [
+          "NSFC青年科学基金项目，“面向智能物联网的******”，2023-2025，PI"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "dblp: Yiwen Gao 0001"
+        ],
+        [
+          "Google Scholar: Yiwen Gao"
+        ],
+        [
+          "Conference Papers (since 2023):"
+        ],
+        [
+          "[ASP-DAC'27】\nXudong Luo, Yiwen Gao*, Yuejun Liu, Yongbin Zhou, Jian Weng:\nTraceMorph: Real-Trace-Guided Execution-Level Obfuscation for RAPL-Based DNN Architecture Protection. ASP-DAC 2027 (AC)"
+        ],
+        [
+          "[CSCloud'26】\nZhaoxue Zhang, Yiwen Gao*, Yuejun Liu, Wei Cheng, Yongbin Zhou, Sylvain Guilley:\nTrafficScope: Microarchitectural Attack Detection via Ring Inter-connect Traffic Analysis. CSCloud 2026 (AC)"
+        ],
+        [
+          "Youhan Yang, Yiwen Gao*, Qian Zhang, Fei Zhang, Xu Zhang, Yongbin Zhou:\nProfiled Collision Distinguisher for Side-Channel Analysis against ASCON. CSCloud 2026 (AC)"
+        ],
+        [
+          "[EdgeCom'26】\nXu Zhang, Qian Zhang, Yiwen Gao, Fei Zhang, Youhan Yang, Jingdian Ming, Dandan Xu, Yongbin Zhou:\nA Dual-stage Classification Framework for Hardware Trojan Detection via Power Analysis. EdgeCom 2026 (AC)"
+        ],
+        [
+          "[ICCD'26】\nFei Zhang, Yiwen Gao*, Qian Zhang, Youhan Yang, Xu Zhang, Yongbin Zhou:\nTriton: Sample-Level Segmentation of Obfuscated Power Traces Using a Tri-Head U-Net. ICCD 2026 (AC)"
+        ],
+        [
+          "[ICDCS'26】\nRuiqi Hou, Yiwen Gao*, Wei Cheng, Yuejun Liu, Jingdian Ming, Yongbin Zhou:\nMemory-Optimized Masked CRYSTALS-Kyber Implementation on ARM Cortex-M4. ICDCS 2026: 664-674"
+        ],
+        [
+          "[Trustcom'25]\nQikang Fan, Jingdian Ming, Yiwen Gao*, Yongbin Zhou:\nMulti-Channel Attacks on Dilithium: Bridging Power Gaps with EM-Guided Synthetic Traces. Trustcom 2025."
+        ],
+        [
+          "Yuliang Liu, Yuan Liu, Yiwen Gao, Yongbin Zhou, Licheng Wang, Peng Gao:\nFine-Grained Revocable Lattice-Based ABE: Dual User and Attribute Revocation with Low Overhead for Cloud Environments. Trustcom 2025."
+        ],
+        [
+          "Yanqi Ma, Yuan Liu, Yongbin Zhou, Yiwen Gao:\nTraceable and Revocable Key-Policy Attribute-Based Encryption Scheme from Lattices. Trustcom 2025."
+        ],
+        [
+          "[ICA3PP'25]\nRuiqi Hou, Yiwen Gao*, Yuejun Liu, Jingdian Ming, Yongbin Zhou:\nMEML-KEM: A Memory-Efficient Implementation of ML-KEM for IoT Devices. ICA3PP 2025."
+        ],
+        [
+          "[ISPA'25]\nDingyan Xu, Yiwen Gao*, Yongbin Zhou, Jian Weng:\nHybrid-Grained GPU Implementations for the Classic McEliece. ISPA 2025."
+        ],
+        [
+          "[ICCD'25]\nShuyi Chen, Jingdian Ming, Yuejun Liu, Yiwen Gao, Yongbin Zhou:\nMasked Gadgets for Integer-Floating-Point Conversion with Applications to Falcon. ICCD 2025."
+        ],
+        [
+          "[ICICS'25]\nDazhi Xu, Yuejun Liu, Jiabei Wang, Yiwen Gao, Yongbin Zhou:\nA Versatile Decentralized Attribute Based Signature Scheme for IoT. ICICS 2025."
+        ],
+        [
+          "[ICCCN'25]\nHongyang Lin, Jiabei Wang, Tiancheng Zhu, Yiwen Gao, Quan Yang, Yongbin Zhou:\nParallel Cuckoo Hashing: Accelerating Secure Encrypted Data Search in Cloud Environments. ICCCN 2025."
+        ],
+        [
+          "[CNSSE'25]\nGuojian Bi, Yiwen Gao*, Yongbin Zhou:\nA Low-Cost GPU-Based Masked AES Implementation resistant to Cache-Timing Attacks. CNSSE 2025."
+        ],
+        [
+          "[ACISP'25]\nDixiao Du, Yuejun Liu, Yiwen Gao*, Jingdian Ming, Hao Yuan, Yongbin Zhou:\nBreaking the Shield: Novel Fault Attacks on CRYSTALS-Dilithium. ACISP 2025."
+        ],
+        [
+          "[ISCAS'25]\nDingyan Xu, Yiwen Gao*, Yongbin Zhou, Jian Weng:\nHigh-Performance Implementations of Classic McEliece KEM on GPUs. ISCAS 2025."
+        ],
+        [
+          "[DATE'25]\nHao Zhang, Yiwen Gao*, Yongbin Zhou, Jingdian Ming:\nSide-Channel Collision Attacks against ASCON. DATE 2025."
+        ],
+        [
+          "[SDM'25]\nHaipeng Li, Jiangxia Cao, Yiwen Gao, Yunhuai Liu, Shuchao Pang:\nCDSRNP: Cross-Domain Sequential Recommendation via Neural Process. SDM 2025."
+        ],
+        [
+          "[Trustcom'24]\nJiahao Zhang, Yuejun Liu, Jingdian Ming, Yiwen Gao, Yongbin Zhou, Debao Wang:\nEnhancing Higher-Order Masking: A Faster and Secure lmplementation to Mitigate Bit Interaction Leakage. Trustcom 2024."
+        ],
+        [
+          "Xiaoran Huang, Yiwen Gao*, Wei Cheng, Yuejun Liu, Jingdian Ming, Yongbin Zhou, Jian Weng:\nTowards High-Quality Electromagnetic Leakage Acquisition in Side-Channel Analysis. Trustcom 2024."
+        ],
+        [
+          "Debao Wang, Yiwen Gao*, Jingdian Ming, Yongbin Zhou, Xian Huang:\nAttacking High-Performance SBCs: A Generic Preprocessing Framework for EMA. Trustcom 2024."
+        ],
+        [
+          "[SecureComm'24]\nHongzhou Zhang, Yuejun Liu, Yiwen Gao, Yongbin Zhou:\nSolving ILWE Problem More Efficiently and Application to BLISS Side-Channel Attack. SecureComm 2024."
+        ],
+        [
+          "Ziyue Shen, Yiwen Gao*, Wei Cheng, Jiabei Wang, Yongbin Zhou:\nImproving Interpretability: Visual Analysis of Deep Learning-Based Multi-Channel Attacks. SecureComm 2024."
+        ],
+        [
+          "[HPCC'24]\nTianrui Bai, Yuan Liu, Yiwen Gao, Yongbin Zhou:\nMDTM: A Multi-Dimensional Trust Management Scheme for Enhancing Security and Stability in SDN. HPCC 2024."
+        ],
+        [
+          "[ISPA'24]\nBo Han, Yuan Liu, Yongbin Zhou, Yiwen Gao:\nAn Efficient Flow Rule Confict Comprehensive Detection Scheme for SDN Networks. ISPA 2024."
+        ],
+        [
+          "Quan Yang, Yiwen Gao*, Yuejun Liu, Jiabei Wang, Yongbin Zhou:\nHeterogeneous Performs Better: High Throughput Implementations of Falcon in Multi-Client Scenarios. ISPA 2024."
+        ],
+        [
+          "[ETS'24]\nYong Liu, Yuejun Liu, Yongbin Zhou, Yiwen Gao, Zehua Qiao, Huaxin Wang:\nA Novel Power Analysis Attack against CRYSTALS-Dilithium Implementation. ETS 2024."
+        ],
+        [
+          "[MM '24]\nGangyan Zeng, Yuan Zhang, Jin Wei, Dongbao Yang, Peng Zhang, Yiwen Gao, Xugong Qin, Yu Zhou:\nFocus, Distinguish, and Prompt: Unleashing CLIP for Efficient and Flexible Scene Text Retrieval. ACM Multimedia 2024."
+        ],
+        [
+          "[HPCC'23]\nYa-nan Chen, Yiwen Gao*, Yuejun Liu, Yongbin Zhou:\nLow Latency Implementations of CRYSTALS-Dilithium for Cloud Applications. HPCC 2023."
+        ],
+        [
+          "[ISPEC'23]\nGuanghui Liu, Yuejun Liu, Yongbin Zhou, Yiwen Gao:\nRecovering Multi-prime RSA Keys with Erasures and Errors. ISPEC 2023."
+        ],
+        [
+          "Journal Papers (since 2023):"
+        ],
+        [
+          "Pei Liu, Jiabei Wang, Dandan Xu, Yiwen Gao, Yongbin Zhou:\nREACTS: Robust Encrypted Search for Dynamic Spatial-textual Data with Permission Control. Cybersecuity 9(1): 69 (2026)"
+        ],
+        [
+          "Tianrui Bai, Yuan Liu, Yiwen Gao, Yongbin Zhou:\nATS-DTA: Adaptive Two-stage DDoS Detection with Dynamic Threshold Adjustment in SDN Networks. Cybersecuity 9(1): 12 (2026)"
+        ],
+        [
+          "Shuyi Chen, Honglin Shao, Jingdian Ming, Yuejun Liu, Yiwen Gao, Yongbin Zhou:\nSERP-SCA: A Strengthened Side-Channel Attacks Framework for FALCON Signature. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 45(4): 2028-2040 (2026)"
+        ],
+        [
+          "金诚斌, 高宜文*, 高锐, 尤博, 李丹:\n嵌入式AI硬件单元的侧信道分析方法概述. 密码学报 12(4): 729-751 (2025)"
+        ],
+        [
+          "张倩, 高宜文, 刘月君, 赵竟霖, 张锐:\n基于循环展开结构的抗侧信道攻击SM4 IP核设计. 密码学报 12(3): 645-661 (2025)"
+        ],
+        [
+          "Tiancheng Zhu, Jiabei Wang, Yuting Xiao, Yiwen Gao, Yongbin Zhou, Jian Weng:\nFully-incremental public key encryption with adjustable timed-release keyword search. Information Sciences 702: 121887 (2025)"
+        ],
+        [
+          "张倩, 周永彬, 赵竟霖, 邱爽, 刘月君, 高宜文:\n基于融合T表的BRAM型安全紧凑AES硬件设计. 信息安全学报. 2025"
+        ],
+        [
+          "Huaxin Wang, Yiwen Gao*, Yuejun Liu, Qian Zhang, Yongbin Zhou:\nIn-depth Correlation Power Analysis Attacks on a Hardware Implementation of CRYSTALS-Dilithium. Cybersecurity 7(1): 21 (2024)"
+        ],
+        [
+          "Shen Zhang, Anan Du, Jue Zhang, Yiwen Gao*, Shuchao Pang:\nMAFFN-SAT: 3-D Point Cloud Defense via Multiview Adaptive Feature Fusion and Smooth Adversarial Training. IEEE Transactions on Geoscience Remote Sensing, 62: 1-11 (2024)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲的本科生课程："
+        ],
+        [
+          "【1】2022年秋季，66000501，离散数学与图论，32学时，理论课"
+        ],
+        [
+          "【2】2023年秋季，66000601，现代密码学，32学时，理论课"
+        ],
+        [
+          "【3】2024年春季，66000801，现代密码学课程设计，40学时，实践课"
+        ],
+        [
+          "【4】2024年春季，66004101，面向对象的程序设计及JAVA语言，48学时，理论课"
+        ],
+        [
+          "【5】2025年春季，66000801，现代密码学课程设计，40学时，实践课"
+        ],
+        [
+          "【6】2025年春季，66004101，面向对象的程序设计及JAVA语言，48学时，理论课"
+        ],
+        [
+          "【7】2026年春季，66000801，现代密码学课程设计，40学时，实践课"
+        ],
+        [
+          "【8】2026年春季，66004101，面向对象的程序设计及JAVA语言，48学时，理论课"
+        ],
+        [
+          "共同主讲的本科生课程："
+        ],
+        [
+          "【1】2026年秋季，00000539，网络空间安全前沿探索与创新实践，40学时，实践课"
+        ],
+        [
+          "主讲的研究生课程："
+        ],
+        [
+          "【1】2022年春季，S106C039，侧信道攻击与防护，32学时，专业选修课"
+        ],
+        [
+          "【2】2023年春季，S127002，硬件安全，32学时，专业选修课"
+        ],
+        [
+          "【3】2024年春季，S127002，硬件安全，32学时，专业选修课"
+        ],
+        [
+          "【4】2025年春季，S127002，硬件安全，32学时，专业选修课"
+        ],
+        [
+          "【5】2026年春季，S127002，硬件安全，32学时，专业选修课\n【6】2026年秋季，S127002，硬件安全，32学时，专业选修课"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "在读硕士/博士生："
+        ],
+        [
+          "2026级：李丞炫，刘茹茜，沈昕，王辉，李环环"
+        ],
+        [
+          "2025级：李闽榕，莫蒋涛，彭剑婷，谭婧颀"
+        ],
+        [
+          "2024级：罗旭东，李志勇，王昊，杨侑汉，张飞，张旭，张钊学"
+        ],
+        [
+          "2022级：侯瑞琦"
+        ],
+        [
+          "硕士毕业生（含合作指导）："
+        ],
+        [
+          "【 1】陈亚男，基于GPU的CRYSTALS-Dilithium高效实现技术研究，2024/04"
+        ],
+        [
+          "【 2】王华馨，CRYSTALS-Dilithium硬件实现的侧信道分析技术研究，2024/06"
+        ],
+        [
+          "【 3】王德宝，面向单板计算机的侧信道分析研究，2025/04（被评为南京理工大学校级优秀硕士学位论文）"
+        ],
+        [
+          "【 4】黄笑冉，轻量级密码ASCON的多源融合分析研究，2025/04"
+        ],
+        [
+          "【 5】沈子越，基于深度学习的多信道融合攻击研究，2025/04"
+        ],
+        [
+          "【 6】张家豪，高阶掩码并行化实现的安全性分析，2025/04"
+        ],
+        [
+          "【 7】白天锐，零信任网络下DDoS攻击两阶段检测及防御方法研究，2025/04（荣获江苏省网络空间安全学会优秀硕士学位论文奖）"
+        ],
+        [
+          "【 8】刘佩，鲁棒的动态加密时空文本数据检索技术研究，2025/06"
+        ],
+        [
+          "【 9】毕国健，面向AES GPU实现的计时攻击防护技术研究，2025/06"
+        ],
+        [
+          "【10】杜笛箫，面向随机数生成函数的Dilithium数字签名故障攻击方法研究，2026/04"
+        ],
+        [
+          "【11】樊起康，面向Dilithium数字签名MCU实现的多源融合侧信道攻击方法研究，2026/04"
+        ],
+        [
+          "【12】刘玉靓，格上细粒度撤销的属性基加密方案设计与实现，2026/04"
+        ],
+        [
+          "【13】许大志，多功能分布式多授权属性前面方案的设计研究，2026/04"
+        ],
+        [
+          "【14】徐鼎言，基于GPU的Classic McEliece KEM高效实现技术研究，2026/04"
+        ],
+        [
+          "【15】张浩，轻量级密码的侧信道碰撞攻击方法研究，2026/04"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月27日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAkfocUjbkk7X!-HqFFs9rrv3zmba86gGnkfWUpdFDiy",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=B1a1MC40kUMO6upxtNkEZQ==&yxsh=VPIfiCKNxmw=&zydm=KOa4tmKZCW4="
+}

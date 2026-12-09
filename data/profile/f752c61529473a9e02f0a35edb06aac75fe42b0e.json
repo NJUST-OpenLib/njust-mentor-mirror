@@ -1,0 +1,329 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "丁传威",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0810 信息与通信工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "丁传威"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "南通"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "danieldingchw@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "雷达信号处理；人体行为动作识别与分析；无人机探测"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.02~至今 副教授"
+        ],
+        [
+          "南京理工大学 电子工程与光电技术学院 信息与通信工程"
+        ],
+        [
+          "2020.11~2023.02 博士后"
+        ],
+        [
+          "南京理工大学 电子工程与光电技术学院 信息与通信工程"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.09~2020.11 博士"
+        ],
+        [
+          "南京理工大学 电子工程与光电技术学院 信息与通信工程"
+        ],
+        [
+          "2018.09~2019.10 联合培养"
+        ],
+        [
+          "美国德州理工大学 电子和计算机工程学院 电子工程"
+        ],
+        [
+          "2010.09~2014.06 本科"
+        ],
+        [
+          "南京理工大学 钱学森学院（原校级培优班） 电子信息工程"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2025 中国通信学会科学技术奖，二等奖"
+        ],
+        [
+          "2025 江苏省通信学会科学技术奖， 一等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金青年基金 “基于张量稀疏点云网络的MIMO雷达室内高自由度人体动作识别方法研究” 主持"
+        ],
+        [
+          "南京理工大学自主科研专项计划项目 “面向软跌倒检测的MIMO雷达人体动作识别方法研究” 主持"
+        ],
+        [
+          "国家自然科学基金重点项目 “面向体征检测的无源射频计算协同感知理论与方法” 骨干"
+        ],
+        [
+          "武器装备型号项目 “XXX雷达模块” 骨干"
+        ],
+        [
+          "国家自然科学基金面上项目 “基于多模态异质信息融合的非接触式睡眠监测理论与关键技术研究” 骨干"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "成果可见谷歌学术档案：\nhttps://scholar.google.com/citations?user=x2LaaoUAAAAJ&hl=zh-TW&oi=ao"
+        ],
+        [
+          "[J15] C. Zhang, C. Ding*, H. Zhao, Q. Zhou, X. Zhu and H. Hong, \"Any-Position Any-Direction Human Activity Recognition with Motion-Driven Data Generation Method via Monostatic Radar,\" in IEEE Internet of Things Journal, vol. 13, no. 8, pp. 15646-15664, 15 April15, 2026. (JCR一区)"
+        ],
+        [
+          "[J14] C. Ding, Z. Chen, Y. Jia, H. Zhao, Q. Zhou, H. Hong and X. Zhu, \"Nonline-of-Sight Unknown Multiple Human Targets Tracking Method via FMCW Radar,\" in IEEE Transactions on Microwave Theory and Techniques, vol. 73, no. 12, pp. 9748-9760, Dec. 2025. (JCR一区)"
+        ],
+        [
+          "[J13] C. Ding, J. Weng, H. Zhao, Q. Zhou, H. Hong* and X. Zhu, \"Omnidirectional Human Activity Recognition With Spatial–Temporal Trajectory-Based Compensation Using Monostatic MIMO Radar,\" in IEEE Transactions on Microwave Theory and Techniques, vol. 73, no. 8, pp. 5268-5280, Aug. 2025. (JCR一区)"
+        ],
+        [
+          "[J12] Q. Zhou, L. Tong, H. Hong, X. Wu, C. Ding* and X. Zhu, \"Compensation of Ionospheric Phase Distortion in HF Hybrid Sky-Surface Wave Radar Using Piecewise Polynomial Phase Modeling Method,\" in IEEE Transactions on Geoscience and Remote Sensing, vol. 62, pp. 1-14, 2024. (JCR一区, 通讯)"
+        ],
+        [
+          "[J11] 丁传威, 刘芷麟, 张力, 赵恒, 周庆, 洪弘, 朱晓华. 基于 MIMO 雷达成像图序列的切向人体姿态识别方法. 雷达学报, 13, 1-17, 2024."
+        ],
+        [
+          "[J10] H. Zhao, C. Ding, B. Xue, et al., \"Radar-based Non-contact Obstructive Apnea and Hypopnea Event Detection Using Quadrature-Temporal Point Clouds with Modified PointNet,\" Early Access, in IEEE Sensors Journal, Sep. 24, 2024. (JCR二区)"
+        ],
+        [
+          "[J9] H. Zhao, Z. Wang, C. Ding, B. Xue, et al., \"Noncontact Blood Pressure Estimation From the Carotid Pulse Wave Signal Using a Modified ResNet-18 Network With LFMCW Radar,\" in IEEE Sensors Journal, vol. 24, no. 23, pp. 39383-39393, 1 Dec.1, 2024. (JCR二区)"
+        ],
+        [
+          "[J8] Q. Zhou, Y. Bai, X. Zhu, X. Wu, H. Hong, C. Ding, H. Zhao, \"Spreading Sea Clutter Suppression for High-Frequency Hybrid Sky-Surface Wave Radar Using Orthogonal Projection in Spatial–Temporal Domain,\" Remote Sensing, vol. 16, no. 13, pp.2470, 2024."
+        ],
+        [
+          "[J7] C. Ding, L. Zhang, H. Chen, H. Hong, X. Zhu and F. Fioranelli, \"Sparsity-Based Human Activity Recognition With PointNet Using a Portable FMCW Radar,\" in IEEE Internet of Things Journal, vol. 10, no. 11, pp. 10024-10037, 1 June1, 2023. (JCR一区)"
+        ],
+        [
+          "[J6] C. Ding, H. Zhao, Y. Ma, H. Hong and X. Zhu, \"Soft Fall Detection With a Height-Tracking Method Based on MIMO Radar System,\" in IEEE Geoscience and Remote Sensing Letters, vol. 20, pp. 1-5, 2023. (JCR二区)"
+        ],
+        [
+          "[J5] C. Ding, L. Zhang, H. Chen, H. Hong, X. Zhu and C. Li, \"Human Motion Recognition With Spatial-Temporal-ConvLSTM Network Using Dynamic Range-Doppler Frames Based on Portable FMCW Radar,\" in IEEE Transactions on Microwave Theory and Techniques, vol. 70, no. 11, pp. 5029-5038, Nov. 2022. (JCR一区)"
+        ],
+        [
+          "[J4] C. Ding, H. Hong, Y. Zou, H. Chu, X. Zhu et al., \"Continuous Human Motion Recognition With a Dynamic Range-Doppler Trajectory Method Based on FMCW Radar,\" in IEEE Transactions on Geoscience and Remote Sensing, vol. 57, no. 9, pp. 6821-6831, Sept. 2019. (JCR一区)"
+        ],
+        [
+          "[J3] C. Ding, R. Chae, J. Wang, L. Zhang, H. Hong, X. Zhu and C. Li, \"Inattentive Driving Behavior Detection Based on Portable FMCW Radar,\" in IEEE Transactions on Microwave Theory and Techniques, vol. 67, no. 10, pp. 4031-4041, Oct. 2019. (JCR一区)"
+        ],
+        [
+          "[J2] J. Le Kernec, F. Fioranelli, C. Ding, H. Zhao, L. Sun, H. Hong, et al., \"Radar Signal Processing for Sensing in Assisted Living: The challenges associated with real-time implementation of emerging algorithms,\" in IEEE Signal Processing Magazine, vol. 36, no. 4, pp. 29-41, July 2019. (JCR一区)"
+        ],
+        [
+          "[J1] C. Ding, L. Zhang, C. Gu, L. Bai, Z. Liao, H. Hong, Y. Li and X. Zhu., \"Non-Contact Human Motion Recognition Based on UWB Radar,\" in IEEE Journal on Emerging and Selected Topics in Circuits and Systems, vol. 8, no. 2, pp. 306-315, June 2018. (JCR二区)"
+        ],
+        [
+          "[C14] J. Qian, X. Gao, H. Zhao, S. Huang, C. Ding, et al., \"An analog baseband quadrature demodulator based on the MDACM for high-precision phase extraction,\" 2025 IEEE MTT-S International Wireless Symposium (IWS), Xi'an, China, 2025, pp. 1-3."
+        ],
+        [
+          "[C13] L. Deng, H. Zhao, C. Ding, Z. Zhuang, H. Hong and X. Zhu, \"Non-contact Periodic Limb Movements Monitoring in Sleep Using LFMCW Radar,\" 2024 IEEE MTT-S International Wireless Symposium (IWS), Beijing, China, 2024, pp. 1-3."
+        ],
+        [
+          "[C12] Y. Jia, L. Zhang, C. Ding, H. Zhao, H. Hong and X. Zhu, \"Radar-Based Non-Line-of-Sight Multi-Human Subject Identification with Respiration Matching,\" 2024 IEEE Asia-Pacific Microwave Conference (APMC), Bali, Indonesia, 2024, pp. 1-3."
+        ],
+        [
+          "[C11] B. Wang, C. Ding, H. Chen, H. Hong and X. Zhu, \"Radar-based Human Activity Recognition with Range-distributed Time–Doppler Sparse Point Cloud and Multi-Channel PointNet,\" 2023 53rd European Microwave Conference (EuMC), Berlin, Germany, 2023, pp. 641-644."
+        ],
+        [
+          "[C10] H. Chen, C. Ding, L. Zhang, H. Hong and X. Zhu, \"Human Activity Recognition using Temporal 3DCNN based on FMCW Radar,\" 2022 IEEE MTT-S International Microwave Biomedical Conference (IMBioC), 2022, pp. 245-247."
+        ],
+        [
+          "[C9] C. Ding, J. Yan, H. Hong and X. Zhu, \"Sparsity-based Feature Extraction in Fall Detection with a Portable FMCW Radar,\" 2021 IEEE International Workshop on Electromagnetics: Applications and Student Innovation Competition (iWEM), pp. 1-3, 2021."
+        ],
+        [
+          "[C8] L. Zhang, C. Ding, X. Zhou, H. Hong, C. Li and X. Zhu, \"Body movement cancellation using adaptive filtering technology for radar-based vital sign monitoring,\" 2020 IEEE Radar Conference (RadarConf20), Florence, Italy, 2020, pp. 1-5."
+        ],
+        [
+          "[C7] C. Ding, Y. Zou, L. Sun, H. Hong, X. Zhu and C. Li, \"Fall detection with multi-domain features by a portable FMCW radar,\" 2019 IEEE MTT-S International Wireless Symposium (IWS), Guangzhou, China, 2019, pp. 1-3."
+        ],
+        [
+          "[C6] J. L. Kernec, F. Fioranelli, C. Ding, et al., \"Radar Sensing in Assisted Living: an Overview,\" 2019 IEEE MTT-S International Microwave Biomedical Conference (IMBioC), Nanjing, China, 2019, pp. 1-4."
+        ],
+        [
+          "[C5] Y. Zou, C. Ding, H. Hong, C. Li and X. Zhu, \"Indoor non-rhythmic human motion classification using a frequency-modulated continuous-wave radar, \" 2019 The Journal of Engineering, pp. 6928-6930."
+        ],
+        [
+          "[C4] W. Chen, C. Ding, Y. Zou, L. Zhang, C. Gu, H. Hong and X. Zhu., \"Non-Contact Human Activity Classification using DCNN based on UWB Radar,\" 2019 IEEE MTT-S International Microwave Biomedical Conference (IMBioC), Nanjing, China, 2019, pp. 1-4."
+        ],
+        [
+          "[C3] Q. Gao, L. Zhang, J. Yan, H. Zhao, C. Ding, H. Hong and X. Zhu., \"Non-Contact Emotion Recognition via CW Doppler Radar,\" 2018 Asia-Pacific Microwave Conference (APMC), Kyoto, 2018, pp. 1468-1470."
+        ],
+        [
+          "[C2] C. Ding, H. Zhao, Z. Liao, L. Zhang and C. Li, \"A new method for indoor non-rhythmic human motions classification using ultra-wideband radar,\" 2017 International Applied Computational Electromagnetics Society Symposium (ACES), Suzhou, 2017, pp. 1-2."
+        ],
+        [
+          "[C1] C. Ding, J. Yan, L. Zhang, H. Zhao, H. Hong and X. Zhu, \"Noncontact multiple targets vital sign detection based on VMD algorithm,\" 2017 IEEE Radar Conference (RadarConf), Seattle, WA, 2017, pp. 0727-0730."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《非接触雷达生理监测技术》，2025，东南大学出版社"
+        ],
+        [
+          "《Noncontact healthy status sensing using low-power digital-IF Doppler radar》，2019， Short-Range Micro-Motion Sensing with Radar Technology"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "《一种非视距场景下追踪未知多目标运动轨迹的方法》，发明专利"
+        ],
+        [
+          "《一种基于空时运动路径补偿的全向人体动作特征归一化方法》，发明专利"
+        ],
+        [
+          "《一种基于张量稀疏点云的人体动作空时频多维联合表征方法》，发明专利"
+        ],
+        [
+          "《基于线性调频连续波雷达的驾驶行为检测方法》，发明专利"
+        ],
+        [
+          "《一种基于变分模态分解的多人穿墙时变呼吸信号检测方法》，发明专利"
+        ],
+        [
+          "《基于图像处理的室内人体姿态初步分类方法》，发明专利"
+        ],
+        [
+          "《基于加权联合距离时频变换的室内人体姿态识别方法》，发明专利"
+        ],
+        [
+          "《一种基于变分模态分解的多人穿墙时变呼吸信号检测方法》，发明专利"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲《信号与系统》"
+        ],
+        [
+          "主讲《C++程序设计》"
+        ],
+        [
+          "主讲《C++课程设计》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "2026 第二十一届中国研究生电子设计竞赛 国赛 一等奖"
+        ],
+        [
+          "2025 “挑战杯”大学生创业计划竞赛 校赛 银奖"
+        ],
+        [
+          "2023 “兆易创新杯”第十八届中国研究生电子设计竞赛 华东分赛区 一等奖"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7mM!i5X6Ns5FfY2612j1-hRPVkBoaZZpj",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!IYCf0ipzwV5Bgcn3AGdQQ==&yxsh=nViOLrEun5w=&zydm=Ua!A8sJvASs="
+}

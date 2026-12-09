@@ -1,0 +1,407 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "孙权森",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙权森"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1963年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "济宁"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "sunquansen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081104|模式识别与智能系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 模式识别理论与应用；2. 图像处理、分析与识别；3. 遥感信息智能处理"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "081203|计算机应用技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.机器学习； 2.图像识别与计算机视觉； 3.遥感与医学影像分析"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1.图像质量评价与提升关键技术, 2022年度江苏省科学技术奖，二等奖，江苏省人民政府，排名1，2023年6月；"
+        ],
+        [
+          "2.超分辨压缩感知光学信息技术, 国防技术发明奖，三等奖，工业和信息化部， 排名1，2021年1月；"
+        ],
+        [
+          "3.基于相关特征抽取与特征融合技术的图像识别方法研究, 山东省高等学校优秀科研成果奖（自然科学），三等奖, 山东省教育厅， 排名1，2005年；"
+        ],
+        [
+          "4.入选江苏省青蓝工程中青年学术带头人, 江苏省教育厅, 2007。"
+        ],
+        [
+          "5.博士学位论文获江苏省优秀博士学位论文, 江苏省教育厅, 2006。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1.江苏省人工智能能学会副理事长；"
+        ],
+        [
+          "2.江苏省信息技术应用学会常务理事/人工智能专委会主任；"
+        ],
+        [
+          "3.中国计算机学会人工智能与模式识别专委会执行委员；"
+        ],
+        [
+          "4.中国人工智能学会机器学习专委会委员；"
+        ],
+        [
+          "5.中国人工智能学会模式识别专委会委员。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金面上项目（4项）、国家民用航天技术项目（3项）、国家高分辨率对地观测重大专项（2项）、探月工程（2项）等纵向项目近20项。在研项目包括："
+        ],
+        [
+          "1.国家自然科学基金面上项目（62372235）：基于动态锚点学习的大规模多视图聚类理论与方法研究，2024.1-2027.12；"
+        ],
+        [
+          "2.基础加强计划重点基础研究项目（课题）：XXX检测、跟踪与预测，2023-2026。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "先后在国内外重要学术刊物和国际会议上发表学术论文200余篇，已被SCI收录100余篇。"
+        ],
+        [
+          "近五年内发表的部分代表论文（中科院一区，CCF A类会议。倒叙排列）"
+        ],
+        [
+          "[1] Zhongwen Wang(硕士生), Xingfeng Li, Yinghui Sun, Quansen Sun, Yuan Sun, Han Ling, Jian Dai, Zhenwen Ren.TPCH:Tensor-interacted Projection and Cooperative Hashing for Multi-view Clustering, The Association for the Advancement of Artificial Intelligence (AAAI), 2025."
+        ],
+        [
+          "[2] Xingfeng Li(博士生),Yuangang Pan, Yuan Sun, Yinghui Sun, Quansen Sun, Zhenwen Ren.Scalable unpaired multi-view clustering with Bipartite Graph Matching,Information Fusion, 2025, 16:102786.（影响因子：17.56）"
+        ],
+        [
+          "[3] Han Ling(博士生), Quansen Sun, Yinghui Sun, Xian Xu, Xinfeng Li. ADFactory: An Effective Framework for Generalizing Optical Flow with NeRF. Proceedings of the Conference on Computer Vision and Pattern Recognition (CVPR), 2024."
+        ],
+        [
+          "[4] Xingfeng Li, Yuangang Pan, Yinghui Sun, Quansen Sun, Ivor W. Tsang, Zhenwen Ren. Fast Unpaired Multi-view Clustering, International Joint Conference on Artificial Intelligence (IJCAI), 2024."
+        ],
+        [
+          "[5] Kangpeng Hu(博士生), Quansen Sun, Yinghui Sun, Tao Wang.Interactive Segmentation by Considering First-Click Intentional Ambiguity, ACM international Conference on Multimedia（ACM MM）, 2024."
+        ],
+        [
+          "[6] Yinghui Sun, Xingfeng Li,Quansen Sun,Min-ling Zhang, Zhenwen Ren.Improved Weighted Tensor Schatten p-Norm for Fast Multi-view Graph Clustering,ACM International Conference on Multimedia (ACM MM),2024."
+        ],
+        [
+          "[7] Ze Zhou(博士生), Yinghui Sun, Quansen Sun, Chaobo Li,Zhenwen Ren.Unit Correlation With Interactive Feature for Robust and Effective Tracking，IEEE Transactions on Multimedia, 2024, 26: 4242-4254."
+        ],
+        [
+          "[8] Xingfeng Li(博士生), Yuangang Pan, Yuan Sun, Quansen Sun, Yinghui Sun, Ivor W. Tsang, Zhenwen Ren.Incomplete Multi-view Clustering with Paired and Balanced Dynamic Anchor Learning, IEEE Transactions on Multimedia, 2024."
+        ],
+        [
+          "[9] Jiaxing Sun(博士生), Yinghui Sun, Xiaobo Shen, Quansen Sun.Query-Guided Prototype Optimization for Few-Shot Classification, IEEE Transactions on Circuits and Systems for Video Technology, 2024,34(12):12197 - 12209."
+        ],
+        [
+          "[10] Yazhou Liu,Ming Wang,Pongsak Lasang,Quansen Sun.Importance Biased Traffic Scene Segmentation in Diverse Weather Conditions, IEEE Transactions on Intelligent Vehicles,2024,9(1):2753 - 2765."
+        ],
+        [
+          "[11] Tao Wang,Haochen Li,Yuhui Zheng,Quansen Sun.One-Click-Based Perception for Interactive Image Segmentation, IEEE Transactions on Neural Networks and Learning Systems,2024,35(10):13975 - 13989."
+        ],
+        [
+          "[12] Xiaobo Shen,Yinfan Chen,Weiwei Liu,Yuhui Zheng,Quan-Sen Sun,Shirui Pan.Graph Convolutional Multi-Label Hashing for Cross-Modal Retrieval,IEEE Transactions on Neural Networks and Learning Systems,2024."
+        ],
+        [
+          "[13] Xizhan Gao,Sijie Niu,Dong Wei,Xingrui Liu,Tingwei Wang,Fa Zhu,Jiwen Dong, Quansen Sun. Joint Metric Learning-Based Class-Specific Representation for Image Set Classification, IEEE Transactions on Neural Networks and Learning Systems,2024,35(5): 6731 - 6745."
+        ],
+        [
+          "[14] Xingfeng Li(博士生), Yinghui Sun, Quansen Sun, Zhenwen Ren. Enforced Block Diagonal Graph Learning for Multikernel Clustering. IEEE Transactions on Computational Social Systems, 2024, 11(2):1753-1756."
+        ],
+        [
+          "[15] Han Ling(博士生), Quansen Sun, Zhenwen Ren, Yinghui Sun. Learning Optical Expansion from Scale Matching. Proceedings of the Conference on Computer Vision and Pattern Recognition (CVPR), 2023: 5445-5454."
+        ],
+        [
+          "[16] Xingfeng Li(博士生), Yinghui Sun, Quansen Sun, Jia Dai,Zhenwen Ren,Distribution Consistency based Fast Anchor Imputation for Incomplete Multi-view Clustering，Proceedings of the ACM International Conference on Multimedia (ACM MM)，2023."
+        ],
+        [
+          "[17] Xingfeng Li(博士生), Yinghui Sun, Quansen Sun, Zhenwen Ren,Yuan Sun.Cross-view Graph Matching Guided Anchor Alignment for Incomplete Multi-view Clustering,Information Fusion,2023.（影响因子：17.56）"
+        ],
+        [
+          "[18] Ze Zhou(博士生), Quansen Sun, Hongjun Li, Chaobo Li, Zhenwen Ren, Regression-Selective Feature-Adaptive Tracker for Visual Object Tracking, IEEE Transactions on Multimedia（TMM）, 2023, 25 : 5444-5457."
+        ],
+        [
+          "[19] Ze Zhou(博士生),Yinghui Sun,Quansen Sun,ChaoboLi,Zhenwen Ren. Only Once Attack: Fooling the Tracker With Adversarial Template, IEEE Transactions on Circuits and Systems for Video Technology,2023,33(7):3173-3184."
+        ],
+        [
+          "[20] Zongyuan Ding(博士生), Tao Wang, Quansen Sun, Fuhua Chen. Rethinking Click Embedding for Deep Interactive Image Segmentation. IEEE Transactions on Industrial Informatics, 2023, 19(1):261-273."
+        ],
+        [
+          "[21] Dong Wei(博士生), Xiaobo Shen, Quansen Sun, Xizhan Gao, Zhenwen Ren, Sparse Representation Classifier Guided Grassmann Reconstruction Metric Learning with Applications to Image Set Analysis. IEEE Transactions on Multimedia, 2023, 25:4307-4322."
+        ],
+        [
+          "[22] Xingfeng Li(博士生), Yinghui Sun, Quansen Sun, Zhenwen Ren. Consensus Cluster Center Guided Latent Multi-kernel Clustering. IEEE Transactions on Circuits and Systems for Video Technology, 2023, 33(6):2864-2876."
+        ],
+        [
+          "[23] Jiaxing Sun,Xiaobo Shen,Quansen Sun.Efficient Feature Reconstruction via l2,1-Norm Regularization for Few-Shot Classification,IEEE Transactions on Circuits and Systems for Video Technology,2023, 33(12):7452-7465."
+        ],
+        [
+          "[24] Ze Zhou(博士生), Yinghui Sun, Quansen Sun, Chaobo Li, Zhenwen Ren, Attacking the tracker with a universal and attractive patch as fake target, Information Sciences, 2023,650: 119677."
+        ],
+        [
+          "[25] Xingfeng Li, Zhenwen Ren, Quansen Sun, Zhi Xu. Auto-weighted Tensor Schatten p-Norm for Robust Multi-view Graph Clustering. Pattern Recognition, 2023, 134:109083."
+        ],
+        [
+          "[26] Yazhou Liu, Yuliang Chen, Pongsak Lasang, Qunsen Sun. Covariance Attention for Semantic Segmentation. IEEE Transactions on Pattern Analysis and Machine Intelligence（TPAMI）, 2022, 44(4):1805-1818.（影响因子：26.7）"
+        ],
+        [
+          "[27] Han Ling(博士生), Quansen Sun, Zhenwen Ren, Yazhou Liu, Hongyuan Wang, Zichen Wang. Scale-flow: Estimating 3D Motion from Video. Proceedings of the ACM International Conference on Multimedia (ACM MM), 2022."
+        ],
+        [
+          "[28] Xingfeng Li(博士生), Quansen Sun, Zhenwen Ren, Yinghui Sun. Dynamic Incomplete Multi-view Imputing and Clustering. Proceedings of the ACM International Conference on Multimedia (ACM MM), 2022."
+        ],
+        [
+          "[29] Jiali You, Zhenwen Ren, Quansen Sun, Xingfeng Li. Approximate Shifted Laplacian Reconstruction for Multiple Kernel Clustering. Proceedings of the ACM International Conference on Multimedia (ACM MM), 2022."
+        ],
+        [
+          "[30] Dong Wei(博士生), Xiaobo Shen, Quansen Sun, Xizhan Gao. Discrete Metric Learning for Fast Image Set Classification. IEEE Transactions on Image Processing, 2022, 31:6471-6486."
+        ],
+        [
+          "[31] Jiaxing Sun(博士生), Xiaobo Shen, Quansen Sun. Hyperspectral Image Few-Shot Classification Network Based on the Earth Mover’s Distance. IEEE Transactions on Geoscience and Remote Sensing, 2022, 60:1-14."
+        ],
+        [
+          "[32] Xiaobo Shen, Yunpeng Tang, Yuhui Zheng, Yunhao Yuan, Quansen Sun. Unsupervised Multiview Distributed Hashing for Large-Scale Retrieval. IEEE Transactions on Circuits and Systems for Video Technology, 2022, 32(12):8837-8848."
+        ],
+        [
+          "[33] Xiaobo Shen, Guohua Dong, Yuhui Zheng, Long Lan, Ivor W. Tsang, Quansen Sun. Deep Co-Image-Label Hashing for Multi-label Image Retrieval. IEEE Transactions on Multimedia, 2022, 24:1116-1126."
+        ],
+        [
+          "[34] Dong Wei(博士生), Xiaobo Shen, Quansen Sun, Xizhan Gao, Zhenwen Ren, Neighbor Hood Preserving Embedding on Grassmann Manifold for Image-set Analysis. Pattern Recognition, 2022, 122:108335."
+        ],
+        [
+          "[35] Zhenwen Ren(博士生), Quansen Sun, Dong Wei. Multiple Kernel Clustering with Kernel k-Means Coupled Graph Tensor Learning. Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2021: 9411-9418."
+        ],
+        [
+          "[36] Zhenwen Ren, Quansen Sun. Simultaneous Global and Local Graph Structure Preserving for Multiple Kernel Clustering. IEEE Transactions on Neural Networks and Learning Systems(TNNLS), 2021, 32(5): 1839-1851."
+        ],
+        [
+          "[37] Zhenwen Ren(博士生), Simon X Yang, Quansen Sun, Wang Tao. Consensus Affinity Graph Learning for Multiple Kernel Clustering. IEEE Transactions on Cybernetics, 2021, 51(6):3273-3284."
+        ],
+        [
+          "[38] Tao Wang, Zexuan Ji, Jian Yang, Quansen Sun, Peng Fu. Global Manifold Learning for Interactive Image Segmentation. IEEE Transactions on Multimedia, 2021, 23:3239-3249."
+        ],
+        [
+          "[39] Tao Wang, Shengzhe Qi, Jian Yang, Zexuan Ji, Quansen Sun, Qi Ge. Interactive Image Segmentation based on Label Pair Diffusion. IEEE Transactions on Industrial Informatics, 2021, 17(1):135-146."
+        ],
+        [
+          "[40] Tao Wang, Zexuan Ji, Jian Yang, Quansen Sun, Xiaobo Shen, Zhenwen Ren, Qi Ge. Label Group Diffusion for Image and Image Pair Segmentation. Pattern Recognition, 2021, 112:107789."
+        ],
+        [
+          "[41] Zongyuan Ding(博士生), Tao Wang, Quansen Sun, Qiongjie Cui, Fuhua Chen. A Dualstream Framework Guided by Adaptive Gaussian Maps for Interactive Image Segmentation, Knowledge-Based Systems, 2021, 223:107033."
+        ],
+        [
+          "[42] Lei Chen(博士生), Fanhai Wang, Quansen Sun*. Attention-adaptive and Deformable Convolutional Modules for Dynamic Scene Deblurring. Information Sciences, 2021, 546:368-377."
+        ],
+        [
+          "[43] Dong Wei(博士生), Xiaobo Shen, Quansen Sun, Xizhan Gao, Zhenwen Ren, Adaptive Graph Guided Concept Factorization on Grassmann Manifold. Information Sciences, 2021, 576:725-742."
+        ],
+        [
+          "[44] Zhenwen Ren(博士生), Xingfeng Li, Quansen Sun, Mithun Mukherjee. Robust Multi-view Graph Clustering in Latent Energy-preserving Embedding Space. Information Sciences, 2021, 569:582-595."
+        ],
+        [
+          "[45] Zhenwen Ren(博士生), Quansen Sun, Bin Wu, Xiaoqian Zhang, Wenzhu Yan. Learning Latent Low-Rank and Sparse Embedding for Robust Image Feature Extraction,IEEE Transactions on Image Processing, 2020, 29 (1), 2094-2107."
+        ],
+        [
+          "[46] Zhenwen Ren(博士生), Haoyun Lei, Quansen Sun, Chao Yang. Simultaneous Learning Coefficient Matrix and Affinity Graph for Multiple Kernel Clustering. Information Sciences, 2021, 547:289-306."
+        ],
+        [
+          "[47] Dong Wei(博士生), Xiaobo Shen, Quansen Sun, Xizhan Gao, Wenzhu Yan. Prototype Learning and Collaborative Representation using Grassmann Manifolds for Image Set Classification. Pattern Recognition, 2020, 100:107123."
+        ],
+        [
+          "[48] Wenzhu Yan, Quansen Sun, Huaijiang Sun, Yanmeng Li, Zhenwen Ren. Semi-supervised Learning Framework Based on Statistical Analysis for Image Set Classification. Pattern Recognition, 2020, 107:107500."
+        ],
+        [
+          "[49] Wenzhu Yan(博士生), Quansen Sun, Huaijiang Sun, Yanmeng Li. Joint Dimensionality Reduction and Metric Learning for Image Set Classification. Information Sciences, 2020, 516:109-204."
+        ],
+        [
+          "[50] Zhenwen Ren(博士生), Haoran Li, Chao Yang, Quansen Sun. Multiple Kernel Subspace Clustering with Local Structural Graph and Low-rank Consensus Kernel Learning. Knowledge Based Systems, 2020, 188:102040."
+        ],
+        [
+          "[51] Haoran Li, Zhenwen Ren,Mithun Mukherjee, Yuqing Huang, Quansen Sun, Xingfeng Li. Robust Energy Preserving Embedding for Multi-view Subspace Clustering, Knowledge-Based Systems, 2020."
+        ],
+        [
+          "[52] Tao Wang, Shengzhe Qi, Zexuan Ji, Quansen Sun, Peng Fu, Qi Ge. Error-tolerant Label Prior for Interactive Image Segmentation. Information Sciences, 2020, 538:384-395."
+        ],
+        [
+          "[53] 周泽(博士生),孙颖慧,孙权森,沈肖波,郑钰辉.基于频段跟踪性能差异的对抗检测方法,计算机研究与发展,2025.（CCF A）"
+        ],
+        [
+          "[54] 丁宗元(博士生),孙权森,王涛,王洪元.基于融合多尺度标记信息的深度交互式图像分割.计算机研究与发展,2021,58(8):1705-1717. （CCF A）"
+        ],
+        [
+          "[55] 王旭(硕士生), 陈强, 孙权森. 基于多通道空间光谱全变差的衍射光谱图像复原算法.计算机研究与发展,2020,57(2),413-423. （CCF A）"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "出版著作教材5部"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "获得国家发明专利20余项，软件著作权6项。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导博士研究生：已毕业26人，在读5人；指导硕士研究生：已毕业70余人，在读10人。先后多名研究生获国家奖学金与校长奖章，多数博士在攻读博士学位期间获得江苏省优秀研究生创新计划。1名毕业博士入选国家博士后创新人才支持计划项目，1名毕业博士按青年教授引进南理工，两名毕业博士获得江苏省优秀青年基金。部分获奖如下："
+        ],
+        [
+          "1.空间高性能计算单元在轨智能目标检测，第十九届全国挑战杯竞赛2024年度“揭榜挂帅”专项赛特等奖，学生：胡康鹏等；指导老师排名1，2024；"
+        ],
+        [
+          "2.大开“眼”界——面向多模态图像配准的眼科全景分析系统，第十八届全国挑战杯“星系”级作品（特等奖）, 学生：於佳乐等；指导教师排名3，2023；"
+        ],
+        [
+          "3.多核图聚类理论及算法研究, 优秀博士学位论文, 江苏省人工智能学会，博士生任珍文，2021；"
+        ],
+        [
+          "4.基于低秩与稀疏表示的高光谱图像地物分类与应用, 江苏省优秀硕士学位论文, 江苏省学位委员会，硕士生谢梦蓝，2020；"
+        ],
+        [
+          "5.特征度量与信息传递的交互式图论分分割方法研究, 优秀博士学位论文, 江苏省人工智能学会，博士生王涛，2019"
+        ],
+        [
+          "6.基于改进的典型相关分析的特征融合算法研究, 江苏省普通高等学校本专科优秀毕业设计二等奖, 江苏省教育厅，本科生魏丽娜，2017；"
+        ],
+        [
+          "7.基于模糊聚类的脑磁共振图像分割技术研究, 江苏省优秀博士学位论文, 江苏省学位委员会，博士生纪则轩，2013。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "作为团队负责人，本团队有核心成员10人，其中教授5人，副教授4人，在站博士后1人。依托本团队，计算机学院于2024年批准成立了“图像工程与智能计算研究所”（所长孙权森教授；成员：陈强教授、孙怀江教授、曹国教授、沈肖波教授、纪则轩副教授、刘亚洲副教授、傅鹏副教授、王涛副教授、魏东博士）。团队研究方向隶属于模式识别与智能系统国家重点学科，多数成员是“高维信息智能感知与系统”教育部重点实验室及“江苏省社会安全图像与视频理解”重点实验室的主要成员。本团队主要研究方向包括：模式识别、机器学习、计算机视觉、空间载荷与遥感信息处理、图像处理与医学影像分析等。本团队在读博士研究生20余人，硕士研究生60余人。先后有2名博士研究生获得江苏省优秀博士学位论文，6名硕士研究生获得江苏省优秀硕士学位论文；2名博士研究生、1名硕士研究生获江苏省人工智能学会优秀博士/硕士学位论文。先后有20+研究生获得国家奖学金，3名研究生获得校长奖章，王涛博士（导师孙权森）入选国家博士后创新人才支持计划项目。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年3月31日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPHQgilSgKwyp590LC81vyA7yqOz-Vshq3pGjUkTbyGc",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=nd6JAW5CjnitHlhLvmFiGQ==&yxsh=z70ppxVSQAs=&zydm=eNM2K21sgHA="
+}

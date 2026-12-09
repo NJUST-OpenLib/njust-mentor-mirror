@@ -1,0 +1,199 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王大森*",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王大森*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1964年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "长春市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "Email",
+          "value": "wds9059@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "中国兵器工业集团52研究所"
+        },
+        {
+          "label": "邮政编码",
+          "value": "315103"
+        },
+        {
+          "label": "通讯地址",
+          "value": "宁波市高新区凌云路199号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1985.07～2011.02，兵器工业集团第五五研究所，研究员级高级工程师"
+        ],
+        [
+          "2008.09～，兵器工业集团公司科技带头人"
+        ],
+        [
+          "2011.02～2013.02，兵器工业集团北方材料科学与工程研究院，总工程师"
+        ],
+        [
+          "2013.02～兵器工业集团52研究所，总工程师"
+        ],
+        [
+          "2017.06～南京理工大学博士生导师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1981.09～1985.07，华东工学院计算机与自动控制系系统工程专业，工学士"
+        ],
+        [
+          "2004.09～2007.07，长春理工大学企业管理专业学习，管理学硕士"
+        ],
+        [
+          "2007.09～2012.06，长春理工大学机械制造及自动化专业学习，工学博士"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1、Study On Algorithm Of Dwell Time In Ion Beam Figuring Based On RBF Neural Network，7th International Symposium on Advanced Optical Manufacturing and Testing Technologies会议，2014,928120(1-5)，EI"
+        ],
+        [
+          "2、Research on precision grinding processing and compensation finishing experiment for Mid-large-aperture Square Aapheric Optical Elemen，7th International Symposium on Advanced Optical Manufacturing and Testing Technologies会议2014. VOL9281，928111M-（1-5）EI"
+        ],
+        [
+          "3、超光滑光学元件的离子束沉积修整抛光技术及设备，创新驱动兵器科技发展高峰论坛论文集2015.p292-297"
+        ],
+        [
+          "4、Study on phase demodulation technique with fast and high accuracy for interference fringe pattern，The First Intermational Conference on Photonic and Optical Engineering，2014"
+        ],
+        [
+          "5、Synchronous detection technology optics surface microstructure research and characterization methods，2015年材料与机械科学学术论坛2015.VOL30，1587-1591"
+        ],
+        [
+          "6、中凸变椭圆活塞精加工热变形补偿方法研究，第四届全国现代制造集成技术学术会议，2016"
+        ],
+        [
+          "7、The research of ZnSn aspheric vacuum plasma sputtering polishing surface roughness, 2016国际控制材料机械论坛"
+        ],
+        [
+          "8、基于BH修正模型的低能量离子束抛光工艺预测, 光学制造亚太会议2012，VOL39，0316001：（1-5）EI"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1、工件步进输送驱动系统ZL200910067363.6"
+        ],
+        [
+          "2、一种多用途光纤制导导弹舱段立式对接方法和装置 ZL201110015669.4"
+        ],
+        [
+          "3、一种立式柔性对接双抱环夹持机构ZL201110015668.X"
+        ],
+        [
+          "4、一种用于高转速抛光头转动平衡的双偏心套调整装置ZL201210439248.9"
+        ],
+        [
+          "5、一种高精度圆柱套内壁闭合异形曲线槽的加工装置ZL201310659097.2"
+        ],
+        [
+          "6、一种高精度圆柱套内壁闭合异形曲线槽的加工装置ZL201310658971.0"
+        ],
+        [
+          "7、一种用于光学元件非球面微结构的同步检测方法ZL201310716857.9"
+        ],
+        [
+          "8、一种用于炸药破碎机的多重密封装置ZL201418003490.1"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "在精密超精密加工、等离子抛光、脆性材料加工、光学制造等方面已培养/合作培养硕士研究生13名，博士研究生2人。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2017年9月7日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMvnqH-XNwz3DT6HybJK0eNqE82T60-czA9ocOMBjHGB",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=jyW0!ctRaUY=&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

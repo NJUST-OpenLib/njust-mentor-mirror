@@ -1,0 +1,101 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张学记*",
+  "yxsh": "102",
+  "college": "环境与生物工程学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张学记*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1964年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315846"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081703|生物化工"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "化学传感器，生物传感器"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "4千5百万"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近年来，主持或参与美国NIH、NSF、NASA、能源部和欧洲宇航局等研究课题多项，已在J. Am. Chem. Soc., Chem. Commun., Anal. Chem. 等国际一流刊物发表论文100余篇，专利14项，分别在Elsevier、Springer出版社出版中英文专著3部，开发新仪器和传感器30余项，在全球100多个国家得到广泛应用。在国际学术会议作大会报告或专题学术报告60多次。"
+        ]
+      ]
+    }
+  ],
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=w6CX20wN2anzHEjEQkxmXQ==&yxsh=RbLgfe3wnYE=&zydm=-6rMEgNI1z8="
+}

@@ -1,0 +1,283 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "崔珂",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "崔珂"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年6月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "njustcuik@njust.edu.cn"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84303363"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 基于现场可编程逻辑器件（FPGA）的实时信号处理和高性能计算； 2. 光纤传感器相关技术"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.09---2020.09 美国斯坦福大学，影像医学系，访问学者"
+        ],
+        [
+          "2019.06---至今 南京理工大学电光学院，副研究员"
+        ],
+        [
+          "2014.07---2019.05 南京理工大学先进发射协同创新中心，助理研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2004年---2008年 中国科学技术大学 学士"
+        ],
+        [
+          "2009年---2014年 中国科学技术大学 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE高级会员；OSA会员；\"量子电子学报\"青年编委；OL，OE，JLT和多个IEEE trans期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金面上项目、青年基金项目，国防基础加强领域基金，重点实验室开发基金等多个纵向项目，以及和多个高科技企业的横向合作项目。作为主要项目参与人参加其他重点纵向项目多项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "目前已在多个国际核心期刊发表SCI检索论文50余篇，包括第一或通信作者论文30余篇。"
+        ],
+        [
+          "代表性论文："
+        ],
+        [
+          "[36] S. Zhang, *K. Cui, X. Pan and X. Li, \"Real-Time Bias Control Technique of Multistage Mach–Zehnder Modulators With Ultra-High Extinction Ratio Based on Dither Signal,\" in Journal of Lightwave Technology, vol. 43, no. 8, pp. 3547-3555, 15 April15, 2025"
+        ],
+        [
+          "[35] *K. Cui, X. Xia, S. Li, M. Zhu, J. Sun, and S. Tang, \"High-efficiency quantum-key-distribution error-correction algorithm based on the Gilbert-Elliott model and the low-density parity-check code\", Physical Review A, vol. 112, no. 2, 022619, Aug. 2025."
+        ],
+        [
+          "[34] Sichen Li, *Ke Cui, Xinkai Li, Kaiguo Zhou, Xianglong Xia, Hongliang Wang, and Lujie Chen, \"Flexible and fast inscription of parallel-integrated fiber Bragg gratings by femtosecond laser through spatial light modulation,\" Opt. Express 33, 54010-54021 (2025)"
+        ],
+        [
+          "[33] *K. Cui, T. Su, X. Pan, J. Wan and A. Zheng, \"A Real-Time Phase Interrogator Design of the Ф-OTDR System,\" in Journal of Lightwave Technology, vol. 43, no. 24, pp. 11127-11138, 15 Dec.15, 2025"
+        ],
+        [
+          "[32] Xianglei Pan, *Ke Cui, Aoran Zheng, Zhongjie Ren, Jun Ma, and Rihong Zhu, \"Fading suppression method based on redundant data within the spatial resolution and deep learning for a Φ-OTDR system,\" Opt. Express 33, 18642-18658 (2025)"
+        ],
+        [
+          "[31] *K. Cui, A. Zheng, X. Pan, Y. Jiao, J. Ma and R. Zhu, \"A High-Precision Underwater Acoustic Source Localization System Based on ?-OTDR Technique,\" in Journal of Lightwave Technology, vol. 43, no. 15, pp. 7431-7438, 1 Aug.1, 2025"
+        ],
+        [
+          "[30] K. Cui, Y. Wang, X. Pan, J. Qian, Z. Ren, R. Zhu, and X. Li, \"Real time phase unwrapping implementation based on Unscented Kalman filter for interferometric fiber sensor applications”, Journal of Lightwave Technology, vol. 42, no. 2, pp.970-980, 15 Jan.15, 2024."
+        ],
+        [
+          "[29] X. Pan, Z. Ren, S. Zhang, A. Zheng, J. Ma, R. Zhu, and *K. Cui, \"Low-complexity Φ-OTDR system based on phase shifting modulation technique“, Journal of Lightwave Technology, vol. 42, no. 5, pp. 1675-1681, 1 March, 2024"
+        ],
+        [
+          "[28] Q. Dong, S. Sajedi, K. Cui and *C. S. Levin, \"Compact FPGA-Based Data Acquisition System for a High-Channel, High-Count-Rate TOF-PET Insert for Brain PET/MRI,\" in IEEE Transactions on Instrumentation and Measurement, vol. 73, pp. 1-9, 2024, Art no. 4000109."
+        ],
+        [
+          "[27] J. Ye, *K. Cui and X. Li, \"Low-dose PET Image Reconstruction Based on Cascaded Fully Connected Layers and U-shaped Network,\" 2023 IEEE Nuclear Science Symposium, Medical Imaging Conference and International Symposium on Room-Temperature Semiconductor Detectors (NSS MIC RTSD), Vancouver, BC, Canada, 2023"
+        ],
+        [
+          "[26] Jianbo Ye, Zhonghua Kuang, Yongfeng Yang, *Ke Cui, and Xiangyu Li, Low-count PET Image Reconstruction based on Truncated inverse Radon Layer and U-shaped Network, Phys. Med. Biol., 68 155004, 2023."
+        ],
+        [
+          "[25] Jiaxuan Zou , Jianbo Ye , Jintao Yu, and *Ke Cui , 1D U-Net-Based Inter-Crystal Scatter Event Recovery of PET Detectors, Phys. Med. Biol., 68 145012, 2023."
+        ],
+        [
+          "[24] *K. Cui, J. Yu, J. Zou and X. Li, \"A High-Resolution TDC Design Based on Multistep Fine Time Measurement by Utilizing Delay-Adjustable Looped Carry Chains on FPGAs,\" in IEEE Transactions on Instrumentation and Measurement, vol. 72, pp. 1-10, 2023."
+        ],
+        [
+          "[23] L. Kong, X. Pan, Z. Ren and *K. Cui, \"Robust One-Dimensional Phase Unwrapping Algorithm Based on LSTM Network With Reduced Parameter Number,\" Journal of Lightwave Technology, vol. 40, no. 19, pp. 6560-6567, 1 Oct.1, 2022."
+        ],
+        [
+          "[22] M. Zhu, *K. Cui, S. Li, L. Kong, S. Tang and J. Sun, \"A Code Rate-Compatible High-Throughput Hardware Implementation Scheme for QKD Information Reconciliation,\" Journal of Lightwave Technology, vol. 40, no. 12, pp. 3786-3793, 15 June15, 2022."
+        ],
+        [
+          "[21] Z. Ren, *K. Cui, L. Kong, Y. Huang and R. Zhu, \"A High-Performance Multistep Phase-Shifting Interferometric Fiber Optic Sensing Method With Modulation Error Correction Capability,\" IEEE Sensors Journal, vol. 22, no. 11, pp. 10576-10582, 1 June1, 2022."
+        ],
+        [
+          "[20] Z. Ren, W. You, J. Qian, Y. Zhang, *K. Cui, L. Kong, Y. Huang, and R. Zhu \"A Robust Phase Unwrapping Algorithm With High Measurement Range Based on Unscented Kalman Filter in Interferometric Optical Fiber Sensing,\" IEEE Sensors Journal, vol. 22, no. 21, pp. 20492-20498, 1 Nov.1, 2022."
+        ],
+        [
+          "[19] L. Kong, *K. Cui, J. Shi, M. Zhu and S. Li, \"1D Phase Unwrapping Based on the Quasi-Gramian Matrix and Deep Learning for Interferometric Optical Fiber Sensing Applications,\" Journal of Lightwave Technology, vol. 40, no. 1, pp. 252-261, Jan.1, 2022."
+        ],
+        [
+          "[18] J. Shi, *K. Cui, H. Wang, Z. Ren and R. Zhu, \"An Interferometric Optical Fiber Perimeter Security System Based on Multi-Domain Feature Fusion and SVM,\" in IEEE Sensors Journal vol. 21, no. 7, pp. 9194-9202, 1 April1, 2021."
+        ],
+        [
+          "[17] *Z. Ren, K. Cui, Y. Sun Y . Pipeline anti-vandalism monitoring system based on time division multiplexing interferometric fiber optic sensor array. Optical Fiber Technology, 2021, 62(3-4):102470."
+        ],
+        [
+          "[16] *K.Cui, and X. Li, \"A High-Linearity Vernier Time-to-Digital Converter on FPGAs with Improved Resolution Using Bidirectional-Operating Vernier Delay Lines\", IEEE Transactions on Instrumentation and Measurement, 69(8), 5941-5949, 2020."
+        ],
+        [
+          "[15] *K. Cui, Improving the resolution of the Vernier ring-oscillator based TDC on FPGAs throughthe shifted fine-time phase architecture, 2020 IEEE Nuclear Science Symposium (NSS) and Medical Imaging Conference, Boston, USA, 2020-10-31 to 2020-11-7."
+        ],
+        [
+          "[14] K. Cui, *X. Li, Z. Ren and R. Zhu, \"A high-resolution Vernier delay generator using delay-adjustable carry chains on FPGAs\", 2019 IEEE Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC), Manchester, UK, 2019."
+        ],
+        [
+          "[13] *K. Cui, W. Peng, Z. Ren, J. Qian, and R. Zhu, “FPGA-based interrogation controller with optimized pipeline architecture for very large-scale fiber-optic interferometric sensor arrays”, Opt. Lasers Eng, 121, 389-396 (2019)."
+        ],
+        [
+          "[12] Z. Ren, *K. Cui, J. Li, R. Zhu, W. Peng, and J. Qian, “A high-quality phase modulation scheme with strong noise-suppressing capability for interferometric fiber-optic sensor applications ” , Opt. Lasers Eng, 118, 34-41 (2019)."
+        ],
+        [
+          "[11] *K. Cui, Z. Ren, J. Qian, W. Peng and R. Zhu, “Precisely Automatic Time Window Locating for Interferometric Fiber-Optic Sensor Array Based on TDM Scheme,” Sensors, vol. 18, no. 10, pp. 3548, Oct., 2018."
+        ],
+        [
+          "[10] *K. Cui, X. Li, and R. Zhu, “A High-Linearity Time-to-Digital Converter Based on Dynamically Delay-Adjustable Looped Carry Chains on FPGAs,” Review of Scientific Instruments, vol. 89, no. 8, Aug., 2018."
+        ],
+        [
+          "[9] Z. Ren, *K. Cui, R. Zhu, W. Peng, J. Qian, “Efficient and Compact Inline Interferometric Fiber Sensor Array Based on Fiber Bragg Grating and Rectangular-Pulse Binary Phase Modulation”, IEEE Sensors Journal, vol. 18, no. 23, pp. 9556-9561, Dec., 2018."
+        ],
+        [
+          "[8] *K. Cui, S. Li, Z. Ren and R. Zhu, \"A Highly Compact and Efficient Interrogation Controller Based on FPGA for Fiber-Optic Sensor Array Using Interferometric TDM,\" IEEE Sensors Journal, vol. 17, no. 11, pp. 3490-3496, June1, 1 2017."
+        ],
+        [
+          "[7] *K. Cui, X. Li, Z. Liu and R. Zhu, \"Toward Implementing Multichannels, Ring-Oscillator-Based, Vernier Time-to-Digital Converter in FPGAs: Key Design Points and Construction Method,\" IEEE Transactions on Radiation and Plasma Medical Sciences, vol. 1, no. 5, pp. 391-399, Sept. 2017."
+        ],
+        [
+          "[6] K. Cui, *X. Li, and R. Zhu. \"A High-Resolution Programmable Vernier Delay Generator Based on Carry Chains in FPGA.\" Review of Scientific Instruments 88.6(2017):1487-1490."
+        ],
+        [
+          "[5] *K. Cui, Z. Ren, X. Li, Z. Liu and R. Zhu, \"A High-Linearity, Ring-Oscillator-Based, Vernier Time-to-Digital Converter Utilizing Carry Chains in FPGAs,\" IEEE Transactions on Nuclear Science, vol. 64, no. 1, pp. 697-704, Jan. 2017."
+        ],
+        [
+          "[4] Z. Ren, *K. Cui, J. Li, R. Zhu, Q. He, H. Wang, S. Deng, and W. Peng, \"High-Quality Hybrid TDM/DWDM-Based Fiber Optic Sensor Array with Extremely Low Crosstalk Based on Wavelength-Cross-Combination Method,\" Opt. Express 25, 28870-28885 (2017)."
+        ],
+        [
+          "[3] Will X. Y. Li, *K. Cui and W. Zhang, ”A Memory Efficient Implementation Scheme of Gauss Error Function in a Laguerre-Volterra Network for Neuroprosthetic Devices”, Review of Scientific Instruments, 88.4(2017): 044301."
+        ],
+        [
+          "[2] 任仲杰，*崔珂，李建欣，朱日宏，邓少坤，“基于二元矩形脉冲相位调制的迈克耳孙干涉型全光纤周界安防系统，光学学报，37（12）：1206004,（2017）"
+        ],
+        [
+          "[1] K. Cui, X. Li, Z. Liu and R. Zhu, “FPGA-Based High-Performance Time-to-Digital Converters by Utilizing Multi-Channels Looped Carry Chains”, 2017 International Conference on Field Programmable Technology, Dec. 2017, Melbourne."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "以第一发明人获得授权发明专利10余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本团队开展与光电检测相关的研究，组会气氛活跃和谐。团队项目覆盖光学和电学，研究课题可选择范围较为宽广，在本课题组容易找到适合你的研究题目。研究生招收中，欢迎向我咨询探讨：njustcuik@njust.edu.cn"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年12月24日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=KSbiaGMp3BKb!94W7ZHFUA==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

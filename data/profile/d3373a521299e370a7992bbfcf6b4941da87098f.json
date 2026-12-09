@@ -1,0 +1,98 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "钱龙军",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "钱龙军"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1964年4月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "qlongjun@mail.njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081105|导航、制导与控制"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 满意控制，研究工程控制系统中的同时满足多个性能指标的控制问题 2.火力控制 与飞行控制系统 。"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "目前研究内容主要在满意控制、火力控制与飞行控制 。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1.教育部推荐国家科学技术自然科学奖二等奖一项 2. 南京理工大学精品课程一项 4. 江苏省高等学校优秀课程群一项 5. 发表学术论文20余篇, 其中EI收录3篇 6. 承担国家省部级科研项目3项"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年5月17日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=WGisBNARyrCHKXpnTW6v9g==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

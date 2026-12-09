@@ -1,0 +1,156 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "袁震宇",
+  "yxsh": "108",
+  "college": "能源与动力工程学院",
+  "discipline": "0801 力学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "袁震宇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "YuanZhenyu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021-01 至 2022-02, 新加坡国立大学, 机械工程学院, Research Fellow"
+        ],
+        [
+          "2022-03 至今, 南京理工大学, 能源与动力工程学院，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011-09 至 2015-06, 南京航空航天大学, 能源与动力学院, 工学学士学位"
+        ],
+        [
+          "2015-09 至 2020-12, 浙江大学, 航空航天学院，流体力学, 工学博士学位"
+        ],
+        [
+          "2019-09 至 2020-09, 新加坡国立大学, 机械工程学院, 联合培养博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "获评江苏省双创博士荣誉称号。入选“引航计划”优秀青年人才培育对象。获“明德奖章-青年教师进步奖”。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "正主持国家自然科学基金青年项目、江苏省自然科学基金青年项目、校自主科研专项交叉培育项目。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "主要从事高超声速飞行器的气动力/热数值仿真、跨流域（连续流域至稀薄流域）飞行的统一算法开发、微纳尺度流动的建模与机理分析等研究工作。发表学术论文28篇,其中第一/通讯作者论文16篇，包括流体力学顶级期刊Physics of Fluids、Physical Review E、Aerospace Science and Technology等。曾赴巴塞罗那、瓦伦西亚、格拉斯哥、牛津、剑桥等地多次参与国际学术交流会议，其中2次获优秀报告奖。曾参与多项跨流域相关项目的研究，撰写国防科技报告10篇。"
+        ],
+        [
+          "(1) Z. Yuan, L. Yang, C. Shu, K. Jiang, L. Zhang, A variant of improved discrete velocity method for efficient simulation of flows in entire Knudsen number regimes, Physics of Fluids, 2024, 36(2): 022018."
+        ],
+        [
+          "(2) Z. Yuan, L. Yang, C. Shu, K. Jiang, Z. Chen, Complete third-order polynomial expansion-based gas kinetic flux solver for flows from continuum regime to rarefied regime, Physics of Fluids, 2023, 35(12): 122011."
+        ],
+        [
+          "(3) Z. Yuan, Z. Chen, C. Shu, Z. Zhang, Construction of non-Equilibrium gas distribution functions through expansions in peculiar velocity space, Advances in Applied Mathematics and Mechanics, 2023, 15(6): 1456-1472."
+        ],
+        [
+          "(4) Z. Yuan, W. Zhao, Z. Jiang, W. Chen , Numerical simulation of hypersonic reaction flows with nonlinear coupled constitutive relations, Aerospace Science and Technology, 2021, 112(147): 106591."
+        ],
+        [
+          "(5) Z. Yuan, C. Shu, Z. Liu, L. Yang, W. Liu, Variant of gas kinetic flux solver for flows beyond Navier-Stokes level, Physical Review E, 2021, 104(5): 055305."
+        ],
+        [
+          "(6) Z. Yuan, C. Shu, Z. Liu, Grad's distribution functions-based gas kinetic scheme for simulation of flows beyond Navier–Stokes level, Physics of Fluids, 2021, 33(12): 122007."
+        ],
+        [
+          "(7) Z. Yuan, L. Yang, C. Shu, Z. Liu, W. Liu, A novel gas kinetic flux solver for simulation of continuum and slip flows, International Journal for Numerical Methods in Fluids, 2021, 93(9): 2863-2888."
+        ],
+        [
+          "(8) Z. Yuan, W. Zhao, Z. Jiang, W. Chen, R. Agarwal, Modified nonlinear coupled constitutive relations model for hypersonic nonequilibrium flows, Journal of Thermophysics and Heat Transfer, 2020, 34(4): 848-859."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年9月5日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7OTBgZxq9SmbgTepQG8pxt95v1Tok37ZQ",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=OeA2bY0AR7Mjp3nhGqW8Nw==&yxsh=z0ZhFq3CtZw=&zydm=eSzLbFSLgRw="
+}

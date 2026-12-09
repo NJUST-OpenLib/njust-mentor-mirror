@@ -1,0 +1,198 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张凯",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张凯"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年1月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhangkai@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "陶瓷材料增材制造、增材制造过程监测、机器学习辅助的增材制造"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省科学技术奖一等奖（2021，5/10）"
+        ],
+        [
+          "中国国际“互联网+”大学生创新创业大赛获全国银奖（2020）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Additive Manufacturing、 Composites Part B、Ceramics International、Journal of Magnesium and Alloys等期刊评审专家。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持并参研多项国家级、省部级项目。"
+        ],
+        [
+          "1.国家级项目-课题，2024-2026，150万，课题负责人"
+        ],
+        [
+          "2.国家级项目-课题，2022.12-2026.11，380万，参研（2/15）"
+        ],
+        [
+          "3.国家级项目，2020.08-2023.08，300万，项目负责人"
+        ],
+        [
+          "4.国家自然科学基金-青年科学基金项目，2021.01-2023.12，30万，项目负责人"
+        ],
+        [
+          "5.江苏省自然科学基金-青年基金项目，2019.07-2022.06，20万，项目负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一作者或通讯作者在Additive Manufacturing、Journal of the American Ceramic Society、Ceramics International等期刊发表论文20余篇。"
+        ],
+        [
+          "[1] LI S.R., Zhang K., Yan Z.L., Liu T.T., Zhu Z.G., Xiong Z.W., Zou Z.Y., Li J.S., Liao W.H.. Effect of Nb addition on the microstructure and mechanical properties of additively manufactured Ti2AlC MAX-phase ceramic matrix composites[J]. Additive Manufacturing, 2023, 67: 103488."
+        ],
+        [
+          "[2] DESTI D.L.B., LI S.R., Yan Z.L., Zhang K., Liu T.T.. Use of additives for porosity control in the manufacturing of MAX phase components by powder bed fusion processes[J]. Journal of the American Ceramic Society, 2023,106(6): 3867-3883."
+        ],
+        [
+          "[3] Xiong Z.W., Zhang K., Liu T.T., Zhu Z.G., Wei H.L., Zou Z.Y., Liao W.H.. Role of scanning speed on the microstructure and mechanical properties of additively manufactured Al2O3–ZrO2 [J]. Journal of the American Ceramic Society, 2023."
+        ],
+        [
+          "[4] Xiong Z.W., Zhang K., Zhu Z.G., Liu T.T., Zhang Y., LI S.R., Liao W.H.. Effect of laser focus shift on the forming quality, microstructure and mechanical properties of additively manufactured Al2O3–ZrO2 eutectic ceramics[J]. Ceramics International, 2023,49(22, Part B): 35948-35962."
+        ],
+        [
+          "[5] Zhang Y., Zhang K., Chen D., Liu T.T., Xiong Z.W., LI S.R., Li F.Z., Zhu Z.G.. Morphology and formation mechanism of cracks in Al2O3–ZrO2 eutectic ceramics fabricated via laser powder bed fusion[J]. Journal of the American Ceramic Society, 2024.4."
+        ],
+        [
+          "[6] Zou Z.Y., Zhang K., Zhu Z.G., Liu T.T., Li J.S., Xiong Z.W., LI S.R., Liao W.H.. Multi-sensor monitoring of powder melting states via melt pool optical emission signals during laser-based powder bed fusion[J]. Optics & Laser Technology, 2024,169: 109880."
+        ],
+        [
+          "[7] Li, J., Liu, T., Zhang, K., Zou, Z., Lu, X., & Zhu, Z. The thermal history of the directed energy deposition process monitored by pyrometer and camera. Measurement Science and Technology, 2024, 35.4: 045204."
+        ],
+        [
+          "[8] Kai Zhang, Shurui Li, Tingting Liu, Zhiwei Xiong, Zhiguang Zhu, Yang Zhang, Abid Ullah, Wenhe Liao. Broadening the microstructure regime of Al2O3–ZrO2 hypereutectic ceramic fabricated via laser powder bed fusion. Smart Materials in Manufacturing. 2024, 2: 100048."
+        ],
+        [
+          "[9] Bakoutas, D. D. L., Zhang, K., Liu, T., Li, S., Xiong, Z., & Liao, W. (2024). Influence of additives and stoichiometry amounts in the manufacturing of Ti2AlC components by laser powder bed fusion process combined with pressureless sintering. Ceramics International, 50(13), 24835-24846."
+        ],
+        [
+          "[10] Z. Zou, K. Zhang, T. Liu, J. Li, Z. Zhu, H. Wei, Y. Lu, W. Liao, In situ monitoring with melt pool data based on multi-signal fusion method in laser powder bed fusion, Measurement (2024), doi: https://doi.org/10.1016/j.measurement.2024.114877"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "开设《军工产品项目管理与成本控制》，《Python程序设计》，《科技论文写作与学术规范 》，《增材制造技术》等课程。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "协助指导过硕士生12名、博士生3名、博士留学生1名。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "数控成形技术与装备国家地方联合工程实验室、难成形材料增材制造技术与装备学科创新引智基地（111引智计划）、南京理工大学微纳卫星与整体增材制造科研创新领军团队。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年10月11日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=LgECXwwU9EQYNdGH4wWj4g==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

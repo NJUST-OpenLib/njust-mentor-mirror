@@ -1,0 +1,495 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "肖正刚",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "肖正刚"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1974年7月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖北大冶"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xiaozhg@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学化学与化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "（1）发射药配方设计与性能研究 （2）发射药装药设计、模拟计算及应用研究 （3）与含能材料相关的功能材料设计、制备、性能及应用研究 （4）高分子纳米复合材料的结构、表界面及相关作用研究 （5）高性能涂层设计、性能、工艺研究及其在含能材料中的应用"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "（1）发射药制造工艺及过程控制研究 （2）工艺过程模拟仿真"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2001.09-2003.09 南京大学化学化工学院高分子科学与工程系 博士后"
+        ],
+        [
+          "2003.09- 南京理工大学化工学院"
+        ],
+        [
+          "2009.12-2010.12 加拿大McMaster University 访问学者 (Visiting Associate Professor)"
+        ],
+        [
+          "2017.11-2018.11 英国University of Leeds 访问学者（Visiting Research Professor）"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1992.09-1996.07 南京理工大学化工学院 本科"
+        ],
+        [
+          "1996.09-2001.06 南京理工大学化工学院 博士研究生"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《弹道学报》编委"
+        ],
+        [
+          "《含能材料》第七届编委"
+        ],
+        [
+          "国际弹道学会终身高级会员"
+        ],
+        [
+          "第28届（美国亚特兰大2014）、30届（美国长滩2017）、33届（比利时布鲁日2023）弹道国际会议分会场主席；第31届（印度海得拉巴2019）弹道国际会议论文选择委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "代表性科研项目"
+        ],
+        [
+          "1 国家自然科学基金面上项目，×××结构与性能调控机制研究，2025-2028，项目负责人"
+        ],
+        [
+          "2 GF重大科研项目，耦合增强×××工艺，2024-2025，项目负责人"
+        ],
+        [
+          "3 国家自然科学基金面上项目，×××降感机理研究，2021-2024，项目负责人"
+        ],
+        [
+          "4 GF专项项目，×××降感应用技术研究，2018-2020，项目负责人"
+        ],
+        [
+          "5 GF专项项目，×××工艺及试验研究，2018-2020，项目负责人"
+        ],
+        [
+          "6 国家自然科学基金面上项目，×××智能构筑及其等离子体点火机理研究，2014-2017，项目负责人【结题评价：优秀】"
+        ],
+        [
+          "7 GF专项项目，×××耦合规律及控制匹配算法研究，2014-2016，项目负责人"
+        ],
+        [
+          "8 GF973项目专题，×××渐增性燃烧规律和机理研究，2013-2016，项目负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Journal articles"
+        ],
+        [
+          "2024"
+        ],
+        [
+          "[76] Wang Y, Pu C, Luan Y, Fu E, Du J, Xiao Z*. Preparation and performance studies on organic-inorganic phase change composites based on zeolitic imidazolate and paraffin for reducing gun barrel erosion. Journal of Energy Storage, 2024, 100(Part A), article no: 113457. DOI: 10.1016/j.est.2024.113457."
+        ],
+        [
+          "[75] Wu M, Du J, Xiao Z*. Preparation and properties of an organosilicon-modified coating to protect combustible cartridge cases. Colloids and Surfaces A-Physicochemical and Engineering Aspects, 2024, 696, article no: 134380. DOI: 10.1016/j.colsurfa.2024.134380."
+        ],
+        [
+          "[74] Zhang S, Xiao Z*. Pesticide loaded nanohydrogel based on attapulgite and gelatin with improved foliar adhesion. Pest Management Science, 2024, 80(8): 3884-3892. DOI: 10.1002/ps.8091."
+        ],
+        [
+          "[73] Saghir S, Zhang S, Wang Y, Fu E, Xiao Z*, Zahid A H, Pu C. Review, recent advancements in zeolitic imidazole frameworks-67 (ZIF-67) and its derivatives for the adsorption of antibiotics. Journal of Environmental Chemical Engineering, 2024, 12(4), article no: 113166. DOI: 10.1016/j.jece.2024.113166."
+        ],
+        [
+          "[72] Wang Y, Du K, Liu B, He C, Zhao B, Xiao Z*. Design and characterization of novel flexible phase change composite materials as protective liners for the cartridge case. Colloids and Surfaces A: Physicochemical and Engineering Aspects, 2024, 684, article no: 133254. DOI: 10.1016/j.colsurfa.2024.133254."
+        ],
+        [
+          "[71] Wang Y, Fu E, Saghir S, Xiao Z*. Novel superabsorbent polymer composite embedded with sodium alginate and diatomite for excellent water absorbency, water retention capacity, and high thermal stability. Journal of Molecular Structure, 2024, 1300, article no: 137244. DOI: 10.1016/j.molstruc.2023.137244."
+        ],
+        [
+          "[70] Zhang X, Xiao Z*. Spontaneously self-healing silicone polyurea coating for metal corrosion protection. Polymer Engineering and Science, 2024, 64(2): 779-787. DOI: 10.1002/pen.26583."
+        ],
+        [
+          "[69] Fu E, Yi M, Liu Q, Xiao Z*. Solvent transport dynamics and its effect on evolution of mechanical properties of nitrocellulose (NC)-based propellants under hot-air drying process. Defence Technology, 2024, 32: 262-270. DOI: 10.1016/j.dt.2023.03.024."
+        ],
+        [
+          "[68] Pu C, Luan Y, Wang Y, Xiao Z*. Thermal kinetics and flash DSC experimental validation of conventional nitrocellulose and ladder-structured nitrocellulose under non-isothermal condition. Combustion and Flame, 2024, 260, article no: 113216. DOI: 10.1016/j.combustflame.2023.113216."
+        ],
+        [
+          "[67] Saghir S, Xiao Z*. Synergistic approach for synthesis of functionalized biochar for efficient adsorption of Lopinavir from polluted water. Bioresource Technology, 2024, 391, article no: 129916. DOI: 10.1016/j.biortech.2023.129916."
+        ],
+        [
+          "2023"
+        ],
+        [
+          "[66] Fu E, Liu Q, Luan Y, Zhu Y, He W, Xiao Z*. Modeling and simulation of solvent behavior and temperature distribution within long stick propellants with large web thickness undergoing drying. Defence Technology, 2023, 28: 42-55. DOI: 10.1016/j.dt.2022.09.016."
+        ],
+        [
+          "[65] Saghir S, Wang Y, Xiao Z*. In situ synthesis of multivariant zeolitic tetrazolate imidazole frameworks (ZTIFs) with uncoordinated N-heteroatom sites for efficient adsorption of antiviral drugs. Journal of Cleaner Production, 2023, 414, article no: 137654. DOI: 10.1016/j.jclepro.2023.137654."
+        ],
+        [
+          "[64] Pu C, Yi M, Luan Y, Xiao Z*. A balanced strategy for energy level, mechanical properties and sensitivity of the gun propellants based on step ladder-structured nitrocellulose. Cellulose, 2023, 30(4): 2367-2384. DOI: 10.1007/s10570-022-05040-4."
+        ],
+        [
+          "[63] Zhang X, Xiao Z*. An autonomously self-healing silicone polyurea waterproof coating for combustible cartridge cases. Propellants Explosives Pyrotechnics, 2023, 48(2), article no: e202200239. DOI: 10.1002/prep.202200239."
+        ],
+        [
+          "[62] Pu C-K, Luan Y, Yi M-J, Xiao Z-G*. Investigation on thermal characteristics and desensitization mechanism of improved step ladder-structured nitrocellulose. Defence Technology, 2023, 20: 93-102. DOI: 10.1016/j.dt.2022.01.004."
+        ],
+        [
+          "2018-2022"
+        ],
+        [
+          "[61] Saghir S, Pu C, Fu E, Wang Y, Xiao Z*. Synthesis of high surface area porous biochar obtained from pistachio shells for the efficient adsorption of organic dyes from polluted water. Surfaces and Interfaces, 2022, 34, article no: 102357. DOI: 10.1016/j.surfin.2022.102357"
+        ],
+        [
+          "[60] Fu E-F, Sun N, Xiao Z-G*. Effects of phase change material (PCM)-based nanocomposite additives on thermal decomposition and burning characteristic of high energy propellants containing RDX. Defence Technology, 2022, 18(4), 557-566. DOI: 10.1016/j.dt.2021.03.020"
+        ],
+        [
+          "[59] Zhang B, Fu E, Shi H, Zhang X, Xiao Z*. Improvement in high temperature-resistant performance and waterproof property of combustible cartridge case with BEMS resin based composite coating. Propellants Explosives Pyrotechnics, 2022, 47(3), article no: e202100303. DOI: 10.1002/prep.202100303"
+        ],
+        [
+          "[58] Fu E†, Zhang S†, Luan Y†, Zhang Y, Saghir S, Xiao Z*. Novel superabsorbent polymer composites based on α-cellulose and modified zeolite: synthesis, characterization, water absorbency and water retention capacity. Cellulose, 2022, 29(3), 1727-1737. DOI: 10.1007/s10570-021-04380-x"
+        ],
+        [
+          "[57] Saghir S, Xiao Z*. Facile preparation of metal-organic frameworks-8 (ZIF-8) and its simultaneous adsorption of tetracycline (TC) and minocycline (MC) from aqueous solutions. Materials Research Bulletin, 2021, 141, article no: 111372. DOI: 10.1016/j.materresbull.2021.111372"
+        ],
+        [
+          "[56] Zhang X, Chen P, Zhao Y, Liu M, Xiao Z*. High-performance self-healing polyurethane binder based on aromatic disulfide bonds and hydrogen bonds for the sulfur cathode of lithium-sulfur batteries. Industrial & Engineering Chemistry Research, 2021, 60(32), 12011-12020. DOI: 10.1021/acs.iecr.1c02103"
+        ],
+        [
+          "[55] Saghir S, Xiao Z*. Synthesis of novel Ag@ZIF-67 rhombic dodecahedron for enhanced adsorptive removal of antibiotic and organic dye. Journal of Molecular Liquids, 2021, 328, article no: 115323. DOI: 10.1016/j.molliq.2021.115323"
+        ],
+        [
+          "[54] Saghir S, Xiao Z*. Hierarchical mesoporous ZIF-67@LDH for efficient adsorption of aqueous Methyl Orange and Alizarine Red S. Powder Technology, 2021, 377, 453-463. DOI: 10.1016/j.powtec.2020.09.006"
+        ],
+        [
+          "[53] Meng X, Pu C, Cui P, Xiao Z*. Preparation, thermal and sensitivity properties of nano-sized spherical nitrocellulose composite crystal. Propellants Explosives Pyrotechnics, 2020, 45(8), 1194-1203. DOI: 10.1002/prep.201900319"
+        ],
+        [
+          "[52] Zhang Y†, Zeng X†, Xiao J†, Pu C, Shi H, Xiao Z*. Preparation and properties of coating for improving heat and salt wet resistance of combustible cartridges. Propellants Explosives Pyrotechnics, 2020, 45(7), 1149-1155. DOI: 10.1002/prep.201900409. [Cover featured article]"
+        ],
+        [
+          "[51] Saghir S, Fu E, Xiao Z*. Synthesis of CoCu-LDH nanosheets derived from zeolitic imidazole framework-67 (ZIF-67) as an efficient adsorbent for azo dye from waste water. Microporous and Mesoporous Materials, 2020, 297, article no: 110010. DOI: 10.1016/j.micromeso.2020.110010"
+        ],
+        [
+          "[50] Meng X, Xiao Z*, Scott S K*. Preparation and application of electrochemical sensor based on molecularly imprinted polymer coated multi-walled carbon nanotubes for nitrocellulose detection. Propellants Explosives Pyrotechnics, 2019, 44(10), 1337-1346. DOI: 10.1002/prep.201900055"
+        ],
+        [
+          "[49] Meng X, Yang Y, Xiao Z*. Preparation of an electrochemical sensor based on surface molecularly imprinted polymers modified electrode and its application in detection of nitrocellulose. Propellants Explosives Pyrotechnics, 2019, 44(7), 807-815. DOI: 10.1002/prep.201900018"
+        ],
+        [
+          "[48] Zhang Y†, Meng X†, Wang J†, Wang L, Xiao Z*. Effect of fluorine-containing nano-sized multi-functional additives on thermal decomposition behavior and gaseous products of double-base propellants. Journal of Thermal Analysis and Calorimetry, 2019, 135(6), 3223-3231. DOI: 10.1007/s10973-018-7596-x"
+        ],
+        [
+          "[47] Chen S†, Shi H†, Tian S, Li Z, Xiao Z*. Design and fabrication of a composite coating to improve the environmental adaptability of combustible cartridges. Polymer Composites, 2019, 40(2), 685-694. DOI: 10.1002/pc.24715"
+        ],
+        [
+          "[46] Xiao Z*, Chen F, He W. Influence of grain geometry and ignition strength on combustion characteristic of TEGDN propellant in a closed vessel. Science and Technology of Energetic Materials, 2018, 79(3), 74-79."
+        ],
+        [
+          "[45] Xiao Z*, Xu F. Relationship between slivering point and gas generation rules of 19-perforation TEGDN propellants with different length/outside diameter ratios and perforation diameters. Journal of Energetic Materials, 2018, 36(2), 141-151. DOI: 10.1080/07370652.2017.1326986"
+        ],
+        [
+          "[44] Meng X, Xiao Z*. Preparation and sensitivity property of nitrocellulose/silica composite with silica gel as coating layer. Propellants Explosives Pyrotechnics, 2018, 43(10), 999-1005. DOI: 10.1002/prep.201800072"
+        ],
+        [
+          "[43] Yang Y, Meng X, Xiao Z*. Synthesis of a surface molecular imprinting polymer based on silica and its application in the identification of nitrocellulose. RSC Advances, 2018, 8(18), 9802-9811. DOI: 10.1039/c7ra13264f"
+        ],
+        [
+          "[42] Meng X, Xiao Z*. Synthesis, thermal properties and sensitivity of ladder-like nitrocellulose grafted by polyethylene glycol. Propellants Explosives Pyrotechnics, 2018, 43(3), 300-307. DOI: 10.1002/prep.201700193"
+        ],
+        [
+          "[41] Sun N, Xiao Z*. Robust microencapsulated silicone oil with a hybrid shell for reducing propellant erosion. Propellants Explosives Pyrotechnics, 2018, 43(2), 151-155. DOI: 10.1002/prep.201700262"
+        ],
+        [
+          "2014-2017"
+        ],
+        [
+          "[40] Xiao Z*, Guo P, Sun N. Preparation, thermostability, and hydrophobic properties of TiO2/poly(dodecafluoroheptyl methacrylate) nanocomposites. Journal of Applied Polymer Science, 2017, 134(2), article no: 44377. DOI: 10.1002/app.44377"
+        ],
+        [
+          "[39] Sun N, Xiao Z*. Effects of an organic-inorganic nanocomposite additive on the combustion and erosion performance of high energy propellants containing RDX. Propellants Explosives Pyrotechnics, 2017, 42(11), 1252-1260. DOI: 10.1002/prep.201700155. [Inside Back Cover featured article]"
+        ],
+        [
+          "[38] Sun N, Xiao Z*. Synthesis and performances of phase change materials microcapsules with a polymer/BN/TiO2 hybrid shell for thermal energy storage. Energy & Fuels, 2017, 31(9), 10186-10195. DOI: 10.1021/acs.energyfuels.7b01271"
+        ],
+        [
+          "[37] Sun N, Xiao Z*. Improvement of the thermostability of silicone oil/polystyrene microcapsules by embedding TiO2/Si3N4 nanocomposites as outer shell. Journal of Materials Science, 2017, 52(18), 10800-10813. DOI: 10.1007/s10853-017-1272-6"
+        ],
+        [
+          "[36] Xiao Z*, Sun N. Crystallization behavior for metallocene-catalyzed isotactic polypropylene in alkane solvents of various molecular sizes. Journal of Thermal Analysis and Calorimetry, 2016, 124(1), 295-303. DOI: 10.1007/s10973-015-5146-3"
+        ],
+        [
+          "[35] Xiao Z*, Ying S, Xu F. Progressive burning performance of deterred oblate spherical powders with large web thickness. Propellants Explosives Pyrotechnics, 2016, 41(1), 154-159. DOI: 10.1002/prep.201500104"
+        ],
+        [
+          "[34] Xiao Z*, He W, Xu F. Emulation and calculation of the burning surface of 3D grains of partially cut multi-perforated stick propellant using the level set method. Propellants Explosives Pyrotechnics, 2016, 41(1), 148-153. DOI: 10.1002/prep.201500208"
+        ],
+        [
+          "[33] Chen M, Zhang Y, Dong C, Xiao Z*. On-line auto mass measurement of residual solvent mass and its influence on mechanical properties of propellants. Propellants Explosives Pyrotechnics, 2016, 41(6), 972-977. DOI: 10.1002/prep.201600053"
+        ],
+        [
+          "[32] Sun N, Tian C, Xiao Z*. Surface migration and enrichment of fluorinated TiO2 nanocomposite additives inside propellants. Propellants Explosives Pyrotechnics, 2016, 41(5), 798-805. DOI: 10.1002/prep.201600018"
+        ],
+        [
+          "[31] Sun N, Xiao Z*. Paraffin wax-based phase change microencapsulation embedded with silicon nitride nanoparticles for thermal energy storage. Journal of Materials Science, 2016, 51(18), 8550-8561. DOI: 10.1007/s10853-016-0116-0"
+        ],
+        [
+          "[30] 唐乾森, 肖正刚*. 窄通道杆状发射药内孔燃气流动数值模拟. 火炸药学报, 2016, 39(5), 93-98. DOI:10.14077/j.issn.1007-7812.2016.05.015"
+        ],
+        [
+          "[29] Xiao Z*, Ying S, Xu F. Response of TEGDN propellants to plasma ignition with the same magnitude of ignition energy as conventional igniters in an interrupted burning simulator. Propellants Explosives Pyrotechnics, 2015, 40(4), 484-490. DOI: 10.1002/prep.201400215"
+        ],
+        [
+          "[28] Xiao Z*, Xu H, He W. Influence of venting parameters on erosive burning of partially cut multi-perforated stick propellants. Science and Technology of Energetic Materials, 2015, 76(2), 42-46."
+        ],
+        [
+          "[27] Xiao Z*, Ying S, He W, Xu F. Interior ballistic prediction of gun propellants based on experimental pressure-apparent burning rate model in closed vessel. Science and Technology of Energetic Materials, 2015, 76(1), 1-7."
+        ],
+        [
+          "[26] Xiao Z*, Guo P, Wang C. Synthesis and characterization of TiO2/fluorocopolymer nanocomposites with core-shell structure. Colloid and Polymer Science, 2015, 293(1), 307-312. DOI: 10.1007/s00396-014-3415-5"
+        ],
+        [
+          "[25] Sun N, Meng X, Xiao Z*. Functionalized Si3N4 nanoparticles modified with hydrophobic polymer chains by surface-initiated atom transfer radical polymerization (ATRP). Ceramics International, 2015, 41(10), 13830-13835. DOI: 10.1016/j.ceramint.2015.08.068"
+        ],
+        [
+          "[24] Sun N, Zhao X, Xiao Z*. Synthesis and characterization of hollow TiO2 particles coated with polyimide brushes by click chemistry. Journal of Nanoscience and Nanotechnology, 2015, 15(6), 4676-4681. DOI: 10.1166/jnn.2015.10488"
+        ],
+        [
+          "[23] 田翠华, 肖正刚*. 含氟功能助剂对发射药燃烧性能的影响. 含能材料, 2015, 23(8), 796-801. DOI: 10.11943/j.issn.1006-9941.2015.08.017"
+        ],
+        [
+          "[22] 孙娜, 赵祥, 肖正刚*. Ag-TiO2空心复合微球制备及其光催化性能. 功能材料, 2015, 46(2), 2115-2119. DOI: 10.3969/j.issn.1001-9731.2015.02.024"
+        ],
+        [
+          "[21] Xiao Z*, Ying S, He W, Xu F. Modelling and calculation of the initial ignition gas pressure flow through a rigid porous medium in a 100 mm ignition simulator. Central European Journal of Energetic Materials, 2014, 11(4), 475-489."
+        ],
+        [
+          "[20] Xiao Z*, He W, Ying S, Zhou W, Xu F*. Current trends in energetic thermoplastic elastomers as binders in high energy insensitive propellants in China. Science and Technology of Energetic Materials, 2014, 75(2), 37-43."
+        ],
+        [
+          "[19] Xiao Z-G*, Ying S-J, Xu F-M. Deconsolidation and combustion performance of thermally consolidated propellants deterred by multi-layers coating. Defence Technology, 2014, 10(2), 101-105. DOI: 10.1016/j.dt.2014.05.004"
+        ],
+        [
+          "[18] Xiao Z-G*, He W-D, Ying S-J, Xu F-M. Progressive combustion performance of poly(ethylene glycol dimethacrylate) deterred spherical-type single-base propellants. Journal of Beijing Institute of Technology (English Edition), 2014, 23(Suppl.1), 185-191."
+        ],
+        [
+          "[17] 肖正刚, 应三九, 徐复铭. 粘结压实药柱变容燃烧中止实验研究. 弹道学报, 2014, 26(1), 1-6."
+        ],
+        [
+          "2013及以前"
+        ],
+        [
+          "[16] 肖正刚, 应三九, 徐复铭. 粘结压实药柱解体及渐增性燃烧性能的中止实验研究. 弹道学报, 2013, 25(3), 70-74."
+        ],
+        [
+          "[15] 肖正刚, 应三九, 徐复铭. 发射药实测密闭爆发器压力—表观燃速模型及数值计算. 南京理工大学学报（自然科学版）, 2010, 34(2), 262-265."
+        ],
+        [
+          "[14] Xiao Z*, Xue A, Ying S, He W, Xu F*, Hou B. Experimental studies of propellant loading parameters and plasma flow-field interactions. IEEE Transactions on Magnetics, 2009, 45(1), 514-517. DOI: 10.1109/tmag.2008.2008779"
+        ],
+        [
+          "[13] 肖正刚, 应三九, 徐复铭. 压实工艺对太根压实药柱定容燃烧性能的影响. 弹道学报, 2009, 21(4), 92-94."
+        ],
+        [
+          "[12] 肖正刚, 应三九, 周伟良, 徐复铭. 低敏感高能发射药等离子体点火研究动态. 含能材料, 2008, 16(5), 633-638."
+        ],
+        [
+          "[11] Xiao Z*, Ying S, He W, Xu F*, Sun P. Synthesis, morphology, component distribution, and mechanical properties of nitrocellulose/gradient poly(ethylene glycol dimethacrylate) semi-IPN material. Journal of Applied Polymer Science, 2007, 105(2), 510-514. DOI: 10.1002/app.26171"
+        ],
+        [
+          "[10] 肖正刚, 应三九, 徐复铭, 侯保国. 等离子体点火中止后回收发射药的X射线荧光光谱分析. 含能材料, 2007, 15(5), 530-533."
+        ],
+        [
+          "[9] 肖正刚, 应三九, 徐复铭, 侯保国. 发射药的等离子体点火燃烧中止试验研究. 火炸药学报, 2007, 30(1), 17-20."
+        ],
+        [
+          "[8] 肖正刚, 应三九, 徐复铭. 深钝感球扁药混合装药的势平衡理论模拟. 弹道学报, 2006, 18(1), 80-82."
+        ],
+        [
+          "[7] Xiao Z, Li L, Zhou D, Xue G*, Yuan Z, Dai Q. Isothermal crystallization of low ethylene content polypropylene random copolymer recovered from decalin and n-hexadecane. Thermochimica Acta, 2003, 404(1-2), 283-288. DOI: 10.1016/s0040-6031(03)00186-2"
+        ],
+        [
+          "[6] Xiao Z, Sun Q, Xue G*, Yuan Z, Dai Q, Hu Y. Thermal behavior of isotactic polypropylene freeze-extracted from solutions with varying concentrations. European Polymer Journal, 2003, 39(5), 927-931. DOI: 10.1016/s0014-3057(02)00313-0"
+        ],
+        [
+          "[5] 肖正刚, 应三九, 徐复铭. 钝感发射药的热分解性能实验研究. 火炸药学报, 2001, 24(2), 48-49."
+        ],
+        [
+          "[4] 肖正刚, 应三九, 徐复铭. 深钝感球扁药发射装药膛内实际燃烧规律. 兵工学报, 2001, 22(2), 161-164."
+        ],
+        [
+          "[3] 肖正刚, 杨栋, 应三九, 施杰, 高耀林, 徐复铭. 减小高装填密度发射装药膛内压力波的实验研究. 火炸药学报, 2001, 24(1), 7-10."
+        ],
+        [
+          "[2] 肖正刚, 施杰, 应三九, 徐复铭. 大弧厚深钝感球扁药的定容燃烧性能. 弹道学报, 2000, 12(2), 6-9."
+        ],
+        [
+          "[1] 肖正刚, 周伟良, 应三九, 施杰. 球扁药应用于大口径火炮高装填密度发射装药. 火炸药学报, 1999, 22(4), 36-38."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1 研究生专业课程（全英文）：《Chemistry and Technology of Propellants》"
+        ],
+        [
+          "2 研究生专业课程：《火药及装药设计》"
+        ],
+        [
+          "3 本科生专业课程：《火炸药装药设计》"
+        ],
+        [
+          "4 本科生国防特色通识教育课程：《兵器中国-含能材料篇》"
+        ],
+        [
+          "5 教育部卓越工程师核心课程：《发射药与装药技术》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导博士后2名，博士生10余名，硕士生30余名。其中，海外留学生博士2名。"
+        ],
+        [
+          "指导的博士生曾获批江苏省高校研究生科研创新计划项目资助及博士研究生国家奖学金。"
+        ],
+        [
+          "指导的博士生孙娜在火炸药专业国际权威SCI期刊Propellants Explosives Pyrotechnics（PEP）上发表封面论文1篇并荣获2016年于英国爱丁堡举办的第29届弹道国际会议学生奖（当届会议全球共5名获奖学生，为内弹道含发射药领域唯一获奖者，两名获奖的中国学生之一）；博士生付恩发荣获2023年于比利时布鲁日举办的第33届弹道国际会议学生奖（当届会议全球共5名获奖学生，为内弹道含发射药领域唯一获奖者，且是唯一获奖的中国学生）；"
+        ],
+        [
+          "指导的硕士生曾获国内学术研讨会优秀论文奖。"
+        ],
+        [
+          "指导的本科生曾获校级优秀本科毕业设计论文。"
+        ],
+        [
+          "指导国家级本科生科研训练项目2项，其中1项项目主持学生在火炸药专业国际权威SCI期刊Propellants Explosives Pyrotechnics（PEP）上发表第一作者封面论文1篇。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年10月20日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkkxK8vWkpshKKm0jbVz-bAr904DDVh9I0",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=DsphPTnxfdkR1ixkrxQH2w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

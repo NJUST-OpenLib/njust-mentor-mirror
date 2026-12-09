@@ -1,0 +1,180 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "刘英哲*",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0703 化学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘英哲*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "黑龙江伊春市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "Email",
+          "value": "liuyz_204@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "含能材料全国重点实验室"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://scholar.google.com/citations?hl=zh-CN&authuser=1&user=UtwISK8AAAAJ"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0703|化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算含能材料；含能材料智能设计；含能材料数据库与设计软件开发；"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2013.08-至今，西安近代化学研究所，助研/副研/研究员，博士生导师，课题组长"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2004.09-2008.06，南开大学，化学学院，理学学士；"
+        ],
+        [
+          "2008.09-2013.06，南开大学，化学学院，理学博士；"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "入选国家级青年人才、陕西省高层次人才，陕西省杰出青年基金获得者；荣获国防科技进步奖3项、陕西省化学优秀青年奖；"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任中国化学会计算（机）化学专委会委员、氟氮化工新材料全国重点实验室青年学术委员会委员及《火炸药学报》、《含能材料》等4个期刊青年编委。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金4项；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性论文："
+        ],
+        [
+          "1. Wen, L.; Wang, Y.; Liu, Y*. Data-driven combinatorial design of highly energetic materials. Acc. Mater. Res. 2025, 6, 64-76."
+        ],
+        [
+          "2. Zhang, Y.; Zhang, Z.; Wen, L.; Liu, Y*. Synthetic accessibility scoring and its application to high-throughput design of energetic molecules. J. Mater. Chem. A 2025, 13, 16330–16344"
+        ],
+        [
+          "3. Cao, Y.; Zhang, Z.; Chen, C.; Wen, L.; Ma, Y.; Wang, B., Liu, Y*. Deciphering the driving forces in low-sensitivity and high-energy materials by data mining: Insights into π-hole interactions. Fuel 2024, 358, 130286."
+        ],
+        [
+          "4. Wen, L.; Wang, B.; Yu, T.; Lai, W.; Shi, J.; Liu, M.; Liu, Y*. Accelerating the search of CHONF-containing highly energetic materials by combinatorial library design and high-throughput screening. Fuel 2022, 310, 122241."
+        ],
+        [
+          "5. Wen, L.; Yu, T.; Lai, W.; Shi, J.; Liu, M.; Liu, Y.*; Wang, B. Accelerating molecular design of cage energetic materials with zero oxygen balance through large-scale database search. J. Phys. Chem. Lett. 2021, 12, 11591−11597."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "开设中国兵器科学院研究生课程《含能材料基础理论与前沿技术》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导1名研究生入选陕西省青年科技新星和青年托举人才计划；指导2名研究生荣获中国兵器科学院优秀硕士毕业论文、1名研究生荣获中国兵器科学院优秀毕业生称号。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月30日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bv3teTtJyKlFbPvSumSZOw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM="
+}

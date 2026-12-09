@@ -1,0 +1,333 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "杨建超",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0810 信息与通信工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨建超"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "浙江长兴县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yangjianchao999@126.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "电光学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "15850574815"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "雷达信号与数据处理：目标检测、跟踪算法，雷达成像等 雷达电子对抗技术：雷达干扰、抗干扰算法，雷达干扰一体化等 信号处理软硬件实现：基于 FPGA / CPU / GPU 的算法工程化与实时系统开发（C/C++、Verilog 等） 如果你对“信号处理”与”数据处理“充满好奇，如果你期待在 FPGA/DSP 上让算法\"跑\"进雷达，欢迎加入我们，一起做些\"看得见、用得上\"的研究！ 有意向者请将简历发送至邮箱：yangjianchao999@126.com"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.10至今 南京理工大学 副教授"
+        ],
+        [
+          "2016.10-2021.9 南京理工大学 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011.9-2016.6 南京理工大学 信息与通信工程 博士"
+        ],
+        [
+          "2015.9-2016.3 新加坡国立大学 Visting scholar"
+        ],
+        [
+          "2007.9-2011.6 南京理工大学 电子信息工程 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "科研项目主要方向包括雷达系统、雷达信号处理、干扰/抗干扰等方向："
+        ],
+        [
+          "国防领域纵向科研项目多项，包括雷达干扰/抗干扰、雷达成像等方向；"
+        ],
+        [
+          "国家自然科学基金青年项目，基于正则化方法的分布式ISAR融合成像技术研究；"
+        ],
+        [
+          "江苏省青年自然科学基金， 基于图像先验信息和目标散射特征的多基 ISAR 融合成像研究；"
+        ],
+        [
+          "江苏省博士后资助计划；"
+        ],
+        [
+          "横向合作项目，地面低空目标监视雷达关键技术；"
+        ],
+        [
+          "横向合作项目，低空非合作目标多源探测传感器系统；"
+        ],
+        [
+          "横向合作项目，雷达导引头信号处理器；"
+        ],
+        [
+          "横向合作项目，机载雷达杂波及成像回波模拟软件;"
+        ],
+        [
+          "国家重点实验室合作项目，某某算法集成、某某波形优化；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在雷达成像、智能雷达数据处理、雷达抗干扰等方向持续开展研究，提出了稀疏重建成像、干扰抑制、智能目标跟踪等系列方法，相关成果发表于 IEEE TGRS、IEEE GRSL、IEEE TIM、IET RSN、Remote Sensing、电子信息学报 等国内外权威期刊，代表性论文如下："
+        ],
+        [
+          "Cao, Z.; Yang, J. et al., \"Online Clutter Measurement Modeling for Surveillance Radar Tracking via Normalizing Flows,\" in IEEE Transactions on Instrumentation and Measurement, vol. 74, pp. 1-18, 2025, Art no. 8514518,"
+        ],
+        [
+          "Cao, Z.; Yang, J.; Sun, W.; Lu, X.; Tan, K.; Dai, Z.; Yu, W.; Gu, H. HyperNCMD: A Scene-Adaptive Clutter Measurement Density Estimator for Radar Tracking via Hypernetworks and Normalizing Flows. Remote Sens. 2026, 18, 1541."
+        ],
+        [
+          "Cao, Z.; Liu, B.; Yang, J.*; Tan, K.; Dai, Z.; Lu, X.; Gu, H. Contrastive Transformer Network for Track Segment Association with Two-Stage Online Method. Remote Sensing. 2024, 16, 3380."
+        ],
+        [
+          "Cao, X., Zhang, S., Tan, K., Yang, J., Lu, X., Dai, Z., & Gu, H. Signal Processing for Novel Noise Radar Based on de-chirp and Delay Matching. Sensors, 2024; 24(22):7169."
+        ],
+        [
+          "Rui Li, Jianchao Yang *, Zheng Dai, Xingyu Lu, Ke Tan, Weimin Su, High-Resolution and Robust One-Bit DOA Estimation via Reweighted Atomic Norm Estimation, Sensors, 2024"
+        ],
+        [
+          "Shiyuan Zhang, Xingyu Lu *, Ke Tan, Huabin Yan, Jianchao Yang, Zheng Dai, Hong Gu, Co-Frequency Interference Suppression of Integrated Detection and Jamming System Based on 2D Sparse Recovery, Remote Sensing, 2024."
+        ],
+        [
+          "Jianchao Yang; Xingyu Lu; Weimin Su; Hong G,Multistatic inverse synthetic aperture radar imaging based on parametric block-sparse reconstruction, Journal of Applied Remote Sensing, 2020, 14(2): 026501."
+        ],
+        [
+          "Jianchao Yang; Weimin Su; Hong Gu, Multisensor inverse synthetic aperture radar imaging and phase adjustment based on combination of sparsity and total variation, Journal of Applied Remote Sensing, 2018, 12(2): 025011."
+        ],
+        [
+          "Ke Tan; Xingyu Lu; Jianchao Yang; Weimin Su; Hong Gu; A Novel Bayesian Super-Resolution Method for Radar Forward-Looking Imaging Based on Markov Random Field Model, remote sensing, 2021, 13(20)：4115-4115."
+        ],
+        [
+          "Jianchao Yang; Xingyu Lu; Zheng Dai; Ke Tan; Wenchao Yu; Autofocus Method for Sparse Aperture ISAR Based on L0 Norm and NLTV Regularization, IEEE Geoscience and Remote Sensing Symposium 2021"
+        ],
+        [
+          "Jianchao Yang; Xingyu Lu; Zheng Dai; Wenchao Yu; Ke Tan; Multistatic ISAR Imaging based on Nonconvex Constraint and Nonlocal Total Variation Regularization, 2021 IEEE 6th International Conference on Intelligent Computing and Signal Processing"
+        ],
+        [
+          "Jianchao Yang; Xingyu Lu; Zheng Dai; Wenchao Yu; Ke Tan; A Cylindrical Phased Array Radar System for UAV Detection, 2021 IEEE 6th International Conference on Intelligent Computing and Signal Processing"
+        ],
+        [
+          "Lu Xingyu; Yang Jianchao; Ma Chao; Gu Hong; Su Weimin, Wide-band interference mitigation algorithm for SAR based on time-varying filtering and sparse recovery,Electronics Letters, 2018, 54(3): 165-167"
+        ],
+        [
+          "Yang Jianchao; Su Weimin; Gu Hong, High-resolution multiple-input-multiple-output-inverse synthetic aperture radar imaging based on sparse representation, IET Radar Sonar and Navigation, 2016, 10(7): 1277-1285"
+        ],
+        [
+          "Yang Jianchao; Su Weimin; Gu Hong, 3D imaging using narrowband bistatic MIMO radar, Electronics Letters, 2014, 50(15): 1091-1092."
+        ],
+        [
+          "Lu, Xingyu; Yang, Jianchao; Yu, Wenchao; Su, Weimin; Gu, Hong; Yeo, Tat Soon; Enhanced LRR-Based RFI Suppression for SAR Imaging Using the Common Sparsity of Range Profiles for Accurate Signal Recovery, IEEE Transactions on Geoscience and Remote Sensing, 2021, 59(2)：1302-1318, SCI."
+        ],
+        [
+          "Xinyu Lu; Jianchao Yang; Ke Tan; Weimin Su; Hong Gu; Range-Doppler image reconstruction for collocated MIMO noise radar by sparse recovery, Remote Sensing Letters, 2022, 13(3)：279-289, SCI."
+        ],
+        [
+          "Xingyu Lu; Yujiu Zhao; Jianchao Yang; Weimin Su; Hong Gu; Tat Soon Yeo; An Efficient Method for Single-Channel SAR Target Reconstruction Under Severe Deceptive Jamming, IEEE Geoscience and Remote Sensing Letters, 2020, 17(2)：237-241, SCI."
+        ],
+        [
+          "杨建超; 苏卫民; 顾红, 基于二维频率估计的MIMO-ISAR空时二维回波重排方法, 电子与信息学报, 2014, 36(9): 2180-2186."
+        ],
+        [
+          "杨建超,陆星宇,谭珂,顾红.基于小波变换与NLTV的稀疏孔径ISAR成像[J].华中科技大学学报(自然科学版),2022,50(05):78-83."
+        ],
+        [
+          "陈春红，顾村锋，胡 俊，杨建超，吴 文. 空中目标分布式ISAR成像仿真技术研究[J]. 2022年01期"
+        ],
+        [
+          "马超; 张小虎; 杨建超; 顾红; 苏卫民, 基于MLBF的毫米波双站SAR前视Omega-k成像算法, 红外与毫米波学报, 2017, 36(4): 490-497."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "注重理论研究与工程实践相结合，长期从事雷达信号采集与信号处理硬件实现研究。研制雷达处理、回波模拟、高速采集等系统，熟悉实际雷达系统全链路。实验室团队可为学生提供 FPGA、DSP、高速采集等软硬件协同开发的完整工程训练。"
+        ],
+        [
+          "部分已获授权发明专利："
+        ],
+        [
+          "1. 强杂波环境下相控阵雷达的GM-PHD目标跟踪方法，发明专利，ZL 201910495262.2；"
+        ],
+        [
+          "2. 一种高集成度、低成本有源相控阵雷达射频前端，发明专利，ZL2019104952478;"
+        ],
+        [
+          "3. 基于FPGA的高速公路车辆多阵元雷达回波模拟器及实现方法，发明专利，ZL201911285383.0"
+        ],
+        [
+          "4. 基于FPGA和PCIe的高速数据采集与存储系统，发明专利，ZL201610695492.X"
+        ],
+        [
+          "5. 基于PowerPC与网口的FPGA与PC的通信方法，发明专利，ZL201610755309.0"
+        ],
+        [
+          "6. XXXX目标检测方法,国防专利，ZL201618004153.3"
+        ],
+        [
+          "7. XXXX雷达模拟器,国防专利，ZL201618004154.8"
+        ],
+        [
+          "8. 基于多核CPU的相控阵雷达软件化信号处理系统及方法，ZL 2023 1 0000283.9"
+        ],
+        [
+          "9. 基于脉间参数捷变的脉内步进LFM信号设计及抗间歇采样转发干扰处理方法，ZL 2025 1 0000975.2"
+        ],
+        [
+          "10.针对大型平面天线阵列系统的幅度和相位自动校准方法，ZL2021109523122"
+        ],
+        [
+          "11. 一种基于RFSOC的探干一体化信号产生、采集装置及方法，ZL2025100049054"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "长期承担雷达领域专业课程教学"
+        ],
+        [
+          "主讲电子信息工程及雷达方向本科专业课程《信号检测与估计》、《软件无线电基础》"
+        ],
+        [
+          "主讲研究生课程《随机信号处理》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导学生在全国大学生电子设计大赛、研究生电子设计大赛等比赛获奖"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在团队：南京理工大学顾红教授噪声雷达研究团队"
+        ],
+        [
+          "团队成员包括顾红教授、苏卫民教授、陆星宇副教授、戴峥、谭珂、虞文超等老师。团队长期从事雷达、电子对抗等国防领域研究，承担多项国家级及国防科研项目，实验平台与软硬件配套条件完善。主要招收研究生的科研方向包括："
+        ],
+        [
+          "1.雷达信号处理与数据处理算法；"
+        ],
+        [
+          "2.信号处理电路硬件设计与调试；"
+        ],
+        [
+          "3.信号处理硬件实现（FPGA、DSP 等）；"
+        ],
+        [
+          "4.算法软件编程（CPU、GPU 并行计算等）。"
+        ],
+        [
+          "团队科研氛围浓厚、经费充足、工程实践机会多，欢迎对雷达与电子对抗感兴趣的同学加入我们，与团队共同成长进步"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月4日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KK0KAACIO8Q5l0s6c0OsskPEzwPlcVGjLf-vWbDdtDgN",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=nmSbP318x!80brQZeU9mYQ==&yxsh=nViOLrEun5w=&zydm=Ua!A8sJvASs="
+}

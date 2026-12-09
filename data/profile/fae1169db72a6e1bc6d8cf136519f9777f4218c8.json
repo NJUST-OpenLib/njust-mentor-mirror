@@ -1,0 +1,193 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "盛亦军",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "盛亦军"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1970年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "南京市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "shengyij@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电光院通信工程系"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315845"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "长期从事计算电磁学快速算法及其应用的研究，熟悉时域有限差分法、时/频域有限元法、不连续伽辽金法等数值计算方法，近年来更是重点研究时域谱元法，并将其应用于含复杂媒质、非线性元件等各种复杂微波器件、电磁目标的全波仿真，例如开展有源频率选择表面、非线性超表面等二维超材料的电磁特性研究，以及相应的时域快速优化设计算法的研究等。"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "(1) 有源频率选择表面的高功率瞬态响应机理及优化设计算法研究，国家自然科学基金项目（项目负责人）；"
+        ],
+        [
+          "(2) 时域有限元的快速算法研究，东南大学毫米波国家重点实验室资助项目（项目负责人）；"
+        ],
+        [
+          "(3) 多层微波高性能无源元件分析及其三维集成技术研究，江苏省自然科学基金项目，（项目参与人）；"
+        ],
+        [
+          "(4) 三维复杂电磁结构中时域有限元方法研究，国家自然科学基金项目，（项目参与人）；"
+        ],
+        [
+          "(5) 电磁场、热场一体化分析建模与系统仿真，国家重点基础研究发展计划，（项目参与人）；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊论文（部分）："
+        ],
+        [
+          "1. 盛亦军, R.S. Chen, X.W. Ping, “An efficient p-version multigrid solver for fast hierarchical vector finite element analysis,” Finite Elements in Analysis and Design, No.12-13, vol.44, pp.732 - 737, Aug. 2008.（SCI：344LU）"
+        ],
+        [
+          "2. 盛亦军，朱剑，樊振宏，陈如山，“复杂媒质散射特性的FETI分析”，计算物理，第27卷，第1期，2010：p101-105.（EI：20101012752784）"
+        ],
+        [
+          "3. 盛亦军，贾会亮，陈如山，“非共形区域分解法分析电磁散射问题”，系统工程与电子技术，第32卷，第10期，2010：p2111-2115.（EI：20104813430759）"
+        ],
+        [
+          "4. 盛亦军, Kan Xu, Daoxiang Wang, Rushan Chen, “Performance Analysis of FET Microwave Devices by use of Extended Spectral-Element Time-Domain Method”, International Journal of Electronics, vol. 100, issue 5, 2013: p699-717. （SCI：108XK）"
+        ],
+        [
+          "5. 盛亦军, Gui Wang, Min Li, Xiao Dong Ye, Efficient Analysis of Ferrite RF Devices by Explicit Time Domain Method in Unstructured Meshes, IEEE Transactions on Magnetics, 2018, 54（6）."
+        ],
+        [
+          "6. 盛亦军, XiaoDong Ye, Gui Wang, and TianYu Lu, Stability-Improved Spectral-Element Time-Domain Method based on Newmark-β, IEEE MWCL, 2019, 29 (4): 243-245."
+        ],
+        [
+          "7. Kan Xu, Rushan Chen, 盛亦军, Ping Fu, Chuan Chen, Qingshang Yan and YanYan Yu. “Transient Analysis of Microwave Gunn Oscillator using extended Spectral-Element Time-Domain Method,” Radio Science, vol. 46, no. 5, Oct. 2011. （SCI：823OW）"
+        ],
+        [
+          "8. Jiang, Zhaoneng ，Xu, Yuan，盛亦军，Zhu, Maomao，Efficient Analyzing EM Scattering of Objects Above a Lossy Half-Space by the Combined MLQR/MLSSM，IEEE Transactions on Antennas and Propagation，2011，59（12）：4609-4614."
+        ],
+        [
+          "9. Wan, Ting ，Jiang, Zhao Neng，盛亦军，Hierarchical Matrix Techniques Based on Matrix Decomposition Algorithm for the Fast Analysis of Planar Layered Structures，IEEE Transactions on Antennas and Propagation，2011，59（11）：4132-4141."
+        ],
+        [
+          "10. Jiang, Zhaoneng ，盛亦军，Shen, Songge，Multilevel Fast Multipole Algorithm-Based Direct Solution for Analysis of Electromagnetic Problems，IEEE Transactions on Antennas and Propagation，2011，59（9）：3491-3494."
+        ],
+        [
+          "会议论文（部分）："
+        ],
+        [
+          "1.盛亦军, Kan Xu, Feng Zhang and RuShan Chen, “Application of Curved Parametric Hexahedron in Spectral-Element Time-Domain,” 2010 International symposium on signals, systems and Electronics, NanJin, p110-113.（EI：20105113509604）"
+        ],
+        [
+          "2. Min Li, Kan Xu, 盛亦军, DanFeng Zhou and RuShan Chen, “Using Anisotropic Perfectly Matched Layer in Spectral-Element Time-Domain Method for Electromagnetic Simulation,” 2010 International symposium on signals, systems and Electronics, NanJin, p107-109.（EI：20105113509600）"
+        ],
+        [
+          "3. Y.Shi, 盛亦军, D.F.Zhou, R.S.Chen, “A Parallelized Domain Decomposition Method with Conformal PML for Solving Electromagnetic Scattering Problems,” ICMMT 2010 Proceedings, ChengDuring, p617-620.（EI：20111513907546）"
+        ],
+        [
+          "4.盛亦军, R. S. Chen, Z. B. Ye, “Transient Analysis of IMPATT Oscillator with extended Spectral-Element Time-Domain Method”, ICMMT 2012 Proceedings. Shenzhen,（EI：20123215326342）"
+        ],
+        [
+          "5.盛亦军, 徐侃, 傅平, 樊振宏, 陈如山, “毫米波功率合成器件的时域谱元分析与设计” , 第八届全国毫米波亚毫米波学术会议, 2011.8, 呼和浩特, pp154~157."
+        ],
+        [
+          "6. 徐侃, 盛亦军, 樊振宏, 丁大志, 陈如山, “扩展的时域谱元法分析微波毫米波Gunn式振荡源”, 第八届全国毫米波亚毫米波学术会议, 2011.8, 呼和浩特, pp174~177."
+        ],
+        [
+          "7. H. Zhang, 盛亦军. Analysis of an E*B Layer for the Mitigation of Radio Blackout using Spectral-Element Time-Domain Method[C]. Applied Computational Electromagnetics Society Symposium (ACES), 2019 International"
+        ],
+        [
+          "8. A. Q. Qin, 盛亦军. An effective compensating approach to the synthesis of sparse array with element-failures[C]. Applied Computational Electromagnetics Society Symposium (ACES), 2019 International"
+        ],
+        [
+          "9. Tiantian Cai, 盛亦军, Zi He, Wenfeng Sun. Classification and recognition of ballistic microcephalus based on deep neural network [J]. International Applied Computational Electromagnetic Society Symposium 2019."
+        ],
+        [
+          "10.Zhixiao Chen, Huaguang Bao, 盛亦军, Tiancheng Zhang, Dazhi Ding, Interior Penalty DGTD Method for Electromagnetic Scattering Analysis of Dispersive Targets. 2020 Cross Strait Radio Science & Wireless Technology Conference (CSRSWTC 2020), 2020."
+        ],
+        [
+          "11.Zhiyong Huang, Tiancheng Zhang, Huaguang Bao, 盛亦军, Dazhi Ding, FDTD Solution for Radiation Characteristics of Antennas covered by Plasma Sheath. 2020 Cross Strait Radio Science & Wireless Technology Conference (CSRSWTC 2020), 2020."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年5月17日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPk1Y5o0qwWpi2Ex1FVsvfA62ZwDv9dzM2M",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=IeQBFkS-bz1qwQl68dvuLQ==&yxsh=nViOLrEun5w=&zydm=r0XVbgt5k90="
+}

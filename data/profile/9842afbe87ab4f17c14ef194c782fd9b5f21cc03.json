@@ -1,0 +1,441 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "万莹",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0804 仪器科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "万莹"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1984年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江西"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wanying@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "13675134031"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0804|仪器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "招收仪器科学与技术一级学科下，所有二级学科不同类型的研究生，包含： 080401 精密仪器及机械 080402 测试计量技术及仪器 085407仪器仪表工程 主要研究方向： 微纳生物传感技术，生物微机电系统，肿瘤标志物高灵敏检测： DNA纳米结构探针设计，活细胞成像，荧光成像； 手持式智能健康监测设备，农药残留、抗生素残留即时检测； 深度学习生物图像识别，智能医学影像识别；"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024/05至今，南京理工大学，机械工程学院，教授"
+        ],
+        [
+          "2020/11至今，南京理工大学，机械工程学院，博士生导师"
+        ],
+        [
+          "2016/10~2018/05，宾夕法尼亚州立大学，生物医学工程系，访问学者"
+        ],
+        [
+          "2014/05~2024/05，南京理工大学，机械工程学院，副教授"
+        ],
+        [
+          "2013/06~2014/06，多伦多大学，药学院，博士后研究"
+        ],
+        [
+          "2010/11~2014/03，南京理工大学，机械工程学院，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005/09-2010/07，中国科学院上海应用物理研究所，无机化学专业，理学博士（导师：樊春海院士）"
+        ],
+        [
+          "2001/09-2005/07，北京大学，应用化学专业，理学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "(1) 第四届“全国高等学校自制教学实验仪器设备”三等奖，2016年；"
+        ],
+        [
+          "(2) 国家级教学成果二等奖《军民融合、校企协同，培养具有献身精神的兵器类专业人才》，2018年，排名第12；"
+        ],
+        [
+          "(3) 江苏省教学成果一等奖《“军民融合、校企协同”的武器专业人才培养途径研究与实践》，2017年，排名第8；"
+        ],
+        [
+          "(4) Science China Chemistry“2016年度优秀论文”；"
+        ],
+        [
+          "(5) 硕士生王鹏娟获2017年度“江苏省优秀学术学位硕士学位论文”（第二指导教师）；"
+        ],
+        [
+          "(6) 2019全国高校人工智能创新大赛特等奖，指导老师。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国分析测试协会青年委员会委员"
+        ],
+        [
+          "国际电化学学会会员"
+        ],
+        [
+          "中国化学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持及参与国家级重点研发计划政府间国际科技创新合作重点专项、国家自然科学基金面上项目、青年基金及省部级项目10余项，总经费超1000万元"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近五年主要论著(总引用数>3000次，H因子：26)"
+        ],
+        [
+          "Fulin Zhu, Xinyu Yang, Lilin Ouyang, Tiantian Man, Jie Chao, Shengyuan Deng*, Dan Zhu*, Ying Wan*, DNA Framework-Based Programmable Atom-like Nanoparticles for Non-Coding RNA Recognition and Differentiation of Cancer Cells. Advanced Science 2024, 11, 2400492. (一区，IF 14.3)"
+        ],
+        [
+          "Le Li, Yawen Ding, Gang Xie, Shihua Luo, Xiaoguo Liu, Lihua Wang, Jiye Shi, Ying Wan*, Chunhai Fan, Xiangyuan Ouyang*, DNA Framework‐Templated Fabrication of Ultrathin Electroactive Gold Nanosheets. Angewandte Chemie International Edition 2024, 63, e202318646. (一区，IF 16.1)"
+        ],
+        [
+          "Tiantian Man, Guiling Yu, Fulin Zhu, Yaqi Huang, Yueyu Wang, Yan Su, Shengyuan Deng*, Hao Pei, Li Li, Haifeng Ye*, Ying Wan*, Antidiabetic Close Loop Based on Wearable DNA−Hydrogel Glu-cometer and Implantable Optogenetic Cells. JACS Au 2024, 4, 1500–1508. (二区，IF 8.5)"
+        ],
+        [
+          "Cong Li, Jielin Chen, Tiantian Man, Bin Chen, Jiang Li, Qian Li, Xiurong Yang, Ying Wan*, Chunhai Fan, Jianlei Shen*, DNA Framework-Engineered Assembly of Cyanine Dyes for Structural Identification of Nucleic Acids. JACS Au 2024, 4, 1125–1133. (二区，IF 8.5)"
+        ],
+        [
+          "Yuansheng Li#, Ying Wan#, Xuanyu Fu#, Jialiang Chen, Weihan Wu, Xuyu Feng, Tiantian Man*, Yaqi Huang, Yuhao Piao, Longyi Zhu, Jianping Lei*, Shengyuan Deng*, Sub-Second Electrochemiluminescence Imaging Assay of SARS-CoV-2 Nucleocapsid Protein Based on Reticulation of Endo-Coreactants. Analytical Chemistry 2024, 96, 3116–3123. (一区，IF 6.7)"
+        ],
+        [
+          "Tiantian Man, Fulin Zhu, Yaqi Huang, Yuhao Piao, Yan Su, Shengyuan Deng*, Ying Wan*, Mobile mini-fluorimeter for antibiotic aptasensing based on surface-plasmonic effect of burlike nanogolds enhanced by digitized imaging diagnosis, Chinese Chemical Letters 2024, 35(5), 109036. (一区，IF 9.4)"
+        ],
+        [
+          "Xiangyuan Ouyang#，*, Nan Jia#, Jing Luo#, Le Li#, Jiangshan Xue, Huaiyu Bu*, Gang Xie, Ying Wan*, DNA Nanoribbon-Assisted Intracellular Biosynthesis of Fluorescent Gold Nanoclusters for Cancer Cell Imaging. JACS Au 2023, 3, 2566. (二区，IF 8.5)"
+        ],
+        [
+          "Longyi Zhu, Yiting Shen, Shengyuan Deng, Ying Wan*, Jun Luo, Yan Su, Mingxu You, Chunhai Fan, Kewei Ren*, Controllable mitochondrial aggregation and fusion by a programmable DNA binder, Chemical Science 2023, 14, 8084-8094. (一区，IF 7.6)"
+        ],
+        [
+          "Fujin Lv#, Jialiang Chen#, Ying Wan#, Jingyi Si, Meiyan Song, Fulin Zhu, Songyuan Du, Yuzhe Shang, Tiantian Man, Longyi Zhu, Kewei Ren, Yuhao Piao*, Changfeng Zhu*, Sheng-Yuan Deng*, Amplification of an Electrochemiluminescence-Emissive Aptamer into DNA Nanotags for Sensitive Fecal Calprotectin Determination, Analytical Chemistry 2023, 95, 18564. (一区，IF 6.7)"
+        ],
+        [
+          "Meiyan Song#, Ying Wan#, Jingyi Si#, Qunyan Yao, Tiantian Man, Yao Mu, Yaqi Huang, Longyi Zhu*, Changfeng Zhu*, Shengyuan Deng*, Point-of-Care Diagnosis on Selenium Nutrition Based on Time-Resolved Fluorometric Glycoaffinity Chromatography, Analytical Chemistry 2023, 95, 14797. (一区，IF 6.7)"
+        ],
+        [
+          "Xuyu Feng#, Bin Li#, Longyi Zhu*, Wen Chen, Ying Wu, Yanru Duan, Meiyan Song, Ying Wan*, Shengyuan Deng*, Effect of divalent cations on electrochemiluminescence of metal-organic frameworks in bioassay, Analytica Chimica Acta 2023, 1239, 340659. (二区，IF 5.7)"
+        ],
+        [
+          "Changqi Geng, Yaqi Huang, Bin Li, Yueyu Wang, Longyi Zhu*, Yuyan Xu, Kejiao Gao, Yao Mu, Yan Su, Shengyuan Deng*, Ying Wan*, Point-of-Care Testing of Chloramphenicol in Food Production Using Smartphone-Based Electrochemical Detector, Journal of Analysis and Testing 2023, 7, 33–39. (三区，IF 5.5)"
+        ],
+        [
+          "Bin Li#, Kejiao Gao#, Yurong Li, Yuansheng Li, Longyi Zhu*, Xuanyu Fu, Xiyong Zhuo, Ying Wu, Ying Wan*, Shengyuan Deng*, Ligand-Binding Assay Based on Microfluidic Chemotaxis of Porphyrin Receptors, Chemical Science 2022, 13, 14106-14113. (一区，IF 7.6)"
+        ],
+        [
+          "Jialiang Chen#, Yuanzhang Zhao#, Ying Wan*, Longyi Zhu, Bin Li, Jiangnan Wu, Lisen Li, Yaqi Huang, Yuansheng Li, Xuwei Long, Shengyuan Deng*, Electrochemiluminescent Ion-Channeling Framework for Membrane Binding and Transmembrane Activity Assays, Analytical Chemistry 2022, 94 (4), 2154-2162. (一区，IF 6.7)"
+        ],
+        [
+          "Hemeng Pan, Yan Dong, Lingbo Gong, Jiayun Zhai, Chunyuan Song, Zhilei Ge, Yan Su, Dun Zhu, Jie Chao, Shao Su*, Lianhui Wang, Ying Wan*, Chunhai Fan, Sensing gastric cancer exosomes with MoS2-based SERS aptasensor, Biosensors and Bioelectronics 2022, 215, 114553. (一区，IF 10.7)"
+        ],
+        [
+          "Ling Wan#, Jianfeng Ma#, Jiasheng Yi, Yan Dong, Renjie Niu, Yan Su, Qian Li, Dan Zhu, Jie Chao, Shao Su*, Chunhai Fan, Lianhui Wang, Ying Wan*, CRISPR-empowered hybridization chain reaction amplification for an attomolar electrochemical sensor, Chemical Communications 2022, 58(63), 8826-8829. (二区，IF 4.3)"
+        ],
+        [
+          "Jialiang Chen#, Longyi Zhu#, Bin Li, Ming Xiao, Wen Chen, Xuyu Feng, Xiyong Zhuo, Yuansheng Li, Ying Wan*, Shengyuan Deng*, Sorting and Screening of Quaternary Ammonium Lipoids for Membrane-Binding Assays Based on Electrochemiluminescent Cocrystalline Nanosheets, Langmuir 2022, 38(49) 15316–15326. (二区，IF 3.7)"
+        ],
+        [
+          "Jianfeng Ma, Lingbo Gong, Yingying Cen, Lin Feng, Yan Su, Xingfen Liu, Jie Chao, Ying Wan*, Shao Su*, Lianhui Wang*, Electrochemical analysis of microRNAs with hybridization chain reaction-based triple signal amplification, Chinese Chemical Letters 2023, 34(7), 108012. (一区，IF 9.4)"
+        ],
+        [
+          "Ying Wan, Huan Wang, Jinyu Ji, Kai Kang, Meng Yang, Yaqi Huang, Yan Su*, Kefeng Ma, Longyi Zhu, Shengyuan Deng*, Zippering DNA Tetrahedral Hyperlink for Ultrasensitive Electrochemical MicroRNA Detection, Analytical Chemistry 2020, 92, 15137. (一区，IF 6.7)"
+        ],
+        [
+          "Yaqi Huang#, Jialiang Chen#, Longyi Zhu, Kefeng Ma*, Kai Kang, Meng Yang, Shaohui Lu, Minchuan Yan, Ying Wan*, Shengyuan Deng*, Electrochemiluminescence-Repurposed Abiological Catalysts in Full Protein Tag for Ultrasensitive Immunoassay, Analytical Chemistry 2020, 92, 14076. (一区，IF 6.7)"
+        ],
+        [
+          "Guang Liu#, Jiajin Hong#, Kefeng Ma, Ying Wan*, Xutong Zhang, Yaqi Huang, Kai Kang, Meng Yang, Jialiang Chen, Shengyuan Deng*, Porphyrin Trio Pendant fullerene guest as an In situ universal probe of high ECL efficiency for sensitive miRNA detection, Biosensors and Bioelectronics 2020, 150, 111963. (一区，IF 10.7)"
+        ],
+        [
+          "Run Tian#, Jinyu Ji#, Yangyang, Zhou, Yumei Du, Xiaojun Bian, Fulin Zhu, Gang Liu, Shengyuan Deng*, Ying Wan*, Juan Yan*, Terminal-conjugated non-aggregated constraints of gold nanoparticles on lateral flow strips for mobile phone readouts of enrofloxacin, Biosensors and Bioelectronics 2020, 160, 112218. (一区，IF 10.7)"
+        ],
+        [
+          "Xiwei Wang, Bingyi Liu, Mingshu Xiao, Yuxiu Zou, Wei Lai, Hao Pei, Md Fazle Alam, Weijia Zhang, Ying Wan*, Li Li* Fractal SERS nanoprobes for multiplexed quantitative gene profiling, Biosensors and Bioelectronics 2020, 156, 112130. (一区，IF 10.7)"
+        ],
+        [
+          "Mintong Yu#, Tian Xia#, Wanchen Bai, Jinyu Ji, Huan Wang, Yaqi Huang, Shengyuan Deng*, Kefeng Ma, Yan Su, Ying Wan*, Handheld Aptasensor for Sandwiched Detection of Chloramphenicol, Chemical Research in Chinese Universities 2020, 36,291. (四区，IF 3.1)"
+        ],
+        [
+          "Ying Wan, Ninghao Zhu, Yi Lu, Pak Kin Wong*, DNA Transformer for Visualizing Endogenous RNA Dynamics in Live Cells, Analytical Chemistry 2019, 91, 2626. (一区，IF 6.7)"
+        ],
+        [
+          "Shengyuan Deng#, Juan Yan#, Fei Wang, Yan Su, Xueli Zhang, Qian Li, Guang Liu, Chunhai Fan, Hao Pei*, Ying Wan*, In Situ Terminus−Regulated DNA Hydrogelation for Ultrasensitive On−Chip MicroRNA Assay, Biosensors and Bioelectronics 2019, 137, 263. (一区，IF 10.7)"
+        ],
+        [
+          "Chenyu Zheng#, Yufeng Sheng#, Yong Liu, Ying Wan*, Guang Liu, Xutong Zhang, Meng Yang, Kai Kang, Jingping Liu, Kefeng Ma*, Shengyuan Deng*, Enhanced Electrochemiluminescent Brightness and Stability of Porphyrins by Supramolecular Pinning and Pinching for Sensitive Zinc Detection, Analytical and Bioanalytical Chemistry 2019, 411, 4797. (二区，IF 3.8)"
+        ],
+        [
+          "Mingshu Xiao#, Lihu Gao#, Arun Richard Chandrasekaran#, Jianfeng Zhao, Qian Tang, Zhibei Qu, Fei Wang, Li Li, Yang Yang, Xueli Zhang*, Ying Wan*, Hao Pei*, Bio-functional G-molecular hydrogels for accelerated wound healing. Materials Science and Engineering: C 2019, 105, 110067. (一区，IF8.1)"
+        ],
+        [
+          "万莹，王勇，渠凤丽，蒋亚楠，王春霞，国家自然科学基金化学测量学2018~2022年项目申请和评审综述，中国科学：化学，2022，52(12)，2113-2120. (四区，IF 0.47)"
+        ],
+        [
+          "Tiantian Man, Caixia Xu, Xiao-Yuan Liu, Dan Li, Chia-Kuang Tsung, Hao Pei, Ying Wan, Li Li*, Hierarchically encapsulating enzymes with multi-shelled metal-organic frameworks for tandem biocatalytic reactions, Nature Communications 2022, 13, 305. (一区，IF 14.7)"
+        ],
+        [
+          "Bin Zhu, Longyi Zhu*, Ying Wan, Shengyuan Deng, Chong Zhang, Jun Luo*, Multicomponent metal-organic frameworks with aggregation-induced emission characteristics as fluorescence sensor array for the identification of energetic compounds, Sensors and Actuators B: Chemical 2021, 341, 130011. (一区，IF 8.4)"
+        ],
+        [
+          "Tiantian Man, Wei Lai, Changfeng Zhu, Xizhong Shen, Wenxiao Zhang, Qinye Bao, Jinquan Chen, Ying Wan, Hao Pei, Li Li*, Perovskite Mediated Vibronic Coupling of Semiconducting SERS for Biosensing, Advanced Functional Materials 2022, 32, 2201799. (一区，IF 19)"
+        ],
+        [
+          "Haihong Yang, Mingshu Xiao, Wei Lai, Ying Wan, Li Li, Hao Pei*, Stochastic DNA dual-walkers for ultrafast colorimetric bacteria detection, Analytical chemistry 2020, 92(7), 4990-4995. (一区，IF 6.7)"
+        ],
+        [
+          "Huizhen Yu, Mingshu Xiao, Wei Lai, Md Fazle Alam, Weijia Zhang, Hao Pei, Ying Wan, Li Li*, A self-calibrating surface-enhanced Raman scattering-active system for bacterial phenotype detection, Analytical chemistry 2020, 92(6), 4491-4497. (一区，IF 6.7)"
+        ],
+        [
+          "Ling Song, Mingshu Xiao, Wei Lai, Li Li, Ying Wan, Hao Pei*, Intracellular Logic Computation with Framework Nucleic Acid-Based Circuits for mRNA Imaging, Chinese Journal of Chemistry 2020, 39, 947-953. (二区，IF 5.4)"
+        ],
+        [
+          "Longyi Zhu*, Bin Zhu, Ying Wan, Shengyuan Deng, Zhangdong Yu, Chong Zhang, Jun Luo*, AIEgen-based metal-organic frameworks as sensing “toolkit” for identification and analysis of energetic compounds, Energetic Materials Frontiers 2022, 3 (4), 257-265. (二区，IF 5.4)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "专利授权与申请："
+        ],
+        [
+          "Pak Kin Wong, Tak-Sing Wong, Jing Wang, Hui Li, Yi Lu, Ying Wan, Self-Propelled Droplet Manipulation on Repellent Surface for Biochemical Analysis and Biochemical Analysis System, 2022.11.01, U.S. Patent, Grant No. US 11485863B2"
+        ],
+        [
+          "万莹，王鹏娟，苏岩，杨树林：一种基于末端延伸、金纳米粒子和酶三级放大电化学传感器检测DNA的方法，2018年12月25日，中华人民共和国国家发明专利，授权号：ZL201510015158.0。"
+        ],
+        [
+          "万莹，王鹏娟，苏岩，杨树林：一种基于核酸适体包裹的金纳米粒子探针比色检测氧化乐果的试剂及其应用，2017年12月08日，中华人民共和国国家发明专利，授权号：ZL201510263644.4。"
+        ],
+        [
+          "王伟强，曹康，万莹，苏岩：一种基于数字微流控的荧光液滴分选系统及其分选方法，2018年10月02日，中华人民共和国国家发明专利，授权号：ZL201610662779.2。"
+        ],
+        [
+          "万莹，王鹏娟，苏岩，杨树林：一种电化学核酸适体传感器检测癌胚抗原的方法，2019年07月26日，中华人民共和国国家发明专利，授权号：ZL201510504000.X。"
+        ],
+        [
+          "万莹，王鹏娟，苏岩，杨树林：基于末端延伸酶电化学核酸适体传感器测癌胚抗原的方法，2019年08月09日，中华人民共和国国家发明专利，授权号：ZL201510580083.0。"
+        ],
+        [
+          "万莹，王鹏娟，苏岩，杨树林：一种基于末端延伸酶构建超分子DNA网的方法及其在DNA检测中的应用，2020年09月11日，中华人民共和国国家发明专利，授权号：ZL201610036011.4。"
+        ],
+        [
+          "万莹, 季津羽, 邓盛元, 王欢, 黄亚齐, 吴希：便携式混合荧光检测仪，2023年02月03日，中华人民共和国国家发明专利，授权号：ZL202110488644.X。"
+        ],
+        [
+          "(202110280812.6)《一种多通道数字微流控检测平台及其应用》万莹, 王欢, 邓盛元, 郭睿, 李臻怡, 宋美燕, 任婷蓉 (2021.03.16)"
+        ],
+        [
+          "(202211578887.3)《一种刺激响应型DNA框架核酸纳米探针及其制备方法与应用》万莹, 朱福琳 王跃宇 杨昕宇 张云鹏 邓盛元 (2022.12.05)"
+        ],
+        [
+          "(202210156360.5)《一种基于锌卟啉有机笼的仿生膜及其应用》邓盛元, 赵元章, 陈嘉亮,冯旭宇, 黄亚齐, 万莹, 肖明 (2022.02.21)"
+        ],
+        [
+          "(202210157311.3)《一种三明治型镧系金属卟啉及其应用》邓盛元, 吴江南, 万莹, 黄亚齐, 李元生, 李斌, 傅轩宇 (2022.02.21)"
+        ],
+        [
+          "(202210161664.0)《一种锌卟啉共价有机框架及其应用》邓盛元, 李力森, 李三洋, 杜旸陶, 李璇, 黄亚齐, 万莹 (2022.02.22)"
+        ],
+        [
+          "(202210458918.5)《一种结合夹心式生物传感器的便携式幽门螺杆菌检测仪》万莹, 李三洋, 杜旸陶, 李璇, 李大力, 徐誉延, 穆瑶, 邓盛元 (2022.04.27)"
+        ],
+        [
+          "(202210507895.2)《一种基于天然染料的电化学发光体系的构建方法及应用》邓盛元, 黄亚齐, 吕福锦, 李斌, 吴莹, 万莹 (2022.05.10)"
+        ],
+        [
+          "(202210792859.5)《一种便携式低成本的尿液尿酸检测系统及方法》万莹, 耿昌琪, 满天天, 王跃宇, 黄亚齐, 朱福琳, 邓盛元 (2022.07.05)"
+        ],
+        [
+          "(202211248035.8)《一种直接电化学定量检测硒单糖的电极加工方法及应用》邓盛元, 宋美燕, 陈嘉亮, 李斌, 满天天, 朱福琳, 黄亚齐, 万莹 (2022.10.02)"
+        ],
+        [
+          "(202211524816.5)《一种荧光纳米金刚石磁调制检测系统及方法》万莹, 耿昌琪, 满天天, 王跃宇, 黄亚齐, 朱福琳, 邓盛元 (2022.11.30)"
+        ],
+        [
+          "(202310172039.0)《基于深度学习的细胞自噬免疫荧光图像分析系统和方法》万莹，禹洁，邓盛元 (2023.02.27)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲课程《生物医学工程》、《生物医学微系统》"
+        ],
+        [
+          "参与课程《芯片实验室技术漫谈及器件制作》、《改变世界的微系统技术》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已毕业博士生："
+        ],
+        [
+          "李双明（博士论文题目：高灵敏声表面波生物传感器关键技术研究）"
+        ],
+        [
+          "在读博士生："
+        ],
+        [
+          "黄亚齐、朱福琳、冯旭宇、刘唯"
+        ],
+        [
+          "已毕业硕士生："
+        ],
+        [
+          "王鹏娟（江苏省优秀硕士论文，论文题目：基于生物条形码末端延伸技术的电化学生物传感器）"
+        ],
+        [
+          "张峰（论文题目：基于声表面波器件的微流控生物检测技术研究）"
+        ],
+        [
+          "曹康（论文题目：数字化荧光液滴分选系统设计）"
+        ],
+        [
+          "王继楠（论文题目：便携有机磷农药残留检测仪的设计与研究）"
+        ],
+        [
+          "赵伟柄（论文题目：基于“声镊”的生物微粒分选系统研究）"
+        ],
+        [
+          "何伟（论文题目：低成本非接触式红外无损检测技术研究）"
+        ],
+        [
+          "夏中良（论文题目：智能水质电导率在线监测系统的设计与测试）"
+        ],
+        [
+          "季津羽（论文题目：基于荧光的便携式食品中生物检测微系统）"
+        ],
+        [
+          "王欢（论文题目：便携式POCT幽门螺杆菌检测仪的设计与研究）"
+        ],
+        [
+          "禹洁（论文题目：基于深度学习的细胞自噬分析系统研究）"
+        ],
+        [
+          "林俊（论文题目：小鼠大脑皮层连续切片光镜图像的自动分割）"
+        ],
+        [
+          "耿昌琪（论文题目：纳米金刚石荧光增强系统设计及其在生物检测中的应用）"
+        ],
+        [
+          "张云鹏（论文题目：基于荧光纳米金刚石的POCT方法研究）"
+        ],
+        [
+          "杨昕宇（论文题目：基于深度学习的医学图像分割研究——面向高效医学图像分割的并行Transformer-CNN模型设计与应用）"
+        ],
+        [
+          "王跃宇（论文题目：用于石斛分类的电化学微针贴片研究）"
+        ],
+        [
+          "在读硕士生："
+        ],
+        [
+          "何宇霄、李铭"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年11月1日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDOYa5Ja6wRM5PakSYAtd3XGuBHTVwzlCsuQZ9twqnwz",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=22htg6zh79lqnSJzRvMUxQ==&yxsh=h0hmWxvmvA0=&zydm=8OUccPold9g="
+}

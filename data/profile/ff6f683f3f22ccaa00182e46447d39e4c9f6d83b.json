@@ -1,0 +1,228 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "贾修一",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "贾修一"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东日照市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jiaxy@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "智能科学与技术系"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "机器学习、计算机视觉、多模态大模型 2027年硕士拟招生3人左右，欢迎邮件联系。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0835|软件工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "机器学习、计算机视觉、多模态大模型 2027年硕士拟招生3人左右，欢迎邮件联系。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2011年-至今，南京理工大学计算机科学与工程学院 教师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2016-2017，University of North Carolina at Chapel Hill，USA，访问学者"
+        ],
+        [
+          "2008-2009，University of Regina， Canada，联合培养博士"
+        ],
+        [
+          "2005-2011，南京大学 计算机科学与技术 工学博士"
+        ],
+        [
+          "2001-2005，重庆大学 计算机科学与技术 工学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2025年度陕西省高等学校科学技术研究成果奖"
+        ],
+        [
+          "2024年江苏省科技副总"
+        ],
+        [
+          "2024年度江苏省计算机学会科学技术奖"
+        ],
+        [
+          "2023年度江苏省高等学校科学技术研究成果自然科学奖"
+        ],
+        [
+          "CICAI2023最佳Poster奖"
+        ],
+        [
+          "2020年度校优秀研究生指导教师"
+        ],
+        [
+          "2020年江苏省人工智能学会优秀指导老师"
+        ],
+        [
+          "南京市第十二届自然科学优秀学术论文奖"
+        ],
+        [
+          "RSKT2009最佳学生论文奖"
+        ],
+        [
+          "重庆市优秀毕业生"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《Pattern Recognition》编委、《智能系统学报》编委；"
+        ],
+        [
+          "中国人工智能学会粒计算与知识发现专委会常务委员，机器学习专委会委员，中国计算机学会人工智能与模式识别专委会执行委员；"
+        ],
+        [
+          "IEEE会员，CCF杰出会员，CAAI高级会员；"
+        ],
+        [
+          "ICLR、IJCAI、AAAI、NeurIPS、CVPR、ICML等多个国际国内会议的AC/SPC/PC Member；"
+        ],
+        [
+          "TPAMI, TKDE，TOIS，TCYB，中国科学，自动化学报等多个国际国内期刊的审稿人等。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持4项国家自然科学基金项目，3项江苏省自然科学基金等。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "目前主要研究方向为机器学习、数据挖掘、模式识别、自然语言处理等。 在TPAMI、TKDE、ICML、NeurIPS、CVPR上等发表学术论文100余篇。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：《数据库基础》、《高级数据库基础》、《软件课程设计I》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "在读博士5人，硕士10余人。已毕业学生主要在互联网公司，研究所等工作。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月18日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAtq2INRKFjpKAr6pdB7bywBjvG2GBXFuUpJtkOyd56O",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=H8JtXygCugi0yyNfg12OSg==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

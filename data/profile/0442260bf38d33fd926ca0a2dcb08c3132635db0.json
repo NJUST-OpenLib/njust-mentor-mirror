@@ -1,0 +1,270 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李灿",
+  "yxsh": "121",
+  "college": "瞬态物理国家重点实验室",
+  "discipline": "0807 动力工程及工程热物理",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李灿"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖北黄梅县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lican@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫街200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/stwl/lc/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0807|动力工程及工程热物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "爆轰发动机；深度学习/AI4Science；流场诊断测试；智能预测/反演算法"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024.05—至今, 南京理工大学, 瞬态物理全国重点实验室, 副研究员"
+        ],
+        [
+          "2020.12—2024.05, 南京理工大学, 瞬态物理全国重点实验室, 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "(1) 2015.09—2020.12，浙江大学，热能工程，工学博士"
+        ],
+        [
+          "导师：吴学成教授、高翔院士、岑可法院士"
+        ],
+        [
+          "(2) 2018.11—2019.11，TU Darmstadt，机械工程学院流体力学与空气动力学研究所，国家公派留学博士联合培养"
+        ],
+        [
+          "导师：Cameron Tropea教授，Experiments in Fluids期刊主编"
+        ],
+        [
+          "(3) 2011.09—2015.06，华中科技大学，启明学院能源卓越计划实验班，热能与动力工程，工学学士"
+        ],
+        [
+          "毕业设计导师：刘小伟教授"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2021年浙江省优秀博士学位论文提名奖"
+        ],
+        [
+          "浙江大学2021年优秀博士学位论文"
+        ],
+        [
+          "省部级科技进步二等奖1项"
+        ],
+        [
+          "江苏省高层次创新创业人才引进计划“双创博士”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1.中国计量测试学会多相流测试专业委员会青年委员、《南京理工大学学报》首届青年编委、《弹道学报》首届青年编委、国际燃烧学会会员、中国颗粒学会会员、中国工程热物理学会会员、江苏省工程热物理学会会员"
+        ],
+        [
+          "2.Optics Letters、Physics of Fluids、Experiments in Fluids、Chemical Engineering Science等国际期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金青年基金、江苏省自然科学基金青年项目、军科委预研基金、中央高校基本科研业务费等。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "SCI论文"
+        ],
+        [
+          "Liwei Yan, Can Li*, Linbin Huang, Yang Kang, Xiaolong Huang, Xudong Fan and Ning Li. Multi-parameter extraction of droplets with inclusions based on enhanced MobileViT and rainbow scattering [J]. Particuology, 2026, 111: 175–185. (JCR Q2)"
+        ],
+        [
+          "Tianchi Li, Can Li*, and Ning Li. A precise and fast droplet parameter inversion algorithm for rainbow scattering detection[J]. IEEE Sensors journal, 2024, 24(19): 30608-30618. (JCR Q1)"
+        ],
+        [
+          "Can Li, Tianchi Li, Linbin Huang, Wenmin Peng, Yang Kang, Xiaolong Huang, Xudong Fan, Ning Li* and Chunsheng Weng. Deep learning based standard rainbow inversion algorithm for retrieving droplet refractive index and size[J]. Optics & Laser Technology, 2024, 174: 110655. (JCR Q1 TOP)"
+        ],
+        [
+          "Can Li*, Wenmin Peng, Tianchi Li and Ning Li*. Right partial rainbow refractometry for measuring droplet refractive index and size[J]. Frontiers in Physics, 2023, 11: 1326332. (JCR Q2)"
+        ],
+        [
+          "Wenmin Peng, Can Li*, Tianchi Li, Linbin Huang, Ning Li and Chunsheng Weng. Anti-noise and denoising performance of global rainbow processing[J], Journal of Quantitative Spectroscopy and Radiative Transfer, 2023, 304:108619. (JCR Q1)"
+        ],
+        [
+          "Can Li, Wenmin Peng, Yang Kang, Xudong Fan, Xiaolong Huang, Ning Li, Chunsheng Weng and Cameron Tropea. Rainbow refractometry using partial rainbow signals, Optics & Laser Technology, 2023, 158:108872. (JCR Q1 TOP)"
+        ],
+        [
+          "Can Li, Xiaolong Huang, Xudong Fan, Yang Kang, Ning Li, Chunsheng Weng and Cameron Tropea. A method for scattering angle calibration in the rainbow region using a droplet stream, Optics Express, 2022, 30(23): 42260-42275. (JCR Q2, TOP)"
+        ],
+        [
+          "Can Li, Qimeng Lv, Ning Li, Yingchun Wu, Xuecheng Wu*, Chunsheng Weng and Cameron Tropea. Dual-wavelength extinction rainbow refractometry for in-situ characterization of colloidal droplets, Powder Technology, 2022, 399: 117098. (JCR Q1, TOP)"
+        ],
+        [
+          "Can Li, Qimeng Lv, Ning Li, Yingchun Wu, Xuecheng Wu*, Chunsheng Weng and Cameron Tropea. Planar rainbow refractometry[J], Optics Letters, 2021, 46(23):5898-5901. (JCR Q1, TOP)"
+        ],
+        [
+          "Can Li, Qimeng Lv, Yingchun Wu*, Xuecheng Wu and Cameron Tropea. Measurement of transient evaporation of an ethanol droplet stream with phase rainbow refractometry and high-speed microscopic shadowgraphy[J], International Journal of Heat and Mass Transfer, 2020, 146:118843. (JCR Q1, TOP)"
+        ],
+        [
+          "Can Li, Yingchun Wu, Xuecheng Wu* and Cameron Tropea. Simultaneous measurement of refractive index, diameter and colloid concentration of a droplet using rainbow refractometry[J], Journal of Quantitative Spectroscopy and Radiative Transfer, 2020, 245:106834. (JCR Q1)"
+        ],
+        [
+          "Can Li, Xuecheng Wu, Jianzheng Cao, Linghong Chen*, Gérard Gréhan and Kefa Cen. Application of rainbow refractometry for measurement of droplets with solid inclusions[J], Optics & Laser Technology, 2018, 98:354-362. (JCR Q1 TOP)"
+        ],
+        [
+          "Xuecheng Wu (导师), Can Li, Haoyu Jiang, Jianzheng Cao, Linghong Chen*, Gérard Gréhan and Kefa Cen. Measurement error of global rainbow technique: The effect of recording parameters[J], Optics Communications, 2017, 402:311-318. (JCR Q3)"
+        ],
+        [
+          "Xuecheng Wu (导师), Can Li, Kailin Cao, Jianzheng Cao, Yingchun Wu, Linghong Chen*, Xiang Gao, Gérard Gréhan and Kefa Cen. Instrumentation of rainbow refractometry: portable design and performance testing[J], Laser Physics, 2018, 28(8):085604. (JCR Q4)"
+        ],
+        [
+          "Xuecheng Wu (导师), Can Li, Jianzheng Cao, Yongxin Zhang, Linghong Chen*, Gérard Gréhan and Kefa Cen. In-situ characterization of gas-liquid precipitation reaction in a spray using rainbow refractometry[J], Journal of Zhejiang University-Science A, 2018, 19(1):86-94. (JCR Q2)"
+        ],
+        [
+          "中文论文"
+        ],
+        [
+          "黄林滨, 李天池, 李灿*, 李宁, 翁春生. 基于DeepViT和彩虹散射的含颗粒液滴多参数提取方法[J]. 化工进展, 2025, 44(4): 1859-1866."
+        ],
+        [
+          "李灿, 吕绮梦, 吴迎春, 吴学成*, 高翔, 岑可法. 基于局部最小的彩虹信号反演算法. 激光与光电子学进展. 2021, 58(05): 052901."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前正在指导或协助指导硕士研究生4名，博士研究生1名；"
+        ],
+        [
+          "已毕业硕士研究生3名（获研究生国家奖学金2人次、校优秀毕业生、会议优秀论文奖等），就业去向分别为比亚迪汽车工程研究院、哈工大航天学院攻博、深圳新凯来。"
+        ],
+        [
+          "正在指导省级科研训练项目1项、校级重点科研训练项目1项；已结题省级科研训练项目1项、校级重点科研训练项目1项"
+        ],
+        [
+          "欢迎本科同学来开展科研训练、创新创业大赛、毕业设计等。"
+        ],
+        [
+          "欢迎感兴趣保研、考研同学来函沟通。"
+        ],
+        [
+          "有扎实的数理基础、Matlab/Python/CFD等常用科研软件编程能力，对深度学习/人工智能、爆轰发动机、算法和光电系统有基础优先。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "爆轰技术团队"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年4月23日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPKKGn7iUeIDeOsEHEGTxjxKQlssIlvFuz!fHKxIz8QR",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=kCTxMWxaw9-sRopz34WfEA==&yxsh=QzH4oUyuFJQ=&zydm=VSHenG9Ar-w="
+}

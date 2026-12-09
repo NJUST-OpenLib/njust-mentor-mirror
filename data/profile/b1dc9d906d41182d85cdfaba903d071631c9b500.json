@@ -1,0 +1,349 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "郭飞",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "郭飞"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "涪陵"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "fguo@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/jxgc/gf/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.复合材料的应变率效应：动态本构模型、动态强度准则、冲击载荷作用下的复合材料失效机理； 2.复合材料结构的可靠性设计：复合材料概率性本构模型和失效准则、复合材料结构的高可靠性优化设计； 3.基于微/介观结构不确定性的复合材料建模与仿真：多尺度建模仿真分析、不同尺度之间的不确定性传递特性。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "南京理工大学 讲师 2021.12 - 2026.09"
+        ],
+        [
+          "南京理工大学 副教授 2026.06 - 至今"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "时间",
+          "院校",
+          "专业",
+          "学位",
+          "导师"
+        ],
+        [
+          "​2019.10-2020.10",
+          "美国纽约大学",
+          "机械工程",
+          "博士联培",
+          "Nikhil Gupta教授"
+        ],
+        [
+          "2016.09-2021.12",
+          "东南大学",
+          "工程力学",
+          "工学博士",
+          "费庆国教授"
+        ],
+        [
+          "2014.09-2016.06",
+          "东南大学",
+          "工程力学",
+          "工学硕士",
+          "韩晓林教授"
+        ],
+        [
+          "2010.09-2014.06",
+          "东南大学",
+          "工程力学",
+          "工学学士",
+          "-"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 江苏省工程图学学会科学技术奖（青年人才奖），二等奖，2025，（排名：1/1）\n2. 江苏省振动工程学会科学技术奖，二等奖，2024，（排名：1/3）\n3. 江苏省青年科技人才托举工程，2024，（排名：1/1）\n4. 全国高等学校教师图学与机械课程示范教学与创新教学法观摩竞赛，二等奖，2024，（排名：1/1）\n5. 江苏省“双创博士”，2022，（排名：1/1）\n6. 中国仪器仪表学会科技进步，一等奖，2022，（排名：12/15）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 江苏省振动工程学会，科普工作委员会，副主任\n2. 江苏省工程图学学会，青年工作委员会，副主任\n3. 江苏省振动工程学会，青年工作委员会，委员\n4. 长期担任International Journal of Mechanical Sciences、Composites Part A、Thin-Walled Structures、Aerospace Science and Technology、Defence Technology、Measurement、Ocean Engineering等多家SCI/EI期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1) 国家自然科学基金青年科学基金项目, 2024-01-01至2026-12-31, 30万, 在研, 主持."
+        ],
+        [
+          "2) 江苏省青年科技人才托举工程, 2024-12-01至2026-09-30, 2万, 在研, 主持."
+        ],
+        [
+          "3) 南京理工大学自主科研专项计划-学科交叉培育专项（自然科学）, 2023-08-01至2025-08-31, 10万, 在研, 主持."
+        ],
+        [
+          "4) 南京理工大学青年人才助推计划项目（A类）, 2023-10-01至2025-09-30, 10万, 在研, 主持."
+        ],
+        [
+          "5) 国家自然科学基金面上项目, 2025-01-01至2028-12-31, 48万, 在研, 参与."
+        ],
+        [
+          "6) 江苏省青年科学基金项目, 2023-09-01至2026-08-31, 20万, 在研, 参与."
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一/通讯作者在Int J Mech Sci、Compos Part A-Appl S、Ceram Int、Appl Compos Mater、J Eng Mater-T ASME、Acta Mech Solida Sin、J Mech Sci Technol、复合材料学报、振动工程学报等高水平SCI/EI期刊上发表论文20余篇。第一作者论文累计获多国院士、会士的正面引用达25次，其中18次来自中国科学院、中国工程院等顶尖院士的权威认可。"
+        ],
+        [
+          "第一/通讯作者论文："
+        ],
+        [
+          "Fei Guo*, Xiaolan Hou, Xueli Zhang, Meng Wang, Ming Qiu, Longmiao Chen*. Effect of Fiber Strength and Spatial Distribution Variability on the Longitudinal Tensile Strength of UD-CFRC: A Micromechanics-Based Stochastic Framework[J]. Applied Composite Materials, 2026: 33(5), 149. (SCI, IF=3.9)"
+        ],
+        [
+          "Fei Guo, Haozheng Jiang, Yuning Zheng, Xin Li*, Meng Wang, Longmiao Chen*. Strain-rate effects on in-plane shear behavior and failure mechanisms of fine weave pierced C/C composites[J]. Composites Part A: Applied Science and Manufacturing, 2026: 109677. (SCI, IF=8.9, 中科院2区, TOP期刊)"
+        ],
+        [
+          "Fei Guo*, Xueli Zhang. Prediction of CFRP longitudinal tensile strength distribution via probabilistic modeling of carbon fiber strength variability[C]//Journal of Physics: Conference Series. IOP Publishing, 2025: 3113(1): 012004. (EI)"
+        ],
+        [
+          "Fei Guo*, Yunjie Gao. A novel experimental method to evaluate the shear behavior and failure mechanism of CCC[C]//Journal of Physics: Conference Series. IOP Publishing, 2025: 3085(1): 012046. (EI)"
+        ],
+        [
+          "Fei Guo*, Xueli Zhang, Ming Qiu, Longmiao Chen*. Strain-rate-dependent interlaminar shear properties of 3D FWP-C/C composites[J]. International Journal of Mechanical Sciences, 2025: 110523. (SCI, IF=9.4, 中科院1区, TOP期刊)"
+        ],
+        [
+          "邱明, 郭飞*(通讯作者), 杨亮, 宋杰, 徐江海, 陶宇翔. 成对斜喷管气动力同步性与身管振动控制研究[J]. 振动工程学报, 2024, 37(12): 2078-2085. (EI)"
+        ],
+        [
+          "Ming Qiu, Fei Guo*(通讯作者), Jie Song, Zhenqiang Liao, Peng Si. Recoil reduction design of gas-controlled side-jet gun based on bifurcated two-phase flow model[J]. Journal of Mechanical Science and Technology, 2023, 37(4): 1845-1857. (SCI, IF=1.5)"
+        ],
+        [
+          "Fei Guo, Qingguo Fei*, Yanbin Li, Nikhil Gupta. Strain rate dependent in-plane compressive properties of 3D fine weave pierced C/C composite: failure mechanism and constitutive model[J]. Acta Mechanica Solida Sinica, 2022. 35(1), 63–78. (SCI, IF=2)"
+        ],
+        [
+          "Fei Guo, Qingguo Fei*, Yanbin Li, Nikhil Gupta. Dynamic out-of-plane compressive failure mechanism of C/C composite: Strain rate effect on the defect propagation and microstructure failure[J]. Journal of Engineering Materials and Technology-Transactions of the ASME, 2021, 143(4): 041005. (SCI, IF=1.5)"
+        ],
+        [
+          "郭飞, 李彦斌, 张培伟, 费庆国*. C/C 复合材料销钉准静态和动态剪切性能[J]. 复合材料学报, 2021, 38(5): 1608-1614. (EI)"
+        ],
+        [
+          "Fei Guo, Qingguo Fei*, Peiwei Zhang, Yanbin Li, Meng Wang, Nikhil Gupta. Dynamic shear fracture behaviors and “pseudo-plastic” constitutive model of carbon/carbon composite pins[J]. International Journal of Mechanical Sciences, 2020, 187: 105903. (SCI, IF=7.1, 中科院1区, TOP期刊)"
+        ],
+        [
+          "Fei Guo, Qingguo Fei*, Yanbin Li, Peiwei Zhang, Meng Wang, Jingwei Yu. Novel statistical analysis method for determining shear strength of C/C composite pin[J]. Ceramics International, 2020, 46(4): 5262-5270. (SCI, IF=5.1, 中科院2区, TOP期刊)"
+        ],
+        [
+          "郭飞, 费庆国*, 李彦斌, 张培伟, 于静巍. 基于 Weibull 模型的 C/C 复合材料销钉剪切强度分布及本构关系[J]. 复合材料学报, 2019, 36(2): 461-468. (EI)"
+        ],
+        [
+          "郭飞, 张培伟, 张大海, 韩晓林*, 费庆国. 基于小波包能量特征向量的光纤布拉格光栅低速冲击定位[J]. 振动与冲击, 2017, 36(8): 184-189. (EI)"
+        ],
+        [
+          "Fei Guo, Meng Wang, Qingguo Fei*, and Peiwei Zhang. Experimental research on dynamic shear properties of C/C composite pins[C]. 21th International Conference on Composite Materials (ICCM21), August 2017. (EI)"
+        ],
+        [
+          "共同作者论文："
+        ],
+        [
+          "Meng Wang, Zengfei Liu, Jingran Ge*, Jun Liang*, Fei Guo. 3D Quantification of spatial variability of microscale features in yarns of plain woven composites[J]. Thin-Walled Structures, 2026: 114832. (SCI, IF=6.6, 中科院1区, TOP期刊)"
+        ],
+        [
+          "Wei Lv, Ming Qiu, Wenhao Xing, Yuxiang Tao, Fei Guo, Jie Song. Study on the flow control of continuous post-spraying of gas-guide self-locking for weapon dispersed charging[J]. Mechanical Sciences, 2025, 16(2): 701-717. (SCI, IF=1.5)"
+        ],
+        [
+          "黄文俊, 邱明*, 郭飞, 宋杰, 廖振强. 浮动发射武器瞎火自动复位装置设计与仿真研究[J]. 弹道学报, 2023, 35(02): 60-66."
+        ],
+        [
+          "Meng Wang, Peiwei Zhang, Qingguo Fei*, Fei Guo. Modified micro-mechanics based multiscale model for progressive failure prediction of 2D twill woven composites[J]. Chinese Journal of Aeronautics, 2020, 33(7): 2070-2087. (SCI, IF=5.3, 中科院1区)"
+        ],
+        [
+          "Jingwei Yu, Qingguo Fei*, Peiwei Zhang, Yanbin Li, Fei Guo. An innovative yield criterion considering strain rates based on Von Mises stress[J]. Journal of Pressure Vessel Technology, 2020, 142(1): 014501. (SCI, IF=1)"
+        ],
+        [
+          "张根西, 张培伟, 李彦斌, 郭飞, 董萼良*. 缝合式三维编织C/SiC复合材料拉伸加卸载力学行为[J]. 复合材料学报, 2019, 36(12): 2894-2901. DOI:10.13801/j.cnki.fhclxb.20190327.002. (EI)"
+        ],
+        [
+          "Meng Wang, Peiwei Zhang, Qingguo Fei*, Fei Guo. Computational evaluation of the effects of void on the transverse tensile strengths of unidirectional composites considering thermal residual stress[J]. Composite Structures, 2019, 227: 111287. (SCI, IF=6.3, 中科院2区, TOP期刊)"
+        ],
+        [
+          "李湘郡, 李彦斌, 郭飞, 吴邵庆*. C/C 复合材料的压缩强度分布与可靠性评估[J]. 航空学报, 2019, 40(8): 222853. (EI)"
+        ],
+        [
+          "王猛, 郭飞, 于静巍, 张培伟, 费庆国*. 热残余应力对考虑微观孔隙碳纤维增强环氧树脂复合材料横向拉伸性能的影响[J]. 复合材料学报, 2019, 36(5): 1101-1113. (EI)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "目前已授权国家发明专利10余项："
+        ],
+        [
+          "1. 郭飞; 邱明; 宋杰. 一种计及复合材料率效应的阶段式损伤剪切本构获取方法, 2025-07-25, 中国, ZL 202210826521.7. (已授权)"
+        ],
+        [
+          "2. 郭飞; 邱明; 宋杰. 一种表征复合材料双损伤特征的剪切本构模型获取方法, 2025-05-09, 中国, ZL 202210826513.2. (已授权)"
+        ],
+        [
+          "3. 费庆国, 郭飞, 李彦斌, 张培伟. 一种表征复合材料本构曲线的获取方法, 2023-12-15, 中国, ZL 202010755360.8. (已授权)"
+        ],
+        [
+          "4. 邱明, 黄文俊, 宋杰, 郭飞, 杨亮, 李子健. 利用火药燃气能量的遇瞎火自动复位装置, 2023-07-28, 中国, ZL 202210840385.7. (已授权)"
+        ],
+        [
+          "5. 费庆国, 王猛, 李彦斌, 张培伟, 郭飞, 于静巍. 单向长纤维增强复合材料的横向微观结构生成方法, 2023-04-07, 中国, ZL 201810862061.7. (已授权)"
+        ],
+        [
+          "6. 李彦斌; 郭飞; 费庆国; 张培伟 ; 一种复合材料应变率相关压缩本构模型的构建方法, 2022-03-29, 中国, ZL 202010756120.X. (已授权)"
+        ],
+        [
+          "7. 张培伟, 于静巍, 费庆国, 李彦斌, 郭飞, 陈强. 一种复合材料应变率相关的强度评估方法, 2019-05-31, ZL 201810750841.2. (已授权)"
+        ],
+        [
+          "8. 费庆国, 郭飞, 李彦斌, 张培伟, 范刚, 于静巍. 一种材料强度分布获取方法, 2019-03-12, ZL 201810207912.4. (已授权)"
+        ],
+        [
+          "9. 费庆国, 于静巍, 张培伟, 李彦斌, 郭飞, 陈强. 一种纤维增强复合材料动态拉伸失效评估方法, 2019-03-12, ZL 201810207219.7. (已授权)"
+        ],
+        [
+          "10. 费庆国, 郭飞, 高勇, 仝宗凯, 张培伟, 李彦斌, 王猛, 于静巍. 一种复合材料剪切强度包络线的获取方法, 2019-01-29, ZL 201810229392.7. (已授权)"
+        ],
+        [
+          "11. 费庆国, 郭飞, 王猛, 张培伟, 李彦斌. 一种纤维增强复合材料动态剪切本构模型的构建方法, 2018-07-17, ZL 201710800299.2. (已授权)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲本科生课程《图学基础与计算机绘图》、《工程制图》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "作为硕士生导师，目前指导在读硕士研究生8名，已毕业硕士研究生3名。指导的研究生中，1人曾获得国家奖学金。预计每年招收硕士研究生3-4名。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队围绕复合材料力学与结构轻量化设计开展相关研究工作，主要方向如下："
+        ],
+        [
+          "1.复合材料的应变率效应：动态本构模型、动态强度准则、冲击载荷作用下的复合材料失效机理；"
+        ],
+        [
+          "2.复合材料结构的可靠性：复合材料概率性本构模型和失效准则、复合材料结构的高可靠性优化设计；"
+        ],
+        [
+          "3.基于微/介观结构不确定性的复合材料建模与仿真：多尺度建模仿真分析、不同尺度之间的不确定性传递特性。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月21日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLipdTbx!QVgBcyIgk!pONakq63kKxynXQQ!FAA7zwLG",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=BosFuw4wNG7418WGyO18Hg==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

@@ -1,0 +1,153 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李建欣",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李建欣"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "广东江门"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "ljx@vip.163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "电光学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 精密光学仪器与测量技术 2. 光学遥感技术 3. 图像处理与分析"
+        }
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Mingliang Duan, Jianxin Li*, Yi Zong, Caiyun Yu. Dynamic Fizeau interferometer with assistant defocused source. Optics Letters, 2022, 47(6): 1557-1560."
+        ],
+        [
+          "2. Mingliang Duan, Jianxin Li*, Shuxian Bi, Yi Zong, Caiyun Yu, Renhui Guo. Dynamic white-light interferometry via multiwavelength tilt iteration and sliding local least squares. Optics Letters, 2021, 46(33): 5810-5813."
+        ],
+        [
+          "3. Yixuan Xu, Jianxin Li*, Caixun Bai, Yixuan Liu, Jiaxin Wang. 5D-fusion sensing via interference illumination and polarization imaging. Optics Letters, 2021, 46(19): 4976-4979."
+        ],
+        [
+          "4. Yi Zong, Mingliang Duan, Rihong Zhu, Lei Chen, Jianxin Li*. Dynamic low-coherence interferometry using a double Fizeau cavity. Optics Letters, 2021, 46(9): 2051-2054."
+        ],
+        [
+          "5. Caixun Bai, Jianxin Li*, Wenfei Zhang, Yixuan Xu, Yutao Feng. Static full-Stokes Fourier transform imaging spectropolarimeter capturing spectral, polarization, and spatial characteristics. Optics Express, 2021, 29(23): 38623-38645."
+        ],
+        [
+          "6. Caiyun Yu, Yi Zong, Mingliang Duan, Jianxin Li*. Dual-mode Fizeau interferometer with four-step phase-tilting iteration for dynamic optical measurement. Optics Express, 2021, 29(18): 28148-28166."
+        ],
+        [
+          "7. Yi Zong, Mingliang Duan, Caiyun Yu, Jianxin Li*. Robust phase unwrapping algorithm for noisy and segmented phase measurements. Optics Express, 2021, 29(15): 24466-24485."
+        ],
+        [
+          "8. Yixuan Xu, Jianxin Li*, Caixun Bai, Ming Wei, Jie Liu, Yubo Wang, and Yiqun Ji. Iterative local Fourier transform-based high-accuracy wavelength calibration for Fourier transform imaging. Optics Express, 2020, 28(4): 5768-5786."
+        ],
+        [
+          "9. Yi Zong, Jianxin Li*, Mingliang Duan, Guoliang Chen, Wenqian Lu, Rihong Zhu, Lei Chen. Dynamic phase-deforming interferometry: suppression of errors from vibration and air turbulence. Optics Letters, 2019, 44(16): 3960-3963."
+        ],
+        [
+          "10. Yixuan Xu, Jianxin Li*, Caixun Bai, Heng Yuan, Jie Liu. Ultra-compact Fourier transform imaging spectrometer using a focal plane birefringent interferometer. Optics Letters, 2018, 43(17): 4081-4084."
+        ],
+        [
+          "11. Caixun Bai, Jianxin Li*, Yixuan Xu, Heng Yuan, Jie Liu. Compact birefringent interferometer for Fourier transform hyperspectral imaging. Optics Express, 2018, 26(2): 1703-1725."
+        ],
+        [
+          "12. Qin Liu, Caixun Bai, Jie Liu, Jiale He, Jianxin Li*. Fourier transform imaging spectropolarimeter using ferroelectric liquid crystals and Wollaston interferometer. Optics Express, 2017, 25(17): 19904-19922."
+        ],
+        [
+          "13. Jianxin Li*, Caixun Bai, Yan Shen, Donglei Xu. Optical path squeezing interferometry: boosting the resolution for Fourier transform imaging spectrometers. Optics Letters, 2016, 41(22): 5329-5332."
+        ],
+        [
+          "14. Caixun Bai, Jianxin Li*, Yan Shen, Jianqiang Zhou. Birefringent Fourier transform imaging spectrometer with a rotating retroreflector. Optics Letters, 2016, 41(15): 3647-3650."
+        ],
+        [
+          "15. Chengmiao Liu, Jianxin Li*, Rihong Zhu, Xiangqun Cui. Large field-of-view Fourier transform imaging spectrometer using dual-channel stitching. Optics Express, 2016, 24(25): 28463-28490."
+        ],
+        [
+          "16. Ronggang Zhu, Bo Li, Rihong Zhu, Yong He, Jianxin Li*. Phase extraction from two phase-shifting fringe patterns using spatial-temporal fringes method. Optics Express, 2016, 24(7): 6814-6824."
+        ],
+        [
+          "17. Jianxin Li*, Rihong Zhu, Lei Chen, Yong He. Phase-tilting interferometry for optical testing. Optics Letters, 2013, 38(15): 2838-2842."
+        ],
+        [
+          "18. Xin Meng, Jianxin Li*, Defang Liu, Rihong Zhu. Fourier Transform imaging spectropolarimeter using simultaneous polarization modulation. Optics Letters, 2013, 38(5): 778-780."
+        ],
+        [
+          "19. Xin Meng, Jianxin Li*, Tingting Xu, Defang Liu, Rihong Zhu. High throughput full Stokes Fourier transform imaging spectropolarimetry. Optics Express, 2013, 21(26): 32071-32085."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年5月16日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KFa-h6QyoepPIcInc2ixlpnpWEqkNIpcgESHHel2OQdS",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ATBBhMmkHHPkDy4P!CmUQg==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

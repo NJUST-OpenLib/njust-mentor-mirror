@@ -1,0 +1,1013 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "夏明珠",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "夏明珠"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1968年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "鄂州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xiamzh196808@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315190"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 环境功能材料的制备、应用及其微观作用机理研究。包括： (a) 制备新型无机有机介孔材料，新型钙钛矿材料，MOF材料，碳材料，研究其对含能材料废水、电镀废水、难降解有机物、各类微污染物、各类新兴污染物的光催化降解性能、湿式催化降解性能、电催化降解性能，并采用计算机模拟技术研究其微观作用机理； (b)采用插层、柱撑、掺杂、表面嫁接、复合等改性方法制备无机有机复合材料，用于污水处理中各种重金属离子的吸附、放射性元素的吸附、无机氟离子及砷污染物的吸附、各类有机污染物的吸附去除；采用计算机模拟技术研究其微观作用机理。 (c) 研究新型高效催化剂，采用高级氧化技术对难降解、高浓度有机废水进行深度处理，研究催化剂与不同氧化剂的协同增效作用和微观作用机理； （d）采用深度机器学习结合第一性原理建立预测模型，完成所需材料的快速筛选和性能预测，大大提升对特定污染物具有优良去除效果的吸附材料或催化材料的开发速度。 2. 表面处理工程和涂覆缓蚀技术。包括： (a）用于各类芯片封装的高端电子元器件表面电镀和化学镀的镀覆药剂和镀覆工艺的研究，研究不同的稳定剂、表面活性剂、络合剂、光亮剂、镀覆加速剂等添加剂以及不同的镀覆工艺对镀层的耐蚀性能、耐高温性能、镀层结合力、可焊性能等综合性能的影响;同时采用量子化学计算、分子动力学模拟以及COMSOL仿真软件从理论模拟的角度研究不同电镀或化学镀添加剂对镀层防腐性能的影响。 (b)制备新型复合防腐蚀材料，研究先进的表面处理和涂覆技术，实现金属材料在极端恶劣环境下的高效防护处理。 (c）采用COMSOL 仿真软件研究电极动力场中的受限电流密度，腐蚀反应动力学；对循环伏安法、电位法和AC阻抗进行仿真；研究腐蚀表面拓扑结构以及电化学动力场、电流分布和腐蚀电势的影响；综合这些参数的仿真，在微观尺度下模拟涂层缺陷对金属本体的腐蚀、不同涂层对金属的防腐机理，为更好地抑制金属的电化学腐蚀提供快速可靠的高保真仿真结果，加快防腐性能更佳的高耐蚀复合涂层的开发进程。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "083002|环境工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1 环境功能材料的制备与应用：制备新型有机无机介孔材料，新型钙钛矿材料、MOF材料、COF材料，研究其对多种不同类型污染物的光催化降解、电催化处理、吸附处理； 2 采用计算机模拟技术研究环境功能材料的微观吸附机理、光催化机理和电催化机理。 3 表面处理和涂覆技术：研究电镀和化学镀的镀覆药剂和镀覆新工艺，研究不同药剂对镀层的耐蚀性能、结合力、耐高温等性能的影响；制备新型防腐蚀复合材料和表面处理涂覆技术，研究其对金属的防腐蚀性能，并采用COMSOL仿真、MS模拟等手段渗入研究金属与复合材料的相互作用机理。"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1986年9月-1990年6月，南京理工大学化学工程专业学习，获学士学位"
+        ],
+        [
+          "1990年7月-1992年7月，湖北黄石橡胶厂技术科工作"
+        ],
+        [
+          "1992年9月-1995年3月，南京化工大学应用化学专业学习，获硕士学位"
+        ],
+        [
+          "1995年3月至今，南京理工大学化工学院工作，工作期间于2007年1月获南京理工大学化学工程与技术专业博士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "获奖情况："
+        ],
+        [
+          "1“新型多齿螯合重金属捕集剂及应用”获得2015年度中国石油和化学工业协会科技进步三等奖；"
+        ],
+        [
+          "2 “高硬度高腐蚀性循环水节水减排技术”获得2009年度中国石油和化学工业协会科技进步三等奖；"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省化学化工学会 水处理专业委员会秘书、委员"
+        ],
+        [
+          "江苏省环境科学学会 委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "在功能材料的设计与制备方面，先后从事的制备研究、高效液相色谱专用硅胶微球的制备与评价、窄分布水溶性聚合物的制备与应用等课题的研究工作，"
+        ],
+        [
+          "主持江苏省社会发展基金一项、"
+        ],
+        [
+          "主持ZZ专项“HN材料工程化制备的三废评估研究“一项，"
+        ],
+        [
+          "主持国家自然科学基金面上项目两项（国家自然科学基金。项目编号：51472121；项目名称：多模式混合机理固定相的设计与分离选择性研究，起止年月：2015.01-2018.12；国家自然科学基金，项目编号：51672134，项目名称：g-C3N4/Ag2ZrO3复合材料的构建及其对含氮杂环化合物光催化降解机理的研究，起止年月：2017年1月~2020年12月），"
+        ],
+        [
+          "参与国家自然科学基金专项基金一项，"
+        ],
+        [
+          "参与国家科技部国际合作项目一项，参与ZZ专项中“”废水处理与废物处置研究“多项”。"
+        ],
+        [
+          "另外，?山东省重点扶持区域急缺人才项目2022年7月获批：垃圾渗滤液中重金属污染物的特效吸附和长效锁定材料的研究及工业化应用，项目批准号2204-370402-04-01-853416。"
+        ],
+        [
+          "主持HZY专项“HZY废水的非均相催化氧化技术研究”子课题“TJJ的球形制造工艺生产中含螯合/络合重金属废液处理技术研究”（正在进行中）；"
+        ],
+        [
+          "主持HZY专项 “复合BuNENA的力学性能研究”子课题“复合BuNENA制备过程中的废水处理与综合利用”（已完成）；"
+        ],
+        [
+          "主持HZY专项“DX的制备新工艺”子课题（DX制备过程中的三废处理研究）（2021年12月结题）、“JN生产过程中废溶剂的回收利用”（正在进行中）、“TJJ新制备工艺产生的三废治理”（正在进行中）、“高浓难降解废水处理研究”（正在进行中）等；作为主要成员，参与ZZ某项目 “生产过程中的三废回收利用”（已完成）；参与HZY专项“含GAP和的生产废水深度处理”（已完成）、“HZY生产过程中废溶剂的回收利用（正在进行中），“XXX增塑剂三废治理技术”（正在进行中）等等。"
+        ],
+        [
+          "主持HZYAQ专项子课题“DDHQ废水安全QB处理”（2024-2027），主持HZYAQ专项子课题“DDXA品质提升溶剂回收和三废治理”（2024-2027）"
+        ],
+        [
+          "目前主要的研究方向：（1）环境功能材料的制备、应用及其微观作用机理研究。包括："
+        ],
+        [
+          "（a）采用插层、柱撑、表面嫁接、掺杂、后处理合成等改性方法制备无机有机MOF材料，COF材料，钙钛矿材料、ZIF材料，用于污水处理中重金属离子的吸附、氟离子、砷离子吸附、放射性元素的去除以及各种有机污染物的去除；"
+        ],
+        [
+          "(b) 制备新型有机无机金属介孔材料应用于含能材料、难降解污染物的光催化处理，水相中有机无机污染物的吸附固定稳定化处理;"
+        ],
+        [
+          "(c) 研究筛选具有高效催化活性的绿色催化剂，采用电催化技术、高级氧化技术对高浓度、难降解有机污染物进行深度处理，实现废物的绿色化处理和回收利用。"
+        ],
+        [
+          "(d) 制备筛选具有开-关功能的高效荧光检测器，实现多种阳离子、阴离子、无机有机污染物的快速低限检测；"
+        ],
+        [
+          "（e）同时采用量子化学和分子动力学理论研究环境功能材料与被降解污染物、被吸附污染物以及被检测污染物之间的相互作用，从原子的角度揭示微观作用机理。"
+        ],
+        [
+          "（2）表面处理工程。包括："
+        ],
+        [
+          "（a） 用于各类芯片封装的高端电子元器件表面电镀和化学镀的镀覆药水和镀覆工艺的研究，研究不同的稳定剂、表面活性剂、络合剂、光亮剂、镀覆加速剂等添加剂以及不同的镀覆工艺对镀层的耐蚀性能、耐高温性能、镀层结合力、可焊性能等综合性能的影响"
+        ],
+        [
+          "(b)制备新型复合防腐蚀材料，研究先进的表面处理和涂覆技术，实现金属材料在极端恶劣环境下的高效防护处理。"
+        ],
+        [
+          "(c）采用量子化学计算、分子动力学模拟以及COMSOL仿真软件从理论模拟的角度研究不同电镀或化学镀添加剂对镀层防腐性能的影响。"
+        ],
+        [
+          "（d）采用COMSOL 仿真软件定义电化学反应，包括随温度变化的动力学参数（例如浓度和腐蚀电势），预定义Butler-Volmer和Tafel方程，与二次和三次电流密度分布接口，研究电解质（Nernst-Planck方程）溶液中通过扩散、对流和离子迁移发生的质量传递以及多孔介质中的化学物质的传递和流体流动；研究电极动力场中的受限电流密度，腐蚀反应动力学；对循环伏安法、电位法和AC阻抗进行仿真；研究腐蚀表面拓扑结构以及电化学动力场、电流分布和腐蚀电势的影响；综合这些参数的仿真，在微观尺度下模拟涂层缺陷对金属本体的腐蚀、不同涂层对金属的防腐机理，为更好地抑制金属的电化学腐蚀提供快速可靠的高保真仿真结果，加快防腐性能更佳的高耐蚀电位梯度分布的设计和复合涂层的开发进程。"
+        ],
+        [
+          "在横向科研方面，先后承接十数家企业（如大唐淮南洛河电厂、张家港沙钢公司、马鞍山钢铁股份有限公司、滕州盛隆煤焦化公司等）冷却水系统的处理与节水减排技术项目；在水处理化学品的制备方面，先后在国内率先开发无磷缓蚀阻垢剂聚环氧琥珀酸和低磷缓蚀阻垢剂膦酰基羧酸共调聚物并实现工业化，作为骨干成员参与江苏省社会发展基金和马鞍山市科学创新基金各一项；"
+        ],
+        [
+          "本课题组近五年来共获得七项国家自然科学基金资助项目，两项江苏省自然科学基金资助项 目，ZZ专项一项，ZZ专项子课题项目多项，HZY专项项目多项，山东省急需人才引进重点项目一项、枣庄市英才计划项目一项。每年进校横向项目经费在150万元以上，本人可支配经费在50万元以上。"
+        ],
+        [
+          "本课题组承担的七项国家自然科学基金项目如下："
+        ],
+        [
+          "1 多模式混合机理固定相的设计与分离选择性研究，国家自然科学基金，2014，项目编号：51472121.2"
+        ],
+        [
+          "2 亚2微米超效硅胶基质固定相的制备工艺及分离机理研究，国家自然科学基金，2013, 项目编号：51242001"
+        ],
+        [
+          "3 配离子改性蒙脱石的性能与重金属捕集模式的研究，国家自然科学基金，2015，项目编号：51572130"
+        ],
+        [
+          "4 功能化g-C3N4基导电复合材料的设计、合成及其电催化性能，国家自然科学基金，2015，项目编号：51572127"
+        ],
+        [
+          "5 g –C3N4/Ag2ZrO3复合材料的构建及其对含氮杂环化合物的光催化降解机理研究，国家自然科学基金，2016，项目编号：51672134"
+        ],
+        [
+          "6 导电聚合物/MXene 复合材料的制备及其对环境污染物的光电响应机制，国家自然科学基金，2019，项目编号：51872140"
+        ],
+        [
+          "7 高比容BiOCl@Gp阳极材料的构建及对氯离子吸附特性研究”，国家自然科学基金，2021，项目编号：52072180，起止日期：2021.1.1 - 2024.12.31"
+        ],
+        [
+          "江苏省社会发展基金项目："
+        ],
+        [
+          "1 用于食品中农药残留快速检测的石墨烯/导电高分子复合材料修饰电极的制备，江苏省社会发展基金，2011, 项目编号：BE 2011835."
+        ],
+        [
+          "2 检测食品中亚硝胺类致癌物质的色谱固定相的制备, 江苏省社会发展基金，2010，项目编号：BE 2010731."
+        ],
+        [
+          "ZZ专项：HN材料制备的三废评估研究"
+        ],
+        [
+          "山东省重点扶持区域引进急缺人才项目：垃圾渗滤液中重金属污染物的特效吸附和长效锁定材料的研究及工业化应用，项目批准号2204-370402-04-01-853416"
+        ],
+        [
+          "近五年来，以通讯作者在一区Top期刊，二区Top期刊等刊物发表SCI论文超百篇。申请专利40余项，授权专利20余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "获奖情况："
+        ],
+        [
+          "1 “新型多齿螯合重金属捕集剂及应用”获得2015年度中国石油和化学工业协会科技进步三等奖；"
+        ],
+        [
+          "2 “高硬度高腐蚀性循环水节水减排技术”获得2009年度中国石油和化学工业协会科技进步三等奖；"
+        ],
+        [
+          "通过的省级鉴定："
+        ],
+        [
+          "夏明珠，雷武，王风云，程寿康. 高硬度高腐蚀性循环水的节水减排处理技术，鉴定日期：2007年11月，组织鉴定单位：江苏省教育厅。该技术获中国化学化工学会2009年度科技进步三等奖"
+        ],
+        [
+          "雷武，夏明珠，王风云. 连铸结晶器软水系统的非钼低磷缓蚀处理技术，鉴定日期：2007年11月，组织鉴定单位：江苏省教育厅"
+        ],
+        [
+          "近五年共发表SCI论文200余篇，近五年以通讯作者发表SCI论文100余篇，以下论文为通讯作者）"
+        ],
+        [
+          "[1] Tahir Muhmood , Mingzhu Xia*, Wu Lei and Fengyun Wang*.Erection of duct-like graphitic carbon nitride with enhanced photocatalytic activity for ACB photodegradation.J. Phys. D: Appl. Phys. 51 (2018) 065501"
+        ],
+        [
+          "[2]Tahir Muhmood, Mingzhu Xia*, Wu Lei, Fengyun Wang*, andMuhammad Asim Khan.Design of graphene poplatelets /grap hitic carbon nitrideheterojunctions by vacuum tube with enhanced photocatalytic and electrochemical response.Eur. J. Inorg. Chem. 10.1002/ejic.201800093"
+        ],
+        [
+          "[3] Zhiren Zhao, Weiyan Zhang,, Xinlin Shen, Tahir Muhmood, Mingzhu Xia,*Wu Lei, Fengyun Wang*, Muhammad Asim Khana.Preparation of g-C3N4/TiO2/BiVO4 composite and its application inphotocatalytic degradation of pollutant from TATB production undervisible light irradiation.Journal of Photochemistry and Photobiology A: Chemistry 358 (2018) 246–255"
+        ],
+        [
+          "[4] Zhiren Zhao, Kebin Li, Tahir Muhmood , Mingzhu Xia* and Fengyun Wang.Facile approach to synthesis the curly leaf-like Nano-sheets ofg-C3N4 with enhanced photocatalytic ability.Mater. Res. Express 5 (2018) 035507"
+        ],
+        [
+          "[5] Zahira Bano, Tahir Muhmood , Mingzhu Xia*,Wu Lei and Fengyun Wang*,Ultrathin nanosheets of graphitic carbon nitride heterojunction withflower like Bi2O3 for photodegradation of organic pollutants.Mater. Res. Express 5 (2018) 055030."
+        ],
+        [
+          "[6] Muhammad Asim Khan, Sadaf Mutahir, Fengyun Wang?, Hongjing Zhen, Wu Lei, Mingzhu Xia?,Yu Ouyang, Tahir Muhmood."
+        ],
+        [
+          "Synthesis of environmentally encouraged, highly robust pollutants reduction3-D system consisting of Ag/g-C3N4 and Cu-complex to degrade refractorypollutants.Journal of Photochemistry & Photobiology A: Chemistry(2018)"
+        ],
+        [
+          "[7] Muhammad Asim Khan, Sadaf Mutahir, Fengyun Wang* Wu Lei, and Mingzhu Xia*.Sensitization of TiO2 nanosheets with Cu-biphenylamine frame work toenhance photocatalytic degradation performance of toxic organic contaminants: Synthesis, mechanism and kinetic studies.Nanotechnology(2018)"
+        ],
+        [
+          "[8] Tahir Muhmood,* Mingzhu Xia, Wu Lei, Fengyun Wang* and Muhammad Asim Khan.Efficient and stable ZrO2/Fe modified hollow-C3N4for photodegradation of the herbicide MTSM†.Cite this: RSC Adv., 2017, 7, 3966"
+        ],
+        [
+          "[9] Muhammad Asim Khan, * Mingzhu Xia, Sadaf Mutahir, Tahir Muhmood,Wu Lei and Fengyun Wang*.Encapsulating nano rods of copper–biphenylamines framework on g-C3N4photocatalysts for visible-light-driven organicdyes degradation: promoting charge separationefficiency.CatalysisScience &TechnologyCite this: DOI: 10.1039/c7cy00420f"
+        ],
+        [
+          "[10] Tahir Muhmood, Mingzhu Xia*, Wu Lei, Fengyun Wang*,Yu Ouyang.Enhanced photo-electrochemical, photo-degradation and chargeseparation ability of graphitic carbon nitride (g-C3N4) by self-type metal free heterojunction formation for antibiotic degradation.Journal of Photochemistry and Photobiology A: Chemistry 348 (2017) 118–124"
+        ],
+        [
+          "[11] Wenyan Shi, Yuting Chu，Mingzhu Xia*, Wu Lei, Fengyun Wang. Crystal morphology prediction of 1,3,3-trinitroazetidine in ethanol solvent by molecular dynamics simulation[J]. Journal of Molecular Graphics and Modelling, 2016, 3: 94-100."
+        ],
+        [
+          "[12] Tianyi Wang, Chunmei Zheng，Xuedong Gong*, Mingzhu Xia*. Theoretical studies of the structure, stability, and detonation properties of vicinal-tetrazine 1,3-dioxide annulated with a five-membered eterocycle. 2. Annulation with a pyrazole ring[J]. Journal of Molecular Modelling, 2015, 21(10)269-278."
+        ],
+        [
+          "[13] Tianyi Wang, Chunmei Zheng，an Liu, Xuedong Gong*, Mingzhu Xia*. Theoretical studies of the structure, stability, and detonation properties of vicinal-tetrazine 1,3-dioxide annulated with a five-membered heterocycle. 1. Annulation with a triazole ring [J]. Journal of Molecular Modelling, 2015, 21: 201(1-9)."
+        ],
+        [
+          "[14] Gang Chen, Chunyu Chen, Mingzhu Xia*, Wu Lei, Fengyun Wang and Xuedong Gong.A study of the solvent effect on the crystal morphology of hexogen by means of molecular dynamics simulations[J]. The Royal Society of Chemistry. 2015, 5:25581-25589."
+        ],
+        [
+          "[15] XionghuiWu, YutingChu, ChunmeiZheng, TianyiWang, WuLei, FengyunWang, MingzhuXia*. Synthesis and theoretical prediction of detonation properties of 3-azido-4-[(4-nitrofurazan-3-yl) -ONN-azoxy]furazan[J]. Chemistry of Heterocyclic Compounds. 2015, 51(8):760-762."
+        ],
+        [
+          "[16] Gang Chen, Mingzhu Xia*, Wu Lei, Fengyun Wang, Xuedong Gong. Prediction of crystal morphology of cyclotrimethylene trinitramine in the solvent medium by computer simulation:A case of cyclohexanone solvent[J].J. Phys. Chem. A, 2014, 118(49):11471-11478"
+        ],
+        [
+          "[17] Gang Chen, Mingzhu Xia*, Wu Lei, Fengyun Wang, Xuedong Gong. Molecular dynamics investigation of the effect of solvent adsorption on crystal habits of hexogen[J]. Canadian Journal of Chemistry, 2014,92(9):849-854"
+        ],
+        [
+          "[18] Gang Chen, Wenyan Shi, Mingzhu Xia*, Wu Lei, Fengyun Wang, Xuedong Gong. Theoretical study of solvent effects on RDX crystal quality and sensitivity using an implicit solvation model[J]. Journal of Molecular Modelling, 2014, 20(7): 1-9."
+        ],
+        [
+          "[19] Tianyi Wang, Chunmei Zheng, Junqing Yang, Xueli Zhang, Xuedong Gong*, Mingzhu Xia*.Theoretical studies on a new high energy density compoud 6-amino-7-nitropyrazino[2,3-e] [1,2,3,4] tetrazine 1,3,5-trioxide(ANPTTO)[J]. Journal of Molecular Modelling, 2014,20(6):2261-1-2261-10."
+        ],
+        [
+          "[20] Tianyi Wang, Tao Zhang, Liwen Xu, Xionghui Wu, Xuedong Gong*, Mingzhu Xia*. Theoretical studies on vicinal-tetrazine compounds: furoxano-1,2,3,4-tetrazine-1,3,5-trioxide(FTTO-α) and furoxano-1,2,3,4-tetrazine-1,3,7-trioxide(FTTO-β)[J]. Journal of Molecular Modelling,2014, 20(12):2516-1-2516-10."
+        ],
+        [
+          "[21] Wenyan Shi, Mingzhu Xia*, Wu Lei, Fengyun Wang. Solvent effect on the crystal morphology of 2,6-diamino-3,5-dinitropyridine-1-oxide: A molecular dynamics simulation study[J]. Journal of Molecular Graphics and Modelling, 2014, 50: 71-77."
+        ],
+        [
+          "[22] Wenyan Shi, Mingzhu Xia*, Wu Lei, Fengyun Wang. Molecular Dynamics Simulation of polyether polyamino methylene phosphonates as an inhibitor of anhydrite crystal[J].Desalination, 322(2013):137-143."
+        ],
+        [
+          "[23] Gang Chen, Mingzhu Xia, Wu Lei, Fengyun Wang, Xuedong Gong. A study of the solvent effect on the morphology of RDX crystal by molecular modeling method[J]. Journal of Molecular Modeling. 2013, 19(12): 5397–5406."
+        ],
+        [
+          "[24] 石文艳，王风云，夏明珠*，雷武. 2,6-二氨基-3,5-二硝基吡啶-1-氧化物晶体形貌的MD模拟[J].含能材料，2016，24(1): 19~26."
+        ],
+        [
+          "[25] Tahir Muhmood a, Mingzhu Xia a,⇑, Wu Lei a, Fengyun Wang a,⇑, Amjad Mahmood.Fe-ZrO2 imbedded graphene like carbon nitride for acarbose (ACB)photo-degradation intermediate study.Advanced Powder Technology 29 (2018) 3233–3240"
+        ],
+        [
+          "[26] Tahir Muhmood, Mingzhu Xia?, Wu Lei, Fengyun Wang?.Under vacuum synthesis of type-I heterojunction between red phosphorusand graphene like carbon nitride with enhanced catalytic, electrochemicaland charge separation ability for photodegradation of an acute toxicitycategory-III compound.Applied Catalysis B: Environmental 238 (2018) 568–575"
+        ],
+        [
+          "[27] Youliang Wang, Mingzhu Xia,* Kebin Li, Xinlin Shen, Tahir Muhanmood and Fengyun Wang.* Facile solvothermal synthesis of a high-efficiency CNNs/Ag/AgCl plasmonic photocatalyst【J】Phys.Chem.Chem.Phys.,2016, 18, 27257"
+        ],
+        [
+          "[28] Jianzhe Ma, Yang Lei, Muhammad Asim Khan, Fengyun Wang ?, Yuting Chu, Wu Lei, Mingzhu Xia ?, Sidi Zhu.Adsorption properties, kinetics & thermodynamics of tetracycline oncarboxymethyl-chitosan reformed montmorillonite.International Journal of Biological Macromolecules 124 (2019) 557–567"
+        ],
+        [
+          "[29] Along Wang, Yuting Chu, Tahir Muhmood, Mingzhu Xia,* Ying Xu, Lei Yang, Wu Lei,and Fengyun Wang*.Adsorption Properties of Pb2+ by Amino Group’s FunctionalizedMontmorillonite from Aqueous Solutions.. Chem. Eng. Data 2018, 63, 2940−2949"
+        ],
+        [
+          "[30] Ying Xu, Muhammad Asim Khan, Fengyun Wang?, Mingzhu Xia?, Wu Lei.Novel multi amine-containing Gemini surfactant modi?ed montmorilloniteas adsorbents for removal of phenols.Applied Clay Science 162 (2018) 204–213"
+        ],
+        [
+          "[31] Muhammad Asim Khan, Sadaf Mutahir, Fengyun Wang?, Wu Lei, Mingzhu Xia?, Sidi Zhu.Facile one-step economical methodology of metal free g-C3N4 synthesis withremarkable photocatalytic performance under visible light to degrade trans"
+        ],
+        [
+          "resveratrol.Journal of Hazardous Materials 367 (2019) 293–303"
+        ],
+        [
+          "[32] Muhammad Asim Khana, Sadaf Mutahira, Fengyun Wanga,?, Jin-Wei Zhoub, Wu Leia,Mingzhu Xiaa,?Facile synthesis of CNS/TNS sensitized with Cu biphenylamine frameworks for remarkable photocatalytic activity for organic pollutants degradation"
+        ],
+        [
+          "and bacterial inactivation.Solar Energy 186 (2019) 204–214"
+        ],
+        [
+          "[33] Hongjing Zhen, Muhammad Asim Khan, Mingzhu Xia?, Wu Lei, Fengyun Wang?Controllable synthesis of ?ower-root shaped Bi2O3/Bi2MoO6heterostructures as an e?cient photocatalyst under visible light irradiationJournal of Photochemistry & Photobiology A: Chemistry 372 (2019) 78–88"
+        ],
+        [
+          "[34] Sidi Zhu, Mingzhu Xia?, Yuting Chu, Muhammad Asim Khan, Wu Lei, Fengyun Wang?,Tahir Muhmood, AlongWang.Adsorption and Desorption of Pb(II) on L-Lysine Modi?ed Montmorilloniteand the simulation of Interlayer StructureApplied Clay Science 169 (2019) 40–47"
+        ],
+        [
+          "[35] Xiaoya Wang · Muhammad Asim Khan · Mingzhu Xia* · Sidi Zhu · Wu Lei · Fengyun Wang*.Synthesis of RGO and g-C3N4 hybrid with WO3/Bi2WO6 to boost degradation of nitroguanidine under visible light irradiation.Journal of Materials Science: Materials in Electronics (2019) 30:5503–5515"
+        ],
+        [
+          "[36] Juan Zhang & Muhammad Asim Khan & Mingzhu Xia* & Abdelnasir Mahmoud Abdo & Wu Lei & Chuan Liao&"
+        ],
+        [
+          "Fengyun Wang*.Facile hydrothermal synthesis of magnetic adsorbent CoFe2O4/MMTto eliminate antibiotics in aqueous phase: tetracycline and ciprofloxacinEnvironmental Science and Pollution Research (2019) 26:215–226"
+        ],
+        [
+          "[37] Pingping Li, Muhammad Asim Khan, Mingzhu Xia**, Wu Lei, Sidi Zhu, Fengyun Wang∗E?cient preparation and molecular dynamic (MD) simulations of Gemini surfactant modi?ed layered montmorillonite to potentially remove"
+        ],
+        [
+          "emerging organic contaminants from wastewater.Ceramics International 45 (2019) 10782–10791"
+        ],
+        [
+          "[38] Pingping Li, Hongling Zhang, Mingzhu Xia**, Fengyun Wang, Sidi Zhu, Wu Lei.The synergistic effect and microscopic mechanism of co-adsorption of three emerging contaminants and copper ion on gemini surfactant modified"
+        ],
+        [
+          "montmorillonite.Ecotoxicology and Environmental Safety 184 (2019) 109610"
+        ],
+        [
+          "[39] Yuting Chu, Muhammad Asim Khan, Fengyun Wang, Mingzhu Xia* , Wu Lei, Sidi Zhu. Kinetics and equilibrium isotherms of adsorption of Pb(II) and Cu(II)onto raw and arginine-modi?ed montmorillonite. Advanced Powder Technology 30 (2019) 1067–1078"
+        ],
+        [
+          "[40] Muhammad Asim Khan, Sadaf Mutahir, Fengyun Wang?, Wu Lei, Mingzhu Xia?, Sidi Zhu.Facile one-step economical methodology of metal free g-C3N4 synthesis with remarkable photocatalytic performance under visible light to degrade transresveratrol.Journal of Hazardous Materials 367 (2019) 293–303"
+        ],
+        [
+          "[41] Muhammad Asim Khana, Sadaf Mutahira, Fengyun Wanga,?, Jin-Wei Zhoub, Wu Lei,Mingzhu Xiaa,?Facile synthesis of CNS/TNS sensitized with Cu biphenylamine frameworksfor remarkable photocatalytic activity for organic pollutants degradation"
+        ],
+        [
+          "and bacterial inactivation.Solar Energy 186 (2019) 204–214"
+        ],
+        [
+          "[42] Lin Dong, Sidi Zhu, Mingzhu Xia?, Yuting Chu, Fengyun Wang?, Wu Lei.Molecular dynamics simulations of the binging a?nity of 1-hydroxyethane-1, 1-diphosphonic acid (HEDP) with nano-hydroxyapatite and the uptake of"
+        ],
+        [
+          "Cu2+ by HEDP-HAP hybrid systems.Journal of Hazardous Materials 383 (2020) 121206"
+        ],
+        [
+          "[43] Yuting Chu, Sidi Zhu, Fengyun Wang,* Wu Lei, Mingzhu Xia,* and Chuan Liao. Tyrosine-Immobilized Montmorillonite: An E?cient Adsorbent for Removal of Pb2+ and Cu2+ from Aqueous Solution. J. Chem. Eng. Data 2019, 64, 8, 3535-3546"
+        ],
+        [
+          "[44] Chenlu Fu , Hongling Zhang , Mingzhu Xiaa,∗∗, Wu Lei , Fengyun Wang,∗∗∗ The single/co-adsorption characteristics and microscopic adsorption mechanism of biochar-montmorillonite composite adsorbent for pharmaceutical emerging organic contaminant atenolol and lead ions .Ecotoxicology and Environmental Safety 187 (2020) 109763"
+        ],
+        [
+          "[45] Jianzhe Ma, Muhammad Asim Khan, Mingzhu Xia ?, Chenlu Fu, Sidi Zhu, Yuting Chu, Wu Lei, Fengyun Wang ?Effective adsorption of heavy metal ions by sodium lignosulfonate reformed montmorillonite.International Journal of Biological Macromolecules 138 (2019) 188–197"
+        ],
+        [
+          "[46] Yuting Chu, Muhammad Asim Khan, Sidi Zhu,a Mingzhu Xia,* Wu Lei, Fengyun Wanga* and Ying Xu. modification of organo-montmorillonite with Gemini surfactant containing four ammonium cations: molecular dynamics (MD) simulations and adsorption capacity for copper ions. J Chem Technol Biotechnol 2019; 94: 3585–3594"
+        ],
+        [
+          "[47] Xia Wan, Muhammad Asim Khan, Fengyun Wang∗, Mingzhu Xia∗, Wu Lei, Sidi Zhu, Chenlu Fu, Yong Ding.Facile synthesis of protonated g-C3N4 and acid-activated montmorillonite composite with efficient adsorption capacity for PO4 3− and Pb(II) . Chemical Engineering Research and Design 1 5 2 ( 2 0 1 9 ) 95–105"
+        ],
+        [
+          "[48] Monaam Ben Ali , Fengyun Wang ,⇑ , Rabah Boukherroub b , Wu Lei a , Mingzhu Xia a,⇑ acid-doped polyaniline nanofibers-clay mineral for efficient adsorption of copper (II) ions. Journal of Colloid and Interface Science 553 (2019) 688–698"
+        ],
+        [
+          "[49] Monaam Ben Ali, Fengyun Wang, Rabah Boukherroub, Mingzhu Xia.High performance of phytic acid-functionalized spherical poly-phenylglycine particles for removal of heavy metal ions. Applied Surface Science https://doi.org/10.1016/j.apsusc.2020.146206"
+        ],
+        [
+          "[50] Hongling Zhang, Jianzhe Ma, Fengyun Wang, Yuting Chu, Lei Yang, Mingzhu Xia*. Mechanism of carboxymethyl chitosan hybrid montmorillonite and adsorption of Pb(II) and Congo red by CMC-MMT organic-inorganic hybrid composite.International Journal of Biological Macromolecules 149 (2020) 1161–1169"
+        ],
+        [
+          "[51] Zahira Bano , R.M. Yousaf Saeed , Sidi Zhu , MingZhu Xia **, Shuai Mao , Wu Lei ,"
+        ],
+        [
+          "Fengyun Wang *. CuS nanospheres decorated rGO aerogel for high photocatalytic activity towards Cr(VI) and organic pollutants.Chemosphere 246 (2020) 125846"
+        ],
+        [
+          "[52] Yuting Chu, Sidi Zhu, Mingzhu Xia,⇑, Fengyun Wang,⇑, Wu Lei-montmorillonite composite – A novel material for ef?cient adsorption of lead ions.Advanced Powder Technology,33(2020)"
+        ],
+        [
+          "[53] Sidi Zhu, Muhammad Asim Khan, Fengyun Wang, Zahira Bano, Mingzhu Xia.Rapid Removal of Toxic Metals Cu2+ and Pb2+ by Amino Trimethylene Phos-phonic Acid Intercalated Layered Double Hydroxide: A Combined Experimen-"
+        ],
+        [
+          "tal and DFT study. Chemical Engineering Journal. 392(2020)123711 https://doi.org/10.1016/j.cej.2019.123711"
+        ],
+        [
+          "[54] Yuting Chu,†,‡ Muhammad Asim Khan,‡ Mingzhu Xia,*,‡ Wu Lei,‡ Fengyun Wang,*,‡ and Sidi ZhuSynthesis and Mechanism of Adsorption Capacity of Modi?ed Montmorillonite with Amino Acids for 4?Acetaminophenol Removal"
+        ],
+        [
+          "from Wastewaters.J. Chem. Eng. Data 64(2019)708-717"
+        ],
+        [
+          "[55] Yuting Chua,b, Muhammad Asim Khanb,∗, Mingzhu Xiab, Wu Leib,Fengyun Wangb,∗, Sidi Zhub, Xin YanaSynthesis and micro-mechanistic studies of histidine modi?ed montmorillonite for lead(II) and"
+        ],
+        [
+          "copper(II) adsorption from wastewater.Chemical Engineering Research and Design 1 5 7 ( 2 0 2 0 ) 142–152"
+        ],
+        [
+          "[56] Xiaojie Fang, Sidi Zhu, Jianzhe Ma, Fengyun Wang*, Haihua Xu, Mingzhu Xia*The facile synthesis of zoledronate functionalized hydroxyapatite amorphous hybrid nanobiomaterial and its excellent removal performance"
+        ],
+        [
+          "on Pb2+ and Cu2+.Journal of Hazardous Materials 392 (2020) 122291"
+        ],
+        [
+          "[57] Yuting Chu, Sidi Zhu, Fengyun Wang,* Wu Lei, Mingzhu Xia,* and Chuan Liao-Immobilized Montmorillonite: An E?cient Adsorbent for Removal of Pb2+ and Cu2+ from Aqueous Solution.J. Chem. Eng. Data 2019, 64, 3535−3546"
+        ],
+        [
+          "[58] Xin Lu1 | Fengyun Wang1 | Wu Lei2 | Mingzhu Xia2*.The synthesis and modification of highly fluorescent carbon quantum dots for reversible detection of water-soluble phosphonate-1-hydroxyethane-1,1-diphosphonic acid by fluorescence spectroscopy.Luminescence,DOI: 10.1002/bio.3935"
+        ],
+        [
+          "[59] Zahira Banoa, Shuakat Ali Mazarib, R.M. Yousaf Saeeda, Muhammad Amjad Majeeda,Mingzhu Xiaa,*, Abdul Qayoom Memonb, Rashid Abrob,*, Fengyun Wanga.Water decontamination by 3D graphene based materials: A review.Journal of Water Process Engineering 36 (2020) 101404"
+        ],
+        [
+          "[60] Jianzhe Ma, Mingzhu Xia*, Sidi Zhu, Fengyun Wang.A new alendronate doped HAP nanomaterial for Pb2+, Cu2+ and Cd2+e?ect absorption.Journal of Hazardous Materials 400 (2020) 123143"
+        ],
+        [
+          "[61] Haihua Xu & Xinlin Shen & Muhammad Asim Khan &Fengyun Wang & Wu Lei & Mingzhu Xia.Facile synthesis of rock-like Ag2ZrO3 decorated with TiO2 nanoparticles heterostructures with highly enhanced visible-light photocatalytic properties.J Nanopart Res (2020) 22:60 https://doi.org/10.1007/s11051-020-4768-y"
+        ],
+        [
+          "[62] Hongling Zhang, Jianzhe Ma b, Fengyun Wang, Yuting Chu, Lei Yang, Mingzhu Xia*.Mechanism of carboxymethyl chitosan hybrid montmorillonite and adsorption of Pb(II) and Congo red by CMC-MMT organic-inorganichybrid composite.International Journal of Biological Macromolecules 149 (2020) 1161–1169"
+        ],
+        [
+          "[63] Hongling Zhang,⇑, Jianzhe Ma, Mingxing Shi b, Mingzhu Xia,⇑, Fengyun Wang⇑, Chenlu Fu.Adsorption of two b-blocker pollutants on modi?ed montmorillonite with environment-friendly cationic surfactant containing amide group:"
+        ],
+        [
+          "Batch adsorption experiments and Multiwfn wave function analysis.Journal of Colloid and Interface Science 590 (2021) 601–613"
+        ],
+        [
+          "[64] Wenyan Shi*, Mingzhu Xia b,*, Fengyun Wang b,*, Lin Dong b, Sidi Zhu b Efficient absorption properties of surface grafted HEDP-HAP composites for Pb2+ and Cu2+: Experimental study and visualization study of interaction"
+        ],
+        [
+          "based on Becke surface analysis and independent gradient model. Journal of Hazardous Materials 401 (2021) 123748"
+        ],
+        [
+          "[65] Xin Lu, Negar Javanmardi, Fengyun Wang *, Mingzhu Xia **The ratiometric detection and mechanism of three typical phosphonates by quercetin-based fluorescent probe with low detection limits.Journal of Luminescence 231 (2021) 117778"
+        ],
+        [
+          "[66] Hongling Zhang, Feng Zhao, Mingzhu Xia *, Fengyun Wang.Microscopic adsorption mechanism of montmorillonite for common ciprofloxacin emerging contaminant: Molecular dynamics simulation and Multiwfn wave function analysis. Colloids and Surfaces A: Physicochemical and Engineering Aspects 614 (2021) 126186"
+        ],
+        [
+          "[67] Wenyan Shi*, Yuting Chu, Mingzhu Xia *, Fengyun Wang*, Chenlu Fu.The adsorption performance and micro-mechanism of MoS2/ montmorillonite composite to atenolol and acebutolol: Adsorption experiments and a novel visual study of interaction.Ecotoxicology and Environmental Safety 213 (2021) 111993"
+        ],
+        [
+          "[68] Haihua Xu , Sidi Zhu , Mingzhu Xia *, Fengyun Wang .Rapid and efficient removal of diclofenac sodium from aqueous solution via ternary core-shell CS@PANI@LDH composite: Experimental and adsorption mechanism study. Journal of Hazardous Materials 402 (2021) 123815"
+        ],
+        [
+          "[69] Sidi Zhu , Muhammad Asim Khan , Fengyun Wang *, Zahira Bano , Mingzhu Xia *.Exploration of adsorption mechanism of 2-phosphonobutane-1,2,4-tricar-boxylic acid onto kaolinite and montmorillonite via batch experiment and theoretical studies .Journal of Hazardous Materials 403 (2021) 123810"
+        ],
+        [
+          "[70] Hongling Zhang & Mingxing Shi & Mingzhu Xia & FengyunWang & Feng Zhao.The Adsorption Mechanism of Montmorillonite for Different Tetracycline Species at Different pH Conditions: the Novel Visual Analysis of Intermolecular"
+        ],
+        [
+          "Interactions. Water Air Soil Pollut (2021) 232: 65"
+        ],
+        [
+          "[71] Xuexin Zhang1 & Mingzhu Xia1 & Fengyun Wang1 & Wu Lei. CuO/MoS2 composites: a novel photocatalyst for photocatalytic degradation of organic dyes under visible light. https://doi.org/10.1007/s11581-020-03749-5 Ionics (2020) 26:6359–6369"
+        ],
+        [
+          "[72] Hongling Zhang, Mingxing Shi, Jianzhe Ma , Mingzhu Xia ?, Fengyun Wang?, Chuan Liao. The interaction and mechanism between threonine-montmorillonite composite and Pb2+ or Cu2+: Experimental study and theory calculation .Journal of Molecular Liquids 326 (2021) 115243."
+        ],
+        [
+          "[73] Hongling Zhang a,⇑, Haihua Xu b, Mingzhu Xia b,⇑, Fengyun Wang b,⇑, Xia Wan bThe adsorption and mechanism of benzothiazole and 2-ydroxybenzothiazole onto a novel ampholytic surfactant modified montmorillonite: Experimental and theoretical study. Advanced Powder Technology xxx (2021) xxx https://doi.org/10.1016/j.apt.2021.02.022"
+        ],
+        [
+          "[74] Xin Lu, Negar Javanmardi, Fengyun Wang *, Mingzhu Xia *The ratiometric detection and mechanism of three typical phosphonates by quercetin-based fluorescent probe with low detection limits. Journal of Luminescence 231 (2021) 117778"
+        ],
+        [
+          "[75] Hongling Zhang, Mingzhu Xia*, Fengyun Wang*, Pingping Li, Mingxing Shi.Adsorption properties and mechanism of montmorillonite modified by Two Gemini surfactants with different chain lengths for three benzotriazole emerging contaminants：experimental and theoretical study.Applied clay science, 2021, 32(4): 1219-1232."
+        ],
+        [
+          "[76] Shi, W. , Chu, Y. , Xia, M. , Wang, F. , & Fu, C. . (2021). The adsorption performance and micro-mechanism of mos2/montmorillonite composite to atenolol and acebutolol: adsorption experiments and a novel visual study of interaction. Ecotoxicology and Environmental Safety, 213, 111993."
+        ],
+        [
+          "[77] Zhang, H. , Zhao, F. , Xia, M. , & Wang, F. . (2021). Microscopic adsorption mechanism of montmorillonite for common ciprofloxacin emerging contaminant: molecular dynamics simulation and multiwfn wave function analysis. Colloids and Surfaces A Physicochemical and Engineering Aspects, 614, 126186."
+        ],
+        [
+          "[78] Mao S, Liu C, Xia M, et al. Construction of a Z-scheme 1D/2D FeV3O8/g-C3N4 composite for ibuprofen degradation: mechanism insight, theoretical calculation and degradation pathway[J]. Catalysis Science & Technology, 2021, 11(10): 3466-3480."
+        ],
+        [
+          "[79] Xu H, Zhu S, Xia M, et al. Rapid and efficient removal of diclofenac sodium from aqueous solution via ternary core-shell CS@PANI@LDH composite: experimental and adsorption mechanism study[J]. Journal of Hazardous Materials, 2021, 402: 123815."
+        ],
+        [
+          "[80] Mao S, Ning S, Zhang X, et al. The enhanced photocatalytic activity of ultrasonic spray reduction of silver nanoclusters over lamellar graphite carbon nitride: Interface reaction, theoretical calculation and degradation pathway[J]. Advanced Powder Technology, 2021, 32(5): 1641-1652."
+        ],
+        [
+          "[81] Zhang H, Ma J, Shi M, et al. Adsorption of two β-blocker pollutants on modified montmorillonite with environment-friendly cationic surfactant containing amide group: Batch adsorption experiments and Multiwfn wave function analysis[J]. Journal of Colloid and Interface Science, 2021, 590: 601-613."
+        ],
+        [
+          "[82] Li Y, Shi M, Xia M, et al. The enhanced adsorption of Ampicillin and Amoxicillin on modified montmorillonite with dodecyl dimethyl benzyl ammonium chloride: Experimental study and density functional theory calculation[J]. Advanced Powder Technology, 2021, 32(10): 3465-3475."
+        ],
+        [
+          "[83] Liu C, Mao S, Shi M, et al. Peroxymonosulfate activation through 2D/2D Z-scheme CoAl-LDH/BiOBr photocatalyst under visible light for ciprofloxacin degradation[J]. Journal of Hazardous Materials, 2021, 420: 126613."
+        ],
+        [
+          "[84] Qiang H, Xia M, Wang F, et al. The highly specific detection and mechanism of Cu-MOF-74 fluorescent probe to amino trimethylene phosphonic acid: Experimental study and theoretical calculation of quantum chemistry[J]. Journal of Molecular Liquids, 2021, 341: 117442."
+        ],
+        [
+          "[85] Zhu S, Chen Y, Khan M A, et al. In-depth study of heavy metal removal by an etidronic acid-functionalized layered double hydroxide[J]. ACS Applied Materials & Interfaces, 2022, 14(5): 7450-7463."
+        ],
+        [
+          "[86] Yan Y, Chu Y, Khan M A, et al. Facile immobilization of ethylenediamine tetramethylene-phosphonic acid into UiO-66 for toxic divalent heavy metal ions removal: An experimental and theoretical exploration[J]. Science of The Total Environment, 2022, 806: 150652."
+        ],
+        [
+          "[87] Xu H, Zhu S, Xia M, et al. Three-dimension hierarchical composite via in-situ growth of Zn/Al layered double hydroxide plates onto polyaniline-wrapped carbon sphere for efficient naproxen removal[J]. Journal of Hazardous Materials, 2022, 423: 127192."
+        ],
+        [
+          "[88] Liu C, Mao S, Wang H, et al. Peroxymonosulfate-assisted for facilitating photocatalytic degradation performance of 2D/2D WO3/BiOBr S-scheme heterojunction[J]. Chemical Engineering Journal, 2022, 430: 132806."
+        ],
+        [
+          "[89] Mao S, Liu C, Wu Y, et al. Porous P, Fe-doped g-C3N4 nanostructure with enhanced photo-Fenton activity for removal of tetracycline hydrochloride: Mechanism insight, DFT calculation and degradation pathways[J]. Chemosphere, 2022, 291: 133039."
+        ],
+        [
+          "[90] Zhu S, Khan M A, Kameda T, et al. New insights into the capture performance and mechanism of hazardous metals Cr3+ and Cd2+ onto an effective layered double hydroxide based material[J]. Journal of Hazardous Materials, 2022, 426: 128062."
+        ],
+        [
+          "[91] Ma J, Xia M, Belver C, et al. A facile synthesis of ibandronate modified hydroxyapatite renewable nanomaterials for simultaneous removal of Cu2+/Pb2+ and chlortetracycline: Experimental design and adsorption mechanism study[J]. Journal of Cleaner Production, 2022: 132173."
+        ],
+        [
+          "[92] Hong X, Zhu S, Xia M, et al. Investigation of the efficient adsorption performance and adsorption mechanism of 3D composite structure La nanosphere-coated Mn/Fe layered double hydrotalcite on phosphate[J]. Journal of Colloid and Interface Science, 2022, 614: 478-488."
+        ],
+        [
+          "[93] Xie X, Feng S, Lei W, et al. The facile detection and micromechanism of ATMP and DTPMP by fluorescence sensor based on nitrogen-doped carbon nanomaterials[J]. Dyes and Pigments, 2022: 110659."
+        ],
+        [
+          "[94] Zhao Z, Zhang X, Ruan D, et al. Efficient removal of heavy metal ions by diethylenetriaminepenta (methylene phosphonic) acid-doped hydroxyapatite[J]. Science of The Total Environment, 2022, 849: 157557."
+        ],
+        [
+          "[95] Liu C, Mao S, Shi M, et al. Enhanced photocatalytic degradation performance of BiVO4/BiOBr through combining Fermi level alteration and oxygen defect engineering[J]. Chemical Engineering Journal, 2022, 449: 137757."
+        ],
+        [
+          "[96] Xu H, Zhu S, Lu K, et al. Preparation of hierarchically floral ZIF-8 derived carbon@ polyaniline@Ni/Al layered double hydroxides composite with outstanding removal phenomenon for saccharin[J]. Chemical Engineering Journal, 2022, 450: 138127."
+        ],
+        [
+          "[97] Mao S, Zhao P, Wu Y, et al. Promoting charge migration of Co(OH)2/g-C3N4 by hydroxylation for improved PMS activation: Catalyst design, DFT calculation and mechanism analysis[J]. Chemical Engineering Journal, 2023, 451: 138503."
+        ],
+        [
+          "[98] Yu Tao, Baogang Yang, Fengyan Wang, Yanghao Yan, Xianyong Hong, Haihua Xu, Mingzhu Xia, Fengyun Wang. Green synthesis of MOF-808 with modulation of particle sizes and defects for efficient phosphate sequestration, Separation and Purification Technology 300 (2022) 121825"
+        ],
+        [
+          "[99] Mingxing Shi, Guangwei Ji, Xiangjing Cui, Chun Liu, Xianyong Hong, Zhoutian Ding, Hua Qiang, Fengyun Wang, Mingzhu Xia. Simple control of carbon mass loading in capacitive deionization for efficient deionized water production, Separation and Purification Technology 301 (2022) 121962"
+        ],
+        [
+          "[100] Wu, Y., Mao, S., Liu, C., Pei, F., Wang, F., & Hao, Q., et al. (2021). Enhanced Degradation of Chloramphenicol through Peroxymonosulfate and Visible Light over Z-scheme Photocatalysts: Synergetic Performance and Mechanism Insights. Journal of Colloid and Interface Science 608 (2022) 322–333."
+        ],
+        [
+          "[101] Hua Qiang , Fengyun Wang *, Mingzhu Xia *, Wu Lei , Xia Wan.The removal of benzothiazole by combined"
+        ],
+        [
+          "inorgano-organo-montmorillonite modified with hydroxyl iron pillar and cationic panthenol intercalation: Experimental study and Multiwfn wavefunction analysis.Colloids and Surfaces A: Physicochemical and Engineering Aspects 626 (2021) 127025"
+        ],
+        [
+          "[102] Peisen Huang, Kai Yan, Xianyong Hong, Mingzhu Xia ⇑, Fengyun Wang.Construction of the composites of nitrogen and sulfur-doped porous carbon and layered double hydroxides and the synergistic removal of heavy metal pollutants.Advanced Powder Technology 33 (2022) 103824"
+        ],
+        [
+          "[103] Mingxing Shi a, Hua Qiang a, Chunyu Chen b, Zahira Bano a, Fengyun Wang a,*, Mingzhu Xia a,*,Wu Lei.Construction and evaluation of a novel three-electrode capacitive deionization system with high desalination performance.Separation and Purification Technology 273 (2021) 118976"
+        ],
+        [
+          "[104] Chao Ding , Mingzhu Xia * , Fengyun Wang * , Wu Lei , Yue Ni The sensitive detection and mechanism of Fe-3,5-dimethyl pyrazole fluorescent sensor to diethylenetriamine pentamethylene phosphonic acid: Experimental study and quantum chemical calculation. Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy,281(2022)121623"
+        ],
+        [
+          "[105] Ciyang Zhang a, Xingen Xie a,b, Shasha Feng a, Wu Lei a,*, Mingzhu Xia a,*, Fengyun Wang a,*,Hualai Wang.Sensitive fluorescent detection and micromechanism of Mn-doped CuS probe for oxytetracycline hydrochloride.Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy,284(2023)121768"
+        ],
+        [
+          "[106] Kai Yan a,b, Peisen Huang a, Mingzhu Xia a,*, Xingen Xie b,*, Lin Sun b, Wu Lei a, Fengyun Wang a.An efficient Two-Chamber Electrodeposition-Electrodialysis combination craft for nickel recovery and phosphorus removal from spent electroless"
+        ],
+        [
+          "nickel plating bath.Separation and Purification Technology 295 (2022) 121283"
+        ],
+        [
+          "[107] Yanru Zhang , Mingzhu Xia *, Fengyun Wang *, Jianzhe Ma.Experimental and theoretical study on the adsorption mechanism of Amino trimethylphosphate (ATMP) functionalized hydroxyapatite on Pb (II) and Cd (II).Colloids and Surfaces A: Physicochemical and Engineering Aspects 626 (2021) 127029"
+        ],
+        [
+          "[108] Xianyong Hong a, Mingzhu Xia a,⇑, Mingxing Shi a, Chun Liu a, Yanghao Yan a, Yu Tao a, Yongqiang Zhang b,"
+        ],
+        [
+          "Yulei Zhang b, Ping Du a, Fengyun Wanga,⇑.Investigation of the adsorption performance and mechanism of"
+        ],
+        [
+          "2-mercaptoethane sulfonic acid intercalated modified layered double hydroxide on heavy metal ions.Journal of Colloid and Interface Science 629 (2023) 948–959"
+        ],
+        [
+          "【109】Yanghao Yan a, Yeming Zhao b, Chunxiang Gong b, Yu Tao a, Keren Lu a, Xianyong Hong a,Mingzhu Xia a,*, Fengyun Wang a,*.In-situ growth of 2D magnesium hydroxide on zirconium-based metal organic frameworks for phosphate removal: An experimental and theoretical exploration of adsorption behavior.Separation and Purification Technology 304 (2023) 122289"
+        ],
+        [
+          "[110] Hua Qiang , Mingxing Shi , Fengyun Wang *, Mingzhu Xia.Green synthesis of high N-doped hierarchical porous carbon nanogranules with ultra-high specific surface area and porosity for capacitive deionization.Separation and Purification Technology 308 (2023) 122918"
+        ],
+        [
+          "[111]Keren Lu, Chenglong Chen, Yi Wu, Cai Liu, Juanjuan Song, Haiyan Jing, Peng Zhao, BVersatile 1, 3-dimethyl-2-imidazolidinone electrolyte additive: Enables extremely long life zinc metal batteries with different substratesoyuan.Chemical Engineering Journal 457 (2023) 141287 ."
+        ],
+        [
+          "[112] Jianzhe Ma a, Mingzhu Xia a,**, Carolina Belver b, Yanru Zhang a, Fengyun Wang a,*.A facile synthesis of ibandronate modified hydroxyapatite renewable nanomaterials for simultaneous removal of Cu2+/Pb2+ and chlortetracycline: Experimental design and adsorption mechanism study.Journal of Cleaner Production 361 (2022) 132173"
+        ],
+        [
+          "[113] Keren Lu a, Zhiren Zhao a, Jin Cui b, Cuiyun Bai b, Hongling Zhang c,*, Xuetao Zhao b,Fengyun Wang a,*, Mingzhu Xia a,*, Yanru Zhang.The immobilization of Sr(ll) and Co(ll) via magnetic easy-separation organophosphonate-hydroxyapatite hybrid nanoparticles.Separation and Purification Technology 315 (2023) 123750"
+        ],
+        [
+          "[114] M Shi, X Hong, C Liu, H Qiang, F Wang, M Xia. Green double organic salt activation strategy for one-step synthesis of N-doped 3D hierarchical porous carbon for capacitive deionization[J]. Chemical Engineering Journal. 2023, 453:139764"
+        ],
+        [
+          "[115] M Shi, K Lu, X Hong, H Qiang, C Liu, Z Ding，F Wang, M Xia. High-yield green synthesis of N-doped hierarchical porous carbon by nitrate-mediated organic salt activation strategy for capacitive deionization: universality and commerciality[J]. Chemical Engineering Journal. 2023, 471:144465"
+        ],
+        [
+          "[116] M Shi1, K Lu1, H Jia, X Hong, H Qiang, C Liu, Z Ding, F Wang, M Xia. 3D-Printed river-type thick carbon electrodes for docking possible practical application-level capacitive deionization[J]. Science of the Total Environment. 2023, 904:167339"
+        ],
+        [
+          "[117] M Shi1, X Liu1, H Jia, F Wang, M Xia. Activation-self-activation craft for one-step synthesis of GO-inbuilt mesopore-dominated N-doped hierarchical porous carbon in capacitive deionization capture of Ni(II)[J]. Separation and Purification Technology. 2024, 330: 125354"
+        ],
+        [
+          "[118] Hong X, Shi M, Li L, Ding Z, Zhao Z, Du P, Xia M, Wang F. α-Fe2O3 nanorods on CoFe-LDH@MX via interfacial interactions for Congo red removal: Experimental and mechanistic studies [J]. Journal of Environmental Chemical Engineering, 2024, 12: 113059"
+        ],
+        [
+          "[119] Hong X, Shi M, Ding Z, Ding C, Du P, Xia M, Wang F. Unveiling glutamic acid-functionalized LDHs: understanding the Cr(VI) removal mechanism from microscopic and macroscopic view point [J]. Physical Chemistry Chemical Physics, 2023, 25(35): 23519-23529."
+        ],
+        [
+          "[120] Hong X, Ding C, Shi M, Ding Z, Du P, Xia M, Wang F. Easy separation dual-function Cu2O@LDH@Fe3O4 adsorbent for the removal of Cr(VI) under dark conditions: Experimental and mechanistic study [J]. Separation and Purification Technology, 2024, 332: 125734."
+        ],
+        [
+          "[121] Zhiren Zhao , Zhongtian Dong , Fenghe Wang , Fengyun Wang , Mingzhu Xia.Innovative strategy of turning waste into treasure: High-efficiency adsorption of heavy metals pollutants by modified amorphous calcium phosphate prepared with phosphogypsum waste.Journal of Environmental Chemical Engineering 12 (2024) 112994"
+        ],
+        [
+          "[122] Chun Liu a, Zhoutian Ding a, Mingxing Shi a, Dongting Wang b, Qun Chen c,*, Mingzhu Xia a,*,Fengyun Wang.Dependence of superoxide radical generation on peroxymonosulfate under visible light: Enrofloxacin degradation and mechanism insight.Chemical Engineering Journal 485 (2024) 149721"
+        ],
+        [
+          "[123] Huijuan Jia , Haihua Xu , Mingxing Shi , Keren Lu , Yu Tao , Mingzhu Xia *, Fengyun Wang.Construction of ACNF/Polypyrrole/MIL-100-Fe composites with exceptional removal performance for ceftriaxone and indomethacin"
+        ],
+        [
+          "inspired by “Ecological Infiltration System”Journal of Colloid and Interface Science 650 (2023) 1152–1163"
+        ],
+        [
+          "[124] Huijuan Jia , Haihua Xu , Mingxing Shi , Yanghao Yan , Keren Lu , Mingzhu Xia *, Fengyun Wang.Manufacture of mirco-meso-macroporous ACNF/PANI/MIL-101(Cr)-NH2 composites with exceptional adsorption phenomenon for indomethacin.Separation and Purification Technology 325 (2023) 124652"
+        ],
+        [
+          "[125] Zhoutian Ding a,1, Chun Liu a,1, Baogang Yang b, Chao Ding a, Shuai Mao a, Mingxing Shi a, Xianyong Hong a, Fengyun Wang a,*, Mingzhu Xia a,*The efficient degradation of high concentration phenol by Nitrogen-doped perovskite La2CuO4 via catalytic wet air oxidation: Experimental study and DFT calculation.Separation and Purification Technology 322 (2023) 124310"
+        ],
+        [
+          "[126] Shuai Mao a,d,1, Guoying Yao b,1, Peng Liu c, Chun Liu a, Yi Wu a, Zhoutian Ding a, Chao Ding a, Mingzhu Xia a,*, Fengyun Wang a.Construction of an enhanced built-in electric field in S-doped g-C3N4/NiCo2O4 for boosting peroxymonosulfate activation.Chemical Engineering Journal 470 (2023) 144250"
+        ],
+        [
+          "[127] Yanghao Yan a, Baogang Yang b, Guangwei Ji b, Keren Lu a, Zhiren Zhao a, Hongling Zhang c,*,"
+        ],
+        [
+          "Mingzhu Xia a,*, Fengyun Wang.Tunable zirconium-based metal organic frameworks synthesis for dibutyl phthalate efficient removal: An investigation of adsorption mechanism on macro and micro scale.Journal of Colloid and Interface Science 650 (2023) 222–235"
+        ],
+        [
+          "[128] Muhammad Akram a, Seerat Ul Ain Bhutto b, Sikandar Aftab c, Fengyun Wang a, Xing Xu d, Mingzhu Xia a,*,1.Ruthenium based with carbon supported catalysts for the catalytic transfer hydrogenation of furfural: A review.Nano Energy 117 (2023) 108808"
+        ],
+        [
+          "[129] Zhihui Wang, Peisen Huang, Yanghao Yan, Yu Tao, Wu Lei *, Mingzhu Xia *, Fengyun Wang *Effective removal of Pb(II) and Congo red by polyrhodanine-modified sepiolite.Journal of Water Process Engineering 54 (2023) 104008"
+        ],
+        [
+          "[130] Linrui Li a, Baogang Yang b, Guangwei Ji b, Zhiren Zhao a, Hongling Zhang c,*, Fengyun Wang a,*,"
+        ],
+        [
+          "Mingzhu Xia a,*, Peisen Huang a.Mg/Al layered double hydroxides intercalated with ethylenediamine-tetramethylene phosphonic acid for efficient removal of Pb2+ and Cd2+ ions and the intercalation mechanism study.Colloids and Surfaces A: Physicochemical and Engineering Aspects 675 (2023) 132087"
+        ],
+        [
+          "[131] Zhongtian Dong, Fenghe Wang *, Mingzhu Xia *, Fengyun Wang *, Shuaiqi Ning.Enhancing biodegradability of refractory insensitive munition preparation wastewater via advanced oxidation treatment: Experimental study and process parameters optimization.Journal of Water Process Engineering 55 (2023) 104214"
+        ],
+        [
+          "[132] Zhontian Dong, Zhiren Zhao, Fenghe Wang, Fengyun Wang* and Mingzhu Xia *Integrating multi-method approaches for the"
+        ],
+        [
+          "green separation and retrieval of nickel and phosphorus from spent electroless nickel plating solutions†Green Chem., 2023, 25,"
+        ],
+        [
+          "10576"
+        ],
+        [
+          "[133] Zhongtian Dong , Zhiren Zhao , Fenghe Wang *, Fengyun Wang *, Mingzhu Xia *Efficient treatment of recalcitrant biologically treated coking wastewater using Cu-doped LaFeO3/peroxymonosulfate activator: Performance evaluation and response surface methodology modeling.Colloids and Surfaces A: Physicochemical and Engineering Aspects 679 (2023) 132602"
+        ],
+        [
+          "[134] Zhongtian Dong a, Zhiren Zhao a, Hongling Zhang b, Fengyun Wang a, Fenghe Wang a,*, Mingzhu Xia a,*, Huijuan Jia aHierarchical porous ACNF/MIL-68(In)–NH2 composites for rapid and efficient removal of losartan from water: Unveiling adsorption mechanisms and superior performance.Chemical Engineering Journal 498 (2024) 155479"
+        ],
+        [
+          "[135] Yubo Pan a, Linrui Li a, Baogang Yang b, Guangwei Ji b, Zhiren Zhao a, Hongling Zhang c,*,Fengyun Wang a,*, Mingzhu Xia a,*, Yu Tao aAdaptive structural modification of Zr-based MOF-808 via solvent and ligand engineering for enhanced fluoride ion adsorption efficiency.Separation and Purification Technology 348 (2024) 127731"
+        ],
+        [
+          "[136] Yubo Pan a, Linrui Li a, Keren Lu a, Xianyong Hong a, Jian Gao b, Mingzhu Xia a,*,Fengyun Wang.Synergistic adsorption of real phosphorus-containing domestic wastewater by in-situ growth of MgFe-layered double hydroxides co-doped with"
+        ],
+        [
+          "dual-functional lignosulfonate and La(OH)3 on wood-derived cellulose aerogel.Chemical Engineering Journal 493 (2024) 152725"
+        ],
+        [
+          "[137] H. Qiang, M.X. Shi, F.Y. Wang, M.Z. Xia, Green synthesis of high N-doped hierarchical porous carbon nanogranules with ultra-high specific surface area and porosity for capacitive deionization, SEPARATION AND PURIFICATION TECHNOLOGY 308 (2023)."
+        ],
+        [
+          "[138] Hua Qiang 1 , Mingxing Shi 1 , Fengyun Wang * , Mingzhu Xia..Biomass-based N/P co-doped hierarchical porous carbon fabricated by a facile dual physico-chemical activation strategy for efficient capacitive deionization.Separation and Purification Technology 333 (2024) 125915"
+        ],
+        [
+          "[139] Liu C, Ding Z, Shi M, Wang D, Chen Q, Xia M, Wang F, Dependence of superoxide radical generation on peroxymonosulfate under visible light: Enrofloxacin degradation and mechanism insight[J]. Chemical Engineering Journal, 2024:149721.（一区一作，IF = 15.1）"
+        ],
+        [
+          "[140] Shilai Zhang , Mingxing Shi ,Fengyun Wang ,Wu Lei ,Hua Qiang ,Mingzhu Xia. Green and convenient synthesis of N/S co-doped porous carbon for high-performance capacitive deionization. Separation and Purification Technology. Volume 387, 17 April 2026, 136699."
+        ],
+        [
+          "[141]Yunfei Gao, Jin Cui, Guangwei Ji , Cuiyun Bai , Mingzhu Xia,Fenghe Wang , Fengyun Wang ,"
+        ],
+        [
+          "[142]Zhiren Zhao. Synergistic Cd2?+ /Cu2+/Zn2+ capture by waste-derived PBTCA-engineered amorphous hydroxyapatite. Journal of Environmental Chemical Engineering Volume 14, Issue 1, February 2026, 120991"
+        ],
+        [
+          "[143] TianPeng,FengtingChen,JinglongYang,MingzhuXia,*FengyunWang,SidiZhu,*andFengheWang*High-CapacityNorfloxacinCapturebyCMC/MIL-125(Ti)-H2:OnePotSynthesis,Performance,andSynergisticMechanisms ACSAppl.Mater. Interfaces2025,17,69342−69355"
+        ],
+        [
+          "[144]: TianPeng,FengtingChen,JinglongYang,MingzhuXia,*FengyunWang,SidiZhu,*andFengheWang. High-CapacityNorfloxacinCapturebyCMC/MIL-125(Ti)-NH2:One PotSynthesis,Performance,andSynergisticMechanisms. ACSAppl.Mater. Interfaces2025,17,69342−69355"
+        ],
+        [
+          "[145] YingLi, JinCui,Guangwei Ji,CuiyunBai,MingzhuXia,*FengheWang,*FengyunWang, andZhirenZhao.NovelBHMTP-ModifiedHydroxyapatitefortheEfficientRemovalof Cu2+andZn2+ IonsfromWater. https://doi.org/10.1021/acs.iecr.6c00268 Ind.Eng.Chem.Res."
+        ],
+        [
+          "[146]Yubo Pan a , Zhongtian Dong Fenghe Wang a a,b , Yinglei Wang , Fengyun Wang a a c,* , Wu Lei a , Mingzhu Xia. Toward rational design of metal-organic frameworks for PFAS capture: A critical review rooted in molecular-level insights.Chemical Engineering Journal 545 (2026) 179533"
+        ],
+        [
+          "[147]Fengting Chen, Tian Peng, Mingzhu Xia, * Fengyun Wang * and Fenghe Wang*.Research progress on the removal of iodine and f luoride by metal–organic frameworks.Nanoscale, DOI: 10.1039/d5nr03744a"
+        ],
+        [
+          "[148] Xiaojun Dai a a,1 , Zhiheng He a,1 , Mingzhu Xia a , Wenyan Shi b , Fengyun Wang .Enhancing electroless nickel plating at low temperatures: Triethylenetetramine as a superior complexing agent.Colloids and Surfaces A: Physicochemical and Engineering Aspects 726 (2025) 137920"
+        ],
+        [
+          "[149]Zhoutian Ding a Fengyun Wang , Guangwei Ji a b , Yubo Pan , Xiaoxiao Liu a a a , Mingzhu Xia a,* , Fenghe Wang . KOH-activated carbon felt with engineered pyridinic-N sites for enhanced phosphate removal via capacitive deionization.Applied Surface Science 721 (2026) 165396"
+        ],
+        [
+          "[150]Zhongtian Dong a a , Guangwei Ji b , Fengyun Wang a,* , Fenghe Wang.Per- and polyfluoroalkyl substances (PFAS): Current prevalence, regulatory frameworks, and safe drinking water guidelines in the United States. Journal of Environmental Chemical Engineering 13 (2025) 118145"
+        ],
+        [
+          "[151] Zhongtian Dong Chao Ding a a a,b , Zhiren Zhao a , Fengyun Wang a , Fenghe Wang a, Mingzhu Xia a,* .Innovative application and micro-catalytic mechanism of MOF-74 derived Ni-Co bimetallic oxides in catalytic wet oxidation of high-concentration 2,4-dinitroanisole wastewater. Applied Catalysis B: Environment and Energy 367 (2025) 125082"
+        ],
+        [
+          "[152]YunfeiGaoa,JinCuib,GuangweiJic,CuiyunBaib,MingzhuXiaa,* ,FengheWanga,*, FengyunWanga,ZhirenZhaoa. SynergisticCd2+/Cu2+/Zn2+capturebywaste-derivedPBTCA-engineered amorphoushydroxyapatite .JournalofEnvironmentalChemicalEngineering14(2026)120991"
+        ],
+        [
+          "[153]Yunfei Gao a,b , Minghao Ma Fengyun Wang a,* a , Xihui Mu , Zhaoyang Tong a b,* b , Zhiwei Liu b , Bing Liu b , Mingzhu Xia . Portable ratiometric sensing of bisphenol S via a tri-emissive lanthanide-metal-organic framework and molecularly imprinted polymer for smartphone-assisted on-site analysis .Journal of Environmental Chemical Engineering 14 (2026) 120498"
+        ],
+        [
+          "[154]Yunfei Gao a,b , Jiang Wang Zhaoyang Tong a b,* b , Xihui Mu b , Bing Liu b , Mingzhu Xia a , Fengyun Wang .Carbon quantum dots in spectrofluorimetric analysis: A comprehensive review of synthesis, mechanisms and multifunctional applications. Talanta 293 (2025) 128066"
+        ],
+        [
+          "[155]Keren Lu1 , Haiyan Jing1 , Qiubo Guo, Cai Liu, Boyuan Liu, Xifeng Xia, Fengyun Wang, Wu Lei⇑, Mingzhu Xia⇑, Qingli Hao⇑ .Deposition and etching of (101)Zn facet exposed zinc electrode induced by trace COS achieving ultra-long cycle stability in zinc batteries. Journal of Energy Chemistry 102 (2025) 37–48"
+        ],
+        [
+          "[156]Keren Lua,1, Haiyan Jinga,1, Huijuan Jiaa,1, Hua Qianga, Fengyun Wanga,*, Mingxing Shia,b,**, Mingzhu Xiaa,.Defect-rich N, S Co-doped porous carbon with hierarchical channel network for ultrafast capacitive deionization .Journal of Colloid and Interface Science 679 (2025) 262–272"
+        ],
+        [
+          "[157]Yubo Pana , Fenghe Wanga,? , Fengyun Wanga Ruijie Chea , Keren Lua,? , Linrui Lia , Mingxing Shib , Hua Qianga , Mingzhu Xiaa,? ,.Dual-mode capacitive phosphate capture enabled by topologically confinement-engineered ZIF-derived NiCo-LDH heterojunctions. Journal of Energy Chemistry 111 (2025) 129–142"
+        ],
+        [
+          "[158] Yubo Pan a , Ruijie Che Fenghe Wang a,* a , Keren Lu , Fengyun Wang a a,* , Linrui Li a a , Mingxing Shi b , Mingzhu Xia.MIL-100(Fe)-derived Mg/Fe layered double hydroxides composite millimeter-scale aerogel beads for phosphate adsorption from real domestic wastewater .Chemical Engineering Journal 508 (2025) 161229"
+        ],
+        [
+          "[159]Yubo Pan a a , Linrui Li a , Dong Liu b , Fenghe Wang a,* , Mingzhu Xia a,* , Fengyun Wang .Macroscale structures of layered double hydroxides: A review of formation strategies and applications in water treatment .Journal of Environmental Chemical Engineering 13 (2025) 115284"
+        ],
+        [
+          "[160]Hua Qiang a a , Mingxing Shi b , Yubo Pan a , Fengyun Wang a , Mingzhu Xia .Sustainable pore expansion approach for the fabrication of nitrogen-doped porous carbon for capacitive deionization .Separation and Puri catio Technology 361 (2025) 131294"
+        ],
+        [
+          "[161] Hua Qiang, Mingxing Shi, Keren Lu, Fengyun Wang, Mingzhu Xia *.Green self-templated synthesis of P-doped mesoporous carbon from dual sodium salts with improved average pore size for capacitive deionization.Desalination 593 (2025) 118246"
+        ],
+        [
+          "[162]Jiayi Shan, Fei Ying, Linrui Li, Yubo Pan, Ziwen Shi, Jijia Liang, Yunfei Gao, Fengyun Wang, Mingzhu Xia. Thiol-modified ZIF-8 composite materials: Lead ion adsorption performance and synergistic action mechanism.Separation and Puri catio Technology 380 (2026) 135200"
+        ],
+        [
+          "[163]Yutong Weia, Hongling Zhangb,*, Wu Leia, Fenghe Wanga, Fengyun Wanga , Mingzhu Xiaa,* , Tian Penga.Multiscale investigation of pefloxacin adsorption on CMCS/ MIL-101(Cr)-NH2: synergistic experiments and molecular simulations.Chemical Engineering Science 334 (2026) 124335"
+        ],
+        [
+          "[164] Jinglong Yang a Fengyun Wang , Zhoutian Ding a , Mingxing Shi a b a , Shilai Zhang a , Mingzhu Xia a,* , Fenghe Wang . Advanced monitoring and elimination of bisphenol A in aquatic environments: A critical review.Journal of Water Process Engineering 81 (2026) 109184"
+        ],
+        [
+          "[165]Shilai Zhang a a , Mingxing Shi b , Fengyun Wang a , Wu Lei a , Hua Qiang , Mingzhu Xia. Green and convenient synthesis of N/S co-doped porous carbon for high-performance capacitive deionization.Separation and Puri catio Technology 387 (2026) 136699"
+        ],
+        [
+          "[166] Shilai Zhang a a , Mingxing Shi b , Fengyun Wang a , Wu Lei a , Hua Qiang , Mingzhu Xia a. Research progress on non-precious-metal-based transition metal alkaline OER electrocatalysts.Journal of Environmental Chemical Engineering 13 (2025) 120378"
+        ],
+        [
+          "[167] Sidi Zhu a,c , Haihua Xu Yexiang Chen a b,* a , M. Shahnawaz Khan c , Mingzhu Xia a,* , Fengyun Wang . Enhanced removal of Ni 2+ and Co 2+ from wastewater using a novel 2-hydroxyphosphonoacetic acid modified Mg/Fe-LDH composite adsorbent.Water Research 272 (2025) 122997"
+        ],
+        [
+          "[168]Zhongtian Donga,b, Mingzhu Xiaa,* , Wu Leia,*, Fenghe Wanga, Fengyun Wanga, Xiaoxiao Liua.Closing the loop: selective recovery and regeneration of spent electroless nickel baths.Chemical Engineering Science 331 (2026) 123993"
+        ],
+        [
+          "[169]Linrui Li a, Yinglei Wang b, Wu Lei a, Fenghe Wang a, Fengyun Wang a, Mingzhu Xia a,Jijia Liang aIntegrating ZIF-8 with carbon nanofibers via one-pot hydrothermal synthesis for selective Cu(II) adsorption: Performance and electronic-level mechanism.Chemical Engineering Journal.546(2026)180070,10.1016/j.cej.2026.180070"
+        ],
+        [
+          "[170]Yubo Pan a 1, Ruijie Che a 1, Keren Lu b"
+        ],
+        [
+          ", Linrui Li a, Qichao Ye a, Mingxing Shi c, Fenghe Wang a"
+        ],
+        [
+          ", Mingzhu Xia a, Fengyun Wang .Flowers on leaves: Rationally designed zeolitic imidazolate framework (ZIF)-on-ZIF hierarchical heterostructure-derived carbon capacitive deionization electrode."
+        ],
+        [
+          "Journal of Colloid and Interface ScienceDate: 15 December 2026,10.1016/j.jcis.2026.141164"
+        ],
+        [
+          "[171]"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "王风云, 夏明珠,雷武,张曙光,王凤贺，张跃华. 《现代大学化学》，化学工业出版社，2009年9月，50万字"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 夏明珠, 司维蒙，雷武, 王风云. 一种适用于工业循环冷却水的无磷复合缓蚀阻垢剂, 2015.5.13，中国，ZL201310401633.9."
+        ],
+        [
+          "[2] 夏明珠, 王天易，雷武, 王风云. 含苯并咪唑高温铜缓蚀剂及其制备方法, 2015.7.1，中国，ZL201310371878.1."
+        ],
+        [
+          "[3] 夏明珠；褚玉婷；王风云；雷武. 四硫代联氨基甲酸钙配离子改性膨润土的制备方法.ZL 201510563613.0"
+        ],
+        [
+          "[4] 夏明珠；褚玉婷；王风云；雷武. N,N’-双(2-巯基乙基)-1,3-苯二甲酰胺钙配离子改性膨润土的制备方法. ZL201510563661.X"
+        ],
+        [
+          "[5] 夏明珠，褚玉婷，王风云，雷武. 一种邻菲罗啉钙配离子改性膨润土的制备方法. ZL201510407934.1"
+        ],
+        [
+          "[6] 王风云，陈刚，雷武，夏明珠. 一种含木质素磺酸盐的无磷缓蚀阻垢剂及其应用,2015.7.1，中国，ZL201310375136.6."
+        ],
+        [
+          "[7] 王风云，司维蒙，雷武，夏明珠. 奥美拉唑中间体生产废水的一种处理方法, 2015.3.11，中国，ZL201310419734.9."
+        ],
+        [
+          "[8] 雷武, 韩振, 司维蒙, 郝青丽, 夏明珠, 王风云. 一种聚咔唑修饰电极及其对炸药黑索金的检测方法，中国，ZL 201310584406.4."
+        ],
+        [
+          "[9] 夏明珠，王友亮，李克斌，沈新林.一种层状g-C3N4/Ag@AgCl 复合光催化材料的制备方法，中国，ZL201610499188.8"
+        ],
+        [
+          "[10] 雷武，司维蒙，郝青丽，夏明珠，王风云.聚（9-芴甲醇）及其对农药吡虫啉的检测方法ZL 201310419732.X"
+        ],
+        [
+          "[11] 雷武，韩振，郝青丽，夏明珠，王风云. P3MT/GE修饰玻碳电极以及在检测药物扑热息痛的应用ZL201310401982.0"
+        ],
+        [
+          "[12] 雷武，韩振，郝青丽，夏明珠，王风云. P3MT/N-GE修饰玻碳电极以及在检测农药辛硫磷的应用ZL 201310402047.6"
+        ],
+        [
+          "[13] 雷武，司维蒙，郝青丽，夏明珠，王风云.过氧化PEDOT/GO修饰电极及其对农药吡虫啉的电化学检测方法ZL201310401634.3"
+        ],
+        [
+          "[14] 雷武，韩振，郝青丽，夏明珠，王风云.一种用于农药吡虫啉快速检测的电化学方法ZL201310401644.7"
+        ],
+        [
+          "[15] 雷武，韩振，郝青丽，夏明珠，王风云.基于PPy/RGO修饰玻碳电极对农药吡虫啉的电化学检测方法ZL201310402107.4"
+        ],
+        [
+          "[16]夏明珠，王友亮，王风云，沈新林.一种纳米层状复合材料的制备方法ZL2016 10499188.8"
+        ],
+        [
+          "[17]夏明珠，甄红静，王风云.氧化铋/钼酸铋复合零隙异质结光催化剂的制备方法ZL201810494450.9"
+        ],
+        [
+          "[18]夏明珠，王风云，雷武，董林.羟基乙叉二膦酸/羟基磷灰石有机无机杂化复合材料及其制备方法ZL201910800481.7"
+        ],
+        [
+          "[19]夏明珠，王风云，雷武，赵志仁，徐海华，朱思迪.一种有机膦改性制备羟基磷灰石的方法.ZL 202110907021.1"
+        ],
+        [
+          "[20]王风云，丁周田，刘潇潇，何志恒，董中天，谢新根，雷武，夏明珠。一种镍磷化学镀老化液的绿色处理方法。ZL2023 11180111.0"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "从2003年至今，共指导硕士研究生75名，已顺利毕业64名，在读11名。协助指导博士研究生5名. 2018年起开始指导博士研究生，已顺利毕业3名，两名学生获得国家奖学金。目前在读博士生6名，课题进展顺利。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本团队长期与中科院大连化物所、中科院煤炭所、中科院过程所、中国人民解放军防化研究院合作，共同培养硕士博士研究生，资源共享，给学生们提供更多的学习和体验机会。强大的导师指导小组可以充分发挥每位老师的特长，全方位指导每一位学生。本团队擅长针对每位学生独特的优点因材施教，使每一位同学都能得到最适合自己的研究方向，顺利开展科研工作，顺利完成毕业论文。团队师生关系融洽，凝聚力强，已毕业学生多达260余人。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月13日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkhdyQjS8yn9VkPAgz10jH6J1A2IUx39Yb",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=I6hJJSH8omr7FmXTRlcXww==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc="
+}

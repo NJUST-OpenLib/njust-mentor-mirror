@@ -1,0 +1,225 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "顾硕",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "顾硕"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "shuogu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向：计算机视觉、多模态融合等 目前主要关注： 1. 复杂室内环境下基于RGB-D的语义-几何感知研究 2. 开放室外环境下基于RGB-T的语义感知研究 每年招收2-3名学术/专业硕士，欢迎报考研究生的同学邮件联系！在完成毕业论文工作量后，允许实习。 对上述研究内容感兴趣的同学，欢迎报名我的科研训练项目、本科毕业设计课题，欢迎加入课题组继续读研。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020.04-至今，南京理工大学，计算机科学与工程学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.09-2020.01，南京理工大学，计算机科学与技术，博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任IJCV、PR、IEEE TVT、IEEE TIV、IEEE TCSVT、IEEE Sensors Journal、ESWA、RAS、RAL等国际权威期刊，ACM MM、ICRA、ICME、IROS、ACCV等国际顶级会议的审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金青年科学基金项目"
+        ],
+        [
+          "参与国家自然科学基金国际（地区）合作与交流项目"
+        ],
+        [
+          "参与基础加强重大重点项目课题"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Selected Papers："
+        ],
+        [
+          "Jiawei Liu, Ming Gao, Shuo Gu*, Yigong Zhang*, Jian Yang, Hui Kong, Jin Xie. Multi-modal Complementary Fusion for"
+        ],
+        [
+          "RGB-Thermal Semantic Segmentation. IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026. (CCF C, 机器人领域顶会)"
+        ],
+        [
+          "Qiongli Xu, Shuo Gu*, Yigong Zhang, Chenyang Zhang, Hui Kong, Jian Yang*. Semantic Decoupling Based Semantic Scene Completion From a Single Depth Image. IEEE Robotics and Automation Letters, 2026, 11(1): 594-601. (中科院二区)"
+        ],
+        [
+          "Ming Gao, Chunpeng Lu, Shuo Gu*, Yigong Zhang, Chenyang Zhang, Hui Kong. PCMF2-Net: A Pyramid Cross-Modal Feature Fusion Network for Off-Road Freespace Detection. IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2025, 5986-5991. (CCF C, 机器人领域顶会)"
+        ],
+        [
+          "Shuo Gu, Ming Gao. Off-Road Freespace Detection with LiDAR-Camera Fusion and Self-Distillation. IEEE International Conference on Robotics and Automation (ICRA), 2025, 9823-9829. (CCF B, 机器人领域顶会)"
+        ],
+        [
+          "Shuo Gu, Jiacheng Lu, Jian Yang, Cheng-Zhong Xu, Hui Kong. Dense Top-View Semantic Completion With Sparse Guidance and Online Distillation. IEEE Transactions on Intelligent Vehicles, 2024, 9(1): 481-491. (中科院一区)"
+        ],
+        [
+          "Yubin Guo, Hui Kong, Shuo Gu*. Unsupervised Multi-Spectrum Stereo Depth Estimation for All-Day Vision. IEEE Transactions on Intelligent Vehicles, 2024, 9(1): 501-511. (中科院一区)"
+        ],
+        [
+          "Yukun Wang, Shuo Gu, Yinbo Liu, Hui Kong. Semi-supervised Vanishing Point Detection in a Road Image with Contrastive Learning for Robotic Exploration, Pattern Recognition, 153 (2024), 110518. (中科院一区)"
+        ],
+        [
+          "Shuo Gu, Suling Yao, Jian Yang, Chengzhong Xu, Hui Kong. LiDAR-SGMOS: Semantics-Guided Moving Object Segmentation with 3D LiDAR. IEEE International Conference on Intelligent Robots and Systems (IROS), 2023, 70-75. (CCF C, 机器人领域顶会)"
+        ],
+        [
+          "Jiacheng Lu, Shuo Gu*, Cheng-Zhong Xu,Hui Kong*. A Cylindrical Convolution Network for Dense Top-View Semantic Segmentation with LiDAR Point Clouds. ACCV (7) 2022, 344-360. (CCF C)"
+        ],
+        [
+          "Shuo Gu, Jian Yang,Hui Kong. A Cascaded LiDAR-Camera Fusion Network for Road Detection. IEEE International Conference on Robotics and Automation (ICRA), 2021, 13308-13314. (CCF B, 机器人领域顶会)"
+        ],
+        [
+          "Shuo Gu, Yigong Zhang, Xia Yuan, Jian Yang, Tao Wu, Hui Kong. Histograms of the Normalized Inverse Depth and Line Scanning for Urban Road Detection. IEEE Transactions on Intelligent Transportation Systems, 2019, 20(8): 3070-3080. (中科院二区)"
+        ],
+        [
+          "Shuo Gu, Yigong Zhang, Jinhui Tang, Jian Yang, Jose M. Alvarez, Hui Kong. Integrating Dense LiDAR-Camera Road Detection Maps by a Multi-Modal CRF Model. IEEE Transactions on Vehicular Technology, 2019, 68(12): 11635-11645. (中科院二区)"
+        ],
+        [
+          "Shuo Gu, Yigong Zhang, Jinhui Tang, Jian Yang, Hui Kong. Road Detection through CRF based LiDAR-Camera Fusion. IEEE International Conference on Robotics and Automation (ICRA), 2019, 3832-3838. (CCF B, 机器人领域顶会)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担《人工智能导论》、《Python程序设计》、《Python课程设计》本科课程"
+        ],
+        [
+          "《新一代人工智能与应用》研究生课程"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导/协助指导博士研究生、硕士生研究生、本科生若干"
+        ],
+        [
+          "硕士生："
+        ],
+        [
+          "Jiawei Liu (IROS2026 *1)"
+        ],
+        [
+          "Qiongli Xu (RAL2026 *1)"
+        ],
+        [
+          "毕业生："
+        ],
+        [
+          "Ming Gao (IROS2025 *1、ICRA2025 *1), 科大讯飞"
+        ],
+        [
+          "Yunbin Guo (TIV2024 *1)"
+        ],
+        [
+          "Yukun Wang (PR2024 *1), 吉利汽车"
+        ],
+        [
+          "Suling Yao (IROS2023 *1), 华为"
+        ],
+        [
+          "Jiacheng Lu (ACCV2022 *1), 阿里巴巴"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月19日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN!jkQKthOaXnZJxT1DB5y1w2RUGrgmm3S6uJMxJISA9",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=FxOklV6kiaP1-YnyfCYYSA==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

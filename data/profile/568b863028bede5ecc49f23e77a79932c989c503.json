@@ -1,0 +1,238 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "周盾",
+  "yxsh": "130",
+  "college": "数学与统计学院",
+  "discipline": "0701 数学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周盾"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖南湘乡市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "九三学社社员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhoudun@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "****"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://math.njust.edu.cn/zd/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0701|数学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "微分方程与动力系统.目前对：单调动力系统，无穷维动力系统，非自治系统，噪声扰动的多尺度动力学以及流体中的耗散增强性与动力学性质感兴趣"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.7.1-2025.8.30，访问加拿大阿尔伯塔大学数学与统计科学系，host 沈中伟教授"
+        ],
+        [
+          "2024.5-现在 南京理工大学数学与统计学院 教授"
+        ],
+        [
+          "2019.11-2020.11，访问美国奥本大学数学与统计系，合作导师，沈文仙教授"
+        ],
+        [
+          "2017.7--2024.5 南京理工大学理学院数学系，数学与统计学院 副教授， 硕士生导师"
+        ],
+        [
+          "2015.7--2017.7 中国科学技术大学数学科学学院， 博士后， 合作导师梁兴教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010.9--2015.7 中国科学技术大学数学科学学院硕博连读， 获理学博士学位，\n导师王毅教授\n2004.8—2008.7 长春理工大学信息与计算科学专业， 获理学学士学位。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持与参与项目情况"
+        ],
+        [
+          "[1]《动力系统的不变锥及其应用》，国家自然科学基金重点项目，2024.1-2028.12，参与"
+        ],
+        [
+          "[2]《群不变作用下具有离散 Lyapunov 泛函非自治系统的动力学》，国家自然科\n学基金面上项目， No.11971232， 2020.1-2023.12， 52 万元，负责人。\n[3]《圆周上非自治反应扩散方程的动力学》，国家自然科学基金青年项目，\nNo.11601498， 2017.1-2019.12， 19 万元，负责人。\n[4]《HIV 致病机理与控制措施评估：基于 HIV 感染异性动力学模型的研究》，\n国家自然科学基金面上项目， No.12071217， 2021.1-2024.12， 52 万元，第一参与\n人（负责人除外排名第一）。\n[5]《高维非自治反应扩散方程解的空间齐性的研究》，南京理工大学自主科研\n项目， 2018.1 -2019.12， 10 万元，负责人。\n[6]《一类半线性抛物方程结构稳定性的研究》南京理工大学科研启动经费项目，\n2017.12 -2019.12， 15 万元，负责人。\n[7] 第 60 批中国博士后面上基金项目（一等资助）：圆周上几乎周期驱动抛物\n方程极限集的拓扑结构, 8 万元，负责人。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Y. Wang, D. Zhou*, Transversality for Time Periodic Competitive Cooperative\nTridiagonal Systems, Discrete Contin. Dyn. Syst. -B, 20 (2015) 1821-1830"
+        ],
+        [
+          "[2]W. Shen, Y. Wang, D. Zhou*, Structure of omega-limit sets for almost-periodic\nparabolic equations on S^1 with reflection symmetry, J. Differential Equations., 261\n(2016) 6633-6667"
+        ],
+        [
+          "[3]Y. Wang, D. Zhou*, Transversality for Cyclic Negative Feedback Systems. J.\nDynam. Differential Equations, 29(2017) 863– 876.\n[4] D. Zhou*, Lifting properties of minimal sets for parabolic equations on S^1 with\nreflection symmetry, Proc. Amer. Math. Soc., 145 (2017) 1175-1185"
+        ],
+        [
+          "[5]Y. Wang and J. Xiao, D. Zhou*, Spatial-Homogeneity of Stable Solutions of\nAlmost-Periodic Parabolic Equations with Concave Nonlinearity, Proc. Amer. Math.\nSoc. 147 (2019), 2533-2543."
+        ],
+        [
+          "[6]W. Shen, Y. Wang, D. Zhou*, Long-time behavior of almost periodically forced\nparabolic equations on the circle, J. Differential Equations., 26 6(2019)1377-1413."
+        ],
+        [
+          "[7]W. Shen, Y. Wang, D. Zhou*, Almost automorphically and almost periodically\nforced circle flows of almost periodic parabolic equations on S1, J. Dynam.\nDifferential Equations, 32(2020) 1687-1729."
+        ],
+        [
+          "[8]W. Shen, Y. Wang, D. Zhou*, Non-wandering points for autonomous/periodic parabolic equations on the circle,J. Differential Equations.,(2021), 297: 110-143."
+        ],
+        [
+          "[9]W. Shen, Z.Shen, S.Xue, D. Zhou, Population dynamics under climate change:\npersistence criterion and effects of fluctuations,J. Math. Biol, 2022, 84(4)."
+        ],
+        [
+          "[10]W. Shen, Y. Wang, D. Zhou*,Almost automorphically forced flows on S1 or R in one dimensional almost periodic semilinear heat equations, SCIENCE CHINA Mathematics，2022,65(9): 1875-1894."
+        ],
+        [
+          "[11] M. Gao and D. Zhou*, Dynamics of a class of time-period strongly 2-cooperative\nsystem:integer-valued Lyapunov function and embedding property of limit sets, J. Differential Equations 422 (2025), 500-528."
+        ],
+        [
+          "[12]K. Yan and D. Zhou*,Constancy of discrete Lyapunov functionals on stable/linearly"
+        ],
+        [
+          "stable minimal sets and its applications,Proc. Amer. Math. Soc.,Volume 153, Number 6, June 2025, Pages 2419–2432."
+        ],
+        [
+          "[13]X. Bao and D.Zhou, PROPAGATION DYNAMICS OF TIME DEPENDENT REACTION-DIFFUSION EQUATIONS UNDER CLIMATE CHANGE IN A INFINITE CYLINDER, European Journal of Applied Mathematics (2025), 1–22."
+        ],
+        [
+          "[14]K. Yan and D. Zhou*,Quasi-stationary distributions and multi-scale extinction dynamics in one-dimensional bistable systems,J. Differential Equations ,472 (2026) , 63 pages, 114394."
+        ],
+        [
+          "预印本"
+        ],
+        [
+          "[1]D. Zhou, Dynamics of non-autonomous systems with nested invariant cone structure and\nits applications, preprint, 50p, https://arxiv.org/html/2210.08156v2."
+        ],
+        [
+          "[2]T. Su and D. Zhou, The Morse Smale property for time-periodic scalar reaction-diffusion equation on the circle, 27p, https://doi.org/10.48550/arXiv.2308.14086."
+        ],
+        [
+          "[3]X. Cheng,Y. Wang and D.Zhou,Structural stability for the bidirectional cyclic negative feedback systems, 35p, submitted."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 作为第二导师与邱志鹏教授指导的博士生程旭，获得专利《无线可充电传感网络建模及优化（MOWRSN）》一项"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1. 协助邱志鹏教授指导博士研究生三名：冯涛（2021年毕业）、郭婷（2021年毕业）、赵昕（2022年毕业），冯涛，郭婷的毕业论文获得校优秀博士论文。"
+        ],
+        [
+          "冯涛，现为扬州大学数学科学学院副教授；"
+        ],
+        [
+          "郭婷，现为常州大学讲师；"
+        ],
+        [
+          "赵昕，东方晶源微电子（北京）股份有限公司，算法工程师。"
+        ],
+        [
+          "2.指导两名硕士研究生毕业：苏婷婷、杲蒙蒙（2024年毕业）。"
+        ],
+        [
+          "3.作为第二导师指导博士生在读：燕凯歌、程旭"
+        ],
+        [
+          "4.指导两名硕士研究生在读：焦恒博，刘景豪"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年4月20日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KD0cpbiNDJoYB642BhoBXEZWZvfpJ7ePSMYjm6W-Cwvx",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=1!XFjBPH8eK13jvdMyd48g==&yxsh=zQt1Wl3TClE=&zydm=Mlm5xNQTyuc="
+}

@@ -1,0 +1,420 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张燕妮",
+  "yxsh": "108",
+  "college": "能源与动力工程学院",
+  "discipline": "0801 力学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张燕妮"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "陕西西安"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国民主同盟盟员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yanni.zhang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫街道200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315901"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/nydl/zyn/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "噪声与振动控制；力学、声学超材料如声学黑洞等；水下结构减振降噪、声隐身、声探测相关"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.06—至今，南京理工大学，能源与动力工程学院，教授"
+        ],
+        [
+          "2020—2025，南京理工大学，能源与动力工程学院，副教授"
+        ],
+        [
+          "2017—2020 西北工业大学，航海学院，副教授"
+        ],
+        [
+          "2014—2016 浙江大学，生物医学与仪器科学学院，国际交流计划引进项目博士后"
+        ],
+        [
+          "2012—2013 澳大利亚西澳大学，机械与化学工程学院，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2003—2007 西北工业大学，理学学士"
+        ],
+        [
+          "2008—2012 澳大利亚西澳大学（世界排名78），机械工程博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024 江苏省优秀硕士学位论文指导教师"
+        ],
+        [
+          "2022 机械系统动力学国际会议特别贡献奖"
+        ],
+        [
+          "2019 入选“中国声学学会青年人才托举工程”"
+        ],
+        [
+          "2010 第20届国际声学大会(ICA)‘青年科学家’（全球每2年不超过10人）"
+        ],
+        [
+          "2019 西北工业大学优秀本科毕设论文指导教师"
+        ],
+        [
+          "2018 入选“西安市科协青年人才托举计划”"
+        ],
+        [
+          "2007 国际数学建模竞赛二等奖（排名1）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国振动工程学会振动与噪声专业委员会委员"
+        ],
+        [
+          "中国环境科学学会环境噪声防治专业委员会委员"
+        ],
+        [
+          "第19届亚太振动大会学术委员会委员"
+        ],
+        [
+          "第19届亚太振动大会“Metamaterials for noise and vibration control”分会场主席"
+        ],
+        [
+          "全国声学大会噪声与振动控制分会场主持人"
+        ],
+        [
+          "国家自然科学基金通讯评审专家"
+        ],
+        [
+          "中国振动工程学会科技奖评审专家"
+        ],
+        [
+          "中国政府奖学金评审专家"
+        ],
+        [
+          "军工船舶行业标准评审专家"
+        ],
+        [
+          "声学超材料领域首个团体标准起草人"
+        ],
+        [
+          "《International Journal of Mechanical System Dynamics 》(力学、机械Q1区)青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "承担国家振动噪声重大专项等任务20余项，主持国自然基金面上、青年、省基金、装备预研领域基金、全国重点实验室基金等10余项课题。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表论文50余篇，其中以第一/通讯作者在国际顶级期刊Nature Communications、The Journal of the Acoustical society of America、Journal of Sound and Vibration等发表论文37篇，部分论文："
+        ],
+        [
+          "Yanni Zhang*, Wenjie Che, Haolun Qin, Xiaoting Rui*, Li Cheng*, Guoping Wang, Fufeng Yang. Deep-subwavelength ultra-low and ultra-broadband acoustic-black-hole metamaterials. Nature Communications, 16, 11276, 2025."
+        ],
+        [
+          "J Liu, Y Zhang*, H Jia, X Rui*, X Yan, G Wang, Y Liu, Noise reduction of add-on acoustic black holes with different topologies based on combined Reduced Multibody System Transfer Matrix Method and Elementary Radiators Method, Thin-Walled Structures 214, 113366, 2025."
+        ],
+        [
+          "Y Xian, B Cheng, Y Liu*, Y Zhang*, Z Zhang, BK Rugwizangoga, A hybrid sonic black hole for enhancing low-frequency sound absorption, Physica Scripta 100 (5), 055003, 2025."
+        ],
+        [
+          "Chen Yuquan, Du Yanping, Dou Shuihai, Liu Feng, Sun Zhaoyong, Zhang Yanni, Yang Jun, Conformal acoustic black hole for flexural wave manipulation and vibration reduction: design, simulation, and experiments. Journal of Physics D: Applied Physics. 58(47), 2025."
+        ],
+        [
+          "J Chen, Y Zhang*, X Rui*, X Ma, F Yang, Broadband low-frequency vibration isolation based on acoustic black holes metastructure using reduced multibody system transfer matrix method, Journal of Low Frequency Noise, Vibration and Active Control, 44(4) 2326–2349, 2025."
+        ],
+        [
+          "Bowen Yao, Yanni Zhang*, Qinbo Zhou, Bin He, Guoping Wang, Xiaoting Rui, Vibration isolator using graded reinforced double-leaf acoustic black holes-theory and experiment, Journal of Sound and Vibration. 570, 118003, 2024"
+        ],
+        [
+          "Yanni Zhang*, Manlin Tong, Xiaoting Rui*, Guoping Wang, Fufeng Yang, Qinbo Zhou, Li Cheng, Bin He. Ultrathin and pressure-resistant meta-coating with embedded tree-shaped acoustic black hole for broadband low-frequency underwater sound absorption. Applied Acoustics. 225:110171, 2024."
+        ],
+        [
+          "Yanni Zhang*, Manlin Tong, Xiaoting Rui*, Guoping Wang, Fufeng Yang, Deep-subwavelength and hydrostatic-pressure-resistant meta-absorber for broadband low-frequency underwater sound. Applied Physics Express. 17(7):077001, 2024."
+        ],
+        [
+          "Ruijing Qian, Guoping Wang, Min Jiang, Yanni Zhang, Rongjie Zhai and Wenjie Wang, Frequency-Dependent Bouc–Wen Modeling of Magnetorheological Damper Using Harmonic Balance Approach, Actuators. 13(8), 297, 2024"
+        ],
+        [
+          "Yanni Zhang*, Manlin Tong, Kaixing Huang, Fufeng Yang, Xiaoting Rui. Experimental investigation into the acoustic black hole vibrating absorbing effect and its automotive applications, Lecture Notes in Mechanical Engineering, Pages 1077-1086, 2024."
+        ],
+        [
+          "Ruijing Qian, Min Jiang, Yanni Zhang, Guoping Wang, Analysis and modeling of magnetorheological hydro-pneumatic spring based on Bouc-Wen model. Lecture Notes in Mechanical Engineering, Pages 753-771, 2024."
+        ],
+        [
+          "D Zhang, J Gu, Y Zhang, Analysis and optimization of medium frequency noise in vehicle cabin based on FE-SEA hybrid method, Lecture Notes in Mechanical Engineering, Pages 1013-1024, 2024."
+        ],
+        [
+          "Kaixing Huang, Yanni Zhang*, Xiaoting Rui*, Li Cheng*, Qinbo Zhou, A Multibody Dynamics Approach on a Tree-shaped Acoustic Black Hole Vibration Absorber, Applied Acoustics, 2023, 210 ,109439, 2023."
+        ],
+        [
+          "Bowen Yao, Yanni Zhang*, Qinbo Zhou, Bin He and Xiaoting Rui, Vibration isolation by a periodic beam with embedded acoustic black holes based on a hybrid dynamics method, Journal of Low Frequency Noise, Vibration and Active Control, 42(3) 1419–1433, 2023."
+        ],
+        [
+          "Rilang Jiang, Xiaoting Rui, Wei Zhu, Fufeng Yang, Yanni Zhang, Junjie Gu, Design of multi-channel bypass magnetorheological damper with three working modes, International Journal of Mechanics and Materials in Design. 18, 155–167, 2022."
+        ],
+        [
+          "Min Jiang, Xiaoting Rui, Wei Zhu, Fufeng Yang, Yanni Zhang, Multi-objective optimization design for a magnetorheological damper, Journal of Intelligent Material Systems and Structures, in press, 33, 33-45, 2022."
+        ],
+        [
+          "Yanni Zhang*, Li Cheng*, Ultra-thin and Broadband Low-frequency Underwater Acoustic Meta-absorber. International Journal of Mechanical Sciences, 210, 196732, 2021."
+        ],
+        [
+          "Min Jiang, Xiaoting Rui, Wei Zhu, Fufeng Yang, Yanni Zhang, Design and control of helicopter main reducer vibration isolation platform with magnetorheological dampers, International Journal of Mechanics and Materials in Design, 17, 345-366, 2021."
+        ],
+        [
+          "Yang Liu, Kean Chen*, Yanni Zhang*, and Jian Xu, A near-field vector sensing strategy for three-dimensional large-scale hybrid sound absorption. Applied Physics Express, 14, 027001, 2021."
+        ],
+        [
+          "Liu Y, Chen K, Zhang Y, Ma X, Wang L. Low-Frequency and Large-Scale Hybrid Sound Absorption Using Active Force Control. Acoustics Australia. 49, 93-103, 2021"
+        ],
+        [
+          "张燕妮*, 陈克安, 郝夏影, 程营, 水声超材料研究进展, 科学通报, 65, 2020 (特邀综述)"
+        ],
+        [
+          "黄唯纯，颜士玲，李鑫，卢明辉，李勇，王兆宏，张燕妮，吴生提，郭宇春，范强，钱斯文，张和伟，孙亚轩，卢成绪，陈延峰．关于声学超构材料名词术语的探讨．中国材料进展, 2020. (特约专栏)"
+        ],
+        [
+          "Jiang, Min; Rui, Xiaoting; Zhu, Wei; Yang, Fufeng; Zhang, Yanni, Optimal design of 6-DOF vibration isolation platform based on transfer matrix method for multibody systems, Acta Mechanica Sinica, 29, 1-20, 2020."
+        ],
+        [
+          "Yang Liu, Yanni Zhang*, Kean Chen, Xiyue Ma, Oblique incidence sound absorption of a hybrid structure using a micro-perforated panel and a planar actuator, Applied Physics Express, 13, 057001, 2020"
+        ],
+        [
+          "Yanni Zhang*, Kean Chen, Ying Cheng, Zhao Wei, Lightweight-high-stiffness vibration insulator with ultra-broad band using graded double-leaf acoustic black holes, Applied Physical Express, 13, 017007, 2020"
+        ],
+        [
+          "Yanni Zhang*, Kean Chen, Shengxi Zhou, Zhengyu Wei, An ultralight phononic beam with broad low-frequency band gap using complex lattice of acoustic black hole, Applied Physical Express, 12, 077002, 2019"
+        ],
+        [
+          "Xuhua Tian, Kean Chen*, Yanni Zhang*, Lei Wang, Jun Zhang, Yang Liu, Modal Expansion and Spatial Delay based Fast Transient Sound Calculation Method. EPL, 125, 34001, 2019."
+        ],
+        [
+          "Yanni Zhang*, Jie Pan, Kean Chen, Zhaoyu Wei, Jie Zhong, Ultrathin quasi-perfect absorber for low-frequency and broadband underwater sound, In INTER-NOISE and NOISE-CON Congress and Conference Proceedings, 2019."
+        ],
+        [
+          "Yanni Zhang*, Jie Pan, Kean Chen，Jie Zhong, Subwavelength and quasi-perfect underwater sound absorber for multiple and broad frequency bands. The Journal of the Acoustical Society of America. 144(2), 648–659, 2018."
+        ],
+        [
+          "Xuhua Tian, Kean Chen, Yanni Zhang, H. Li, J. Xu, Discrete state space method and modal extension method based impact sound synthesis model, Chinese Physics B, 27 (11), 114302, 2018."
+        ],
+        [
+          "Yanni Zhang, H. Huang, J. Pan, Underwater sound radiation from an elastically coated infinite plate with periodic inhomogeneities of finite width. Journal of the Acoustical Society of America. 142, 91–102, 2017."
+        ],
+        [
+          "Yanni Zhang, Jie Pan, Enhancing acoustic signal response and absorption of an underwater coated plate by embedding periodical inhomogeneities, Journal of the Acoustical Society of America, 142, 3722-3735, 2017."
+        ],
+        [
+          "Jing Zheng, Hai Huang, Jie Pan, Yanni Zhang, Identification of the Nonlinear Vibration System of Power Transformers. Measurement Science and Technology, 28, 2017, 015005(1-11)."
+        ],
+        [
+          "Yanni Zhang, H. Huang, J. Pan. Sound radiation from a fluid-loaded plate with periodic inhomogeneities of finite width. The Journal of the Acoustical Society of America, 140, 2016, 2437-2444."
+        ],
+        [
+          "Yanni Zhang, Jie Pan, Kean Chen, Nansha Gao, Underwater acoustic properties of a fluid-loaded and elastically coated plate with periodically attached distributed inhomogeneities, In INTER-NOISE and NOISE-CON Congress and Conference Proceedings, 255, 2017, 4323-4334."
+        ],
+        [
+          "Yanni Zhang, Jie Pan, Huang Hai, Zheng Jing, Vibro-acoustic wave filtering properties of a fluid-loaded plate reinforced by periodic ribs of finite width. Proceedings of 23th International Congress on Sound & Vibration, 2016."
+        ],
+        [
+          "Yanni Zhang, Hai Huang, Jing Zheng, and Jie Pan, Underwater sound scattering and absorption by a coated infinite plate with attached periodically located inhomogeneities, Journal of the Acoustical Society of America, 138, 2015, 2707–2721."
+        ],
+        [
+          "Yanni Zhang, Jie Pan, Underwater sound radiation from an elastically coated plate with an embedded and distributed inhomogeneity, Journal of the Acoustical Society of America, 137, 2015, 2915–2926."
+        ],
+        [
+          "Yanni Zhang, Jie Pan, Underwater sound scattering and absorption by a coated infinite plate with a distributed inhomogeneity, Journal of the Acoustical Society of America, 133, 2013, 2082–2096."
+        ],
+        [
+          "Yanni Zhang, Jie Pan, Underwater sound radiation from an elastically coated plate with a discontinuity introduced by a signal conditioning plate, Journal of the Acoustical Society of America, 133, 2013, 173–185."
+        ],
+        [
+          "Yanni Zhang, Jie Pan, Sound radiation from a fluid-loaded infinite plate with a patch, Journal of the Acoustical Society of America, 133, 2013, 161–172."
+        ],
+        [
+          "Yanni Zhang, Jie Pan, and Darryl McMahon, Underwater sound radiation by a layered infinite elastic plate with discontinuity, Proceedings of 20th International Congress on Acoustics, ICA 2010. 23-27 August 2010, Sydney, Australia."
+        ],
+        [
+          "Zhenglong Gong, Clancy Dawson, Yanni Zhang, Dave Matthew, Hongmei Sun, Jie Pan, An experimental study of the vibro-acoustics of a beam with periodically attached short beams, Acoustics 2017 Perth - Sound, Science and Society."
+        ],
+        [
+          "Ke’an Chen, Na Wang, Miao Ma,Yanni Zhang, Liang Yan, Evaluation and analysis of auditory attributes of vehicle noise by use of Chinese expressions, Chinese Journal of Acoustics, 2009, 28, 163-172."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "(1).基于内嵌信号调节板阵列的舷侧阵宽频信号增强及吸声方法, 2017.12.21, 发明专利, 201711396852.7，授权,"
+        ],
+        [
+          "(2).一种基于局域共振板阵列的低频宽带振动能汇聚方法, 2017.09.12, 发明专利，201710818885.X，授权"
+        ],
+        [
+          "(3).一种具有类耳蜗结构的大型水下平台降噪系统, 2017.12.18, 发明专利, 201711367363.9 , 授权"
+        ],
+        [
+          "(4). 一种树形结构的声学黑洞动力吸振器设计方法， 2024.4.29，发明专利, 202310223393.1, 授权"
+        ],
+        [
+          "(5). 基于多体系统传递矩阵法的声学黑洞动力吸振计算方法，2024.5.8，发明专利, 202310223397.X，授权"
+        ],
+        [
+          "(6). 基于多体系统传递矩阵法的声学黑洞隔振计算方法，2023.6.7，发明专利，202310667784.2，授权"
+        ],
+        [
+          "(7).一种梯度加筋声学黑洞隔振器设计方法, 2023.6.25，发明专利，202310745156.1，授权"
+        ],
+        [
+          "(8). 一种内嵌树形声学黑洞的水下耐压吸声覆盖层设计方法，发明专利，202410313790.2，授权"
+        ],
+        [
+          "(9).一种均匀基质中的二维声子晶体, 2017.12.18, 实用新型专利，201721771038.4 , 授权"
+        ],
+        [
+          "(10).一种含有两个谐振器的二维声子晶体, 2017.12.18, 实用新型专利， 201721769769.5 , 授权"
+        ],
+        [
+          "(11).一种密度幂律变化的声学黑洞动力吸振器的设计及制备方法，发明专利，2025.10.27.202510303654.X，授权"
+        ],
+        [
+          "(12).基于缩减多体系统传递矩阵法的梯度内嵌式声学黑洞与动力吸振器复合隔振器设计方法, 2025.12.01.发明专利，202510298563.1，授权"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕、博士研究生20人。"
+        ],
+        [
+          "指导学生获江苏省优秀硕士学位论文1篇，\n西北工业大学优秀本科毕业论文1篇，\n南京理工大学优秀硕士学位论文3篇，\n南京理工大学优秀毕业生2人。"
+        ],
+        [
+          "毕业学生去向："
+        ],
+        [
+          "华为、小米、美的、中车、中船710、航天十一院等单位。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "复杂多体系统动力学全国重点实验室，芮筱亭院士领衔。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年7月18日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEXGNwg9eKwkkY4klqZaJUaopPhjay5r3!sNKpj2B44e",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=QyKUGQvDr1!HywJHQK3HHw==&yxsh=z0ZhFq3CtZw=&zydm=eSzLbFSLgRw="
+}

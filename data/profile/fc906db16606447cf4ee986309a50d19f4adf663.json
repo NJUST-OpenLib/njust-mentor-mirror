@@ -1,0 +1,298 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "施芹",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0804 仪器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "施芹"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "sqinhy@mail.njust.edu.cn"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84303258-80"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080401|精密仪器及机械"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、MEMS设计技术，包括MEMS器件设计技术、MEMS封装技术； 2、MEMS惯性技术，包括MEMS角速率传感器和MEMS加速度传感器的设计技术、封装技术以及测试技术。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2010.4~至今 南京理工大学 机械工程学院 副研究员"
+        ],
+        [
+          "2006.4~2010.4 南京理工大学 机械工程学院 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2003.3~2006.4 东南大学 仪器科学与工程系 博士"
+        ],
+        [
+          "2000.9~2003.3 东南大学 仪器科学与工程系 硕博士"
+        ],
+        [
+          "1996.9~2000.7 吉林工业大学 机械工程学院 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Effect of stress on split mode gyroscope bias: An experimental study. in 2017 19th International Conference on Solid-State Sensors, Actuators and Microsystems (TRANSDUCERS). 2017."
+        ],
+        [
+          "2. Sub-degree per hour Split Mode Tuning Fork Gyroscope. International Symposium on Inertial Sensors and Systems. 2016,2."
+        ],
+        [
+          "3. Silicon vibrating beam accelerometer with ppm grade scale factor stability and tens-ppm grade full-range nonlinearity. International Symposium on Inertial Sensors and Systems. 2016,2."
+        ],
+        [
+          "4. An on-chip thermal stress evaluation method for silicon resonant accelerometer. IEEE Sensors 2016.340-342."
+        ],
+        [
+          "5. Microelectromechanical resonant accelerometer designed with a high sensitivity. Journal of Sensors.2015. Vol.(15), 30293-30310."
+        ],
+        [
+          "6. Development of MEMS inertial sensors in NUST. The 5th International Workshop on Computer Science and Engineering. 2015. 224-230.T"
+        ],
+        [
+          "7. A wafer level vacuum packaged silicon vibration beam accelerometer. IEEE International Symposium on Inertial Sensors and Systems 2015 Proceedings.2015. 78-81."
+        ],
+        [
+          "8. Tactical grade MEMS gyro with low acceleration sensitivity. IEEE Sensors 2015. 2015. 630-633."
+        ],
+        [
+          "9. 高真空环境下硅微机械陀螺品质因数的温度特性.光学精密工程. 2015, 23(7),1990-1995."
+        ],
+        [
+          "10. 双质量振动式硅微陀螺理论和实验模态分析.光学精密工程. 2015, 23(2),467-476."
+        ],
+        [
+          "11. Analysis of impact of driving amplitude on resonance frequency of silicon microgyroscope. Advanced materials research (ISSN:10226680). 2015. Vol.989-994,2926-2930."
+        ],
+        [
+          "12.硅微陀螺仪零偏稳定性的优化.光学精密工程.2014. Vol.22(9)，2381-2388."
+        ],
+        [
+          "13. Test and evaluation of a silicon resonant accelerometer implemented in SOI technology. IEEE sensors 2013. 2013."
+        ],
+        [
+          "14. Modeling of Nonlinear Stiffness of Micro-Resonator in Silicon Resonant Accelerometer. Key Engineering Materials. 2013. Vol. 562-565,374-379."
+        ],
+        [
+          "15. 硅微陀螺仪正交耦合系数的计算及验证[J]. 光学精密工程, 2013, 1(21): 87-93."
+        ],
+        [
+          "16.微机械陀螺检测接口建模及前置放大器优化.光学精密工程.2013. Vol.21(7)，1734-1740."
+        ],
+        [
+          "17. 硅微振动陀螺仪设计与性能测试. 光学精密工程.2013. Vol.21(5)，1272-1281."
+        ],
+        [
+          "18. 双质量硅微机械陀螺固有频率温度特性研究.南京理工大学学报.2013. Vol.37(1),94-100."
+        ],
+        [
+          "19. Implementation and Experiment of Dual-mass Vibratory Gyroscope with High Quality Factor. IEEE sensors 2012. 2012. 1284-1287."
+        ],
+        [
+          "20. Design and system level simulation of double-mass silicon micro gyroscope. Applied mechanics and materials. 2012. Vol.138-139,618-686."
+        ],
+        [
+          "21. A theoretical and experimental study on temperature dependent characteristics of silicon MEMS gyroscope drive mode[C]. 2010 6th International Conference on MEMS NANO, and Smart Systems. Changsha, China. Dec, 2010. 50-54."
+        ],
+        [
+          "22. Research on MEMS Gyro Random Drift Restraining based on Simplified Sage-Husa Adaptive Filter Algorithm[C]. 2010 6th International Conference on MEMS NANO, and Smart Systems. Changsha, China. Dec, 2010. 58-61."
+        ],
+        [
+          "23. A research on temperature dependent characteristics of quality factor of silicon MEMS gyroscope[C]. 2010 International Conference on Micro Nano Devices, Structure and Computing Systems. Singapore. Nov, 2010. Advanced Materials Research. 159: 399-405."
+        ],
+        [
+          "24. Analysis and design of drive closed-loop for MEMS Vibratory Gyroscope[C]. 2010 International Conference on Micro Nano Devices, Structure and Computing Systems. Singapore. Nov, 2010. Advanced Materials Research. 159: 406-411."
+        ],
+        [
+          "25. Structure Design and Simulation of Silicon Resonant Accelerometer[C]. China International Conference on Inertial Technology and Navigation. Nanjing, China. Oct 2010. 157-162."
+        ],
+        [
+          "26. 一种具有广泛适应性的微机械制造方法研究[J]. 传感技术学报. 2010.07, 23(7): 922-925."
+        ],
+        [
+          "27. Nonlinear oscillation characteristics of MEMS resonator[C]. 2010 IEEE International Conference on Mechatronics and Automation. Xi’an, China. Aug, 2010. 1250 – 1253."
+        ],
+        [
+          "28. Bulk-micromachined silicon resonant accelerometer[C]. 2009 International Conference on Information and Automation (ICIA), Zhuhai, China, Jun, 2009. 1298-1292."
+        ],
+        [
+          "29. A Study on Device Level Vacuum Packaging for Silicon MicroGyroscopes[C]. Pro. 3rd ICMEM, Beijing, China. Oct, 2009. 1570-1575."
+        ],
+        [
+          "30. MEMS陀螺仪器件级真空封装技术[J]. 光学精密工程, 2009, 17(8), 1987-1992."
+        ],
+        [
+          "31. 硅微陀螺仪器件级真空封装[J]. 机械工程学报，2009, 45(2): 243-246."
+        ],
+        [
+          "32. 硅微谐振式加速度计结构设计与仿真[J]. 中国惯性技术学报, 2009.2, 17(1): 93-97."
+        ],
+        [
+          "33. Experimental study of compensation for the effect of temperature on a silicon micromachined gyroscope[J]. Journal of Nanoengineering and Nanosystems. 2008, 222(2): 49-55."
+        ],
+        [
+          "34. 硅微陀螺仪真空封装技术研究[C]. 第六届中国惯性技术学会年会，2008.11. 310-314."
+        ],
+        [
+          "35. 双质量线振动式硅微机械陀螺仪的性能分析与测试[C]. 第六届中国惯性技术学会年会，2008.11. 325-332."
+        ],
+        [
+          "36. 硅微陀螺仪的机械耦合误差分析[J]. 光学 精密工程，2008.5, 16(5), 894-898."
+        ],
+        [
+          "37. 硅微机械陀螺仪封装应力研究[J]. 电子器件，2007, 30(6): 2294-2296."
+        ],
+        [
+          "38. Effects of Adhesive on Silicon Microgyroscopes[C]. IEEE-NEMS 2007. Bangkok, Thailand. Jan, 2007, 92-95."
+        ],
+        [
+          "39. 硅微陀螺仪的误差分析[J]. 传感技术学报. 2006, 19(5): 2182-2185."
+        ],
+        [
+          "40.Design Principle of Suspension of MEMS Gyroscope, IEEE-NEMS 2006"
+        ],
+        [
+          "41.硅微机械陀螺仪结构中的电容分析.测控技术, 2005，24（11）：9-12"
+        ],
+        [
+          "42. 硅微型机械振动陀螺仪的计算机辅助设计. 东南大学学报. 2004,34(2):38-41."
+        ],
+        [
+          "43. 等刚度法在音叉式陀螺仪谐振频率计算中的应用.2004,12(5):49-52."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1工字型结构的硅微机械振动陀螺，授权发明专利，专利号：201511004405.3;"
+        ],
+        [
+          "2一种基于硼硅酸盐玻璃退火成型的微型半球谐振陀螺及其制造方法，授权发明专利，专利号：201510753448.5；"
+        ],
+        [
+          "3一种基于数字信号处理器平台的微分测频方法及系统，授权发明专利，专利号：201410676742.6；"
+        ],
+        [
+          "4基于微谐振器的高精度温度测量系统，授权发明专利，专利号：201410396177.8；"
+        ],
+        [
+          "5芯片式微陀螺的减振测试装置，授权发明专利，专利号：201310397454.2；"
+        ],
+        [
+          "6sigama-delta PLL频率测量电路及方法，授权发明专利，专利号：201310441258.0；"
+        ],
+        [
+          "7基于片式集成高精度测温结构的硅振梁加速度计，授权发明专利，专利号：201310398892.0；"
+        ],
+        [
+          "8硅微角振动输出陀螺仪，授权发明专利，专利号：201110170673.8；"
+        ],
+        [
+          "9表面磨擦剪切应力传感器，授权发明专利，专利号：201010565146.2；"
+        ],
+        [
+          "10双轴谐振式硅微加速度计，授权发明专利，专利号：201010565101.5；"
+        ],
+        [
+          "11硅微谐振式加速度计，授权发明专利，专利号：201010293127.9；"
+        ],
+        [
+          "12微谐振器温度控制系统，授权发明专利，专利号：201010198225.4；"
+        ],
+        [
+          "13低应力硅微谐振式加速度计，授权发明专利，专利号：201010186252.X；"
+        ],
+        [
+          "14摆动式硅微陀螺仪，授权发明专利，专利号：200910024421.7；"
+        ],
+        [
+          "15硅微谐振式加速度计，授权发明专利，专利号：200810025574.9；"
+        ],
+        [
+          "16 16双质量振动式硅微陀螺仪，授权发明专利，专利号：200710133223.5."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2018年5月21日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=SY9RzC2Vtz2QOla5eaYNJw==&yxsh=h0hmWxvmvA0=&zydm=8OUccPold9g="
+}

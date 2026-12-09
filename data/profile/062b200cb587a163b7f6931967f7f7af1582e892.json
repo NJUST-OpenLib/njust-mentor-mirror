@@ -1,0 +1,380 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王修业",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王修业"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽省"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xiuyewang@126.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "18936031145"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://teacher.njust.edu.cn/jxgc/wxy/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "博士：机械工程 学硕：机械电子工程、机械制造及其自动化、机械设计及理论、车辆工程 专硕：机械工程专硕。 研究方向：无人作战系统集群、编队与协同控制 机电液系统动力学建模、控制与优化设计 智能火炮稳定控制、动态追踪与精确打击"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020.1–2020.2，加州大学伯克利分校，访问学者"
+        ],
+        [
+          "2017.6–至今，南京理工大学，机械工程学院，副教授"
+        ],
+        [
+          "2014.9–2016.9，佐治亚理工学院，助理研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2006.9–2010.7, 合肥工业大学, 工业工程, 学士"
+        ],
+        [
+          "2011.9–2016.12, 合肥工业大学, 机械设计及理论, 博士"
+        ],
+        [
+          "2014.9–2016.9, 佐治亚理工学院，机械工程，联合培养博士生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国防科技进步奖，南京市“优秀学术论文”奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 2022年至今，担任国际权威期刊《International Journal of Fuzzy Systems》副主编。"
+        ],
+        [
+          "2. 2025年3月至今，担任《南京理工大学学报》青年编委。"
+        ],
+        [
+          "3. 长期担任TII、TIE、TFS等顶级期刊审稿人。"
+        ],
+        [
+          "4. 国家自然科学基金委员会通讯评审专家。"
+        ],
+        [
+          "5. 中国自动化学会会员、中国图学学会会员、中国兵工学会会员。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "近五年来，主持国家面上基金2项、慧眼行动、国家青年基金、江苏省青年基金、国家博后面上资助等纵向课题10多项，主持横向课题11项，作为骨干参与军科委基础加强重点课题，国防重大基础课题，装备发展部重点课题3项，经费充足。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在动力学与控制领域权威期刊发表学术论文56篇，其中第一/通讯作者37篇，顶级SCI期刊23篇，单篇IF>10共计8篇，总计IF>200，且大多为IEEE在内的国际顶级期刊，申请发明专利8项。近三年代表作："
+        ],
+        [
+          "（1）第一作者. Adaptive robust constraint-following control for electromechanically driven vector deflection system emphasis on time-varying uncertainty and input limit. Nonlinear Dynamics, 2024, DOI: https://doi.org/10.1007/s11071-024-09638-0. (SCI一区TOP检索, IF= 5.741)"
+        ],
+        [
+          "（2）第一作者. Ahmed Al-Zahran. Adaptive robust control of unmanned tracked vehicles for trajectory tracking based on constraint modeling and analysis. Nonlinear Dynamics, 2024. DOI: 10.1007/s11071-024-09514-x. (SCI一区TOP检索, IF= 5.741)"
+        ],
+        [
+          "（3）第一作者. Air-ground coordinated unmanned swarm systems: a multitasking framework for control design. ISA Transactions, 2023. DOI: 10.1016/j. isatra.2023.12.003. (SCI一区TOP检索, IF=7.3)"
+        ],
+        [
+          "（4）第一作者. Regulating constraint obedience for fuzzy mechanical systems based on β-measure and a general Lyapunov function, IEEE Transactions on Fuzzy Systems, 25(6): 1729-1740, 2017. (SCI一区TOP检索，IF=9.518)"
+        ],
+        [
+          "（5）第一作者. A new high-order adaptive robust control for constraint following of uncertain mechanical systems, Asian Journal of Control, 19(5): 1672-1687, 2017. (SCI三区，IF=2.779)"
+        ],
+        [
+          "（6）第一作者. Optimal design of adaptive robust control for bounded constraint-following error in fuzzy mechanical systems, International Journal of Fuzzy Systems, 22(3):970-984, 2020. (SCI三区，IF=4.085)"
+        ],
+        [
+          "（7）第一作者. Adaptive robust control for triple evasion-tracing-arrival performance of uncertain mechanical systems, Proceedings of the Institution of Mechanical Engineers, Part I: Journal of Systems and Control Engineering, 231(8): 652-668, 2017. (SCI三区，IF=1.191)"
+        ],
+        [
+          "（8）第一作者. High-order adaptive robust control of mechanical systems: a constraint-following approach, 1st International Conference on Industrial Artificial Intelligence (IAI), 30 September, 2019. (EI会议)"
+        ],
+        [
+          "（9）第一作者. 复杂环境下的四足机器人动态路径规划方法. 控制工程, 2024. DOI: 10.14107/j.cnki.kzgc.20240361 (中文核心)"
+        ],
+        [
+          "（10）第一作者. 基于约束跟随的空地无人系统跨域集群控制. 2023无人系统高峰论坛, 2023. （会议）"
+        ],
+        [
+          "（11）第一作者. 无人机-无人车空地无人集群系统多任务协同控制. 无人系统技术, 6(06): 70-79, 2023. (中文核心)"
+        ],
+        [
+          "（12）第一作者. 复杂场景下无人机自主路径规划与避障控制：穿越迷宫. 控制工程, 2024. DOI: 10.14107/j.cnki.kzgc.20240590 (中文核心)"
+        ],
+        [
+          "（13）第一作者. 基于等式与不等式约束跟随的四足机器人单腿跳跃控制. 兵工自动化, 2024. （中文核心）"
+        ],
+        [
+          "（14）第一作者. 航空燃油泵流量系统自适应鲁棒控制与参数优化设计. 控制工程, 2024. DOI: 10.14107/j.cnki.kzgc.8 (中文核心)"
+        ],
+        [
+          "（15）第一作者. 双电机驱动舰载火炮随动系统自适应鲁棒控制. 火力与指挥控制, 2024. （中文核心）"
+        ],
+        [
+          "（16）第一作者. 基于神经网络的坦克火炮稳定系统PID控制参数在线寻优方法. 2024先进越野系统科学与技术年会, 2024. （会议）"
+        ],
+        [
+          "（17）通讯作者. Robust pointing control of marching tank gun with matched and mismatched uncertainty, IEEE Transactions on Cybernetics, 52(8): 7303-7318, 2021 (SCI一区Top检索，IF=19.118)"
+        ],
+        [
+          "（18）通讯作者. Adaptive robust control for dual avoidance-arrival performance for uncertain mechanical systems, Nonlinear Dynamics, 94(2): 759-774, 2018. (SCI一区TOP检索，IF=5.741)"
+        ],
+        [
+          "（19）通讯作者. Modern explorations of the brachistochrone-related problem: using Udwadia-Kalaba approach, Mathematics and Mechanics of Solids, 24(6): 1849-1872, 2018. (SCI三区，IF=2.719)"
+        ],
+        [
+          "（20）通讯作者. Satellite formation-containment control emphasis on collision avoidance and uncertainty suppression, IEEE Transactions on Cybernetics, 53(8): 5121-5134, 2023. (SCI一区TOP检索, IF=19.118)"
+        ],
+        [
+          "（21）通讯作者. Adaptive robust formation control of connected and autonomous vehicle swarm system based on constraint following, IEEE Transactions on Cybernetics, 53(7): 4189-4203, 2023. (SCI一区TOP检索，IF=19.118)"
+        ],
+        [
+          "（22）通讯作者. Optimal constraint following for fuzzy mechanical systems based on a time-varying β-measure and cooperative game theory, IEEE Transactions on Systems, Man and Cybernetics: Systems, 52(12): 7574-7587, 2022. (SCI一区TOP检索，IF=11.471)"
+        ],
+        [
+          "（23）通讯作者. Adaptive robust control for pointing tracking of marching turret-barrel systems: coupling, nonlinearity and uncertainty, IEEE Transactions on Intelligent Transportation Systems, 23(9): 16397-16409, 2022. (SCI一区TOP检索，IF=9.551)"
+        ],
+        [
+          "（24）通讯作者. Optimal parameter selection for constraint-following control for mechanical systems based on Stackelberg game, Nonlinear Dynamics, 109(3): 1629-1650, 2022. (SCI一区TOP检索, IF= 5.741)"
+        ],
+        [
+          "（25）通讯作者. Robust bounded control for fuzzy mechanical systems fuzzy optimal design and inequality constraint reorganize, IEEE Transactions on Fuzzy Systems, 2023. DOI: 10.1109/TFUZZ. 2023.3234585 (SCI一区TOP检索，IF=12.253)"
+        ],
+        [
+          "（26）通讯作者. Optimal design of robust control for fuzzy mechanical systems with flexible components, Nonlinear Dynamics, 2023. DOI: 10.1007/s11071-023-08507-6. (SCI一区TOP检索, IF=5.741)"
+        ],
+        [
+          "（27）通讯作者. Adaptive-adaptive robust boundary control for uncertain mechanical systems with inequality constraints, Nonlinear Dynamics, 110(1): 449-466, 2022. (SCI一区TOP检索, IF=5.741)"
+        ],
+        [
+          "（28）通讯作者. Adaptive robust control for fully electric pitch system of tank with dynamic friction compensation, Journal of Mechanical Science and Technology, 36(10): 4967-4978, 2022. (SCI四区，IF=1.81)"
+        ],
+        [
+          "（29）通讯作者. Adaptive robust servo control for vertical electric stabilization system of tank and experimental validation, Defence Technology, 2023. DOI: https://doi.org/10.1016/j.dt.2023.01.001 (SCI二区， IF=5.1)"
+        ],
+        [
+          "（30）通讯作者. The prediction of projectile-target intersection for moving tank based on adaptive robust constraint-following control and interval uncertainty analysis, Defence Technology, 2023. DOI: 10.1016/j.dt.2023.01.006 (SCI二区，IF=5.1)"
+        ],
+        [
+          "（31）通讯作者. The impact-point prediction of projectile for moving tank based on adaptive robust constraint-following control, International Journal of Control, Automation and Systems, 22(6): 1912-1923, 2024. (SCI三区检索，IF=3.2)"
+        ],
+        [
+          "（32）通讯作者. Adaptive robust target tracking control of marching tank under high-speed maneuvering condition, Journal of Mechanical Science and Technology, 36(6): 2787-2798, 2022. (SCI 四区，IF=1.81)"
+        ],
+        [
+          "（33）通讯作者. Adaptive robust control of muzzle vibration for marching tank based on disturbance observer, 2022 International Conference on Advanced Robotics and Mechatronics (ICARM). IEEE, 2022: 854-859. (EI会议)"
+        ],
+        [
+          "（34）通讯作者. Adaptive robust control for unmanned combat platform: Obstacles avoiding and dynamic trajectory tracking. Asian Journal of Control, 2023. DOI: 10.1002/asjc.3260. (SCI四区检索, IF=2.4)"
+        ],
+        [
+          "（35）通讯作者. 面向动态目标跟踪的全电坦克自适应鲁棒控制策略研究[J]. 火炮发射与控制学报, 44(4): 33-42, 2023. (中文核心)"
+        ],
+        [
+          "（36）通讯作者. 基于伺服约束的无人作战平台跟随避让控制. 南京理工大学学报（自然科学版）, 2023, 47(1): 24-32. (中文核心)"
+        ],
+        [
+          "（37）通讯作者. 基于约束跟随的无人战车编队控制. 火力与指挥控制, 48(3): 9-17, 24, 2023. （中文核心）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "获南京市“优秀学术论文”奖、国防科技进步奖 ，授权/申请发明专利8项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主持教改项目1项，参与2项，发表教改论文6篇，教学获奖9项。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1.研究生培养"
+        ],
+        [
+          "1) 指导硕士生18名，已毕业10名，校级优秀毕业研究生3人。"
+        ],
+        [
+          "2) 协助指导硕士生4名，已毕业4名。"
+        ],
+        [
+          "3) 协助指导博士生7名，已毕业5名，获校长奖章1人，瑞华杯大学生年度人物1人，国家奖学金3人，省优秀毕业研究生1人次，江苏省优秀博士论文1人次。"
+        ],
+        [
+          "2.本科生培养"
+        ],
+        [
+          "1) 指导28名（包括2名留学生）本科毕业设计，获奖5人次。"
+        ],
+        [
+          "2) 指导45名本科生（15组）本科生科研训练，国家级项目1项，省级项目3项，校级重点2项，校级9项。"
+        ],
+        [
+          "3) 指导33名本科生（7组）参加“互联网+”和“挑战杯”。"
+        ],
+        [
+          "4) 指导16名本科生科研探索，撰写论文11篇，发表/录用10篇，申请专利3项，授权专利2项。"
+        ],
+        [
+          "3.指导学生竞赛获奖45项"
+        ],
+        [
+          "1) 全国“兵工杯”高校创新竞赛，国赛优秀奖，指导老师，2022。"
+        ],
+        [
+          "2) 全国三维数字化创新设计大赛，一等奖1项，二等奖1项，指导老师，2023。"
+        ],
+        [
+          "3) 中国大学生机械工程毕业设计赛，优秀奖1项，一等奖1项，二等奖1项，三等奖2项，指导老师，2024。"
+        ],
+        [
+          "4) 中国大学生机械工程毕业设计赛，二等奖，指导老师，2023。"
+        ],
+        [
+          "5) 中国研究生机器人创新设计大赛，二等奖，指导老师，2023。"
+        ],
+        [
+          "6) 江苏省大学生机械创新设计大赛，二等奖，指导老师，2022。"
+        ],
+        [
+          "7) 大学生先进成图大赛，一等奖9项，二等奖7项，三等奖8项，指导老师，2023。"
+        ],
+        [
+          "8) 大学生先进成图大赛，一等奖2项，二等奖3项，三等奖3项，指导老师，2022。"
+        ],
+        [
+          "9) 第十五届机器人大赛创意项目，二等奖，指导老师，2020。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队共有6名老师，其中，教授2人，青年教授1人，副教授3人，博士后1人；在校博士生23人，硕士生26人。团队科研氛围和谐，科研经费充足，欢迎喜欢科研、擅于思考和钻研的考生加入本科研团队。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年7月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJSGyvaV2tfTkBYtqp9Z-uHjlhiRz!mDzmYVToVkQi9C",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=q1gZ4rOwkGUo4zYCTOeWLQ==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

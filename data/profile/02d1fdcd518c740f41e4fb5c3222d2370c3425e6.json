@@ -1,0 +1,276 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "叶茂娇",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "叶茂娇"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年10月"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "mjye@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学自动化学院9022室"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "网络耦合系统优化、博弈与控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017.08-至今 教授，南京理工大学自动化学院"
+        ],
+        [
+          "2015.08-2017.08 Projector Officer/博士后，新加坡南洋理工大学电气电子工程学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008.09-2012.07 本科，电子科技大学自动化学院"
+        ],
+        [
+          "2012.08-2015.08 博士，新加坡南洋理工大学电气电子工程学院"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家重大人才工程入选者（特聘教授）"
+        ],
+        [
+          "中国自动化学会青年科学家奖"
+        ],
+        [
+          "中国自动化学会自然科学二等奖"
+        ],
+        [
+          "中国科协青年人才托举工程"
+        ],
+        [
+          "2025年全国集群智能与协同控制大会最佳论文奖"
+        ],
+        [
+          "2025IEEE/CAA JAS学术会议最佳论文奖"
+        ],
+        [
+          "2024IEEE/CAA JAS学术会议优秀学术论文特等奖"
+        ],
+        [
+          "2023IEEE/CAA JAS杰出青年编委"
+        ],
+        [
+          "2021年全国集群智能与协同控制大会最佳学生论文奖"
+        ],
+        [
+          "2019年IEEE International Conference on Control and Autoamtion最佳论文奖"
+        ],
+        [
+          "2019年第十五届宁夏自然科学优秀学术论文一等奖"
+        ],
+        [
+          "2018年江苏省双创博士"
+        ],
+        [
+          "2017年第36届中国控制会议“关肇直”奖"
+        ],
+        [
+          "2017年亚洲控制期刊（Asian Journal of Control）杰出审稿人 （Outstanding Reviewer）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "控制理论顶刊Automatica编委"
+        ],
+        [
+          "IEEE Transactions on Industrial Informatics编委"
+        ],
+        [
+          "控制应用顶刊Control Engineering Practice编委"
+        ],
+        [
+          "国内自动化领域顶刊IEEE/CAA Journal of Automatica Sinica编委"
+        ],
+        [
+          "IEEE CSS Conference Editorial Board成员"
+        ],
+        [
+          "IEEE IES网络化控制系统与应用专委会主席"
+        ],
+        [
+          "IEEE IES AdCom Member"
+        ],
+        [
+          "ACA元系统与元控制专委会秘书"
+        ],
+        [
+          "IEEE 高级会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "江苏省基础研究重点项目课题"
+        ],
+        [
+          "科技创新2030新一代人工智能重大项目课题 2023.03-2026.02，主持"
+        ],
+        [
+          "国家自然科学基金优秀青年基金 2023.01-2025.12，主持"
+        ],
+        [
+          "江苏省自然科学基金优秀青年基金项目（BK20220139） 2022.07-2024.06，主持"
+        ],
+        [
+          "国家自然科学基金面上项目(62173181) 2022-2025，主持"
+        ],
+        [
+          "自主科研优青培育专项 （30920032203） 2020-2022，主持"
+        ],
+        [
+          "南京市留学回国人员科技创新项目择优资助 2020，主持"
+        ],
+        [
+          "国家自然科学基金青年基金（61803202） 2019-2021，主持"
+        ],
+        [
+          "江苏省自然科学基金青年项目（BK20180455） 2018.07-2021.06， 主持"
+        ],
+        [
+          "自主科研自由探索专项（30918011332） 2018-2019， 主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性期刊论文"
+        ],
+        [
+          "[10] M. Ye, J. Yin and L. Yin, \"Distributed Nash Equilibrium Seeking for Games in Second-order Systems without Velocity Measurement,\" IEEE Transactions on Automatic Control, accepted, to appear. 控制理论顶级期刊"
+        ],
+        [
+          "[9] M. Ye, G. Hu, L. Xie and S. Xu, “Differentially Private Distributed Nash Equilibrium Seeking for Aggregative Games,” IEEE Transactions on Automatic Control, published online, DOI:10.1109/TAC.2021.3075183. 控制理论顶级期刊"
+        ],
+        [
+          "[8] M. Ye, “Distributed Nash Equilibrium Seeking for Games in Systems with Bounded Control Inputs,” IEEE Transactions on Automatic Control, published online, DOI: 10.1109/TAC.2020.3027795. 控制理论顶级期刊"
+        ],
+        [
+          "[7] M. Ye, G. Hu, F. Lewis, L. Xie, “A Unified Strategy for Solution Seeking in Graphical N-coalition Noncooperative Games,” IEEE Transactions on Automatic Control, vol. 64, no. 11, pp. 4645-4652, 2019.控制理论顶级期刊"
+        ],
+        [
+          "[6] M. Ye, G. Hu, “Distributed Nash Equilibrium Seeking by A Consensus Based Approach,” IEEE Transactions on Automatic Control, 62 (9), 4811-4818, 2017. 控制理论顶级期刊"
+        ],
+        [
+          "[5] M. Ye, G. Hu, “Distributed Seeking of Time-Varying Nash Equilibrium for Non-Cooperative Games,” IEEE Transactions on Automatic Control, 60 (11), 3000-3005, 2015. 控制理论顶级期刊"
+        ],
+        [
+          "[4] M. Ye, G. Hu, “Adaptive Approaches for Fully Distributed Nash Equilibrium Seeking in Networked Games,” Automatica, accepted, to appear. 控制理论顶级期刊"
+        ],
+        [
+          "[3] M. Ye, G. Hu and S. Xu, “An Extremum Seeking-based Approach for Nash Equilibrium Seeking in N-cluster Noncooperative Games,” Automatica, vol. 114, 108815, 2020. 控制理论顶级期刊"
+        ],
+        [
+          "[2] M. Ye, G. Hu, and F. Lewis, “Nash Equilibrium Seeking for N-coalition Non-cooperative Games,” Automatica, 95, 266-272, 2018. 控制理论顶级期刊"
+        ],
+        [
+          "[1] M. Ye, G. Hu, “A Robust Extremum Seeking Scheme for Dynamic Systems with Uncertainties and Disturbances,” Automatica, 66, 172-178, 2016. 控制理论顶级期刊"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "每年招收："
+        ],
+        [
+          "博士研究生2名、硕士研究生3-5名，要求具有较好的数学基础和英语写作水平，欢迎符合条件且对网络耦合系统优化、博弈及其应用感兴趣的同学联系！"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月4日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKeh1hC07OxQNcia-qiKK6wImXYHeTMOWvS3i62bf7Px",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=tsK1KdlqndWEXLYrFcwZIw==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

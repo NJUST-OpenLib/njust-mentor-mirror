@@ -1,0 +1,331 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "邱爽",
+  "yxsh": "102",
+  "college": "环境与生物工程学院",
+  "discipline": "0830 环境科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "邱爽"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "qiushuang89@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学新环生楼523"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0830|环境科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "基于微藻/菌藻的污水生物处理与资源化"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017.9至今，南京理工大学，环境与生物工程学院，讲师、副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.9-2017.7, 女王大学 (加拿大)，生物与环境，博士"
+        ],
+        [
+          "2011.8-2014.7, 纽约州立大学 (美国)，生理学，硕士"
+        ],
+        [
+          "2007.9-2011.7, 中国药科大学，药学，本科"
+        ],
+        [
+          "2008.8-2009.5, 亚利桑那大学 (美国)，化学与生物化学, 交换学生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省优青"
+        ],
+        [
+          "江苏省双创博士"
+        ],
+        [
+          "“春晖杯”中国留学人员创新创业大赛优胜奖"
+        ],
+        [
+          "江苏省优秀毕设 指导教师"
+        ],
+        [
+          "江苏省大学生给排水竞赛一等奖 指导教师"
+        ],
+        [
+          "江苏省扬州市“绿扬金凤”优秀博士"
+        ],
+        [
+          "南京理工大学优秀毕设 指导教师"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国际水协会（IWA）中国青年委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金面上项目（2025-2028）"
+        ],
+        [
+          "国家自然科学基金青年基金（2021-2023）"
+        ],
+        [
+          "江苏省自然科学基金优秀青年基金（2022-2025）"
+        ],
+        [
+          "江苏省自然科学基金青年基金（2018-2021）"
+        ],
+        [
+          "科技部国家外专项目（2024-2025）"
+        ],
+        [
+          "国家博士后基金面上项目（2020-2021）"
+        ],
+        [
+          "江苏省博士后基金（2019-2021）"
+        ],
+        [
+          "江苏省“双创计划”双创博士项目"
+        ],
+        [
+          "江苏省扬州市“绿扬金凤”优秀博士项目"
+        ],
+        [
+          "南京理工大学自主科研专项计划项目"
+        ],
+        [
+          "城镇污水深度处理与资源化利用技术国家工程实验室开放基金"
+        ],
+        [
+          "农业部海藻类肥料重点实验室开放基金"
+        ],
+        [
+          "江苏省化工污染控制与资源化高校重点实验室开放基金"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. S. Qiu, Z. Yu, Y. Hu, Z. Chen, J. Guo, S. Ge*. An evolved native microalgal consortium-snow system for the bioremediation of biogas and centrate wastewater: Start-up, optimization and stabilization. Water Research, 2021, 196, 117038."
+        ],
+        [
+          "2. S. Qiu, Z. Wu, Z. Chen, A. Wahab, J. Li, S. Ge*. Microalgal activity and nutrient uptake from wastewater enhanced by nanoscale zerovalent iron: Performance and molecular mechanism. Environmental Science & Technology, 2022, 56, 585-594."
+        ],
+        [
+          "3. S. Qiu, W. Xia, J.Xu, Z. Li, S. Ge*. Impacts of 2-bromoethanesulfonic sodium on methanogenesis: Methanogen metabolism and community structure. Water Research, 2023, 230, 119527."
+        ],
+        [
+          "4. L. Wang#, S. Qiu#, J. Guo, S. Ge*. Light Irradiation Enables Rapid Start-Up of Nitritation through Suppressing nxrB Gene Expression and Stimulating Ammonia-Oxidizing Bacteria. Environmental Science & Technology, 2021, 55, 19, 13297–13305."
+        ],
+        [
+          "5. Z. Chen#, S. Qiu#, Z. Yu, M. Li, S. Ge*. Enhanced Secretions of Algal Cell-Adhesion Molecules and Metal Ion-Binding Exoproteins Promote Self-Flocculation of Chlorella sp. Cultivated in Municipal Wastewater. Environmental Science & Technology, 2021, 55, 17, 11916–11924."
+        ],
+        [
+          "6. Z. Chen#, S. Qiu#, M. Li, D. Zhou, S. Ge*. Instant inhibition and subsequent self-adaptation of Chlorella sp. toward free ammonia shock in wastewater: Physiological and genetic responses. Environmental Science & Technology, 2022, 56, 13, 9641-9650."
+        ],
+        [
+          "7. Y. Liu#, S. Qiu#, H. Huang, Z. Wu, S. Ge*. Ferrostatin supplementation improves microalgal activities and nutrient removal in wastewater under high temperature shock: From ferroptosis-like inhibition to enhanced oxidation resistance. Water Research, 2025, 273, 123033."
+        ],
+        [
+          "8. W. Shi, Z. He, J. Lu, L. Wang, J. Guo, S. Qiu*, S. Ge*.Response of nitrifiers to gradually increasing pH conditions in a membrane nitrification bioreactor: Microbial dynamics and alkali-resistant mechanism. Water Research, 2025, 268, 122567."
+        ],
+        [
+          "9. Z. Li#, S. Qiu#, S. Xu, X. Lu, Y. Wang, S. Ge*.Nano zero valent iron stimulated acetaldehyde oxidation, electron transfer, and RBO pathway for enhanced medium-chain carboxylic acids production. Water Research, 2024, 262, 122103."
+        ],
+        [
+          "10. Y. Hu#, S. Qiu#, Q. Bi, Z. Chen, X. Zhang, S. Ge*.Start-up and maintenance of indigenous microalgae-bacteria consortium treating toilet wastewater through partial nitrification and nitrite-type denitrification. Water Research, 2023, 239, 120029."
+        ],
+        [
+          "11. M. Yang#, S. Qiu#, L. Wang, Z. Chen, Y. Hu, J. Guo, S. Ge*. Effect of short-term light irradiation with varying energy densities on the activities of nitrifiers in wastewater. Water Research, 2022, 216, 118291."
+        ],
+        [
+          "12. Y. Shen#, S. Qiu#, Z. Chen, Y. Zhang, J. Trent, S. Ge*. Free ammonia is the primary stress factor rather than total ammonium to Chlorella sorokiniana in simulated sludge fermentation liquor. Chemical Engineering Journal, 2020, 397,125490."
+        ],
+        [
+          "13. Z. Qasim#, S. Qiu#, J. Gu, Z. Wu, A. Wahab, Z. Chen, S. Xu, S. Ge*. Unravelling multiple removal pathways of oseltamivir in wastewater by microalgae through experiments and computation. Journal of Hazardous Materials, 2022, 427, 128139."
+        ],
+        [
+          "14. D. Zhou#, S. Qiu#, M. Li, W. Shan, Z. Chen, Z. Wu, S. Ge*. Physiological responses and molecular mechanism of Chlorella sorokiniana to surgical mask exudates in wastewater. Journal of Hazardous Materials, 2024, 463, 132891."
+        ],
+        [
+          "15. S. Qiu, L. Wang, Z. Chen, M. Yang, Z. Yu, S. Ge*. An integrated mainstream and sidestream approach to achieving nitritation in anoxic-oxic process from municipal wastewater. Bioresource Technology, 2021, 319, 124133."
+        ],
+        [
+          "16. X. Lu#, S. Qiu#, Z. Li, S. Ge*. Pathways, challenges, and strategies for enhancing anaerobic production of short-chain and medium-chain carboxylic acids from algal slurry derived from wastewater. Bioresource Technology, 2024, 413, 131528."
+        ],
+        [
+          "17. Z. Chen#, S. Qiu#, Y. Xie, M. Li, Q. Bi, Z. He, S. Ge*. Attached indigenous microalgal-bacterial consortium with greater stress-resistance facilitated recovery of integrated fixed-film system after experiencing short-term stagnation inhibition. Bioresource Technology, 2024, 406, 130997."
+        ],
+        [
+          "18. A. Wahab#, S. Qiu#, A. Amadu, Z. Qasim, Z. Chen, Z. Wu, L. Wang, S. Ge*. Insights into the multi-targeted effects of free nitrous acid on the microalgae Chlorella sorokiniana in wastewater. Bioresource Technology, 2022, 347, 126389."
+        ],
+        [
+          "19. A. Wahab#, A. Amadu#, S. Qiu#, P. Champagne, I. Adebayo, P. Anifowse, S. Ge*. Understanding the influence of free nitrous acid on microalgal-bacterial consortium in wastewater treatment: A critical review. Bioresource Technology, 2022, 363, 127916."
+        ],
+        [
+          "20. S. Yu, Z. Chen, M. Li, S. Qiu*, S. Ge*. Principles, challenges, and optimization of indigenous microalgae-bacteria consortium for sustainable swine wastewater treatment. Bioresource Technology, 2024, 406, 131055."
+        ],
+        [
+          "21. S. Qiu, L. Wang, P. Champagne, G. Cao, Z. Chen, S. Wang, S. Ge*. Effects of natural coagulant on wastewater-cultivated microalgal separation and biomass composition for bioenergy and biofuel production. Applied Energy, 2019, 239:207-217."
+        ],
+        [
+          "22. S. Qiu, X. Zhang, W. Xia, Z. Li, L. Wang, S. Ge*. Effect of extreme pH conditions on methanogenesis: Methanogen metabolism and community structure. Science of the Total Environment, 2013, 877: 162702."
+        ],
+        [
+          "23. S. Qiu, S. Wang, C. Xiao, S. Ge*. Assessment of microalgae as a new feeding alternative for Drosophila melanogaster. Science of the Total Environment, 2019, 667:455-463."
+        ],
+        [
+          "24. M. Li, Z. Chen, D. Zhou, S. Xu, S. Qiu*, S. Ge*. Coagulation pretreatment coupled with indigenous microalgal-bacterial consortium system for on-site treatment of rural black wastewater. Science of the Total Environment, 2024, 913: 169728."
+        ],
+        [
+          "25. S. Qiu, Y. Shen, Z. Wu, X. Zhang, S. Ge*. Effects of algae subtype and extraction condition on extracted fucoxanthin antioxidant property: A 20-year meta-analysis. Algal Research, 2021, 53, 102161."
+        ],
+        [
+          "26. S. Qiu, Y. Shen, L. Zhang, B. Ma, A. Amadu, S. Ge*. Antioxidant assessment of wastewater-cultivated Chlorella sorokiniana in Drosophila melanogaster. Algal Research, 2020, 46, 101795."
+        ],
+        [
+          "27. Z. Wu#, S. Qiu#, A. Wahab#, Z. Chen, Y. Liu, J. Zuo, S. Ge*. Evaluation of nitrogen source, concentration and feeding mode for co-production of fucoxanthin and fatty acids in Phaeodactylum tricornutum. Algal Research, 2022, 63, 102655."
+        ],
+        [
+          "28. A. Amadu#, A. Wahab#,S. Qiu#, G. Addico, I.Hodgson, S. Duodu, S. Appiah, S. Ge*. Advanced treatment of food processing effluent by indigenous microalgae-bacteria consortia: Population dynamics and enhanced nitrogen uptake. Algal Research, 2023, 69, 102913."
+        ],
+        [
+          "29. S. Xu, Z. Li, S. Yu, Z. Chen, J. Xu, S. Qiu*, S. Ge*. Microalgal–Bacteria Biofilm in Wastewater Treatment: Advantages, Principles, and Establishment. Water, 2024, 16, 2561."
+        ],
+        [
+          "30. Z. Li#, S. Qiu#, J. Xu, S. Ge*. Effect of undissociated n?caproic acid on methanogen activity and subsequent recovery: Methane anabolism and community structure. ACS ES&T Engineering, 2024, 4, 706."
+        ],
+        [
+          "31. L. Wang#, S. Qiu#, W. Shi, J. Guo, S. Ge*. Effects of light energy with different densities on denitrification: Metabolic intermediates, electron behavior, enzyme activities, and sludge settleability. ACS ES&T Water, 2023, 3, 322."
+        ],
+        [
+          "32. S. Qiu, C. Xiao, R. Robertson*. Knockdown of a cyclic nucleotide-gated ion channel impairs locomotion and recovery from hypoxia in adult Drosophila melanogaster. Frontiers in Physiology, 2022, 13, 852919."
+        ],
+        [
+          "33. S. Qiu*, C. Li, G. Cao, C. Xiao*. Mating experience modifies locomotor performance and promotes episodic motor activity in Drosophila melanogaster. Zoology, 2021, 144,125854."
+        ],
+        [
+          "34. S. Qiu, C. Xiao*. Walking behavior in a circular arena modified by pulsed light stimulation in Drosophila melanogaster w1118 line. Physiology & Behavior, 2018, 188, 227."
+        ],
+        [
+          "35. S. Qiu, C. Xiao*, R. Robertson*. Pulsed light stimulation increases boundary preference and periodicity of episodic motor activity in Drosophila melanogaster. PLoS ONE, 2016, 11, e0163976."
+        ],
+        [
+          "36. S. Qiu, C. Xiao*, R. Robertson*. Different age-dependent performance in Drosophila wild-type Canton-S and the white mutant w1118 flies. Comparative Biochemistry and Physiology, Part A, 2017, 206, 17–23."
+        ],
+        [
+          "37. S. Qiu, S. Ge, P. Champagne*, R. Robertson. Potential of Ulva lactuca for municipal wastewater bioremediation and fly food. Desalination and Water Treatment, 2017, 2017, 1-8."
+        ],
+        [
+          "38. Z. Chen, L. Wang, S. Qiu*, S. Ge*. Determination of microalgal lipid content and fatty acid for biofuel production. BioMed Research International, 2018, doi.org/10.1155/2018/1503126."
+        ],
+        [
+          "39. 谢月，陈志鹏，葛士建，阳成，邱爽*. 光照强度对原位藻细胞组分生长及生物柴油性能的影响. 南京理工大学学报, 2024, 48: 118."
+        ],
+        [
+          "40. 贺昭明，陈志鹏，余圣，邱爽*，葛士建*. 藻菌共生污水处理技术应用现状和技术挑战. 能源环境保护, 10.20078/j.eep/20240806."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "A. Amadu, S. Qiu*, A. Abbew, M. Qasim, L. Wang, Z. Chen, Y. Shen, Z. Wu, S. Ge*. Chapter 20: Microalgae-based bioremediation of refractory pollutants in wastewater. Book: Removal of Pollutants from Wastewater Plants, CRC Press, 2021, October."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年12月25日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkR1mbRNvm1UuIxJuinlZNlUBLafylkuK6",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=SjqWL14Ng3oVwDNnKaXWpw==&yxsh=RbLgfe3wnYE=&zydm=2s6FlpXG84M="
+}

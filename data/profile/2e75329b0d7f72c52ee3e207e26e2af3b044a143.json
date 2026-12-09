@@ -1,0 +1,220 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "徐建",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0835 软件工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "徐建"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年7月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "dolphin.xu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0835|软件工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "可信软件、智能运维、知识图谱 博士研究生招生 软件工程专业 ，接受硕转博学生，欢迎报考。 研究内容包括但不局限于：复杂系统智能运维、软件或网络安全智能分析、面向知识图谱或事理图谱的复杂问题问答、智能编程助手、新型网络如Overlay、园区网等性能评估和优化。 具有以下条件之一者优先： 已在国内计算机学报、软件学报、计算机研究与发展、自动化学报、电子学报发表或录用论文1篇； 已在CCF C类、中科院SCI 2区及以上期刊发表或录用论文1篇； 已在CCF C类及以上会议上发表论文1篇，并做口头报告； 国内相关竞赛获奖者； 全国数学建模竞赛获奖者； CCF CSP成绩优秀者或者编程类竞赛获奖"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "081203|计算机应用技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "大数据分析、数据挖掘、移动安全，自然语言处理"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "（主持）国家自然科学基金面上项目“面向智能化运维的工作票挖掘方法研究”"
+        ],
+        [
+          "（主持）国家自然科学基金项目“虚拟计算环境下软件自愈机理和方法研究”"
+        ],
+        [
+          "（主持）教育部博士点基金“构件软件的自愈方法研究”"
+        ],
+        [
+          "（主持）国家电网江苏省电力有限公司 委托课题 8项"
+        ],
+        [
+          "（主持）中国电子科技集团第二十八研究所 委托课题 3项"
+        ],
+        [
+          "（主持）华为技术有限公司 委托课题 7项"
+        ],
+        [
+          "（为主参与）科技创新2030“新一代人工智能”重大项目课题“分布式跨媒体知识获取与管理”"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] 徐建, 袁倩婷. LibPass: 基于包结构和签名的第三方库检测方法. 软件学报. http://www.jos.org.cn/1000-9825/6918.htm (CCF A)"
+        ],
+        [
+          "[2] Yuanyuan Fu, Kun Liang, Jian Xu. MLog: Mogrifier LSTM-based Log Anomaly Detection Approach Using Semantic Representation.IEEE Transactions on Transactions on Services Computing. 10.1109/TSC.2023.3289488 (CCF A)"
+        ],
+        [
+          "[3] Liangjun Li, Jian Xu. Graph transformer-based self-adaptive malicious relation filtering for fraudulent comments detection in social network, Knowledge-Based Systems, Volume 280,2023,111005.(CCF B，中科院 1区)"
+        ],
+        [
+          "[4] Huaizhen Kou, Jian Xu, Lianyong Qi. Diversity-driven automated web API recommendation based on implicit requirements. Applied Soft Computing, Volume 136,2023,110137. https://doi.org/10.1016/j.asoc.2023.110137. (中科院 2区)"
+        ],
+        [
+          "[5] Jian Xu, Qianting Yuan. LibRoad: Rapid, Online, and Accurate Detection of TPLs on Android. IEEE Transactions on Mobile Computing (TMC). January 2022，21(1)：167-180. (CCF A，中科院 2区)"
+        ],
+        [
+          "[6] Ou Fan,Jian Xu. S3Feature: A static sensitive subgraph-based feature for android malware detection. Computers and Security. January 2022,vol.112：102513 (CCF B，中科院 2区)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "李涛,徐建,张亮. 事件挖掘的理论算法及应用. 厦门大学出版社; 第1版 (2016年3月1日). ISBN: 7561559801, 9787561559802"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利 10+："
+        ],
+        [
+          "1、徐建;余孟池;张静. 噪声标签纠正方法. 申请号：2019105620022, 申请日：2019.06.26，授权日期：2022.9.6"
+        ],
+        [
+          "2、徐建;袁倩婷. 高效准确的安卓应用第三方库检测方法. 申请号：201910561124X, 申请日：2019.06.26，授权日期：2022.11.25"
+        ],
+        [
+          "3、徐建, 唐晓春;傅媛媛;蔡志成. 面向异构文本运维数据的事件提取方法. 申请号：2019105611574, 申请日：2019.06.26, 授权日期：2023.07.12"
+        ],
+        [
+          "4、徐建，陈昊，张宏，陈龙。一种基于状态感知的VM迁移调度方法。授权公告号：CN105635285B"
+        ],
+        [
+          "5、徐建，李涛; 张宏; 张琨; 朱保平; 衷宜; 陈龙. 基于上下文的多数据流异常检测方法. 专利号：ZL 201410335201.7。"
+        ],
+        [
+          "6、徐建，李涛; 许福; 张琨;张宏; 李千目，陈龙; 范志凯；吴旺文; 费薇. 一种基于事件关系网络的事件摘要方法. 专利号：ZL 201410769068.6"
+        ],
+        [
+          "7、徐建，费薇; 李涛; 张琨; 张宏; 吴旺文; 李千目; 许福;范志凯；陈龙. 适用于虚拟机动态迁移的内存状态迁移方法. 专利号：ZL 201410523490.3"
+        ],
+        [
+          "8、徐建，黄东东，张宏; 李涛; 李千目，张琨; 陈龙; 范志凯；许福. 同构环境下计算节点异常检测方法. 专利号：ZL 201410764758.2"
+        ],
+        [
+          "9、张琨,许满武, 张宏,徐建, 刘凤玉. 基于语义和QoS约束的主体服务描述和匹配方法. 专利号号: ZL200910184026.5."
+        ],
+        [
+          "10、张琨, 徐建, 赵学龙, 田春山,严悍, 张宏.一种复杂网络中避免关键节点的启发式路由方法.专利号：ZL 201310078568.0"
+        ],
+        [
+          "11、张琨, 王琦,陈璇，张宏，徐建. 一种基于禁忌搜索的组合主体服务选择方法. 专利号：201310164877.X"
+        ],
+        [
+          "软件著作权 20+"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年3月19日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=w63kzlA1g03iNjBVF4HyLg==&yxsh=z70ppxVSQAs=&zydm=wRjd14Qd3Zc="
+}

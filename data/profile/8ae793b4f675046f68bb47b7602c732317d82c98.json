@@ -1,0 +1,223 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "任登凤",
+  "yxsh": "108",
+  "college": "能源与动力工程学院",
+  "discipline": "0807 动力工程及工程热物理",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "任登凤"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1978年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏姜堰市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "rendengfeng@njust.edu.cn"
+        },
+        {
+          "label": "单位电话",
+          "value": "13813884664"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0807|动力工程及工程热物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、目标红外辐射特性研究 通过测量与理论分析，研究不同目标在不同背景与环境下的辐射对比特性分布，为目标探测、识别提供理论与数据。 2、飞行器热防护技术研究 ：围绕高超声速飞行器面临的热防护和热利用问题，研究飞行器热防护结构性能评估，飞行器综合热管理技术等。"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.JKW基础加强计划重点基础研究项目，***特性建模与伪装识别基础问题研究，2023-2027，总经费1830万，课题负责人"
+        ],
+        [
+          "2.JKW基础加强计划重点基础研究项目课题，***参数化建模与预测研究，2022-2026，总经费500万，为主参与"
+        ],
+        [
+          "3. 装备预研共用技术项目，***红外特性测试获取技术，2025-2025，经费60万，分承研单位负责人"
+        ],
+        [
+          "4.军品横向科研项目，***专用求解器模块，2025-2025，经费208.8万，负责人"
+        ],
+        [
+          "5.军品横向科研项目，***热模拟功能改造，2025-2025，经费140.172万，负责人"
+        ],
+        [
+          "6..军品横向科研项目，***背景红外辐射特性计算软件模块，2025-2025，经费131万，负责人"
+        ],
+        [
+          "7.军品横向科研项目，***目标与地面背景温度场仿真模块，2025-2025，经费70万，负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1、Zhao, R; Wu, QL ; Ren, DF ; Wang, DS ; Hu, SK ; Han, YG.Study on thermal and infrared characteristics of typical ground backgrounds under instantaneous change weather in hot and humid areas[J].INTERNATIONAL JOURNAL OF THERMAL SCIENCES,2026."
+        ],
+        [
+          "2、Dengfeng Ren， Zhonggen Ding ， Yuge Han . Study on adaptive infrared camouflage of novel positive temperature coefficient (PTC) materials in space[J], Infrared Physics & Technology, 2022, 126: 104346."
+        ],
+        [
+          "3、Zhendao Xu， Dengfeng Ren ， Yuge Han . Similarity study of dust emissions from tracked military vehicles with experimental validation[J], Environmental Science and Pollution Research ,2023, 30:28133–28143."
+        ],
+        [
+          "4、Kangkang Zhang , Dengfeng Ren, Yuge Han , Chenguang Zhu. Experimental and numerical study on the combustion and infrared radiation characteristics of Mg/PTFE/Viton pyrotechnic compositions[J]. Infrared Physics & Technology, 2023, 133: 104841."
+        ],
+        [
+          "5、张运轲，任登凤，韩玉阁，李继源.基于连续投影算法提取特征波长的空中目标参考光谱选取，红外与激光工程，2021，50(4):20200520."
+        ],
+        [
+          "6、隋钧铖，任登凤，韩玉阁.地面目标红外建模缺失参数反演与模型验证方法[J]，红外与激光工程，2022,51(10):20220033."
+        ],
+        [
+          "7、陈颖，任登凤，韩玉阁.一种基于有限测点数据的地面目标瞬态温度场快速预测方法，红外与激光工程，2023,52(11):20230103."
+        ],
+        [
+          "8、Kangkang Zhang , Yuge Han , Dengfeng Ren, Chenguang Zhu. Experimental and numerical investigations on the condensed combustion products of Mg-based solid fuels[J]. Fuel, 2022,329:125423."
+        ],
+        [
+          "9、Zhendao Xu, Yuge Han, Dengfeng Ren.Coupling Phenomenon Between Fugitive Dust and High-Temperature Tail Gas：A Thermal Infrared Signature Study[J].Journal of Thermal Science and Engineering Applications, 2023,15:031011"
+        ],
+        [
+          "10、Jincheng Chen , Feiding Zhu, Yuge Han , Dengfeng Ren.Deep learning framework-based 3D shape reconstruction of tanks from a single RGB image.Engineering Applications of Artificial Intelligence，2023，123:106366"
+        ],
+        [
+          "11、Zhu FD, Chen JC, Han YG）,Ren, DF. A deep learning method for estimating thermal boundary condition parameters in transient inverse heat transfer problem[J]. International Journal of Heat and Mass Transfer, 2022, 194: 123089."
+        ],
+        [
+          "12、Jincheng Chen, Feiding Zhu, Yuge Han, Zhendao Xu, Qing Chen, Dengfeng Ren.Global temperature reconstruction of equipment based on the local temperature image using TRe-GAN.Applied Soft Computing，2022，128：109498."
+        ],
+        [
+          "13、Feifei Lu , Peiyu Tan, Dengfeng Ren, Yuge Han.Variable infrared emittance mechanisms of electrochromic film based on poly(aniline) under various doping concentrations of camphorsulfonic acid.Dyes and Pigments，2022，200，110179."
+        ],
+        [
+          "14、Kangkang Zhang, Yuge Han, Dengfeng Ren, et al. Experimental and numerical investigations of the effect of pressure on combustion characteristics of Mg-based solid fuels[J]. Fuel, 2021, 305: 121529."
+        ],
+        [
+          "15、Kangkang Zhang, Yuge Han, Dengfeng Ren, et al. Experimental and numerical analyses of the combustion characteristics of Mg/PTFE/Viton fuel-rich pyrolants in the atmospheric environment[J]. Numerical Heat Transfer, Part A: Applications, 2020, 78(5): 180-198."
+        ],
+        [
+          "16、Feiding Zhu , Jincheng Chen，Dengfeng Ren， Yuge Han.A Deep Learning-Based Surrogate Model for Complex Temperature Field Calculation With Various Thermal Parameters[J].ASME Journal of Thermal Science and Engineering Applications, 2023,15:101002"
+        ],
+        [
+          "17、Feiding Zhu , Jincheng Chen，Dengfeng Ren， Yuge Han.Transient temperature fields of the tank vehicle with various parameters using deep learning method[J].Applied Thermal Engineering, 2023,230 : 120697"
+        ],
+        [
+          "18、苏新迪，韩玉阁，任登凤.风驱雨与湿热耦合作用下的地面目标表面温度计算模型[J]. 红外与激光工程，2023，52（10）：29-41"
+        ],
+        [
+          "19、章康康, 韩玉阁, 任登凤, 等. Mg/PTFE/Viton富燃烟火药凝聚相燃烧产物的实验和数值分析[J]. 燃烧科学与技术, 2021, 27(5): 521-528."
+        ],
+        [
+          "20. 章康康, 任登凤, 朱晨光,韩玉阁. MTV富燃烟火药低压燃烧特性分析[J]. 燃烧科学与技术, 2023,29(4):397-405."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利："
+        ],
+        [
+          "1.一种伪装网表面温度数值计算的简化方法。专利号：ZL 202011437632.6，发明人：任登凤，于永健，韩玉阁，授权日：2023.07.25"
+        ],
+        [
+          "2.一种基于纹理的迷彩伪装目标红外辐射确定方法.专利号：ZL 202410083360.6，发明人：任登凤，吴旭，韩玉阁，授权日：024.08.23"
+        ],
+        [
+          "3.一种红外辐射特性可控的智能仿形诱饵.专利号：CN201811363625.9，发明人：韩玉阁，丁中艮，任登凤，卢飞飞，盛开，授权日：2021-01-26"
+        ],
+        [
+          "4、一种仿形诱饵红外辐射特性控制方法及装置.专利号：CN201811362810.6，发明人：韩玉阁、盛开、任登凤、卢飞飞、丁中艮，授权日：2021-06-04"
+        ],
+        [
+          "5、实现多波段兼容动态调控的电致变色结构.专利号：ZL 202211000347.7，发明人：韩玉阁;周蒋蓉;任登凤，授权日：2023-12-26"
+        ],
+        [
+          "6、红外辐射特性可调的新型电致变色结构 .专利号：ZL 2022 1 1003546.3 ，发明人：韩玉阁;周蒋蓉;任登凤，授权日：2023-12-26"
+        ],
+        [
+          "软件著作权："
+        ],
+        [
+          "1、软件名称：气溶胶粗细模态体积浓度垂直分布反演软件，授权号：2019SR0909890，开发完成日期：2019年05月01日，证书号：04486498，登记人：任登凤、束瑾、韩玉阁"
+        ],
+        [
+          "2、软件名称：高温条件下固-固界面接触热阻数值预测软件，授权号：2021SR1384444，开发完成日期：2021年06月30日，证书号：08897680，登记人：任登凤、龚昕、韩玉阁"
+        ],
+        [
+          "3、软件名称：诱饵弹燃烧及红外辐射特性计算软件，授权号：2023SR1029222，开发完成日期：2023年04月30日，证书号：11616395，登记人：任登凤、何宇涵、韩玉阁"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年10月11日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=zsHhCUjQ1LiNwYMi40-j!g==&yxsh=z0ZhFq3CtZw=&zydm=VSHenG9Ar-w="
+}

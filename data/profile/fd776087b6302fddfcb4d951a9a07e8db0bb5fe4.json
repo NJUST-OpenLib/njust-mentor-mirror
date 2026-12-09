@@ -1,0 +1,308 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张桂阳",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1201 管理科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张桂阳"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏泰州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "管理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "bnuzhangguiyang@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "02584315052"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "1202|工商管理"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "创新管理、人才管理、知识管理、AI for Science"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.07-至今，南京理工大学经济管理学院 讲师，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "本科：2010.09-2014.06，北京师范大学 政府管理学院 信息管理与信息系统专业"
+        ],
+        [
+          "博士：2014.07-2019.06，中国科学院大学 经济与管理学院 管理科学与工程创新管理专业"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2021年，南理工首届十佳研究生导学团队 成员；"
+        ],
+        [
+          "2020年，江苏省双创博士；"
+        ],
+        [
+          "2019年，北京市优秀毕业生；"
+        ],
+        [
+          "2018年，博士研究生国家奖学金"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "2022-至今，中国企业管理研究会理事"
+        ],
+        [
+          "2020-至今，江苏省企业工程发展协会理事"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "一，主持的纵向项目包括："
+        ],
+        [
+          "1、国家社科基金，基于专利文本和复杂网络的关键共性技术识别框架、研发模式及扩散路径研究，20万"
+        ],
+        [
+          "2、江苏省社科基金，基于专利分析的江苏产业关键核心共性技术的攻关模式和扩散路径研究，5万"
+        ],
+        [
+          "3、江苏省教育规划十四五重点课题，基于社会关系网络的江苏省高校科技成果转化激励机制研究"
+        ],
+        [
+          "4、江苏省重点智库课题，长三角区域一体化背景下江苏科技园区产才融合发展战略研究，3万"
+        ],
+        [
+          "5、自主科研人文社科培育专项，新形势下海外高端人才流入影响团队创新的多元社会网络机制研究，3万"
+        ],
+        [
+          "二，主持的横向项目包括："
+        ],
+        [
+          "1、南京数之信市场研究有限公司，体育场地调查任务分配管理系统，10万"
+        ],
+        [
+          "2、南京大数据集团有限公司“我的南京”应用功能专利挖掘布局技术服务项目 13.2 万元"
+        ],
+        [
+          "3、南京熊猫达盛电子科技有限公司 频率综合器技术服务 10万"
+        ],
+        [
+          "三，参与国家社科重大项目、国家重点研发计划项目多项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1、技术并购、内部研发网络重构与探索式创新2024 科学学与科学技术管理，第一作者."
+        ],
+        [
+          "2.Talent Flow in China's Intelligent Connected Vehicle Industry: Evidence From Online Resume Mining 2024, IEEE Transactions on Engineering Management, 通讯作者."
+        ],
+        [
+          "3.The Impact Mechanism of Ownership Change on University Innovation. Scientific Reports, 2024, 共同一作."
+        ],
+        [
+          "4.Comparative analysis of intelligent connected vehicle industry in China, United States and European Union from technology lifecycle perspective, Kybernetes, 2023, 通讯作者."
+        ],
+        [
+          "5.The impact of city financial ecology on firm financing efficiency: Evidence from China's strategic emerging industries. PLOS ONE, 2023. 共同一作."
+        ],
+        [
+          "6.Digital economy, government intellectual property protection, and entrepreneurial activity in China, Technology Analysis & Strategic Management, 2023, 共同一作."
+        ],
+        [
+          "7.Intellectual property protection, religious culture and dynamic capabilities of enterprises: evidence from Chinese listed companies. Technology Analysis & Strategic Management, 2022, 共同一作."
+        ],
+        [
+          "8.高端装备制造企业创新的多重并发因果关系研究，中国科技论坛，2023，共同作者."
+        ],
+        [
+          "9.National depth and R&D alliance portfolio international expansion: The moderation of technological discontinuity and long-term orientation. Technological Forecasting and Social Change, 2022, 第一作者."
+        ],
+        [
+          "10.经济政策不确定性、政府治理质量与科技创新的门槛效应分析. 中国科技论坛，2022，通讯作者."
+        ],
+        [
+          "11.Employee co-invention network dynamics and firm exploratory innovation: the moderation of employee co-invention network centralization and knowledge-employee network equilibrium. Scientometrics, 2021. DOI: 10.1007/s11192-021-04089-5, 独立作者."
+        ],
+        [
+          "12.How the egocentric alliance network impacts firm ambidextrous innovation: a three-way interaction model? European Journal of Innovation Management, 2020.12. Doi:10.1108/EJIM-07-2020-0295, 第一作者."
+        ],
+        [
+          "13.Zhang Guiyang, Tang Chaoying. The influences of characteristics of three intrafirm networks on firm exploitative and exploratory innovation. International Journal of Technology Management, 2020.06, 83(4): 205-227, 第一作者."
+        ],
+        [
+          "14.Zhang Guiyang, Tang Chaoying, Qi Yong. Alliance network diversity and innovation ambidexterity: The differential roles of industrial diversity, geographical diversity, and functional diversity. 2020.02, Sustainability, 12(3), 1041, 第一作者."
+        ],
+        [
+          "15.Zhang Guiyang, Tang Chaoying. How could firm's internal R & D collaboration bring more innovation? Technological Forecasting and Social Change, 2017.12, 125: 299-308, 第一作者."
+        ],
+        [
+          "16.Zhang Guiyang, Tang Chaoying. How R&D partner diversity influences innovation performance: an empirical study in the nano-biopharmaceutical field? Scientometrics, 2018.9, 116(3): 1487- 1512, 第一作者."
+        ],
+        [
+          "17.Tang C, Zhang G, Naumann S E. When do structural holes in employees' networks improve their radical creativity? A moderated mediation model. R & D Management, 2017,47(5):755-766, 导师一作."
+        ],
+        [
+          "18.Tang C, Zhang G, Naumann S E. Do central country authors of international co-authored publication networks obtain a high research impact?. Malaysian Journal of Library & Information Science, 2017, 22(3):1-17, 导师一作."
+        ],
+        [
+          "19.汤超颖, 李美智, 张桂阳. 中国创新型企业内外部研发合作网络对组织二元学习平衡的影响[J]. 科学学与科学技术管理, 2018, 39(5), 共同作者."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担课程包括："
+        ],
+        [
+          "1、本科生《战略管理》、《网络营销》"
+        ],
+        [
+          "2、学硕《数字化转型与组织管理专题》、《创新管理》"
+        ],
+        [
+          "3、MBA《战略管理》、《数字化战略》"
+        ],
+        [
+          "4、MPAcc 《战略管理与风险控制》"
+        ],
+        [
+          "5、IB专硕《国际企业管理》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导学术研究生、MBA、MPAcc专硕十余名，作为副导师联合指导博士研究生两名"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "指导学科：独立指导工商管理学科硕士研究生（企业管理、MBA、MPAcc专硕）；与戚湧教授联合指导管理科学与工程博士研究生；"
+        ],
+        [
+          "研究方向：技术创新管理，企业战略管理，知识产权管理"
+        ],
+        [
+          "招生要求：做人诚实守信，做事脚踏实地，不会愿意去学。欢迎有意向的学生提前联系进组！"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年8月4日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN3lKNxACN-uQzUL01dGNabIHlfQKnm8dck1kOlEF!en",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=syQm320qgLvlYT-AEB4dIg==&yxsh=gjNoFncFP1g=&zydm=KeRlTJb2UC8="
+}

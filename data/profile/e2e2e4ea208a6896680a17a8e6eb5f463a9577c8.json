@@ -1,0 +1,219 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "宋旸",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0803 光学工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "宋旸"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1980年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏南京市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "sy0204@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "理学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315699"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 图像传感 2. 气动流场三维测量 3. 光学CT"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2010年6月-至今，南京理工大学，理学院，信息物理与工程系，副教授"
+        ],
+        [
+          "2019年12月-2020年5月，荷兰代尔夫特理工大学，应用科学学院，成像物理学系，访问学者"
+        ],
+        [
+          "2007年1月-2010年5月，南京理工大学，理学院，信息物理与工程系，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2001年9月-2007年1月， 南京理工大学光学工程专业，攻读博士学位"
+        ],
+        [
+          "1997年9月-2001年7月， 南京理工大学应用物理学专业，读本科"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "19 Huajun Cai, Yang Song*, Yuqing Shi, Zheng Cao, Zhenyan Guo, Zhenhua Li, and Anzhi He, \"Flexible multicamera calibration method with a rotating calibration plate,\" Opt. Express 28, 31397-31413 (2020)."
+        ],
+        [
+          "18 Xiangju Qu, Yang Song, Marcelo H. Ang Jr., Ying Jin, Zhenyan Guo, Zhenhua Li*, and Anzhi He, \"Hybrid remapping particle field reconstruction method for synthetic aperture particle image velocimetry,\" Appl. Opt. 59, 7419-7433 (2020)."
+        ],
+        [
+          "17 Xiangju Qu, Yang Song*, Ying Jin, Zhenyan Guo, Zhenhua Li, and Anzhi He, \"3D particle field reconstruction method based on convolutional neural network for SAPIV,\" Opt. Express 27, 11413-11434 (2019)."
+        ],
+        [
+          "16 Ying Jin#, Wanqing Zhang#, Yang Song*, Xiangju Qu, Zhenhua Li, Yunjing Ji, and Anzhi He, \"Three-dimensional rapid flame chemiluminescence tomography via deep learning,\" Opt. Express 27, 27308-27334 (2019)."
+        ],
+        [
+          "15 Xiangju Qu, Yang Song, Ying Jin, Zhenhua Li*, Xuezhen Wang, Zhenyan Guo, Yunjing Ji, and Anzhi He, \"3D SAPIV particle field reconstruction method based on adaptive threshold,\" Appl. Opt. 57, 1622-1633 (2018)."
+        ],
+        [
+          "14 Ying Jin, Yang Song*, Xiangju Qu, Zhenhua Li, Yunjing Ji and Anzhi He, \"Three-dimensional dynamic measurements of CH* and C2* concentrations in flame using simultaneous chemiluminescence tomography,\" Opt. Express 25, 4640-4654 (2017)."
+        ],
+        [
+          "13 Ying Jin, Yang Song, Xiangju Qu, Zhenhua Li*, Yunjing Ji and Anzhi He, \"Hybrid algorithm for three-dimensional flame chemiluminescence tomography based on imaging overexposure compensation,\" Appl. Opt. 55, 5917-5923 (2016)."
+        ],
+        [
+          "12 Yang Song*, Jia Wang, Ying Jin, Zhenyan Guo, Yunjing Ji, Anzhi He and Zhenhua Li, \"Implementation of multidirectional moire computerized tomography: multidirectional affine calibration,\" J. Opt. Soc. Am. A 33, 2385-2395 (2016)."
+        ],
+        [
+          "11 Jia Wang, Yang Song*, Zhenhua Li, Andreas Kempf and Anzhi He, \"Multi-directional 3D flame chemiluminescence tomography based on lens imaging,\" Opt. Lett. 40, 1231-1234 (2015)."
+        ],
+        [
+          "10 Zhenyan Guo, Yang Song*, Jia Wang, Zhenhua Li and Anzhi He, \"Two-step spatial phase-shifting lateral shearing interferometry by triple gratings,\" Opt. Comm. 323, 110-118 (2014)."
+        ],
+        [
+          "9 Jia Wang, Yang Song*, Zhenhua Li and Anzhi He, \"Two-step spatial phase-shifting radial shearing interferometery with circular gratings,\" Opt. Lett. 38, 1116-1118 (2013)."
+        ],
+        [
+          "8 Nan Sun, Yang Song*, Zhenhua Li and Anzhi He, \"Real 3-D flow fields reconstruction by interferometric volume computerized tomography (IVCT),\" Opt. Comm. 294, 129-133 (2013)."
+        ],
+        [
+          "7 Zhenyan Guo, Yang Song, Jia Wang, Zhenhua Li* and Anzhi He, \"Theoretical analysis and experimental verification of six-step spatial phase-shifting shearing interferometry by double gratings,\" J. Opt. Soc. Am. A 30, 1535-1543 (2013)."
+        ],
+        [
+          "6 Jia Wang, Yang Song, Zhenhua Li*, Nan Sun and Anzhi He, \"Theoretical analysis for moiré effect of circular gratings for volume optical computerized tomography,\" J. Opt. Soc. Am. A 29, 1686-1693 (2012)."
+        ],
+        [
+          "5 Nan Sun, Yang Song*, Jia Wang, Zhenhua Li and Anzhi He, \"Volume moiré tomography based on double cross gratings for real three-dimensional flow field diagnosis,\" Appl. Opt. 51, 8081-8089 (2012)."
+        ],
+        [
+          "4 Yang Song*, Yunyun Chen, Jia Wang, Nan Sun and Anzhi He, \"Four-step spatial phase-shifting shearing interferometry from moiré configuration by triple gratings,\" Opt. Lett. 37, 1922-1924 (2012)."
+        ],
+        [
+          "3 Yang Song*, Yunyun Chen, Anzhi He and Zhimin Zhao, \"Theoretical analysis for moiré deflectometry from diffraction theory,\" J. Opt. Soc. Am. A 26, 882-889 (2009)."
+        ],
+        [
+          "2 Yang Song*, Yunyun Chen, Anzhi He and Zhimin Zhao, \"Spatial phase-shifting characteristic of double grating interferometer,\" Opt. Express 17, 20415 (2009)."
+        ],
+        [
+          "1 Yang Song*, Bin Zhang and Anzhi He, \"Algebraic iterative algorithm for deflection tomography and its application to density flow fields in a hypersonic wind tunnel,\" Appl. Opt. 45, 8092-8101 (2006)."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "（1）宋旸，张芬，渠向举，纪运景，李振华，层析粒子图像测速的三维立体照明方法，发明专利授权，2018年7月31日，中国，105974596B"
+        ],
+        [
+          "（2）宋旸，金莹，王佳，陈磊，郭珍艳，李振华，贺安之，一种基于仿射标定的多方向莫尔层析方法，发明专利授权，2019年3月8日，中国，105931292A"
+        ],
+        [
+          "（3）宋旸，渠向举，张芬，金莹，李振华，纪运景，许亮，基于集成成像技术的3D-3C粒子图像测速系统及方法，发明专利授权，2019年8月2日，中国，107525945A"
+        ],
+        [
+          "（4）王浩，宋旸，一种多方向火焰发射层析系统，发明专利授权，2019年12月27日，中国，106600687B"
+        ],
+        [
+          "（5）宋旸，张万青，金莹，基于卷积神经网络的火焰场快速监测装置及方法，发明专利申请，2019年10月25日，中国，201910517691.5"
+        ],
+        [
+          "（6）宋旸，王睿尧，基于多线结构光投影的焊缝智能光电跟踪系统及测量方法，发明专利申请，2019年8月31日，中国，201910819941.0"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：《光学传感技术》、《机器视觉》、《算法与数据结构》"
+        ],
+        [
+          "研究生课程：《图像传感与测量》"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2021年10月7日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=UlHyYnwf8VJv71vunrkQag==&yxsh=NdvS6jFHEMk=&zydm=Teq9QL5fm90="
+}

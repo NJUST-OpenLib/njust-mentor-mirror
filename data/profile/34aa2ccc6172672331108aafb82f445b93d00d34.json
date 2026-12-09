@@ -1,0 +1,230 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王虹",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0810 信息与通信工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王虹"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "吉林通化县"
+        },
+        {
+          "label": "民 族",
+          "value": "满族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "whnjust@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学电光院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "电光楼A918"
+        },
+        {
+          "label": "单位电话",
+          "value": "18913853620"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081001|通信与信息系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2004年研究生毕业留校任教，从教十余年，指导毕业研究生10余人。"
+        ],
+        [
+          "留校以来充实多项课题研究，参与了十余项预研课题和横向课题，在201至2015年，申请主持完成了总装预研基金项目《太赫兹XXX》，在2012年到2015年，主持完成了四类项目《辐射计XX》。2015年到2016年主持完成了《XX融合识别技术》项目。2011-2015参与完成了多项总装预研项目《3mmXX探测技术》、《亚毫米波XX》。2016年至今参与了基础加强类项目2项，作为子专题负责人，主持课题《卫星和IMU导航技术研究》，《导航信号的可用性分析》、以及参与科技部重点研发项目《基于相控阵雷达的风场测量》。并参与了两项自然科学基金项目的研究工作。发表论文10余篇。其中有三篇论文在国际期刊发表，SCI（E）检索。在国内期刊《系统工程与电子技术》、《红外技术》、《电光与控制》也相继发表论文。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1999年获得南京理工大学学士学位"
+        ],
+        [
+          "2004年获得南京理工大学工学硕士学位"
+        ],
+        [
+          "2014年获得南京理工大学工学博士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "申请主持完成了总装预研基金项目《太赫兹XXX》，在2012年到2015年，主持完成了四类项目《辐射计XX》。2015年到2016年主持完成了《XX融合识别技术》项目。2011-2015参与完成了多项总装预研项目《3mmXX探测技术》、《亚毫米波XX》。2016年至今参与了基础加强类项目2项，作为子专题负责人，主持课题《卫星和IMU导航技术研究》，《导航信号的可用性分析》、参与科技部重点研发项目《基于相控阵雷达的风场测量》。并参与了两项自然科学基金项目的研究工作。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表论文10余篇。其中有三篇论文在国际期刊发表，一篇为SCI（E）检索。在国内期刊《系统工程与电子技术》、《红外技术》、《电光与控制》也相继发表论文。"
+        ],
+        [
+          "High-order Bi-orthogonal Fourier Transform and Its Applications in Non-stability Signal Analysis",
+          "IEICE Trans. INF. & SYST., VOL.E98-D, NO.2 (ISSN:0916-8532",
+          "1",
+          "2015．1",
+          "SCIE： 000356588700013",
+          "四区：0.226"
+        ],
+        [
+          "基于离散双正交傅里叶变换的FMCW雷达测距方法.",
+          "系统工程与电子技术34(7). (ISSN：1001-506X /CN11-2422/TN)",
+          "1",
+          "2012,",
+          "EI: 20123715431461"
+        ],
+        [
+          "Modulation Linearity Correction Method of LFM Signal Based on Windowed Discrete Biorthogonal Fourier Transform.",
+          "International Journal of Digital Content Technology and its Aplication 6(18)",
+          "(ISSN：1975-9339",
+          "1",
+          "1012",
+          "EI: 20124815730045)"
+        ],
+        [
+          "V波段引信反侦察抗干扰性能研究.",
+          "红外技术33(9)",
+          "(ISSN：1001-8891 /CN53-1053/TN)",
+          "1",
+          "2011"
+        ],
+        [
+          "FMCW V-band radar nonlinear analysis and solutions.",
+          "IEEE proceeding on the 8th International Symposium on Antennas, Propagation and EM Theory",
+          "1",
+          "2008．11",
+          "EI:20091512022357"
+        ],
+        [
+          "1、Research on D-band (118.75 GHz) Detection Characteristics，International Journal of Advancements in Computing Technology，5(4)，排名1，2013年；"
+        ],
+        [
+          "2、FMCW雷达差频信号的非线性分析. 电光与控制17(10)，排名1，2010年；"
+        ],
+        [
+          "3、5mm波段FMCW引信抗干扰性能分析，2009年中国兵工学会第十六届引信学术年会，排名1，2009年。"
+        ],
+        [
+          "4、基于单片电路的5mm波段FMCW近程雷达系统设计，第七届全国毫米波亚毫米波学术会议论文集，排名1，2008年"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "指导学生撰写发明专利10余项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1、《多模复合探测理论与应用》、《卫星通信系统与技术》《近程目标探测原理》的课堂教学任务；"
+        ],
+        [
+          "2、完成探测与控制工程系（信息对抗、探测制导与控制技术两个专业）《毕业实习》实践教学；"
+        ],
+        [
+          "3、指导完成科研训练人数15人，指导完成研究生毕业10余人，在读研究生8人，完成指导本科毕业设计人数30人。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "完成指导研究生7届"
+        ],
+        [
+          "完成指导研究生15人"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队教师包括团队负责人庄志洪教授、王宏波讲师。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2021年9月1日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKRdmYA5QCj65zYrzsKdosDvsWUekLbGN0GSu7oDQxPy",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=SJJ0puiV79J4oRmnO8a69Q==&yxsh=nViOLrEun5w=&zydm=Ua!A8sJvASs="
+}

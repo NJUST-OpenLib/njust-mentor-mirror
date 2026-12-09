@@ -1,0 +1,179 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "马加立",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "马加立"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年6月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "ma920618@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "非线性系统控制，自适应控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.08-至今 南京理工大学 自动化学院"
+        ],
+        [
+          "2020.08-2023.07 东南大学 自动化学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015.09-2020.06 南京理工大学 控制科学与工程 博士"
+        ],
+        [
+          "2019.01-2020.01 韩国岭南大学 电气工程学院 联合培养博士"
+        ],
+        [
+          "2011.09-2015.06 南京理工大学 钱学森学院 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金青年基金项目，主持，2025.1-2027.12"
+        ],
+        [
+          "2. 江苏省自然科学面上基金，主持，2025.9-2028.8"
+        ],
+        [
+          "3. 中央高校基本科研业务专项基金，主持，2026.6-2029.6"
+        ],
+        [
+          "4. 南京理工大学青年拔尖人才科研启动项目，主持， 2023.8-2026.12"
+        ],
+        [
+          "5. 中国博士后科学基金特别资助，主持，2022.7-2023.7"
+        ],
+        [
+          "6. 中国博士后科学基金面上资助，主持，2021.11-2023.7"
+        ],
+        [
+          "7. 江苏省博士后科研资助计划，主持，2021.5-2023.7"
+        ],
+        [
+          "8. 中央高校科研业务专项，主持，2021.5-2021.9"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Jiali Ma, Shumin Fei, Shengyuan Xu and Guozeng Cui, Adaptive Fixed-Time Control for High-Order Nonlinear Systems with Unknown Control Coefficients and Quantized Input. IEEE Transactions on Automatic Control, 2024, 69(3): 1928-1935."
+        ],
+        [
+          "[2] Jiali Ma, Ju H Park and Shengyuan Xu, Command-Filter-Based Finite-Time Adaptive Control for Nonlinear Systems with Quantized Input. IEEE Transactions on Automatic Control, 2021, 66(5):2339-2344."
+        ],
+        [
+          "[3] Jiali Ma, Shengyuan Xu, Qian Ma and Zhengqiang Zhang, Event-Triggered Adaptive Neural Network Control for Nonstrict-Feedback Nonlinear Time-Delay Systems With Unknown Control Directions. IEEE Transactions on Neural Networks and Learning Systems, 2020, 31(10):4196-4205."
+        ],
+        [
+          "[4] Jiali Ma, Shumin Fei and Shengyuan Xu, New Results on Fixed-Time Stabilization of Switched Uncertain Nonlinear Systems in p-Normal Form. IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2023, 53(3):1994-2003."
+        ],
+        [
+          "[5] Jiali Ma, Ju H Park and Shengyuan Xu, Global Adaptive Control for Uncertain Nonlinear Systems with Sensor and Actuator Faults. IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2021, 51(9):5503-5510."
+        ],
+        [
+          "[6] Jiali Ma, Jiaqi Wang and Shengyuan Xu, Command Filtered Adaptive Asymptotic Tracking Control of Nonlinear Systems With Unknown Control Directions via Logic-Based Switching. IEEE Transactions on Automation Science and Engineering, 2024, Doi:10.1109/TASE.2024.3378328."
+        ],
+        [
+          "[7] Jiali Ma, Shengyuan Xu and Shumin Fei, Asymptotic Tracking Control of Nonlinear Time-Delay Systems with Mismatched Disturbances. IEEE Transactions on Circuits and Systems II: Express Briefs, 2023, 70(1):261-265."
+        ],
+        [
+          "[8] Jiali Ma, Jiaqi Wang, Shumin Fei and Yajuan Liu. Global Fixed-Time Control for Nonlinear Systems with Unknown Control Coefficients and Dead-Zone Input. IEEE Transactions on Circuits and Systems II: Express Briefs, 2022, 69(2): 594-598."
+        ],
+        [
+          "[9] Jiali Ma, Jiaqi Wang, Shengyuan Xu, Shumin Fei and Hongyan Feng, Event‐Triggered Adaptive Finite‐Time Secure Control for Nonlinear Cyber‐Physical Systems Against Unknown Deception Attacks. International Journal of Robust and Nonlinear Control, 2023, 33(3):1593-1606."
+        ],
+        [
+          "[10]马加立, 费树岷, 崔国增.网络环境下非线性切换系统的固定时间控制.控制理论与应用, 2023,40(9):1529-1536."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月9日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ka04pr54NC1KqkBbsXKIlw==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

@@ -1,0 +1,344 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张益军",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张益军"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏泰兴"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhangyijun@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "自动化学院 6006 室"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081101|控制理论与控制工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "复杂网络：复杂系统的稳定性分析；复杂网络的同步；异步复杂网络的同步控制；复杂网络的一致性分析。 网络化控制：网络化控制系统的稳定性分析与综合问题；基于网络通信的复杂系统的分析与综合。 时滞系统：时滞系统的稳定性分析与综合。 双边遥操作系统：基于网络通信的双边遥操作系统的分析与综合。"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2010年南京理工大学青年教师讲课比赛一等奖；"
+        ],
+        [
+          "2010-2012南京理工大学“紫金之星”"
+        ],
+        [
+          "2014年南京理工大学优秀班导师"
+        ],
+        [
+          "2016年江苏省“青蓝工程”优秀青年骨干教师"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金面上项目，61973166，通信受限情况下正复杂网络的稳定性分析与控制优化，2020.01-2023.12，在研，主持"
+        ],
+        [
+          "2. 国家自然科学基金面上项目，61773213，异构多移动机器人分布式优化部署控制研究，2018.01-2021.12，在研，参加"
+        ],
+        [
+          "3. 国家自然科学基金面上项目，61473152，基于事件触发的复杂网络的同步、一致性和蜂拥控制的研究， 2015.01–2018.12，已结题，主持"
+        ],
+        [
+          "4. 国家自然科学基金青年基金项目，60904061，无线网络环境下复杂系统的同步、牵制与蜂拥控制， 2010.01–2012.12，已结题，主持"
+        ],
+        [
+          "5. 江苏省自然科学基金，BK2010493，随机时滞神经网络阵列的稳定性分析与综合， 2010.07–2013.07，已结题，主持"
+        ],
+        [
+          "6. 江苏省“青蓝工程”， 基于网络通信的双边遥操作系统的分析与综合，2016.05-2019.05，已结题，主持"
+        ],
+        [
+          "7. 中国博士后基金，20090461124，无线网络环境下复杂系统建模、分析与同步控制的研究， 2009.09–2012.08，已结题，主持"
+        ],
+        [
+          "8. 南理工紫金之星项目，随机时滞神经网络阵列的动态性能分析与综合，2010.1-2012.12，已结题，主持"
+        ],
+        [
+          "9. 国家自然科学基金青年基金项目，61104109，无线网络控制系统复杂网络特性及其故障诊断研究， 2012.01–2014.12，已结题，参加"
+        ],
+        [
+          "10. 国家自然科学基金青年基金项目，60904013，网络控制系统的随机建模、分析与综合， 2010.01–2012.12，已结题，参加"
+        ],
+        [
+          "11. 江苏省自然科学基金，BK2008047，随机时滞神经网络时滞相关稳定性理论研究， 2008.08–2011.07，已结题，参加"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊论文"
+        ],
+        [
+          "1. Shunyuan Xiao, Yijun Zhang, Baoyong Zhang, Event-triggered networked fault detection for positive Markovian systems, Signal Processing (ISSN 0165-1684), vol 157, April 2019, pp. 161-169."
+        ],
+        [
+          "2. Qiyi Xu, Yijun Zhang, Shunyuan Xiao. “Event-triggered guaranteed cost consensus of networked singular multi-agent systems,” Asian Journal of Control (ISSN 1561-8625), vol. 21, no. 5, pp. 1-16, September 2019."
+        ],
+        [
+          "3. Shunyuan Xiao, Yijun Zhang, Baoyong Zhang, Event-triggered network-based state observer design of positive systems, Information Sciences (ISSN 0020-0255), vol. 469, Dec. 2018, pp. 30-43."
+        ],
+        [
+          "4. Qiyi Xu, Yijun Zhang and Baoyong Zhang. “Network-based event-triggered H∞ filtering for discrete-time singular Markovian jump systems,” Signal Processing (ISSN 0165-1684), vol. 145, April 2018, pp. 106-115."
+        ],
+        [
+          "5. Qiyi Xu, Yijun Zhang,Wangli He, Shunyuan Xiao. “Event-triggered networked H∞ control of discrete-time nonlinear singular systems,” Applied Mathematics and Computation (ISSN 0096-3003), April 2017, vol. 298, pp. 368-382."
+        ],
+        [
+          "6. Shunyuan Xiao, Yijun Zhang, Qiyi Xu and Baoyong Zhang. “Event-triggered network-based ?1-gain filtering for positive linear systems,” International Journal of Systems Science (ISSN 0020-7721), vol. 48, no. 6, pp. 1281-1290, 2017."
+        ],
+        [
+          "7. Junpeng Lang, Yijun Zhang and Baoyong Zhang, “Event-triggered network-based synchronization of delayed neural networks,” Neurocomputing (ISSN 0925-2312), May 2016, vol. 190, pp. 155-164."
+        ],
+        [
+          "8. Yijun Zhang, Da-Wei Gu, Shengyuan Xu, “Global exponential adaptive synchronization of complex dynamical networks with neutral-type neural network nodes and stochastic disturbances,” IEEE Transactions on Circuits and Systems I: regular papers (ISSN 1549-8328), vol. 60, no. 10, Oct. 2013, pp. 2709-2718."
+        ],
+        [
+          "9. Yijun Zhang and Qing-Long Han, “Network-Based Synchronization of Delayed Neural Networks,” IEEE Transactions on Circuits and Systems I: regular papers (ISSN 1549-8328), vol. 60, No. 3, March 2013, pp. 676-689."
+        ],
+        [
+          "10. Duosi Xie, Deming Yuan, Junwei Lu and Yijun Zhang, “Consensus control of second-order leader-follower multi-agent systems with event-triggered strategy,” Transactions of the Institute of Measurement and Control (ISSN 1477-0369), June 2013, vol. 35, no. 4, pp. 426-436."
+        ],
+        [
+          "11. 屈艺, 张益军, 徐胜元, 含有未知参数的中立型神经网络自适应同步, 南京理工大学学报 (自然科学版), 2012, 36(6): 968-972."
+        ],
+        [
+          "12. Weimin Chen, Qian Ma, Guoying Miao and Yijun Zhang, “Stability analysis of stochastic neural networks with Markovian jump parameters using delay-partitioning approach,” Neurocomputing (ISSN 0925-2312), vol. 103, March 2013, pp 22-28."
+        ],
+        [
+          "13. Gongfei Song, Yijun Zhang and Shengyuan Xu, “Stability and L2-gain analysis for a class of discrete-time non-linear Markovian jump systems with actuator saturation and incomplete knowledge of transition probabilities,” IET Control Theory & Applications (ISSN 1751-8644), vol. 6, No. 17, November, 2012, pp 2716-2723."
+        ],
+        [
+          "14. Yijun Zhang, Shengyuan Xu, and Yuming Chu, “Global synchronization of complex networks with interval time-varying delays and stochastic disturbances,” International Journal of Computer Mathematics (ISSN 0020-7160), vol. 88, No. 2, January 2011, pp. 249-264."
+        ],
+        [
+          "15. Engang Tian, Dong Yue and Yijun Zhang, “On improved delay-dependent robust H∞ control for systems with interval time-varying delay,” Journal of the Franklin Institute (ISSN 0016-0032), vol. 348, no.4, May 2011, pp. 555-567."
+        ],
+        [
+          "16. Yijun Zhang, Shengyuan Xu, Yuming Chu and Jinjun Lu, “Robust global synchronization of complex networks with neutral-type delayed nodes,” Applied Mathematics and Computation (ISSN 0096-3003), vol. 216, no. 3, April 2010, pp. 768-778."
+        ],
+        [
+          "17. Yijun Zhang, Shengyuan Xu and Zhenping Zeng, “Novel robust stability criteria of discrete-time stochastic recurrent neural networks with time delay”, Neurocomputing (ISSN 0925-2312), vol. 72, no. 13-15, Aug. 2009, pp. 3343-3351."
+        ],
+        [
+          "18. Yijun Zhang, Dong Yue and Engang Tian, “New stability criteria of neural networks with interval time varying delay: A piecewise delay method,” Applied Mathematics and Computation (ISSN 0096-3003), vol. 208, no 1, Feb. 2009, pp. 249-259."
+        ],
+        [
+          "19. Yijun Zhang, Dong Yue and Engang Tian, “Robust delay-distribution-dependent stability of discrete-time stochastic neural networks with time-varying delay”, Neurocomputing (ISSN 0925-2312), vol. 72, no. 4-6, August 2009, pp. 1265-1273."
+        ],
+        [
+          "20. Yijun Zhang and Engang Tian, “Novel robust delay-dependent exponential stability criteria for stochastic delayed recurrent neural networks”, International Journal of Innovative Computing, Information and Control (ISSN 1349-4198), vol.5, no. 9, Sept. 2009, pp. 2735-2744."
+        ],
+        [
+          "21. Yijun Zhang and Engang Tian, “Networked control system design over wireless sensor networks,” Dynamics of Continuous Discrete and Impulsive Systems-Series A-Mathematical Analysis (ISSN 1201-3390), vol.13, 2006, pp. 1519-1524."
+        ],
+        [
+          "22. 张益军，朱庆保，田恩刚, “实现CPG模型的细胞神经网络的分支分析方法,” 控制理论与应用 (ISSN 1000-8152), Vol.23, No.3, pp.362-366, 2006."
+        ],
+        [
+          "23. 张益军，朱庆保, “基于中枢模式发生器的步态控制策略的研究,” 南京师范大学学报, vol. 5, no. 3, pp. 54-57, 2005."
+        ],
+        [
+          "24. Dong Yue, Yijun Zhang, Engang Tian, and Chen Peng, “Delay-distribution-dependent exponential stability criteria for discrete-time recurrent neural networks with stochastic delay,’’ IEEE Trans. on Neural Networks (ISSN 1045-9227), Vol. 19, No. 7, pp. 1299-1306, 2008."
+        ],
+        [
+          "25. Dong Yue, Yijun Zhang, and Engang Tian, “Improved global robust delay-dependent stability criteria for delayed cellular neural networks,” International Journal of Computer Mathematics (ISSN 0020-7160), Vol. 85, No. 8, pp. 1265-1277, 2008."
+        ],
+        [
+          "26. Dong Yue, Engang Tian, Yijun Zhang and Chen Peng. “Delay-distribution-dependent robust stability of uncertain systems with time-varying delay”. International Journal of Robust and Nonlinear Control (ISSN 1049-8923), vol. 19, issue 4, 2009, pp. 377-393."
+        ],
+        [
+          "27. Dong Yue, Engang Tian, Yijun Zhang and Chen Peng, “Delay-distribution-dependent stability and stabilization of T–S fuzzy systems with probabilistic interval delay”, IEEE Transactions on Systems, Man, And Cybernetics-Part B: Cybernetics（ISSN 1083-4419）, vol. 39, no. 2, 2009, pp. 503-516."
+        ],
+        [
+          "28. Engang Tian, Yijun Zhang, and Xia Zhao, “Delay-dependent exponential stability for uncertain stochastic system,” Dynamics of Continuous Discrete and Impulsive Systems-Series A-Mathematical Analysis (ISSN 1201-3390), Vol. 13, 2006, pp. 1514-1518."
+        ],
+        [
+          "29. Engang Tian, Xia Zhao, and Yijun Zhang, “Stability analysis and synthesis for networked control systems with long delays,” Dynamics Of Continuous Discrete And Impulsive Systems-Series A-Mathematical Analysis (ISSN 1201-3390), Vol. 13, 2006, pp. 1509-1513."
+        ],
+        [
+          "30. Chen Peng, Dong Yue and Engang Tian and Yijun Zhang, “Improved network-based robust H∞filtering for uncertain linear systems”, International Journal of Innovative Computing, Information and Control (ISSN 1349-4198), vol. 5, no. 4, 2009, pp. 961-970."
+        ],
+        [
+          "31. Dong Yue, Engang Tian and Yijun Zhang, “A piecewise analysis method to stability analysis of linear continuous/discrete systems with time-varying delay”, International Journal of Robust and Nonlinear Control (ISSN 1049-8923), vol. 19, no. 13, 2009, pp. 1493-1518."
+        ],
+        [
+          "32. Engang Tian, Dong Yue and Yijun Zhang, “Delay-dependent robust H∞ control for T–S fuzzy system with interval time-varying delay,” Fuzzy Sets and Systems (ISSN 0165-0114), vol. 160, no. 12, pp. 1708-1719, 2009."
+        ],
+        [
+          "33. Dong Yue, Engang Tian and Yijun Zhang, “Stability Analysis of Discrete Systems with Stochastic Delay and Its Applications,” International Journal of Innovative Computing, Information and Control (ISSN 1349-4198), Vol. 5, No. 8, August 2009, pp. 2391-2403."
+        ],
+        [
+          "会议论文"
+        ],
+        [
+          "1. Yuangui Bao and Yijun Zhang, “Synchronization of complex networks with memristive neural network nodes via impulsive control,” in Proceedings of the 31st Chinese Control and Decision Conference, Nanchang, June 2019, pp.2378-2383."
+        ],
+        [
+          "2. Dawen Ye and Yijun Zhang, “Network-based Synchronization of Mechanical Robot Systems,” in Proceedings of the 5th International Conference on Information Science and Control Engineering, Zhengzhou, July 2018, pp. 849-853."
+        ],
+        [
+          "3. Tianlin Zhu and Yijun Zhang, “Observer-based control of bilateral teleoperation with time delay,” 2018 5th International Conference on Information Science and Control Engineering, in Proceedings of the 5th International Conference on Information Science and Control Engineering, Zhengzhou, July 2018, pp. 859-863."
+        ],
+        [
+          "4. Li Luo, Yijun Zhang and Dawen Ye, “Global exponential synchronization of complex dynamical networks with memristive neural networks nodes,” in Proceedings of the 2017 Chinese Automation Congress & 2017 International Conference on Intelligent Manufacturing, Jinan, Oct. 2017, pp. 2976-2981."
+        ],
+        [
+          "5. Shen Huang, Yijun. Zhang, Tianlin Zhu, Chaohai Fang, “Stability Analysis of Bilateral Teleoperation System Based on Data Sampling with Time Delay,” in Proceedings of the Eighth International Conference on Intelligent Control and Information Processing, Hangzhou, Nov. 2017, pp. 287-292."
+        ],
+        [
+          "6. Chaohai Fang, Yijun Zhang, Shen Huang. “Distributed event-triggered flocking control of nonlinear multi-agent systems,” in Proceedings of the 2017 Chinese Automation Congress & 2017 International Conference on Intelligent Manufacturing, Jinan, Oct. 2017, pp. 3313-3318."
+        ],
+        [
+          "7. Shunyuan Xiao, Yijun Zhang and Qiyi Xu, “Event-triggered network-based ?1 finite-time control for positive systems,” in Proceedings of the 36th Chinese Control Conference, Dalian, July 2017, pp. 7725-7730."
+        ],
+        [
+          "8. Qiyi Xu, Yijun Zhang and Shunyuan Xiao, “Networked H∞ filtering for discrete-time nonlinear singular system with mixed random delays and packet dropouts,” in Proceedings of the 36th Chinese Control Conference, Dalian, July 2017, pp. 7771-7776."
+        ],
+        [
+          "9. Qu, Yi, Yijun Zhang, and Wangli He, \"Adaptive synchronization of complex dynamical networks with neural networks nodes and unmatched parameters.\" in Proceedings of the 28th Chinese Control and Decision Conference (CCDC), Yinchuan, China, May 2016, pp. 83-88."
+        ],
+        [
+          "10. Qiyi Xu, Yijun Zhang, Shunyuan Xiao and Baoyong Zhang, \"Event-triggered network-based control of discrete-time singular systems,\" in Proceedings of the 12th World Congress on Intelligent Control and Automation, Guilin, China, 12-15 June 2016, pp.42-47."
+        ],
+        [
+          "11. Shunyuan Xiao, Yijun Zhang, Qiyi Xu and Baoyong Zhang, \"Event-triggered network-based L1-gain filtering for positive continuous-time systems,\" The 42ed Annual Conference of the IEEE Industrial Electronics Society, Florence, Italy, 23-26 Oct. 2016, pp. 5356-5361."
+        ],
+        [
+          "12. Yijun Zhang and Baoyong Zhang, “Event-triggered network-based synchronization of complex networks with neutral neural network nodes,” The 41st Annual Conference of the IEEE Industrial Electronics Society, Yokohama, Japan, November, 2015, pp. 1873-1878."
+        ],
+        [
+          "13. Shunyuan Xiao, Yijun Zhang and Baoyong Zhang, “Adaptive synchronization of delayed T-S type fuzzy neural networks,” in Proceedings of the 27th Chinese Control and Decision Conference (CCDC), Qingdao, China, May 2015, pp. 1726-1731."
+        ],
+        [
+          "14. Jing Zhang, Baoyong Zhang and Yijun Zhang, “Dynamic output-feedback gain-scheduled control for LPV systems with time-varying delays,” in Proceedings of the 34th Chinese Control Conference (CCC), Hangzhou, China, July 2015, pp. 2961-2966."
+        ],
+        [
+          "15. Yijun Zhang and Yi Qu, “Network-based leader-following consensus of multi-agent systems with variable topological structures and nonlinear dynamics,” in Proceedings of the 33rd Chinese Control Conference (CCC), Nanjing, China, July 2014, pp. 1686-1691."
+        ],
+        [
+          "16. Yijun Zhang and Yi Qu, “Adaptive synchronization of complex networks with neutral-type nodes,” in Proceedings of the 31st Chinese Control Conference (CCC), Hefei, China, July 2012, pp. 1195-1200."
+        ],
+        [
+          "17. Yijun Zhang and Yi Qu, “Remote synchronization of coupled dynamic networks with neutral-type neural network nodes,” in Proceedings of the 31st Chinese Control Conference (CCC), Hefei, China, July 2012, pp. 3407-3412."
+        ],
+        [
+          "18. Yijun Zhang and Shengyuan Xu, “Synchronization of an array of neutral-type neural networks via feedback control,” in Proceedings of the 30th Chinese Control Conference (CCC), Yantai, China, July, 2011, pp. 2798–2803."
+        ],
+        [
+          "19. 张益军，网络化神经网络系统的同步控制，第二十九届中国控制会议, 北京，2010.7, pp.2247-2452."
+        ],
+        [
+          "20. Yijun Zhang, Dong Yue and Engang Tian, “Synchronization Control of Stochastic Delayed Neural Networks Communicating with Unreliable Links,” in Proceedings of the 48th IEEE Conference on Decision and Control & 28th Chinese Control Conference, Shanghai, China, Dec. 2009. pp. 6756-6761."
+        ],
+        [
+          "21. Yijun Zhang, Haimei Wang and Zhenping Zeng, “Delay-distribution-dependent robust H∞ control for discrete-time systems with stochastic delays”, in Proceedings of the 21st Chinese Control and Decision Conference, Guilin, China, 2009. pp. 5691-5696."
+        ],
+        [
+          "22. Yijun Zhang and Dong Yue, “An approach to generate different CPG patterns,” in Proceedings of the 6th World Congress on Intelligent Control and Automation, Dalian, China, 2006, vol. 2, pp. 8155-8158."
+        ],
+        [
+          "23. Dong Yue, Engang Tian, and Yijun Zhang, “Delay-distribution-dependent stability and stabilization for wireless networked control system with data quantization,” in Proceedings of the 17th IFAC world congress, Seoul, Korea, July 6-11, 2008, pp. 12564-12569."
+        ],
+        [
+          "24. Engang Tian, Dong Yue, Yijun Zhang, and Fengming Liu, “Delay-dependent robust stability of stochastic T-S fuzzy systems with fast time-varying delay,'' in Proceedings of the 4th International Conference on Impulsive Dynamic Systems and Applications, 2007, pp. 809-815."
+        ],
+        [
+          "25. 田恩刚，岳东，张益军，彭晨，改进的含有区间变时滞的离散系统的稳定性分析. in Proceedings of the 27th Chinese Control Conference. 2008, pp.86-90."
+        ],
+        [
+          "26. Zhenping Zeng, Bingwen Wang and Yijun Zhang, “UFCSQ: a User Fair Core-Stateless Queue Management Algorithm”, in Proceedings of the 21st Chinese Control and Decision Conference, Guilin, China, 2009. pp. 5128-5132."
+        ],
+        [
+          "27. Shen Cong, Yun Zou, Yanyan Huang and Yijun Zhang, “A New Delay-Dependent Stability Criterion for Stochastic Systems with Time-Varying Delay,” in Proceedings of the 21st Chinese Control and Decision Conference, Guilin, China, 2009. pp. 4930-4933."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2020年1月8日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!SaOuiT!qBL!a1wE8SHz7w==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

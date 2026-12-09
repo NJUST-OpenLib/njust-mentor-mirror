@@ -1,0 +1,451 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "苏加叶",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0702 物理学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "苏加叶"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1980年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "浙江苍南县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jysu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "物理学院应用物理系"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.researchgate.net/profile/Jiaye-Su-3"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "软物质的理论计算与模拟"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2015/4-至今 ， 南京理工大学，理学院应用物理系, 教授"
+        ],
+        [
+          "2014/1 - 2015/3，美国西北大学，材料科学与工程系，博士后"
+        ],
+        [
+          "2012/3 - 2013/12，中国科学院化学研究所，高分子物理与化学国家重点实验室，副研究员"
+        ],
+        [
+          "2009/7 - 2012/2，中国科学院化学研究所，高分子物理与化学国家重点实验室，博士后、助理研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2004/9 - 2009/6，浙江大学，凝聚态物理，博士"
+        ],
+        [
+          "2000/9 - 2004/6，温州大学，物理学，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2010、2011、2012中科院化学所青年科学优秀奖"
+        ],
+        [
+          "2016 江苏省第五期“333工程”第三层次培养对象"
+        ],
+        [
+          "2020 南京理工大学优秀教师"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Nano Lett., J. Phys. Chem., Nanoscale, Chem. Commun., Phys. Chem. Chem. Phys.等期刊审稿人,国家自然科学基金、国家自然科学奖、省部级科学技术奖等通讯评审人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、国家自然科学基金面上项目，21873049，水分子与离子的耦合输运机理研究，2019/01-2022/12，66万，主持"
+        ],
+        [
+          "1、国家自然科学基金面上项目，21574066，离子磷脂囊泡的形状调控研究，2016/01-2019/12，65万元，主持"
+        ],
+        [
+          "2、国家自然科学基金青年项目，21204093，复杂溶液环境中纳米颗粒的跨膜输运研究，2012/01-2015/12，25万元，主持"
+        ],
+        [
+          "3、国家自然科学基金青年项目，21004067，金属配合物催化CO2与环氧烷烃聚合反应机理的DFT研究，2011/01-2013/12，18万元，参加"
+        ],
+        [
+          "4、国家自然科学基金面上项目，20974081，高分子刷/纳米颗粒体系中位阻效应的分子模拟研究，2010/01-2012/12，32万元，参加"
+        ],
+        [
+          "5、国家自然科学基金面上项目，20774066，打结高分子链的相变及其力学性质的研究，2008/01-2010/12，30万元，参加"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "第一/通讯作者论文："
+        ],
+        [
+          "Tao Zhang, Zi Wang, Keda Yang*, Jiaye Su*. Anisotropic desalination response of carbon nanotubes to terahertz electric fields. Chemical Engineering Science, 2027, 338, 124828."
+        ],
+        [
+          "Tao Zhang, Zi Wang, Keda Yang*, Jiaye Su*. Forward and reverse osmosis in carbon nanotubes triggered by terahertz waves. International Journal of Heat and Mass Transfer, 2026, 264, 128763."
+        ],
+        [
+          "Tao Zhang, Zi Wang, Jiaye Su*. Abnormal Reverse Osmosis Phenomenon in Dipalmitoylphosphatidylcholine Bilayers Enabled by Terahertz Waves. J. Phys. Chem. B, 2026, 130, 3590−3602."
+        ],
+        [
+          "Zi Wang, Shuang Li*, Xinke Zhang*, Jiaye Su*. Effect of intercalated graphene sheet on the desalination performance of a graphene channel. J. Phys.: Condens. Matter 2026, 38, 015102."
+        ],
+        [
+          "Sihao Zhu, Tao Zhang, Zi Wang, Jiaye Su*. Ice to vapor: Dynamics of confined water in carbon nanotube manipulated by terahertz waves. Mod. Phys. Lett. B, 2026, 40, 2550269."
+        ],
+        [
+          "Tao Zhang, Zi Wang, Keda Yang*, Jiaye Su*. Terahertz waves promote the desalination performance in double-walled carbon nanotubes. Desalination, 2026, 617, 119431."
+        ],
+        [
+          "Sihao Zhu, Tao Zhang, Zi Wang, Jiaye Su*. Hydrogen-bond dynamics of confined water in nanocage manipulated by terahertz waves. Nanoscale, 2025, 17, 20219."
+        ],
+        [
+          "Tao Zhang, Zi Wang, Shuang Li, Jiaye Su*. A Switchable On−Off Gating Phenomenon in Dipalmitoylphosphatidylcholine Bilayers Controlled by Terahertz Waves. J. Phys. Chem. B, 2025, 129, 7539-7549."
+        ],
+        [
+          "Tao Zhang, Zi Wang, Yue Wu, Sihao Zhu, Jiaye Su*. Interactions of Micro- and Nanoplastics with Biomolecules: From Public Health to Protein Corona Effect and Beyond. J. Phys. Chem. B (Invited review), 2025, 129, 5355-5374."
+        ],
+        [
+          "Chuxuan Ding, Zi Wang, Jiaye Su*. Optimizing Ionic Transport through a Bilayer Nanoporous Graphene by Tuning the Direction of Electric Fields. Langmuir, 2025, 41, 14827-14836."
+        ],
+        [
+          "Zi Wang, Yunzhen Zhao*, Jiaye Su*. Correlation between monolayer water structures and dynamics: A two-stage phase transition in terahertz electric fields. International Communications in Heat and Mass Transfer, 2025, 166, 109227."
+        ],
+        [
+          "Yiqiu Ru, Zi Wang, Tao Zhang, Keda Yang*, Jiaye Su*. Lateral electric field promotes the water transport in double-walled carbon nanotubes. Physica E, 2025, 173, 116314."
+        ],
+        [
+          "Zi Wang, Shuang Li, Shiwu Gao*, Jiaye Su*. Length-dependent water permeation through a graphene channel. Phys. Chem. Chem. Phys., 2025, 27, 730."
+        ],
+        [
+          "Yue Wu, Zi Wang, Tao Zhang, Shuang Li, Yunzhen Zhao*, Jiaye Su*. Enhanced desalination performance in carbon nanotubes by terahertz electric fields. Electrochim. Acta, 2025, 514, 145669."
+        ],
+        [
+          "Tao Zhang, Zi Wang, Shuang Li*, Xinke Zhang*, Jiaye Su*. Double-Walled Carbon Nanotubes Enable Breakdown of the Trade-off between Ion Selectivity and Water Permeability. Langmuir, 2024, 40, 27104."
+        ],
+        [
+          "Shuang Li, Xinke Zhang, Jiaye Su*. Desalination Performance in Janus Graphene Oxide Channels:Geometric Asymmetry vs Charge Polarity. ACS Appl. Mater. Interfaces, 2024, 16, 2659."
+        ],
+        [
+          "Sihao Zhu, Tao Zhang, Yiqiu Ru, Keda Yang*, Jiaye Su*. Terahertz electric field serves as a freeze button for water. Physica E, 2024, 163, 116037."
+        ],
+        [
+          "Yiqiu Ru, Jiaye Su*. Water transport in double-walled carbon nanotubes. J. Mol. Liq., 2024, 407, 125269."
+        ],
+        [
+          "Shuang Li, Xinke Zhang, Jiaye Su*. Enhanced Rectification Performance in Bipolar Janus Graphene Oxide Channels by Lateral Electric Fields. Langmuir, 2024, 40, 5488."
+        ],
+        [
+          "Yue Wu, Zi Wang, Shuang Li, Jiaye Su*. Water jumps over a nanogap between two disjoint carbon nanotubes assisted by terahertz electric field. Phys. Fluids, 2024, 36, 022006."
+        ],
+        [
+          "Yue Wu, Zi Wang, Shuang Li, Jiaye Su*. Terahertz electric field induced melting and transport of monolayer water confined in double-walled carbon nanotubes. Phys. Chem. Chem. Phys., 2024, 26, 10919."
+        ],
+        [
+          "Tao Zhang, Zi Wang, Shuang Li, Jiaye Su*. Water flow through a carbon nanotube: A comparison between static and terahertz electric fields. Colloid Surface A, 2024, 687, 133348."
+        ],
+        [
+          "Chuxuan Ding, Jiaye Su*. Ionic transport through a bilayer nanoporous graphene with cationic and anionic functionalization. J. Chem. Phys., 2023, 159, 174502."
+        ],
+        [
+          "Shuang Li, Xinke Zhang, Jiaye Su*. Ionic Current Rectification Induced by Charge Polarity in Janus Graphene Channels. J. Phys. Chem. C, 2023, 127, 12276-12286."
+        ],
+        [
+          "Shuang Li, Xinke Zhang, Jiaye Su*. Surface modification promotes the desalination performance in asymmetric graphene channels. J. Mol. Liq., 2023, 386, 122448."
+        ],
+        [
+          "Zi Wang, Keda Yang, Shuang Li, Xinke Zhang, Jiaye Su*. Ionic transport through multilayer functionalized graphene channels. J. Mater. Sci., 2023, 58, 17303–17312."
+        ],
+        [
+          "Xinke Zhang, Shuang Li, Jun Kang*, Jiaye Su*, Kaiming Deng*. Hydrogen bonds determine the nonbonding adhesion at HMX-based PBX interface. Phys. Scr., 2023, 98, 085941."
+        ],
+        [
+          "Xiaojing Hao, Zi Wang, Jiaye Su*. Water transport through a multilayer graphene pore in electric fields: effect of pore size arrangement. J. Mol. Liq., 2023, 384, 122237."
+        ],
+        [
+          "Yunzhen Zhao*, Keda Yang, Jiaye Su*. Effect of terahertz electromagnetic field on the single-file water transport through a carbon nanotube. Phys. Chem. Chem. Phys., 2023, 25, 25659–25669."
+        ],
+        [
+          "Xinke Zhang, Shuang Li, Shiwu Gao*, Jiaye Su*. Bidirectional Transport Phenomenon of Ions in Electric Fields Due to the Cluster Formation in Two-Dimensional Graphene Channels. J. Phys. Chem. C, 2023, 127, 1167-1175."
+        ],
+        [
+          "Shuang Li, Xinke Zhang, Jiaye Su*. Surface charge density governs the ionic current rectification direction in asymmetric graphene oxide channels. Phys. Chem. Chem. Phys., 2023, 25, 7477-7486."
+        ],
+        [
+          "Chuxuan Ding, Jiaye Su*. Promoting desalination performance of carbon nanotubes through cationic and anionic surface modifications. Appl. Surf. Sci., 2023, 607, 154971."
+        ],
+        [
+          "Xinke Zhang, Yuzhen Liu, Jiaye Su*. Promoting Electroosmotic Water Flow through a Carbon Nanotube by Weakening the Competition between Cations and Anions in a Lateral Electric Field. Langmuir, 2022, 38, 3530-3539."
+        ],
+        [
+          "Fei Wang, Xinke Zhang, Shuang Li, Jiaye Su*. Water jumps over a nanogap between two disjoint carbon nanotubes assisted by thermal fluctuation. J. Mol. Liq., 2022, 362, 119719."
+        ],
+        [
+          "Xiaofei Chen, Xinke Zhang, Shuang Li, Jiaye Su*. Pressure-driven water flow through a carbon nanotube controlled by a lateral electric field. New J. Chem., 2022, 46, 8239-8249."
+        ],
+        [
+          "Zi Wang, Shuang Li, Xinke Zhang, Jiaye Su*. Water transport through a graphene channel with different cross-sectional shapes. J. Mol. Liq., 2022, 366, 120241."
+        ],
+        [
+          "Xinke Zhang, Shuang Li, Jiaye Su*. Enhanced Ion Rejection in Carbon Nanotubes by a Lateral Electric Field. Langmuir, 2022, 38, 10065-10074."
+        ],
+        [
+          "Shuang Li, Xinke Zhang, Yuzhen Liu, Jiaye Su*. Asymmetric transport and desalination in graphene channels. Phys. Chem. Chem. Phys., 2022, 24, 13245-13255."
+        ],
+        [
+          "Chuxuan Ding, Yunzhen Zhao, Jiaye Su*. Electropumping Phenomenon in Modified Carbon Nanotubes. Langmuir, 2021, 37, 12318−12326."
+        ],
+        [
+          "Shuang Li, Yunzhen Zhao, Chuxuan Ding, Xingke Zhang, Jiaye Su*. Rectification Correlation between Water and Ions through Asymmetric Graphene Channels. J. Phys. Chem. B, 2021, 125, 11232-11241."
+        ],
+        [
+          "Xingke Zhang, Jiaye Su*. Effect of nanotube diameter on the transport of water molecules in electric fields. J. Mol. Liq., 2021, 328, 115382."
+        ],
+        [
+          "Shabbir Salman, Yunzhen Zhao, Xingke Zhang, Jiaye Su*. Effect of temperature on the coupling transport of water and ions through a carbon nanotube in an electric field. J. Chem. Phys., 2020, 153, 184503."
+        ],
+        [
+          "Chang Fang, Fujing Lv, Decai Huang, Jiaye Su*. Coupling transport of water and ions through a carbon nanotube: A novel desalination phenomenon induced by tuning the pressure direction. Desalination, 2020, 492, 114656."
+        ],
+        [
+          "Yunzhen Zhao, Decai Huang, Jiaye Su*, Shiwu Gao*. Coupled Transport of Water and Ions through Graphene Nanochannels. J. Phys. Chem. C, 2020, 124, 17320."
+        ],
+        [
+          "Chang Fang, Decai Huang, Jiaye Su*. Osmotic Water Permeation through a Carbon Nanotube. J. Phys. Chem. Lett., 2020, 11, 940."
+        ],
+        [
+          "Yunzhen Zhao, Jingyi Chen, Decai Huang, Jiaye Su*. The Role of Interface Ions in the Control of Water Transport through a Carbon Nanotube. Langmuir, 2019, 35, 13442."
+        ],
+        [
+          "Jiaye Su*, Jingyuan Chen, Zhenwei Yao*. Dehydration-Driven Morphological Transformation of Flexible Vesicles on Liquid−Solid Interface. J. Phys. Chem. C, 2019, 123, 12268."
+        ],
+        [
+          "Zhenglong Su, Jingyi Chen, Yunzhen Zhao, Jiaye Su*. How ions block the single-file water transport through a carbon nanotube. Phys. Chem. Chem. Phys., 2019, 21, 11298."
+        ],
+        [
+          "Fujing Lv, Chang Fang, Jiaye Su*. Enhanced water transport through a carbon nanotube controlled by the lateral pressure. Nanotechnology, 2019, 30, 245707."
+        ],
+        [
+          "Yunzhen Zhao and Jiaye Su*. Coupling Transport of Water and Ions through a Carbon Nanotube in a Pressure Difference: The Relation between Dynamics and Ion Structures. J. Phys. Chem. C, 2018, 122, 22178."
+        ],
+        [
+          "Chang Fang, Fujing Lv and Jiaye Su*. A Nanometer Water Pump Induced by the Brownian and Non-Brownian Motion of a Graphene Sheet on a Membrane Surface. Nanoscale Res. Lett., 2018, 13, 305."
+        ],
+        [
+          "Jiaye Su*, Yunzhen Zhao and Chang Fang. Understanding the role of pore size homogeneity in the water transport through graphene layers. Nanotechnology, 2018, 29, 225706."
+        ],
+        [
+          "Xinke Zhang, Jiaye Su*. Monte Carlo Simulation of Coil-to-Globule Transition of Compact Polymer Chains: Role of Monomer Interacting. Chin. J. Chem. Phys., 2018, 31, 784."
+        ],
+        [
+          "Jiaye Su*, Yunzhen Zhao, Chang Fang, Yue Shi. Asymmetric osmotic water permeation through a vesicle membrane. J. Chem. Phys., 2017, 146, 204902."
+        ],
+        [
+          "Jiaye Su*, Yunzhen Zhao, Chang Fang, Syed Bilal Ahmed, Yue Shi. Interface nanoparticle control of a nanometer water pump. Phys. Chem. Chem. Phys., 2017, 19, 22406."
+        ],
+        [
+          "Jiaye Su*, Yunzhen Zhao, Chang Fang. Hot channels engineer enhanced water transport. J. Mater. Sci., 2017, 52, 13504."
+        ],
+        [
+          "Syed Bilal Ahmed, Yunzhen Zhao, Chang Fang, Jiaye Su*. Transport of a simple liquid through carbon nanotubes: Role of nanotube size. Phys. Lett. A, 2017, 381, 3487."
+        ],
+        [
+          "Jiaye Su, Zhenwei Yao, Monica Olvera de la Cruz*. Vesicle Geometries Enabled by Dynamically Trapped States. ACS Nano, 2016, 10, 2287."
+        ],
+        [
+          "Jiaye Su*, Decai Huang. Coupling Transport of Water and Ions Through a Carbon Nanotube: The Role of Ionic Condition. J. Phys. Chem. C, 2016, 120, 11245."
+        ],
+        [
+          "Jiaye Su*, Keda Yang. A current-driven nanometer water pump. Nanotechnology, 2016, 27, 095701."
+        ],
+        [
+          "Jiaye Su*, Keda Yang, Decai Huang. Ultra-fast single-file transport of a simple liquid beyond the collective behavior zone. Phys. Chem. Chem. Phys., 2016, 18, 20251."
+        ],
+        [
+          "Jiaye Su*, Keda Yang. Temperature Dependence of the Transport of Single-File Water Molecules through a Hydrophobic Channel. J. Comput. Chem., 2016, 37, 1043."
+        ],
+        [
+          "Jiaye Su*, Keda Yang. On the Origin of Water Flow through Carbon Nanotubes. ChemPhysChem, 2015, 16, 3488."
+        ],
+        [
+          "Jiaye Su, Keda Yang, Hongxia Guo*. Asymmetric transport of water molecules through a hydrophobic conical channel. RSC Adv., 2014, 4, 40193."
+        ],
+        [
+          "Jiaye Su, Keda Yang, Hongxia Guo*. Translocation of a nanoparticle through a fluidic channel: the role of grafted polymers. Nanotechnology, 2014, 25, 185703."
+        ],
+        [
+          "Xinmeng Li, Keda Yang, Jiaye Su*, Hongxia Guo*. Water transport through a transmembrane channel formed by arylene ethynylene macrocycles. RSC Adv., 2014, 4, 3245."
+        ],
+        [
+          "Jiaye Su, Hongxia Guo*. Translocation of a Charged Nanoparticle Through a Fluidic Nanochannel: The Interplay of Nanoparticle and Ions. J. Phys. Chem. B, 2013, 117, 11772."
+        ],
+        [
+          "Liang Hao, Jiaye Su*, Hongxia Guo*. The collapse of polyethylene rings on an attractive surface. Chinese J. Polym. Sci., 2013, 31, 1066."
+        ],
+        [
+          "Liang Hao, Jiaye Su*, Hongxia Guo*. Molecular dynamics simulation of the transport of charged tube-like nanoparticles through a fluidic channel. Acta Polymerica Sinica, 2013, 12, 1561."
+        ],
+        [
+          "Liang Hao, Jiaye Su*, Hongxia Guo*. Water Permeation Through a Charged Channel. J. Phys. Chem. B, 2013, 117, 7685."
+        ],
+        [
+          "Jiaye Su, Hongxia Guo*. Effect of Nanochannel Dimension on the Transport of Water Molecules. J. Phys. Chem. B, 2012, 116, 5925."
+        ],
+        [
+          "Jiaye Su, Monica Olvera de la Cruz, Hongxia Guo*. Solubility and transport of cationic and anionic patterned nanoparticles. Phys. Rev. E, 2012, 85, 011504."
+        ],
+        [
+          "Xiaoqing Guo, Jiaye Su*, Hongxia Guo*. Electric field induced orientation and self-assembly of carbon nanotubes in water. Soft Matter, 2012, 8, 1010."
+        ],
+        [
+          "Jiaye Su, Hongxia Guo*. Control of Unidirectional Transport of Single-File Water Molecules through Carbon Nanotubes in an Electric Field. ACS Nano, 2011, 5, 351."
+        ],
+        [
+          "Jiaye Su, Hongxia Guo*. Effect of nanotube-length on the transport properties of single-file water molecules: Transition from bidirectional to unidirectional. J. Chem. Phys., 2011, 134, 244513."
+        ],
+        [
+          "Jiaye Su, Linxi Zhang*, Haojun Liang. The phase behavior of polyethylene ring chains. J. Chem. Phys., 2008, 129, 044905."
+        ],
+        [
+          "Jiaye Su, Linxi Zhang*. Phase behavior of a single polyethylene chain confined between two adsorption walls. J. Polym. Sci. Part B: Polym Phys., 2008, 46, 370."
+        ],
+        [
+          "Jiaye Su, Linxi Zhang*. The phase behavior of single polyethylene chains with and without fixing one end. Chinese Phys. B, 2008, 17, 3115."
+        ],
+        [
+          "Jiaye Su, Linxi Zhang*. The phase behavior of adsorbed polymethylene chains. Polymer, 2007, 48, 7419."
+        ],
+        [
+          "Jiaye Su, Linxi Zhang*. Distribution of end-to-end distance of a grafted compact polymer chain confined in two parallels. Acta Polymerica Sinica, 2007, 5, 434."
+        ],
+        [
+          "Jiaye Su, Jin Chen, Zhaoyun Zhang, Linxi Zhang*. Adsorption of short two-dimensional compact chains. Chinese J. Polym. Sci., 2006, 3, 237."
+        ],
+        [
+          "详细论文情况 https://www.researchgate.net/profile/Jiaye-Su-3"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1. 本科生课程 《大学物理》"
+        ],
+        [
+          "2. 研究生课程 《凝聚态物理基础》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "在读博士2人：张涛，张书平"
+        ],
+        [
+          "在读硕士5人：上官书豪，王骞，王婉婷，曹洋洋，Javaid Khan"
+        ],
+        [
+          "毕业博士6人：赵云震，方昶（2020国家奖学金）, 张鑫柯（2022国家奖学金），李爽（2023国家奖学金），丁楚璇，王梓\n毕业硕士10人：Syed Bilal Ahmed，吕福静（2019国家奖学金），苏正龙，Shabbir Salman，王飞（2022国家奖学金），陈晓菲，郝晓静（2023国家奖学金），吴越（2024国家奖学金，北方工业奖学金），汝逸秋，朱斯皓（2025国家奖学金，北方工业奖学金）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月8日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDQqadJwO8f3V5ESSJfKxBzp9xmWUhf-HZKOA-Ea332g",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=jckl6yVTDm2cxwAJBRrvnQ==&yxsh=NdvS6jFHEMk=&zydm=us2YWEyBrnc="
+}

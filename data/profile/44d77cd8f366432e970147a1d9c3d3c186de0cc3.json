@@ -1,0 +1,174 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王晨",
+  "yxsh": "114",
+  "college": "外国语学院",
+  "discipline": "0502 外国语言文学",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王晨"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "济南市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "cwang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "外国语学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0502|外国语言文学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "外国语学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "理论语言学：句法学-语义学-形态学"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "南京理工大学 04/2021至今"
+        ],
+        [
+          "副教授"
+        ],
+        [
+          "南京大学 10/2018-04/2021"
+        ],
+        [
+          "特任助理研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "北京交通大学 09/2008 — 06/2012"
+        ],
+        [
+          "文学学士（英语专业）"
+        ],
+        [
+          "北京交通大学 09/2012 — 06/2014"
+        ],
+        [
+          "文学硕士（外国语言学及应用语言学）"
+        ],
+        [
+          "Queen Mary University of London 09/2014—08/2018"
+        ],
+        [
+          "Ph.D. in Linguistics"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "国际期刊\nWang, Chen & Ke Sun. 2026. Detaching Mandarin classifiers from nouns: A mereological solution. Natural Language & Linguistic Theory 44: 18.（SSCI，第一作者）\nWang, Chen & Ke Sun. 2026. Labelling Mandarin complex nominals: an exocentric approach. The Linguistic Review 43(1): 117-146.（SSCI，第一作者）\nWang, Chen. 2025. Structures under nominalisation: a parametric variation in Mandarin and English. Language & Linguistics 26(2): 355-385.（SSCI，独立作者）\nWang, Chen. 2024. A categorisation solution to the incompleteness puzzle in Mandarin. The Linguistic Review 41(3): 607-636. (SSCI，独立作者)\nWang, Chen. 2023. A syntactic derivation of the reduplication patterns and their interpretation in Mandarin. Natural Language & Linguistic Theory 41: 847–877.（SSCI，独立作者）\nWang, Chen. 2021. Contextually categorised adjective as predicate in Mandarin. Lingua.253 DOI: 10.1016/j.lingua.2020.103002（SSCI，独立作者）\nWang, Chen. 2016. The event structure of le: An exo-skeletal approach. Proceedings of PARLAY 2015: 95-109.\n中文期刊\n王晨. 2026. 名形转换的句法学基础和非组合性限制. 《语言学研究》（第39辑）：80-93.（CSSCI集刊，独立作者）\n王晨. 2026. 指宾副词的跨语言参数设置及外框架推导. 《外国语》（2）：30-42.（CSSCI，独立作者）\n王晨. 2025. 基于离心型加标算法的汉语情态词研究. 《当代语言学》（4）：526-540. （CSSCI，独立作者）\n王晨. 2024. 现实相关性的句法分析：以汉语双“了”结构和英语完成态为例. 《外国语文研究（辑刊）》（1）：105-121.（CSSCI集刊，独立作者）\n王晨. 2024. 大语言模型与生成语言学的范式对比.《南京理工大学学报（社会科学版）》（4）：61-69.（AMI核心，独立作者）\n王晨. 2023. 词库与句法之争—生成语法中词根定类的三种方案.《当代语言学》（4）：595-610.（CSSCI，独立作者）\n王晨. 2023. 跨语言视角下生成语法的方位系统研究.《外语研究》（2）：46-54.（CSSCI扩展，独立作者）\n王晨. 2023. 新建构主义视角下英汉被动结构再探.《外国语言文学》（1）：3-11.（PKU，独立作者）\n王晨. 2023. 非完整体“了”与程度量化.《语言科学》（1）：17-26. （CSSCI，独立作者）\n王晨. 2022. 事件之“量”与状态之“量”.《解放军外国语学院学报》（5）：27-35.（CSSCI，独立作者）\n王晨. 2022. 新构式主义下汉语事件结构中的时量短语. 《语言学研究》（第30辑）：98-111. （CSSCI集刊，独立作者）\n王晨. 2021. 跨语言视角下存现句推导中的斯拉夫化现象. 《外语与外语教学》（5）：24-36.（CSSCI，独立作者）\n王晨. 2020. 新构式主义视角下量词浮游现象的研究：以英法希三语为例. 《外语与外语教学》（5）：87-96. （CSSCI，独立作者）\n王晨. 2020. 英语量词浮游现象的界面研究.《复旦外国语言文学论丛》（春季号）：21-27. （CSSCI集刊，独立作者）\n王晨. 2020. 基于伪名词合并的完整体句尾“了”的分析. 《对外汉语研究》（第22期）：36-52. （CSSCI集刊，独立作者）\n王晨. 2020. 跨语言视角下动词复制结构的句法推导. 《外语教学与研究》（3）：372-384. （CSSCI，独立作者，人大复印资料全文转载）\n王晨. 2020. 再论“了3”的句法语义功能. 《对外汉语研究》（第21期）：26-37. （CSSCI集刊，独立作者）\n王晨. 2020. 英语完成态中的焦点干涉效应. 《西安外国语大学学报》（1）：33-37. （CSSCI扩展，独立作者）\n王晨. 2018. 论汉语词尾“了”的双重标记功能. 《语言学研究》（第 25辑）：122-136. （CSSCI集刊，独立作者）\n王晨、刘伟. 2014. 最简方案框架下汉语完成体标记“了”的研究. 《语言科学》（4）：355-368. （CSSCI，第一作者）\n王晨、刘伟. 2014. 空语类原则、PRO定理与whether/if的分布差异. 《现代外语》（3）：312-321. （CSSCI，第一作者）"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "王晨. 2024.《汉语功能标记“了”及其相关句式的外框架研究》. 杭州：浙江工商大学出版社."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "句法学概论（本科）"
+        ],
+        [
+          "语法理论与流派（本科）"
+        ],
+        [
+          "语言学导论（本科）"
+        ],
+        [
+          "通用英语（本科）"
+        ],
+        [
+          "词形学与句法学（研究生）"
+        ],
+        [
+          "当代语言学理论探讨（研究生）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年5月19日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPHQgilSgKwygzXVTF8S-p4sZuYdARYXT8Icxqm7TOrB",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=5YuujnW8JCsLmZiuhZG6HA==&yxsh=MW1rdzs5jSQ=&zydm=zEw6c4Roiac="
+}

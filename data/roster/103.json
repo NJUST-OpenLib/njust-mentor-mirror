@@ -1,0 +1,1982 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "yxsh": "103",
+  "name": "化学与化工学院",
+  "disciplines": [
+    {
+      "department": "化学与化工学院",
+      "discipline": "0703 化学",
+      "supervisors": [
+        {
+          "name": "陈涛",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=5SoGpopuxsVtE3jagmMC7A==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "feb64e59f876210c0017bef58b74b1e24cef4420"
+        },
+        {
+          "name": "房建国",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Wxgm52-lgRaGYAvfirlvIw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "61bc3564f5d2cda637daa91556ad596865087f54"
+        },
+        {
+          "name": "傅佳骏",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=HgeCobvv4!nBDfIkSdhajg==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "bf28235227e1fa52ac46355ed1db3313c063ac82"
+        },
+        {
+          "name": "高如如",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=zAvtT!Ry4-d4Eqi3HYu7JQ==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "c113063c2d5ba43f7596879739aa2a7199bb7d89"
+        },
+        {
+          "name": "何晨露",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ng4y3lN!KIVFxhQlC6qJRA==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "0226229e06fc85b69441e6b1652dd46d6220602d"
+        },
+        {
+          "name": "何英",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bRCq56-dSgWr6Fy7gxmJXA==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "882db34b3eff8745e4c9003000f80d98d700bd26"
+        },
+        {
+          "name": "姜超",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=cRybVvcokvXb0ZxxNGJCDg==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "4c08eb3f47433d9da831bd29db017f2f4341cfc3"
+        },
+        {
+          "name": "李平云",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=pH7nqr-kKD2Pqm-7eMieLg==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "fb088331ce3ce7e84c649ab77605f0f049975b48"
+        },
+        {
+          "name": "李世影",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=T1II0ocuJtW2eJCvuvzrCw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "10cf27b793e40fc16bc7bee2b190d9774e048f71"
+        },
+        {
+          "name": "刘宁*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bv3teTtJyKm3Hl6d37-vvA==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "a49c5cde671c2c8478bd0122a7c398ce25b43ccb"
+        },
+        {
+          "name": "刘英哲*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bv3teTtJyKlFbPvSumSZOw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "a110f226a0c29e6093065c75c6feb5aca27759ef"
+        },
+        {
+          "name": "娄悦",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=SkG855FAmKykcqc!3XN!Nw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "20341dfa19fd49c77e9f304db91eb1bcae47e8a8"
+        },
+        {
+          "name": "苏剑",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Mks0kfoQSn4wJc4bZiSHvQ==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "b6e137a1680c0b6746dfdec3d0c4d2f6c19f2095"
+        },
+        {
+          "name": "汤永兴",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=9d314hVL3rNsfgrT4w9qFA==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "d0cb70baf5e7369047780693448f0850fe6fe24d"
+        },
+        {
+          "name": "王文超",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=V98eu3OG9-0kXE9HZEne8g==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "97af7a7208ea6e4157311010caa3ab68041b3be2"
+        },
+        {
+          "name": "徐勃",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=GkKGrjxgIklWXKzteQcBmw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "7b1efe78e803a1908190112a93c7c33cf432ee4c"
+        },
+        {
+          "name": "许冰清",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=muaJHIYOaVtTPWd-8xrdow==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "fa80f55b0bf4168d605dc0f51a5e7aed0094152c"
+        },
+        {
+          "name": "杨红伟",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=pA1kdjBP6U9MkLBcDleHxg==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "a6a3be51cf0a4475748c7f2a81113f63dc5d1457"
+        },
+        {
+          "name": "易文斌",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=UCfL8Z0Szt3MCaAPSFskVg==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "573cc1de4b2a4fd9291f8dd04f6e053f0aa2d9fd"
+        },
+        {
+          "name": "于琼",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=8d-ix1zTReGqgGmobr3qqQ==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "466b85e60fc68a5ab4950f42746e7918575c4511"
+        },
+        {
+          "name": "张根",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=oEOTpA6STKAgKc0CEsoH0A==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "89bd97203c898520c321d1cb2c397bec96f10283"
+        },
+        {
+          "name": "张蕾",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=WR-eGeRTf1LMbJ1nECKwEQ==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "36018f838d7f6fdbe027cb6ed9420dfe1d7fcd22"
+        },
+        {
+          "name": "章冲",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=0hl!Bxe6nDIrhjYfnSOKIw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": true,
+          "key": "39da70a10922d9cf4cc0c64209bd4635d6e16deb"
+        },
+        {
+          "name": "暴欣",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=AZlDR!GUbtEcXab1LRA0qA==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "9b83cd2fc016e17e07841402b2b64b725e565db5"
+        },
+        {
+          "name": "车剑飞",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=QqHaX1yjo!3OT-dcE2Jaow==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "4ced629c36e6c95140944ed52b5afcc8a122bd65"
+        },
+        {
+          "name": "陈轶群",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=S8Bx41wIFzDogs9x7zEYrg==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "782bad8fd0e50cd25f0036e7b4693b9b22e9a521"
+        },
+        {
+          "name": "付良威",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=BubJYzK-xHg4vyTWkSzzeA==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "8a83efe2e8d8eedbc33d48554639f4dcbaada04c"
+        },
+        {
+          "name": "高啸",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=i0nvgXqz4UfSW6WZq5kzQw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "4c228da9bcf39175ba347838ec046702de0f2285"
+        },
+        {
+          "name": "侯王蒙",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=2SPVjEngcNA-yqIwL0yM-g==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "884712b2241763e54967861c2780e2a9ca3bf27c"
+        },
+        {
+          "name": "贾红兵",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4Y!e4F7Cu0qlxznsVba8BA==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "1b927f1e0e246cd9d3cbe8a71e854f52635883d0"
+        },
+        {
+          "name": "蒋绿齐",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=uRPL0mv3uEnWOru16o2aaw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "dffd686907dce11494713bd3c2962022abf76c1a"
+        },
+        {
+          "name": "居学海",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=6Rsx3KdQtLZpX-yEZTUNeg==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "8d1a3e4b62b2b2a09918f216b1f7e1889e012324"
+        },
+        {
+          "name": "赖发燕",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Rg3hveyeB4KHk7qqUSYlkw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "4604b240d8c8d5d2434018315dba027440fa89f8"
+        },
+        {
+          "name": "林雪梅",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=xk3PNoVlC0DzFHTx7T6Eeg==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "bf7723d7d7cceac1d38b874581e852e6386efbe0"
+        },
+        {
+          "name": "王桂香",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=GChVCL-Zk-dXsd0fRxVCVw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "8bde03d0df70985aef7ff3ba5ee9fdc35fdf5c2e"
+        },
+        {
+          "name": "肖继军",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=0GCPKT10xk8Ulldy332bBw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "ba23bebc8802fcd9f149b4c9f9ad134258d6714f"
+        },
+        {
+          "name": "徐建华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=UloQK5SbmwQxhk3wNE8nmQ==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "bd1f77ac3e0485e546cf74f681201bd18918b17b"
+        },
+        {
+          "name": "应宗荣",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=jQy-13!PB67QkaOshDBjwg==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "b6f026134aaf97d9eceb90f1d11168d352a91e70"
+        },
+        {
+          "name": "张常山",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=F29nfR5dQKVaSLBoKkb1wQ==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "c90ad4d63b96b9cb358f719df5c56916bf5ed464"
+        },
+        {
+          "name": "张光普",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=g7QFz5dWnx3hIaWF7Nr-xA==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "37a452a5d31a90b9edf9bb0ee82d9c190b2de526"
+        },
+        {
+          "name": "周宝晶",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=eeseTkxYqS!337KUyJatHQ==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "63edd7a973bde96e7a6fa89a07dd2137d55d11f9"
+        },
+        {
+          "name": "周敏",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=st!4jJD3XS-bx!eKi6oOIg==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "0b2cda08bcf3acdbe81c41da607c5f06e8905585"
+        },
+        {
+          "name": "朱卫华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=mwJMHkQyO0VRTWOXvrxY6Q==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM=",
+          "doctoral": false,
+          "key": "da744e402772d95cdf2c9509489e26aff97a5c9c"
+        }
+      ]
+    },
+    {
+      "department": "化学与化工学院",
+      "discipline": "0801 力学",
+      "supervisors": [
+        {
+          "name": "解立峰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=K25wuWkj7pOWGhsBTiUUSQ==&yxsh=qhqLLOOo0FI=&zydm=eSzLbFSLgRw=",
+          "doctoral": true,
+          "key": "44ef3c8412786792519d5af8e798c80a91f959ee"
+        },
+        {
+          "name": "王伯良",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=7Ha4YDm!aipJFbMRpfI6TQ==&yxsh=qhqLLOOo0FI=&zydm=eSzLbFSLgRw=",
+          "doctoral": true,
+          "key": "50a025c545693e11c45cc32b52c2f8e4a4ebc3bf"
+        },
+        {
+          "name": "徐森",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Gzs76Xl!CkdVuHmT3NQGPw==&yxsh=qhqLLOOo0FI=&zydm=eSzLbFSLgRw=",
+          "doctoral": true,
+          "key": "93594da4a8b8f2d822417b6e0182787172340fd9"
+        },
+        {
+          "name": "杨光成*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=NkmAHbJ4MFc=&yxsh=qhqLLOOo0FI=&zydm=eSzLbFSLgRw=",
+          "doctoral": true,
+          "key": "74117acd478401f1d9b1c1f7bd52f76ffff116d1"
+        }
+      ]
+    },
+    {
+      "department": "化学与化工学院",
+      "discipline": "0805 材料科学与工程",
+      "supervisors": [
+        {
+          "name": "曹阳*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Gmm-mAjQW7M=&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "9e1f6522ee844c1a6c0a450e8bec75e6f824c13c"
+        },
+        {
+          "name": "车剑飞",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=QqHaX1yjo!3OT-dcE2Jaow==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "e8b590ab5aff90b1b5d9d6977dd238d915d32ceb"
+        },
+        {
+          "name": "陈胜",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Wbd7ffGzSfQYFq5DKZGiRg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "e55f50210fbed391f858ffc99fa9e89368e7e58f"
+        },
+        {
+          "name": "程远航",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=48z2Vk8oH2HQL7WsGlyerg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "37a431c38f39d5992e13e777763bf538abf27d06"
+        },
+        {
+          "name": "丁亚军",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=NxeyVSNRdO4Lj3LkMIc1Dg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "d8af5a5865a1e72c55fb9ad1bdce42f83d529a07"
+        },
+        {
+          "name": "堵平",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=LzBYzCItFotoRVMcmRvB9g==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "fc9e99ad87bc86a322a796665a6ed88da603a4f3"
+        },
+        {
+          "name": "冯章启",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=y8fnOHryYQX!KkyDg!uNDw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "d36ea1bca311caad8c1dafa81af717817fd157d4"
+        },
+        {
+          "name": "付永胜",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=yn8zEOKrFPngUoNogUQOBA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "86ac14d7fa9d9bfe98a30320d32d373d83bee5b8"
+        },
+        {
+          "name": "傅佳骏",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=HgeCobvv4!nBDfIkSdhajg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "acf664c5515d9ffdae7f54368422bac982f0c194"
+        },
+        {
+          "name": "郭效德",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=0sRVGj00fa2uzplCQwXyng==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "7f9bed3bb58e2a6ee7203e8db0e541dc8171329e"
+        },
+        {
+          "name": "韩巧凤",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=jxP1am!4iEzMB7Ig5IWDbQ==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "14774557f6b025b22a0f28c62d66f6e1cf1a6fd4"
+        },
+        {
+          "name": "郝嘎子",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=SNiu5ljfL-8KmnbC09nEdw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "3bb43628cd19d783abe88b0e21f3f87ed3363f37"
+        },
+        {
+          "name": "何卫东",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=HphMY4FtYzdhE4bpzCHS-w==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "fe8261046d0f0a6481e3d5bcf3207a8a7a341a50"
+        },
+        {
+          "name": "胡玉冰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=8d0J6aWHGliIJf76sjRvYA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "697b028afbbab32523039af8b6d711070c3d7b1b"
+        },
+        {
+          "name": "贾红兵",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4Y!e4F7Cu0qlxznsVba8BA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "3ef9152abdfbcdace5abd6d642e130ec75b9e052"
+        },
+        {
+          "name": "江晓红",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=uu3s5WQYPmgVi5XEBH1-aQ==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "4e409bd439c7b8e78b7479acd2b2a8854b215fb6"
+        },
+        {
+          "name": "姜炜",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=UrCfSUzyI7KSbE4VJdKSnw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "e57fc14b2bbb41cfcb44e74379064eeca6fc95e2"
+        },
+        {
+          "name": "居学海",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=6Rsx3KdQtLZpX-yEZTUNeg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "ded65971a6681ae0a1b6a8531defbe84de0ecf8e"
+        },
+        {
+          "name": "廖昕",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=TjHHU-bTPgQwgUNPqRwtqw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "fbada74e01870a2f3a8ecb2d5191ebc924285297"
+        },
+        {
+          "name": "刘杰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!B!ooJ8JE!VHZPF4Jaumsw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "f3278ea329d99af173e9e84c0220f1987b6e8f92"
+        },
+        {
+          "name": "刘渝*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=AFpXnQiSzT4NAghZoSb35A==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "ad04b5eac6be6b0e284d791ab85d35370d7b6b75"
+        },
+        {
+          "name": "刘志涛",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4bCsWZHL!YPklj4Yjm-8Zw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "0036e3e600148fb6248546d09d610e26bc9dce3a"
+        },
+        {
+          "name": "陆明",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=-e2kd2P9oACRWrYjdFpdfg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "de537d12234d42b1d0a93895e6ebfad9cff2715e"
+        },
+        {
+          "name": "南风强",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=RFVhiRmPkVQOlnDpV8GxOg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "30790c79daa9be8e5ed65a717012bcc342f0f10b"
+        },
+        {
+          "name": "潘仁明",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=M2Zd94hs7b7sGiwb7nTj8g==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "ecde52f96e889a833d1d26f1e02d3ebcc91ead0d"
+        },
+        {
+          "name": "宋晔",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=iyk!o930CbUX550z2XOsag==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "06b1ddd62f4699c8ec24c2d4d57a1623661ae253"
+        },
+        {
+          "name": "孙敬文",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=QcpAOaI2sQ-iQTYTys6NCg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "1b7c434aa60f666e02de67224597115531e01c99"
+        },
+        {
+          "name": "王泽山",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=tqEHeUIa0!ViK2XOhy1R9Q==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "40ca3bb52e4db6d420e91964a892bc39bae085a5"
+        },
+        {
+          "name": "魏晓安",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=3htGz3UGEiNFrHEt2GuWxQ==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "d969036b45f03bb7dd31efc5feac419724fc183a"
+        },
+        {
+          "name": "肖继军",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=0GCPKT10xk8Ulldy332bBw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "f9d099d473e0c8f522348cfbeb34c819b6c03638"
+        },
+        {
+          "name": "肖正刚",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=DsphPTnxfdkR1ixkrxQH2w==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "3b160067f68ed742c9778f31ed45ef03a54401fa"
+        },
+        {
+          "name": "徐滨",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=8Aon0DFZIK1ZGfQAcBuHEg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "bb4d0152a0278eefb8078f429ab98ad04753348d"
+        },
+        {
+          "name": "徐勃",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=GkKGrjxgIklWXKzteQcBmw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "02855d5e413017b91b1039c092214ca499058838"
+        },
+        {
+          "name": "张玉成",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=sX0m6yaP8poRms1UWoIXgA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "4a44aea53f98f3e96609d121b07f5885ec2c6c99"
+        },
+        {
+          "name": "赵凤起*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=2U7x6UoMlRQ=&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "3b54608f66d4f02f0afbfddd9573ca257eca9278"
+        },
+        {
+          "name": "周杰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Ylx3I7C-tUK9!ZY9v3d1Yw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "2c5250c71542091a4464076f9d1844bf0a050d2c"
+        },
+        {
+          "name": "周伟良",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=wXc5BE4eZcRG4R5QcLKlkQ==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "db72f4040044b80e502a0a99c2711cc819c96b8d"
+        },
+        {
+          "name": "朱俊武",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=p1GW3ruuC0uYB2Dxk6p-HA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "dac20bf56f1e77a3b8b1dc5650006060d44c8ab2"
+        },
+        {
+          "name": "朱卫华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=mwJMHkQyO0VRTWOXvrxY6Q==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "2282e31a3200a4da89f6fc0a80bdb02b656dcbd8"
+        },
+        {
+          "name": "朱绪飞",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=QvVxV017qqaD7WMgeiD7rQ==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": true,
+          "key": "203ebb1178495520cf60834ae0240371bbae8e32"
+        },
+        {
+          "name": "卑凤利",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=iduhv09X4VeT2wqO35cKlw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "791bd2b81e2536b53010fe9161032ed8908a5862"
+        },
+        {
+          "name": "代保湖",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=qA5xqtju1UzgVCcxnlJnow==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "6b90dc0eff7727f961d8639271b95ed5f00390e1"
+        },
+        {
+          "name": "付良威",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=BubJYzK-xHg4vyTWkSzzeA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "d2ba591cedd939ae33f958538d1e29ba3409c132"
+        },
+        {
+          "name": "顾志明",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=tAF8zGkRG5H2JIRimetGRw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "81c7a10bc16970263a7851eae3de14925be20edc"
+        },
+        {
+          "name": "郭秋卜",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=HnlgNKt!ZC98ChnYoJ8L!Q==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "dbe1d2d27d11c488809da749b33a5bddf160b6b3"
+        },
+        {
+          "name": "韩爱军",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=8rm1dQWXzVNObFQsfimHcw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "62cb866e4ddcc2213d5075af9fb85d47c5427ee0"
+        },
+        {
+          "name": "何晨露",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ng4y3lN!KIVFxhQlC6qJRA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "27786055c3c6746d9255a75316afaa3359962b0a"
+        },
+        {
+          "name": "何旭",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=MfsQpE1fQZD9al3JKnK-XA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "05ba9bc250e5807e349eb82a7290ad9a5b87f7d3"
+        },
+        {
+          "name": "雷武",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Xh3WnFTVnGA5vYMFTE4Y0Q==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "a82357e293d7ae31a5f4b780a3e86cd432b1f41c"
+        },
+        {
+          "name": "李峰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=oYVhCFcEIgYTusE1L91Gjw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "9a2e0a8e275ed14febf09feb6760c7e779fc1001"
+        },
+        {
+          "name": "李平云",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=pH7nqr-kKD2Pqm-7eMieLg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "e894b2e43f4f785c4092898cb11e4fda9f1071ff"
+        },
+        {
+          "name": "李世影",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=T1II0ocuJtW2eJCvuvzrCw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "84941ff4bb0dd6df948b0718586c2a594296f766"
+        },
+        {
+          "name": "林雪梅",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=xk3PNoVlC0DzFHTx7T6Eeg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "7da7831ab5bc07a901d32941c52e6d08832a32dd"
+        },
+        {
+          "name": "刘彦",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=WIRWwoYcPqFgukf0DPD0Kg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "8c255bcabb5c24b723885f06183af55f8e25a0be"
+        },
+        {
+          "name": "王彬彬",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=xp3wXKTLxiKF77zkRZcw3Q==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "38620810bcb11c21e84c0e942057920e9d5d25db"
+        },
+        {
+          "name": "王苏炜",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ZfjMo!1L0y2SxC!aBfrXng==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "f141407058c44dcbdb6c0b5d68db729691912482"
+        },
+        {
+          "name": "夏明珠",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=I6hJJSH8omr7FmXTRlcXww==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "4d894a34ab91f062a241dfe15b52b31861be8404"
+        },
+        {
+          "name": "肖乐勤",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=tSWGcyx7s0yIeP1AalGTMA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "e703e964794dfce42a22f32bee6a6c82cb5c5da5"
+        },
+        {
+          "name": "肖磊",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4hBhVtsY!1LhDqUaX!2FhQ==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "70b44e0764ef3b34992786d09d1a7a4cc60e815f"
+        },
+        {
+          "name": "徐徐",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=8vxGdfzdpGeUlvnNcPXNmw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "f5fdef4085c5d0820b3d403d48b33375c59420f1"
+        },
+        {
+          "name": "徐勇",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=zWpf0csiRa!ni1AIv8aW6A==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "baaf3d44ada2f715fa35bca0ebf53ce2df06831e"
+        },
+        {
+          "name": "杨勇",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=cRTsZAgM-RWotU6onX3HNw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "cacfc56977bd38ae3beb066269e6b90438c9b434"
+        },
+        {
+          "name": "姚博文",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Q4r6SWA6zsq!iTyHZHxC0Q==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "86abd1578640b8b58b327169b994e0f0652b296c"
+        },
+        {
+          "name": "叶明泉",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=KmCffBzylaILSv1CZhiJPw==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "140f590cac1405499d3a48ca773fbfe8cc825e8f"
+        },
+        {
+          "name": "应三九",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=CsyzxgcckXbMnfVCMl9gKA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "cce69f480b83cd5fc371fd699216af153537160b"
+        },
+        {
+          "name": "应宗荣",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=jQy-13!PB67QkaOshDBjwg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "6fdd4ddf41fa6b869391f62203606a653a6acf28"
+        },
+        {
+          "name": "张树鹏",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=aOLfNYMUycnRvmLRT1dJdg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "f093bf5bcf3e5c26c388b58f76c08c9faaa75dfa"
+        },
+        {
+          "name": "赵梓含",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=TPY!9nB7j4Isiz5Q3GJf5Q==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "312271ac4300ad134b2b0a4c87c157d0c13ba201"
+        },
+        {
+          "name": "郑文芳",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=cX6tX0lpypYHquh7gQauLA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "5ff9f9ae6dadb60bd5d796314eb65fcf571ccc9b"
+        },
+        {
+          "name": "周昊",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=hdsJA-gj93rGEZikpDjNoQ==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "fb871df88bc9835215f34a67a983a09db9c1893a"
+        },
+        {
+          "name": "周翔",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=5qY3zHV6D-59CZoPhB9ckA==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc=",
+          "doctoral": false,
+          "key": "5e87338abf08888670d96b340d0bbe10b1d11665"
+        }
+      ]
+    },
+    {
+      "department": "化学与化工学院",
+      "discipline": "0807 动力工程及工程热物理",
+      "supervisors": [
+        {
+          "name": "陈迁乔",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=kxSS5jmFbIyKBfPc6GKKvg==&yxsh=qhqLLOOo0FI=&zydm=u-GOwJzKyJo=",
+          "doctoral": false,
+          "key": "9f3523414f811c0348ff28a373d7d16b099e0f9b"
+        }
+      ]
+    },
+    {
+      "department": "化学与化工学院",
+      "discipline": "0817 化学工程与技术",
+      "supervisors": [
+        {
+          "name": "暴欣",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=AZlDR!GUbtEcXab1LRA0qA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "60dec9314484d7297c00d736bfb401482f6ae677"
+        },
+        {
+          "name": "蔡春",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=uuHULC5ICrZk7n2jggyAYQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "8e551a9c80100ebb4a530cfec11ca1f0ea38f9e2"
+        },
+        {
+          "name": "陈春涛",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=R9cT9C2l6NTM5A8Rwttrfw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "88f9d75372364079011d6fe2670460e0835ea1de"
+        },
+        {
+          "name": "陈群*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=9lMpcxQH11Y=&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "61ca0382188c9da9dfc89b457180c82b18a248e3"
+        },
+        {
+          "name": "陈胜",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Wbd7ffGzSfQYFq5DKZGiRg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "ccdefb3026d5f37196448aa4cb6fedf34d2f9cd8"
+        },
+        {
+          "name": "程广斌",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=skoBe7XJ5AdW5QP!9pLmow==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "99c4665951d50bc24721665015fc99ef7ca29c58"
+        },
+        {
+          "name": "程鹤",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=vmri-NUgtp!ggVvO4c!c9w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "3d26c5d4bc44dfccc1b630b1e9e1904a14280680"
+        },
+        {
+          "name": "崔朋飞",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=XGH0u-E1jU4mxhShTCno6Q==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "a1a4a2ae772de4a1f116322058c466ef94825871"
+        },
+        {
+          "name": "狄俊",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!zkAM9DQyHqAi1WQp81CgQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "16bbb29dd3fd5175b2ab052796f472b475a52008"
+        },
+        {
+          "name": "丁杰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=xkoLHm7xqOtPRpugQc6Bkg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "8bf1ea201b9ce9923fc7e87aa12003b914b8412f"
+        },
+        {
+          "name": "丁亚军",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=NxeyVSNRdO4Lj3LkMIc1Dg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "f4be7c9c7871a8fea3eb520e525068a6d1248a31"
+        },
+        {
+          "name": "董伟",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!vr7!m3JFtjlfo3J93XLlw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "f64cc2b33403ca1bb371ec444cf424add1079cc2"
+        },
+        {
+          "name": "堵平",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=LzBYzCItFotoRVMcmRvB9g==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "62e2e431b9731f1214c5567adf735d6726b2e542"
+        },
+        {
+          "name": "房建国",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Wxgm52-lgRaGYAvfirlvIw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "00f921ce308afc26bb384f6dfd3e1c5babc8e35d"
+        },
+        {
+          "name": "冯章启",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=y8fnOHryYQX!KkyDg!uNDw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "be0df79c81144a6fce62c025845a8cf3ab10e4c5"
+        },
+        {
+          "name": "付永胜",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=yn8zEOKrFPngUoNogUQOBA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "f50443a1714c22039c27441b7e1d5e3be6cc174b"
+        },
+        {
+          "name": "贡雪东",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=SOnVvq35xT2egqdCHdiY-w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "f8943370d413b8bab175a0f28096dda7e4806612"
+        },
+        {
+          "name": "郭效德",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=0sRVGj00fa2uzplCQwXyng==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "cffaafe03a03357b45ad73465d3a379cf90d4583"
+        },
+        {
+          "name": "韩巧凤",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=jxP1am!4iEzMB7Ig5IWDbQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "71c444c12ae66b17a38a9cb8d8dcb9c64492b66c"
+        },
+        {
+          "name": "郝嘎子",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=SNiu5ljfL-8KmnbC09nEdw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "08f5e95a3c95eb46a64140eb8235e9431552f17d"
+        },
+        {
+          "name": "何卫东",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=HphMY4FtYzdhE4bpzCHS-w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "a63bfc014d99bb85f143531153c543cecab0a21a"
+        },
+        {
+          "name": "何英",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bRCq56-dSgWr6Fy7gxmJXA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "5bf1a875a4ac267b7b631c3367b5a63416f6f659"
+        },
+        {
+          "name": "侯静",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=WAc2fJQR-TIMNMJg5DYRIg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "912658d3330ea319ebed2e1f2a21cc2ab45eb457"
+        },
+        {
+          "name": "侯振",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=LhxXjzDHE2K2K0YEjvrHaA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "b6411d376498fe97c2b26fb9803200f5dacf496c"
+        },
+        {
+          "name": "胡炳成",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=V-mtSKAvaJxGccThAg5DCA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "21c7dcfd9395b9fcb0ce1f22d8be90a9d3ad34c9"
+        },
+        {
+          "name": "胡玉冰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=8d0J6aWHGliIJf76sjRvYA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "3ef63adc81d815b942c3267b04265be455d0db7b"
+        },
+        {
+          "name": "贾红兵",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4Y!e4F7Cu0qlxznsVba8BA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "b82f33e9477c31d1b3965328127dc9805fdd6476"
+        },
+        {
+          "name": "贾旭",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=tgT0gXvZ2lVkLgAuT4Vylw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "d1c2e8ee6dbb905ec5a6db4ba6ea9de7761acce1"
+        },
+        {
+          "name": "江晓红",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=uu3s5WQYPmgVi5XEBH1-aQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "e5e81db5ef657c4f30bc2a51a125a64a818dafba"
+        },
+        {
+          "name": "姜标*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=DPPPBYAu84A=&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "ec572131187174b9e276999bf97f654fe01966d8"
+        },
+        {
+          "name": "姜超",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=cRybVvcokvXb0ZxxNGJCDg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "472691b949e768bd69aa033626ce8206e94fd7f3"
+        },
+        {
+          "name": "姜炜",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=UrCfSUzyI7KSbE4VJdKSnw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "af0ae033b07cf4028a943e9f1b6d58947f6d1e3a"
+        },
+        {
+          "name": "雷武",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Xh3WnFTVnGA5vYMFTE4Y0Q==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "aadf01ce4a522502320b4bfac316debc2b912805"
+        },
+        {
+          "name": "李斌栋",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=oN4BFnTjS!58Qb4i-KrU-A==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "f943f754b5175e8358d507d0b2391c2789c988ad"
+        },
+        {
+          "name": "李峰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=oYVhCFcEIgYTusE1L91Gjw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "75f0d90842a83fe254eb63839925f75904ed0115"
+        },
+        {
+          "name": "李伟*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=F0NZFuhogZW-t9-hSiT99A==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "38b71ab66bc1aab8b3522eb228f522947b319ca6"
+        },
+        {
+          "name": "李艳春",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=72BvXJeqWpOpNmvCpsxybg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "ded34917a91975622389f9772e9cbf461382dc67"
+        },
+        {
+          "name": "梁广*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=mzut8Wm7yII=&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "c722835647342945a9ba15f3e4172bd5df6c3aef"
+        },
+        {
+          "name": "廖昕",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=TjHHU-bTPgQwgUNPqRwtqw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "3f7525992214fff889930be39aa61899c3f28a0f"
+        },
+        {
+          "name": "林秋汉",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=C1fuR12jOoAA8HVzKkqIjg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "874b76630ff9ca5ddfe8bbf829bcc136f70774d7"
+        },
+        {
+          "name": "蔺向阳",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=dbJv98dScQVTHnM!qVxIWA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "3a4751e7986ff5b4651caa64346b730325d05039"
+        },
+        {
+          "name": "刘伯阳",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=sUlt8HZ!y3Nv8p2vGxROdw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "0b70213e7d5ddb4aa2a10e36dfee5616b018fa49"
+        },
+        {
+          "name": "刘大斌",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=CQA0wDVvP7XfA1KB7PCBUg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "ecd513b2ef59ae8b6a1f62061e6703ffad247485"
+        },
+        {
+          "name": "刘贵高",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=eTs!IXFm1C5SmjPr4aO6!g==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "8e784b7e78d5e33314737fca811a470d296035bb"
+        },
+        {
+          "name": "刘杰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!B!ooJ8JE!VHZPF4Jaumsw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "31331bc258eeb318e1cc8213db8fd4eb1e5f0a94"
+        },
+        {
+          "name": "刘志涛",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4bCsWZHL!YPklj4Yjm-8Zw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "3a48d59bcca055264d21eefb777b30fdf9a04b11"
+        },
+        {
+          "name": "陆国平",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=FB9Am3zMud6J5bIXoc57mw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "e04fd7978d05f90d6b9b2e490fcfba53131abfcf"
+        },
+        {
+          "name": "陆明",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=-e2kd2P9oACRWrYjdFpdfg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "436f6adcbdfcdf3e2fe660832dcfc46188075444"
+        },
+        {
+          "name": "罗军",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=7!!USQRg!yYSlHz9epcEKw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "988692502246e9f3c05a3e546b99d9b1288f0e95"
+        },
+        {
+          "name": "马晋超",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=9ObLzuQ2UvFexCCVfVsu6g==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "e2a2bb2f067f0be3fd255115a03a8d7b2c9cc9ad"
+        },
+        {
+          "name": "马卫华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=n8Vr0oaNjm!ggPxQ6OoV3Q==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "5c21243e095e9f119b1564d8715903a6b38f21ae"
+        },
+        {
+          "name": "南风强",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=RFVhiRmPkVQOlnDpV8GxOg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "a7aa6ee9a2c15d88b712eb1fce269d8c6a3515d8"
+        },
+        {
+          "name": "彭新华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=aXuqOdIO9ChnECOu3QNiVw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "cbc9edab9a975007d909e1d093f4d0caad036ded"
+        },
+        {
+          "name": "钱华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=-NXvxV0TOo01Aq98NSixQA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "1a235e2329af916b8a2049f39601ffea366a2b92"
+        },
+        {
+          "name": "曲虹霞",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=SVf4BHrmBajUmBmxUadAeA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "0860d7590f8220c9e6151b777b5c6fc63231cac8"
+        },
+        {
+          "name": "任克维",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=7VWc3wiwcwQC8vyxrH401w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "bc621e808e888c4d6142c30ea68d71857d9e6642"
+        },
+        {
+          "name": "尚露",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=PRu5jp!C6we90IDnG1IePQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "2c5b010589778271f9971b70511601acb73d7ceb"
+        },
+        {
+          "name": "沈锦优",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=mG3rT!RpaDAhJh0dY7qWzA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "50a344130c0f91f733d5a7fca995ba2bee4d78bf"
+        },
+        {
+          "name": "沈瑞琪",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ustbEzP0wDej7vTBiVQaEg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "15468d7028dfaf720d85dd0acbb79195f6b6c190"
+        },
+        {
+          "name": "宋晔",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=iyk!o930CbUX550z2XOsag==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "4b19620e3207d921b4b0f2421418d330a4d009f1"
+        },
+        {
+          "name": "孙呈郭",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=0lyfYC2x9ovxvMXUpS4jdw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "e0c5cc7843524effcf271695e0453b3487b21c8a"
+        },
+        {
+          "name": "孙东平",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=agvHEy3inNgHKy5WuJ7Vjw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "c70d78391e952ce6f49f6d934334b58c849b12ff"
+        },
+        {
+          "name": "孙敬文",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=QcpAOaI2sQ-iQTYTys6NCg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "1e039df6e985c9b0194c402a3d10bfdc36861661"
+        },
+        {
+          "name": "谈玲华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Mudt59opqCTurTq5rHFIuQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "d10e879971bfab698c646ec76dbbce2c27435776"
+        },
+        {
+          "name": "汤永兴",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=9d314hVL3rNsfgrT4w9qFA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "3e01f5e475d19326de7993c3c653164724cc29dd"
+        },
+        {
+          "name": "田立娇",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Tqo4De!zS45DsBRFDIuQ8g==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "c4055d06ec729d02593ca614562470bd084b9ebc"
+        },
+        {
+          "name": "王彬彬",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=xp3wXKTLxiKF77zkRZcw3Q==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "1e11700de216a51a1bddeba77ab4e9b30f3584a9"
+        },
+        {
+          "name": "王伯良",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=7Ha4YDm!aipJFbMRpfI6TQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "d0b2cbdbb14e7de43c3f1a2bd3eba32ec7dd1208"
+        },
+        {
+          "name": "王定海",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=6sGYSchJKV2mQrk19VMvvA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "69f0159649cd4eadffcb83bfaeb3c52fc22282f9"
+        },
+        {
+          "name": "王风贺",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=H7hDZWjqC0cZubw5eGg2Lg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "07b871d4d5215d0b5e7720f7458c256ee9a50d09"
+        },
+        {
+          "name": "王鹏程",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=NXjRPd!ZhydI674cgPvMKg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "d11248dc3b0ade0962fd9dfd81e9281d6ad5fe73"
+        },
+        {
+          "name": "王物铟",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bq4RO3tiOf1zKc90VLmsTA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "c9d6a8a3c5c0ff1e866ac6a7bdd347163ff24efa"
+        },
+        {
+          "name": "魏晓安",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=3htGz3UGEiNFrHEt2GuWxQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "6b88777acf7927ed8ca15d9d98b83b2d02529ff4"
+        },
+        {
+          "name": "夏明珠",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=I6hJJSH8omr7FmXTRlcXww==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "5570b5e0f95f7e3d9e3d754fe95689c48eff5c4d"
+        },
+        {
+          "name": "肖正刚",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=DsphPTnxfdkR1ixkrxQH2w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "122fbd5673e64235986fd303513ce1f980c1031c"
+        },
+        {
+          "name": "熊攀",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=RXx2q9jNkOYpD5MOsqUmmw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "a3a0afb59153c91c9fa69e9eb92bd03b80510b05"
+        },
+        {
+          "name": "徐森",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Gzs76Xl!CkdVuHmT3NQGPw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "44bb4cb02c684d1511e9dfee93795e805f60d22a"
+        },
+        {
+          "name": "徐勇",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=zWpf0csiRa!ni1AIv8aW6A==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "c50d7e27551157511eb7abb8e4f278675b9dc8c8"
+        },
+        {
+          "name": "许兴友*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=UraRvHGS7ro=&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "3fdea9c4852c0f28b38c58afe857e676d6ad4aec"
+        },
+        {
+          "name": "许元刚",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=owrC1gGuw9b2QFvFUGufkw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "229312d40e32f64413169b94af2209bb969b8973"
+        },
+        {
+          "name": "薛亮",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=1hgnqgqiuGbYEo2jQmCYkg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "d00a70bc29c0da752709b8de4cadc39638ff423f"
+        },
+        {
+          "name": "杨超*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Y9cC7Xa!fnQ=&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "e3f3465deb90bef2165a9c1fd70522d19ebb5a77"
+        },
+        {
+          "name": "杨红伟",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=pA1kdjBP6U9MkLBcDleHxg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "d697bc74b54e7ac04d5faab40be3a411b4c84cc7"
+        },
+        {
+          "name": "杨加志",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=MjWNdYuLeILTYdtmugm-iA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "2e14c83db4561a48e067630b409e43d80c22b871"
+        },
+        {
+          "name": "叶志文",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=09lpbfJEvF6OFqwVbioH!w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "890da2c6a9ec7ddc0e880a34cb0310b3c4ddfd8c"
+        },
+        {
+          "name": "易文斌",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=UCfL8Z0Szt3MCaAPSFskVg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "13bc2ea08af7a01975e99d033c74fefce1601873"
+        },
+        {
+          "name": "易镇鑫",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=VyMZOuxZqYYfPyxSLuK9Sw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "2fef7697aca335843b60a2e053cb806e940c7371"
+        },
+        {
+          "name": "詹乐武",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ZcM2!rUslHGpK4ktVcpeSw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "59948578b744f9336be64354df4e42fa7e7f2dd4"
+        },
+        {
+          "name": "张丁",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=haVX!FMvQaTejgMnKUTbSw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "8fd0616dbb793c35235e8c0ea9754cf3aa4afbe4"
+        },
+        {
+          "name": "张根",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=oEOTpA6STKAgKc0CEsoH0A==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "78ad6366adeeffffaa1ddddaac2321bdd3157b72"
+        },
+        {
+          "name": "张光普",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=g7QFz5dWnx3hIaWF7Nr-xA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "2f6ecbcbd6ee15a991d233eb838705e9eb830d87"
+        },
+        {
+          "name": "张静",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=g5Lqb9yzdnNXPcRGfly-AQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "775dbe35cbdfbb6e21ff345ab9682e3c038f1fb6"
+        },
+        {
+          "name": "张琳",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!ijoH0BHLd7kxZVvktU6Rw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "5548ddd482809d40dfb4b323242a7f57076ef097"
+        },
+        {
+          "name": "张庆华*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=VT9-hlOo17w=&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "d2c8a787c5a048276b7f6cd0f3304f58160a2287"
+        },
+        {
+          "name": "张舒乐",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=VXSv4K6Fgpf5BljGkyh!SA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "1184eb147f2b9fa439b0a4f79e55216a8247029a"
+        },
+        {
+          "name": "张伟",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=6gUJbPm1YRtRiqIJINPovw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "68f5c73dfe42118630f81dde812a2454c5851881"
+        },
+        {
+          "name": "张文超",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=3RDGdicLMJYS-FBLd4Gdvw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "77f6a7d648654563b2747922c0223000a7245102"
+        },
+        {
+          "name": "张文全*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=kE01Q0RqHN4zD!qiOLRPUw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "2990cb2abb9e2d6c1a3baa4f03c92ba70aedce2c"
+        },
+        {
+          "name": "张文耀",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=yTmB!5l1qGF93LHqQ!UvIQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "6c9310a1377f1089cb7f35a8257ea79ec8a37386"
+        },
+        {
+          "name": "张玉成",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=sX0m6yaP8poRms1UWoIXgA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "e46aebbf22301719fd96cb2a0c544c9d7cda89de"
+        },
+        {
+          "name": "章冲",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=0hl!Bxe6nDIrhjYfnSOKIw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "85a280278946fc921211c73ad8ec3d1e6dbf78cd"
+        },
+        {
+          "name": "赵健",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=N!TCHme-o46G89gM3aO3Hg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "4f04894f51c0e0ff5f7775dfd665107dc9c3dc2e"
+        },
+        {
+          "name": "钟秦",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=z6mv2zBYHZolTUAp6laGhA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "7c325fbeb764f8eb54c2fdbf794fd110ebee5446"
+        },
+        {
+          "name": "周昊",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=hdsJA-gj93rGEZikpDjNoQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "01bd7bd99f4bc4f7b38c649a58b6cf9f2934320b"
+        },
+        {
+          "name": "周杰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Ylx3I7C-tUK9!ZY9v3d1Yw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "0a43cb445b9dbb70634fe3e44dbe83a7d5fa0e47"
+        },
+        {
+          "name": "周敏",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=st!4jJD3XS-bx!eKi6oOIg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "d6c38c792f77d51b1713e8fed0436a6a5f3d3b58"
+        },
+        {
+          "name": "周伟良",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=wXc5BE4eZcRG4R5QcLKlkQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "04944a42cd060d1a42c2e17ad83905e65643d71f"
+        },
+        {
+          "name": "朱俊武",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=p1GW3ruuC0uYB2Dxk6p-HA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "4a7d4beb43e3fe196fc30b798307778f8cbf095a"
+        },
+        {
+          "name": "朱隆懿",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=2YiHSL9YMHl5E-z06zgnMA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "2af657d161cd6c2c2c7d31c357a082e6c2d90c49"
+        },
+        {
+          "name": "朱朋",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=vhqloZ5jd0fPvH2bII22sQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "70ff7603ea68f66f36eca17e98a38607529141bf"
+        },
+        {
+          "name": "朱腾龙",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=0uGvf3hBsncsOG6stfSTmQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "c1305c96cac59bbc960ae5fdffe86ab609f42f46"
+        },
+        {
+          "name": "朱卫华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=mwJMHkQyO0VRTWOXvrxY6Q==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "ec1c24219a278a7ae95d5be59a0e9dbb825ffe09"
+        },
+        {
+          "name": "朱绪飞",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=QvVxV017qqaD7WMgeiD7rQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": true,
+          "key": "da0c791131517739f8a7fb78e32c04fda99a19b9"
+        },
+        {
+          "name": "卑凤利",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=iduhv09X4VeT2wqO35cKlw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "704054d9f4711df0cc9ac87e256dc76aacd18aa4"
+        },
+        {
+          "name": "陈令",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ACxCAkSx!Nof0E0dLwmHcg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "c12dec39afcba75d1e0a6750ff253fa288e7aadb"
+        },
+        {
+          "name": "陈迁乔",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=kxSS5jmFbIyKBfPc6GKKvg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "331d6711a2ead46ab8d441b5ec9c28c86d2cfa10"
+        },
+        {
+          "name": "陈涛",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=5SoGpopuxsVtE3jagmMC7A==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "ad764e05bc79895dbb730c5facc2c6faf38a335e"
+        },
+        {
+          "name": "董伟",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!vr7!m3JFtjlfo3J93XLlw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "f64cc2b33403ca1bb371ec444cf424add1079cc2"
+        },
+        {
+          "name": "董振",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=LUWY7OVXNfw0urZB983TFA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "d399c22a3bab205adf8620a2f4093806cbd33bfe"
+        },
+        {
+          "name": "杜杨",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=oje9Iiq0Tnkm8qq8VjnGwg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "0b60b82de62e0d13d8ae4ef1384ffc8c137ac7e7"
+        },
+        {
+          "name": "范扬",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=64TDNQDkWrXfOc3a0je8XA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "1ba043c68e79cdf1110848119989e862eb4e0e0a"
+        },
+        {
+          "name": "高超",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=dbDEbA1yH6YFmnSD8A1lqQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "4be6bd99e021409749399e4d3712408cfc29be31"
+        },
+        {
+          "name": "高如如",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=zAvtT!Ry4-d4Eqi3HYu7JQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "f6ed088fe2afec988edf509e9de5bf29c78901ad"
+        },
+        {
+          "name": "高媛",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=8G9aPtR0MaUEeg0FXvKrVw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "8678175e49f7f0205ee868e3c3534053172ae418"
+        },
+        {
+          "name": "关华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=yx980pjG0SeXBqfD6tSS4A==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "ed71b9c0d0198792cfdfc2d57f769d1362840bed"
+        },
+        {
+          "name": "胡艳",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=yn3a9a0D8vhj5XkSIvWL6g==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "4cf5897fcaa45e7b72c12201e3d1101e00721386"
+        },
+        {
+          "name": "黄伟",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Na6WRsfRT74Fejvs!DgMjA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "ad22ca8d65689dd86206b8e962603c25e50188cc"
+        },
+        {
+          "name": "纪红峰 *",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Cla0P3qsb3oKkDaNAYkNjA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "9978355250d0e283cdd583964f3195d6d9bbae17"
+        },
+        {
+          "name": "菅晓霞",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=OtEWomLWDc3OuuLKq6Gubg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "ed8186e2cb0a3d615a04eaec7840a7ab4c909edf"
+        },
+        {
+          "name": "蒋绿齐",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=uRPL0mv3uEnWOru16o2aaw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "20e0594ece2c9ebf719fcdcea15180a25a8028fd"
+        },
+        {
+          "name": "李晨森",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=lfTHof4r7Td0OjHmh!SJ7g==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "5a60f9f7f0293c8cddb70f7ac532fba1d764fd93"
+        },
+        {
+          "name": "李亚宁",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=v6CUAE-vEO23nDXB-ajeFA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "866bb128fd0d80d55773abfb894e4e991938bf61"
+        },
+        {
+          "name": "李燕",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4d1Z6BNRR8kjdPeG59G21Q==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "0a7bfd8ed90c236b30f30e556487be3f1caabb49"
+        },
+        {
+          "name": "刘雨季",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Z09xRMVnuyrIZRTeTsDxnw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "dd2c045de936d8f553adabd01a57edc323428c91"
+        },
+        {
+          "name": "娄悦",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=SkG855FAmKykcqc!3XN!Nw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "fa4ead0b4a9a9fcae1fd005f01bed8a1bd577545"
+        },
+        {
+          "name": "卢颖洪",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=OZItq0ph42LyL0K8ztOWPQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "232051347cdc3b27838df2a4ea3265d75927a8ea"
+        },
+        {
+          "name": "马宏飞",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=qhWmwr63pjbdsOL52Hc-wg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "6995868643983fd23854455f45c39c368b4678ce"
+        },
+        {
+          "name": "潘峰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=6LMF4!I4d-mLcO-AailfKA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "6c6d5038a8c6a2743a193c7db6576e1e735ab0f3"
+        },
+        {
+          "name": "彭琛琛",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=aisfU9eODBPsF2WGDi5N0w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "b0f4df8708008f5ab7623560146c2297cd722a5a"
+        },
+        {
+          "name": "苏剑",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Mks0kfoQSn4wJc4bZiSHvQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "e78624f124e1622c6d1bfa7ca25ef557b6fb4888"
+        },
+        {
+          "name": "唐杰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=6xIhHPT2JLB6vcj0lP07Qg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "dff9dcf26b44b83b34e89aa912be31ca255810c5"
+        },
+        {
+          "name": "王传金",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=DIFwgEJr5rRw2UHYLxK47w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "200ab40ad4453808f15439927c34d4b35082fac1"
+        },
+        {
+          "name": "王娟",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=PvSAPyz7l5neqFk-KgJwjA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "0c7adfdf640ad29a1610da47a84fa467bc3d6d4b"
+        },
+        {
+          "name": "王苏炜",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ZfjMo!1L0y2SxC!aBfrXng==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "2a55d85b716f39bc05a941d0aaf5b9805d27beab"
+        },
+        {
+          "name": "卫延安",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Jmqep05ZwkoyiyA!-RKB6w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "181a1ec6ec884f1c0d4b0f7df85dcd7604d35b28"
+        },
+        {
+          "name": "吴立志",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=xo81SvxvOUwkg!IZ8fZAtg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "9e2f243c71636bb844a44c23b23561f039451ae3"
+        },
+        {
+          "name": "吴星亮",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=U4cntrU9qCnR2bHLjSaOtQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "21d2a442d894e78edc607df92017c8f53fcc7f8e"
+        },
+        {
+          "name": "肖磊",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4hBhVtsY!1LhDqUaX!2FhQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "c530fce1f1cd993bd974161022443e77edc3684e"
+        },
+        {
+          "name": "邢晓东",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=b69SlnFaAnx11!kPkG3KhA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "c4b19635825a02b37b46ac978fe13e61ac27f321"
+        },
+        {
+          "name": "徐晨*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=YmN3-cGcnnxJbstNEOaIWg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "49d5ec0ba7815ebc358b66c2aba89380b4f31a5c"
+        },
+        {
+          "name": "徐枭",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=MV148LRANtuyZh!1uDY4XQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "480158d2dd1f5891a6e139345a487c61ec33bbc2"
+        },
+        {
+          "name": "徐徐",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=8vxGdfzdpGeUlvnNcPXNmw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "95ed0692c0451a77a315e079712985b7d629a10e"
+        },
+        {
+          "name": "许冰清",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=muaJHIYOaVtTPWd-8xrdow==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "de17ddddae21a4614cd91b3ad5986b39f5b5ea78"
+        },
+        {
+          "name": "严敏敏",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=A!4VGbDVMBA04SsoO1KFfw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "e9275e6922846147dfa94dd1ec7646d6a47f7000"
+        },
+        {
+          "name": "杨加志",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=MjWNdYuLeILTYdtmugm-iA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "2e14c83db4561a48e067630b409e43d80c22b871"
+        },
+        {
+          "name": "杨勇",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=cRTsZAgM-RWotU6onX3HNw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "992ee6da98c6231ec7925b65f1c49e0253cd8000"
+        },
+        {
+          "name": "叶家海",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=PmNFjwIzDmHKYWefO-m2OA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "fd7d1a50c4407d0a3ec9f90e637be91d107aa2e6"
+        },
+        {
+          "name": "叶迎华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=nkrgDkhL1Oblc064kF0VQw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "4e21d056934b6814bb4bb138fac43575f7009624"
+        },
+        {
+          "name": "应三九",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=CsyzxgcckXbMnfVCMl9gKA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "5437981e746a16c173e5d2e29f798b86379d0d7a"
+        },
+        {
+          "name": "应宗荣",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=jQy-13!PB67QkaOshDBjwg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "89ec1e40e98a1529c16ee827512472e38a4c03f5"
+        },
+        {
+          "name": "于琼",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=8d-ix1zTReGqgGmobr3qqQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "1c18d3a405e534261963207b60ded7a65df8718d"
+        },
+        {
+          "name": "俞春培",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=svoCW6zGVnK3ML4O!!tYyg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "ca1d67f50e1056f5e32f109cfbee48968fa484bc"
+        },
+        {
+          "name": "俞马宏",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=NCVlXQWWw5KuwGeoxc9e2Q==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "c0dc1850eb110707040eb8236a432784ae5ebabc"
+        },
+        {
+          "name": "张蕾",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=WR-eGeRTf1LMbJ1nECKwEQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "2a74d9c526bec634bbe72ce231c5426ab89490f0"
+        },
+        {
+          "name": "张树鹏",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=aOLfNYMUycnRvmLRT1dJdg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "b9bbae555b55d7baa6b3e668dcc98aacc5df76c2"
+        },
+        {
+          "name": "张晓鹏",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=nhAijdW3oSNGi2EzRzJZXw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "aa1fadaacbd5b54f2c002ff46b26455e725d477c"
+        },
+        {
+          "name": "张宇",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Fyt5o0dFVfad0tMynuOMGg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "697afdd088a7586327b0485948758d5481fabb19"
+        },
+        {
+          "name": "赵晓蕾",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=KZx8COVzclZ7vQVFynBiyg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "cdcc87b4b00da0290946f1de044e416128d22edd"
+        },
+        {
+          "name": "周宝晶",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=eeseTkxYqS!337KUyJatHQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "ea8398480a165602f00fd2ea0dca4126689e661d"
+        },
+        {
+          "name": "周彬",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=HnGA4JosL0MjQWhHae6pyA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "fa82111320e8bf13523825c3b1722f44138ef04a"
+        },
+        {
+          "name": "周吕",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=vIKZ-17diU7zmmhzkiJ9Ow==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "7be6431df62bd23fee406f2f03ffa6432e74bb98"
+        },
+        {
+          "name": "周翔",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=5qY3zHV6D-59CZoPhB9ckA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "56b7377625acf8e93880fb346513bb68f6d28595"
+        },
+        {
+          "name": "周新利",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=LhBN3sbFIoNOKtUVvHoSCQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "9efa988ba29d7fe08adc69bd524f01497f2c2c36"
+        },
+        {
+          "name": "朱晨光",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=xzbKcqMXGhJs!CS4--1j4w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8=",
+          "doctoral": false,
+          "key": "3227b7e95d1479f02726198ec61a8e242f496caa"
+        }
+      ]
+    },
+    {
+      "department": "化学与化工学院",
+      "discipline": "0826 兵器科学与技术",
+      "supervisors": [
+        {
+          "name": "陈厚和",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=WcCVoqi98gkSuLAKGyXThw==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "e8c2a939f989965c377721c9ad6c0352450124e8"
+        },
+        {
+          "name": "关华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=yx980pjG0SeXBqfD6tSS4A==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "65fa706f405c9a901cfb9d2cffc600e91776d726"
+        },
+        {
+          "name": "任炜*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=AFpXnQiSzT40GNmEC7HpOw==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "03124766baabb31fca52e48216df644249c7e4fe"
+        },
+        {
+          "name": "沈瑞琪",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ustbEzP0wDej7vTBiVQaEg==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "15f09a28e75bdcde25eae3493abda7358a349bb4"
+        },
+        {
+          "name": "吴立志",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=xo81SvxvOUwkg!IZ8fZAtg==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "c9934914b13e5df5aa5e07113035ded061597dd7"
+        },
+        {
+          "name": "先明春*",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=F0NZFuhogZVN1LT4F5W5lw==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "02377fc8364b63e0fe5fc968128bb9084b40feb4"
+        },
+        {
+          "name": "许建兵",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=uN9!i3yXvvAWnlwTczdVFw==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "65752a84dca9874310478814c584eb3bce4655ac"
+        },
+        {
+          "name": "叶迎华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=nkrgDkhL1Oblc064kF0VQw==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "734f7346c2fa4c61bd5dcaeb70ca922be30f2f81"
+        },
+        {
+          "name": "张琳",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!ijoH0BHLd7kxZVvktU6Rw==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "19aec982db33a3d257abe2051b8dc4e92311f6a1"
+        },
+        {
+          "name": "张伟",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=6gUJbPm1YRtRiqIJINPovw==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "01830dca9a333f7ff887d6f19233e975236cbc4e"
+        },
+        {
+          "name": "张文超",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=3RDGdicLMJYS-FBLd4Gdvw==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "8ff0a7ceb4cb73fccd0bbfc69e841a3924eb4b9a"
+        },
+        {
+          "name": "周彬",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=HnGA4JosL0MjQWhHae6pyA==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "22efd0b0d060ff43ed24fc02a2167dd502f0bf22"
+        },
+        {
+          "name": "朱晨光",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=xzbKcqMXGhJs!CS4--1j4w==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "9792098d6b49d874f247eb87dc774edf8fb660b0"
+        },
+        {
+          "name": "朱朋",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=vhqloZ5jd0fPvH2bII22sQ==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": true,
+          "key": "7be4ef71c09aa7dadf2534ba87baad1cd0195d47"
+        },
+        {
+          "name": "胡艳",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=yn3a9a0D8vhj5XkSIvWL6g==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": false,
+          "key": "aa03b5d697bda159af83621354cdee897b252ba6"
+        },
+        {
+          "name": "欧阳的华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=VxNjmtAp7IjirZzMIjr61A==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": false,
+          "key": "793d129b8c4ded1af7f8dcb541b808ddb0b6f85b"
+        },
+        {
+          "name": "易镇鑫",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=VyMZOuxZqYYfPyxSLuK9Sw==&yxsh=qhqLLOOo0FI=&zydm=ZIZsr0qYD8I=",
+          "doctoral": false,
+          "key": "590fe75ba805058892fdacfada9dc6fdf1dfd032"
+        }
+      ]
+    },
+    {
+      "department": "化学与化工学院",
+      "discipline": "0830 环境科学与工程",
+      "supervisors": [
+        {
+          "name": "钟秦",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=z6mv2zBYHZolTUAp6laGhA==&yxsh=qhqLLOOo0FI=&zydm=k6gd4hUVoWg=",
+          "doctoral": true,
+          "key": "076c9ca587e76e85bd336480c1b826eaa1008585"
+        },
+        {
+          "name": "李新杰",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=hqZqKP9fmAAOjawfhzGr0g==&yxsh=qhqLLOOo0FI=&zydm=k6gd4hUVoWg=",
+          "doctoral": false,
+          "key": "36abea381f13a86a52c160b8c0432cc092a0b169"
+        },
+        {
+          "name": "夏明珠",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=I6hJJSH8omr7FmXTRlcXww==&yxsh=qhqLLOOo0FI=&zydm=k6gd4hUVoWg=",
+          "doctoral": false,
+          "key": "10aa14ee25bc56351615936521134e527f71a788"
+        },
+        {
+          "name": "俞马宏",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=NCVlXQWWw5KuwGeoxc9e2Q==&yxsh=qhqLLOOo0FI=&zydm=k6gd4hUVoWg=",
+          "doctoral": false,
+          "key": "1bf679bc560692debe3044818b099fb775f67f0c"
+        }
+      ]
+    },
+    {
+      "department": "化学与化工学院",
+      "discipline": "0831 生物医学工程",
+      "supervisors": [
+        {
+          "name": "董伟",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!vr7!m3JFtjlfo3J93XLlw==&yxsh=qhqLLOOo0FI=&zydm=I!uHDbqrTpo=",
+          "doctoral": false,
+          "key": "5062c6a3b13f1769c892c5ca1b2ecf77a50d319a"
+        }
+      ]
+    },
+    {
+      "department": "化学与化工学院",
+      "discipline": "0837 安全科学与工程",
+      "supervisors": [
+        {
+          "name": "钱华",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=-NXvxV0TOo01Aq98NSixQA==&yxsh=qhqLLOOo0FI=&zydm=8NratLj9loI=",
+          "doctoral": false,
+          "key": "f58800edaf2dfaf4234d3ed54c24fd842323b095"
+        },
+        {
+          "name": "张成功",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=fjxlUcwT!us=&yxsh=qhqLLOOo0FI=&zydm=8NratLj9loI=",
+          "doctoral": false,
+          "key": "1c49cceebc14d5bc394684af85933a753f6df3df"
+        }
+      ]
+    },
+    {
+      "department": "化学与化工学院",
+      "discipline": "0856 材料与化工",
+      "supervisors": [
+        {
+          "name": "冯章启",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=y8fnOHryYQX!KkyDg!uNDw==&yxsh=qhqLLOOo0FI=&zydm=T50Eascvx-s=",
+          "doctoral": true,
+          "key": "f870abb6f4af9def35281775701cee0f48c16d81"
+        },
+        {
+          "name": "蔺向阳",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=dbJv98dScQVTHnM!qVxIWA==&yxsh=qhqLLOOo0FI=&zydm=T50Eascvx-s=",
+          "doctoral": false,
+          "key": "719a2219c4c23ad9ce1b377e46e8945cb7e58fb9"
+        }
+      ]
+    }
+  ],
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/DsDir_View.aspx?yxsh=103"
+}

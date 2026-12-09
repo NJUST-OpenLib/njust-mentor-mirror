@@ -1,0 +1,97 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "潘德炉*",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "潘德炉*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1945年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "大学毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "单位电话",
+          "value": "0571-88841556"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081104|模式识别与智能系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "博士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "遥感模式识别和应用"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "任中国海洋学会副理事长； 任《海洋学报》主编； 任国际海洋水色专家组（IOCCG）任责专家。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家专项：经费1000万； 科技部社会公益项目：70万； 浙江省重大科技攻关项目：580万； 长三角联合重大攻关项目：60万，"
+        ]
+      ]
+    }
+  ],
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=5aVqIEqVTFs=&yxsh=z70ppxVSQAs=&zydm=eNM2K21sgHA="
+}

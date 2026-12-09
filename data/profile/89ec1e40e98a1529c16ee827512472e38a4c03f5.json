@@ -1,0 +1,269 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "应宗荣",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "应宗荣"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1966年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zrying@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "高分子材料与工程专业"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315290"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "070305|高分子化学与物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 全生物质热塑性复合材料 2. 高性能智能水凝胶 3. 功能高分子材料设计及制备 4. 高分子功能复合材料"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "080502|材料学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.生物质基碳电极材料 2. 高性能碳材料及杂化材料 3. 超级电容器新能源器件 4. 高性能光催化剂"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1991-1994年四川省纺织工业研究所工作"
+        ],
+        [
+          "1997年至今南京理工大学高分子材料系从事教学和科研工作"
+        ],
+        [
+          "2016年至2024年 任高分子材料与工程专业负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1984-1991年成都科技大学（现四川大学）高分子材料系获工学学士和硕士学位"
+        ],
+        [
+          "1994年-1997年四川大学高分子材料专业获工学博士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 2011年独立编著的《高分子材料成形工艺学》被评为“普通高等教育国家精品教材”\n2. 2006年主编的《材料成形原理与工艺》获“兵工高校优秀教材一等奖”\n3. 2008年4月被评为“2007年度南京市玄武区知识产权工作先进个人”\n4. 2006年主持完成的“《材料成形原理》‘宽+厚’教学改革与实践”获南京理工大学教学成果二等奖\n5. 2012年被评为2011-2012年南京理工大学优秀教师\n6. 2020年被评为2018-2020年南京理工大学优秀教师"
+        ],
+        [
+          "7. 2021年《高分子材料成形工艺学》（2版）获校优秀教材一等奖"
+        ],
+        [
+          "8. 2022年主持“高分子成型课程群全链式联动融合教学改革”获校2021-2022年度优秀教学成果一等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国家自然科学基金评议专家"
+        ],
+        [
+          "教育部专家库成员"
+        ],
+        [
+          "江苏省科技咨询专家"
+        ],
+        [
+          "中国兵工学会会员"
+        ],
+        [
+          "《合成纤维工业》编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "目前研究工作主要有生物质高分子复合材料、生物质基碳电极材料、高性能碳材料及杂化材料、超级电容器新能源器件、高性能智能水凝胶、高性能光催化剂、功能高分子材料设计及制备、高分子功能复合材料（包括导电、阻燃和纳米复合材料等。经费来源有国家项目和企业项目。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Qi Wang, Zongrong Ying, Jie Xie, Bo Li, Xuemei Lin, Shengjie Hui. Novel electrically-conductive electro-responsive hydrogels for smart actuators with a carbon-nanotube-enriched three-dimensional conductive network and a physical-phase-type three-dimensional interpenetrating network. journal of Materials Chemistry C 2020, 8, 4192-4205. (1区)"
+        ],
+        [
+          "2. Yongzheng Zhang, Zongrong Ying, Xuemei Lin, Shengjie Hui, Yuxuan Wang, Yibei Yang, Yuchun Li.Biomass-derived super flexible hierarchically porous carbon film electrode prepared via environment-friendly ice-microcrystal pore-forming for supercapacitors, Chemical Communications 2020, 56, 10730-10733. (1区)"
+        ],
+        [
+          "3. Shengjie Hui, Tao Ju, Xuemei Lin, Yuchun Li, Yuxuan Wang, Zongrong Ying. Fabrication of NiCo2S4/carbon-filled-nickel-foam complex as advanced binder-free electrodes for supercapacitors, Dalton Transactions 2020, 49, 12345-12353. (2区)"
+        ],
+        [
+          "4. Shengjie Hui, Zongrong Ying, Xuemei Lin, Jing Sun, Yuxuan Wang, Quansheng Fu, Juan Li. Novel scalable freezing-pore-forming strategy for constructing hierarchically porous carbon materials for supercapacitors. Journal of Alloys and Compounds 2020, 846, 156235. (2区)"
+        ],
+        [
+          "5. Jing Sun, Shengjie Hui, Xuemei Lin, Jie Xie, Qi Wang, Yuchun Li, Zongrong Ying. Novel g-C3N4-carbon dots-aggregation/ferrite hybrid heterojunction photocatalyst with excellent visible-light-driven photodegradation performance toward organic pollutants. Optical Materials 2020, 110242. (2区)"
+        ],
+        [
+          "6. Jing Sun, Xuemei Lin, Jie Xie, Yongzheng Zhang, Qi Wang, Zongrong Ying. Facile synthesis of novel ternary g-C3N4/ferrite/biochar hybrid photocatalyst for efficient degradation of methylene blue under visible-light irradiation. Colloids and Surfaces A 2020, 606, 125556. (2区)"
+        ],
+        [
+          "7. Jing Sun, Zongrong Ying, Xuemei Lin, Yuxuan Wang, Shengjie Hui and Yongzheng Zhang. An innovative magnetic Ni0.1Co0.9Fe2O4/g-C3N4 nano-micro-spherical heterojunction composite photocatalyst with an extraordinarily prominent visible-light-irradiation degradation performance toward organic pollutants. Dalton Transactions 2020, 49, 9849-9862. (2区)"
+        ],
+        [
+          "8. Shuangsheng Zhao, Zongrong Ying, Jinru Yue, Tao Ju, Yongzheng Zhang, Jie Xie, Qi Wang. 3D hierarchical CuS microflowers constructed on copper powders-filled nickel foam as advanced binder-free electrodes. Journal of Alloys and Compounds 2020, 821, 153437. (2区)"
+        ],
+        [
+          "9. Yongzheng Zhang, Wenwen Zhang, Shengjie Hui, Chuan Fan, Jing Sun, Zongrong Ying. Preparation of a Super Flexible Cu/Carbon Composite Nanofiber Film Electrode for High-Performance Flexible All-Solid-State Supercapacitors. Journal of Electronic Materials 2020, 49 (5), 3165-3173. (4区)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1. 主编出版国防科工委“十五”规划教材《材料成形原理与工艺》，哈尔滨工业大学出版社，2004；"
+        ],
+        [
+          "2. 独立编著出版《高分子材料成形工艺学》（1版普通高等教育“十一五”国家级规划教材、2版江苏省“十二五”重点教材），高等教育出版社，2010，2019；"
+        ],
+        [
+          "3. 独立编著出版江苏省“十三五”重点教材《高分子物理》，高等教育出版社，2024."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "以通讯作者发表学术论文60多篇，以第一发明人获中国发明专利授权近30项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲本科生理论及实践课《高分子材料成型原理与工艺》《高分子成型综合实验》《高分子工艺设计》、研究生理论课《聚合物改性》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "每年招收2名硕士，英语6级通过者优先"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年12月24日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=jQy-13!PB67QkaOshDBjwg==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

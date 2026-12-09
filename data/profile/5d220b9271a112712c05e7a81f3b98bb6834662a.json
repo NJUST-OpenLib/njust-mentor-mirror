@@ -1,0 +1,251 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "何斌",
+  "yxsh": "108",
+  "college": "能源与动力工程学院",
+  "discipline": "0801 力学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "何斌"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1978年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "渭南"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "njhebin@foxmail.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "复杂多体系统动力学全国重点实验室"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315901"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1）武器系统发射与跨介质飞行动力学； 2）旋转机械系统振动仿真与测试； 3）多体系统动力学及软件开发。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2006-2008 中山大学 讲师"
+        ],
+        [
+          "2008-2020 南京工业大学 讲师、 副教授、 教授、 副院长"
+        ],
+        [
+          "2020至今 南京理工大学 教授、博导"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1996-2000 南京理工大学 弹道工程 本科"
+        ],
+        [
+          "2000-2003 南京理工大学 兵器发射理论与技术 硕士研究生"
+        ],
+        [
+          "2003-2006 南京理工大学 兵器发射理论与技术 博士研究生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国防科技进步奖1等奖、2等奖、3等奖各一项、中国人民解放军科技进步奖2等奖一项、江苏省科技进步奖2等奖一项"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国空气动力学学会第八届低跨超声速专业委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持共用技术重大项目、基础加强计划项目专题、江苏省自然科学基金等纵横向军民两用课题十多项，作为主要参研人员承担国家重大工程项目、国家重点基金等国家级重大重点课题5项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Shutian Li; Guoping Wang; Bin He*; Genyang Wu; Yibing Hou; Yu Feng; Jinxin Tang， Analysis and rapid prediction of underwater vehicle hydrodynamic loads during water-exit integrating CFD with GA-LSTM，Ocean Engineering，2025，DOI: 10.1016/j.oceaneng.2025.123054"
+        ],
+        [
+          "[2] Yu Feng; Bin He*; Jinghong Wang; Fufeng Yang; Shutian Li，An efficient algorithm for vibration analysis of a periodic acoustic black hole structure based on model order reduction, Thin-Walled Structures, 2025, DOI: 10.1016/j.tws.2025.113512"
+        ],
+        [
+          "[3] Huaqing Zhou; Xiaoting Rui; Bin He*; Jiang Cui; Kai Xie; Jinghong Wang; Feiyu Hao, Efficient dynamic analysis of large-deformation beams using the differential quadrature-discrete time transfer matrix method, Nonlinear Dynamics, 2025, DOI: 10.1007/s11071-025-11715-x"
+        ],
+        [
+          "[4] Shutian Li; Bin He; Guoping Wang; Tang Li; Zhihuan Zhan; Xiaoting Rui, Dynamics modeling and simulating of the underwater launch system under the impact load, Acta Mechanica Sinica, 2025, DOI: 10.1007/s10409-025-24653-x"
+        ],
+        [
+          "[5] Jinghong Wang; Xiaoting Rui; Bin He*; Xun Wang; Kai Xie, Modified and accelerated Newton iterations for determining eigenvalues of mechanical systems based on transfer matrix method, Acta Mechanica,2025, DOI: 10.1007/s00707-025-04446-y"
+        ],
+        [
+          "[6] Shun Wang; Wenjiao Han*; Hailong Yu; Min Jiang; Bin He*, Microstructure and rheological properties evolution of bi-disperse magnetorheological fluids: From three-dimensional particle flow simulation to experiment, Journal of Molecular Liquids, 2025, DOI: 10.1016/j.molliq.2025.127173"
+        ],
+        [
+          "[7] Shun Wang; Wenjiao Han*; Hailong Yu; Bin He*, A new theoretical model of magnetic interactions between spherical paramagnetic particles in magnetorheological fluids, Applied Mathematical Modelling,2025, DOI: 10.1016/j.apm.2024.115887"
+        ],
+        [
+          "[8] Jinghong Wang; Xiaoting Rui; Bin He*; Xun Wang; Kai Xie, A Fast Calculation Method for Sensitivity Analysis Based on Multibody System Transfer Matrix Method, International Journal of Applied Mechanics, 2025, DOI: 10.1142/S1758825125500085"
+        ],
+        [
+          "[9] Kai Xie; Xiaoting Rui; Bin He*; Jinghong Wang, Differential-Quadrature Discrete-Time Riccati Transfer Matrix Method for Transient Response in Rotor Systems, Journal of Vibration Engineering & Technologies,2025, DOI: 10.1007/s42417-024-01547-1"
+        ],
+        [
+          "[10] Shun Wang; Wenjiao Han; Bin He*, Study on the Effect of Structural Scale of Hollow Particles and Core-Shell Particles on the Properties of Magnetorheological Fluids, IEEE Transactions on Magnetics, 2024, DOI: 10.1109/tmag.2024.3403990"
+        ],
+        [
+          "[11] Pusong Ma, Bin He*, Yuan Fang, Yanmei Jiao and Haonan Qi, An Efficient Finite Strip Procedure for Initial Post-buckling Analysis of Thin-walled Members, Archive of Applied Mechanics, 2020, 90:585–601."
+        ],
+        [
+          "[12] Bin He*, Dongmei Liu, Jin Long, Lei Ma and Pusong Ma, A High Order Finite Strip Transfer Matrix Method for the Buckling Analysis of Single-branched Cross-section Thin-Walled Members[J]. Thin-Walled Structures, 2019, 135：1-11."
+        ],
+        [
+          "[13] Bin He*, Yu Zhang, Wei-Yan Ge, Yi An, Dongmei Liu，Buckling analysis of thin-walled members with open-branched cross section via semi-analytical finite strip transfer matrix method[J]. Thin-Walled Structures, 2018, 124: 20-31."
+        ],
+        [
+          "[14] Yu Zhang, Bin He*, Li-Ke Yao, Jin Long. Buckling analysis of thin-walled members via semi-analytical finite strip transfer matrix method [J]. Advances in Mechanical Engineering, 2016, 8(5): 1-11. DOI: 10.1177/1687814016650341"
+        ],
+        [
+          "[15] 何斌,陈树辉,连续梁瞬态振动离散时间精细传递矩阵法,振动与冲击,2008,27(4):4-6."
+        ],
+        [
+          "[16] 何斌,芮筱亭,负来峰，于海龙,韩学平，自行火炮固有频率相关性分析的 Monte Carlo传递矩阵法，振动与冲击，2008,27（11）：84-86."
+        ],
+        [
+          "[17] He, B ; Rui, XT; Wang, GP , Riccati discrete time transfer matrix method for elastic beam undergoing large overall motion, MULTIBODY SYSTEM DYNAMICS, 2007,18：579-598. DOI: 10.1007/s11044-007-9063-5"
+        ],
+        [
+          "[18] 何斌，芮筱亭，陆毓琪，多体系统离散时间传递矩阵法与有限元法混合方法，南京理工大学学报,2006,30(4):395-399."
+        ],
+        [
+          "[19] 何斌, 芮筱亭, 陆毓琪，多体系统动力学Riccati 离散时间传递矩阵法，兵工学报，2006, 17（4）：622-625."
+        ],
+        [
+          "[20] Rui, XT; He, B ; Lu, YQ ; Lu, WG; Wang, GP, Discrete time transfer matrix method for multibody system dynamics, MULTIBODY SYSTEM DYNAMICS, 2005, 14(3-4): 317-344. DOI: 10.1007/s11044-005-5006-1"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1. 芮筱亭, 贠来峰, 陆毓琪, 何斌, 王国平. 多体系统传递矩阵法及应用[M]. 科学出版社, 2008"
+        ],
+        [
+          "2. 范钦珊, 何玉梅, 何斌, 工程力学1, 高等教育出版社, 2011"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲《工程力学》、《发射动力学概论》、《CAE工业软件开发与实践》、《兵器与战争演化概论》、《武器发射科学与技术前沿进展》等线下以及《多体系统传递矩阵法》线上课程，为南京理工大学双一流专业武器发射工程发射动力学方向负责人，参与培养计划制定和相关专业建设等工作。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "从10年开始指导研究生，所有学生都按时顺利完成学业，多人获得校优秀毕业生称号和校优秀毕业论文奖，指导效果得到学生的高度认可。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "目前指导在读博士研究生5名、硕士研究生12名。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年6月8日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJuMfB81!IdHBo9eOV7kjTTBrZNc3SdtJagyRp7DicLp",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=nmQvNs7qMCGzRQb-sY-rTQ==&yxsh=z0ZhFq3CtZw=&zydm=eSzLbFSLgRw="
+}

@@ -1,0 +1,249 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "杨海波",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0825 航空宇航科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨海波"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "四川乐至县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "haiboyang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "13951986394"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0825|航空宇航科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1，微纳卫星结构技术； 2，微纳卫星智能热控技术； 3，微型航天器在轨发射动力学； 4，空间在轨服务与操控技术；"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1，2019.5~至今，南京理工大学，机械工程学院，副教授"
+        ],
+        [
+          "2，2014.11~2019.4，南京理工大学，机械工程学院，讲师"
+        ],
+        [
+          "3，2014.1~2014.6，澳大利亚西澳大学，土木与资源工程学院，访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1，2009.9至2014.10，南京理工大学，理学院，博士；"
+        ],
+        [
+          "2，2005.9至2009.6，南京理工大学，理学院，学士；"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国宇航学会会员，中国力学学会会员"
+        ],
+        [
+          "International Journal of Heat and Mass Transfer、Acta Astronautica、Advances in Space Research等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 作为卫星分系统主任设计师，参与某重点型号研制，2670万；"
+        ],
+        [
+          "2. 作为主要人员参与3项民用航天预研项目研究，近3000万；"
+        ],
+        [
+          "3. 主持纵向某项目、江苏省自然科学基金等；"
+        ],
+        [
+          "4. 主持或参与军工科研院所委托的项目多项；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Zhanxiao Liu, Junxiang Wang, Hongming Li, Haibo Yang*, et al. Ultrathin bent vapor chamber for heat transport across non-coplanar interfaces in microsatellites[J].Defence Technology,（已录用）."
+        ],
+        [
+          "ZengqiaoTan, Haibo Yang*, Xiaoyu Tao,et al. Experimental and Numerical Analysis of In-Orbit Launch Dynamics of Micro-Spacecraft Based on Solid Thruster[J].Microgravity Science and Technology, 2026, 38(5):59."
+        ],
+        [
+          "Chang Xu, Haibo Yang*, Qianliang Wu, et al. Satellite Temperature Field Prediction under Varying Thermal Contact Conditions Using Topology-Aware Operator Learning [J]. Aerospace Science and Technology, 2027, 180(4): 114015."
+        ],
+        [
+          "Zhong Ma, Haibo Yang*, Zengqiao Tan. Design and analysis of a high-precision separation mechanism for on-orbit launch of micro-spacecraft [J]. Aerospace Science and Technology, 2026,179(3)：113510."
+        ],
+        [
+          "Zhanxiao Liu, Haibo Yang*, Shengbao Wu, Chang Xu, Zhezheng Chen, Wenhe Liao. Thermal design and equivalent thermal equilibrium testing method for attached micro/nano satellites [J]. Applied Thermal Engineering, 2025, 278: 127206."
+        ],
+        [
+          "Zhanxiao Liu, Haibo Yang*, Wenhe Liao*, Chang Xu. Experimental and numerical study of a scaled radiative fixture for equivalent thermal testing in complex radiative environments [J]. International Communications in Heat and Mass Transfer, 2026, 172: 110689."
+        ],
+        [
+          "Haibo Yang*, Yanhao Chen, Jiangzhi Lin, Chao Tang, Zhanxiao Liu. Mechanical environment test design for attached microsatellites based on load mapping and data-driven optimization [J]. Mechanics Based Design of Structures and Machines, 2026, 54(1): 2697883."
+        ],
+        [
+          "Haibo Yang*, Zhongcan Chen, Xudong Yang, Chang Xu, Hanyu Deng. Study of Space Micro Solid Thruster Using 3D-Printed Short Glass Fiber Reinforced Polyamide [J]. Aerospace, 2025, 12(8): 663."
+        ],
+        [
+          "Zhenyu Jin, Zhong Ma, Haibo Yang*, Shengbao Wu, Zengqiao Tan, Xiaoyu Tao. Rapid Modeling Method and Analysis of Factors Affecting the Dynamics of On-Orbit Launch Systems for Micro-Spacecraft [J]. Aerospace, 2026, 13(6): 541."
+        ],
+        [
+          "谈曾巧, 杨海波*, 廖文和等. 空间微小载荷在轨发射动力学特性及影响因素 [J]. 系统工程与电子技术, 2025, 47(8): 2696-2705."
+        ],
+        [
+          "陶晓宇, 杨海波*, 谈曾巧等. 基于Monte-Carlo的微型航天器在轨发射姿态预测方法研究[J]. 南京理工大学学报（自然科学版）, 2025, 43(4): 86-93."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 杨海波, 胡晨鑫, 王飞跃，贺啸风. 以弹簧为动力的微型航天器在轨重复装填发射分离机构,CN2025105759647（已受理）"
+        ],
+        [
+          "[2] 杨海波, 刘名, 陶晓宇, 胡晨鑫, 金震宇. 一种基于气动的微型航天器在轨重复装填发射分离机构,CN2025119439199（已受理）"
+        ],
+        [
+          "[3] 杨海波, 陶晓宇, 胡晨鑫, 金震宇, 刘名, 马忠. 一种卫星载荷重复填装气动分离装置的设计方法,CN2025120229026（已受理）"
+        ],
+        [
+          "[4] 杨海波, 郭紫城, 刘站霄, 文武, 李维夏. 一种面向微纳卫星的结构热控一体化设计方法,CN119720386B（已授权）"
+        ],
+        [
+          "[5] 杨海波, 陶晓宇, 谈曾巧, 张翔, 廖文和, 杨霖霏. 一种微型航天器在轨发射分离机构的设计方法,CN119683022B（已授权）"
+        ],
+        [
+          "[6] 杨海波, 马忠, 谈曾巧, 陶晓宇, 邓寒玉, 陆正亮. 一种模拟微型航天器质量特性的地面等效试验件设计方法,CN202411410746X（已授权）"
+        ],
+        [
+          "[7] 杨彬彬, 杨海波, 周钰栋, 陈哲政. 一种高热流密度立方星的直插式主承力结构的设计方法,CN114771875B（已授权）"
+        ],
+        [
+          "[8] 廖文和, 王源麟, 杨海波, 张翔. 百公斤级微小卫星的主承力框架结构设计方法,CN114091175B（已授权）"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担《飞行器结构动力学》、《机械振动学》、《ANSYS软件建模基础与应用技巧》本科教学工作；"
+        ],
+        [
+          "承担《飞行器结构动力学》、《机械振动》、《飞行器热管理》研究生教学工作；"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1.指导博士生1人，协助指导博士生4人，其中1人获得国家奖学金；"
+        ],
+        [
+          "2.指导硕士生共计21名，其中已顺利毕业10人，已毕业学生大部分投身于航天科技、航空工业等重点军工行业。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队微纳卫星设计与整体制造研究中心以服务我国空间在轨服务重大战略需求为目标，秉承“智能引领空间变革、操控改变星空格局”的理念，始终致力于智能微纳卫星在轨服务与装备的研究工作，组建了一支由国家“万人计划”领军人才廖文和教授领衔，拥有国防科技创新团队、江苏省“六大人才高峰”等高层次创新人才团队，包含专任教师、工程技术人员及硕博士生组成的100余人专职研发队伍，建有振动、电磁兼容、热真空、推进、制造总装等完整的卫星研制试验平台。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月30日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KA9Y1ZbQIon6!fOlnJH6X5cb9SuGksg8zzniBpmjAMtQ",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=a9XM4r!CUQN!tbs55P18Mw==&yxsh=h0hmWxvmvA0=&zydm=3Irxp9QFS9M="
+}

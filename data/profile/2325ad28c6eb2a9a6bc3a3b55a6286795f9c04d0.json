@@ -1,0 +1,438 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "虞剑飞",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "虞剑飞"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏海安县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jfyu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南理工计算机学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南理工计算机学院大楼3032室"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://sites.google.com/site/jfyu1990/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "自然语言处理：大语言模型，多模态大模型，情感分析与情绪支持对话，信息抽取与知识问答 AI for Science: 人工智能在精神健康、心理辅诊、生物信息等领域的应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.06至今：博士生导师，南京理工大学，南京；"
+        ],
+        [
+          "2019.12至今：副教授，南京理工大学，南京；"
+        ],
+        [
+          "2018.11-2019.12：研究科学家，新加坡管理大学，新加坡；"
+        ],
+        [
+          "2018.05-2018.08：研究性实习，美国Snap公司研究部门，美国洛杉矶；"
+        ],
+        [
+          "2017.05-2017.08：研究性实习，阿里巴巴公司阿里云大规模机器学习团队，杭州。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.08-2018.11：博士，计算机与信息系统，新加坡管理大学；"
+        ],
+        [
+          "2012.09-2014.06：硕士，计算机技术，南京理工大学；"
+        ],
+        [
+          "2008.09-2012.06：本科，软件工程，南京理工大学。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国际会议Virtual Infrastructure Co-Chair: ACL 2021;"
+        ],
+        [
+          "国际会议领域主席: ACL 2023-2026, COLING 2025, EMNLP 2024-2026, NAACL 2025, AACL/IJCNLP 2023, ACL Rolling Review 2021-2026;"
+        ],
+        [
+          "国际会议高级程序委员会委员: IJCAI 2021;"
+        ],
+        [
+          "国际会议杰出审稿人: EMNLP 2020, COLING 2018;"
+        ],
+        [
+          "国际会议程序委员会委员: AAAI, ACL, COLING, CIKM, EACL, EMNLP, NAACL, NeurIPS, ICML, ICLR, IJCAI, IJCNLP, CCL, etc;"
+        ],
+        [
+          "国际期刊审稿人: TPAMI, TACL, TKDE, TOIS, IEEE TAFFC, IEEE/ACM TASLP, ACM TALLIP, IPM, JASIST, Neurocomputing, etc."
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家海外高层次人才计划（青年项目）、国家自然科学基金面上和青年项目、江苏省自然科学基金青年项目、科工局技术基础项目子课题等。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近年代表性期刊论文（†为通讯作者）："
+        ],
+        [
+          "1. IEEE TAFFC 2026. Wenjing Gui, Zinong Yang, Feng Xu, Hui Yan, Jianfei Yu, and Rui Xia. Dual-Channel Retrieval-Augmented In-Context Learning for Comparative Opinion Mining. In IEEE Transactions on Affective Computing, 2026."
+        ],
+        [
+          "2. IEEE TASLP 2026. Qiyuan He, Jianfei Yu, and Wenya Wang. Large Language Model-Enhanced Symbolic Reasoning for Knowledge Base Completion. In IEEE Transactions on Audio, Speech, and Language Processing, 34, 1326-1341, 2026."
+        ],
+        [
+          "3. IEEE TMM 2026. Jinyuan Li, Ziyan Li, Han Li, Jianfei Yu, Rui Xia, Di Sun, and Gang Pan. Advancing Grounded Multimodal Named Entity Recognition via LLM-Based Reformulation and Box-Based Segmentation. In IEEE Transactions on Multimedia, 2026."
+        ],
+        [
+          "4. IEEE TASLP 2025. Jia Yang, Jianfei Yu†, Zilin Du, Wenya Wang, Li Yang, Rui Xia, and Boyang Li. A Visual Annotation-Free Method That Rivals Fully Supervised Methods for Grounded Multimodal Named Entity Recognition. In IEEE Transactions on Audio, Speech, and Language Processing, 33, 4821-4831, 2025."
+        ],
+        [
+          "5. KBS 2025. Li Yang, Jiaming Zhang, Jin-Cheon Na, and Jianfei Yu. An Entity-Aware MLLM with Conditional Image Generation for Multimodal Entity-Category-Sentiment Triple Extraction. In Knowledge-Based Systems, Volume 332 (2025), 114787."
+        ],
+        [
+          "6. JASIST 2025. Li Yang, Jia Yang, Jin-Cheon Na, and Jianfei Yu. Annotating Aspects in Text and Image: A New Task and Dataset for Multimodal Aspect-Based Sentiment Analysis. In Journal of the Association for Information Science and Technology, 1-24, 2025."
+        ],
+        [
+          "7. IEEE TASLP 2025. Yaming Zhang, Jianfei Yu†, Wenya Wang, Li Yang, Jia Yang, and Rui Xia. Enhancing Multimodal Object-Entity Relation Extraction via Multi-Aspect Contrastive Learning in Large Multimodal Models. IEEE Transactions on Audio, Speech, and Language Processing, 33, 1220-1229, 2025."
+        ],
+        [
+          "8. IEEE TAFFC 2025. Heqing Ma, Jianfei Yu†, Fanfan Wang, Hanyu Cao, and Rui Xia†. From Extraction to Generation: Multimodal Emotion-Cause Pair Generation in Conversations. In IEEE Transactions on Affective Computing, 16(2): 586-597, 2025."
+        ],
+        [
+          "9. IEEE TKDE 2024. Zengzhi Wang, Rui Xia, and Jianfei Yu. Unified ABSA via Annotation-Decoupled Multi-task Instruction Tuning. In IEEE Transactions on Knowledge and Data Engineering, 36(11): 7242-7254 (2024)."
+        ],
+        [
+          "10. IP&M 2024. Li Yang, Zengzhi Wang, Ziyan Li, Jin-Cheon Na, and Jianfei Yu. An empirical study of Multimodal Entity-Based Sentiment Analysis with ChatGPT: Improving in-context learning via entity-aware contrastive learning. Information Processing and Management, 61(4), 103724, 2024."
+        ],
+        [
+          "11. KBS 2023. Li Yang, Jieming Wang, Jin-Cheon Na, and Jianfei Yu†. Generating Paraphrase Sentences for Multimodal Entity-Category-Sentiment Triple Extraction. Knowledge-Based Systems, Volume 278 (2023), 110823."
+        ],
+        [
+          "12. IEEE TAFFC 2023. Fanfan Wang, Zixiang Ding, Rui Xia, Zhaoyu Li, and Jianfei Yu. Multimodal Emotion-Cause Pair Extraction in Conversations. In IEEE Transactions on Affective Computing, 14(3): 1832-1844, 2023."
+        ],
+        [
+          "13. IEEE TAFFC 2023. Jianfei Yu*, Kai Chen*, and Rui Xia. Hierarchical Interactive Multimodal Transformer for Aspect-Based Multimodal Sentiment Analysis. In IEEE Transactions on Affective Computing, 14(3): 1966-1978, 2023."
+        ],
+        [
+          "14. IEEE/ACM TASLP 2020. Jianfei Yu, Jing Jiang, and Rui Xia. Entity-Sensitive Attention and Fusion Network for Entity-Level Multimodal Sentiment Classification. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 28, 429-439, 2020."
+        ],
+        [
+          "15. IEEE/ACM TASLP 2019. Jianfei Yu, Jing Jiang, and Rui Xia. Global Inference for Aspect and Opinion Terms Co-Extraction Based on Multi-Task Neural Networks. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 27(1), 168-177, 2019."
+        ],
+        [
+          "近年代表性会议论文："
+        ],
+        [
+          "1. ACL 2026. Yurun Song, Xiangqing Shen, Jianfei Yu, and Rui Xia. Interactive Semantic Parsing with Reinforcement Learning for Knowledge Graph Reasoning. To appear in ACL 2026 (Findings). CCF-A"
+        ],
+        [
+          "2. SIGIR 2026. Yin Wu, Quanyu Long, Jing Li, Jianfei Yu, and Wenya Wang. Visual-RAG: Benchmarking Text-to-Image Retrieval Augmented Generation for Visual Knowledge Intensive Queries. To appear in SIGIR 2026. CCF-A"
+        ],
+        [
+          "3. EMNLP 2025. Fanfan Wang, Xiangqing Shen, Jianfei Yu†, and Rui Xia†. Flexible Thinking for Multimodal Emotional Support Conversation via Reinforcement Learning. In Proceedings of EMNLP 2025 (Findings), pp. 1341–1356. CCF-B"
+        ],
+        [
+          "4. MMAsia 2025. Zhixiao Shen, Jianfei Yu†, Wenya Wang, and Rui Xia. Global Question-Aware Multimodal Retrieval-Augmented Generation for Multimedia Multi-Hop Question Answering. In Proceedings of the 7th ACM International Conference on Multimedia in Asia (ACM MMAsia 2025), pp. 1–8. CCF-C"
+        ],
+        [
+          "5. COLING 2025. Qiyuan He, Yizhong Wang, Jianfei Yu and Wenya Wang. Language Models over Large-Scale Knowledge Base: on Capacity, Flexibility and Reasoning for New Facts. In Proceedings of COLING 2025, pp. 1736–1753. CCF-B"
+        ],
+        [
+          "6. EMNLP 2024. Yidan Sun, Jianfei Yu, and Boyang Li. Multilingual Synopses of Movie Narratives: A Dataset for Vision-Language Story Understanding. In Proceedings of EMNLP 2024 (Findings), pp. 13488-13504. CCF-B"
+        ],
+        [
+          "7. ACMMM 2024. Wenjie Zheng, Jianfei Yu†, and Rui Xia†. A Unimodal Valence-Arousal Driven Contrastive Learning Framework for Multimodal Multi-Label Emotion Recognition. In the 32nd ACM International Conference on Multimedia (ACM MM 2024), pp. 622-631. CCF-A"
+        ],
+        [
+          "8. ACMMM 2024. Fanfan Wang, Heqing Ma, Xiangqing Shen, Jianfei Yu†, and Rui Xia†. Observe before Generate: Emotion-Cause aware Video Caption for Multimodal Emotion Cause Generation in Conversations. In the 32nd ACM International Conference on Multimedia (ACM MM 2024), pp. 5820-5828. CCF-A"
+        ],
+        [
+          "9. ACMMM 2024. Ziyan Li, Jianfei Yu†, Jia Yang, Wenya Wang, Li Yang, and Rui Xia†. Generative Multimodal Data Augmentation for Low-Resource Multimodal Named Entity Recognition. In the 32nd ACM International Conference on Multimedia (ACM MM 2024), pp. 7336-7345. CCF-A"
+        ],
+        [
+          "10. ACL 2024. Hongjie Cai, Heqing Ma, Jianfei Yu, and Rui Xia. A Joint Coreference-aware Framework for Document-level Target Sentiment Analysis. In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL 2024), pp. 12149–12160. CCF-A"
+        ],
+        [
+          "11. SemEval 2024. Fanfan Wang, Heqing Ma, Jianfei Yu†, Rui Xia†, and Erik Cambria. SemEval-2024 Task 3: Multimodal Emotion Cause Analysis in Conversations. In Proceedings of the 18th International Workshop on Semantic Evaluation (SemEval-2024), pp. 2039–2050."
+        ],
+        [
+          "12. EMNLP 2023. Fanfan Wang, Jianfei Yu†, and Rui Xia†. Generative Emotion Cause Triplet Extraction in Conversations with Commonsense Knowledge. In Proceedings of EMNLP 2023 (Findings), pp. 3952-3963. CCF-B"
+        ],
+        [
+          "13. EMNLP 2023. Nan Song, Hongjie Cai, Rui Xia, Jianfei Yu, Zhen Wu, Xinyu Dai. A Sequence-to-Structure Approach to Document-level Targeted Sentiment Analysis. In Proceedings of EMNLP 2023 (Findings), pp. 7687-7698. CCF-B"
+        ],
+        [
+          "14. ACMMM 2023. Jieming Wang, Ziyan Li, Jianfei Yu†, Li Yang, and Rui Xia. Fine-Grained Multimodal Named Entity Recognition and Grounding with a Generative Framework. In the 31st ACM International Conference on Multimedia (ACM MM 2023), pp. 3934–3943. CCF-A"
+        ],
+        [
+          "15. ACL 2023. Wenjie Zheng, Jianfei Yu†, Rui Xia† and Shijin Wang. A Facial Expression-Aware Multimodal Multi-task Learning Framework for Emotion Recognition in Multi-party Conversations. In Proceedings of ACL 2023 (Main Conference), pp. 15445–15459. CCF-A"
+        ],
+        [
+          "16. ACL 2023. Jianfei Yu*, Ziyan Li*, Jieming Wang, and Rui Xia. Grounded Multimodal Named Entity Recognition on Social Media. In Proceedings of ACL 2023 (Main Conference), pp. 9141–9154. CCF-A"
+        ],
+        [
+          "17. ACL 2023. Jianfei Yu*, Qiankun Zhao*, and Rui Xia. Cross-Domain Data Augmentation with Domain-Adaptive Language Modeling for Aspect-Based Sentiment Analysis. In Proceedings of ACL 2023 (Main Conference), pp. 1456–1470. CCF-A"
+        ],
+        [
+          "18. ACL 2023. Zinong Yang, Feng Xu, Jianfei Yu, and Rui Xia. UniCOQE: Unified Comparative Opinion Quintuple Extraction As A Set. In Proceedings of ACL 2023 (Findings), pp. 12229–12240. CCF-A"
+        ],
+        [
+          "19. ACL 2023. Debin Xiao, Rui Xia, and Jianfei Yu. Emotion Cause Extraction on Social Media without Any Human Annotation. In Proceedings of ACL 2023 (Findings), pp. 1455–1468. CCF-A"
+        ],
+        [
+          "20. ACL 2022. Yan Ling, Jianfei Yu†, and Rui Xia†. Vision-Language Pre-Training for Multimodal Aspect-Based Sentiment Analysis. In Proceedings of ACL 2022, pp. 2149–2159. CCF-A"
+        ],
+        [
+          "21. NAACL 2022. Junjie Li, Jianfei Yu†, and Rui Xia†. Generative Cross-Domain Data Augmentation for Aspect and Opinion Co-Extraction. In Proceedings of NAACL 2022, pp. 4219–4229. CCF-B"
+        ],
+        [
+          "22. IJCAI 2022. Jianfei Yu*, Jieming Wang*, Rui Xia, and Junjie Li. Targeted Multimodal Sentiment Classification based on Coarse-to-Fine Grained Image-Target Matching. In Proceedings of IJCAI-ECAI 2022, pp. 4482–4488. CCF-A"
+        ],
+        [
+          "23. EMNLP 2021. Ziheng Liu, Rui Xia, and Jianfei Yu. Comparative Opinion Quintuple Extraction from Product Reviews. In Proceedings of EMNLP 2021, pp. 3955–3965. CCF-B"
+        ],
+        [
+          "24. EMNLP 2021. Hao Chen, Rui Xia, and Jianfei Yu. Reinforced Counterfactual Data Augmentation for Dual Sentiment Classification. In Proceedings of EMNLP 2021, pp. 269–378. CCF-B"
+        ],
+        [
+          "25. ACL 2021. Hongjie Cai, Rui Xia, and Jianfei Yu. Aspect-Category-Opinion-Sentiment Quadruple Extraction with Implicit Aspects and Opinions. In Proceedings of ACL-IJCNLP 2021, pp. 340–350. CCF-A"
+        ],
+        [
+          "26. ACL 2021. Jianfei Yu, Chenggong Gong, and Rui Xia. Cross-Domain Review Generation for Aspect-Based Sentiment Analysis. In Proceedings of ACL-IJCNLP 2021 (Findings), pp. 4767–4777. CCF-A"
+        ],
+        [
+          "27. COLING 2020. Hongjie Cai, Xiangsheng Zhou, Yaofeng Tu, Jianfei Yu, and Rui Xia. Aspect-Category based Sentiment Analysis with Hierarchical Graph Convolutional Network. In Proceedings of the 28th International Conference on Computational Linguistics, pp. 833–843. (Best Paper Candidate, AR: 21/2195 = 0.96%) CCF-B"
+        ],
+        [
+          "28. EMNLP 2020. Zixiang Ding, Rui Xia, and Jianfei Yu. End-to-End Emotion-Cause Pair Extraction based on Sliding Window Multi-Label Learning. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing, pp. 3574–3583. CCF-B"
+        ],
+        [
+          "29. EMNLP 2020. Rui Xia, Kaizhou Xuan, and Jianfei Yu†. A State-independent and Time-evolving Network for Early Rumor Detection in Social Media. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing, pp. 9042–9051. CCF-B"
+        ],
+        [
+          "30. EMNLP 2020. Chenggong Gong*, Jianfei Yu*, and Rui Xia. Unified Feature and Instance Based Domain Adaptation for Aspect-Based Sentiment Analysis. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing, pp. 7035–7045. CCF-B"
+        ],
+        [
+          "31. EMNLP 2020. Jianfei Yu, Jing Jiang, Ling Min Serena Khoo, Hai Leong Chieu, and Rui Xia. Coupled Hierarchical Transformer for Stance-Aware Rumor Verification in Social Media Conversations. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing, pp. 1392–1401. CCF-B"
+        ],
+        [
+          "32. ACL 2020. Jianfei Yu, Jing Jiang, Li Yang, and Rui Xia. Improving Multimodal Named Entity Recognition via Entity Span Detection with Unified Multimodal Transformer. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pp. 3342–3352. CCF-A"
+        ],
+        [
+          "33. ACL 2020. Zixiang Ding, Rui Xia, and Jianfei Yu. ECPE-2D: Emotion-Cause Pair Extraction based on Joint Two-Dimensional Representation, Interaction and Prediction. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pp. 3161–3170. CCF-A"
+        ],
+        [
+          "34. IJCAI 2019. Jianfei Yu and Jing Jiang. Adapting BERT for Target-Oriented Multimodal Sentiment Classification. In Proceedings of the 28th International Joint Conference on Artificial Intelligence, pp. 5408-5414. CCF-A"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. Jianfei Yu, Marujo Luis Carlos Dos Santos, Venkata Satya Pradeep Karuturi, Leonardo Ribas Machado Das Neves, Ning Xu, and William Brendel. Multimodal Sentiment Classification. US Patent, Patent No.: US 11,551,042 B1, 2023."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "计算机系统与人工智能导论（钱学森学院大一，秋季学期， 2026至今）；"
+        ],
+        [
+          "自然语言处理与大语言模型（研究生，春季学期，2023至今）。"
+        ],
+        [
+          "计算机导论（计算机学院大一，秋季学期， 2022-2025）；"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "博士研究生："
+        ],
+        [
+          "2026级：张洪榕、刘波"
+        ],
+        [
+          "硕士研究生："
+        ],
+        [
+          "2024级：胡天乐，陈姿杉，王镔琪；"
+        ],
+        [
+          "2025级：胡仕杰，殷成成，黄楷祺；"
+        ],
+        [
+          "2026级：周健，邓子涵，张煜，柏欣雨；"
+        ],
+        [
+          "协助指导博士研究生："
+        ],
+        [
+          "郑文杰（ACL 2023、ACMMM 2024），朱耀辰"
+        ],
+        [
+          "已毕业博士研究生："
+        ],
+        [
+          "汪帆帆（TAFFC 2022、EMNLP 2023/2025、ACMMM 2024，毕业去向：江南大学教职，协助指导）"
+        ],
+        [
+          "已毕业硕士研究生："
+        ],
+        [
+          "2023级：沈志潇（MMAsia 2025，毕业去向：华为北京）；杨佳（TASLP 2025，毕业去向：上海中通AI部门、放弃科大讯飞offer）；曹涵宇（CCAC 2025三等奖，毕业去向：江苏农商行总行）"
+        ],
+        [
+          "2022级：陈云龙（CCKS 2023，毕业去向：阿里飞猪）；张雅铭（IEEE TASLP 2025，毕业去向：华为上海）"
+        ],
+        [
+          "2021级：赵前坤（ACL 2023，毕业去向：华为上海）"
+        ],
+        [
+          "2020级：王洁铭（ACMMM 2023、ACL 2023、IJCAI 2022、KBS 2023, 毕业去向：528所）；黎俊杰（NAACL 2022，毕业去向：科大讯飞）"
+        ],
+        [
+          "-----------------------------------------------------------------------------------------------------------------------------------------------------"
+        ],
+        [
+          "2022级：李紫嫣（ACL 2023、ACMMM 2023/2024，毕业去向：百度北京，协助指导）；马禾青（IEEE TAFFC 2024，毕业去向：荣耀南京，协助指导）"
+        ],
+        [
+          "2020级：凌焱（ACL 2022，毕业去向：科大讯飞，协助指导）"
+        ],
+        [
+          "2019级：陈浩（EMNLP 2021, 毕业去向：网易杭州，协助指导）"
+        ],
+        [
+          "2018级：陈恺（TAFFC 2022, 毕业去向：百度上海，协助指导）；宫成功（EMNLP 2020、ACL 2021, 毕业去向：同花顺杭州，协助指导）；金晓（NLPCC 2020, 毕业去向：江苏银行，协助指导）"
+        ],
+        [
+          "指导或协助指导学生参与评测比赛获奖情况："
+        ],
+        [
+          "CCKS 2025大模型知识编辑评测比赛第一名：董子路、沈祥清"
+        ],
+        [
+          "CCAC 2025多模态对话中的情感变化推理任务三等奖：曹涵宇、李阳阳"
+        ],
+        [
+          "CCKS 2023外军无人系统知识问答评测比赛第二名：陈云龙、张雅铭"
+        ],
+        [
+          "CCAC 2023多模态对话中的情感识别任务三等奖：郑文杰"
+        ],
+        [
+          "CCKS 2022多模态事件要素抽取评测比赛第三名：凌焱、黎俊杰"
+        ],
+        [
+          "欢迎有较好的数学、英语基础和编程能力，且对大语言模型、多模态大模型、自然语言处理、AI4Science等方向感兴趣的同学与我联系。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在研究团队为南京理工大学文本挖掘实验室（NUSTM）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年6月23日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7q4GX!Gmgr7BwK!aCusKVk1Yqe6g-q1yz",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=5pHjVG6TH4-XD9IS41JWcw==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

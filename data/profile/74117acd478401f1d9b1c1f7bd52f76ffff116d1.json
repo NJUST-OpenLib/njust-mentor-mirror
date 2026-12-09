@@ -1,0 +1,489 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "杨光成*",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0801 力学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨光成*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "四川宣汉"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "行政职务",
+          "value": "主任"
+        },
+        {
+          "label": "Email",
+          "value": "ygcheng@caep.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "中国工程物理研究院化工材料研究所"
+        },
+        {
+          "label": "邮政编码",
+          "value": "621900"
+        },
+        {
+          "label": "通讯地址",
+          "value": "四川省绵阳市游仙区绵山路 64 号"
+        },
+        {
+          "label": "单位电话",
+          "value": "0816-2486289"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "国家",
+          "单位",
+          "职务",
+          "起始时间",
+          "结束时间"
+        ],
+        [
+          "中国",
+          "中物院化工材料研究所",
+          "助研",
+          "2002年04月",
+          "2006年11月"
+        ],
+        [
+          "日本",
+          "日本产业技术综合研究所",
+          "研究员",
+          "2007年10月",
+          "2009年04月"
+        ],
+        [
+          "中国",
+          "中物院化工材料研究所",
+          "研究员",
+          "2010年09月",
+          "至今"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "国家",
+          "院校",
+          "专业",
+          "学历/学位",
+          "起始时间",
+          "结束时间"
+        ],
+        [
+          "中国",
+          "南京理工大学",
+          "火炸药",
+          "大本/学士",
+          "1995年09月",
+          "1999年07月"
+        ],
+        [
+          "中国",
+          "南京理工大学",
+          "材料学",
+          "研究生/硕士",
+          "1999年09月",
+          "2002年04月"
+        ],
+        [
+          "中国",
+          "南京理工大学",
+          "材料科学与工程",
+          "研究生/博士",
+          "2007年03月",
+          "2010年09月"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 中国工程物理研究院某型号总体组成员"
+        ],
+        [
+          "2. 中国工程物理研究院03学科组成员"
+        ],
+        [
+          "3. 含能材料期刊编委"
+        ],
+        [
+          "4. 中国化学会青年工作者委员会委员"
+        ],
+        [
+          "5. 航天科工六院特聘专家"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1",
+          "Pressure loss and compensation in the combustion process of Al–CuO nanoenergetics on a microheater chip",
+          "2014",
+          "Combustion and Flame, 161(11): 2975-2981 (IF=4.12)",
+          "通讯作者"
+        ],
+        [
+          "2",
+          "Facile, continuous and large-scale synthesis of CL-20/HMX nano co-crystals with high-performance by ultrasonic spray-assisted electrostatica dsorption method",
+          "2014",
+          "Journal of Materials Chemistry A,",
+          "2(47): 19969-19974 (IF=10.733)",
+          "通讯作者"
+        ],
+        [
+          "3",
+          "Gram-Scale Synthesis of Graphene Quantum Dots from Single Carbon Atoms Growth via Energetic Material De?agration",
+          "2015",
+          "Chemistry of Materials, 27(12): 4319-4327 (IF=10.159)",
+          "通讯作者"
+        ],
+        [
+          "4",
+          "Fast Deflagration to Detonation Transition of Energetic Material Based on a Quasi-Core/Shell Structured Nanothermite Composite",
+          "2015",
+          "Composites Science and Technology, 107: 113-119 (IF=6.309)",
+          "通讯作者"
+        ],
+        [
+          "5",
+          "Design and fabrication of energetic superlattice like-PTFE/Al with superior performance and application in functional micro-initiator",
+          "2015",
+          "Nano Energy, 12: 597-605 (IF=15.548)",
+          "通讯作者"
+        ],
+        [
+          "6",
+          "Bottom-up fabrication of single-layered N-doped Graphene Quantum Dots through intermolecular carbonization arrayed in a 2D plane",
+          "2016",
+          "chemistry-a european journal, 22: 272-278 (IF=5.16)",
+          "通讯作者"
+        ],
+        [
+          "7",
+          "Core-shell Al- Polytetrafluoroethylene (PTFE) configurations to enhance reaction kinetics and energy performance for nano-energetic materials",
+          "2016",
+          "chemistry-a european journal, 22: 279-284 (IF=5.16)",
+          "通讯作者"
+        ],
+        [
+          "8",
+          "Enhanced Thermal Decomposition Properties of CL-20 through Space-Confining in Three-Dimensional Hierarchically Ordered Porous Carbon",
+          "2017",
+          "ACS Applied Materials & Interfaces, 9(12): 10684-10691 (IF=8.456)",
+          "通讯作者"
+        ],
+        [
+          "9",
+          "Deflagration synthesis of nitrogen/fluorine co-doped hollow carbon nanoparticles with excellent oxygen reduction performance",
+          "2018",
+          "Inorganic Chemistry Frontier, 5: 1307-1313 (IF=5.934)",
+          "通讯作者"
+        ],
+        [
+          "10",
+          "Pyridinic-nitrogen highly doped nanotubular carbon arrays grown on a carbon cloth for high performance and flexible supercapacitors",
+          "2018",
+          "Nanoscale, 10:3981-3989 (IF=6.97)",
+          "通讯作者"
+        ],
+        [
+          "11",
+          "Ultrafast one-step synthesis of N and Ti3+ codoped TiO2 nanosheets via energetic material deflagration",
+          "2018",
+          "Nano Research, 11(9): 4735-4743 (IF=8.515)",
+          "通讯作者"
+        ],
+        [
+          "12",
+          "In situ preparation of explosive embedded CuO/Al/CL20 nanoenergetic composite with enhanced reactivity",
+          "2018",
+          "Chemical Engineering Journal, 354: 885-895 (IF=8.355)",
+          "通讯作者"
+        ],
+        [
+          "13",
+          "Laser-Ignited Relay-Domino-Like Reactions in Graphene",
+          "Oxide/CL-20 Films for High-Temperature Pulse Preparation",
+          "of Bi-Layered Photothermal Membranes",
+          "2019",
+          "Small, 15:1900338 (IF=10.856)",
+          "通讯作者"
+        ],
+        [
+          "14",
+          "Localized micro-deflagration induced defect-rich N-doped",
+          "nanocarbon shells for highly efficient oxygen reduction reaction",
+          "2019",
+          "Carbon, 145: 411-418 (IF=7.466)",
+          "通讯作者"
+        ],
+        [
+          "15",
+          "Ultrafast NaN3-deflagration induced nitrogen vacancy-enriched g-C3N4 for tailoring band structures and enhanced photocatalytic performanc",
+          "2019",
+          "Journal of Power Sources, 434:226731 (IF=7.467)",
+          "通讯作者"
+        ],
+        [
+          "16",
+          "The solid phase thermal decomposition and",
+          "nanocrystal effect of hexahydro-1,3,5-trinitro-",
+          "1,3,5-triazine (RDX) via ReaxFF large-scale",
+          "molecular dynamics simulation",
+          "2019",
+          "Physical Chemistry Chemical Physics, 17240-17252 (IF=3.567)",
+          "通讯作者"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "一种含能微纤维及其制备方法",
+          "2014",
+          "中国发明专利",
+          "(ZL 201210112328.3)"
+        ],
+        [
+          "一种化学气相沉积包覆微纳米金属粉的方法",
+          "2014",
+          "中国发明专利",
+          "(ZL 201210058533.6)"
+        ],
+        [
+          "一种安全环保起爆药替代物及制备方法",
+          "法",
+          "2014",
+          "中国发明专利",
+          "(ZL 201210049114.6)"
+        ],
+        [
+          "低机械感度炸药及其制备方法",
+          "2015",
+          "中国发明专利",
+          "(ZL 201310100063.X)"
+        ],
+        [
+          "一种有序多孔含能晶体材料的制备方法",
+          "2015",
+          "中国发明专利",
+          "(ZL 201210519633.4)"
+        ],
+        [
+          "一种热处理敏化炸药的方法",
+          "2015",
+          "中国发明专利",
+          "(ZL 201310731893.2)"
+        ],
+        [
+          "一种石墨烯量子点的制备方法",
+          "2015",
+          "中国发明专利",
+          "(ZL 201410238551.1)"
+        ],
+        [
+          "掺氮石墨烯量子点的制备方法及其应用",
+          "2016",
+          "中国发明专利",
+          "(ZL 201510175000.X)"
+        ],
+        [
+          "高能微点火芯片及其制备方法和使用方法",
+          "2016",
+          "中国发明专利",
+          "(ZL 201510542388.2)"
+        ],
+        [
+          "含能材料电泳沉积装药装置",
+          "2016",
+          "中国实用新型专利",
+          "(ZL 201620384935.9)"
+        ],
+        [
+          "基于三维有序大孔碳骨架的含能复合材料及其制备方法",
+          "2016",
+          "中国发明专利",
+          "(ZL 201510048316.2)"
+        ],
+        [
+          "流化床式气流粉碎改性系统及其应用",
+          "2017",
+          "中国发明专利",
+          "(ZL 201510574013.4)"
+        ],
+        [
+          "含能材料电泳沉积装药方法",
+          "2017",
+          "中国发明专利",
+          "(ZL 201610281832.4)"
+        ],
+        [
+          "一种N、Ti3+共掺杂多孔TiO2纳米片的超快速制备方法",
+          "2018",
+          "中国发明专利",
+          "(ZL201710258452.3)"
+        ],
+        [
+          "三维有序大孔-介孔碳/高氯酸铵复合材料及其制备方法",
+          "2018",
+          "中国发明专利",
+          "(ZL201710193793.7)"
+        ],
+        [
+          "一种掺氮中空碳纳米材料的制备方法",
+          "2019",
+          "中国发明专利",
+          "(ZL201710165880.1)"
+        ],
+        [
+          "高氯酸铵内嵌的碳/金属氧化物复合催化剂及其制备方法",
+          "2019",
+          "中国发明专利",
+          "(ZL201610727913.2)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "fields": [
+        {
+          "label": "杨波",
+          "value": "maxene复合材料激光点火及光热性质研究"
+        },
+        {
+          "label": "郑鹏",
+          "value": "爆燃法制备碳基复合材料磁性研究"
+        }
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "姓 名",
+          "职 称",
+          "学 历",
+          "主 要 研 究 领 域"
+        ],
+        [
+          "谯志强",
+          "研究员",
+          "硕士",
+          "含能材料燃爆性能研究"
+        ],
+        [
+          "黄兵",
+          "副研究员",
+          "博士",
+          "含能材料结构形貌调控及性能研究"
+        ],
+        [
+          "李小东",
+          "副研究员",
+          "博士",
+          "含能材料激光点火性能研究"
+        ],
+        [
+          "吕国庆",
+          "助理研究员",
+          "博士",
+          "含能材料结构形貌调控及形成机理研究"
+        ],
+        [
+          "陈瑾",
+          "副研究员",
+          "博士",
+          "推进剂燃烧特性与反应规律研究"
+        ],
+        [
+          "刘有松",
+          "助理研究员",
+          "博士",
+          "含能材料燃爆应用研究"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2020年1月3日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEhswOvSRCYmQ0gzPOrVa5n1czc2yNYFSdP8uVNmt6PV",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=NkmAHbJ4MFc=&yxsh=qhqLLOOo0FI=&zydm=eSzLbFSLgRw="
+}

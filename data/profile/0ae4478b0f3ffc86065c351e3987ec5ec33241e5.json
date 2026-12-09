@@ -1,0 +1,239 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陈海博",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈海博"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1995年4月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hbchen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算机视觉，深度学习，多模态学习，图像处理，图像生成等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.09--至今，南京理工大学，计算机科学与工程学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013.09--2017.06，武汉大学，本科"
+        ],
+        [
+          "2017.09--2020.02，浙江大学，硕士"
+        ],
+        [
+          "2020.02--2022.06，浙江大学，博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2023年 江苏省双创博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "在CVPR、ICCV、ECCV、ICLR、NeurIPS、AAAI等会议，以及TIP、TMM、TVCG、TCSVT等期刊中担任审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持科研项目："
+        ],
+        [
+          "1. 国家自然科学基金青年科学基金项目 2026.01-2028.12"
+        ],
+        [
+          "2. 江苏省自然科学基金青年基金项目 2023.09-2026.08"
+        ],
+        [
+          "3. 中央高校基本科研业务费专项资金 2026.06-2028.06"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "部分代表性论文："
+        ],
+        [
+          "[1] Haibo Chen, Zhoujie Wang, Lei Zhao, Jun Li, Jian Yang. TRTST: Arbitrary High-Quality Text-Guided Style Transfer with Transformers[J]. IEEE Transactions on Image Processing, 2025, 34: 759–771. （CCF A类期刊）"
+        ],
+        [
+          "[2] Haibo Chen, Zhiwen Zuo, Lei Zhao, Jun Li, Jian Yang. ConceptCraft: One-Shot Personalized Text-to-Image Generation via Object-Background Disentanglement[J]. IEEE Transactions on Circuits and Systems for Video Technology, 2025. （SCI一区期刊）"
+        ],
+        [
+          "[3] Haibo Chen, Lei Zhao. UATST: Towards Unpaired Arbitrary Text-Guided Style Transfer with Cross-Space Modulation[J]. Computer Vision and Image Understanding, 2025, 251: 104246. （CCF B类期刊）"
+        ],
+        [
+          "[4] Haibo Chen, Zikun Chen, Lei Zhao, Jun Li, Jian Yang. PaintDiffusion: Towards Text-Driven Painting Variation via Collaborative Diffusion Guidance[J]. Neurocomputing, 2025, 620: 129284. （SCI二区期刊）"
+        ],
+        [
+          "[5] Haibo Chen, Lei Zhao, Jun Li, Jian Yang. TSSAT: Two-Stage Statistics-Aware Transformation for Artistic Style Transfer[C]//Proceedings of the 31st ACM International Conference on Multimedia. 2023: 6878-6887. （CCF A类会议）"
+        ],
+        [
+          "[6] Haibo Chen, Lei Zhao, Zhizhong Wang, Huiming Zhang, Zhiwen Zuo, Ailin Li, Wei Xing, Dongming Lu. Artistic Style Transfer with Internal-External Learning and Contrastive Learning[C]//Proceedings of the Advances in Neural Information Processing Systems. 2021, 34: 26561-26573. （CCF A类会议）"
+        ],
+        [
+          "[7] Haibo Chen, Lei Zhao, Zhizhong Wang, Huiming Zhang, Zhiwen Zuo, Ailin Li, Wei Xing, Dongming Lu. DualAST: Dual Style-Learning Networks for Artistic Style Transfer[C]//Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 2021: 872-881. （CCF A类会议）"
+        ],
+        [
+          "[8] Haibo Chen, Lei Zhao, Huiming Zhang, Zhizhong Wang, Zhiwen Zuo, Ailin Li, Wei Xing, Dongming Lu. Diverse Image Style Transfer via Invertible Cross-Space Mapping[C]//Proceedings of the IEEE/CVF International Conference on Computer Vision. 2021: 14860-14869. （CCF A类会议）"
+        ],
+        [
+          "[9] Jun Li, Zikun Chen, Haibo Chen, Shuo Chen, Jian Yang. RMLer: Synthesizing Novel Objects Across Diverse Categories via Reinforcement Mixing Learning[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2026, 40(8): 6262-6270.（CCF A类会议）"
+        ],
+        [
+          "[10] Tianyi Chu, Wei Xing, Jiafu Chen, Zhizhong Wang, Jiakai Sun, Lei Zhao, Haibo Chen, Huaizhong Lin. Attack Deterministic Conditional Image Generative Models for Diverse and Controllable Generation[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2024, 38(2): 1362-1370. （CCF A类会议）"
+        ],
+        [
+          "[11] Jiafu Chen, Wei Xing, Jiakai Sun, Tianyi Chu, Yiling Huang, Boyan Ji, Lei Zhao, Huaizhong Lin, Haibo Chen, Zhizhong Wang. PNeSM: Arbitrary 3D Scene Stylization via Prompt-Based Neural Style Mapping[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2024, 38(2): 1091-1099. （CCF A类会议）"
+        ],
+        [
+          "[12] Zhizhong Wang, Lei Zhao, Zhiwen Zuo, Ailin Li, Haibo Chen, Wei Xing, Dongming Lu. MicroAST: Towards Super-Fast Ultra-Resolution Arbitrary Style Transfer[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2023, 37(3): 2742-2750. （CCF A类会议）"
+        ],
+        [
+          "[13] Zhizhong Wang, Lei Zhao, Haibo Chen, Ailin Li, Zhiwen Zuo, Wei Xing, Dongming Lu. Texture Reformer: Towards Fast and Universal Interactive Texture Transfer[C]//Proceedings of the AAAI Conference on Artificial Intelligence. 2022, 36(3): 2624-2632. （CCF A类会议）"
+        ],
+        [
+          "[14] Zhizhong Wang, Lei Zhao, Haibo Chen, Zhiwen Zuo, Ailin Li, Wei Xing, Dongming Lu. DivSwapper: Towards Diversified Patch-Based Arbitrary Style Transfer[C]//Proceedings of the International Joint Conference on Artificial Intelligence. 2022, 36: 4980-4987. （CCF A类会议）"
+        ],
+        [
+          "[15] Zhiwen Zuo, Lei Zhao, Shuobin Lian, Haibo Chen, Zhizhong Wang, Ailin Li, Wei Xing, Dongming Lu. Style Fader Generative Adversarial Networks for Style Degree Controllable Artistic Style Transfer[C]//Proceedings of the International Joint Conference on Artificial Intelligence. 2022: 5002-5009. （CCF A类会议）"
+        ],
+        [
+          "[16] Zhiwen Zuo, Lei Zhao, Ailin Li, Zhizhong Wang, Haibo Chen, Wei Xing, Dongming Lu. Dual Distribution Matching GAN[J]. Neurocomputing, 2022, 478: 37-48. （SCI二区期刊）"
+        ],
+        [
+          "[17] Zhizhong Wang, Lei Zhao, Haibo Chen, Zhiwen Zuo, Ailin Li, Wei Xing, Dongming Lu. Evaluate and Improve the Quality of Neural Style Transfer[J]. Computer Vision and Image Understanding, 2021, 207: 103203. （CCF B类期刊）"
+        ],
+        [
+          "[18] Ailin Li, Lei Zhao, Zhiwen Zuo, Zhizhong Wang, Haibo Chen, Dongming Lu, Wei Xing. Diversified Text-to-Image Generation via Deep Mutual Information Estimation[J]. Computer Vision and Image Understanding, 2021, 211: 103259. （CCF B类期刊）"
+        ],
+        [
+          "[19] Zhizhong Wang, Lei Zhao, Haibo Chen, Lihong Qiu, Qihang Mo, Sihuan Lin, Wei Xing, Dongming Lu. Diversified Arbitrary Style Transfer via Deep Feature Perturbation[C]//Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 2020: 7789-7798. （CCF A类会议）"
+        ],
+        [
+          "[20] Lei Zhao, Qihang Mo, Sihuan Lin, Zhizhong Wang, Zhiwen Zuo, Haibo Chen, Wei Xing, Dongming Lu. UCTGAN: Diverse Image Inpainting based on Unsupervised Cross-Space Translation[C]//Proceedings of the IEEE/CVF conference on computer vision and pattern recognition (CVPR). 2020: 5741-5750.（CCF A类会议）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 专利《一种基于跨空间调节的文本驱动的风格迁移方法》，申请号202411701484.2；"
+        ],
+        [
+          "2. 专利《基于前背景分离和标识符正则化的个性化图像生成方法》，申请号202511270783.X；"
+        ],
+        [
+          "3. 专利《一种基于类比学习的风格迁移方法》，申请号202511613545.4；"
+        ],
+        [
+          "4. 专利《基于语义图引导和风格先验约束的艺术图像生成方法》，申请号202610178244.1；"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担《数据结构》、《大学计算机》、《人工智能导论》等课程。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月2日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNCSJgbEjIxGMEWvcNzy5c9Gw2DBOizySL46rLsV6-9O",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=oGo6oFOGIh3CWfAKy9qsmw==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

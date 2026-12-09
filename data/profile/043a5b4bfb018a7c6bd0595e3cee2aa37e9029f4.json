@@ -1,0 +1,367 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "孙佳嵩",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙佳嵩"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "南京"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "sunjiasong@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算光学显微成像；定量相位显微成像；超分辨显微成像；衍射层析三维显微成像；"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021年7月-至今 南京理工大学 电子工程与光电技术学院 副教授"
+        ],
+        [
+          "2019年4月-2021年6月 南京理工大学 电子工程与光电技术学院 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012年9月–2019年3月，南京理工大学，光学工程，博士，导师：陈钱"
+        ],
+        [
+          "2008年9月–2012年6月，苏州大学，光信息科学与技术，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "[1] 2020年获江苏省科学技术奖基础类一等奖（第三完成人）"
+        ],
+        [
+          "[2] 2020年获中国光学工程学会科技创新奖技术发明类一等奖（第三完成人）"
+        ],
+        [
+          "[3] 2022年获日内瓦国际发明展最高奖项“特别嘉许金奖”（第三完成人）"
+        ],
+        [
+          "[4] 2022年获中国光学工程学会“金燧奖”光电仪器品牌榜金奖（第三完成人）"
+        ],
+        [
+          "[5] 2023年获江苏省专利奖银奖"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 国家自然科学基金青年基金项目：基于傅立叶叠层成像的大视场高分辨率三维衍射层析成像研究（61905115），2020.01-2022.12，27万元，主持，已结题"
+        ],
+        [
+          "[2] 江苏省自然科学基金青年基金项目：针对大视场下亚细胞三维结构的高通量衍射层析成像技术研究（BK20190445），2019.07-2022.06，20万元，主持，已结题"
+        ],
+        [
+          "[3] 中国博士后科学基金站前特别资助项目：基于傅立叶叠层成像的无标记、非干涉、高分辨率衍射层析成像研究（2019TQ0154），2019.06-2021.06，18万元，主持，已结题"
+        ],
+        [
+          "[4] 中国博士后科学基金面上项目：针对复杂多层生物组织的三维衍射层析成像技术研究（2019M660121），2019.09-2021.09，12万元，主持，已结题"
+        ],
+        [
+          "[5] 江苏省博士后科研资助计划项目：针对弱散射物体的非干涉、高分辨率衍射层析显微成像研究（201901044A），2019.06-2021.06，8万元，主持，已结题"
+        ],
+        [
+          "[6] 南理工校自主科研专项：基于复合照明孔径编码的三维层析技术研究，2023.08-2026.08，20万元，主持，进行中"
+        ],
+        [
+          "[7] 江苏省重点研发计划项目：“高性能智能化三维显微成像关键技术研究”2017年（BE2017162），2017.06-2020.06，388万元，参与，排名第四，已结题"
+        ],
+        [
+          "[8] 江苏省前沿引领技术基础研究专项：新型光电成像及信息处理基础理论与方法研究（BK20192003），2019.11-2024.10，2000万元，参与，排名第十二（子课题：非干涉定量相位显微成像技术研究与仪器研制，650万，参与，排名第四，进行中"
+        ],
+        [
+          "[9] 国家重大科研仪器研制项目：基于对向探测光强衍射层析的无标记宽场三维显微仪器（62227818），2023.01-2027.12，895.8万元，参与，排名第四，进行中"
+        ],
+        [
+          "[10] 江苏省重点研发（社会发展-生物医药项目）：基于光强衍射层析的无标记宽场三维显微仪器研发（BE2022847），2022.07-2025.06，300万元，参与，排名第四，进行中"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性SCI论文："
+        ],
+        [
+          "[1] Y. Shu§, J. Sun§, J. L, Y. Fan, N. Zhou, R. Ye, G. Zheng*, Q. Chen*, and C. Zuo*, “Adaptive optical quantitative phase imaging based on annular illumination Fourier ptychographic microscopy,” PhotoniX 3, 24 (2022). (一区，IF: 19.819，共同一作)"
+        ],
+        [
+          "[2] C. Zuo§*, J. Sun§, J. Li, A. Asundi, Q. Chen*, \"Wide-field high-resolution 3D microscopy with Fourier ptychographic diffraction tomography,\" Optics and Lasers in Engineering 128, 106003 (2020).(二区，IF: 5.666，共同一作)"
+        ],
+        [
+          "[3] Y. Fan§, J. Sun§, Q. Chen, L. Tian, and C. Zuo*, \"Optimal illumination scheme for isotropic quantitative differential phase contrast microscopy,\" Photonics Research 7, 890-904 (2019).(一区，IF: 7.254，共同一作)"
+        ],
+        [
+          "其他SCI论文："
+        ],
+        [
+          "[1] S. Qian, Z. Li, J. Sun, Y. Fan, Y. Chen, H. Gu, P. Gao*, Q. Chen, and C. Zuo*, “Live-cell analysis framework for quantitative phase imaging with slightly off-axis digital holographic microscopy,” Front. Photonics 3:1083139 (2022)."
+        ],
+        [
+          "[2] S. Zhou§, J. Li§, J. Sun, N. Zhou, H. Ullah, Z. Bai, Q. Chen*, and C. Zuo*, “Transport-of-intensity Fourier ptychographic diffraction tomography: defying the matched illumination condition,” Optica 9, 1362-1373 (2022)."
+        ],
+        [
+          "[3] Z. Li, Y. Chen, J. Sun, Y. Jin, Q. Shen, P. Gao*, and C. Zuo*, “High Bandwidth-Utilization Digital Holographic Reconstruction Using an Untrained Neural Network,” Appl. Sci. 12(20), 10656 (2022)."
+        ],
+        [
+          "[4] Y. Fan, J. Sun, Y. Shu, Z. Zhang, G. Zheng, W. Chen, J. Zhang, K. Gui, K. Wang, Q. Chen*, and C. Zuo*, “Efficient synthetic aperture for phaseless Fourier ptychographic microscopy with hybrid coherent and incoherent illumination,” Laser Photonics Rev., 2200201 (2022)."
+        ],
+        [
+          "[5] L. Lu§, J. Li§, Y. Shu, J. Sun, J. Zhou, E. Y. Lam*, Q. Chen*, and C. Zuo*, “Hybrid brightfield and darkfield transport of intensity approach for high-throughput quantitative phase microscopy,” Adv. Photonics 4(5), 056002 (2022)."
+        ],
+        [
+          "[6] Q. Shen, J. Sun, Y. Fan, Z. Li, P. Gao*, Q. Chen, and C. Zuo*, “High-throughput artifact-free slightly off-axis holographic imaging based on Fourier ptychographic reconstruction,” Front. Photonics, 3:936561 (2022)."
+        ],
+        [
+          "[7] J. Li, N. Zhou, J. Sun, S. Zhou, Z. Bai, L. Lu, Q. Chen*, and C. Zuo*, “Transport of intensity diffraction tomography with non-interferometric synthetic aperture for three-dimensional label-free microscopy,” Light. Sci. Appl. 11(1): 154, 1-14 (2022)."
+        ],
+        [
+          "[8] P. Fan*, Y. Wang, M. Ruddlesden, X. Wang, M. A. Thaha, J. Sun, and C. Zuo*, and L. Su, “Multimodal super-resolution reconstruction of infrared and visible images via deep learning,” Adv. Photonics Res., 2100304 (2022)."
+        ],
+        [
+          "[9] Z. Zhang, Y. Fan, X. Xu, Y. Chen, J. Sun, Q. Chen, and C. Zuo*, “Review of computational optical microscopy imaging technology based on smartphone platform,” Infrared Laser Eng. 51 (2), 20220095-1-20220095-36 (2022). (in Chinese)"
+        ],
+        [
+          "[10] N. Zhou§, J. Li§, J. Sun, R. Zhang, Z. Bai, S. Zhou, Q. Chen, and C. Zuo*, “Single-exposure 3D label-free microscopy based on color-multiplexed intensity diffraction tomography,” Opt. Lett. 47(4), 969-972 (2022)."
+        ],
+        [
+          "[11] S. Zhou§, J. Li§, J. Sun, N. Zhou, Q. Chen, and C. Zuo*, “Accelerated Fourier ptychographic diffraction tomography with sparse annular LED illuminations,” J. Biophotonics, e202100272 (2022)."
+        ],
+        [
+          "[12] R. Zhang, Z. Cai*, J. Sun, L. Lu, H. Guan, Y. Hu, B. Wang, N. Zhou, Q. Chen*, and C. Zuo*, “Optical-Field Coherence Measurement and Its Applications in Computational Imaging,” Laser Optoelectron. Prog. 58(18), 1811003 (2021). (in Chinese)"
+        ],
+        [
+          "[13] Y. Fan§, J. Li§, L. Lu§, J. Sun§, Y. Hu, J. Zhang, Z. Li, Q. Shen, B. Wang, R. Zhang, Q. Chen*, and C. Zuo*, “Smart computational light microscopes (SCLMs) of smart computational imaging laboratory (SCILab),” PhotoniX 2(19), 165 (2021). (一区，IF: 19.819，共同一作)"
+        ],
+        [
+          "[14] X. Wu, J. Sun, J. Zhang, L. Lu, R. Chen, Q. Chen, and C. Zuo*, “Wavelength-scanning lensfree on-chip microscopy for wide-field pixel-super-resolved quantitative phase imaging,” Opt. Lett. 46(9), 2023-2026 (2021)."
+        ],
+        [
+          "[15] L. Lu, Y. Fan, J. Sun, J. Zhang, X. Wu, Q. Chen, and C. Zuo*, “Accurate quantitative phase imaging by the transport of intensity equation: a mixed-transfer-function approach,” Opt. Lett. 46(7), 1740-1743 (2021)."
+        ],
+        [
+          "[16] C. Zuo*, J. Li, J. Sun, Y. Fan, J. Zhang, L. Lu, R. Zhang, B. Wang, L. Huang, and Q. Chen*, “Transport of intensity equation: a tutorial,” Opt. Lasers Eng. 135, 106187 (2020)."
+        ],
+        [
+          "[17] J. Zhang, Q. Chen, J. Sun, L. Tian, and C. Zuo*, “On a universal solution to the transport-of-intensity equation,” Opt. Lett. 45(13), 3649-3652 (2020)."
+        ],
+        [
+          "[18] J. Zhang, J. Sun, Q. Chen*, and C. Zuo*, “Resolution analysis in a lens-free on-chip digital holographic microscope,” IEEE Trans. Comput. Imaging 6, 697-710 (2020)."
+        ],
+        [
+          "[19] Y. Fan, Q. Chen, J. Sun, Z. Zhang, L. Lu, and C. Zuo*, “Review of the development of differential phase contrast microscopy,” Infrared Laser Eng. 48(6), 603014-0603014 (2019). (in Chinese)"
+        ],
+        [
+          "[20] J. Zhang, Q. Chen, X. Zhang, J. Sun, and C. Zuo*, “Lens-free on-chip microscopy: theory, advances, and applications,” Infrared Laser Eng. 48(6), 603009-0603009 (2019). (in Chinese)"
+        ],
+        [
+          "[21] Y. Fan*, J. Sun, Q. Chen*, X. Pan, M. Trusiak, and C. Zuo*, “Single-shot isotropic quantitative phase microscopy based on color-multiplexed differential phase contrast,” APL Photonics 4(12), 121301 (2019)."
+        ],
+        [
+          "[22] L. Lu, J. Sun, J. Zhang, Y. Fan, Q. Chen, and C. Zuo*, “Quantitative phase imaging camera with a weak diffuser,” Front. Phys. 7,77 (2019)."
+        ],
+        [
+          "[23] X. Zhang§, J. Sun§, Z. Zhang, Y. Fan, Q. Chen, and C. Zuo*, “Multi-step phase aberration compensation method based on optimal principal component analysis and subsampling for digital holographic microscopy,” Appl. Opt. 58(2), 389-397 (2019). (共同一作)"
+        ],
+        [
+          "[24] J. Li, Q. Chen*, J. Sun, J. Zhang, X. Pan, and C. Zuo*, “Optimal illumination pattern for transport-of-intensity quantitative phase microscopy,” Opt. Express 26(21), 27599-27614 (2018)."
+        ],
+        [
+          "[25] Y. Fan§, J. Sun§, Q. Chen*, J. Zhang, and C. Zuo*, “Wide-field anti-aliased quantitative differential phase contrast microscopy,” Opt. Express 26(19), 25129-25146 (2018). (共同一作)"
+        ],
+        [
+          "[26] J. Zhang, Q. Chen*, J. Li, J. Sun, and C. Zuo*, “Lensfree dynamic super-resolved phase imaging based on active micro-scanning,” Opt. Lett. 43(15), 3714-3717 (2018)."
+        ],
+        [
+          "[27] J. Sun, Q. Chen*, J. Zhang, Y. Fan, and C. Zuo*, “Single-shot quantitative phase microscopy based on color-multiplexed Fourier ptychography,” Opt. Lett. 43(14), 3365-3368 (2018)."
+        ],
+        [
+          "[28] J. Li, Q. Chen*, J. Sun, J. Zhang, J. Ding, and C. Zuo*, “Three-dimensional tomographic microscopy technique with multi-frequency combination with partially coherent illuminations,” Biomed. Opt. Express 9(6), 2526-2542 (2018)."
+        ],
+        [
+          "[29] J. Sun, C. Zuo*, J. Zhang, Y. Fan, and Q. Chen*, “High-speed Fourier ptychographic microscopy based on programmable annular illuminations,” Sci. Rep. 8(1), 1-12 (2018)."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] 《计算光学显微成像——光强传输方程》，2022年，科学出版社，排名11"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "已授权发明专利清单："
+        ],
+        [
+          "[1] 美国发明专利，PROGRAMMABLE ANNULAR LED ILLUMINATION-BASED HIGH EFFICIENCY QUANTITATIVE PHASE MICROSCOPY IMAGING METHOD（2020.01），US/2020/0209604，排名第三（导师前二，共6人）"
+        ],
+        [
+          "[2] PCT国际发明专利，基于环形可编程LED照明的高效率定量相位显微成像方法（2019.02），WO/2019/024491，排名第三（导师前二，共6人）"
+        ],
+        [
+          "[3] PCT国际发明专利，基于光强传输方程的环形光照明高分辨率定量相位显微成像方法（2018.09），WO/2018/171383，排名第三（导师前二，共6人）"
+        ],
+        [
+          "[4] PCT国际发明专利，一种基于大照明数值孔径的大视场高分辨率显微成像装置及迭代重构方法（2018.09），WO/2018/171381，排名第三（导师前二，共6人）"
+        ],
+        [
+          "[5] 中国发明专利，一种基于大照明数值孔径的大视场高分辨率显微成像装置及迭代重构方法（2017.03），ZL201710182458.7，排名第二（导师第一，共8人）"
+        ],
+        [
+          "[6] 中国发明专利，一种针对傅立叶叠层显微成像技术的位置校正方法（2016.06），ZL201610470536.9，排名第二（导师第一，共7人）"
+        ],
+        [
+          "[7] 中国发明专利，一种傅立叶叠层显微成像系统的最优系统参数选择方法（2016.06），ZL201610473558.0，排名第二（导师第一，共7人）"
+        ],
+        [
+          "[8] 中国发明专利，一种针对傅立叶叠层显微成像技术的自适应去噪方法（2016.06），ZL201610474615.7，排名第二（导师第一，共15人）"
+        ],
+        [
+          "[9] 中国发明专利，基于双波长数字全息技术的透射式显微成像装置及其方法（2015.09），ZL201510631815.4，排名第二（导师第一，共15人）"
+        ],
+        [
+          "[10] 中国发明专利，一种基于降采样相位畸变主成分分析的快速相位畸变补偿方法（2015.09），ZL201510631655.3，排名第二（导师第一，共15人）"
+        ],
+        [
+          "[11] 中国发明专利，基于合成相位传递函数的非干涉相位成像方法（2015.09），ZL201510631826.2，排名第二（导师第一，共15人）"
+        ],
+        [
+          "[12] 中国发明专利，基于相位一致性和场景运动估计的微光视频去噪方法（2015.05），ZL201510283869.6，排名第二（导师第一，共7人）"
+        ],
+        [
+          "[13] 中国发明专利，基于最优哈达玛编码的大视场高分辨率显微成像方法（2015.04），ZL201510186030.0，排名第二（导师第一，共16人）"
+        ],
+        [
+          "[14] 中国发明专利，自适应像差校正反射式傅里叶叠层成像方法（2024.05.17），CN202410618591.2，排名第一"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "从2021年起，每年秋季承担本科生《物理光学》专业选修课的教学工作。此外，每年暑假还会负责一场本科生夏令营的科普课程讲座。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "从2019年起，主要负责指导实验室的硕士研究生11名、博士研究生1名；另外指导本科毕设6名。从2023年起，获得硕士生导师资格，开始招收硕士研究生。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本人所在的南京理工大学智能计算成像实验室是南京理工大学“光谱成像与信息处理”科研团队的一个分支方向。实验室所依托的学科平台包括江苏省光谱成像与智能感知重点实验室，教育部高维信息智能感知与系统重点实验室，近程高速目标探测技术国防重点学科实验室等6个高层次研究平台以及科技部图像测量技术研究国家示范型国际科技合作基地，教育部先进光电探测成像理论与技术“111计划”创新引智基地2个高层次国际合作交流平台，实验室已先后已投入3500万元建设先进的硬件实验平台，为科学研究、工程应用、人才培养和国际交流提供了重要保障。"
+        ],
+        [
+          "近年来，本人所在团队承担国家重点研发计划课题、国家自然科学基金重点项目、国家自然科学基金优秀青年基金项目、江苏省基础前沿引领专项等二十余项国家/国防/部省级高水平研究课题。现有实验室面积2000多平方米，包括100平米千级超净间，具备共聚焦显微镜、全息层析显微镜、全电动活细胞工作站、超高速摄像机、科研级EMCCD/SCMOS、各类空间光调制器等大型仪器及其配套设备200余台/套，建成了与国际前沿接轨的现代化高水平实验平台。"
+        ],
+        [
+          "本人所在团队研制出了世界上首台非干涉、多模态定量相位显微镜，该仪器集成了明场、暗场、差分相衬、莱茵伯格、光场、定量相位等专用显微镜的多项功能。该成果获得了2020年中国光学工程学会科技创新奖技术发明类一等奖和2020年江苏省科学技术奖基础类一等奖，本人为第三完成人。2023年10月17日，锆石光电（苏州）有限公司在苏州吴中区正式成立，同时推出两款智能计算成像显微镜产品：无标记光强衍射层析显微镜（SC3000/SC3000-FL/Pro）和无透镜数字全息活细胞成像分析仪（LF100/LF300）。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年1月20日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkwhe1gCrOiGWs0H16vyl0!CcOuAWSMuCx",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=my2r7hed6XA4SKn!2WgvKw==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

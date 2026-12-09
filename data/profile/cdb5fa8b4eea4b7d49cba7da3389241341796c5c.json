@@ -1,0 +1,334 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "韩冰",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "韩冰"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1984年7月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hanbing@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "激光与物质相互作用，激光空泡动力学，激光微纳制造"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020/1 - 至今，南京理工大学，电子工程与光电技术学院，副研究员"
+        ],
+        [
+          "2018/6-2019/12，南京理工大学，先进发射协同创新中心，副研究员"
+        ],
+        [
+          "2013/11-2018/5，南京理工大学，先进发射协同创新中心，助理研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011/08-2012/09，德国哥廷根大学，生物物理系，联合培养博士"
+        ],
+        [
+          "2010/09-2011/07，德国吕贝克大学，生物医学系，联合培养博士"
+        ],
+        [
+          "2008/09-2013/09，南京理工大学，信息物理与工程系，博士"
+        ],
+        [
+          "2006/09-2008/07，南京理工大学，信息物理与工程系，硕士"
+        ],
+        [
+          "2002/09-2006/07，南京理工大学，光信息科学与技术系，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《激光技术》编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家级项目2项，省部级项目1项，横向项目3项，科研经费近400万元。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "第一作者和通讯作者论文"
+        ],
+        [
+          "47. 戴冬磊, 马金苗, 韩冰*, 吴艳琴, 陆晓阳. 纳秒多脉冲激光诱导单晶GaAs表面周期性微纳结构机理研究[J]. 中国激光, 2027, 54(22): 2213001."
+        ],
+        [
+          "46. 吴艳琴, 马金苗, 韩冰*, 戴冬磊, 陆晓阳. 金属氧化物颗粒对纳秒激光诱导不锈钢表面LIPSS形貌的调控机理研究[J]. 中国激光, 2027, 54(17): 1713003."
+        ],
+        [
+          "45. 马金苗, 韩冰*, 戴冬磊, 吴艳琴, 陆晓阳. 基于金属材料表面纳米颗粒的LIPSS调控机理研究[J]. 中国激光, 2027, 54(07): 0713002."
+        ],
+        [
+          "44. Wenqiang He, Yanfeng Liu, Bing Han*, Jinmiao Ma, Yanqin Wu, Xiaoyang Lu, Donglei Dai, Muchun Zhou, Yanru Chen, Study on Orientation Rotation Mechanism of LIPSS Induced on Stainless Steel Surface by Multi-pulse Ultraviolet Nanosecond Laser, Surfaces and Interfaces 102, 111244 (2026)."
+        ],
+        [
+          "43. 翟辉, 赵悦, 韩冰*, 沈中华*, 李泽文, 潘云香. 低气压环境中连续/脉冲复合激光对钛合金的烧蚀特性研究[J]. 中国激光, 2026, 53(08): 0802608."
+        ],
+        [
+          "42. 马金苗, 程勇兵, 韩冰*, 戴冬磊. 金属铁颗粒诱导周期性结构形成机制研究[J]. 中国激光, 2026, 53(06): 0613002."
+        ],
+        [
+          "41. Si-Qi Cao, Han Dai, Bing Han*, Xi Wang*, Yan-Feng Liu, Yi-Yang Lu, Multi-pulse nanosecond laser induced periodic surface structures on single-crystal germanium, Optics and Laser Technology 181, 112035 (2025)."
+        ],
+        [
+          "40. Kun Xu, Yue Zhao, Hui Zhai, Bing Han*, Zhonghua Shen*, Zewen Li, Ripple formation on TA2 pure titanium surface induced by annular laser beam at low pressure environment, Optics and Laser Technology 181, 111662 (2025)."
+        ],
+        [
+          "39. 张静, 韩冰*, 刘延硕, 戴晗, 王仁杰. 激光诱导金表面周期性结构瞬态特性理论研究[J]. 激光与光电子学进展, 2025, 62(01): 0114002."
+        ],
+        [
+          "------ 2025年第01期《激光与光电子学进展》“优秀论文”"
+        ],
+        [
+          "38. 刘延硕,程勇兵,韩冰*,张静,戴晗,王仁杰.基于二维预制结构阵列的金属表面LIPSS调控机理研究[J]. 中国激光, 2024, 51(24): 2402403."
+        ],
+        [
+          "------ 2024年第24期《中国激光》“优秀论文”"
+        ],
+        [
+          "37. 戴晗, 韩冰*, 张静, 刘延硕, 王仁杰. 单晶锗表面预制结构辅助纳秒和皮秒激光诱导周期性结构机理研究[J]. 中国激光, 2024, 51(23): 2313001."
+        ],
+        [
+          "36. Shengying Lai, Ye Liu*, Liping Gong, Yue Zhao, Chaomin Zhang, Bing Han*, Laser-induced surface structures at polymer surfaces irradiated by ns-UV-laser in water confinement and in air, Optics and Laser Technology 168, 109871 (2024)."
+        ],
+        [
+          "35. Martin Ehrhardt*, Shengying Lai, Pierre Lorenz, Joachim Zajadacz, Bing Han*, Klaus Zimmer*, Self-organized submicron structures in photoresist films by UV-laser irradiation at water?confined conditions, Applied Physics A 129, 623 (2023)."
+        ],
+        [
+          "34. Yue Zhao, Bing Han*, Zhonghua Shen*, Zewen Li, Yunxiang Pan, Melt flow and ripple formation induced by continuous wave laser irradiating of copper foil at 10 Pa, Optics and Laser Technology 161, 109169 (2023)."
+        ],
+        [
+          "33. Xi Wang, Bing Han*, Martin Ehrhardt, Dongsik Kim, Fengyun Zhang, Jin Wang, Pingping Wang, Shufeng Sun*, Optimizing Hole Shape and Improving Surface Quality of Inconel 718 Alloy by High?Temperature Chemical Assisted Laser Processing, Metals and Materials International, 29, 1991-2003, (2023)."
+        ],
+        [
+          "32. Xi Wang, Bing Han*, Martin Ehrhardt, Fengyun Zhang, Jin Wang, Pingping Wang, Peter Pavol Monka, Shufeng Sun*, Non-damage deep etching of SiC by hybrid laser-high temperature chemical processing, Int J Appl Ceram Technol. 19, 2344-2355 (2022)."
+        ],
+        [
+          "31. 廖小杰, 林素颖, 韩冰*, 超快激光诱导单晶硅瞬态光学性质演化机理, 红外与激光工程, 51 (2), 20210907–1-9 (2022)."
+        ],
+        [
+          "30. 林素颖, 廖小杰, 韩冰*, 纳秒激光诱导聚酰亚胺薄膜周期性结构的产生, 红外与激光工程, 51 (2), 20210911–1-7 (2022)."
+        ],
+        [
+          "29. Cai-Yun Yu, Yu-Fan Gao, Bing Han*, Martin Ehrhardt, Pierre Lorenz, Ling-Fei Xu, Ri-Hong Zhu, Picosecond laser induced periodic surface structures on K9 glass, Surfaces and Interfaces, 23, 101026 (2021)."
+        ],
+        [
+          "28. Xiao Li, Wentao Hou, Bing Han*, Lingfei Xu, Zewen Li, Pengyu Nan, Xiaowu Ni, Thermal response during volumetric ablation of carbon fiber composites under a high intensity continuous laser irradiation, Surfaces and Interfaces, 23, 101032 (2021)."
+        ],
+        [
+          "27. Jie Zhou, Zewen Li, Bing Han*, Yunxiang Pan, Xiaowu Ni, Zhonghua Shen, Investigation of the transient phase change of silicon irradiated by CW fiber laser, Surfaces and Interfaces, 23, 101011 (2021)."
+        ],
+        [
+          "26. Yue Zhao, Jie Zhou, Bing Han*, Zhonghua Shen*, Xiaowu Ni, Material removal characteristics of TC4 alloy by continuous wave irradiation at low pressure, Surfaces and Interfaces 20, 100541 (2020)."
+        ],
+        [
+          "25. Yu-Fan Gao, Cai-Yun Yu, Bing Han*, Martin Ehrhardt, Pierre Lorenz, Ling-Fei Xu, Ri-Hong Zhu, Picosecond laser-induced periodic surface structures (LIPSS) on crystalline silicon, Surfaces and Interfaces 19, 100538 (2020)."
+        ],
+        [
+          "24. Xiao Li, Wentao Hou, Bing Han*, Lingfei Xu, Zewen Li, Pengyu Nan, Xiaowu Ni, Investigation on the Continuous Wave Mode and the ms Pulse Mode Fiber Laser Drilling Mechanisms of the Carbon Fiber Reinforced Composite, Polymers 12, 706 (2020)."
+        ],
+        [
+          "23. Xiao Li, Martin Ehrhardt, Pierre Lorenz, Bing Han*, Shengying Lai, Klaus Zimmer, Lingfei Xu, Pengyu Nan, Xiaowu Ni, Influence of surface treatment with infrared nanosecond laser on adhesion performance of adhesion-bonded carbon fiber/epoxy composite, Journal of Adhesion Science and Technology 34, 1399-1425 (2020)."
+        ],
+        [
+          "22. Xiongtao Zhao, Martin Ehrhardt, Pierre Lorenz, Bing Han*, Klaus Zimmer*, Lingfei Xu, Xiaowu Ni, Nanosecond Nd:YAG laser induced backside wet etching of NaCl with eutectic gallium-indium alloy as absorbing liquid, Surfaces and Interfaces 17, 100353 (2019)."
+        ],
+        [
+          "21. Martin Ehrhardt, Bing Han*, Frank Frost, Pierre Lorenz, Klaus Zimmer*, Generation of Laser-Induced Periodic Surface Structures (LIPSS) in Fused Silica by Single NIR Nanosecond Laser Pulse Irradiation in Confinement, Appl. Surf. Sci. 470, 56-62 (2019)."
+        ],
+        [
+          "20. Martin Ehrhardt, Pierre Lorenz, Bing Han*, Rihong Zhu, and Klaus Zimmer*, Laser-Induced Backside Wet Etching of SiO2 with a Visible Ultrashort Laser Pulse by Using KMnO4 Solution as an Absorber Liquid, JLMN-Journal of Laser Micro/Nanoengineering 13, 47-54 (2018)."
+        ],
+        [
+          "19. Bing Han*, Rihong Zhu, Zhenyan Guo, Liu Liu, and Xiao-Wu Ni, Control of the liquid jet formation through the symmetric and asymmetric collapse of a single bubble generated between two parallel solid plates, European Journal of Mechanics / B Fluids 72, 114-122 (2018)."
+        ],
+        [
+          "18. Martin Ehrhardt, Pierre Lorenz, Lukas Bayer, Bing Han*, and Klaus Zimmer*, Studies of the confinement at laser-induced backside dry etching using infrared nanosecond laser pulses, Appl. Surf. Sci. 427, 686-692 (2018)."
+        ],
+        [
+          "17. Bing Han*, Liu Liu, and Xiao-Wu Ni, Investigation of the interaction dynamics of a pair of laser-induced bubbles generated at the same time through double-exposure strobe method and numerical simulations, Phys. Fluids 29, 087103 (2017)."
+        ],
+        [
+          "16. Bing Han*, Liu Liu, Xiong-Tao Zhao, and Xiao-Wu Ni, Liquid jet formation through the interactions of a laser-induced bubble and a gas bubble, AIP Adv. 7, 105305 (2017)."
+        ],
+        [
+          "15. Hao Qiang, Jun Chen, Bing Han*, Yunxiang Pan, Hongchao Zhang, Zhonghua Shen, Jian Lu, and Xiaowu Ni, Interaction between a bubble and a metal target for underwater laser propulsion, Appl. Optics 56, 3193-3198 (2017)."
+        ],
+        [
+          "14. Hao Qiang, Bing Han*, Jun Chen, Chen Yang, Thomas Li, Yunxiang Pan, Zhonghua Shen, Jian Lu, and Xiaowu Ni, Dynamics study of a laser-induced bubble on a finite metallic surface in water, AIP Adv. 7, 075109 (2017)."
+        ],
+        [
+          "13. Aasma Tabassum, Jie Zhou, Bing Han*, Xiaowu Ni, and Maryam Sardar, Numerical Simulation and Experimental Investigation of Ti-6Al-4V Melted by CW Fiber Laser at Different Pressures, Optoelectron. Lett. 13, 0299-0303 (2017)."
+        ],
+        [
+          "12. Xiong-Tao Zhao, Feng Tang, Bing Han*, and Xiao-Wu Ni, The influence of laser ablation plume at different laser incidence angle on the impulse coupling coefficient with metal target, J. Appl. Phys. 120, 213103 (2016)."
+        ],
+        [
+          "11. Bing Han, Karsten Köhler, Kerstin Jungnickel, Robert Mettin, Werner Lauterborn, and Alfred Vogel*, Dynamics of laser-induced bubble pairs, J. Fluid Mech. 771, 706-742 (2015)."
+        ],
+        [
+          "10. Hao Qiang, Jun Chen, Bing Han*, Zhong-Hua Shen, Jian Lu, Xiao-Wu Ni, Study of underwater laser propulsion using different target materials, Opt. Express 22, 17532-45 (2014)."
+        ],
+        [
+          "9. Bing Han, Karsten Kohler, Robert Mettin, Alfred Vogel*. Numerical simulation of bubble interactions (Oral presentation). 38th Jahrestagung für Akustik, 2012, Darmstadt, Germany."
+        ],
+        [
+          "8. Bing Han, Yun-Xiang Pan, Ya-Li Xue, Jun Chen, Zhong-Hua Shen, Jian Lu, Xiao-Wu Ni*. Mechanical effects of laser-induced cavitation bubble on different geometrical confinements for laser propulsion in water. Optics and Lasers in Engineering, 2011 (49): 428-433."
+        ],
+        [
+          "7. Bing Han, Jun Chen, Zhong-Hua Shen, Jian Lu, Xiao-Wu Ni*. Investigation of wedge-shaped propelled surfaces for laser propulsion in water environment. Optics &Laser Technology, 2011 (43): 604-608."
+        ],
+        [
+          "6. Bing Han, Bei-Bei Li, Hong-Chao Zhang, Jun Chen, Zhong-Hua Shen, Jian Lu, and Xiao-Wu Ni*. Numerical investigation of laser propulsion for transport in water environment (Invited paper). AIP Conference Proceedings, International Symposium on High Power Laser Ablation, 2010, Santa Fe, USA (1278): 165-174."
+        ],
+        [
+          "5. Bing Han, Bo Yang, Rui Zhao, Hong-Chao Zhang, Zhong-Hua Shen, Jian Lu, Xiao-Wu Ni*. The influence of thermodynamic gas parameters on laser-induced bubble dynamics in water. European Journal of Mechanics B/Fluids, 2010 (29): 430-434."
+        ],
+        [
+          "4. Bing Han, Zhong-Hua Shen, Jian Lu, Xiao-Wu Ni*. Numerical study of water-confinement geometries for laser propulsion. Optics and Lasers in Engineering, 2010 (48): 950-957."
+        ],
+        [
+          "3. Bing Han, Jun Chen, Hong-Chao Zhang, Zhong-Hua Shen, Jian Lu, Xiao-Wu Ni*. Influence of different interfaces on laser propulsion in water environment. Optics &Laser Technology, 2010 (42): 1049-1053."
+        ],
+        [
+          "2. Bing Han, Zhong-Hua Shen, Jian Lu, Xiao-Wu Ni*. Laser propulsion for transport in water environment. Modern Physics Letters B, 2010 (24): 641-648."
+        ],
+        [
+          "1. Bing Han, Bo Yang, Zhong-Hua Shen, Jian Lu, Xiao-Wu Ni*. Numerical investigation of the influences of liquid viscosity, surface tension and initial bubble gas content on the dynamic properties of a laser-induced cavitation bubble. Lasers in Engineering, 2010 (19): 307-316."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1、本科生课程（中文授课）"
+        ],
+        [
+          "（1）专业基础课：激光原理（48 学时，3 学分）"
+        ],
+        [
+          "（2）专业方向课：激光技术与应用 （32 学时，2 学分）"
+        ],
+        [
+          "（3）专业选修课：超快激光微纳加工原理与应用（32 学时，2 学分）"
+        ],
+        [
+          "（4）通识课：超快激光书写微纳世界之美（32 学时）"
+        ],
+        [
+          "（5）通识课：当激光遇见生命体（32 学时）"
+        ],
+        [
+          "2、研究生课程（中文授课）"
+        ],
+        [
+          "（1）专业选修课：激光与生物组织相互作用原理与应用 （32 学时，2 学分）"
+        ],
+        [
+          "3、研究生课程（英文授课）"
+        ],
+        [
+          "（1）留学生：Laser Principle and Application （48 hours，3 points）"
+        ],
+        [
+          "（2）留学生：Laser Interaction with Materials （32 hours，2 points）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月25日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIvSs5qihJw38y4YRW7fpnYkTjsb!I8T9DGP7Ut3fvha",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=o9TGx96ZYcrPu3k898uwZg==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

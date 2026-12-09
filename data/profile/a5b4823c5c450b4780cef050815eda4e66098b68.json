@@ -1,0 +1,178 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "归明月",
+  "yxsh": "121",
+  "college": "瞬态物理国家重点实验室",
+  "discipline": "0801 力学",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "归明月"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南省新野县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "mygui@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "瞬态物理国家重点实验室"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080104|工程力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、爆轰理论及其应用（推进）；2、流动控制；3、反应流的高性能计算；4、光滑粒子流体动力学（SPH）算法的研究"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持项目："
+        ],
+        [
+          "1、国家自然科学基金面上项目（11672136），2017-2020."
+        ],
+        [
+          "2、北理工爆炸科学与技术国家重点实验室开放基金（KFJJ17-11M），2017-2018."
+        ],
+        [
+          "3、国家自然科学基金青年基金（11202104），2013-2015."
+        ],
+        [
+          "4、瞬态物理重点实验室开放基金，2012-2013."
+        ],
+        [
+          "5、教育部博士点基金，2012-2014."
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "2008年度南京理工大学优秀博士论文，2011年入选南京理工大学“卓越计划‘紫金之星’”，在国内外期刊上发表论文60多篇。"
+        ],
+        [
+          "代表性论文："
+        ],
+        [
+          "1. Zhenhua Pan, Zenghai Zhang, Huaiyuan Yang, Mingyue Gui*, et al. Experimental and numerical investigation on flame propagation and transition to detonation in curved channel. Aerospace Science and Technology, 2021, 118: 107036."
+        ],
+        [
+          "2.Xudong Zhang, Mingyue Gui*, Zhenhua Pan, Hui Zhang. Numerical investigation on the rotating detonation critical mode for a methane–air mixture in an annular tube using reactive Navier–Stokes equations. Journal of Thermal Analysis and Calorimetry, 2021，144：2285-2293."
+        ],
+        [
+          "3. Zhuo Xu, Gang Dong*, Zhenhua Pan, Mingyue Gui. Standing window of oblique detonation with pathological behavior. Chinese Journal of Aeronautics, 2021, 34(5): 496-503."
+        ],
+        [
+          "4. 归明月*， 张镭潆，崔皓，张辉. 与爆轰相关的湍流燃烧. 空气动力学学报，2020，38（03）：515-531."
+        ],
+        [
+          "5. Hao Cui, Mingyue Gui,* Leiying Zhang, Hui Zhang. Influence of Taylor waves on standing windows of oblique detonation wave.The 2020 Spring International Conference on Defence Technology, 2020.10.26-30."
+        ],
+        [
+          "6. Jiang D.W., Zhang H.*, Fan B.C., Zhao Z.J., Gui M.Y., Chen Z.H., Vortex structures and drag reduction in turbulent channel flow with the effect of space-dependent electromagnetic force. Ocean Engineering, 2019, 176, 74-83."
+        ],
+        [
+          "7. Zhang H.*, Liu M.K., Han Y., Gui M.Y., Li J.,Chen Z.H., Suppression mechanism of two-degree-of-freedom vortex-induced vibration by Lorentz forces in the uniform flow. Computers & Fluids, 2017, 159, 112-122."
+        ],
+        [
+          "8. Mingyue Gui*， Baochun Fan and Baoming Li. Detonation diffraction in combustible high speed flows. Shock Waves. 2016,26(2):169-180."
+        ],
+        [
+          "9. Mingyue Gui* and Baochun Fan. Wavelet structure of wedge-induced oblique detonation waves. Combustion Science and Technology, 2012,184:1456-1470."
+        ],
+        [
+          "10. Mingyue Gui, Baochun Fan and Gang Dong. Periodic oscillation and fine structure of wedge-induced oblique detonation waves.Acta Mechanica Sinica, 2011, 27(6): 922-928."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "研究生专业课："
+        ],
+        [
+          "1.《湍流燃烧学基础》48学时"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年3月15日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEInRL1L4TNTC7tmf7CBlLO8FrNncb-MzhfgLZtQB5!P",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Tw7VFS3BaQS2avJhQQr-YQ==&yxsh=QzH4oUyuFJQ=&zydm=eSzLbFSLgRw="
+}

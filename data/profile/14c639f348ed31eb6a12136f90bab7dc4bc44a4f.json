@@ -1,0 +1,168 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "郑震",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "郑震"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖北武穴市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhengzhen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区南京理工大学智能弹药楼"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.引信设计与系统分析技术； 2.激光探测与成像技术； 3.多模态数据处理与目标识别技术。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021-2024，南京理工大学，紫金博士后"
+        ],
+        [
+          "2023-2024，南京理工大学，副研究员"
+        ],
+        [
+          "2024-至今，南京理工大学，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2022年入选“江苏省卓越博士后”计划；"
+        ],
+        [
+          "2024年入选江苏省高层次人才培养计划（“333工程”）（第三层次）。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《南京理工大学学报》青年编委，IOP杂志社\"TRUSTED REVIEWER\"，Remote Sensing 客座编辑，EAAI、OLT、FOP、RS、MST等期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金、中国博士后科学基金、173领域基金、173基础加强子课题、装备预研等国家、省部级项目7项，担任某型装备研制副总师。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表SCI/EI论文40余篇，其中第一/通讯作者20余篇。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权发明专利16项。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导学生获得“挑战杯”全国大学生课外学术科技作品竞赛“揭榜挂帅”专项赛一等奖、三等奖各一项。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在团队带头人张合教授为行业的顶级专家。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年5月12日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLYWrkHey1ntA3j4WMRHAH01hLNmhU4y2j8Il5Azgc8K",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=N3LJscjOEDw-9SvIziY84g==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

@@ -1,0 +1,245 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "宋杰",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "宋杰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "连云港市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "教研室副主任"
+        },
+        {
+          "label": "Email",
+          "value": "songjie@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1特种装备新概念、新结构与新原理研究； 2速射武器关键技术研究（转管、转膛、链式）； 3多物理场耦合的弹/枪相互作用机理； 4智能打击云台关键技术研究。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023-06 至 今, 南京理工大学, 机械工程学院, 副教授"
+        ],
+        [
+          "2017-09 至 2023-05, 南京理工大学, 机械工程学院, 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009-09 至 2017-06, 南京理工大学, 兵器科学与技术, 博士"
+        ],
+        [
+          "2005-09 至 2009-06, 南京理工大学, 武器系统与工程, 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "宋杰(2/6); 小口径身管武器高初速低后坐关键技术, 工业和信息化部, 国防发明三等奖, 2023(邱明; 宋杰; 廖振强; 郝坤鹏; 买瑞敏; 刘世君)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "身管武器可调矢量推力动力偶振动控制机理研究"
+        ],
+        [
+          "基于多目标优化的×××××快速设计与仿真技术"
+        ],
+        [
+          "××××结构分系统设计"
+        ],
+        [
+          "多孔道分叉管内三维两相流高温高压火药瞬态流动特性"
+        ],
+        [
+          "轻武器×××发射基础技术"
+        ],
+        [
+          "非致命动能弹钝击基于人体解剖学结构的仿生靶标机理研究"
+        ],
+        [
+          "身管武器分散装药顺序引燃与多腔室流动控制的微后坐机理研究"
+        ],
+        [
+          "××××结构分系统设计"
+        ],
+        [
+          "打击性能试验服务与技术研究"
+        ],
+        [
+          "拐弯枪枪架开发合同"
+        ],
+        [
+          "200W产品枪击试验安全性评估"
+        ],
+        [
+          "超低空静电目标的方位探测机理"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Jie Song; Peng Si; Hong-liang Hua; Zhi-lin Wu; Kun Liu ; Dynamics of a Multi-pulse Excited Rotating Beam System, Journal of Vibration Engineering & Technologies, 2023, 23(42417):1-11"
+        ],
+        [
+          "Jie Song; Peng Si; Hongliang Hua; Ming Qiu ; Research on the Inherent Nonlinearity Calibration of the Potentiometer of a Miniature Linear Series Elastic Actuator, Actuators, 2022, 11(8): 1-12"
+        ],
+        [
+          "Jie Song; Sujie Xian; Hongliang Hua; Zhilin Wu; Kun Liu ; Transient Dynamics of an Axially Moving Beam Subject to Continuously Distributed Moving Mass, Journal of Vibration Engineering & Technologies, 2022, 022(00748): 1-12"
+        ],
+        [
+          "Jie Song; Peng Si; Hongliang Hua; Zhongxin Li ; A DVA-Beam Element for Dynamic Simulation of DVA-Beam System: Modeling, Validation and Application, Symmetry, 2022, 14(8): 1-15"
+        ],
+        [
+          "宋杰,廖振强,李洪强,邱明.双药室喷管气流反推减后坐机理[J].哈尔滨工业大学学报,2018,50(10):79-87."
+        ],
+        [
+          "宋杰,邱明,廖振强,王涛.两种喷管气流反推装置建模与发射性能对比分析[J].北京理工大学学报,2018,38(06):585-592,605."
+        ],
+        [
+          "Jie Song; Hongliang Hua; Zhenqiang Liao; Tao Wang; Ming Qiu. Combined Size and Shape Optimization of Structures with DOE,RSM and GA[J].Journal of Beijing Institute of Technology,2018,27(02):267-275."
+        ],
+        [
+          "宋杰,廖振强,李佳圣,肖俊波.导气与枪管浮动混合式自动机动力学特性研究[J].兵工学报,2014,35(06):753-761."
+        ],
+        [
+          "宋杰,邱明,廖振强,华洪良.首发浮动的高初速榴弹机枪发射性能研究[J].弹道学报,2017,29(02):70-77."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "自动武器火药燃气能量利用新原理与新技术，专著，国防工业出版社（ISSN：978-7-118-12779-9）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "宋杰; 邱明; 廖振强; 王涛; 肖俊波 ; ×××钳式封闭结合××××××与高初速方法, 2023-12-22, 中国, ZL 202018000321.8"
+        ],
+        [
+          "宋杰; 李子健; 邱明; 黄文俊; 杨亮 ; 一种非完全齿轮控制旋转可折叠翼飞行装置, 2022-11-18, 中国, CN202111462363.3"
+        ],
+        [
+          "宋杰; 邱明; 吴访升; 王亚平; 廖振强; 王涛; 华洪良; 李洪强; 咸东鹏; 肖俊波, ××杠杆式延时××降低射频机构, 2018.5.4, 中国, ZL201518003335.4"
+        ],
+        [
+          "宋杰; 邱明; 吴访升; 任鸿友; 廖振强; 王涛; 王亚平; 李洪强; 华洪良; 甄建斌, ××摩擦力恒定型××式双向缓冲器, 2018.5.4, 中国, ZL201518003333.5"
+        ],
+        [
+          "邱明; 宋杰; 廖振强; 王涛; 李洪强; 肖俊波 ; 串联装药××××××稀疏波无后坐发射××及方法, 2021-4-2, 中国, ZL 201718002948.5"
+        ],
+        [
+          "邱明; 宋杰; 廖振强; 肖俊波; 李洪强; 王涛, 环形×××高初速微后坐身管××, 2017-6-16, 中国, ZL201418007917.5"
+        ],
+        [
+          "邱明; 宋杰; 廖振强; 肖俊波; 李洪强; 王涛, 基于稀疏波减后坐的×××式超高初速身管××, 2017.4.12, 中国, ZL201418007544.1"
+        ],
+        [
+          "廖振强; 宋杰; 邱明; 李洪强; 甄建斌; 李佳圣; 王涛; 肖俊波; 华洪良, 身管××后×××稳定器, 2017.1.11, 中国, ZL201418003427.8"
+        ],
+        [
+          "廖振强; 宋杰; 邱明; 甄建斌; 王涛; 李洪强; 肖俊波; 李佳圣; 咸东鹏, 机载弹射系统×××××××滑块式×××装置, 2016.1.27, 中国, ZL201318005866.8"
+        ],
+        [
+          "廖振强; 宋杰; 吴访升; 邱明; 王亚平; 王涛; 李洪强; 华洪良; 肖俊波;咸东鹏, ××浮动减后坐××式加速开锁机构, 2017.9.290, 中国, ZL201518003332.0"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年7月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOh1n24Cc6T0ApL-Efgj1ufKFzQWojM9xG!GycF1v9Uu",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=rW!H2Cs9R6XbtITQzWibIg==&yxsh=h0hmWxvmvA0=&zydm=ZIZsr0qYD8I="
+}

@@ -1,0 +1,331 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "汪进文",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "汪进文"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1994年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽望江县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "javedwjw@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "自动化学院鼎新楼8024房间"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://jszy.njust.edu.cn/zdh/wjw/list.psp"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.自主导航方面：惯性导航、初始对准、组合导航、多源滤波、姿态测量、协同导航、行人导航； 2.智能导航方面：深度学习驱动导航、深度学习赋能滤波、视觉智能导航、雷达智能导航； 3.器件标定方面：惯性器件标定与误差补偿、地磁标定； 4.制导炮弹方面：制导炮弹，弹道辨识，弹道预测，弹道重构； 5.无人系统方面：无人机动力学系统，参数辨识，自主探测。 有新颖想法的学生，也可以为你开展相关研究！"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023年6月－至今，南京理工大学，自动化学院，副研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2019年9月－2023年6月，北京理工大学，自动化学院，控制科学与工程，工学博士"
+        ],
+        [
+          "2021年10月－2022年10月，新加坡国立大学，人工智能，基金委联合培养"
+        ],
+        [
+          "2017年9月－2019年6月，北京理工大学，自动化学院，控制科学与工程，工学硕士"
+        ],
+        [
+          "2013年9月－2017年6月，哈尔滨工程大学，自动化学院，探测制导与控制技术，工学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "[1] 2023年入选第九届中国科协青年人才托举工程"
+        ],
+        [
+          "[2] 中国惯性技术学会技术发明一等奖"
+        ],
+        [
+          "[3] 北京理工大学优秀博士学位论文"
+        ],
+        [
+          "[4] 中国惯性技术学会科学技术进步一等奖"
+        ],
+        [
+          "[5] 中国惯性技术学会青年创新论文奖（博士）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任中国航空学会制导导航与控制分会青年委员，中国自动化学会学工委委员，《导航与控制》、《弹道学报》、《弹箭与制导学报》、《兵器装备工程学报》、《广东工业大学学报》、《江苏大学学报》、《导航与控制》、《无人系统技术》青年编委，《信息与控制》青年顾问团专家，2024年IEEE TIM优秀审稿人、兵器装备工程学报优秀青年编委，2025年《导航与控制》优秀青年编委，为IEEE TIE、IEEE TIM、IEEE TGRS、IEEE SENS J等SCI刊源审稿人。"
+        ],
+        [
+          "《中国惯性技术会学》、《中国宇航学会》会员。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] GFKGJ基础研究，参与。"
+        ],
+        [
+          "[2] 开放基金，主持，10w。"
+        ],
+        [
+          "[3] 自主科研，主持，10w。"
+        ],
+        [
+          "[4] 国自然，主持，30w。"
+        ],
+        [
+          "[5] JKW重点，参与。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Wang Jinwen, Yang Li and Bo Yuming, IANet: A Deep Learning Inertial Navigation Initial Alignment Framework[J].IEEE Internet of Things Journal, 2025,doi: 10.1109/JIOT.2025.3603219."
+        ],
+        [
+          "[2] Wang Jinwen, Yang Li and Bo Yuming, GPMInav: Guided Projectiles Model/Inertial Autonomous Navigation Framework[J]. IEEE Transactions on Instrumentation and Measurement, vol. 74, pp. 1-9, 2025, doi: 10.1109/TIM.2025.3568994."
+        ],
+        [
+          "[3] Wang Jinwen, Deng Zhihong, Shen Kai and Bo Yuming, Recurrent EKF-Based Inertial-Aided Magnetometer Online Calibration for Complex Interference Environment[J]. IEEE Transactions on Industrial Electronics,2024,1-11."
+        ],
+        [
+          "[4] Wang Jinwen,Deng Zhihong, Shen Kai and Bo Yuming. GPNet: A Deep Learning Guided Projectiles Navigation Framework[J]. IEEE/ASME Transactions on Mechatronics, 2024,1-11"
+        ],
+        [
+          "[5] Wang Jinwen, Bo Yuming, Deng Zhihong, Zhu Jianliang, Wu Panlong. Magnetic Velocity Odometer Construction and Evaluation Method Based on EMD-DTW[J]. IEEE Sensors Journal.2024,24(6): 7646 - 7655."
+        ],
+        [
+          "[6] Wang Jinwen, Deng Zhihong, Bo Yuming. Relaying Fast In-Flight Alignment Method Based on Adaptive Multiconstraints[J]. IEEE Sensors Journal.2024,24(2): 1264 - 1274."
+        ],
+        [
+          "[7] Wang Jinwen, Deng Zhihong, Liang Xinyu, Miao Zhihao. Functional Iteration in-Flight Alignment Method for Projectiles MSINS[J]. IEEE/ASME Transactions on Mechatronics,2022,27(5):2887-2896. (SCI:10.1109/TMECH.2021.3123951, IF: 6.4)"
+        ],
+        [
+          "[8] Wang Jinwen, Deng Zhihong, Shen Kai, Fu Mengyin. Statistical Confidence Domain Data Driven Based Fast In-flight Alignment Method[J]. Measurement, 2022,188(1):110394. (SCI: 10.1016/j.measurement.2021.110394, IF: 5.6)"
+        ],
+        [
+          "[9] Wang Jinwen, Deng Zhihong. Meng Zhidong, Shen Kai. Magnetoresistive Sensor Error Compensation Method Using Geometry-Constraint Contour Scaling[J]. IEEE Transactions on Instrumentation and Measurement,2022,71(1):1-9. (SCI: 10.1109/TIM.2021.3134747, IF: 5.6)"
+        ],
+        [
+          "[10] Wang Jinwen, Deng Zhihong, Liang Xinyu, Liu Ning. A MEMS gyroscope high-order calibration method for highly dynamic environments[J]. Measurement Science and Technology, 2021, 32(3):035115 (11pp). (SCI: 10.1088/1361-6501/abca55, IF: 2.4)"
+        ],
+        [
+          "[11] Wang Jinwen, Deng Zhihong. Shen Kai. Virtual Gyros Construction and Evaluation Method Based on BILSTM[J]. IEEE Transactions on Instrumentation and Measurement.2022,71(1):22235461. (SCI: 10.1109/TIM.2022.3212544, IF: 5.6)"
+        ],
+        [
+          "[12] Wang Jinwen, Xiao Xuan. Deng Zhihong, Fu Mengyin. ISSA Online Estimation Method for Guided Projectile Angular Rate Based on Magnetoresistive Sensors[J]. IEEE Sensors Journal. 2023,23(1):256-264. (SCI: 10.1109/JSEN.2022.3223117, IF: 4.3)"
+        ],
+        [
+          "[13] Deng Zhihong, Wang Jinwen, Liang Xinyu, Liu Ning. A Coupling Method of Geomagnetic Aided Inertial Attitude Errors[J]. IEEE Sensors Journal, 2020,20(23): 14282-14289. (SCI: 10.1109/JSEN.2020.3007210, IF: 4.3)"
+        ],
+        [
+          "[14] 邓志红, 汪进文, 尚剑宇, 张翔. 基于Hermite插值的制导炮弹姿态旋转矢量优化方法[J]. 兵工学报, 2018, 039(010):2056-2065."
+        ],
+        [
+          "[15] 苗志豪,汪进文,邓志红,等.基于自适应阈值实时探测修正的弹道仿真研究[C]//中国自动化学会.2020中国自动化大会(CAC2020)论文集.北京理工大学;,2020:5.DOI:10.26914/c.cnkihy.2020.043636."
+        ],
+        [
+          "[16] 宋玟洁,邓志红,汪进文.基于改进浣熊优化算法的制导炮弹空中对准方法[C]//中国惯性技术学会.惯性技术发展动态发展方向研讨会文集——新型惯性元件与先进导航技术.北京理工大学自动化学院,导航制导与控制技术教育部工程研究中心;,2023:8.DOI:10.26914/c.cnkihy.2023.040851."
+        ],
+        [
+          "[17] P. Zhang, Z. Deng, Z. Meng, H. Li, J. Wang and L. Wang, Pedestrian Inertial Positioning Method Based on Foot Quasi-Zero Velocity Observation Under Multiple Motion Modes, in IEEE Internet of Things Journal, vol. 10, no. 20, pp. 18438-18447, 15 Oct.15, 2023, doi: 10.1109/JIOT.2023.3280505."
+        ],
+        [
+          "[18] Z. Deng, J. Shang and J. Wang, Attitude Measurement Using Combination of Magnetoresistive Sensors Based on Improved Zero Crossings Method, 2018 IEEE CSAA Guidance, Navigation and Control Conference (CGNCC), Xiamen, China, 2018, pp. 1-6, doi: 10.1109/GNCC42960.2018.9019027."
+        ],
+        [
+          "[19] J. Li, L. Yang, J. Wang and L. He, Based on Subtraction-Average Assignment Optimization Algorithm for Weapon Target Assignment Problem, 2024 43rd Chinese Control Conference (CCC), Kunming, China, 2024, pp. 1806-1811, doi: 10.23919/CCC63176.2024.10661824."
+        ],
+        [
+          "[20] D. Jiesi, W. Jinwen and D. Zhihong, The research on intelligent error estimation and compensation method of the 9-axis micro-attitude sensor, 2022 China Automation Congress (CAC), Xiamen, China, 2022, pp. 4578-4583, doi: 10.1109/CAC57257.2022.10055102."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《无人平台多源导航原理》，排名第三"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1]汪进文,郑文杰,杨力,陈思园,何流,黄琦龙. 一种基于数据-模型双驱动的小样本弹道预测方法及系统[P]. 中国, ZL2024113057355.(授权)"
+        ],
+        [
+          "[2]汪进文; 薄煜明;朱建良;付梦印;吴盘龙;吴祥;何山. 一种基于循环EKF的惯性辅助地磁在线标定方法及系统[P],中国，ZL 2023 1 1332127.9.2024.（授权）"
+        ],
+        [
+          "[3]汪进文,薄煜明,朱建良,吴盘龙,付梦印,等.一种接力式快速空中对准方法[P],中国,ZL 2023 1 0968340.2.2024.（授权）"
+        ],
+        [
+          "[4]汪进文,薄煜明,付梦印,等.一种基于深度学习的制导炮弹导航方法及系统[P],中国,ZL 2023 1 0977773.4.2024.（授权）"
+        ],
+        [
+          "[5]汪进文,薄煜明,朱建良,吴盘龙,付梦印,等.一种几何约束数据增强的制导炮弹深度学习导航方法[P],中国,ZL 2023 1 0978070.3.2024. （授权）"
+        ],
+        [
+          "[6]汪进文,杨力,陈思园,黄琦龙,何流. 一种制导炮弹模型/惯性自主导航方法及系统[P],中国,ZL 2024 1 1446515.4,2025.（授权）"
+        ],
+        [
+          "[7]汪进文,车宏轩,杨力,陈思园,黄琦龙,何流. 一种面向高动态环境的深度学习辅助旋转矢量优化方法及系统[P],中国, CN 2025116027642.（受理）"
+        ],
+        [
+          "[8]汪进文,杨力,陈思园,黄琦龙,何流.一种深度学习的惯性初始对准方法及系统[P],中国，CN202510263962.4,2025.（受理）"
+        ],
+        [
+          "[9]杨力,李继旭,汪进文,何流,黄琦龙.一种基于简化双种群的双目标动态武器分配方法[P],中国, CN202411160358.0,2024.（受理）"
+        ],
+        [
+          "[10]汪进文; 薄煜明;朱建良;吴盘龙;付梦印;王超尘;赵高鹏. 一种新型磁速里程计设计方法[P], 中国，CN117091623A. 2023.（受理）"
+        ],
+        [
+          "[11]杨力,刘庆杰,汪进文,陈思园,何流,黄琦龙. 基于多样规律优化的小样本遥雷空间校准方法及系统[P]. 中国: 202411690483.2, 2024-11-06. (受理)"
+        ],
+        [
+          "[12]杨力,刘庆杰,汪进文,陈思园,黄琦龙,何流. 一种基于交互模型自反馈学习的多雷达融合方法及系统[P]. 中国: 202510817761.4, 2025-10-08. (受理)"
+        ],
+        [
+          "[13]张晨刚,李欣阳,曲宝瞳,杨力,汪进文. 一种分层调参EKF的陀螺辅助地磁标定方法[P]. 中国: 2025113459682. (受理)"
+        ],
+        [
+          "[14]周希雅,张晓颖,黄滢卉,汪进文. 一种基于模型与数据驱动的惯性室内定位方法及系统[P]. 中国: 2025113667346. (受理)"
+        ],
+        [
+          "[15]汪进文,吴佳超,杨力,陈思园,黄琦龙.一种基于双层博弈UKF 的制导炮弹动力学参数辨识方法[P]. 中国: 2026101748474. (受理)"
+        ],
+        [
+          "[16]汪进文,吴岘,杨力,陈思园,黄琦龙.动态时空约束下微型扰流片控制的弹道智能修正方法及系统[P]. 中国: 2026103231320. (受理)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程《惯性导航原理》，32学时"
+        ],
+        [
+          "本科生课程《多源信息融合及仿真应用》，32学时"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士8名，指导本科毕设3名，科研训练6组。"
+        ],
+        [
+          "协助指导博士3名，硕士1名，本科生3名。其中1人拿到南京理工大学校级优秀毕业设计。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年4月2日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLJc0W7cPogwyQB!I7nh98rfojbX15w14yq6ERt4ZvAl",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ltZGhiBPXRRTEBkl3XnBow==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

@@ -1,0 +1,249 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "徐徐",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "徐徐"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏常州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xu.xu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "火药装药技术研究所"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "方向一：耐烧蚀金属材料结构设计、失效机理、性能优化与评测 1. 钢、电镀铬、高温合金等金属材料在极端加载条件下的烧蚀机理、微观组织结构与耐烧蚀性能间关系、火药装药条件、燃烧特征及产物对金属烧蚀规律的影响作用 2. 基于组织缺陷调控的铬基、铁基金属材料耐烧蚀性能优化 方向二：特种含能材料资源化利用 1. 特种含能材料的高分子基复合组织结构表征、燃烧机理分析及性能评测 2. 特种含能材料的性能调控及加工工艺开发"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2016-2017 英国曼彻斯特大学 博士后研究员"
+        ],
+        [
+          "2017-2018 英国拉夫堡大学 助理研究员"
+        ],
+        [
+          "2018-2021 英国曼彻斯特大学 助理研究员"
+        ],
+        [
+          "2022至今 南京理工大学 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007-2011 南京航空航天大学 材料科学与工程 本科"
+        ],
+        [
+          "2011-2012 英国拉夫堡大学 材料科学与工程 硕士"
+        ],
+        [
+          "2013-2016 英国拉夫堡大学 材料科学与工程 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2012 英国拉夫堡大学 John Goodwin Memorial Prize"
+        ],
+        [
+          "2015 英国IOM3协会 Parsons Young Persons Lecture Competition, 3rd Place"
+        ],
+        [
+          "2023 省级人才项目入选2项"
+        ],
+        [
+          "2024 入选某国家级人才计划"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "2019 英国The Higher Education Academy 注册会员"
+        ],
+        [
+          "2020 Materials Characterization（中科院2区）期刊审稿人"
+        ],
+        [
+          "2021 MDPI Crystals期刊 客座编辑"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家重点研发计划项目，专题负责；"
+        ],
+        [
+          "2. 江苏省基础研究项目，子课题负责；"
+        ],
+        [
+          "3. 某专项项目，子课题负责。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性论文："
+        ],
+        [
+          "1. X. Xu; M. Hao; J. Chen; W. He; G. Li; K. Li; C. Jiao; X.L. Zhong; K.L. Moore; T.L. Burnett; X. Zhou ; Role of constituent intermetallic phases and precipitates in initiation and propagation of intergranular corrosion of an Al-Li-Cu-Mg alloy, Corrosion Science, 2022, 201(June 2022): 110294"
+        ],
+        [
+          "2. X. Xu; M. Hao; J. Chen; W. He; G. Li; C. Jiao; T.L. Burnett; X. Zhou ; Influence of microstructural and crystallographic inhomogeneity on tensile anisotropy in thick-section Al–Li–Cu–Mg plates, Materials Science and Engineering: A, 2021, 829(1 January 2022): 142135"
+        ],
+        [
+          "3. X Xu; J A Siefert; J D Parker; R C Thomson ; Localised creep cavitation on boron nitride in the heat affected zone of 9% Cr tempered martensitic steel welds, Materials & Design, 2020, 196(November 2020): 109046"
+        ],
+        [
+          "4. X Xu; A Benaarbia; D J Allen; M A E Jepson; W Sun ; Investigation of microstructural evolution and creep rupture behaviour of 9% Cr MarBN steel welds, Materials Science and Engineering: A, 2020, 791(22 July 2020): 139546"
+        ],
+        [
+          "5. X Xu; D Lunt; R Thomas; R Prasath Babu; A Harte; M Atkinson; J Q da Fonseca; M Preuss; Identification of active slip mode in a hexagonal material by correlative scanning electron microscopy, Acta Materialia, 2019, 175(15 August 2019): 376-393"
+        ],
+        [
+          "共发表论文25篇（SCI21篇，含一作、通讯作者12篇），共被引近500次。"
+        ],
+        [
+          "详见个人主页：https://www.researchgate.net/profile/Xu-Xu-10"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前已协助指导博士生2人、研究生8人，其中研究生已毕业3人。"
+        ],
+        [
+          "毕业生去向："
+        ],
+        [
+          "目前已毕业三位硕士，分别任职于南京某所军队文职、某国企、科研助理（留校）。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本人隶属于化学与化工学院火药装药技术研究团队，团队带头人王泽山院士（国家最高科学技术奖）。2022年入职以来，已协助刘大斌教授、南风强研究员指导博士生2名、研究生8名，毕业3名。"
+        ],
+        [
+          "团队经费比较充足、氛围良好。我基本都会亲自辅导，不出差的话每位学生每周会议讨论至少1次！"
+        ],
+        [
+          "不定期自掏腰包组织聚餐、出行等活动！"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年10月24日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPWn08!4a8lcYB-06dF3WGoquf5F2KDndJsQTuCrp7uh",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=8vxGdfzdpGeUlvnNcPXNmw==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

@@ -1,0 +1,267 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "刘芳",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘芳"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "新乡"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liufang_cs@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "图像处理、遥感图像解译、低空遥感信息处理、“低小慢”目标识别等。 力争创造严谨认真、轻松愉快的学习环境，欢迎热爱学习、数学基础好、编程能力强的同学联系、报考。 非常尊重个体差异、个人意愿，但厌恶谎言；可试探性多次了解再确定，期待双向奔赴，非诚勿扰。 （有意向直博的同学，可提前N久联系，欢迎你来聊一聊）"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金面上项目，异构遥感影像的弱监督变化检测方法研究，主持，在研。"
+        ],
+        [
+          "2. 江苏省科技厅(理工)，省前沿技术研发计划项目，低空多模态遥感基础模型与智能解译技术研发，参与，在研。"
+        ],
+        [
+          "1. 国家自然科学基金青年基金项目，面向任务生成对抗网络的极化SAR图像分类问题研究，主持，结题。"
+        ],
+        [
+          "2. 南京理工大学自主科研专项计划项目，主持，结题。"
+        ],
+        [
+          "3. 南京理工大学科研启动项目，主持，结题。"
+        ],
+        [
+          "4. 智能感知与图像理解教育部重点实验室开放基金，主持，结题。"
+        ],
+        [
+          "5. 江苏省自然科学基金面上项目，面向公共安全的融合计算光谱视频成像技术与系统，参加，结题。"
+        ],
+        [
+          "6. 国家自然科学基金面上项目，基于张量低秩和深度先验的高光谱与多光谱图像融合理论与方法，参加，结题。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "部分论文如下，更多论文请参考网页 https://dblp.uni-trier.de/pid/67/5807-34.html"
+        ],
+        [
+          "Fang Liu*, Kanghua Yin, Jia Liu, Jingxiang Yang, Xu Tang, Liang Xiao：Box2Change: A Novel Weakly-Supervised Way for Change Detection via Consistency Instance Segmentation. IEEE Trans. Geosci. Remote. Sens. Early Access (2025) (中科院1区)"
+        ],
+        [
+          "Yangguang Liu, Fang Liu*, Jia Liu, Liang Xiao: Edge-Object Co-Driven Learning for Remote Sensing Change Detection. IEEE Trans. Geosci. Remote. Sens. 63: 1-17 (2025) (中科院1区)"
+        ],
+        [
+          "Fang Liu*, Peng Zhang, Jia Liu, Jingxiang Yang, Xu Tang, Liang Xiao: Background-Driven and Foreground-Refined Network for Weakly Supervised Change Detection. IEEE Trans. Geosci. Remote. Sens. 63: 1-16 (2025) (中科院1区)"
+        ],
+        [
+          "Wenzhen Wang, Fang Liu*, Hongyuan Zhu, Liang Xiao: Text-Driven Adaptive Semantic Alignment Network for Cross-Scene Hyperspectral Image Classification. IEEE Trans. Geosci. Remote. Sens. 63: 1-15 (2025) (中科院1区)"
+        ],
+        [
+          "Fang Liu*, Yangguang Liu, Jia Liu, Xu Tang, Liang Xiao: Candidate-Aware and Change-Guided Learning for Remote Sensing Change Detection. IEEE Trans. Geosci. Remote. Sens. 62: 1-19 (2024) (中科院1区)"
+        ],
+        [
+          "Fang Liu*, Jiaqi An, Jia Liu, Jingxiang Yang, Xu Tang, Liang Xiao: Conjoint Cross-Attention Modeling and Joint Feature Calibrating for Remote Sensing Image Change Detection via a Triple-Double Network. IEEE Trans. Geosci. Remote. Sens. 62: 1-16 (2024) (中科院1区)"
+        ],
+        [
+          "Fang Liu*, Keming Liu, Jia Liu, Jingxiang Yang, Xu Tang, Liang Xiao: Content-Guided and Class-Oriented Learning for VHR Image Semantic Segmentation. IEEE Trans. Geosci. Remote. Sens. 62: 1-15 (2024) (中科院1区)"
+        ],
+        [
+          "Yangguang Liu, Fang Liu*, Jia Liu, Liang Xiao: Difference Guidance Learning With Feature Alignment for Change Detection. IEEE Trans. Geosci. Remote. Sens. 62: 1-15 (2024) (中科院1区)"
+        ],
+        [
+          "Wenzhen Wang, Fang Liu*, Liang Xiao: I2MEP-Net: Inter- and Intra-Modality Enhancing Prototypical Network for Few-Shot Hyperspectral Image Classification. IEEE Trans. Geosci. Remote. Sens. 62: 1-15 (2024) (中科院1区)"
+        ],
+        [
+          "Wenjing Zhan, Fang Liu*, Yongke Li, Liang Xiao: Computational Oriented Proposal for Fine-Grained Ship Detection in Complex Remote Sensing Images. IEEE Trans. Instrum. Meas. 73: 1-18 (2024) (中科院2区)"
+        ],
+        [
+          "Wenfei Gao, Fang Liu*, Jia Liu, Liang Xiao, Xu Tang: Spatial-Spectral Adaptive Learning With Pixelwise Filtering for Hyperspectral Image Classification. IEEE Trans. Geosci. Remote. Sens. 61: 1-15 (2023) (中科院1区)"
+        ],
+        [
+          "Yangguang Liu, Fang Liu*, Jia Liu, Xu Tang, Liang Xiao: Adaptive Spatial and Difference Learning for Change Detection. IEEE J. Sel. Top. Appl. Earth Obs. Remote. Sens. 16: 7447-7461 (2023) (中科院2区)"
+        ],
+        [
+          "Fang Liu*, Wenfei Gao, Jia Liu, Xu Tang, Liang Xiao: Adversarial Domain Alignment With Contrastive Learning for Hyperspectral Image Classification. IEEE Trans. Geosci. Remote. Sens. 61: 1-20 (2023) (中科院1区)"
+        ],
+        [
+          "Wenzhen Wang, Fang Liu*, Wenzhi Liao, Liang Xiao: Cross-Modal Graph Knowledge Representation and Distillation Learning for Land Cover Classification. IEEE Trans. Geosci. Remote. Sens. 61: 1-18 (2023) (中科院1区)"
+        ],
+        [
+          "Andi Zhang, Fang Liu*, Jia Liu, Xu Tang, Wenfei Gao, Donghui Li, Liang Xiao:Domain-Adaptive Few-Shot Learning for Hyperspectral Image Classification. IEEE Geosci. Remote. Sens. Lett. 19: 1-5 (2022) (中科院3区)"
+        ],
+        [
+          "F. Liu, J. Wang, X. Tang, et al. Adaptive Graph Convolutional Network for PolSAR Image Classification[J]. IEEE Transactions on Geoscience and Remote Sensing, vol. 60, pp. 1-14, 2022, doi: 10.1109/TGRS.2021.3076997."
+        ],
+        [
+          "Fang Liu; Xu Tang; Xiangrong Zhang; Licheng Jiao; Jia Liu. Large-Scope PolSAR Image Change Detection Based on Looking-Around-and-Into Mode, IEEE Transactions on Geoscience and Remote Sensing, 2020, 59(1): 363-378."
+        ],
+        [
+          "Liu Fang, Jiao Licheng, Tang Xu, et al. Local Restricted Convolutional Neural Network for Change Detection in Polarimetric SAR Images[J]. IEEE Transactions on Neural Networks & Learning Systems, 2019,30(3):818-833."
+        ],
+        [
+          "Liu, Fang, Licheng Jiao, and Xu Tang. Task-Oriented GAN for PolSAR Image Classification and Clustering[J]. IEEE Transactions on Neural Networks and Learning Systems, 2019,30(9):2707-2719."
+        ],
+        [
+          "Liu F, Tang X. A Stepwise Method for Change Detection in Large-Scale Polarimetric SAR Images[C]//IGARSS 2019-2019 IEEE International Geoscience and Remote Sensing Symposium. IEEE, 2019: 5425-5428."
+        ],
+        [
+          "Liu Fang, Jiao Licheng, Hou Biao, et al. POL-SAR Image Classification Based on Wishart DBN and Local Spatial Information[J]. IEEE Transactions on Geoscience & Remote Sensing, 2016, 54(6):3292-3308."
+        ],
+        [
+          "Liu J, Zhang W, Liu F, et al. Deep associative learning for neural networks[J]. Neurocomputing, 2021, 443: 222-234."
+        ],
+        [
+          "Liu J, Zhang W, Liu F, et al. A Probabilistic Model Based on Bipartite Convolutional Neural Network for Unsupervised Change Detection[J]. IEEE Transactions on Geoscience and Remote Sensing, 2021, PP (99):1-14., doi: 10.1109/TGRS.2021.3071347."
+        ],
+        [
+          "Jiao Licheng, Liu Fang. Wishart Deep Stacking Network for Fast POLSAR Image Classification[J]. IEEE Transactions on Image Processing, 2016, 25(7):3273-3286."
+        ],
+        [
+          "Yang Xiaohui, Liu Fang, Tian Li, et al. Pseudo-full-space representation based classification for Robust Face Recognition[J]. Signal Processing Image Communication, 2017, 60."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科：计算机科学中的建模技术、模式识别与大数据分析技术"
+        ],
+        [
+          "研究生：数据科学与工程、数据科学与人工智能中的数学基础"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "在读博士生2人，硕士生14人。"
+        ],
+        [
+          "硕士毕业生去向"
+        ],
+        [
+          "2026年，张鹏，武汉大学（读博）"
+        ],
+        [
+          "2026年，郑晓龙，南京理工大学（硕博连读）"
+        ],
+        [
+          "2025年，尹康华，拼多多"
+        ],
+        [
+          "2025年，刘珂鸣，中兴"
+        ],
+        [
+          "2025年，安家琪，华为"
+        ],
+        [
+          "2024年，刘阳光，南京理工大学（硕博连读）"
+        ],
+        [
+          "2024年，郜文菲，南京大学（读博）"
+        ],
+        [
+          "2023年，张安迪，联发科软件（武汉）有限公司"
+        ],
+        [
+          "博士毕业去向"
+        ],
+        [
+          "2025年，王文珍，南京信息工程大学（副教授）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月2日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJh1KsThtv-y7G7aO3hXQuT22gaarqQZb-Gs9rzqW1Ng",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=VabiPchMdpzh3y!SyKN6qQ==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

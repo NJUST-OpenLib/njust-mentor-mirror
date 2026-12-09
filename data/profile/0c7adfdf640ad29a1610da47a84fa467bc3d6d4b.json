@@ -1,0 +1,267 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王娟",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王娟"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1971年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "黑龙江伊春市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系总支书记"
+        },
+        {
+          "label": "Email",
+          "value": "wangjuan304@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081701|化学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.面向清洁能源的电催化材料的设计、制备、性能及应用研究； 2.化工环保，主要开展绿色化工和清洁生产过程工艺及先进催化技术研究。"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家教学成果奖2项"
+        ],
+        [
+          "江苏省教学成果奖5项"
+        ],
+        [
+          "校教学成果多项"
+        ],
+        [
+          "指导的研究生3人获国家奖学金"
+        ],
+        [
+          "国家精品课程（资源共享课、在线开放课程）-化工原理主讲教师"
+        ],
+        [
+          "作为主要指导教师指导本科生参加省级及以上社会实践或科技竞赛活动54人，指导本科生和研究生获全国大学生节能减排社会实践和竞赛国家级奖励21人次，大学生化学化工实验竞赛国家级奖励6人次，省部级奖励39人次，获优秀竞赛指导教师"
+        ],
+        [
+          "曾获优秀教师、优秀共产党员、优秀班导师、学生评价优秀教师、江苏省微课竞赛二等奖"
+        ],
+        [
+          "指导的本科生韩雨萌获江苏省优秀毕业设计论文二等奖等。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1",
+          "Efficient and Stable Nanoporous Functional Composited Electrocatalyst Derived from Zn/Co-Bimetallic Zeolitic Imidazolate Frameworks for Oxygen Reduction Reaction in Alkaline Media.",
+          "Electrochimica Acta",
+          "2019,299:610-617."
+        ],
+        [
+          "2",
+          "A Minireview on Nickel-Based Heterogeneous",
+          "Electrocatalysts for Water Splitting",
+          "Chemcatchem.",
+          "2019,11:5913-5928"
+        ],
+        [
+          "3",
+          "Facile Dynamic Synthesis of Homodispersed Ni3S2 Nanosheets as a High-Efficient Bifunctional Electrocatalyst for Water Splitting.",
+          "Chemcatchem",
+          "2019,11（4）：1320-1327."
+        ],
+        [
+          "4",
+          "Enhanced performance and selectivity of CO 2 methanation over g-C 3 N 4 assisted synthesis of Ni CeO 2 catalyst: Kinetics and DRIFTS studies",
+          "· International Journal of Hydrogen Energy",
+          "2018,43(32):15191-15204."
+        ],
+        [
+          "5",
+          "Exploration of Co-Fe alloy precipitation and electrochemical behavior hysteresis using Lanthanum and Cobalt co-substituted SrFeO 3-δ SOFC anode",
+          "Electrochimica Acta",
+          "2018,277:226-234."
+        ],
+        [
+          "6",
+          "Understanding the Effect of Germanium as an Efficient Auxiliary Pre-Dopant in Carbon Nanotubes on Enhancing Oxygen Reduction Reaction.",
+          "Energy Technology",
+          "2018, 6(12): 2387-2393"
+        ],
+        [
+          "7",
+          "Effect of Small Nb-doping Amount on the Performance of BaCoO3-delta-based Perovskite as Bifunctional Oxygen Catalysts.",
+          "ChemistrySelect",
+          "2018, 3(44): 12424-12429."
+        ],
+        [
+          "8",
+          "Mesoporous Spinel Nanofibers and Nitrogen-doped Carbon Nanotubes as High-Performance Electrocatalyst for Oxygen Reduction in Alkaline and Neutral Media.",
+          "Energy Technology",
+          "2017,5(2):283-292"
+        ],
+        [
+          "9",
+          "Effects of surface treatment on the electrocatalytic performance of Spinel NiCo2O4 and Carbon Nanotubes composite catalysts.",
+          "Proceedings of the 2017 3rd International Forum on Energy, Environment Science and Materials.",
+          "2017,2073-",
+          "2079."
+        ],
+        [
+          "10",
+          "Effect of an anode modified with",
+          "nitrogenous compounds on the",
+          "performance of a microbial fuel cell",
+          "Energy Sources Part A-Recovery Utilization and Environmental Effects",
+          "2016, 38(4): 527-533"
+        ],
+        [
+          "11",
+          "Spinel MnCo2O4/N,S-doped Carbon Nanotubes as an Efficient Oxygen Reduction Reaction Electrocatalyst.",
+          "ChemistrySelect",
+          "2016, 1(10): 2159-2162"
+        ],
+        [
+          "12",
+          "Nitrogen and fluorine dual-doped carbon black as an efficient cathode catalyst for oxygen reduction reaction in neutral medium.",
+          "ChemistrySelect",
+          "2016, 1(4):",
+          "696-702"
+        ],
+        [
+          "13",
+          "Carbon-Supported Cu-Doped Mn–Co Spinel-Type Oxides Used as Cathodic Catalysts for the Oxygen Reduction Reaction in Dual-Chambered Microbial Fuel Cells.",
+          "Energy Technology",
+          "2015,3(1): 48-54."
+        ],
+        [
+          "14",
+          "Spinel Manganese-Cobalt Oxide on Carbon Nanotubes as Highly Efficient Catalysts for the Oxygen Reduction Reaction.",
+          "Energy Technology",
+          "2015,3(12): 1183-1189"
+        ],
+        [
+          "15",
+          "Carbon-Supported Spinel Nanoparticle MnCo2O4 as a Cathode Catalyst towards Oxygen Reduction Reaction in Dual-Chamber Microbial Fuel Cell",
+          "Australian Journal of Chemistry",
+          "2015, 68(6): 987-994"
+        ],
+        [
+          "16",
+          "Treatment, Electricity Harvesting and Sulfur Recovery from Flue Gas Pre-Treatment Wastewater Using Microbial Fuel Cells with Sulfate Reduction Bacterial",
+          "Advanced Materials Research",
+          "2014, 1073-",
+          "1076, p920"
+        ],
+        [
+          "17",
+          "Formulation and optimization of biological removal of flue gas pretreatment wastewater and sulfur recycling process by Box–Behnken design",
+          "Water Science and Technology",
+          "2013, 67 (12) : 2706-2711"
+        ],
+        [
+          "18",
+          "Treatment of carbon cloth anodes for improving power generation in a dual-chamber microbial fuel cell",
+          "· Journal of Chemical Technology and Biotechnology",
+          "2013,88(4):623-628"
+        ],
+        [
+          "19",
+          "Hydroxyl ammonium ionic liquids synthesized by water-bath microwave: Synthesis and desulfurization",
+          "· Journal of Hazardous Materials",
+          "2010,177（1-3）：807-813"
+        ],
+        [
+          "20",
+          "Study on Ammonium Sulfate Crystallization in the Ammonium Desulphurization Process in a Coal-based Power Plant in the Petrochemical Industry",
+          "· Energy Sources Part A Recovery Utilization and Environmental Effects",
+          "· 2011,33(22):2027-2035"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2020年1月17日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KBBuNsjNwywVAYR5XPetK-thGvRifkOAHTDPPIxYJxVR",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=PvSAPyz7l5neqFk-KgJwjA==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

@@ -1,0 +1,431 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "沈肖波",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "沈肖波"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏启东"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xbshen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号南京理工大学计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算机视觉、多媒体分析、多模态大模型、具身智能、人工智能交叉学科等 研究生招生：招收2027年入学博士生2名、硕士生4名，欢迎即将获得推免资格的同学咨询，直博生优先。请将简历、成绩单、获奖/竞赛等材料发至 xbshen@njust.edu.cn。 本科生培养：欢迎本科生进组做科研训练或毕业设计。近三年指导国家级科研训练2项、省级1项，产出多篇CCF A/B论文、专利、软著等成果。 学生期待与培养：希望学生有自驱力、踏实肯干、善于沟通。我将亲自提供全方位科研指导，培养独立思考能力，产出高水平成果。与新加坡、澳洲等国的知名机构保持密切合作，可推荐学生交流深造。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算机视觉、多媒体分析、多模态大模型、具身智能、人工智能交叉学科等 研究生招生：招收2027年入学博士生2名、硕士生4名，欢迎即将获得推免资格的同学咨询，直博生优先。请将简历、成绩单、获奖/竞赛等材料发至 xbshen@njust.edu.cn。 本科生培养：欢迎本科生进组做科研训练或毕业设计。近三年指导国家级科研训练2项、省级1项，产出多篇CCF A/B论文、专利、软著等成果。 学生期待与培养：希望学生有自驱力、踏实肯干、善于沟通。我将亲自提供全方位科研指导，培养独立思考能力，产出高水平成果。与新加坡、澳洲等国的知名机构保持密切合作，可推荐学生交流深造。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024-2025 中国科协培训和人才服务中心，高级项目主管"
+        ],
+        [
+          "2018.08-至今 南京理工大学，计算机科学与工程学院，教授"
+        ],
+        [
+          "2017.09-2018.07 南洋理工大学，计算机科学与工程学院，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2016.01-2016.12 悉尼科技大学，访问学生"
+        ],
+        [
+          "2015.01-2015.12 昆士兰大学，访问学生"
+        ],
+        [
+          "2011.09-2017.06 南京理工大学，计算机科学与工程学院，博士"
+        ],
+        [
+          "2007.09-2011.06 南京理工大学，计算机科学与工程学院，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "- 中国图象图形学报优秀数据集论文（2026年）"
+        ],
+        [
+          "- 江苏省信息技术应用学会青年科技奖（2024年）"
+        ],
+        [
+          "- 江苏省高等学校科学技术一等奖（2023年）"
+        ],
+        [
+          "- 江苏省优青（2023年）"
+        ],
+        [
+          "- 江苏省科技进步二等奖（2022年）"
+        ],
+        [
+          "- 国际会议HDIS2022杰出服务奖（2022年）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "期刊审稿：担任 IEEE TPAMI、IEEE TNNLS、IEEE TIP 等多个国际期刊审稿人。"
+        ],
+        [
+          "会议审稿：担任 NeurIPS、ICML、CVPR、ICCV、AAAI、IJCAI、MM 等国际会议程序委员会委员；担任AAAI、IJCAI 高级程序委员会委员，IEEE ICME、IJCNN 领域主席。"
+        ],
+        [
+          "学术编委：担任 IET Image Processing、Multimedia Tools and Applications 编委；曾担任中科院一区期刊 IEEE TNNLS 客座编委。"
+        ],
+        [
+          "会议组织：曾担任 CCF A 类会议 IJCAI 2019、CCF C 类会议 ACML 2018、HDIS 2022 论坛主席。"
+        ],
+        [
+          "学术身份：现为IEEE 高级会员，CCAI/CCF/ACM 会员，人工智能与模式识别专委会通讯委员。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "- 国家自然科学基金面上项目，62472226，2025.01-2028.12，主持，在研。"
+        ],
+        [
+          "- 江苏省自然科学基金优秀青年基金项目，BK20230095，2023.09-2026.08，主持，结题。"
+        ],
+        [
+          "- 国家自然科学基金面上项目，62176126，2022.01-2025.12，主持，结题。"
+        ],
+        [
+          "- 南京理工大学自主科研青年人才培育专项，2021-2024，主持，结题。"
+        ],
+        [
+          "- 国家自然科学基金青年基金项目，61906091，2020.01-2022.12，主持，结题。"
+        ],
+        [
+          "- 南京市留学人员科技创新项目，2020，主持，结题。"
+        ],
+        [
+          "- 江苏省自然科学基金青年基金项目，BK20190440，2019.07-2022.06，主持，结题。"
+        ],
+        [
+          "- 南京理工大学自主科研专项计划项目，2019-2020，主持，结题。"
+        ],
+        [
+          "- 南京理工大学科研启动项目，2018-2020，主持，结题。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "累计发表国际期刊、会议论文约100篇，涵盖 IEEE TPAMI、TIP、TIFS、TMM、TNNLS 等顶级期刊与 NeurIPS、AAAI、IJCAI、ACM MM等权威顶会，详见谷歌学术主页：https://scholar.google.com/citations?user=0GbwWbQAAAAJ&hl=en。"
+        ],
+        [
+          "部分代表性论文："
+        ],
+        [
+          "- Shun Zhu（博士生）, Xichen Yang, Dechun Zhao, Tianshu Wang, Yan Zhang, Tianyin Li, Xiaobo Shen, Cross-Domain AI-Generated Image Quality Assessment via Content-Distortion Awareness, in Proceedings of International Joint Conference on Artificial Intelligence (IJCAI), 2026.（CCF B类）"
+        ],
+        [
+          "- Fan Yang（硕士生）, Chuan Ma, Yuhui Zheng, Xiaobo Shen, Joey Tianyi Zhou, Unrestricted Targeted Deep Hashing Attack via Contrastive Latent Diffusion, in Proceedings of International Joint Conference on Artificial Intelligence (IJCAI), 2026.（CCF B类）"
+        ],
+        [
+          "- Shun Zhu（博士生）, Xichen Yang, Yan Zhang, Tianshu Wang, Zhongyuan Mao, Tianyin Li, Zhuoyan Sun, Xiaobo Shen, Graph-Driven Domain Co-Adaptation for Cross-Domain Image Quality Assessment, in Proceedings of AAAI Conference on Artificial Intelligence (AAAI), 2026.（CCF A类）"
+        ],
+        [
+          "- Shun Zhu（博士生）, Xichen Yang, Tianshu Wang, Tianhai Chen, Nengxin Li, Xiaobo Shen, Genlin Ji, Multi-Type Image Quality Assessment Based on Multi-Region Deep Feature Fusion Under Meta-Learning, IEEE Transactions on Multimedia (IEEE TMM), 2025.（CCF A类）"
+        ],
+        [
+          "- Xiaxin Wang（硕士生）, Haoyu Cai, Xiaobo Shen, Xia Wu, Distributed Cascaded Manifold Hashing Network for Compact Image Set Representation, in Proceedings of International Joint Conference on Artificial Intelligence (IJCAI), 2025.（CCF A 类）"
+        ],
+        [
+          "- Lingyun Xiang, Hailang Hu, Qian Li, Hao Yu, Xiaobo Shen, Self-supervised Locality-Sensitive Deep Hashing for the Robust Retrieval of Degraded Images, IEEE Transactions on Information Forensics and Security (IEEE TIFS), 2025.（CCF A类）"
+        ],
+        [
+          "- Weixuan Shen（硕士生）, Xiaobo Shen, Shirui Pan, Adversarial Contrastive Graph Masked AutoEncoder against Graph Structure and Feature Dual Attacks, in Proceedings of AAAI Conference on Artificial Intelligence (AAAI), 2025.（CCF A 类）"
+        ],
+        [
+          "- Qianxin Huang（硕士生）, Siyao Peng, Xiaobo Shen, Yun-Hao Yuan, Shirui Pan, Similarity Preserving Transformer Cross-Modal Hashing for Video-Text Retrieval, in Proceedings of ACM International Conference on Multimedia (ACM MM), 2024.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Gaoyao Yu, Yinfan Chen, Xichen Yang, Yuhui Zheng, Graph Convolutional Incomplete Multi-modal Hashing, in Proceedings of ACM International Conference on Multimedia (ACM MM), 2024.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Wei Wu, Xiaxin Wang, Yuhui Zheng, Multiple Riemannian Kernel Hashing for Large-scale Image Set Classification and Retrieval, IEEE Transactions on Image Processing (IEEE TIP), 2024.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Yinfan Chen, Weiwei Liu, Yuhui Zheng, Quan-Sen Sun, Shirui Pan, Graph Convolutional Multi-label Hashing for Cross-modal Retrieval, IEEE Transactions on Neural Networks and Learning Systems (IEEE TNNLS), 2024.（中科院一区）"
+        ],
+        [
+          "- Xiaobo Shen, Haoyu Cai, Xiuwen Gong, Yuhui Zheng, Contrastive Transformer Masked Image Hashing for Degraded Image Retrieval, in Proceedings of International Joint Conference on Artificial Intelligence (IJCAI), 2024.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Lei Shi, Xiuwen Gong, Shirui Pan, Unsupervised Deep Graph Structure and Embedding Learning, in Proceedings of International Joint Conference on Artificial Intelligence (IJCAI), 2024.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Qianxin Huang, Long Lan, Yuhui Zheng, Contrastive Transformer Cross-Modal Hashing for Video-Text Retrieval, in Proceedings of International Joint Conference on Artificial Intelligence (IJCAI), 2024.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Peizhuo Song, Yun-Hao Yuan, Yuhui Zheng, Distributed Manifold Hashing for Image Set Classification and Retrieval, in Proceedings of AAAI Conference on Artificial Intelligence (AAAI), Vancouver, Canada, 2024.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Yue Zhou, Yun-Hao Yuan, Xichen Yang, Long Lan, Yuhui Zheng, Contrastive Transformer Hashing for Compact Video Representation, IEEE Transactions on Image Processing (IEEE TIP), 32: 5992-6003, 2023. （CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Yinfan Chen, Shirui Pan, Weiwei Liu, Yuhui Zheng, Graph Convolutional Incomplete Multi-modal Hashing, in Proceedings of ACM International Conference on Multimedia (ACM MM), 2023.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Yew-Soon Ong, Zheng Mao, Shirui Pan, Weiwei Liu, Yuhui Zheng, Compact network embedding for fast node classification. Pattern Recognition (PR), 2023.（中科院一区）"
+        ],
+        [
+          "- Jiaxing Sun（博士生）, Xiaobo Shen, Quansen Sun, Efficient Feature Reconstruction via l2,1-Norm Regularization for Few-Shot Classification, IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT), 2023.（中科院一区）"
+        ],
+        [
+          "- Yuan Sun, Xu Wang, Dezhong Peng, Zhenwen Ren, Xiaobo Shen, Hierarchical Hashing Learning for Image Set Classification, IEEE Transactions on Image Processing (IEEE TIP), 2023.（CCF A 类）"
+        ],
+        [
+          "- Dong Wei（博士生）, Xiaobo Shen, Quansen Sun, Xizhan Gao, Discrete Metric Learning for Fast Image Set Classification, IEEE Transactions on Image Processing (IEEE TIP), 2023.（CCF A 类）"
+        ],
+        [
+          "-Xiaobo Shen, Yunpeng Tang, Yuhui Zheng, Yun-Hao Yuan, Quan-Sen Sun, Unsupervised Multi-view Distributed Hashing for Large-scale Retrieval, IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT), 2022, online.（中科院一区）"
+        ],
+        [
+          "- Xiaobo Shen, Guohua Dong, Yuhui Zheng, Long Lan, Ivor W. Tsang, Quan-Sen Sun, Deep Co-Image-Label Hashing for Multi-Label Image Retrieval, IEEE Transactions on Multimedia (IEEE TMM), 2022, 24: 1116-1126.（中科院一区）"
+        ],
+        [
+          "- Jiaxing Sun（博士生）, Xiaobo Shen, Quan-Sen Sun, Hyperspectral Image Few-Shot Classification Network Based on the Earth Mover’s Distance, IEEE Transactions on Geoscience and Remote Sensing (IEEE TGRS), 2022, online.（中科院一区）"
+        ],
+        [
+          "- Dong Wei（博士生）, Xiaobo Shen, Quansen Sun, Xizhan Gao, Zhenwen Ren, Sparse Representation Classifier Guided Grassmann Reconstruction Metric Learning With Applications to Image Set Analysis, IEEE Transactions on Multimedia (IEEE TMM), 2022, online.（中科院一区）"
+        ],
+        [
+          "- Yun-Hao Yuan, Jin Li, Yun Li, Jipeng Qiang, Yi Zhu, Xiaobo Shen, Jianping Gou, Learning Canonical F-Correlation Projection for Compact Multiview Representation, in Proceedings of IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2022: 19260-19269.（CCF A 类）"
+        ],
+        [
+          "- Guohua Dong, Xiang Zhang, Xiaobo Shen, Long Lan, Zhigang Luo, Xiaomin Ying, Discriminative Geometric-Structure-Based Deep Hashing for Large-Scale Image Retrieval, IEEE Transactions on Cybernetics (IEEE TC), 2022, online.（中科院一区）"
+        ],
+        [
+          "- Weiwei Liu, Haobo Wang, Xiaobo Shen, Ivor Tsang, The emerging trends of multi-label learning, IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE TPAMI), 2021, online.（CCF A 类）"
+        ],
+        [
+          "- Haitao Liu, Yew-Soon Ong, Ziwei Yu, Jianfei Cai, Xiaobo Shen, Scalable Gaussian process classification with additive noise for non-Gaussian likelihoods, IEEE Transactions on Cybernetics (IEEE TC), 2021, online.（中科院一区）"
+        ],
+        [
+          "- Dong Wei（博士生）, Xiaobo Shen, Quansen Sun, Xizhan Gao, Wenzhu Yan, Prototype Learning and Collaborative Representation using Grassmann Manifolds for Image Set Classification, Pattern Recognition (PR), Online.（中科院一区）"
+        ],
+        [
+          "- Haitao Liu, Yew-soon Ong, Xiaobo Shen, Jianfei Cai, When Gaussian Process Meets Big Data: A Review of Scalable GPs, IEEE Transactions on Neural Networks and Learning Systems (IEEE TNNLS), Online.（中科院一区, 综述论文）"
+        ],
+        [
+          "- Donna Xu, Yaxin Shi, Ivor W. Tsang, Yew-Soon Ong, Chen Gong, Xiaobo Shen, A Survey on Multi-output Learning, IEEE Transactions on Neural Networks and Learning Systems (IEEE TNNLS), Online.（中科院一区, 综述论文）"
+        ],
+        [
+          "- Weiwei Liu, Xiaobo Shen, Sparse Extreme Multi-label Learning with Oracle Property, in Proceedings of International Conference on Machine Learning (ICML), Long Beach, CA, 2019.（CCF A类）"
+        ],
+        [
+          "- Weiwei Liu, Xiaobo Shen, Bo Du, Ivor W. Tsang, Wenjie Zhang, Xuemin Lin, Hyperspectral Imagery Classification via Stochastic HHSVMs. IEEE Transactions on Image Processing (IEEE TIP), 28(2019), 577-588.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Weiwei Liu, Ivor W. Tsang, Quan-Sen Sun, Yew-Soon Ong, Multi-label Prediction via Cross-view Search, IEEE Transactions on Neural Networks and Learning Systems (IEEE TNNLS), 29 (2018), 4324-4338.（中科院一区）"
+        ],
+        [
+          "- Xiaobo Shen, Fumin Shen, Quan-Sen Sun, Li Liu, Yun-Hao Yuan, Weiwei Liu, Multi-view Discrete Hashing for Scalable Multimedia Search, ACM Transactions on Intelligent Systems and Technology (ACM TIST), 9 (2018), 1-21.（中科院二区）"
+        ],
+        [
+          "- Xiaobo Shen, Shirui Pan, Weiwei Liu, Quan-Sen Sun, Yew-Soon Ong, Discrete Network Embedding, in Proceedings of International Joint Conference on Artificial Intelligence (IJCAI), 2018.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Weiwei Liu, Yong Luo, Yew-Soon Ong, Ivor W. Tsang, Deep Binary Prototype Multi-label Learning, in Proceedings of International Joint Conference on Artificial Intelligence (IJCAI), 2018.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Weiwei Liu, Ivor W. Tsang, Quan-Sen Sun, Yew-Soon Ong, Compact Multi-label Prediction, in Proceedings of AAAI Conference on Artificial Intelligence (AAAI), 2018.（CCF A 类）"
+        ],
+        [
+          "- Xiaobo Shen, Fumin Shen, Quan-Sen Sun, Yang Yang, Yun-Hao Yuan, Heng Tao Shen, Semi-paired Discrete Hashing: Learning Latent Hash Codes for Semi-paired Cross-view Retrieval, IEEE Transactions on Cybernetics (TC), 47 (2017), 4275-4288.（中科院一区）"
+        ],
+        [
+          "- Xiaobo Shen, Weiwei Liu, Ivor W. Tsang, Fumin Shen, Quan-Sen Sun, Compressed K-Means for Large-Scale Clustering, in Proceedings of AAAI Conference on Artificial Intelligence (AAAI), 2017, 2527-2533.（CCF A类）"
+        ],
+        [
+          "- Weiwei Liu, Xiaobo Shen, Ivor W. Tsang, Sparse Embedded k-Means Clustering, in Proceedings of Neural Information Processing Systems (NIPS), 2017, 3321-3329.（CCF A类）"
+        ],
+        [
+          "- Xiaobo Shen, Fumin Shen, Quan-Sen Sun, Yun-Hao Yuan, Multi-view Latent Hashing for Efficient Multimedia Search, in Proceedings of ACM International Conference on Multimedia (ACM MM), 2015, 831-834.（CCF A类）"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：Python程序设计，Python课程设计，人工智能前沿技术导论"
+        ],
+        [
+          "研究生课程：Pattern Recognition，智能科学技术前沿"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "部分本科生毕业深造去向："
+        ],
+        [
+          "孙雨涛（浙大，专利）、万希成（港中文，专利）、胡伟强（复旦）、邹春雨（中科大）、毛振（东大，PR）、南理工..."
+        ],
+        [
+          "部分研究生毕业去向："
+        ],
+        [
+          "2023级：沈伟萱（华泰证券，AAAI），尉高耀（读博，ACM MM）"
+        ],
+        [
+          "2022级：蔡浩宇（芯碁微电子，AAAI），王夏新（格力，IJCAI，IEEE CAI），石磊（读博，IJCAI）"
+        ],
+        [
+          "2021级：陈胤帆（南京银行，ACM MM，IEEE TNNLS），黄倩欣（农业银行，ACM MM，IJCAI），宋沛卓（中国移动，AAAI）"
+        ],
+        [
+          "2020级 ：周玥（趋势科技，IEEE TIP），胡明浩（齐鲁空天信息研究院，南理工学报），吴为（上海埃奇机器人，IEEE TIP）"
+        ],
+        [
+          "2019级：高健（微软，IEEE GRSL），倪竹逸（腾讯，IEEE SPL），李萱（中国移动，Applied Intelligence）"
+        ],
+        [
+          "部分学生参与竞赛获奖情况："
+        ],
+        [
+          "2025年“挑战杯”全国大学生课外学术科技作品竞赛“揭榜挂帅”擂台赛二等奖"
+        ],
+        [
+          "蓝桥杯全国总决赛Python程序设计研究生组一等奖"
+        ],
+        [
+          "全国大学生算法设计与编程挑战赛（秋季赛）A类银奖"
+        ],
+        [
+          "全球校园人工智能算法精英大赛省级二等奖"
+        ],
+        [
+          "“泰迪杯”数据挖掘挑战赛研究生组全国三等奖"
+        ],
+        [
+          "百度之星程序设计大赛获省赛银奖"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月3日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7dKvgQqIP9HWvax!NmYz7ubpK61cg76fi",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=VfROA99xgrs5sZgcl5LCBA==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

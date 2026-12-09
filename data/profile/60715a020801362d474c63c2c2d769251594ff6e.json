@@ -1,0 +1,283 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "吕续舰",
+  "yxsh": "108",
+  "college": "能源与动力工程学院",
+  "discipline": "0801 力学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "吕续舰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1984年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖北省浠水县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "XJLYU@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学能源与动力工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315951"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "水动力学 空气动力学 跨介质弹药设计 弹箭气动布局设计"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "(1) 南京理工大学能动学院，副教授，2015.12至今"
+        ],
+        [
+          "(2) 南洋理工大学 (新加坡)，博士后，2013.11-2015.12"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "(1) 华中科技大学，博士，2013"
+        ],
+        [
+          "(2) 哈尔滨工程大学，本科，2008"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "(1) 中国兵工学会兵器科学与技术学科全国优秀硕士学位论文指导教师(2022)"
+        ],
+        [
+          "(2) 南京理工大学优秀硕士学位论文指导教师(2021，2022，2024)"
+        ],
+        [
+          "(3) 南京理工大学“党员示范岗”(2023)"
+        ],
+        [
+          "(4) 南京理工大学能动明德奖章科学研究奖(2022、2023)"
+        ],
+        [
+          "(5) 《弹道学报》优秀审稿专家(2025)"
+        ],
+        [
+          "(6) 南京理工大学优秀班导师(2020)"
+        ],
+        [
+          "(7) 第十二届全国大学生创新创业年会项目指导教师(2019)"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "(1) 中国计量学会仪表评价专委会委员"
+        ],
+        [
+          "(2) 江苏省力学学会流体力学专委会委员"
+        ],
+        [
+          "(3)《弹道学报》青年编委"
+        ],
+        [
+          "(4)《南京理工大学学报》青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持装备重大基础项目、国家自然科学基金、海军预研、装备预研基金等国家级和省部级科研项目10余项，主持横向科研项目10余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表学术论文50多篇，其中ESI高被引论文6篇，ESI热点论文1篇。"
+        ],
+        [
+          "[1] Xu Wang, Jiazhen Zhao, Xianzhong Tan, Chao Qi, Aochen Zhao, He Li, Ruisheng Sun, Xujian Lyu*. Numerical study of consecutive water entries in flowing water with twin spheres side-by-side. Journal of Fluids and Structures. 2024, 131: 104218. (JCR 1区)"
+        ],
+        [
+          "[2] Yueyang Sun, Xingyu Zhang, Xu Wang, Xudong Fan, Wenhui Wang, Xujian Lyu*. Numerical investigation of vehicle water entry with angle of attack. Physics of Fluids. 2024, 36: 092120. (JCR 1区)"
+        ],
+        [
+          "[3] Xudong Fan, Jiazhen Zhao, Chao Qi, Xu Wang, Xujian Lyu*. On the water entry impact characteristics of high-speed vehicle with an Arbitrary Lagrangian-Eulerian method. Applied Ocean Research. 2024, 150: 104118. (JCR 1区)"
+        ],
+        [
+          "[4] Chongxiang Yang, Donghua Cui, Xujian Lyu*, Zhihua Chen, Jian Qin. Numerical study on the water entry of trailing cylinder after Worthington jet in tandem configuration. Ocean Engineering. 2024, 310: 118717. (JCR 1区)"
+        ],
+        [
+          "[5] Xu Wang, Chao Qi, Chen Liu, Ruisheng Sun, Xujian Lyu*. Experimental study on the cavity dynamics of a sphere entering flowing water. Physics of Fluids. 2024, 36: 022102. (JCR 1区，ESI高被引)"
+        ],
+        [
+          "[6] Xu Wang, Xujian Lyu*, Ruisheng Sun, Tang Dongdong. Numerical study on the cavity dynamics for vertical water entries of twin spheres. Defence Technology. 2024, 32: 459-472. (JCR 1区，ESI高被引)"
+        ],
+        [
+          "[7] Xujian Lyu*, Xu Wang, Chao Qi, Ruisheng Sun. Characteristics of cavity dynamics, forces, and trajectories on vertical water entries with two spheres side-by-side. Physics of Fluids. 2023, 35 (9): 092101. (JCR 1区)"
+        ],
+        [
+          "[8] Xujian Lyu*, Xu Wang, Honglu Yun, Zhihua Chen. On water-entry modes of the latter sphere in tandem configuration with two spheres. Journal of Fluid and Structure. 2022, 112: 103601. (JCR 1区)"
+        ],
+        [
+          "[9] Xingyu Zhang, Xujian Lyu*. Numerical study on the vertical water exit of a cylinder with cavity. China Ocean Engineering. 2022, 36, 734-742. (JCR 1区)"
+        ],
+        [
+          "[10] Xujian Lyu, Honglu Yun, Zhaoyu Wei*. Influence of time interval on the water entry of two spheres in tandem configuration. Experiments in Fluids. 2021. 62(11): 1-9. (JCR 1区)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "谭献忠，吕续舰. 流体力学实验，东南大学出版社，2021."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请发明专利和软著20余项。"
+        ],
+        [
+          "[1] 吕续舰, 陈梁涛, 高颖. 磁阻式多级电磁水下发射装置及其工作方法. 专利号：ZL 2019 1 0421669.0."
+        ],
+        [
+          "[2] 吕续舰. 一种水槽稳流装置. 专利号：ZL 2023 1 0289485.X."
+        ],
+        [
+          "[3] 吕续舰, 谢旭. 一种XX方法. 专利号：202118114024.0."
+        ],
+        [
+          "[4] 吕续舰, 范旭东. 一种XX弹头. 专利号：202318110079.X."
+        ],
+        [
+          "[5] 吕续舰, 石浩. 一种XX射弹. 专利号：202318110083.X."
+        ],
+        [
+          "[6] 吕续舰, 孙悦洋, 郭则庆. 一种适用于超空泡射弹水中运动俯仰力矩分析方法. 专利号：202411293674.5."
+        ],
+        [
+          "[7] 吕续舰, 郑伟, 李强, 王文慧, 范旭东, 漆超. 一种航行体高速入水外置气囊式组合降载装置及方法. 专利号：202411301624.7."
+        ],
+        [
+          "[8] 吕续舰, 唐博, 郑伟, 范旭东,李强. 一种适用于高速入水冲击的超材料降载结构及方法. 申请号：2024112936764."
+        ],
+        [
+          "[9] 吕续舰, 范旭东. 一种基于爆炸水冢原理的高速跨介质航行体降载装置. 申请号：2024106898591."
+        ],
+        [
+          "[10] 吕续舰, 栾韩康. 一种高速弹体后附软尾增稳设计方法. 申请号: 202510706753.2."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "研究生课程《实验力学》、《高速水中兵器流体动力学》"
+        ],
+        [
+          "本科生课程《水中兵器动力测试与仿真》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "课题组氛围和谐宽松，硕士、博士均无延毕情况，指导硕士研究生3次获南京理工大学优秀硕士学位论文、1次获中国兵工学会兵器科学与技术全国优秀硕士学位论文。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年8月25日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPKKGn7iUeIDBao7bLfX6VS5l7MwYu2FEddv82hgMNe8",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4ybG3mYtOowA0slpKD!epg==&yxsh=z0ZhFq3CtZw=&zydm=eSzLbFSLgRw="
+}

@@ -1,0 +1,531 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陆宝春",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陆宝春"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1965年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏海安"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lubaochun@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315612"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080201|机械制造及其自动化"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "(1) 制造装备自动化与智能化； (2) 制造系统健康监测与诊断维护； (3) 先进制造； (4) 工业机器人；（5）智能工厂实践。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "080202|机械电子工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "(1) 机电系统智能检测与控制; (2) 机电系统健康监测与诊断维护； (3) 光机电一体化； (4) 机电系统智能控制。"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "主要荣誉："
+        ],
+        [
+          "江苏省“六大人才高峰”建设优秀人才，扬州市\"绿扬金凤\"创新人才，南京理工大学优秀教师、优秀研究生导师、先进科技工作者、科技工作先进项目组。"
+        ],
+        [
+          "主要获奖："
+        ],
+        [
+          "(1) 超大型智能化海上风电安装作业平台关键技术研发及应用, 2019年度江苏省科学技术二等奖,第1获奖人；"
+        ],
+        [
+          "（2）智能化高效精密近净成形装备研发及产业化，2022年度江苏省科学技术三等奖,第1获奖人；"
+        ],
+        [
+          "(3) 海上风电工程起重装备关键技术及产业化, 2013年度江苏省科学技术二等奖,第3获奖人；"
+        ],
+        [
+          "(4) 可自动配置的制造装备远程监测、诊断与维护系统, 2008年度江苏省科技进步三等奖,第1获奖人；"
+        ],
+        [
+          "(5) 制造装备的嵌入式智能监控与集成研究及应用, 2010年度江苏省科学技术三等奖,第1获奖人；"
+        ],
+        [
+          "(6) TY-1000型液压自动压砖机, 2013年度江苏省科学技术三等奖,第2获奖人；"
+        ],
+        [
+          "(7) 石油钻井井口智能动力钳及其工程应用, 2013年度江苏省科学技术三等奖,第2获奖人；"
+        ],
+        [
+          "(8) 大型高性能框架精密成形液压机研发及产业化,2015年度江苏省科学技术三等奖,第2获奖人；"
+        ],
+        [
+          "(9) 2016年度太仓市科技合作贡献奖获奖人。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "(1) 中国机械工程学会生产工程分会机床专业委员会常务委员"
+        ],
+        [
+          "(2) 中国机械工业教育协会机械设计制造及其自动化学科教学委员会委员"
+        ],
+        [
+          "(3) 风电机组运行监测与智能诊断机械工业重点实验室学术委员会委员"
+        ],
+        [
+          "(4) 江苏省流程工业节能环保技术与装备工程实验室学术委员会委员"
+        ],
+        [
+          "(5) 江苏省超大吨位锻压装备工程技术研究中心副主任"
+        ],
+        [
+          "(6) 江苏省混凝土砌块成型装备工程技术研究中心副主任"
+        ],
+        [
+          "(7) 江苏省电工技术学会机电一体化专委会副主任"
+        ],
+        [
+          "(8) 江苏省超大型智能化粉末成型机工程技术研究中心副主任"
+        ],
+        [
+          "(9) 江苏省机械行业协会高级专家委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主要从事制造装备自动化与智能化科研与教学工作，主持和承担了国家重点研发、国家自然科学基金、江苏省科技成果转化专项资金等国家和省部级科技计划15项及企业委托项目12项，年均科研经费200万元，发表学术论文150余篇（其中被SCI收录32篇、EI收录85篇），获省部级科学技术二等奖3项、三等奖6项，获授权发明专利48件、软件著作权登记26件。"
+        ],
+        [
+          "近期主持承担的科研项目情况："
+        ],
+        [
+          "(1) 定制木工家具智能设计与柔性生产管控系统,国家重点研发计划智能机器人重点专项课题（2018YFB1308301）；"
+        ],
+        [
+          "(2) 超大型海上风电吊装装备故障诊断与预报的多尺度方法研究，国家自然科学基金（51275245）；"
+        ],
+        [
+          "（3）核燃料高效储运装备研发及产业化，江苏省碳达峰碳中和科技创新专项资金重大科技成果转化项目(BA2022209)"
+        ],
+        [
+          "（4）高机动应急救援集成化智能成套系统装备研发及产业化，江苏省科技成果转化项目(BA2021057)"
+        ],
+        [
+          "(5) 5G基站陶瓷滤波器高效精密成型装备研发及产业化，江苏省科技成果转化专项资金项目(BA2020067)；"
+        ],
+        [
+          "(6)深海资源勘探与环境调查用智能收放成套装备研发及产业化，江苏省科技成果转化项目(BA2022057)；"
+        ],
+        [
+          "(7)强辐照核环境作业多自由度遥操作机器人研发及产业化，江苏省科技成果转化项目(BA2020055)；"
+        ],
+        [
+          "(8）智能环保型散料高效输送装船成套系统装备研发及产业化，江苏省科技成果转化专项资金项目(BA2020063)；"
+        ],
+        [
+          "(9) 新能源汽车用大功率激光柔性智能制造装备研发及产业化，江苏省科技成果转化专项资金项目(BA2018038)；"
+        ],
+        [
+          "(10）面向深海作业的超大型智能化折臂式起重机研发及产业化，江苏省科技成果转化专项资金项目(BA2016113)。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近期发表的英文论文："
+        ],
+        [
+          "（1）Chaoyang Weng, Baochun Lu, Qian Gu, Xiaoli Zhao.A novel hierarchical transferable network for rolling bearing fault diagnosis under variable working conditions [J]．Nonlinear dynamics, 2023.SCI(Wos:000962614000002)"
+        ],
+        [
+          "（2）Dengfeng Zhang, Weichen Li, Xiaodong Han, Baochun Lu, Quanling Zhang.Evolving Elman neural networks based state-of-health estimation for satellite lithium-ion batteries [J]. Journal of Energy Storage, 2023, 59.SCI(Wos:000916287000001)"
+        ],
+        [
+          "（3）Chaoyang Weng, Baochun Lu, Qian Gu, Xiaoli Zhao.A novel multisensor fusion transformer and its application into rotating machinery fault diagnosis [J]．IEEE Transactions on Instrumentation and Measurement, 2023, 72 (pp) 1-12. SCI(Wos:000945294200026)"
+        ],
+        [
+          "（4）Jiachen Yao, Baochun Lu, Junli Zhang. Tool remaining useful life prediction using deep transfer reinforcement learning based on long short-term memory networks [J]. International Journal of Advanced Manufacturing Technology, 2022, 118(3-4): 1077-1086.SCI(Wos:000695401500001)"
+        ],
+        [
+          "（5）Chaoyang Weng, Baochun Lu, Qian Gu. A multi-scale kernel-based network with improved attention mechanism for rotating machinery fault diagnosis under noisy environments [J]. Measurement Science and Technology, 2022, 33(5).SCI(Wos:000755290000001)"
+        ],
+        [
+          "（6）Suzhen Wang,Baochun Lu. Detecting the weak damped oscillation signal in the agricultural machinery working environment by vibrational resonance in the duffing system [J]. Journal of Mechanical Science and Technology, 2022, 36(12): 5925-5937.SCI(Wos:000068459000003)"
+        ],
+        [
+          "（7）Jiachen Yao,Baochun Lu,Junli Zhang. Multi-Step-Ahead Tool State Monitoring Using Clustering Feature-Based Recurrent Fuzzy Neural Networks[J]. IEEE Access.2021,9:113443-113453.SCI(Wos:000685882300001)"
+        ],
+        [
+          "（8）Suzhen Wang,Baochun Lu,Jingran Gao, Mengwei Shen.Research on a method for diagnosing clogging faults and longitudinal axial flow in the threshing cylinders of drum harvesters[J]. Noise Control Engineering Journal, 2021, 69(3).SCI(Wos:000894290600004)"
+        ],
+        [
+          "（9）Pengcheng Wang,Dengfeng Zhang,Baochun Lu.Collision detection and force control based on the impedance approach and dynamic modelling.Industrial Robot[J],2020, 47(6): 813-824.SCI(Wos:000590197400004)"
+        ],
+        [
+          "（10）Pengcheng Wang, Dengfeng Zhang, Baochun Lu. Robust fuzzy sliding mode control based on low pass filter for the welding robot with dynamic uncertainty.Industrial Robot,2020, 47(1): 111-120.SCI(Wos:000507114100013)"
+        ],
+        [
+          "（11）Dengfeng Zhang,Shenpeng Zhang,Zhiquan Wang,Baochun Lu. Dynamic control allocation algorithm for a class of distributed control systems. International Journal of Control, Automation and Systems, 2019,17(X): 1-12.SCI(Wos:000511938500001)"
+        ],
+        [
+          "（12）Ronglin Wang, Baochun Lu, Yuanlong Hou, Qiang Gao, Passivity-based control for rocketlauncher position servo system basedon improved active disturbancerejection technology, Advances in Mechanical Engineering,2018, Vol.10(3):1-11. SCI(WOS:000429750500001)"
+        ],
+        [
+          "（13）Ronglin Wang, Baochun Lu , Yuanlong Hou, and Qiang Gao, Passivity-Based Control for Rocket Launcher Position ServoSystem Based on ADRC Optimized by IPSO-BP Algorithm, Shock and VibrationVolume 2018.5. SCI(WOS:000433353900001)"
+        ],
+        [
+          "（14）Ronglin Wang, Baochun Lu,Wenbin Ni, Integral Separation PID Control of Certain Electro-hydraulic Servo System based on RBF Neural Network Supervision, Proceedings of the 2017 2nd International Conference on Automation, Mechanical Control and Computational Engineering (AMCCE 2017),2017.5,SCI(WOS:000417154700007)"
+        ],
+        [
+          "（15）Yi Feng, Baochun Lu, Dengfeng Zhang，Multifractal manifold for rotating machinery fault diagnosis based on detrended fluctuation analysis，Journal of Vibroengineering，JVE International，2016年18卷8期：5152~5173，SCI WOS：000391129000018"
+        ],
+        [
+          "（16）Yi Feng, Baochun Lu, Dengfeng Zhang，Multiscale singular value manifold for rotating machinery fault diagnosis，Journal of Mechanical Science and Technology，Korean Society of Mechanical Engineers，2017年31卷1期：99~109，SCI WOS：000392328800011"
+        ],
+        [
+          "（17）Yi Feng, Baochun Lu, Dengfeng Zhang，Multiscale morphological manifold for rolling bearing fault diagnosis，Proceedings of the iMeche, Part C: Journal of Mechanical Engineering Science，Institution of Mechanical Engineers， DOI: 10.1177/0954406216646803"
+        ],
+        [
+          "（18）Baochun Lu, Guojun Yang, Wei Zhang, and Dengfeng Zhang, A New Approach to Group Decision-Making for Cooperative Monitoring and Diagnosis of Manufacturing Equipment, Advanced Science Letters, 2011, Vol.4 No.4/5, P1833–P1837，SCIE：000294372900102"
+        ],
+        [
+          "（19） CHEN Jipeng , LU Baochun, FAN Fan,ZHU Shichun and Wu Jianxin，A Nonlinear PID controller for Electro-hydraulic Servo System Based on PSO Algorithm, Applied Mechanics and Materials, Vol.142,2012，P157-P161, SCIE：000306504400029，EI：20114914580061"
+        ],
+        [
+          "（20）Dengfeng Zhang, Baochun Lu, Hong Wang, Zhiquan Wang. Robust satisfactory fault-tolerant control of continuous-time interval systems with time-varying state and input delays. Optimal Control, Applications and Methods, 2012, 33(5): 531-551. SCIE：000309069600003，EI：20123915469432"
+        ],
+        [
+          "（21） Dengfeng Zhang, Hong Wang, Baochun Lu and Zhiquan Wang, Improved observed-based fault estimator design for a class of T-S fuzzy systems, International Journal of Control, June,2012, Vol.85 No.6, P629-P647，SCIE：000303543700002，EI：20122115053869"
+        ],
+        [
+          "（22）DENGFENG ZHANG, HONG WANG, BAOCHUN LU AND ZHIQUAN WANG, LMI-based fault detection fuzzy observer design with multiple performance constraints for a class of non-linear systems : comparative study, International Journal of Innovative, January,2012, Vol.8 No.1B, P633-P645, SCIE：000299648400009，EI：20120714770489"
+        ],
+        [
+          "（23）Zhang Dengfeng, Zhuang Hao, Baochun Lu. Fault-tolerant speed synchronous control of multi-motor system against inverter faults. 2019 CAA Symposium on Fault Detection, Supervision and Safety for Technical Processes (SAFEPROCESS), July 5, 2019, Xiamen, China, pp. 1-6."
+        ],
+        [
+          "（24）Yi Feng, Zhiyuan Qian, Baochun Lu, Dengfeng Zhang，Research on nonlinear commutating characteristics of valve-controlled motor system based on hammerstein model，Key Engineering Materials，Trans Tech Publications Ltd，2016年693卷：1772~1779，EI: 20162202432721。"
+        ],
+        [
+          "（25）Yi Feng, Baochun Lu, Dengfeng Zhang, Wei Zhang，Fault feature extraction for rolling bearing based on dual impulse morlet wavelet，Proceedings of the ASME Design Engineering Technical Conference，American Society of Mechanical Engineers，2015年8卷DOI:10.1115/DETC201546422， EI: 20162902596168."
+        ],
+        [
+          "（26）LU BaoChun, LI Gang, YAO JiaFeng, Study of improving accuracy of dry mortar batching based on fuzzy PID control, 2010 International Conference on Mechanic Automation and Control Engineering, 2010，P3093-P3096，EI：20103513200921"
+        ],
+        [
+          "（27） Cheng, Lei, Zhang, Wei, Lu, Baochun, Gong, Huijun, Song, Yongzheng， Optimization of Drawbeads for Springback Based on RSM and NSGA-II，Advanced Materials Research，November,2011，P902-P90，EI：20110213566300"
+        ],
+        [
+          "（28） CHENG Lei , ZHANG Wei , LU Bao Chun, Prediction and Optimization on Springback and Process Parameters of S-Rail Forming, Mechanic Automation and Control Engineering (MACE), 2010 International Conference, June,2010，P3822 - P3826，EI：20103513201633"
+        ],
+        [
+          "（29）Dengfeng Zhang, Liang Hu, Hong Wang, Baochun Lu. Integrated Fault Tolerant Control with Multiple Constraints. Proceeding of the 11th World Congress on Intelligent Control and Automation, Shenyang, China, June 29-July 4, 2014: 4126-4131. (ISTP/EI收录)"
+        ],
+        [
+          "（30）Zhang, Dengfeng; Bao, Bingrui; Lu, Baochun. Improved LQG benchmark based control performance monitoring for multivariable systems. Proceedings of 25th CCDC Conference, 25~27 May 2013, Guiyang China, 4353-4358. (ISTP/EI收录)"
+        ],
+        [
+          "（31）Zhang, Dengfeng; Wang, Hong; Lu, Baochun. Static Output Feedback Reliable Controller Design of Nonlinear Systems with Multiple Constraints. 12th International Conference on Control, Automation, Robotics & Vision，Guangzhou, China, 5-7th December 2012，498－503.(ISTP/EI收录)"
+        ],
+        [
+          "（32）Zhang Dengfeng, Bao Bingrui, Xie Dexiao and Lu Baochun. Covariance-Assignment Based Control Performance Assessment. Proceedings of 2011 Int. Conference on Information Science and Technology, Nanjing, China, March 26-28, 2011, 881-886. (EI收录)"
+        ],
+        [
+          "（33）Zhang Dengfeng; Xie Dexiao; Wang Hong; Lu Baochun. Multiobjective static output-feedback control with control input constraint for a class of nonlinear systems. 30th Chinese Control Conference (CCC 2011) ,Yantai, China, 2011, 2002-2007. (ISTP/EI收录)"
+        ],
+        [
+          "（34） ZHANG Dengfeng, XIE Dexia, WANG Hong, LU Baochun, Multiobjective static output-feedback control with control input constraint for a class of nonlinear systems，30th Chinese Control Conference，July,2011，P2002-P2007, EI：20113914368743"
+        ],
+        [
+          "（35）Zhang Wei, Lu BaoChun, Guo Fan, Ma Chong, Lightweight design optimization of large-tonnage hydraulic press body structure [J], Advanced Materials Research,2013(748): 406-410(EI:20134016816290)"
+        ],
+        [
+          "近期发表的中文论文："
+        ],
+        [
+          "（1）王荣林,陆宝春,侯润民,高强,张唯,朱云,戴炼, 交流伺服系统分数阶PID改进型自抗扰控制, 中国机械工程,2019.8, Vol.30 No.16, EI:20194107502277."
+        ],
+        [
+          "（2）盛国良,翁朝阳,陆宝春.基于改进型自适应强跟踪卡尔曼滤波的电池SOC估算[J].南京理工大学学报,2020,44(06):689-695.DOI:10.14177/j.cnki.32-1397n.2020.44.06.008."
+        ],
+        [
+          "（3）张兆东,张均利,张鸿鹄,陆宝春.基于小波分析的液压缸内泄漏检测方法[J].液压与气动,2020(06):83-89."
+        ],
+        [
+          "（4）胡西彪，张卫，陆宝春，黄龙振，王水，王敏其，基于离散化成本一公差模型的多目标公差优化设计，计算机集成制造系统，2019.1,25(1)，DOI:10.19356/j.cnki.1001-3997.2019.04.041."
+        ],
+        [
+          "（5）潘彩霞，陆宝春，张均利, DE_kmeans预测液压缸零件工时定额, 机械设计与制造,2019.4,P162-165"
+        ],
+        [
+          "（6）刘 冬，张 卫，陆宝春，求解多目标混流装配线平衡问题的 VPS-PSO 算法，机械设计与制造，2019.2,P257-260"
+        ],
+        [
+          "（7）王博，陆宝春，FPD-GA 求解多目标柔性作业车间调度问题，机械设计与制造，2018.7,P48-51"
+        ],
+        [
+          "（8）刘冬,张卫,陆宝春，基于 VPS-PSO 算法的装配序列规划方法，组合机床与自动化加工技术， 2017． 02，P30-33"
+        ],
+        [
+          "（9）孙维超，陆宝春，孙祥青, 基于PID控制的粉末成型机下冲回弹装置设计，机电工程，2016.12，第33卷第12期，P1492-1495"
+        ],
+        [
+          "（10）冯毅，曹劲然，陆宝春，张登峰，基于连续峭度优化的滚动轴承故障特征提取小波变换方法，振动与冲击，中国振动工程学会，2015年34卷14期：27~32，EI: 20153301178070。"
+        ],
+        [
+          "（11）冯毅，陆宝春，张登峰基于多稳态随机共振的轴承微弱故障信号检测，振动、测试与诊断，2016年36卷6期：1168~1174，EI: 20170303249026。"
+        ],
+        [
+          "（12）刘星，陆宝春，田先春，蒋怀同，基于遗传算法的液压机上梁交互式结构优化设计，机械科学与技术, 2015年第1期27-31页."
+        ],
+        [
+          "（13）陆宝春、丁日春、陈吉朋, 基于自动分组排列的电子标签防碰撞算法,南京理工大学，2012年,第36卷第1期, P122-P126, EI收录号：20121314899872"
+        ],
+        [
+          "（14）陆宝春、李建文、王婧、冯毅、李纯健，基于特征差异性的荧光磁粉探伤图像分割算法，南京理工大学学报，2011年，第35卷第6期， P797-800, EI收录号：20120614748151"
+        ],
+        [
+          "（15）陆宝春、李建文、陈济朋、王婧、冯毅、汤海昌、李纯健，荧光磁粉探动自动缺陷识别方法研究,南京理工大学学报，2010年, 第34卷第6期, P803-808, EI收录号：20110613656318"
+        ],
+        [
+          "（16）陆宝春 ，程相亮，张登峰，冯金玉，潘学仁 ，基于Web的粉末成型压机故障诊断系统，南京理工大学学报，2013，37（3）：360-364。"
+        ],
+        [
+          "（17）曹劲然，陆宝春，冯毅，基于组合核函数OSVR算法的起重机减速齿轮箱磨损趋势预测，中国机械工程，2015，26（5）：641-646。"
+        ],
+        [
+          "（18）杨国钧、陆宝春、宋拥政、项立银、丁日春、丁玉兰，1250t液压机滑块筋板的鲁棒优化设计，机床与液压，2011年5月，第39卷第9期，P87-P90"
+        ],
+        [
+          "（19）鲍丙瑞, 张登峰, 陆宝春. 一类单变量系统控制方差性能评价的改进算法. 计算机集成制造系统, 2013, 19(10): 2625-2632. ( EI收录)"
+        ],
+        [
+          "（20）姚佳峰、陆宝春、李刚、田先春、蒋怀同、余峰，粉煤灰蒸压砖成型机液压系统设计与仿真研究，机床与液压，2011年2月，第39卷第3期，P79-P82"
+        ],
+        [
+          "（21）冯毅，曹劲然，陆宝春，张登峰，基于连续峭度优化的滚动轴承故障特征提取小波变换方法，振动与冲击，2015，34（14）：35-40。"
+        ],
+        [
+          "（22）易楠、陆宝春、丁日春、王海俊、周宇、李振国，基于PDIUSBD12 的USB 通信速率优化，计算机工程，2011年2月，第37卷第3期，P233-235"
+        ],
+        [
+          "（23）陈俊锋，张卫，刘小林，陆宝春，丁玉兰，宋拥政，基于正交试验与APDL的液压机结构优化[J],锻压技术，2011，36（2）：74-77"
+        ],
+        [
+          "（24）张卫，程焕兵，陆宝春，郭凡，马冲，插装阀块表面元件布局的参数化设计及布孔优化，南京理工大学学报，2014，（03）：355-360。"
+        ],
+        [
+          "（25）张卫，程焕兵，陆宝春，郭凡，马冲，插装阀集成块CAD系统的研究与开发，计算机集成制造系统，2014，（10）：2376-2384。( EI收录)"
+        ],
+        [
+          "（26）张卫，程焕兵，陆宝春，郭凡，马冲，多蚁群协同进化的液压集成块布孔优化，机械设计与研究，2013，（06）：86-89+103。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "（1）石化无人值守装卸线数字孪生智能监控系统及方法，发明专利：ZL202110020357.6，陆宝春；张鑫鑫；盛国良；徐德宏；翁朝阳。"
+        ],
+        [
+          "（2）一种基于刚柔耦合的起重机臂架疲劳计算方法，发明专利：ZL201910633189.0，陆宝春；周春海；崔益华；吴建。"
+        ],
+        [
+          "（3）一种辐照环境下基于深度学习的视觉定位仿真方法及系统，发明专利：ZL202011218235.X，陆宝春；郭芃;吴贲华;贾学军;徐聪聪;张志勇。"
+        ],
+        [
+          "（4）一种起重机双卷扬起升系统的同步控制装置，发明专利：ZL201910801947.5，陆宝春；廖作伟；欧鸿辉。"
+        ],
+        [
+          "（5）一种基于时序差分的混合流水车间调度方法，发明专利：ZL202011568657.X，陆宝春；陈志峰;顾钱;翁朝阳;张卫;张哲。"
+        ],
+        [
+          "（6）一种基于Mask Rcnn以及SSD的地磅人体入侵检测方法，发明专利：ZL202110020354.2，陆宝春；王若禹;盛国良;徐德宏;翁朝阳。"
+        ],
+        [
+          "（7）一种基于OpenCV的电池盒图像处理方法及系统，发明专利：ZL201811485262.6，陆宝春；许世文;刘仲成;汤旭东;翁朝阳;杨传雷。"
+        ],
+        [
+          "（8）一种基于螺纹过盈量的套管上扣控制方法，发明专利：ZL201910801920.6，陆宝春；欧鸿辉；廖作伟。"
+        ],
+        [
+          "（9）一种定制木工家具柔性生产线故障诊断系统，发明专利：ZL202110064412.1，陆宝春；郑竞昆;葛超;吴连申;施晟。"
+        ],
+        [
+          "（10）一种砌块成型机的液压控制系统，发明专利：ZL201910479138.7，陆宝春；李建伟；房子杰；田先春；蒋淮同。"
+        ],
+        [
+          "（11）一种基于PCA-CNNS的轴承故障诊断方法，发明专利：ZL202011567187.5，陆宝春；张劲飞;葛超;翁朝阳;练鹏。"
+        ],
+        [
+          "（12）一种多自由度电液振动台，发明专利：ZL201710119456.3，陆宝春；袁亚洲；张鸿鹄；马赛平；韦长峰；张均利。"
+        ],
+        [
+          "（13）基于聚类kmeans算法的回转类零件工序工时预测方法及系统，发明专利：ZL 201710262953.9，陆宝春；潘彩霞；张鸿鹄；张均利；陈福林；冯建国；张卫；杨杨。"
+        ],
+        [
+          "（15）一种金属板料冲压自动化生产装置，发明专利：ZL201510117247.6；陆宝春，胡超，于胜飞，张宇飞。"
+        ],
+        [
+          "（16）粉末成型机嵌入式智能监控与远程维护系统，发明专利：ZL201410034287.x，陆宝春，卫俊俊，潘学仁，栾长平，娄刚，郑伶俊，钤亚丽。"
+        ],
+        [
+          "（17）一种用于自动化生产线的送料机械手，发明专利：ZL201510118072.0；陆宝春，于胜飞，张宇飞，胡超。"
+        ],
+        [
+          "（18）液压缸试验台负载模拟装置及其控制方法，发明专利：ZL201410073704.1，陆宝春，蔡飞，刘红春，张卫，冯建国，陈传俊，郭莲。"
+        ],
+        [
+          "（19）液压缸侧向力试验装置，发明专利：ZL201410072174.9，陆宝春，刘红春，张鸿鹄，蔡飞，张卫，马赛平，冯建国。"
+        ],
+        [
+          "（20）大型框架式液压机智能监控与维护系统,发明专利：ZL201410034288.4,陆宝春；郑伶俊；卫俊俊；郭凡；朱世春；郭腾；鹿辛践."
+        ],
+        [
+          "（21）制造装备嵌入式智能监控与远程维护系统，发明专利：ZL201310044323.6；陆宝春，袁先圣，李冬梅，郑伶俊，卫俊俊。"
+        ],
+        [
+          "（22）叠压变频增压供水水箱及管网流量配比柔性智能控制装置，发明专利：ZL201110272113.3，陆宝春，郑文林，盛国良，李建文，刘星，吴曲成，袁先圣，叶波。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担研究生课程“机械制造自动化技术及工程应用”、本科生课程“机床电气可编程控制技术”的教学。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "每年拟招收机械工程（包含机械电子工程、机械制造及自动化学科）工学博士学位研究生1名、工程博士1名、工学硕士学位研究生3-4名、专业学位硕士研究生2-3名。"
+        ],
+        [
+          "已累计指导博士研究生15人、硕士研究生155人，已毕业博士研究生11人、硕士研究生141人，2人荣获江苏省优秀硕士学位论文，12人荣获南京理工大学优秀硕士学位论文。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "课题组与南通润邦重机有限公司、南通中集特种运输设备制造有限公司、南通中集能源装备有限公司、南通锻压设备股份有限公司、江苏腾宇机械制造有限公司、扬州市江都永坚有限公司、扬州市海力精密机械制造有限公司等单位合作共建的“先进制造与高端装备研究生联合培养实践基地”荣获第三届“全国工程专业学位研究生联合培养示范基地”称号，该基地为团队研究生提供了良好的科研与实践条件，有26名江苏省产业教授作为合作导师，参与课题组研究生培养。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年4月17日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPksaMuhR0OL6whIj3p!2f7U5bU-mPbxyla",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4wYtPxEHjQy61d27PIXu9g==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

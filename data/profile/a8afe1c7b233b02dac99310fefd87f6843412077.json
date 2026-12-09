@@ -1,0 +1,261 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "梁振华",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0825 航空宇航科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "梁振华"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏姜堰市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liangzh2021@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0825|航空宇航科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、航空航天推进技术与工程（空间微推进设计与制造、智能化微推进控制技术、） 2、飞行器设计（微纳卫星总体设计、空间薄膜柔性机构设计）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1.2021/06至今，南京理工大学，机械工程学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1.2015/09 - 2021/06，南京理工大学，机械工程，博士，导师：廖文和；"
+        ],
+        [
+          "2.2012/09 - 2016/12，南京理工大学，军事化学与烟火技术，硕士，导师：沈瑞琪"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2023年度江苏省第十八届大学生职业规划大赛，一等奖·铜奖(就业赛道高教组)，指导老师: 陈荣明，梁振华"
+        ],
+        [
+          "2024年度第三届特种装备创新设计大赛(国赛)，二等奖，指导老师: 郑侃，梁振华"
+        ],
+        [
+          "2025年度“建行杯”江苏大学生创新大赛，一等奖，指导老师: 郑侃，梁振华，董松"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《中国表面工程》青年编委"
+        ],
+        [
+          "中国宇航学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家级重大型号项目，2022-04至2024-12，2670万元，骨干"
+        ],
+        [
+          "国家级重大型号项目，2023-11至2025-12，1050万元，骨干"
+        ],
+        [
+          "国家级基金项目，2023-11至2024-11，90万元，主持"
+        ],
+        [
+          "国家级预研项目(子课题)，2022-06至2024-06，60万元，主持"
+        ],
+        [
+          "国家自然科学基金青年项目，2025-01至2027-12，30万元，主持"
+        ],
+        [
+          "国家自然科学基金联合基金项目(课题)项目，2026-01至2029-12，103.6万元，主持"
+        ],
+        [
+          "江苏省自然科学基金青年项目，2024-09至2027-06，20万元，主持"
+        ],
+        [
+          "国家级重点基础研究项目(子课题)，2024-12至2027-12，385万元，骨干"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Ming Tang，Zhenhua Liang，Kang Zheng，Wenhe Liao，Model-based iterative fault estimation method for high propellant consumption thruster on on-orbit service satellites[J]，Advance in Space Research, 2026, 77(12): 12602-12617."
+        ],
+        [
+          "[2] 梁振华，唐岷，廖文和，等. 基于相对位姿信息的在轨服务卫星推进故障诊断方法[J]，航空学报，2025，46(07):197-212."
+        ],
+        [
+          "[3] 李经广，梁振华，廖文和，等.\"田园一号\"微推进系统设计与性能测试[J], 中国空间科学技术,2023,43（01）：79-87."
+        ],
+        [
+          "[4] Jiacheng Tang, Zhenhua Liang, Kan Zheng, et al. Design and simulation of anti-sloshing baffles applied to detumbling payload propellant tanks[C],2023 Asian Aerospace and Astronautics Conference, AAAC 2023."
+        ],
+        [
+          "[5] Suyun Xing, Zhenhua Liang, Kan Zheng, et al. Design and dynamic analysis of Z-folding drag sails[C],2nd International Conference of Mechanical System Dynamics, ICMSD 2023."
+        ],
+        [
+          "[6] 朱劲锟，郑侃，梁振华，等. 基于VAE-DRSN的微纳卫星推力器故障诊断方法[J]，航天器工程，2024，33(2):76-83."
+        ],
+        [
+          "[7] Zhenhua Liang, Wenhe Liao, Xiang Zhang. Velocity pointing error analysis for symmetric spinning thrusting Cubesat [J]. Advances in Space Research, 2019, 63(11): 3621-3631."
+        ],
+        [
+          "[8] Zhenhua Liang, Wenhe Liao, Xiang Zhang. Velocity pointing error reduction for symmetric spinning spacecraft via a two-burn scheme [J]. Transactions of the Institute of Measurement and Control, 2019, 41(14):3877-3886."
+        ],
+        [
+          "[9] 梁振华，廖文和，张翔. 自旋推进微纳卫星机理分析[J]. 哈尔滨工业大学学报，2018，50(1): 127-133"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《立方星设计技术》，北京航空航天大学出版社(ISBN 978-7-5124-3845-3)，2024.04"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 梁振华，廖文和，郑侃，等. 一种冷气变推力控制系统及方法，发明专利, 2026；"
+        ],
+        [
+          "[2] 梁振华，廖文和，李佰威，等. 一种空间薄膜收纳与展开试验一体装置，发明专利, 2026；"
+        ],
+        [
+          "[3] 梁振华，唐岷，郑侃， 等. 基于龙伯格观测器的迭代式卫星推进系统故障诊断方法，发明专利, 2025；"
+        ],
+        [
+          "[4] 梁振华，廖文和，张长冬，等.一种基于变厚度拓扑优化的推进贮箱轻量化设计方法，发明专利, 2024；"
+        ],
+        [
+          "[5] 梁振华, 彭绍辉, 廖文和, 等. 一种空间碎片无源驱动增阻离轨装置， 发明专利, 2023；"
+        ],
+        [
+          "[6] 梁振华, 胡传飞, 廖文和, 等.一种主动驱动式大型薄膜展开帆装置， 发明专利, 2021；"
+        ],
+        [
+          "[7] 廖文和，冯国津，梁振华，基于3D打印的一体化结构冷气微推进系统设计方法， 发明专利, 2022；"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "飞行器相对导航技术（研究生）"
+        ],
+        [
+          "空间在轨服务与技术(本科生)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "协助指导博士生3名，硕士生十余名"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在团队为南京理工大学微纳卫星与整体增材制造团队，形成于2012年，现有教师20余名（国家级人才称号7人），团队带头人为南京理工大学廖文和教授。团队具备独立的微纳卫星研制能力，先后成功发射了“南理工一、二号”、 “八一·少年行”、 “淮安号·恩来星”等十余颗微纳卫星。在此基础上致力于基于微纳卫星的空间操控服务技术与应用研究，目前承担多项国家和省部级科研及型号项目。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN3lKNxACN-uguWX2A1pl7JIhxO1XxHwdQOsaHHRB8Qp",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=XQW4XRcJLNRZWQvRFyTmYw==&yxsh=h0hmWxvmvA0=&zydm=3Irxp9QFS9M="
+}

@@ -1,0 +1,288 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "欧阳博",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0702 物理学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "欧阳博"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "新疆库尔勒市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "九三学社社员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "工程技术人员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "ouyangboyi@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学物理学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区南京理工大学理学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "13057605039 (微信同号)"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "等离子体界面改性，等离子体介观模拟与光学诊断"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2013-2014 南洋理工大学 研究助理"
+        ],
+        [
+          "2017-2019 南洋理工大学 博士后研究员"
+        ],
+        [
+          "2019-至今 南京理工大学 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009-2013: 北京航空航天大学 应用化学 学士"
+        ],
+        [
+          "2014-2017: 南洋理工大学 应用物理 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2020年 江苏省双创博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "2020-至今 江苏省电工学会委员"
+        ],
+        [
+          "2020-至今 Nano执行编辑（SCI论文）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "本人在研省部级以上科研项目如下"
+        ],
+        [
+          "(1) 国家自然科学基金项目"
+        ],
+        [
+          "(2) 江苏省自然科学基金项目"
+        ],
+        [
+          "(3) 中-新合作交流项目 (可派遣学生前往新加坡交流访问)"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "本人以第一作者/通讯作者在Small, Nano Energy, Advanced Materials等国际知名期刊上发表SCI论文65篇。"
+        ],
+        [
+          "近三年代表性成果如下 (2023-2025, 10篇):"
+        ],
+        [
+          "1. Chen Li, Beirong Ye, Bo Ouyang*, Tengfei Zhang, Tao Tang, Zhong Qiu, Sipu Li, Yongqi Li, Renhong Chen, Wei Wen, Ming Song, Bingbao Mei*, Xinhui Xia*, Yongqi Zhang*, Advanced Materials, 2025, 2501381."
+        ],
+        [
+          "2. Hong Cui, Xiao Gao*, Keyu Guo, Wu Liu, Bo Ouyang*, Wenbin Yi*, Advanced Science, 2025, 2502824."
+        ],
+        [
+          "3. Bo Ouyang, Wenbin Huang*, Feiya Yu, Yuechuan Du, Zheng Zhang, Avinash Chaurasiya, Siyu Liu, Jipeng Zhu, Erjun Kan*, Rajdeep Singh Rawat*, Applied Surface Science, 2025, 698, 163116."
+        ],
+        [
+          "4. Bo Ouyang*, Haonan Qin, Fengkun Li, Chen Li, Zhaofu Du, Yongqi Zhang, Li Yang, Erjun Kan*, Kun Xu, Zhishan Mi*, Nanoscale, 2025, 17, 10177."
+        ],
+        [
+          "5. Bo Ouyang, Senhao Peng**, Haonan Qin, Yuechuan Du, Jing Xu, Yanqiang Cao, Erjun Kan*, Rajdeep Singh Rawat*, Applied Catalysis B: Environment & Energy, 2025, 366, 125061."
+        ],
+        [
+          "6. Bo Ouyang, Haonan Qin**, Chao Sun, Yilin Deng, Ang Li, Jipeng Zhu, Erjun Kan*, Rajdeep Singh Rawat*, Nano Research, 2024, 17, 7909-7917."
+        ],
+        [
+          "7. Panbo Liu*, Shuyun Zheng, Zizhuang He, Chang Qu, Leqian Zhang, Bo Ouyang*, Fan Wu, Jie Kong*, Small, 2024, 2403903."
+        ],
+        [
+          "8. Xu Tian, Dongyuan Wang, Bo Ouyang*, Qiang Chen, Zhongwei Liu*, Xinwei Wang*, Plasma Sources Science and Technology, 2023, 32, 045010."
+        ],
+        [
+          "9. Xiaodong Yang, Bo Ouyang, Lei Zhao, Qi Shen, Guozhu Chen, Yiqiang Sun*, CunCheng Li*, Kun Xu*, Journal of the American Chemical Society, 2023, 145, 27010-27021."
+        ],
+        [
+          "10. Bo Ouyang, Chao Sun**, Xi Wang, Jing Xu, Yanqiang Cao, Fan Wu, Rajdeep Singh Rawat*, Jipeng Zhu, Erjun Kan*, Chemical Engineering Journal, 2023, 466, 143211."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "出版论著章节1章"
+        ],
+        [
+          "Bo Ouyang, Rajdeep Singh Rawat, “Carbon-based nanomaterials using low-temperature plasmas for energy storage application” in Rajdeep Singh Rawat, Plasma Science and Technology for Emerging Economies, CRC Press (2017) 739-805, Print ISBN: 978-981-10-4216-4, eBook ISBN: 978-981-10-4217-1."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "本人于201-2025申报并受理国家发明专利8项，授权3项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "授课内容"
+        ],
+        [
+          "（1）等离子体物理与材料工艺原理（研究生课程）"
+        ],
+        [
+          "（2）等离子体放电与半导体改性（本科生课程）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "课题组现有学术硕士4人，专业硕士4人。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本课题组隶属半导体微纳结构与量子信息感知工信部重点实验室，课题组总负责人为物理学院院长阚二军教授"
+        ],
+        [
+          "本课题组的研究重点在低气压等离子体界面改性在金属和半导体中的应用，研究方向与现有半导体加工领域密切相关"
+        ],
+        [
+          "实验周期短（等离子体优势），研究工作紧贴行业热点（文章相对好发）"
+        ],
+        [
+          "课题组氛围较为良好，不开组会，不加班，不打卡，不做横向，完成国家规定的毕业要求即可顺利毕业（参照学位法）"
+        ],
+        [
+          "完成毕业所需的数据要求即可自行安排硕士剩余时间（课题组部分学生2年即可完成相关任务）"
+        ],
+        [
+          "导师一对一指导科研工作，研究方案具体，任务明确，通常线上1v1会议（方便导师和学生），导师不是e人，通常不要线下见面。"
+        ],
+        [
+          "学生就业方向可选择半导体加工行业或考编，就业前景较好（目前已毕业同学中，部分进入半导体加工行业，担任工程师岗位；部分考编，加入教师梯队）"
+        ],
+        [
+          "进组躺平摆烂玩消失者勿扰！发现即清出课题组！"
+        ],
+        [
+          "学生可选方向："
+        ],
+        [
+          "（1）实验方向：需做实验（必须动手做实验，完成实验数据即可）"
+        ],
+        [
+          "（2）模拟方向：需做模拟（对学习应用软件有基本的兴趣和热情，完成模拟数据即可）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年6月10日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJJO8XxALPLHL8EBPGH1oCh7lG2nOTRSOgMiy4SzaHTp",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=VpJajgACg28dVsb-AnVEVg==&yxsh=NdvS6jFHEMk=&zydm=us2YWEyBrnc="
+}

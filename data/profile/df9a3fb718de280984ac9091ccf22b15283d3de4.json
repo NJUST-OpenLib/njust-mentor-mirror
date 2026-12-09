@@ -1,0 +1,102 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "施经碧",
+  "yxsh": "114",
+  "college": "外国语学院",
+  "discipline": "0502 外国语言文学",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "施经碧"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1970年4月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jsf468@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学外国语学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "050201|英语语言文学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "外国语学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "翻译实践"
+        }
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "加拿大英文期刊论文2篇 中国社科院及江西省社科院期刊译文4篇，其中一篇译文（2015年)被新华文摘全文转载。"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "新理念大学英语阅读4 副主编"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2022年6月16日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=90cj26B9YUwfP3O2QJzgGw==&yxsh=MW1rdzs5jSQ=&zydm=zEw6c4Roiac="
+}

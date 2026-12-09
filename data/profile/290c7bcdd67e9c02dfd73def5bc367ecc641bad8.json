@@ -1,0 +1,319 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "杨春浩",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨春浩"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "黑龙江齐齐哈尔市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yang-ch@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "兵器学科楼807室"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/jxgc/ych_17438/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "火箭发射系统总体技术、结构动力学与优化设计、爆炸冲击毁伤与轻质防护技术、动力学响应预测技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.06-至今 南京理工大学 机械工程学院，副教授"
+        ],
+        [
+          "2025.04-2026.04 中国兵器工业集团江山重工研究院有限公司研发中心武汉分公司，副主任（挂职）"
+        ],
+        [
+          "2020.11-2022.11 南京理工大学航空宇航科学与技术，在职博士后，合作导师：乐贵高研究员"
+        ],
+        [
+          "2019.12-2025.06 南京理工大学 机械工程学院，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.09-2019.11 南京理工大学 兵器科学与技术，硕博连读"
+        ],
+        [
+          "2010.09-2014.06 南京理工大学 机械工程及自动化，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024-2025 南京理工大学 优秀教师"
+        ],
+        [
+          "2020年 南京理工大学科技成果奖 特等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持："
+        ],
+        [
+          "1、某集成缩比模型研制和试验验证 预研项目"
+        ],
+        [
+          "2、某智能平台技术 预研项目"
+        ],
+        [
+          "3、某结构冲击验证试验 航天科技横向项目"
+        ],
+        [
+          "4、某使用安全性及优化研究 中船集团横向项目"
+        ],
+        [
+          "5、试验舱有限元仿真分析 中船集团横向项目"
+        ],
+        [
+          "6、外专项目"
+        ],
+        [
+          "7、某项目有害气体测试 航天科技横向项目"
+        ],
+        [
+          "参与："
+        ],
+        [
+          "1、基于气体燃料的高低压室折叠翼无人机试验装置 成果转化项目"
+        ],
+        [
+          "2、某适应性勘测与评估系统 型号项目"
+        ],
+        [
+          "3、某冷发射技术 预研项目"
+        ],
+        [
+          "4、某多功能轻质化设计技术 预研项目"
+        ],
+        [
+          "5、某轻量化加固及变形技术 预研项目"
+        ],
+        [
+          "6、某承载能力快速测量评估技术 预研项目"
+        ],
+        [
+          "7、某超高抗力发射技术 预研项目"
+        ],
+        [
+          "8、某无人航行体跨介质运动稳定性快速预报方法研究 预研项目"
+        ],
+        [
+          "9、高能级大行程开口气缸动力系统 中航集团横向项目"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] 张鑫,马吴宁*,杨春浩,等.某小型无人机内埋导弹分离动力学分析与多目标优化[J/OL].弹道学报,1-9."
+        ],
+        [
+          "[2] 谢钟洋,杨春浩*,马吴宁.TPMS结构抗侵彻性能数值研究[J].弹道学报,2025,37(1):104-112."
+        ],
+        [
+          "[3] Zhang P , Tao Y , Yang C* ,et al.Transient characteristics simulation and flow-field analysis of high-pressure pneumatic pilot-driven on/off valve via CFD method[J].Flow Measurement and Instrumentation, 2024, 97(000)."
+        ],
+        [
+          "[4] Zhang P , Xu Q , Yang C* ,et al.Simulation and Experimental Investigation of High-Pressure Pneumatic Pilot-Driven On/Off Valve with High Transient Performances for Compressed Air Ejection[J].Flow Measurement and Instrumentation, 2023."
+        ],
+        [
+          "[5] Yang C , Ma W .Low-velocity impact response of FG-CNTRC laminated plates with negative Poisson's ratios and clamped boundary conditions[J].Journal of the Brazilian Society of Mechanical Sciences and Engineering, 2022, 44(8):1-13."
+        ],
+        [
+          "[6] Zhong J , Yang C* , Ma W ,et al.Long-term creep behavior prediction of polymethacrylimide foams using artificial neural networks[J].Polymer Testing, 2020, 93."
+        ],
+        [
+          "[7] Wuning M A , Yang C* , Dawei M A ,et al.Low-velocity impact response of nanotube-reinforced composite sandwich curved panels[J].Sadhana, 2019, 44(11)."
+        ],
+        [
+          "[8] Yang C H, Ma W N, Ma D W. Low-velocity impact analysis of carbon nanotube reinforced composite laminates[J]. Journal of Materials Science, 2018, 53(1): 637-656."
+        ],
+        [
+          "[9] Chun-Hao Y , Wu-Ning M , Da-Wei M ,et al.Analysis of the low velocity impact response of functionally graded carbon nanotubes reinforced composite spherical shells[J].Journal of Mechanical Science and Technology, 2018, 32(6):2681-2691."
+        ],
+        [
+          "[10] 杨春浩,马大为*,王晓锋,等.某导弹无依托发射场坪动态响应影响因素敏感度分析[J].弹道学报, 2016, 28(2):6."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权专利："
+        ],
+        [
+          "[1] 一种某分析方法，2024年，201918007497.3"
+        ],
+        [
+          "[2] 一种某分析方法，2023年，201918007499.2"
+        ],
+        [
+          "[3] 一种某仿真建模方法，2023年，201918007506.9"
+        ],
+        [
+          "[4] 一种某分散装置，2023年，201918007494.X"
+        ],
+        [
+          "[5] 一种某验证系统，2023年，201918007487.X"
+        ],
+        [
+          "[6] 一种装配于某进气道入口的堵盖装置，2020年，201718003965.0"
+        ],
+        [
+          "行业标准："
+        ],
+        [
+          "[1] GF/T 287-2024"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1、参与《火箭武器系统优化设计方法》、《战略导弹冷发射技术》、《武器创新实践》、《武器制造工艺》、《火箭导弹发射技术进展》、《发射系统动力学分析与优化方法》等课程教学"
+        ],
+        [
+          "2、参与2024年南京理工大学研究生教育教学改革课题 1项"
+        ],
+        [
+          "3、参与2026年南京理工大学本科教学改革与建设工程 重点项目 1项"
+        ],
+        [
+          "4、带队完成本科毕业实习4次"
+        ],
+        [
+          "5、发表教改论文 1篇"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1、指导本科毕业设计20余人，校级优秀毕业设计1人"
+        ],
+        [
+          "2、指导科研训练10余项，省部级2项"
+        ],
+        [
+          "3、指导学生获奖："
+        ],
+        [
+          "（1）《一种基于超临界二氧化碳相变的气囊弹射器》第十一届南京理工大学武器创新设计大赛 二等奖"
+        ],
+        [
+          "（2）《智能社区的智慧防疫和智能安防系统设计》第八届全国青年科普创新实验暨作品大赛（江苏赛区） 三等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "1、所在团队长期从事发射系统总体技术、发射动力学、发射系统试验技术、爆炸冲击毁伤与轻质防护技术、动力学响应预测技术等研究工作。"
+        ],
+        [
+          "2、所在试验室具备万能试验机、Hopkinson压杆试验装置、落锤试验机、激波管试验装置等加载设备，可开展材料静动态力学性能测试；具备高速摄像机、三维激光扫描仪及DIC测试技术，可开展爆炸、冲击过程瞬态压力、温度等测试；具备多台高性能计算工作站，可开展结构动力学、流体力学等数值仿真工作。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月6日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNeNqYyGeTXDuLlGlIYLzCOht!5uhZ63TFAwxNwNELUp",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=7pS-JSkVdFQQE-mWBxW1qg==&yxsh=h0hmWxvmvA0=&zydm=ZIZsr0qYD8I="
+}

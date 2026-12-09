@@ -1,0 +1,150 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王世明",
+  "yxsh": "102",
+  "college": "环境与生物工程学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王世明"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1969年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "bioeng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315512"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081703|生物化工"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "微生物功能基因组信息挖掘、代谢网络的可视化"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2006/09-至今，南京理工大学，生物工程系，副教授"
+        ],
+        [
+          "2004/09-2006/09，Ohio State University, U.S.A. 微生物系，访问学者，合作导师：Michael Ibba"
+        ],
+        [
+          "2001/03-2004/09，南京理工大学，生物工程系，讲师"
+        ],
+        [
+          "1995/09/1997/03，南京理工大学，环境工程系，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1997/03-2001/03，清华大学，环境科学与工程系，博士，导师：钱易院士"
+        ],
+        [
+          "1992/09-1995/07，南京农业大学，微生物系，硕士，导师：李顺鹏教授"
+        ],
+        [
+          "1988/09-1992/07，南京农业大学，资源与环境学院，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "自然基金1项"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Shiming Wang, Jian He, Zhongli Cui, and Shunpeng Li. Self-Formed Adaptor PCR: a Simple and Efficient Method for Chromosome Walking. Applied and Environmental Microbiology, 2007, 73: 5048–5051"
+        ],
+        [
+          "Shiming Wang, Mette Prætorius-Ibba, Sandro F. Ataide, Herve Roy, and Michael Ibba. Discrimination of Cognate and Noncognate Substrates at the active Site of Class I Lysyl-tRNA Synthetase. Biochemstry, 2006, 45(11), pp 3646-3652"
+        ],
+        [
+          "Yunmei Chen, Haiyang Xu, Mengyi Zhou, Yang Wang, Shiming Wang*, Jianfa Zhang. Salecan enhances the activities of β-1,3-glucanase and decreases the biomass of soil-borne fungi. PLoS ONE, 2015, 10(8): e0134799."
+        ],
+        [
+          "Li J, Xu H, Chen X, Xu L, Cheng R, Zhang J, Wang S*. Characterization of an exopolysaccharide with distinct rheological properties from Paenibacillus edaphicus NUST16. Int J Biol Macromol. 2017 Dec;105(Pt 1):1-8."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2021年3月5日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=XNb6kt1yus72NbcJoQjM-w==&yxsh=RbLgfe3wnYE=&zydm=-6rMEgNI1z8="
+}

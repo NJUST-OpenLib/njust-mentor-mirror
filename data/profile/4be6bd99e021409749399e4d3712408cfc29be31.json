@@ -1,0 +1,203 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "高超",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "高超"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "汉"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "gaochao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫街200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "有机多孔材料的设计、合成及应用研究"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2026.6-至今，南京理工大学，副研究员"
+        ],
+        [
+          "2020-12-2026.6，南京理工大学，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2017-09 至 2020-06, 武汉大学, 无机化学, 博士"
+        ],
+        [
+          "2014-09 至 2017-06, 兰州大学, 有机化学, 硕士"
+        ],
+        [
+          "2010-09 至 2014-06, 武汉大学, 应用化学, 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2021年入选“江苏省双创博士”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国兵工协会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持和参与纵向科研项目10余项，横向科研项目1项"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Chao Gao; Jian Li; Sheng Yin; Junliang Sun*; Cheng Wang*; Twist building blocks from planar to tetrahedral for the synthesis of covalent organic frameworks, J. Am. Chem. Soc. 2020, 142, 3718−3723."
+        ],
+        [
+          "2. Chao Gao; Jian Li; Sheng Yin; Junliang Sun*; Cheng Wang*; Redox-triggered switching in three-dimensional covalent organic frameworks, Nat. Commun. 2020, 11, 4919-4926."
+        ],
+        [
+          "3. Chao Gao; Jian Li; Sheng Yin; Guiqing Lin; Tianqiong Ma; Yi Meng; Junliang Sun*; Cheng Wang*; Isostructural three-dimensional covalent organic frameworks, Angew. Chem. Int. Ed. 2019, 58(26): 9770−9775."
+        ],
+        [
+          "4. Lei Chen†, Zhili Shen†, Deren Kong, Chong Zhang, Bingcheng Hu*, Chao Gao*. Hydroxylamine pentazolate cocrystal with crown ether: Crystal structures, theoretical calculation, and hygroscopicity investigation. Journal of Molecular Structure, 2026, 1351, 144371."
+        ],
+        [
+          "5. Ze-Kun Chen†, Zhi-Li Shen†, Xiang-Yu Zhang, Lei Chen, Bingcheng Hu, Guo-Qin Xu*, Chao Gao*, Qing-Hua Xu*. Boosting photocatalytic H2O2 production by fluorination of covalent organic frameworks via synergic charge transfer and phase regulation. Appl. Catal. B-Environ Energy, 2025, 379, 125731."
+        ],
+        [
+          "6. Xiangyu Zhang†, Chao Gao†, Yongxiang Zhou, Rufan Chen, Xuhui Guan, Zhili Shen,Bincheng Hu*, Qing-Hua Xu. Covalent organic frameworks with asymmetric unprotonated/protonated structures for efficient photocatalytic hydrogen evolution. Sci. China Chem. 2025, 68, 3277-3285."
+        ],
+        [
+          "7. Zhili Shen†, Lei Chen†, Yujun Song, Xinyi Du, Chong Zhang, Chengguo Sun, Yang Du, Bingcheng Hu*, Chao Gao*. Harnessing enol-keto tautomerism in pyrene-based covalent organic framework toward optical sensing. ACS Appl. Mater. Interfaces 2025, 17, 48702-48710."
+        ],
+        [
+          "8. Lei Chen†, Zhili Shen†, Deren Kong, Chong Zhang, Bingcheng Hu* and Chao Gao*. Improving the anti-hygroscopicity and safety of hydroxylamine pentazolate salt (NH3OH+N5-) by cocrystallization. CrystEngComm, 2025, 27, 5312–5318."
+        ],
+        [
+          "9. Xuhui Guan, Zhili Shen, Lei Chen, Chong Zhang, Chengguo Sun, Yang Du, Bingcheng Hu, Chao Gao*. A nitrogen-rich nanoporous ionic covalent organic framework as iodine adsorbent in gaseous and aqueous environments. ACS Appl. Nano Mater. 2024, 7, 27318−27324."
+        ],
+        [
+          "10. Xuehong Min, Yaonan Li*, Chao Gao*, Continuous flow synthesis for detachable 3D covalent organic framework films, Matter, 2022, 3, 2397–2561."
+        ],
+        [
+          "11. Chao Gao, Xiangyu Zhang, Menghui Zhang, Xiao Wu, Rufan Chen*, Chong Zhang, Chengguo Sun, Yang Du, Qing-Hua Xu*, Bingcheng Hu*. Construction of covalent organic frameworks with partly condensed networks for photocatalytic hydrogen evolution. ACS Appl. Energy Mater. 2023, 6, 9427."
+        ],
+        [
+          "12. Chao Gao, Xuhui Guan, Menghui Zhang, Haoran Hu, Lei Chen, Chengguo Sun,Chong Zhang, Yang Du, and Bingcheng Hu*. Enhancing the iodine adsorption capacity of pyrene-based covalent organic frameworks by regulating the pore environment. Macromol. Rapid Commun. 2023, 2300311."
+        ],
+        [
+          "13. Chao Gao, Xuhui Guan, Lei Chen, Haoran Hu, Lei Shi, Chong Zhang, Chengguo Sun, Yang Du and Bingcheng Hu. Construction of a conjugated covalent organic framework for iodine capture. RSC Adv., 2024, 14, 1665."
+        ],
+        [
+          "14. Zhenwei Liu,† Chao Gao,† Zhe Xing, Chengguo Sun, Chong Zhang, Yang Du, and Bingcheng Hu*; High-energy and insensitive tetrazole-substituted 2,5-dinitroiminooctahydroimidazo[4,5?d]imidazole: synthesis, characterization, and energetic properties, Cryst. Growth Des. 2022, 22, 6952−6959."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请国家发明专利十余项，获授权2项"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月7日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDOYa5Ja6wRMQ3RCKkhKh01gZZ9k1uNSqGe!Wk5gs!xf",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=dbDEbA1yH6YFmnSD8A1lqQ==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

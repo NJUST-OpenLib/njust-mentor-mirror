@@ -1,0 +1,271 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李晅松",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0835 软件工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李晅松"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "中国"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lixs@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "普适计算技术、物联网安全、大数据分析 2027 年 9 月入学研究生（含计科、软工专业学硕、专硕，含推免生）尚有招生名额，欢迎联系"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0835|软件工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "软件方法学、形式化技术、航空航天软件的架构与可靠性验证 2027 年 9 月入学研究生（含计科、软工专业学硕、专硕，含推免生）尚有招生名额，欢迎联系"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.7-今 南京理工大学 计算机科学与工程学院 副教授"
+        ],
+        [
+          "2019.8-2020.9 美国 普渡大学 计算机科学系 访问学者"
+        ],
+        [
+          "2016.6-2021.6 南京理工大学 计算机科学与工程学院 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007-2016 南京大学 计算机科学与技术系 硕博连读"
+        ],
+        [
+          "2003-2007 南京大学 计算机科学与技术系 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2023年江苏省科学技术二等奖（排名第3）"
+        ],
+        [
+          "2022年教育部-华为“智能基座”奖教金"
+        ],
+        [
+          "2025年计算机学院优秀教育教学教师“青橙奖”"
+        ],
+        [
+          "2026年新域新质创新大赛 高校师生组 特等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国计算机学会（CCF）会员，CCF系统软件专委委员、形式化专委委员"
+        ],
+        [
+          "江苏省计算机学会特色化软件人才培养专业委员会委员"
+        ],
+        [
+          "软件学报、JSME、JCST、Compsac等会议与期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金青年基金、CCF-华为胡杨林基金、多个重点实验室开放课题等项目。"
+        ],
+        [
+          "参与国家重点研发计划、国家863高技术计划、江苏省重大专项等高层次项目。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "部分论文："
+        ],
+        [
+          "Wei Xu, Xuansong Li*. When LLMs Meet Rule Conflicts in IoT Trigger-Action Programming: An Empirical Study, Proceedings of the 2026 29th International Conference on Computer Supported Cooperative Work in Design, 2026.(CCF C)"
+        ],
+        [
+          "刘睿捷, 王浩, 赵帅, 李晅松*. 跨平台物联网规则处理和冲突检测. 软件学报,2026录用(通讯作者)"
+        ],
+        [
+          "Yuyong Liu, Zhifei Chen, Lin Chen, Yanhui Li, Xuansong Li, Wei Song: COTE: Predicting Code-to-Test Co-Evolution by Integrating Link Analysis and Pre-Trained Language Model Techniques. IEEE Trans. Software Eng. 51(8): 2232-2253 (2025) (CCF A)"
+        ],
+        [
+          "刘靖宇,李晅松*,陈芝菲,叶海波,宋巍.面向物联网设备移动与通信行为的建模及验证.软件学报,2024,35(11):4993-5015 (通讯作者)"
+        ],
+        [
+          "Zhifei Chen, Lin Chen, Yibiao Yang, Qiong Feng, Xuansong Li, Wei Song: Risky Dynamic Typing-related Practices in Python: An Empirical Study. ACM Trans. Softw. Eng. Methodol. 33(6): 140 (2024) (CCF A)"
+        ],
+        [
+          "Muslum Ozgur Ozmen, Xuansong Li*, Andrew Chu, Z. Berkay Celik*, Bardh Hoxha, Xiangyu Zhang; Discovering IoT Physical Channel Vulnerabilities, Proceedings of the 2022 ACM SIGSAC Conference on Computer and Communications Security (CCF A，通讯作者)"
+        ],
+        [
+          "Xuansong Li, Xianping Tao, Wei Song and Kai Dong. AocML: A Domain-Specific Language for Model-Driven Development of Activity-Oriented Context-Aware Applications. Journal of Computer Science and Technology (JCST), 2018, 33(5): 900-917."
+        ],
+        [
+          "李晅松,陶先平,宋巍.普适计算应用时空性质的运行时验证.软件学报,2018,29(6):"
+        ],
+        [
+          "李晅松,陶先平,吕建,宋巍. 面向动作的上下文感知应用的规约与运行时验证，软件学报2017,28(5):1167-1182"
+        ],
+        [
+          "Xuansong Li, Xianping Tao, Jian Lu. Towards a Programming Framework for Activity-Oriented Context-Aware Applications. Frontiers of Computer Science (FCS), 2017, 11(6): 987-1006."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程："
+        ],
+        [
+          "软件设计模式【英】（留学生全英文课程）"
+        ],
+        [
+          "软件设计模式"
+        ],
+        [
+          "软件工程概论"
+        ],
+        [
+          "软件工程"
+        ],
+        [
+          "软件体系结构"
+        ],
+        [
+          "数据结构"
+        ],
+        [
+          "研究生课程："
+        ],
+        [
+          "量子计算前沿"
+        ],
+        [
+          "高级机器学习"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "教师：宋巍、陈芝菲、凤琼、高凤娟等"
+        ],
+        [
+          "欢迎有志于软件工程、软件方法学的学生加入"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年12月1日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPktH3ZT7tDjL3j4HUAgadcoEqyvTM9b7VH",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=HyycpHJJ2K3S-K1bSA!bvw==&yxsh=z70ppxVSQAs=&zydm=wRjd14Qd3Zc="
+}

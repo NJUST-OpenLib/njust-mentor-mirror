@@ -1,0 +1,111 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "孙建红",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙建红"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1966年8月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "sunjh@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电工电子教学实验中心"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84303086"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080902|电路与系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、单片机的应用与研究；2、电路信号检测与处理； 3、电路故障研究。"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省电机工程学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主要研究方向为单片机的应用与研究、电路信号检测与处理、电路故障研究等。发表论文若干篇，主持省科技厅纵向课题1项、企业横向课题多项，获国家发明专利和实用专利多个。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担《电路》、《电工技术》等本科生课程和《现代电路理论》研究生课程的教学工作。主编或参编教材若干，曾获江苏省教学成果一等奖、南京理工大学教学成果一等奖、南京理工大学董事会基金特等奖。《电路》课程获国家精品课程，所在团队获江苏省优秀教学团队称号。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2016年3月23日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkHjLEW1!sLEgH-1kr4AAQq!XBsRtW89Kb",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=7PBS6rzzi-PANNLsoQnD7Q==&yxsh=nViOLrEun5w=&zydm=r0XVbgt5k90="
+}

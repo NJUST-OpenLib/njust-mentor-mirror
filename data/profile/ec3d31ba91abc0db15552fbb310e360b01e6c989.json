@@ -1,0 +1,211 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "钱以斌",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0702 物理学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "钱以斌"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽天长市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "qyibin@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "理学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "理学院845"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 原子核集团物理 2. 原子核结构"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014.07-至今 南京理工大学，物理学院，讲师、副教授、教授"
+        ],
+        [
+          "2017.12-2018.12 瑞典皇家理工学院，访学/博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005.09-2009.06 南京大学，物理学院，本科"
+        ],
+        [
+          "2009.09-2014.06 南京大学，物理学院，硕博连读"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省“333人才工程”第三层次\n南京理工大学“青年拔尖人才计划”入选者\n江苏省优秀青年基金获得者\n2020、2023年度 CPC最佳审稿人奖，2024年度EPJA杰出审稿人奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省物理学会会员“粒子物理核物理与宇宙学专业委员会”委员"
+        ],
+        [
+          "Journal of Physics G, Communications Physics，Nuclear Science and Techniques, Chinese Physics C， European Physical Journal A, Physica Scripta, International Journal of Modern Physics E, Modern Physics Letters A, Canadian Journal of Physics, Indian Journal of Physics, Communications in Theoretical Physics等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持江苏省自然科学基金-优秀青年基金项目"
+        ],
+        [
+          "主持国家自然科学基金面上项目两项"
+        ],
+        [
+          "主持国家自然科学基金青年基金项目一项"
+        ],
+        [
+          "主持江苏省自然科学基金青年基金项目一项"
+        ],
+        [
+          "主持南京理工大学自主科研计划人才培育专项B类一项"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表论文54篇，其中以第一作者或通讯作者发表SCI论文46篇，包括在核物理领域Top期刊Phys. Lett. B （3篇），Phys. Rev. C （24篇，含3篇Letter或Rapid Communication）发表论文27篇，部分代表性论文如下："
+        ],
+        [
+          "1. T. Wan, Y. B. Qian, H. K. Wang, Search for cluster states with negative parities above double shell closures, Phys. Rev. C 110, 014318 (2024)."
+        ],
+        [
+          "2. S. L. Tang, Y. B. Qian, Z. Z. Ren, Model-independent analysis on the regular behavior of αpreformation probability in heavy nuclei, Phys. Rev. C 108, 064303 (2023)."
+        ],
+        [
+          "3. W. H. Ye, Y. B. Qian, Z. Z. Ren, Accuracy versus predictive power in nuclear mass tabulations, Phys. Rev. C 106, 024318 (2022)."
+        ],
+        [
+          "4. Jianghua Jia, Yibin Qian, Zhongzhou Ren, Possible cluster states in heavy and superheavy nuclei, Phys. Rev. C 104, L031301 (2021)."
+        ],
+        [
+          "5. Y. B. Qian, Z. Z. Ren, Robustness of heavy and superheavy nuclei against decay: Progress toward identifying the possible location of the “island of stability”, Phys. Rev. C 100, 061302(R) (2019)."
+        ],
+        [
+          "6. Y. B. Qian, C. Qi, Partial seniority conservation and solvability of single-j systems”, Phys. Rev. C 98, 061303(R) (2018)."
+        ],
+        [
+          "7. Y. B. Qian, Z. Z. Ren, New insight into α clustering of heavy nuclei via their α decay, Phys. Lett. B 777, 298 (2018)."
+        ],
+        [
+          "8. Y. B. Qian, Z. Z. Ren, Half-lives of alpha decay from natural nuclides and from superheavy elements, Phys. Lett. B 738, 87 (2014)."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担本科生基础课《大学物理》，专业课《热力学与统计物理》，共同承担研究生专业课《群论》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前指导博士研究生3名，已毕业3名硕士生，获得国家奖学金1人次，学校优秀硕士论文2篇，江苏省优秀硕士学术学位论文1篇，另外已经指导本科生发表5篇SCI期刊论文"
+        ],
+        [
+          "不要被“核”字吓倒，只是一个基础学科的基础研究领域，而且和其他学科如天体物理、光学都有着广泛的交叉，欢迎有着良好物理、数学、计算机基础（至少一项）的学生报考"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月9日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPBoUPvycFyFr3y1TKt3HbmdqxkkE!yfdESIE-ydu4AS",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=hwDXcVNLA7ung1zJmLuxkQ==&yxsh=NdvS6jFHEMk=&zydm=us2YWEyBrnc="
+}

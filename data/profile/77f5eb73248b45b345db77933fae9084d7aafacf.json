@@ -1,0 +1,107 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "裴荣",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0804 仪器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "裴荣"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年9月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "amandary.p@163.com"
+        },
+        {
+          "label": "单位电话",
+          "value": "13913930945"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080402|测试计量技术及仪器"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "高精度惯性传感器技术研究；高精度仪表的精密检测、控制、数据采集与处理；具有多CPU核的复杂DSP系统的开发与应用；智能化弹药技术"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持项目：国家自然科学基金青年基金1项；中国博士后科学基金项目1项；江苏省博士后科学基金项目1项；校自主科研专项2项。 参与项目： 十二五预研1项；总装1项；校重点自主科研专项1项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "教改核心论文1篇，自然科学EI论文3篇，惯性技术协会优秀论文二等奖，校本科毕业设计优秀指导教师，校首届优秀班导师称号（比例5%）。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2015年12月18日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KXfidSKexuZ6QKIP0aJJ9mexLxtk!ODobo",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=V3-tBlOHHdvtUPWZt9LIBg==&yxsh=h0hmWxvmvA0=&zydm=8OUccPold9g="
+}

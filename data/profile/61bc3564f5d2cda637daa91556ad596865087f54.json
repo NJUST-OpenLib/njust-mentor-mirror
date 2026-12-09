@@ -1,0 +1,129 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "房建国",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0703 化学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "房建国"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "fangjg@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "以化学为核心，在化学与生物医学交叉领域、围绕小分子与生物大分子相互作用开展工作，具体研究方向有： 1. 生物氧化还原调控的分子机制探索及靶向生物氧化还原调控体系的小分子药物发现； 2. 发展生物体系内应用的小分子探针及生物兼容的化学反应； 3. 生物检测试剂盒、生物染料及精细化工品的开发。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0703|化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2003.10-2005.09 瑞典卡罗林斯卡医学院 (Karolinska Institutet) 博士后",
+          "2006.02-2007.03 美国伯纳姆研究所 (Burnham Institute for Medical Research) 博士后",
+          "2007.03-2009.03 美国西北大学（Northwestern University） 博士后",
+          "2009.03-2022.09 兰州大学功能有机分子化学国家重点实验室/化学院 教授",
+          "2022.10- 南京理工大学化学与化工学院 教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1991.09-1994.06 江苏省淮阴市泗阳县中学 高中；"
+        ],
+        [
+          "1994.09-1998.06 兰州大学化学专业 本科；"
+        ],
+        [
+          "1998.09-2003.06 兰州大学化学专业 博士；"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年3月3日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Wxgm52-lgRaGYAvfirlvIw==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM="
+}

@@ -1,0 +1,253 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "孙正杰",
+  "yxsh": "130",
+  "college": "数学与统计学院",
+  "discipline": "0701 数学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙正杰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽宣城市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhengjiesun@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学数学与统计学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://zhengjiesun.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0701|数学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "散乱数据拟合，核函数逼近理论及应用，无网格微分方程数值解法，保结构算法"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2018.12-2020.12 香港浸会大学 数学系 香江学者博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013.9-2018.6 复旦大学 数学科学学院 应用数学 直博"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2026年 江苏高校“青蓝工程”优秀青年骨干教师"
+        ],
+        [
+          "2026年 2025年度南京理工大学科技新锐"
+        ],
+        [
+          "2025年 江苏省工业与应用数学学会青年科技奖"
+        ],
+        [
+          "2020年 江苏省双创博士"
+        ],
+        [
+          "2018年 香江学者"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国工业与应用数学学会几何设计与计算专委会委员，中国数学会会员，美国数学会评论员，江苏省计算数学学会理事"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金面上项目 (No.12571407)，流形上的高精度核函数逼近理论及其应用，44万，2026.1-2029.12，主持"
+        ],
+        [
+          "国家自然科学基金青年项目 (No.12101310)，径向基函数逼近方法在构造无网格保能量算法中的应用，30万，2022.1-2024.12，主持"
+        ],
+        [
+          "江苏省自然科学基金面上项目(BK20252037)，曲面偏微分方程的高精度无网格保结构算法研究，15万，2025.7-2028.6，主持"
+        ],
+        [
+          "江苏省自然科学基金青年项目(BK20210315)，基于径向基函数的无网格保能量算法的理论与应用研究，20万，2021.7-2024.6，主持"
+        ],
+        [
+          "南京理工大学自主科研项目，曲面核函数逼近理论及应用研究，10万，2023.8-2025.8，主持"
+        ],
+        [
+          "国家自然科学基金重点项目(No.11631015), 高维异构数据的稀疏表达与复杂关系推断, 236万，2017.1-2021.12，参与"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Z.J. Sun*, M.Y. Lv, X.P. Sun, Monte Carlo quasi-interpolation of spherical data，SIAM Journal on Numerical Analysis, 64(5), 2005-2027, 2026."
+        ],
+        [
+          "Z.J. Sun and Y.Y. Gao*, A meshless structure-preserving quasi-interpolation method for the Allen-Cahn equation on spheres, Mathematics and Computers in Simulation, 241, 31–47, 2026."
+        ],
+        [
+          "W.W. Gao, L. Hu, Z.J. Sun* and C.W. Wang, Quasi-interpolation using generalized Gaussian kernels, Journal of Computational and Applied Mathematics, 483, 117438, 2026."
+        ],
+        [
+          "Z.J. Sun, W.W. Gao*, X.P. Sun, Spherical quasi-interpolation using scaled zonal kernels, IMA J. Numer. Anal., doi.org/10.1093/imanum/draf104, 2025."
+        ],
+        [
+          "Z.J. Sun, L. Ling, R. Zhang*, Learning PDEs from data on closed surfaces with sparse optimization, Commun. Comput.Phys., 37:289-314, 2025."
+        ],
+        [
+          "Z.J. Sun*, L. Ling, and M. Chen, Structure-preserving kernel-based methods for solving dissipative PDEs on surfaces, J. Sci.Comput., 102(3):70, 2025."
+        ],
+        [
+          "W.W. Gao, J.C. Wang, Z.J. Sun*, G. Fasshauer, Quasi-interpolation for high-dimensional function approximation, Numer. Math., 156:1855–1885, 2024."
+        ],
+        [
+          "Z.J. Sun*, L. Ling, A high-order meshless linearly implicit energy-preserving method for nonlinear wave equations on Riemannian manifolds, SIAM J. Sci. Comput., 46(6): A3779-3802, 2024."
+        ],
+        [
+          "Z.J. Sun, Q.J. Gao*, Energy-preserving schemes for conservative PDEs based on periodic quasi-interpolation methods, Commun. Nonlinear Sci. Numer. Simul., 131, 107831, 2024."
+        ],
+        [
+          "Z.J. Sun, Y.Y. Gao*, High order multiquadric trigonometric quasi-interpolation method for solving time-dependent partial differential equations, Numer. Algorithms, 93:1719-1739, 2023."
+        ],
+        [
+          "Z.J. Sun, S.L. Zhang*, A radial basis function approximation method for conservative Allen-Cahn equations on surfaces, Appl. Math. Letters, 143:108634, 2023."
+        ],
+        [
+          "S.L. Zhang, Z.J. Sun*, A. Kumar, Meshless symplectic and multi-symplectic scheme for the coupled nonlinear Schrödinger system based on local RBF approximation, Comput. Math. Appl., 134:16-32, 2023."
+        ],
+        [
+          "Z.J. Sun*, Y.Y. Gao, A meshless quasi-interpolation method for solving hyperbolic conservation laws based on the essentially non-oscillatory reconstruction, Int. J. Comput. Math., 100(6):1303-1320, 2023."
+        ],
+        [
+          "Z.J. Sun, L. Ling*, A kernel-based meshless conservative Galerkin method for solving Hamiltonian wave equations, SIAM J. Sci. Comput., 44(4):A2789-2807, 2022."
+        ],
+        [
+          "Z.J. Sun, W.W. Gao, R. Yang*, A convergent iterated quasi-interpolation for periodic domain and its applications to surface PDEs, J. Sci. Comput., 93(2):37, 2022."
+        ],
+        [
+          "Z.J. Sun*, A conservative scheme for two-dimensional Schrödinger equation based on multi-quadric trigonometric quasi-interpolation approach, Appl. Math. Comput., 423, 2022, 12pp."
+        ],
+        [
+          "Y.Y. Gao, Z.J. Sun*, Multi-symplectic quasi-interpolation method for the KdV equation, Comput. Appl. Math., 41(3):112, 2022, 17pp."
+        ],
+        [
+          "Z.J. Sun, Z.M. Wu, W.W. Gao*, An iterated quasi-interpolation approach for derivativeapproximation, Numer. Algorithms, 85:255-276, 2020."
+        ],
+        [
+          "Z.J. Sun*, Multi-symplectic quasi-interpolation method for Hamiltonian partial differential equations, J. Comput. Phys., 395:125-143, 2019."
+        ],
+        [
+          "W.W. Gao, Z.J. Sun*, High-order numerical solution of time-dependent differential equations with quasi-interpolation, Appl. Numer. Math., 146:276-290, 2019."
+        ],
+        [
+          "Z.J. Sun*, A meshless symplectic method for two-dimensional nonlinear Schrödinger equations based on radial basis function approximation, Eng. Anal. Bound. Elem., 104:1-7, 2019."
+        ],
+        [
+          "Z.J. Sun, Z.M. Wu*, Meshless conservative schemes for multivariate Hamiltonian partial differential equations, J. Sci. Comput., 76:1168-1187, 2018."
+        ],
+        [
+          "Z.J. Sun, W.W. Gao*, A energy-momentum conserving scheme for Hamiltonian wave equation based on multiquadric trigonometric quasi-interpolation, Appl. Math. Model., 57:179-191, 2018."
+        ],
+        [
+          "Z.J. Sun*, Conservative or dissipative quasi-interpolation method for evolutionary partial differential equations, Eng. Anal. Bound. Elem., 96:78-83, 2018."
+        ],
+        [
+          "Z.J. Sun, W.W. Gao*, A meshless scheme for Hamiltonian partial differential equations with conservation properties, Appl. Numer. Math., 119:115-125, 2017."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《数据科学中的拟插值方法》，高文武，吴宗敏，孙正杰，周旋著"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月19日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=8bsycmDpU3m!PZHRlM!aBA==&yxsh=zQt1Wl3TClE=&zydm=Mlm5xNQTyuc="
+}

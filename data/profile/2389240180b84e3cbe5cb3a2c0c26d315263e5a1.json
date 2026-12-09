@@ -1,0 +1,278 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "杨玉磊",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨玉磊"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东曹县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yangyulei@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/jxgc/yyl/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "先进装备运动界面损伤机理与防护技术： 1. 高温微动磨损； 2. 离子注入及薄膜技术； 3. 轴承磨损-润滑模拟计算。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "南京理工大学、人本股份有限公司 航空宇航科学与技术 博士后 2023.05-至今"
+        ],
+        [
+          "航空动力技术"
+        ],
+        [
+          "南京理工大学 讲师 2021.07-2025.05"
+        ],
+        [
+          "航空叶片高温微动磨损、轴承磨损-润滑计算、表面改性技术"
+        ],
+        [
+          "南高齿集团 工程师 2015.10-2016.08"
+        ],
+        [
+          "与德国 RWTH Aachen University 合作，开展风电主齿轮箱滑动轴承研发"
+        ],
+        [
+          "上海汽车集团商用车技术中心 工程师 2014.08-2015.09"
+        ],
+        [
+          "商用车零部件开发"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "清华大学 机械工程 工学博士 2016.09-2021.06"
+        ],
+        [
+          "摩擦学国家重点实验室"
+        ],
+        [
+          "西安交通大学（推免） 机械工程 工学硕士 2011.09-2014.06"
+        ],
+        [
+          "润滑理论及轴承研究所"
+        ],
+        [
+          "南昌大学（211） 机械设计制造及其自动化 工学学士 2007.09-2011.06"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 江苏省高校微课比赛二等奖，2024"
+        ],
+        [
+          "2. 浙江省博士后择优资助对象，2024"
+        ],
+        [
+          "3. 江苏省“双创博士”，2022"
+        ],
+        [
+          "4. 第 18 届全国荷电粒子源粒子束学术会议，优秀青年论文奖，2021.10"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 中国腐蚀学会磨蚀与防护专委会，委员"
+        ],
+        [
+          "2. SCI 期刊 Lubricants (IF=3.584) \"Aerospace Tribology\" Special Issue, 客座编辑 (Guest Editor)"
+        ],
+        [
+          "3. 2023 陕西省摩擦学年会特邀报告"
+        ],
+        [
+          "4. 2024 全国青年表面工程学术会议分会场主持人、特邀报告"
+        ],
+        [
+          "5. 2025 International Conference on Surface Science Technology and Application, Keynote Speaker"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持的科研项目："
+        ],
+        [
+          "9. 横向项目，XXX预测模型研究，20 万元，2025.05-2025.12，主持"
+        ],
+        [
+          "8. 国家科技重大专项子课题，XXX，XXX万元，2024.10-2027.09，主持"
+        ],
+        [
+          "7. 国家自然科学基金青年项目，室温-高温循环下摩擦层对微动磨损的影响机理及性能调控研究，30 万元，2025.01-2027.12，主持"
+        ],
+        [
+          "6. 南京理工大学自主科研项目，XXX 研究，10 万元，2024.06-2026.06，主持"
+        ],
+        [
+          "5. 横向项目，XXX 对轴承钢摩擦学性能的影响及其工程应用研究，22 万元，2023.05-2025.04，主持"
+        ],
+        [
+          "4. 南京理工大学青年人才助推计划，XXX 对微动磨损行为的影响机制研究，5 万元，2023.10-2025.09，主持"
+        ],
+        [
+          "3. 横向项目，注入层/固体润滑膜轴承高温摩擦学性能测试研究，25 万元，2023.09-2024.12，主持"
+        ],
+        [
+          "2. 国家重点实验室开放基金，摩擦层的形成及其微观结构对TiAl合金高温微动磨损的影响机理研究，5 万元，2022.01-2023.12，主持"
+        ],
+        [
+          "1. 横向项目，精密光学元件微观性能测试，6 万元，2022.03-2023.04，主持"
+        ],
+        [
+          "作为核心成员参与的科研项目："
+        ],
+        [
+          "5. 国家科技重大专项，航空发动机及燃气轮机关键摩擦副长寿命高耐磨复合功能涂层摩擦学原理与制造技术基础，1870 万元，2017.09-2022.07，核心人员"
+        ],
+        [
+          "4. 科技部国重设备专项，离子注入与离子束辅助沉积装备升级改造，40 万元，2016.1-2018.12，核心人员"
+        ],
+        [
+          "3. 国际合作项目，聚合物包覆电梯钢丝绳界面行为研究，100 万元，2018.5-2019.10，核心人员"
+        ],
+        [
+          "2. 横向项目，基于统一坐标方法的滑动轴承热弹动静压润滑特性计算研究，30 万元，2012.10-2014.06，核心人员"
+        ],
+        [
+          "1. 横向项目，轴承-转子动力学计算研究，30 万元，2013.06-2014.02，核心人员"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "英文论文：",
+          "10. Yulei Yang, Bin Liu, Bihua Lin, et al. Influencing mechanisms of niobium and nitrogen implantation on tribological properties of 8Cr4Mo4V steel under starved lubrication[J]. Tribology International, 2025, 204: 110490. (SCI, IF=6.9, 中科院一区, A类)",
+          "9. Qianqian Cheng, Chunjiang Liu, Jie Jin, Yulei Yang*(通讯作者). Study on the influence mechanism of internal strain on wide-temperature range tribological behavior of Ti6Al4V alloy[J]. Tribology International, 2025, 204: 110488. (SCI, IF=6.9, 中科院一区, A类)",
+          "8. Yulei Yang, Yuji Chen, Tianyi Han, et al. Evolution of interfacial nanostructures with temperature governing fretting wear in diamond-like carbon films[J]. Carbon, 2024, 226: 119217. (SCI, IF=11.6, 中科院二区, A类)",
+          "7. Lijun Sun, Yulei Yang*(通讯作者), Siyuan Li, et al. Influencing mechanisms of hot isostatic pressing on surface properties of additively manufactured AlSi10Mg alloy[J]. Journal of Materials Processing Technology, 2024, 329: 118426. (SCI, IF=7.5, 中科院二区, B类)",
+          "6. Yulei Yang, Yuji Chen, Yangzhen Gesang, et al. Tribological properties of γ-TiAl alloy fretting against nickel-based superalloy at elevated temperature[J]. Tribology Transactions, 2024, 67(2): 259-269. (SCI, IF=2.2)",
+          "5. Yulei Yang, Hongfei Shang, Huiping Pei, et al. Role of temperature in tribolayers in fretting wear of γ-TiAl alloy[J]. Friction, 2024, 12(5): 939-953. (SCI, IF=8.2, 中科院一区, A类)",
+          "4. Yulei Yang, Yangzhen Gesang, Jimin Xu, et al. Investigation on fretting wear of NiCrAlY coatings at elevated temperature[J]. Surface & Coatings Technology, 2023, 459: 129339. (SCI, IF=5.4, 中科院一区, A类)",
+          "3. Yulei Yang, Jimin Xu, Yi Liang. A fretting wear model considering formation of tribolayers[J]. Industrial Lubrication and Tribology, 2023, 75(4): 372-379. (SCI, IF=1.6)",
+          "2. Yulei Yang, Changliang Wang, Yangzhen Gesang, et al. Fretting wear evolution of γ-TiAl alloy[J]. Tribology International, 2021, 154: 106721. (SCI, IF=4.271, 中科院一区, A类)",
+          "1. Yulei Yang, Hongfei Shang, Tianmin Shao. Influence of nitrogen implantation on adhesion strength of TiAlN film on γ-TiAl alloy[J]. Applied Surface Science, 2020, 508: 14541. (SCI, IF=6.182, 中科一区, A类)",
+          "中文论文：",
+          "2. 刘斌，杨玉磊*（通讯作者），刘凡，等. Ni+N 复合离子注入对8Cr4Mo4V 轴承钢乏油摩擦学性能的影响[J]. 轴承，2025，已录用. (EI)",
+          "1. 解一琳，杨玉磊*（通讯作者），任海钺，等. 不同环境温度下身管钢的摩擦机理研究[J]. 兵器装备工程学报，2024,45(10)：161-168.",
+          "授权发明专利：",
+          "2. 杨玉磊，任海钺，梁医，等. 一种轴承钢离子注入表面处理方法[P]， ZL2025105946075.",
+          "1. 杨玉磊，何爱民，路会龙，等. 一种行星齿轮变速器[P]， ZL2016102355551.5."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲本科生课程《机械设计基础 II》，研究生课程《机构学与机器人学》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导博士生 1 名，硕士生 3 名。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年7月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOpsmml6Ha1Brr-!5xgLO6Bf1j7eSXieV9dPiUuf0cQP",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bAiOjcKjFCz8onOhGGCOUQ==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

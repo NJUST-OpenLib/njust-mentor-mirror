@@ -1,0 +1,274 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "徐洋",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "徐洋"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年1月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xuyangth90@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "图像处理，模式识别，遥感图像分析"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2026.6-至今 南京理工大学 计算机科学与工程学院 教授"
+        ],
+        [
+          "2019.5-2026.6 南京理工大学计算机科学与工程学院 副教授"
+        ],
+        [
+          "2016.6-2019.5 南京理工大学计算机科学与工程学院 讲师"
+        ],
+        [
+          "每年可招收3-4名研究生，1-2名博士生，欢迎本科生申请直博！"
+        ],
+        [
+          "欢迎对多源遥感融合、遥感智能解译、光谱计算成像、多源遥感大模型等研究方向感兴趣的同学联系！同时欢迎优秀本科生联系并参与科研训练！有意报考硕士、博士研究生的同学请发简历至邮箱：xuyangth90@njust.edu.cn"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011.9-2016.6 南京理工大学 计算机科学与工程学院 博士"
+        ],
+        [
+          "2015.1-2115.7 法国格勒诺布尔阿尔卑斯大学 访问学者"
+        ],
+        [
+          "2007.9-2011.6 南京理工大学 理学院 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE Member, ACM Member"
+        ],
+        [
+          "IEEE GRSL, IEEE JSTARS, Remote Sensing 编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金面上项目，62471233, 基于生成式学习的多源遥感图像融合模型与算法研究, 2025-01-01 至 2028-12-31，在研，主持"
+        ],
+        [
+          "2. 国家自然科学基金面上项目，62071233, 基于高阶张量表示的高光谱和SAR图像融合与分类方法, 2021-01-01 至 2024-12-31，在研，主持"
+        ],
+        [
+          "3. 江苏省自然科学基金优秀青年项目, BK20211570, 多源遥感图像融合与精确解译, 2021-07 至 2024-07, 50万元, 在研, 主持"
+        ],
+        [
+          "4. 国家自然科学基金项目（青年），61701238，空谱自适应张量表示的高光谱图像目标检测方法研究，2018.01-2020，结题，主持"
+        ],
+        [
+          "5. 江苏省自然科学基金（青年），BK20170858，自适应张量表示的高光谱图像联合超分辨与目标检测方法研究，2017.07-2019.06，结题，主持"
+        ],
+        [
+          "6. 中国博士后科学基金面上项目，2017M611814，空谱自适应张量表示的高光谱图像联合超分辨方法研究，2017.06-2019.05，结题，主持"
+        ],
+        [
+          "7. 中国博士后科学基金特别资助，张量字典学习高光谱图像融合计算成像理论与算法，结题，主持"
+        ],
+        [
+          "8. 江苏省博士后基金，结题，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "围绕高光谱图像处理、多源遥感图像融合，遥感智能解译以第一/通讯作者在 “IEEE Trans. Image Process.”、“IEEE Trans. Neural Netw. Learn. Syst. ”、“IEEE Trans. Geosci. Remote Sens.”、“IEEE Trans. Cir. Sys. Video Tech.”等国际权威期刊上与CVPR、ACM MM、ECCV等顶级会议上发表论文40余篇，申请国家发明专利28项，其中授权18项："
+        ],
+        [
+          "Yang Xu, Jian Zhu, Danfeng Hong, Liang Xiao, Zhihui Wei, Zebin Wu: DSES-Diff: A Dynamic-Spectral and Efficient-Spatial Diffusion-Based Foundation Model for Scalable Hyperspectral and Multispectral Image Fusion. IEEE Trans. Image Process., 2026. (CCF A类，中科院一区)"
+        ],
+        [
+          "Yang Xu, Zifang Xu, He Wang, Zhihui Wei and Zebin Wu: Instance-Level Orientation Enhancement for Horizontal Box Supervised Oriented Object Detection in Remote Sensing Images, IEEE Transactions on Image Processing, 34: 7613-7626, 2025. (CCF A类，中科院一区)"
+        ],
+        [
+          "Yang Xu, Jian Zhu, Danfeng Hong, Zhihui Wei, Zebin Wu: Coupled Diffusion Posterior Sampling for Unsupervised Hyperspectral and Multispectral Images Fusion，IEEE Transactions on Image Processing, 35(1): 69-84, 2026. (CCF A类，中科院一区)"
+        ],
+        [
+          "Zebin Wu, Biqi Wang, Yang Xu*, Zhihui Wei, Cross-modal generative feature fusion based on label-consistency promoting VAE for transfer learning, Information Fusion, Volume 133, 2026.（中科院一区)"
+        ],
+        [
+          "Yang Xu, Jian Zhu, Le Sun, Zhihui Wei, Zebin Wu: SDG-DSB: Spectral Degradation Guided Diffusion Schrödinger Bridge for Hyperspectral Images Super-Resolution. IEEE Transactions on Geoscience and Remote Sensing, 64: 1-16, Art no. 5502014, 2026. (中科院一区)"
+        ],
+        [
+          "He Wang, Yang Xu*, Zhihui Wei, Zebin Wu: Self-Expressive High-Order Tensor Unrolling Network for Unsupervised Hyperspectral and Multispectral Image Fusion. IEEE Trans. Image Process. 35: 5714-5729, 2026. (CCF A类，中科院一区)"
+        ],
+        [
+          "Jian Zhu, He Wang*, Yang Xu, Zhihui Wei, Zebin Wu: Self-Learning Hyperspectral and Multispectral Image Fusion via Adaptive Residual Guided Subspace Diffusion Model. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Nashville, TN, USA, pp. 17862-17871, 2025. (CCF A 类会议)"
+        ],
+        [
+          "Ruiqing Wang, Yang Xu*, Zhihui Wei, Zebin Wu: Channel Purification and Spatial Calibration for Cross-Domain Object Detection, ACM MM, 2026. (CCF A类)"
+        ],
+        [
+          "Sheng Shao, Yang Xu*, Le Sun, Enbo Wang, Zhihui Wei, Zebin Wu: HPGC-Diff: Hybrid-Prior Guided Coupled Diffusion for Unsupervised Hyperspectral Image Super-Resolution. IEEE Transactions on Geoscience and Remote Sensing, 64: 1-14, Art no. 5505514, 2026. (中科院一区)"
+        ],
+        [
+          "Y. Deng, Yang Xu*, L. Sun, Z. Wei, Q. Du and Z. Wu: Fine-Grained Text and Spectral Attribute Supervised Semantic Network for Hyperspectral Image Zero-Shot Domain Generalization, IEEE Transactions on Geoscience and Remote Sensing, vol. 64, pp. 5515521-5515521, 2026. (中科院一区)"
+        ],
+        [
+          "Y. Deng, Yang Xu, Zhihui Wei, Zebin Wu: From Visual Primitives to Semantic Masks: Fine-Grained Visual-Linguistic Alignment for Open-Vocabulary Remote Sensing Image Segmentation, ECCV 2026. (CCF B类)"
+        ],
+        [
+          "Yang Xu, Mingchao Xue, Qu Tian, Zebin Wu, Tianming Zhan, Xinyuan Xia, Yu Xie, Zhihui Wei: Bilinear Mixing Model-Based Spectral Decomposition Deep Neural Network for Hyperspectral Target Detection, IEEE Transactions on Geoscience and Remote Sensing, 63: 1-17, Art no. 5519817, 2025.(中科院一区)"
+        ],
+        [
+          "He Wang, Yang Xu*, Zebin Wu, Zhihui Wei: Unsupervised Hyperspectral and Multispectral Image Blind Fusion Based on Deep Tucker Decomposition Network with Spatial–Spectral Manifold Learning, IEEE Trans. Neural Networks and Learning System(2024)"
+        ],
+        [
+          "Qu Tian, Chengxun He, Yang Xu*, Zebin Wu, Zhihui Wei: Hyperspectral Target Detection: Learning Faithful Background Representations via Orthogonal Subspace-Guided Variational Autoencoder. IEEE Trans. Geosci. Remote. Sens. 62: 1-14 (2024)"
+        ],
+        [
+          "Yushan Pan, Yang Xu*, Zebin Wu, Zhihui Wei, Javier Plaza, Antonio Plaza: A Mask Guided Oriented Object Detector Based on Rotated Size-Adaptive Tricube Kernel. IEEE Trans. Geosci. Remote. Sens. 62: 1-15 (2024)"
+        ],
+        [
+          "Chengxun He, Yang Xu*, Zebin Wu, Zhihui Wei: Connecting Low-Level and High-Level Visions: A Joint Optimization for Hyperspectral Image Super-Resolution and Target Detection. IEEE Trans. Geosci. Remote. Sens. 62: 1-16 (2024)"
+        ],
+        [
+          "Yang Xu, Shanshan Wu, Biqi Wang, Ming Yang, Zebin Wu, Yazhou Yao, Zhihui Wei: Two-stage fine-grained image classification model based on multi-granularity feature fusion. Pattern Recognit. 146: 110042 (2024)"
+        ],
+        [
+          "Yahan Yang, Yang Xu*, Zebin Wu, Biqi Wang, Zhihui Wei: Cross-Scene Classification of Hyperspectral Images via Generative Adversarial Network in Latent Space. IEEE Trans. Geosci. Remote. Sens. 61: 1-17 (2023)"
+        ],
+        [
+          "Biqi Wang, Yang Xu*, Zebin Wu, Tianming Zhan, Zhihui Wei: Spatial-Spectral Local Domain Adaption for Cross Domain Few Shot Hyperspectral Images Classification. IEEE Trans. Geosci. Remote. Sens. 60: 1-15 (2022)"
+        ],
+        [
+          "Yang Xu*, Zebin Wu, Jocelyn Chanussot, Zhihui Wei: Hyperspectral Computational Imaging via Collaborative Tucker3 Tensor Decomposition. IEEE Trans. Circuits Syst. Video Technol. 31(1): 98-111 (2021)"
+        ],
+        [
+          "Yang Xu, Zebin Wu, Jocelyn Chanussot, Pierre Comon, Zhihui Wei: Nonlocal Coupled Tensor CP Decomposition for Hyperspectral and Multispectral Image Fusion. IEEE Trans. Geosci. Remote. Sens. 58(1): 348-362 (2020)"
+        ],
+        [
+          "Yang Xu, Zebin Wu, Jocelyn Chanussot, Zhihui Wei: Hyperspectral Images Super-Resolution via Learning High-Order Coupled Tensor Ring Representation. IEEE Trans. Neural Networks Learn. Syst. 31(11): 4747-4760 (2020)"
+        ],
+        [
+          "Yang Xu, Zebin Wu, Jocelyn Chanussot, Zhihui Wei: Nonlocal Patch Tensor Sparse Representation for Hyperspectral Image Super-Resolution. IEEE Trans. Image Process. 28(6): 3034-3047 (2019)"
+        ],
+        [
+          "Yang Xu, Zebin Wu, Jocelyn Chanussot, Mauro Dalla Mura, Andrea L. Bertozzi, Zhihui Wei: Low-Rank Decomposition and Total Variation Regularization of Hyperspectral Video Sequences. IEEE Trans. Geosci. Remote. Sens. 56(3): 1680-1694 (2018)"
+        ],
+        [
+          "Yang Xu, Zebin Wu, Jocelyn Chanussot, Zhihui Wei: Joint Reconstruction and Anomaly Detection From Compressive Hyperspectral Images Using Mahalanobis Distance-Regularized Tensor RPCA. IEEE Trans. Geosci. Remote. Sens. 56(5): 2919-2930 (2018)"
+        ],
+        [
+          "Yang Xu, Zebin Wu, Jun Li, Antonio J. Plaza, Zhihui Wei: Anomaly Detection in Hyperspectral Images Based on Low-Rank and Sparse Representation. IEEE Trans. Geosci. Remote. Sens. 54(4): 1990-2000 (2016)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "肖亮; 杨劲翔; 徐洋; 赵永强 ; 多源空谱遥感图像融合的表示学习方法, 科学出版社"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "每年可招收3-4名研究生，1-2名博士生，欢迎本科生申请直博！"
+        ],
+        [
+          "欢迎对多源遥感融合、遥感智能解译、光谱计算成像、图像处理等研究方向感兴趣的同学联系！同时欢迎优秀本科生联系并参与科研训练！有意报考硕士、博士研究生的同学请发简历至邮箱：xuyangth90@njust.edu.cn"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月21日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOh1n24Cc6T00nh57h8r-C7HMG9vRqH2e6q2Kklkzzdy",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=GzjBxZKlbpWcyuD1mpsY2g==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

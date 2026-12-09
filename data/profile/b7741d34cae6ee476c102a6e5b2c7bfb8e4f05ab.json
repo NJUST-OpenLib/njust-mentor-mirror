@@ -1,0 +1,82 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陆锐",
+  "yxsh": "102",
+  "college": "环境与生物工程学院",
+  "discipline": "0830 环境科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陆锐"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "rlu@njust.edu.cn"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://ebe.njust.edu.cn/6a/83/c5082a92803/page.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0830|环境科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2019年1月4日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=NPG!yVibjO1VN60DFt8KTg==&yxsh=RbLgfe3wnYE=&zydm=2s6FlpXG84M="
+}

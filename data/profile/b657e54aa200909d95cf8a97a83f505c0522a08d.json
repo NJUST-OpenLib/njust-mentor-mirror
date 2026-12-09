@@ -1,0 +1,377 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "齐世山",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "齐世山"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东日照市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "qiss@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "近程高速目标探测技术国防重点学科实验室"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "微波毫米波天线、射频电路、雷达系统"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2012.10-2014.12 南京理工大学博士后"
+        ],
+        [
+          "2014.12-2016.05 南京理工大学讲师"
+        ],
+        [
+          "2016.06-2024.05 南京理工大学副研究员"
+        ],
+        [
+          "2024.05-至今 南京理工大学研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2001.09 - 2005.06 南京理工大学本科"
+        ],
+        [
+          "2005.09 - 2012.06 南京理工大学硕博连读"
+        ],
+        [
+          "2008.02 - 2009.02 新加坡南洋理工大学交流学习"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持项目："
+        ],
+        [
+          "新型高性能锥状波束天线基础研究——可重构，低耗，准锥状波束 国家自然科学基金委面上项目 2023.01-2026.12"
+        ],
+        [
+          "车载卫星通信和弹载探测系统的锥状波束天线方向图综合的研究 国家自然科学基金委面上项目 2018.01-2021.12"
+        ],
+        [
+          "UHF振子天线 上海埃依斯航天科技有限公司 横向项目 2023.06-2023.11"
+        ],
+        [
+          "频控阵收发系统 上海无线电设备研究所 横向项目 2020.05-2021.05"
+        ],
+        [
+          "基于时间调配频控阵的远场低衍射发射理论研究 上海空间电源研究所 横向项目 2019.06-2020.05"
+        ],
+        [
+          "综合天线 上海埃依斯航天科技有限公司 横向项目 2024.04-2024.12"
+        ],
+        [
+          "基于时间调配频控阵的远场低衍射发射理论研究 2019.04-2020.09"
+        ],
+        [
+          "频控阵收发系统 2019.08-2020.12"
+        ],
+        [
+          "车载卫星通信和弹载探测系统的锥状波束天线方向图综合的研究 国家自然科学基金委面上项目 2018.01-2021.12"
+        ],
+        [
+          "栅瓣频率相位扫描高增益可重构锥状波束天线阵研究 国家自然科学基金委青年基金项目 2014.01-2016.12"
+        ],
+        [
+          "变换光学在锥状波束天线中的应用 国家博士后基金委 2013.10-2014.10"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊文章："
+        ],
+        [
+          "[1]Liang, Zheng; Qi, Shi-Shan; Wu, Wen. Dual-polarised end-fire antenna based on the high-order mode of spoof surface plasmon polaritons. IET MICROWAVES ANTENNAS & PROPAGATION, vol. 18, no. 1, , pp. 52-58, JAN. 2024."
+        ],
+        [
+          "[2]Qi, Shi-Shan; Guo, Yue; Wang, Jianpeng; Wang, Xiang; Wu, Wen. A Dual-Band Filtering 4 x 4 Butler Matrix Based on SLR. IEEE ANTENNAS AND WIRELESS PROPAGATION LETTERS, vol. 22, no. 12, , pp. 3167-3171, DEC. 2023."
+        ],
+        [
+          "[3]Liang, Zheng; Qi, Shi-Shan; Wu, Wen. Wideband Vertically Polarized Planar Endfire Antenna Based on Spoof Surface Plasmon Polaritons. IEEE ANTENNAS AND WIRELESS PROPAGATION LETTERS, vol. 22, no. 9, , pp. 2240-2244, SEP. 2023."
+        ],
+        [
+          "[4]Qi, Shi-Shan; Zhao, Jun-Jie; Wu, Wen. Ka-Band High-Efficiency Leaky-Wave Broadside Array Antenna Based on Dielectric Image Lines. IEEE ANTENNAS AND WIRELESS PROPAGATION LETTERS, vol. 22, no. 5, , pp. 1114-1118, MAY. 2023."
+        ],
+        [
+          "[5]Liang, Zheng; Qi, Shi-Shan; Wu, Wen. Ultra-Wideband Planar End-Fire Antenna Based on High-Order Modes of Spoof Surface Plasmon Polaritons. IEEE TRANSACTIONS ON ANTENNAS AND PROPAGATION, vol. 71, no. 2, , pp. 1469-1477, FEB. 2023."
+        ],
+        [
+          "Shi-Shan, Qi; Keren, Zhu; Wen, Wu. Compact Ka-band conical beam filtenna. IET MICROWAVES ANTENNAS & PROPAGATION, vol. 17, no. 3, , pp. 208-215, FEB. 2023."
+        ],
+        [
+          "[6]Yang, Junxiang; Qi, Shi-Shan; Wu, Wen; Fang, Da-Gang. High-gain ultra-wideband quasi-conical beam Fabry-Perot antenna based on beam switching. IET MICROWAVES ANTENNAS & PROPAGATION, vol. 17, no. 1, , pp. 75-82, JAN. 2023."
+        ],
+        [
+          "[7]Yang, Junxiang; Qi, Shi-Shan; Wu, Wen; Fang, Da-Gang. A Fabry-Perot Conical Beam Antenna With Multi-Polarization Reconfigurable Capability. IEEE TRANSACTIONS ON ANTENNAS AND PROPAGATION, vol. 70, no. 11, , pp. 11091-11096, NOV. 2022."
+        ],
+        [
+          "[8]Liang, Zheng; Qi, Shi-Shan; Wu, Wen. Wideband high-gain planar end-fire antenna based on spoof surface plasmon polaritons and loaded with I-shaped resonators. INTERNATIONAL JOURNAL OF RF AND MICROWAVE COMPUTER-AIDED ENGINEERING, vol. 32, no. 12, , pp. -, DEC. 2022."
+        ],
+        [
+          "[9]Qi, Shi-Shan; Guo, Yue; Wu, Wen. Wideband filtering waveguide antenna based on the stepped impedance resonator. IET MICROWAVES ANTENNAS & PROPAGATION, vol. 17, no. 3, , pp. 183-189, FEB. 2023."
+        ],
+        [
+          "[10]J. Yang, S. Qi, W. Wu and D. Fang, \"A Novel High-Gain Sum and Difference Conical Beam-Scanning Reflector Antenna,\" in IEEE Access, vol. 8, pp. 103291-103300, 2020."
+        ],
+        [
+          "[11]Q. Liu, S. S. Qi, W. Wu, and D. G. Fang, \"Fixed‐frequency conical beam scanning antenna array with small ripple for Satcom‐on‐the‐Move system,\" Microwave and Optical Technology Letters, 3, 2020, pp. 1431-1437."
+        ],
+        [
+          "[12]Y. Wang, S. Qi, Z. Shen and W. Wu, \"Ultrathin 3-D Frequency Selective Rasorber With Wide Absorption Bands,\" in IEEE Transactions on Antennas and Propagation, vol. 68, no. 6, pp. 4697-4705, June 2020."
+        ],
+        [
+          "[13]Y. Wang, S. Qi, Z. Shen and W. Wu, \"Tunable Frequency-Selective Rasorber Based on Varactor-Embedded Square-Loop Array,\" in IEEE Access, vol. 7, pp. 115552-115559, 2019."
+        ],
+        [
+          "[14]Z. Ren, S. Qi, Z. Hu, Z. Shen and W. Wu, \"Wideband Water Helical Antenna of Circular Polarization,\" in IEEE Transactions on Antennas and Propagation, vol. 67, no. 11, pp. 6770-6777, Nov. 2019."
+        ],
+        [
+          "[15]D. Hua, S. Qi, W. Wu and D. Fang, \"Synthesis of Conical Beam Array Antenna With Concentric Loop Configuration Using Element-Level Pattern Diversity Technique,\" in IEEE Transactions on Antennas and Propagation, vol. 66, no. 11, pp. 6397-6402, Nov. 2018."
+        ],
+        [
+          "[16]Q. Liu, S. Qi, Q. Yin and W. Wu, \"Frequency-Scanning Dual-Beam Parallel-Plate Waveguide Continuous Transverse Stub Antenna Array With Sidelobe Suppression,\" in IEEE Antennas and Wireless Propagation Letters, vol. 17, no. 7, pp. 1228-1232, July 2018."
+        ],
+        [
+          "[17]S. Wang, Z. Hu, W. Wang, S. Qi, and W. Wu, “Analysis and design of sea‐water monopole Yagi‐Uda antenna with pattern reconfigurability,” International Journal of RF and Microwave Computer‐Aided Engineering, vol. 28, no. 8, pp. e21399, 2018."
+        ],
+        [
+          "[18]J. Yang, Z. Hu, S. Wang, S. Qi, and W. Wu, “Equivalent circuit model for top‐loaded folded monopole of extremely low profile,” International Journal of RF and Microwave Computer‐Aided Engineering, vol. 28, no. 4, pp. e21223, 2018."
+        ],
+        [
+          "[19]D. Hua, S. Qi, W. Wu and D. Fang, \"CPW-Fed Printed Antenna Array With Conical Beam,\" in IEEE Transactions on Antennas and Propagation, vol. 64, no. 3, pp. 1096-1100, March 2016."
+        ],
+        [
+          "[20]S. Liu, S. Qi, W. Wu and D. Fang, \"Single-Feed Dual-Band Single/Dual-Beam U-Slot Antenna for Wireless Communication Application,\" in IEEE Transactions on Antennas and Propagation, vol. 63, no. 8, pp. 3759-3764, Aug. 2015."
+        ],
+        [
+          "[21]L. Cui, S. Qi, W. Wu and D. Fang, \"High Gain Conical Beam Antenna Array Exploiting Grating Lobes,\" in IEEE Transactions on Antennas and Propagation, vol. 63, no. 2, pp. 848-853, Feb. 2015."
+        ],
+        [
+          "[22]S. Liu, S. Qi, W. Wu and D. Fang, \"Single-Layer Single-Patch Four-Band Asymmetrical U-Slot Patch Antenna,\" in IEEE Transactions on Antennas and Propagation, vol. 62, no. 9, pp. 4895-4899, Sept. 2014."
+        ],
+        [
+          "[23]S. -. Qi, W. Wu and D. -. Fang, \"Singly-Fed Circularly Polarized Circular Aperture Antenna With Conical Beam,\" in IEEE Transactions on Antennas and Propagation, vol. 61, no. 6, pp. 3345-3349, June 2013."
+        ],
+        [
+          "[24]S. Qi, W. Wu and D. Fang, \"Dual/Single Band Conical-Beam Nested Horn Antennas With Dual/Single Pointing Angles,\" in IEEE Transactions on Antennas and Propagation, vol. 60, no. 10, pp. 4911-4915, Oct. 2012."
+        ],
+        [
+          "[25]S. Qi, W. Wu, D. Fang and Z. Shen, \"Circular Aperture Antenna With Conical Beam,\" in IEEE Antennas and Wireless Propagation Letters, vol. 10, pp. 211-214, 2011."
+        ],
+        [
+          "注：IEEE Transactions on Antennas and Propagation为JCR二区刊物"
+        ],
+        [
+          "参加国际会议："
+        ],
+        [
+          "[1] J. Yang, S. Qi and W. Wu, \"Circularly Polarized Conical Beam Antenna with Stable 3dB Axial Ratio Beamwidth,\" 2020 14th European Conference on Antennas and Propagation (EuCAP), Copenhagen, Denmark, 2020, pp. 1-3."
+        ],
+        [
+          "[2] T. Zhou, S. Qi, Y. Sun, H. Huang and W. Wu, \"Ka-Band Single Layer Wideband Microstrip Patch Antenna,\" 2019 International Conference on Microwave and Millimeter Wave Technology (ICMMT), Guangzhou, China, 2019, pp. 1-3."
+        ],
+        [
+          "[3] Y. Sun, S. Qi, H. Huang, T. Zhou and W. Wu, \"Broadband Single-Layer Circularly Polarized Reflectarray Antenna at W Band,\" 2019 International Conference on Microwave and Millimeter Wave Technology (ICMMT), Guangzhou, China, 2019, pp. 1-3."
+        ],
+        [
+          "[4] H. Huang, S. Qi, T. Zhou, Y. Sun and W. Wu, \"An Open-ended Waveguide Slot Antenna with Wide Beam,\" 2019 International Conference on Microwave and Millimeter Wave Technology (ICMMT), Guangzhou, China, 2019, pp. 1-3."
+        ],
+        [
+          "[5] Z. Ren, S. Qi, W. Wu and Z. Shen, \"Reconfigurable RHCP-to-LP Helical Antenna Made of Pure Water,\" 2019 IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting, Atlanta, GA, USA, 2019, pp. 457-458."
+        ],
+        [
+          "[6] Y. Wang, S. Qi, W. Wu and Z. Shen, \"An Ultra-thin Wideband 3-D Frequency Selective Rasorber based on Ferrite Absorber and Slow Wave Structure,\" 2019 IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting, Atlanta, GA, USA, 2019, pp. 957-958."
+        ],
+        [
+          "[7] H. Huang, S. Qi, Y. Sun, T. Zhou and W. Wu, \"A Novel Wide Beam Open-ended Waveguide Antenna,\" 2019 IEEE MTT-S International Microwave Biomedical Conference (IMBioC), Nanjing, China, 2019, pp. 1-3."
+        ],
+        [
+          "[8] Q. Liu, S. Qi and W. Wu, \"A Novel Conical/Pencil Pattern Reconfigurable Antenna for Fuze Applications,\" 2018 International Conference on Microwave and Millimeter Wave Technology (ICMMT), Chengdu, 2018, pp. 1-3."
+        ],
+        [
+          "[9] S. Qi, W. Wu and D. Fang, \"High gain conical beam antenna with large beam-pointing angle by using hemitorus lens-reflector,\" Proceedings of 2014 3rd Asia-Pacific Conference on Antennas and Propagation, Harbin, 2014, pp. 430-432."
+        ],
+        [
+          "[10] D. Hua, S. Qi, W. Wu and D. Fang, \"Circular periodic dielectric rod antenna with dual concial beam,\" 2014 IEEE Antennas and Propagation Society International Symposium (APSURSI), Memphis, TN, 2014, pp. 1043-1044."
+        ],
+        [
+          "[11] S. Liu, S. Qi, W. Wu and D. Fang, \"Single-fed dual-band dual-polarized U-slot patch antenna,\" 2013 IEEE MTT-S International Microwave Workshop Series on RF and Wireless Technologies for Biomedical and Healthcare Applications (IMWS-BIO), Singapore, 2013, pp. 1-3."
+        ],
+        [
+          "[12] S. Qi, W. Wu and D. Fang, \"Conical beam antenna with wide elevation angle coverage through beam-switching,\" Proceedings of 2011 Cross Strait Quad-Regional Radio Science and Wireless Technology Conference, Harbin, 2011, pp. 389-392."
+        ],
+        [
+          "[13] X. Chen, S. Jin, S. Qi, J. Zhao, J. Li and W. Wu, \"An improved correlation method of phase difference detection between two signals in polarimetric radar signal processing system,\" 2009 Asia Pacific Microwave Conference, Singapore, 2009, pp. 469-472."
+        ],
+        [
+          "[14] Shishan Qi, Wen Wu and Zhongxiang Shen, \"Port decoupling of two arbitrary antennas in close proximity through an Eigenmode feed network,\" 2009 IEEE Antennas and Propagation Society International Symposium, Charleston, SC, 2009, pp. 1-4."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士研究生情况："
+        ],
+        [
+          "1. 宽带平面反射阵列天线的研究，孙勇，毕业时间2020.04。"
+        ],
+        [
+          "2. 宽带差分低交叉极化天线的研究，周恬，毕业时间2020.04。"
+        ],
+        [
+          "3. 宽波束天线的研究与设计，黄慧，毕业时间2020.04。"
+        ],
+        [
+          "4. 复杂交会条件下非旋转弹引信射频前端关键技术研究，尚伦申，毕业时间2021.04。"
+        ],
+        [
+          "5. 圆极化天线的宽带及小型化研究，瞿安俐，毕业时间2021.04。"
+        ],
+        [
+          "6. 五通道对空探测雷达射频前端电路研究，陈守磊，毕业时间2022.04。"
+        ],
+        [
+          "7. 低相位噪声与可重构自振荡有源天线，陈幸，毕业时间2022.04。"
+        ],
+        [
+          "8. 大倾角反射阵和基于水反射地板的交叉偶极子锥状波束天线研究，孙光超，毕业时间2022.04。"
+        ],
+        [
+          "9. 基于边缘加载的固定频率电扫描锥状波束天线阵研究，赵京川，毕业时间2023.04。"
+        ],
+        [
+          "10. 频控阵波束优化研究与硬件设计，张聪，毕业时间2023.04。"
+        ],
+        [
+          "11. 毫米波平面高效率与高增益阵列天线研究，赵俊杰，毕业时间2023.04。"
+        ],
+        [
+          "协助指导博士研究生情况："
+        ],
+        [
+          "1. 锥状波束与准锥状波束天线的研究，杨俊翔，毕业时间2022。"
+        ],
+        [
+          "2. 可重构水天线的研究，任禛，毕业时间2021。"
+        ],
+        [
+          "3. 频率选择吸波体的研究，王轶豪，毕业时间2021。"
+        ],
+        [
+          "协助指导在读博士生2人。"
+        ],
+        [
+          "课外实践："
+        ],
+        [
+          "指导本科生科研训练结题13组共39人。"
+        ],
+        [
+          "指导研究生竞赛方面："
+        ],
+        [
+          "以防护电力网络为研究目标，通过雷达探测的手段对无人机等飞行物发出预警，防止破坏电力设施。以此为研究课题，指导研究生进行方案论证、研发和试验，达到了预期效果，获2022年度“兆易创新杯”第十七届中国研究生电子设计竞赛华东分赛区团队二等奖。"
+        ],
+        [
+          "指导研究生毕业设计论文："
+        ],
+        [
+          "《毫米波平面高效率与高增益阵列天线研究》，赵俊杰，2024年度南京理工大学优秀硕士学术学位论文，本人为指导老师，"
+        ],
+        [
+          "《五通道对空探测雷达射频前端电路研究》，陈守磊，2023年度南京理工大学优秀硕士学术学位论文，本人为指导老师。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年3月13日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=UpVmJvKR7FHayJnWGl2JOA==&yxsh=nViOLrEun5w=&zydm=r0XVbgt5k90="
+}

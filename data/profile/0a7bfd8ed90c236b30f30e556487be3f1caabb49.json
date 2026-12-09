@@ -1,0 +1,196 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李燕",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李燕"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1975年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yanli@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315135"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081704|应用化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、光谱分析，燃烧光谱诊断 2、微纳结构含能材料 3、光谱定性定量检测技术研究 4、纳米能源材料"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、国防项目，***工艺及机理研究，180万"
+        ],
+        [
+          "2、国家自然科学基金，复杂烟尘团簇粒子结构和光学性质演变机理研究，25万"
+        ],
+        [
+          "3、国家级项目，大气污染物的遥感红外光谱监测研究"
+        ],
+        [
+          "4、国家级项目，微纳结构能源材料研究，年度经费50万"
+        ],
+        [
+          "5、横向课题，基于13mm煤粒灰分快检装置样机试制以及算法模型优化合同, 98万"
+        ],
+        [
+          "6、横向课题，便携式激光煤质检测装置研发及算法模型研究，138万"
+        ],
+        [
+          "7、横向课题，高温光谱法测量系统研制，98万"
+        ],
+        [
+          "8、横向课题，变压器绕组光谱测温监测技术研究，90万"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Tianjin Zhi, Yan Li,* Zhenxin Yi, et al. Pyrolysis-Mediated Polycyano Strategy for Directed Construction of Fe3C-Synergized Fe─NCarbon Nanotubes Heterostructure Toward High-E?ciency Oxygen Reduction Reaction. Small 2025, e08558. https://doi.org/10.1002/smll.202508558",
+          "Tianjin Zhi, Dongze Li, Yan Li*, et al. Spray-dried MOF-derived bimetallic oxide/carbon hybrids with superior electron transfer capability for catalyzing ammonium perchlorate decomposition. Defence Technology, https://doi.org/10.1016/j.dt.2025.08.007",
+          "Kexin Wang, Lixiao Shen, Bin Yuan, Yan Li*. Enhancing energetic performance of metal-organic complex-based metastable energetic nanocomposites by spray crystallization. Defence Technology, 2023, 24: 203-213.",
+          "Lixiao Shen, Yan LI*, Lin Zhang, et al. Tuning the reactivity and energy release efficiency in aluminum alloy thermite by eutectic silicon. Chem Eng J 2023, 466: 143113.",
+          "Bin Yuan; Yu Zhang; Ke-xin Wang; Tian-ping Wang; Yan LI*; Shun-guan Zhu; Lin Zhang; Zhen-xin Yi; Hua Guan; Chen-guang Zhu. Tuning the Energetic Performance of CL-20 by Surface Modification Using Tannic Acid and Energetic Coordination Polymers, ACS Omega, 2022, 7(12): 10469-10475",
+          "Cheng Dong, Zhiwen Wang, Yanbin Chen, Yan Li, Zhenxin Yi, Chenguang Zhu, Lin Zhang, Shunguan Zhu. In situ modification of ammonium perchlorate by energetic catalyst [Ni(N2H4)2](N3)2-Achieving efficient catalysis for solid propellants. Fuel, 2024, 375: 132473",
+          "Shiyong Chen, Zhenxin Yi, Chongwei Jia, Yan Li, et al. Periodate-Based Perovskite Energetic Materials: A Strategy for High-Energy Primary Explosives. Small 2023, 19, 2302631",
+          "Tingwei Wang; Jinyang Zhou; Qi Zhang; Lin Zhang; Shunguan Zhu; Yan Li ; Novel 3D cesium(I )-based EMOFs of nitrogen-rich triazole derivatives as ‘‘green’’ orange-light pyrotechnics, New J. Chem., 2020, 44: 1278-1284",
+          "Tingwei Wang; Qi Zhang; Hu Deng; Liping Shang; Dong Chen; Yan Li; Shunguan Zhu; Hongzhen Li ; Evolution of Oxidizing Inorganic Metal Salts:Ultrafast Laser Initiation Materials Based on Energetic Cationic Coordination Polymers, ACS Applied Materials & Interfaces , 2019, 11: 41530",
+          "宋雪燕; 李燕; 夏其英; 居学海. TKX-50太赫兹光谱的理论研究. 光谱学与光谱分析, 2020, 40(10): 3056-3060",
+          "Zhao Shengxiang; Song Xueyan; Xing Xiaoling; Li Yan; Ju Xuehai. Vibrational Spectra and Isotope Effect of Dihydroxylammonium 5,5'-Bis(Tetrazole)-1,1'-Diolate under High Pressure. 光谱学与光谱分析, 2019, 39(9): 2946-2952",
+          "Zhenxin Yi; Yaqing Cao; Jianwen Yuan; Cruz Mary; Zaoyan Wan; Yan Li; Chenguang ZHU; Lin Zhang; Shunguan Zhu ; Functionalized carbon fibers assembly with Al/Bi2O3:A new strategy for high-reliability ignition, Chemical Engineering Journal , 2020, 389(2): 124254",
+          "Zaoyan Wan; Arcani T.Mary Cruz; Yan Li; Yanchun Li; Yinghua Ye; Shunguan Zhu; Lin Zhang. Facile production of NaIO4-encapsulated nanoAl microsphere as green primary explosive and its the rmodynamic research, Chemical Engineering Journal , 2019, 360(15): 787",
+          "陈阳, 李燕*, 朱顺官. 多孔硝酸肼镍原位制造技术. 含能材料, 2015, 32(2): 151-155.",
+          "Dong HONG, Yan LI*, Shunguan ZHU, Lin ZHANG, Congcong PANG. Three Insensitive Energetic Co-crystals of 1-Nitronaphthalene, with 2,4,6-Trinitrotoluene (TNT), 2,4,6-Trinitrophenol (Picric Acid) and D-Mannitol Hexanitrate (MHN). Central European Journal of Energetic Materials, 2015, 12(1), 47-62.",
+          "夏光志，茆平，李燕，杨毅. Pr3+:Y2SiO5/TiO2 上转换复合膜光催化性能. 化工学报, 2015, 66(4): 1607-1614. （EI）",
+          "孙美, 许毅, 陈艳虹, 李燕*. 被动式红外光谱以标定方法的对比研究. 红外, 2015, 36(11): 7-12.",
+          "孙美, 许毅, 陈艳虹, 昂秦, 李燕*. 被动式FTIR 光谱测试固体推进剂羽流红外辐射特性. 红外与激光工程, 2015, 44(S): 17-22. （EI）",
+          "薛锐, 许厚谦, 吴伟, 李燕*, 朱晨光. 推进剂火焰中燃烧质点数量与速度分布方法研究. 弹道学报, 2013, 25(4): 90-94. （EI）",
+          "Yan Li, Michael J. Ezell and Barbara J. Finlayson-Pitts. The Impact of Organic Coatings on Light Scattering by Sodium Chloride Particles. Atmospheric Environment, 2011, 45(25): 4123–4132."
+        ],
+        [
+          "Yibo Ren, Yan Li*, Baihua Yu, Junde Wang, Lanping Hu. Combination of neural network and SBFM algorithm for monitoring VOCs distribution by open path FTIR spectrometry. Instrumentation Science and Technology, 2007, 35(1): 1-14."
+        ],
+        [
+          "Bingping Liu, Yan Li*, Lin Zhang, Junde Wang. Interpretation of FTIR Spectra by Principal Components– Artificial Neural Networks. Spectroscopy Letters, 2006, 39(4): 373-385."
+        ],
+        [
+          "Yan Li, Houqian Xu, Rui Xue, Xiaofei Wang, Yibo Ren, Lianjun Wang, Junde Wang. Path Concentration Distribution of VOCs Using Remote Sensing FTIR and One-Dimensional Reconstruction Method. J. Environ. Sci. & Health, 2005, A40(1): 183-191."
+        ],
+        [
+          "Feng Hongyan, Zhang Lin, Zhu Shunguan, Wu Rong, Li Yan, Shen Ruiqi. Research of the Semiconductor Bridge (SCB) Plasma Temperature and Duration, IEEE Trans. on plasma science, 2009, 37(9): 3180-3185."
+        ],
+        [
+          "Hongyan Feng, Yan Li*, Lin Zhang, Rong Wu, Junde Wang, Shunguan Zhu. Measurement of the Semiconductor Bridge ( SCB) Plasma Temperature by the Double Line of Atomic Emission Spectroscopy. Chinese Journal of Energetic Materials, 2007, 15(2): 134-147.",
+          "Yibo Ren, Yan Li*, Junde Wang, Xiaofei Wang, Bingping Liu, Liming Zhang, Lin Zhang. Reconstruction of Air Contaminant Concentration Distribution in a Two-Dimensional Plane by Computed Tomography and Remote Sensing FTIR Spectroscopy. J. Environ. Sci. & Health, 2005, A40(3): 571-580."
+        ],
+        [
+          "Yan Li, Junde Wang. Mapping Air Contaminant Concentrations Using Remote Sensing FTIR. J. Environ. Sci. & Health, 2003, A38(2):429-438."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "(1) 一种低温感高精度钨系延期药配方及其制备方法. ZL 201910212243.4"
+        ],
+        [
+          "(2) 一种高能钝感包覆炸药及其制备方法. ZL 202210157702.5"
+        ],
+        [
+          "(3) 一种含能金属有机配合物及其高能复合材料的制备方法. ZL 202111600065.6"
+        ],
+        [
+          "(4) 含有金属氧化物的燃速催化剂及其制备方法与应用. ZL 202310777621.X"
+        ],
+        [
+          "(5) 含有金属燃速催化剂及其制备方法与应用. ZL 202310770482.8"
+        ],
+        [
+          "(6) 便携式煤质快速检测装置. ZL202321749506.3"
+        ],
+        [
+          "(7) 一种封装 M-NC 单原子和 M3C纳米颗粒的碳纳米管及其制备方法与应用"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年9月26日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEBqMYfRR-YHts8HxXgiExdUHbjZ4mjtVt3o2WptfOow",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=4d1Z6BNRR8kjdPeG59G21Q==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

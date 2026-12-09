@@ -1,0 +1,333 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王康侃",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王康侃"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wangkangkan@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机学院，高维信息智能感知与系统教育部重点实验室"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://wangkangkan.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向：计算机视觉，空间智能，三维智能生成和重建等。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017.06-至今 南京理工大学，计算机科学与工程学院，副教授（高维信息智能感知与系统教育部重点实验室）"
+        ],
+        [
+          "2015.08-2017.06 中国科学院计算技术研究所，助理研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.09-2015.07 浙江大学，计算机科学与技术学院，博士（CAD&CG国家重点实验室，导师：鲍虎军教授和章国锋教授）"
+        ],
+        [
+          "2005.09-2009.07 西北工业大学，计算机学院，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 2026年“华为杯”第八届中国研究生人工智能创新大赛中，获得全国一等奖两项；"
+        ],
+        [
+          "2. 2025年第十九届“挑战杯”中国移动全国大学生课外学术科技作品竞赛“人工智能+”专项赛挑战赛全国一等奖；"
+        ],
+        [
+          "3. 2023年第十八届“挑战杯”全国大学生课外学术科技作品竞赛“揭榜挂帅”专项赛全国特等奖（排名第一）；"
+        ],
+        [
+          "4. 2025年“华为杯”第七届中国研究生人工智能创新大赛三等奖，指导团队获得“华为杯”第七届中国研究生人工智能创新大赛一等奖；"
+        ],
+        [
+          "5. 2025年第七届全球校园人工智能算法精英大赛一等奖，生成式人工智能创新赛全国第一名；"
+        ],
+        [
+          "6. 2025年第七届全球校园人工智能算法精英大赛一等奖，全球青年智能体应用场景创新创业挑战赛全国第一名；"
+        ],
+        [
+          "7. 2025年第五届全国人工智能大赛一等奖，“AI+数智人能力及客服应用”赛道全国第一名；"
+        ],
+        [
+          "8. 2026年中国大学生外包服务创新创业大赛，基于AI大语言模型的情感陪护虚拟数字人系统赛道，全国二等奖；"
+        ],
+        [
+          "9. 2025年第七届全球校园人工智能算法精英大赛二等奖（全球青年智能体应用场景创新创业挑战赛）；"
+        ],
+        [
+          "10. 2025年第二届中国研究生“文化中国”两创大赛全国三等奖；"
+        ],
+        [
+          "11. 2024年“移动杯”首届江苏省数字人应用创新大赛一等奖（第一名）；"
+        ],
+        [
+          "12. 2025年\"中国移动杯\"江苏生成式人工智能创新大赛一等奖（第一名）。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任中国图像图形学会三维视觉专委会委员；"
+        ],
+        [
+          "担任中国图像图形学会智能图形专委会委员；"
+        ],
+        [
+          "担任IEEE CVPR、AAAI、IEEE TIP、IJCV等国际顶级会议期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家面上科学基金项目，基于生成式模型的单张图像高精度三维穿衣人体重建，2025/01/01-2028/12/31，主持；"
+        ],
+        [
+          "南京大学计算机软件新技术国家重点实验室开放课题，高拟真数字人生成与智能化交互，2024/06/01-2026/05/31，主持；"
+        ],
+        [
+          "南航模式分析与机器智能工业和信息化部重点实验室，智能数字人的高效生成和交互，2024/05/01-2026/05/01，主持；"
+        ],
+        [
+          "浙江大学CAD&CG国家重点实验室开放课题，基于动态神经辐射场的高精度人体和衣服运动跟踪，2023/01/01-2024/12/31，主持；"
+        ],
+        [
+          "南理工江苏省社会安全图像与视频理解重点实验室开放课题，面向监控视频的三维人体运动捕捉，2022/01/01-2023/12/31，主持；"
+        ],
+        [
+          "南航模式分析与机器智能工业和信息化部重点实验室，基于隐式表征的三维人体运动重建，2022/07/01-2024/07/01，主持；"
+        ],
+        [
+          "南京大学计算机软件新技术国家重点实验室开放课题，基于图像的高逼真动态人体三维重建，2021/06/01-2023/05/31，主持；"
+        ],
+        [
+          "南航模式分析与机器智能工业和信息化部重点实验室，基于深度学习的高精度人体三维重建，2021/07/01-2023/07/01，主持；"
+        ],
+        [
+          "北航虚拟现实国家重点实验室2021年开放课题，动态虚拟人智能重建，2021/04/01-2023/03/31，主持；"
+        ],
+        [
+          "浙江大学CAD&CG国家重点实验室开放课题，基于卷积神经网络的细节化动态人体三维模型重建，2021/01/01-2021/12/31，主持；"
+        ],
+        [
+          "国家自然基金面上项目，基于结构化循环一致性的三维形状局部特征表示及匹配，2019/01/01-2022/12/31，参与；"
+        ],
+        [
+          "商汤青年科研基金项目，基于深度学习的三维人体模型重建和运动跟踪，2019/01/01-2019/12/31，主持；"
+        ],
+        [
+          "江苏省“双创计划”，基于卷积神经网络的快速运动人体的三维几何重建和运动跟踪，2019/01/01-2021/12/31，主持；"
+        ],
+        [
+          "国家青年科学基金项目，基于单个深度相机的无模板的非刚性重建和运动跟踪，2017/01/01-2019/12/31，主持。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Kangkan Wang, Shao-Yuan Li, Guofeng Zhang*. GSH3D-Diff: 3D Gaussian Human Generation with Conditional Latent Diffusion from Single-view Image Collections. Computational Visual Media Journal, 2026. (国内高质量英文期刊，IF=18.3，CCF B类，JCR Q1区)"
+        ],
+        [
+          "Kangkan Wang, Chong Wang, Jian Yang, and Guofeng Zhang*. CloCap-GS: Clothed Human Performance Capture with 3D Gaussian Splatting. IEEE Transactions on Image Processing, 34, 5200-5214, 2025. (国际顶级期刊，CCF A类，JCR Q1区，IF=10.856)"
+        ],
+        [
+          "Minghao Wen, Shengjie Wu, Kangkan Wang*, Dong Liang*. InterGSEdit: Interactive 3D Gaussian Splatting Editing with 3D Geometry-Consistent Attention Prior. IEEE International Conference on Computer Vision, 2025. (CCF A类国际顶级会议)"
+        ],
+        [
+          "Jinpeng Zheng, Shao-Yuan Li*, Gan Xu, Wenhai Wan, Zijian Tao, Songcan Chen, Kangkan Wang*. HGLTR: Hierarchical Knowledge Injection for Calibrating Pre-trained Models in Long-Tail Recognition. The Fortieth AAAI Conference on Artificial Intelligence, 2026. (CCF A类国际顶级会议)"
+        ],
+        [
+          "Shenjian Gong, Kangkan Wang*, Shanshan Zhang*, Jian Yang. One-Shot Novel View and Pose Human Image Synthesis via 3D Prior Guided Di?usion Model. Pattern Recognition, 2026. (JCR Q1，中科院一区，CCF B类，IF=7.5)"
+        ],
+        [
+          "Kangkan Wang, Miao Zhao, Shao-Yuan Li*. GSH3D: Efficient 3D Gaussian Human Generation from 2D Image Collections. Knowledge-Based Systems, 2026. (SCI，JCR Q1区，中科院一区，IF=7.6)"
+        ],
+        [
+          "Kangkan Wang, Kejie Wei, Shao-Yuan Li*. Dynamic View Synthesis with Topologically-varying Neural Radiance Fields from Sparse Input Views. Neurocomputing, 2026. (SCI，JCR Q1区，IF=6.5)"
+        ],
+        [
+          "Shao-Yuan Li, Yu-Xiang Zheng, Sheng-Jun Huang, Songcan Chen, and Kangkan Wang*. Prototypes as Anchors: Tackling Unseen Noise for Online Continual Learning. Neural Networks, 2025. (SCI，CCF B类，JCR Q1区，IF=6.3)"
+        ],
+        [
+          "Shao-Yuan Li, Jinpeng Zheng, Mingguang Zhang, Dong Liang, Shaofang Li, Kangkan Wang*. Robust Contrastive Knowledge Distillation for Long-Tailed Noisy Class Labels. Knowledge-Based Systems, 2025. (SCI，JCR Q1区，IF=7.6)"
+        ],
+        [
+          "Kangkan Wang, Miao Zhao, Shao-Yuan Li*. Reconstructing dynamic scenes with topologically-varying neural implicit fields. CSIAM Transactions on Applied Mathematics, 2025. (SCI，应用数学权威期刊，应用数学类T1级，最高级别)"
+        ],
+        [
+          "Kangkan Wang*, Guofeng Zhang, Suxu Cong, Jian Yang. Clothed Human Performance Capture with a Double-layer Neural Radiance Fields. IEEE Conference on Computer Vision and Pattern Recognition, 2023. (CCF A 类国际顶级会议)"
+        ],
+        [
+          "Kangkan Wang, Sida Peng, Xiaowei Zhou, Jian Yang, Guofeng Zhang*. NerfCap: Human Performance Capture with Dynamic Neural Radiance Fields. IEEE Transactions on Visualization and Computer Graphics, 2023. (国际顶级期刊，CCF A类)"
+        ],
+        [
+          "Kangkan Wang*, Guofeng Zhang, Huayu Zheng, Jian Yang. Learning Dense Correspondences from Non-rigid Point Clouds with Two-Stage Regression. IEEE Transactions on Image Processing, 2021. (国际顶级期刊，IF=10.856，CCF A类)"
+        ],
+        [
+          "Kangkan Wang*, Huayu Zheng, Guofeng Zhang, Jian Yang. Parametric Model Estimation for 3D Clothed Humans from Point Clouds. IEEE International Symposium on Mixed and Augmented Reality 2021. (增强现实国际顶级会议，CCF B类)"
+        ],
+        [
+          "Kangkan Wang*, Guofeng Zhang, Jian Yang. 3D Human Pose and Shape Estimation with Dense Correspondence from a Single Depth Image. The Visual Computer, 2021. (SCI期刊，CCF C类)"
+        ],
+        [
+          "Huayu Zheng, Kangkan Wang*, Guofeng Zhang, Jian Yang. Unsupervised Detailed Human Shape Estimation from Multi-view Color Images. The 11th International Conference on Image and Graphics (ICIG 2021). (国际会议)"
+        ],
+        [
+          "Xiaoge Zhang, Kangkan Wang, Zhaoxin Li*, Hao Jiang, Zhaoqi Wang. High Accuracy and Geometry-Consistent Confidence Prediction Network for Multi-view Stereo. Computers & Graphics 2021. (SCI期刊，CCF C类)"
+        ],
+        [
+          "Zhaoyang Gui, Shanshan Zhang*, Kangkan Wang, Jian Yang, Pong Chi Yuen. Adaptive Multi-domain Learning for Outdoor 3D Human Pose and Shape Estimation. ICASSP 2021. (CCF B 类国际会议)"
+        ],
+        [
+          "Lei Liu, Kangkan Wang*, Jian Yang. 3D Human Pose and Shape Estimation from Depth Images. Pattern Recognition and Computer Vision, 2020. (EI会议，CCF C类)"
+        ],
+        [
+          "Kangkan Wang*, Jin Xie, Guofeng Zhang, Lei Liu, Jian Yang. Sequential 3D Human Pose and Shape Estimation from Point Clouds. IEEE Conference on Computer Vision and Pattern Recognition, 2020. (CCF A 类国际顶级会议)"
+        ],
+        [
+          "Kangkan Wang*, Guofeng Zhang, Jian Yang, and Hujun Bao. Dynamic Human Body Reconstruction and Motion Tracking with Low-cost Depth Cameras. The Visual Computer, 2020. (SCI期刊，CCF C类)"
+        ],
+        [
+          "Kangkan Wang*, Guofeng Zhang and Shihong Xia. Templateless Non-rigid Reconstruction and Motion Tracking with a Single RGB-D Camera. IEEE Transactions on Image Processing, 26(12): 5966-5979, 2017. (国际顶级期刊，IF=10.856，CCF A类)"
+        ],
+        [
+          "Kangkan Wang, Guofeng Zhang*, Hujun Bao. Robust 3D Reconstruction with an RGB-D Camera. IEEE Transactions on Image Processing, 23(11):4893-4906, 2014. (国际顶级期刊，IF=10.856，CCF A类)"
+        ],
+        [
+          "Kangkan Wang*, Xianwang Wang, Zhigeng Pan and Kai Liu. A Two-Stage Framework for 3D Face Reconstruction from RGBD Images. IEEE Transactions on Pattern Analysis and Machine Intelligence, 36(8):1493-1504, 2014. (国际顶级期刊，IF=16.389，CCF A类)"
+        ],
+        [
+          "Shihao Yin, Chenghao Fang, Kangkan Wang*. A Pose-Aware Auto-Augmentation Framework for 3D Human Pose and Shape Estimation from Partial Point Clouds. Pattern Recognition and Computer Vision, 2024. (EI会议，CCF C类)"
+        ],
+        [
+          "方程浩；王康侃*；基于半监督的单视角点云三维人体姿态与形状估计；CCF CAD/CG 2024, 图学学报. (中文核心期刊)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1.王康侃等；一种三维人体和场景交互重建方法及系统；(中国发明专利，已受理)"
+        ],
+        [
+          "2.王康侃等；基于二维图像的三维高斯穿衣人体生成方法及系统；(中国发明专利，已受理)"
+        ],
+        [
+          "3.王康侃等；一种可语音交互的三维数字人生成方法及系统；(中国发明专利，已授权)"
+        ],
+        [
+          "4.王康侃等；一种三维数字人生成和交互方法及系统；(中国发明专利，已授权)"
+        ],
+        [
+          "5.王康侃等；基于自动增广的单视角点云三维人体姿态与形状估计方法；(中国发明专利，已授权)"
+        ],
+        [
+          "6.王康侃等；一种基于双神经辐射场的穿衣人体运动捕捉和生成方法；(中国发明专利，已授权)"
+        ],
+        [
+          "7.王康侃等；一种基于单视角点云序列的三维人体稠密对应估计算法；(中国发明专利，已授权)"
+        ],
+        [
+          "8.王康侃等；一种基于隐式表征的三维人体运动捕捉和生成方法；(中国发明专利，已授权)"
+        ],
+        [
+          "9.王康侃等；一种基于非刚性点云的稠密对应预测算法，2021-5-4，CN112750198A (中国发明专利，已授权)"
+        ],
+        [
+          "10.王康侃；基于深度相机的人体三维模型重建系统，2018-1-1，2019SR0277087 (软件著作权，已授权)"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月26日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLJc0W7cPogw3yoOeUSyMtxT6Xn1rtcCgJdNkYtTGCdn",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=d79L4SZ5uOAyC9lvfnO0uA==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

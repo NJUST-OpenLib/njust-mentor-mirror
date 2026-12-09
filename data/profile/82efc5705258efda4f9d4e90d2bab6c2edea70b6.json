@@ -1,0 +1,283 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "满天天",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0804 仪器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "满天天"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河北沧州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "mantiantian@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "孝陵卫200号南京理工大学机械工程学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "18817897129"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0804|仪器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "核酸功能材料设计与应用、级联酶体系微环境调控、人工智能辅助的生物信息识别及其在转化医学中的集成化技术开发"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "(1) 2021-01至2023.10，南京理工大学，仪器科学与技术，博士后，合作导师：苏岩（万莹）"
+        ],
+        [
+          "(2) 2023-10至今，南京理工大学，机械工程学院，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "(1) 2015-08至2020-12，华东师范大学，分析化学，理学博士，导师：李丽"
+        ],
+        [
+          "(2) 2011-08至2015-07，苏州大学，化学，理学学士，导师：屠一锋"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "（1）共同指导研究生龚贤丽获2024年挑战杯“揭榜挂帅”专项赛全国二等奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "(1) 国家自然科学基金委员会，青年科学基金项目，22204077，基于核酸导电水凝胶电化学传感器和光遗传工程细胞的糖尿病诊疗一体化平台，2023-01-01至2025-12-31，30万元，在研，主持"
+        ],
+        [
+          "(2) 高校自主科研专项，自然科学B类项目，22204077，基于金属有机框架的区室化多酶级联纸基平台用于生物标志物的即时检测，2024-07-01至2027-07-31，20万元，在研，主持"
+        ],
+        [
+          "(3) 国家自然科学基金委员会，面上项目，22374076，基于“自旋ECL”的生化分析新体系与新方法研究，2024-01-01至2027-12-31，50万元，在研，参与（排名2）"
+        ],
+        [
+          "(4) 军委KJW，国防科技创新特区项目，******，******传感器研究，2023-04至2025-01，300万元，结题，参与（排名3）"
+        ],
+        [
+          "(5) 军委KJW，国防科技创新特区项目，******，******燃料电池芯片，2022-06至2024-06，200万元，结题，参与（排名3）"
+        ],
+        [
+          "(6) 中国博士后科学基金委员会，第70批面上资助，2021M722，基于导电水凝胶电化学传感器和基因工程细胞的糖尿病诊疗一体化平台，2021-11至2023-10，8万元，结题，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Tangwen Wang, Kelan Yan, Lu Ding, Jialiang Chen, Fulin Zhu, Jie Chen, Yuying Jiang, Tiantian Man*, Ying Wan, Shengyuan Deng*, Prussian blue nanozyme-based dry-dipstick reflectometry for multiplex detection of low molecular weight metabolites, Analytical Chemistry, 2025, 97(28), 14992-15000. (IF=6.700, 他引0次, 共同通讯作者)"
+        ],
+        [
+          "Yaqi Huang, Wei Liu, Tiantian Man, Jinwei Du, Xianli Gong, Fujin Lv, Wenhao Shan, Lu Ding, Ying Wan, Shengyuan Deng; Single-protein determinations by magnetofluorescent qubit imaging with artificial-intelligence augmentation at the point-of-care, ACS Nano, 2025, 19(21), 20096-20107. (IF=16.000, 他引0次, 共同第一作者)"
+        ],
+        [
+          "Wei Liu; Yuxiao He; Tiantian Man*; Fulin Zhu; Qiaoliang Chen; Yaqi Huang; Xuyu Feng; Bin Li; Ying Wan; Jian He*; Shengyuan Deng*; Efficient 3D biomedical image segmentation by parallelly multiscale transformer–CNN aggregation network, Chemical & Biomedical Imaging, 2025, https://doi.org/10.1021/cbmi.4c00102. (IF=5.700, 他引0次, 共同通讯作者)"
+        ],
+        [
+          "Yaqi Huang; Yueyu Wang; Fulin Zhu; Yuxiao He; Kelan Yan; Jie Chen; Yuhao Piao; Yan Su; Ying Wan; Tiantian Man*; Shengyuan Deng*; Leaf-face Dendrobium classifier based on an integrated electrochemical tongue and machine learning, ACS Sensors, 2025, 10 (2), 1043-1052. (IF=9.100, 他引0次, 通讯作者)"
+        ],
+        [
+          "Xincao Tang; Zhiwei Gao; Jian Li; Yanan Ma; Chuankun Zhang; Hao Shang; Xiao Luo; Tiantian Man*; Wei Lai*; Nanotech‐enhanced chemical energy storage with DNA, Advanced Sustainable Systems, 2025, 9(2), 2400564. (IF=6.500, 他引0次, 共同通讯作者)"
+        ],
+        [
+          "Yuhao Piao; Yitong Fang; Bin Li; Tiantian Man*; Jie Chen; Fulin Zhu; Weiqiang Wang; Ying Wan; Shengyuan Deng*; Bead‐based DNA synthesis and sequencing for integrated data storage using digital microfluidics, Angewandte Chemie International Edition, 2025, 64(4), e202416004. (IF=16.900, 他引0次, 共同通讯作者)"
+        ],
+        [
+          "Fulin Zhu; Fujin Lv; Xuyu Feng; Xuanyu Fu; Yuying Jiang; Jie Chen; Tiantian Man*; Ying Wan; Shengyuan Deng*; Controllable linear DNA nanomotor enables ultrasensitive detection of microRNA, Chinese Journal of Chemistry, 2025, 43(18), 2359-2366. (IF=5.500, 他引0次, 通讯作者)"
+        ],
+        [
+          "Tiantian Man; Guiling Yu; Fulin Zhu; Yaqi Huang; Yueyu Wang; Yan Su; Shengyuan Deng*; Hao Pei; Li Li; Haifeng Ye*; Ying Wan*; Antidiabetic close loop based on wearable DNA-hydrogel glucometer and implantable optogenetic cells, JACS Au, 2024, 4(4): 1500-1508. (IF=8.700, 他引0次, 唯一第一作者)"
+        ],
+        [
+          "Tiantian Man; Fulin Zhu; Yaqi Huang; Yuhao Piao; Yan Su; Shengyuan Deng; Ying Wan; Mobile mini-fluorimeter for antibiotic aptasensing based on surface plasmonic effect of burry nanogolds enhanced by digitized imaging diagnosis, Chinese Chemical Letters, 2024, 35(5): 109036. (IF=9.100, 他引0次, 唯一第一作者)"
+        ],
+        [
+          "Yuansheng Li; Ying Wan; Xuanyu Fu; Jialiang Chen; Weihan Wu; Xuyu Feng; Tiantian Man*; Yaqi Huang; Yuhao Piao; Longyi Zhu; Jianping Lei*; Shengyuan Deng*; Sub-second electrochemiluminescence imaging assay of SARS-CoV-2 nucleocapsid protein based on reticulation of endo-coreactants, Analytical Chemistry, 2024, 96(7): 3116-3123. (IF：7.400, 他引0次, 共同通讯作者)"
+        ],
+        [
+          "Tiantian Man, Wei Lai, Changfeng Zhu, Xizhong Shen, Wenxiao Zhang, Qinye Bao, Jinquan Chen, Ying Wan, Hao Pei, Li Li*; Perovskite mediated vibronic coupling of semiconducting SERS for biosensing, Advanced Functional Materials, 2022, 32(32): 2201799. (Top, IF=19.924, 他引16次, 唯一第一作者)"
+        ],
+        [
+          "Tiantian Man; Caixia Xu; Xiaoyuan Liu; Dan Li; Chiakuang Tsung; Hao Pei; Ying Wan; Li Li*; Hierarchically encapsulating enzymes with multi-shelled metal-organic frameworks for tandem biocatalytic reactions, Nature Communications, 2022, 13(1): 1-12. (Top, IF=17.694, 他引88次, 唯一第一作者)"
+        ],
+        [
+          "Tiantian Man; Wei Ji; Xiaoguo Liu; Chuan Zhang*; Li Li; Hao Pei*; Chunhai Fan*; Chiral meta molecules with active plasmonic transition, ACS Nano, 2019, 13(4): 4826-4833. (Top, IF=18.027, 他引49次, 唯一第一作者)"
+        ],
+        [
+          "Tiantian Man; Wei Lai; Mingshu Xiao; Xiwei Wang; Arun Richard Chandrasekaran; Hao Pei; Li Li*; A versatile biomolecular detection platform based on photo-induced enhanced Raman spectroscopy, Biosensors and Bioelectronics, 2020, 147: 111742. (Top, IF=12.545, 他引43次, 唯一第一作者)"
+        ],
+        [
+          "Fulin Zhu; Xinyu Yang; Lilin Ouyang; Tiantian Man; Jie Chao; Shengyuan Deng; Dan Zhu*; Ying Wan*; DNA framework-based programmable atom-like nanoparticles for non-coding RNA recognition and differentiation of cancer cells, Advanced Science, 2024, 11(23), 2400492. (Top, IF=15.100, 他引0次, 其他情况)"
+        ],
+        [
+          "Fujin Lv; Jialiang Chen; Ying Wan; Jingyi Si; Meiyan Song; Fulin Zhu; Songyuan Du; Yuzhe Shang; Tiantian Man; Longyi Zhu; Kewei Ren; Yuhao Piao*; Changfeng Zhu*; Shengyuan Deng*; Amplification of an electrochemi-luminescence-emissive aptamer into dna nanotags for sensitive fecal calprotectin determination, Analytical Chemistry, 2023, 95(50): 18564-18571. (Top, IF=7.400, 他引0次, 其他情况)"
+        ],
+        [
+          "Meiyan Song; Ying Wan; Jingyi Si; Qunyan Yao; Tiantian Man; Yao Mu; Yaqi Huang; Longyi Zhu*; Changfeng Zhu*; Shengyuan Deng*; Point-of-care diagnosis on selenium nutrition based on time-resolved fluorometric glycoaffinity chromatography, Analytical Chemistry, 2023, 95(39): 14797-14804. (Top, IF=7.400, 他引0次, 其他情况)"
+        ],
+        [
+          "Huiye Zhong; Weishang Lo; Tiantian Man; Benjamin P Williams; Dan Li; Shengyu Chen; Hao Pei; Li Li*; Chiakuang Tsung*; Stabilizing DNAzymes through encapsulation in a metal-organic framework, Chemistry–A European Journal, 2020, 26(57): 12931-12935. (Top, IF=5.020, 他引10次, 其他情况)"
+        ],
+        [
+          "Hang Yu; Tiantian Man; Wei Ji; Leilei Shi; Chenwei Wu; Hao Pei*; Chuan Zhang*; Controllable self-assembly of parallel gold nanorod clusters by DNA origami, Chinese Chemical Letters, 2019, 30(1): 175-178. (IF=8.027, 他引26次, 其他情况)"
+        ],
+        [
+          "Mingshu Xiao; Wei Lai; Tiantian Man; Binbin Chang; Li Li; Arun Richard Chandrasekaran*; Hao Pei*; Rationally engineered nucleic acid architectures for biosensing applications, Chemical Reviews, 2019, 119(22): 11631-11717. (Top, IF=72.087, 他引205次, 其他情况)"
+        ],
+        [
+          "Ruibo Zhong; Qian Tang; Shaopeng Wang; Hongbo Zhang; Feng Zhang*; Mingshu Xiao; Tiantian Man; Xiangmeng Qu; Li Li; Weijia Zhang; Hao Pei*; Self-assembly of enzyme-Like nanofibrous G-molecular hydrogel for printed flexible electrochemical sensors, Advanced Materials, 2018, 12(30): 1706887-1706887. (Top, IF=10.383, 他引220次, 其他情况)"
+        ],
+        [
+          "Mingshu Xiao; Tiantian Man; Changfeng Zhu*; Hao Pei; Jiye Shi; Li Li; Xiangmeng Qu; Xizhong Shen; Jiang Li*; MoS2 Nanoprobe for microRNA quantification based on duplex-specific nuclease signal amplification, ACS Applied Materials & Interfaces, 2018, 9(10): 7852-7858. (Top, IF=10.383, 他引79次, 其他情况)"
+        ],
+        [
+          "Mingshu Xiao; Arun Richard Chandrasekaran; Wei Ji; Fan Li; Tiantian Man; Changfeng Zhu; Xizhong Shen; Hao Pei; Qian Li*; Li Li*; Affinity-modulated molecular beacons on MoS2 nanosheets for microRNA detection, ACS Applied Materials & Interfaces, 2018, 10(42): 35794-35800. (Top, IF=10.383, 他引93次, 其他情况)"
+        ],
+        [
+          "Xiwei Wang; Wei Lai; Tiantian Man; Xiangmeng Qu; Li Li; Arun Richard Chandrasekaran; Hao Pei*; Bio-surface engineering with DNA scaffolds for theranostic applications, Nanofabrication, 2018, 4(1): 1-16. (IF=2.900, 他引9次, 其他情况)"
+        ],
+        [
+          "Lin Qi; Mingshu Xiao; Fei Wang; Lihua Wang; Wei Ji; Tiantian Man; Ali Khan Aldalbahi; M. Naziruddin Khan; Govindasami Periyasami; Mostafizur Rahaman; Xiangmeng Qu; Hao Pei*; Li Li*; Poly-cytosine-mediated nanotags for SERS detection of Hg2+, Nanoscale, 2017, 9(37): 14184-14191. (Top, IF=6.700, 他引60次, 其他情况)"
+        ],
+        [
+          "Cong Li; Jielin Chen; Tiantian Man; Bin Chen; Jiang Li; Qian Li; Xiurong Yang; Ying Wan*; Chunhai Fan; Jianlei Shen*; DNA framework-engineered assembly of cyanine dyes for structural identification of nucleic acids. JACS Au, 2024, 4(3), 1125-1133. (IF=8.000, 他引0次, 其他情况)"
+        ],
+        [
+          "Yingying Li; Qingcheng Zhao; Yandong Wang; Tiantian Man; Lu Zhou*; Xu Fang; Hao Pei; Lifeng Chi; Jian Liu*; Ultrasensitive signal-on detection of nucleic acids with surface-enhanced Raman scattering and exonuclease III-assisted probe amplification, Analytical Chemistry, 2016, 88 (23), 11684-11690. (Top, IF=7.400, 他引27次, 其他情况)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "(1) 李丽; 满天天; 裴昊; 基于CsPbBr3-Au的柔性光致增强拉曼传感器及其制备和应用, 2021-07-27, 中国, CN202010169054.6 (专利)"
+        ],
+        [
+          "(2) 万莹; 满天天; 邓盛元; 朱福琳; 孙弘阳; 汪芸萱; 徐恒 ; 基于金属有机框架分层负载级联酶系统的纸基传感器, 2023-8-11, 中国, 2023110097591 (专利)"
+        ],
+        [
+          "(3) 万莹; 杨昕宇; 王跃宇; 何宇霄; 朱福琳; 张云鹏; 满天天; 邓盛元 ; 基于深度学习的多器官分割系统以及结肠癌检测系统, 2023-08-11, 中国, CN202311009757.2 (专利)"
+        ],
+        [
+          "(4) 万莹; 王跃宇; 杨昕宇; 满天天; 朱福琳; 邓盛元 ; 一种微流控-微针检测装置及方法, 2023-8-11,中国, 202311009753.4 (专利)"
+        ],
+        [
+          "(5) 朴禹滈; 陈捷; 王伟强; 满天天; 朱福琳; 万莹; 邓盛元 ; 一种基于数字微流控的生物蛋白定量检测系统及方法, 2022-11-30, 中国, CN202211524817.X (专利)"
+        ],
+        [
+          "(6) 邓盛元; 宋美燕; 陈嘉亮; 李斌; 满天天; 朱福琳; 黄亚齐; 万莹 ; 一种用于定量检测硒单糖的固体电极及应用, 2022-10-12, 中国, CN202211248035.8 (专利)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "（1）与机械工程学院万莹研究员共同指导2021级硕士生王跃宇，硕士毕业论文题目【用于石斛分类的电化学微针贴片研究】"
+        ],
+        [
+          "（2）与机械工程学院万莹研究员共同指导2022级硕士生何宇霄，硕士毕业论文题目【用于汗液葡萄糖水平监测的可穿戴检测系统设计与研究】"
+        ],
+        [
+          "（3）与环境与生物工程学院邓盛元教授共同指导2022级硕士生宋美艳，硕士毕业论文题目【DNA结构电化学发光适配体材料的设计制备与生物传感应用研究】"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年8月18日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNjbBXCjIIJHVT6G9xQcVO9J2wzx4bH2kucOqIlgSGVn",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bPu-c7OF8SURY3uE9B8g5w==&yxsh=h0hmWxvmvA0=&zydm=8OUccPold9g="
+}

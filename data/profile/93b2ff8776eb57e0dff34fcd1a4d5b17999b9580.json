@@ -1,0 +1,278 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李文彬",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0825 航空宇航科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李文彬"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1965年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东莱阳市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lwb2000cn@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "15951917879"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "兵器科学与技术；兵器工程；弹药总体技术； 毁伤机理与终点效应；智能弹药技术；毁伤效能评估技术"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "082501|飞行器设计"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "飞行器总体设计 飞行器效能研究。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1986年-2000年，国营732厂"
+        ],
+        [
+          "2003年~南京理工大学"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1982-1986 华东工学院，本科"
+        ],
+        [
+          "2000-2003 南京理工大学，博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "获部级科技进步一等奖1项、二等奖3项、三等奖7项。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国兵工学会高级会员；"
+        ],
+        [
+          "中国兵工学会弹药专业委员会副主任；"
+        ],
+        [
+          "中国兵工学会智能武器装备技术专业委员会委员；"
+        ],
+        [
+          "中国指挥与控制学会无人系统专业委员会委员；"
+        ],
+        [
+          "高能效装备制造技术国家级创新中心专家委员会委员；"
+        ],
+        [
+          "吴运铎国家级创新中心专家委员会委员；"
+        ],
+        [
+          "中国兵器工业XXX专业组专家。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Research on the Self-sharpening Characteristics of WC-Co Alloy Projectile core during Penetration（SCI 2区）"
+        ],
+        [
+          "Formation of explosively-formed projectile with tail fins using polygonal charges，（SCI 4区）"
+        ],
+        [
+          "Investigation into Damage Characteristics and Ballistic Performance of in-contact Multi-layer Steel Targets Subjected to High-Velocity Impact by EFP，(SCI3区)"
+        ],
+        [
+          "Research on the Mechanical Response and Constitutive Model of 18Ni300 Manufactured by SLM with Different Build Directions，（SCI3区）"
+        ],
+        [
+          "The constitutive behavior of Ti-5Al-3V-2Cr-2Fe under high-velocity impact: Experimental, modeling, and validation（SCI2区）"
+        ],
+        [
+          "Meso-mechanical model of concrete under a penetration load（SCI2区）"
+        ],
+        [
+          "A constitutive model of the compressive mechanical properties of ultra high molecular weight polyethylene (UHMWPE) at different temperatures and different strain rates（SCI4区）"
+        ],
+        [
+          "Mechanical properties and constitutive model of Sn-58Bi alloy（SCI4区）"
+        ],
+        [
+          "Dynamic Constitutive Model of Ultra-High Molecular Weight Polyethylene (UHMWPE): Considering the Temperature and Strain Rate Effects（SCI3区）"
+        ],
+        [
+          "Compressive Properties and Constitutive Model of Semicrystalline Polyethylene（SCI3区）"
+        ],
+        [
+          "Split Hopkinson pressure bar test of Silicone Rubber：Considering Effects of Strain rate and Temperature（SCI3区）"
+        ],
+        [
+          "Strain Rate and Temperature Effects of the JOXL‐1 Explosive （SCI4区）"
+        ],
+        [
+          "Penetration and Cratering of Steel Target by Jets from Titanium Alloy Shaped Charge Liner（SCI3区）"
+        ],
+        [
+          "Study on Plastic Deformation Behavior of Mo-10Taunder Ultra-High Strain Rate（SCI3区）"
+        ],
+        [
+          "Study on mechanical properties and constitutive model of 5052 aluminium alloy（SCI3区）"
+        ],
+        [
+          "Shock InitiationofCovered Flake JH‐2High Explosive by Simultaneous Impact of Multiple Fragments（SCI4区）"
+        ],
+        [
+          "Method of evaluating energy released by a warhead charge based on average fragment quality（SCI4区）"
+        ],
+        [
+          "Study on Bulge State of PCrNi3MoV Target Plates Penetrated by Square Fragments（SCI4区）"
+        ],
+        [
+          "Ballistic Performance of Spherical Fragments Penetrating PCrNi3MoV Target Plates（SCI2区）"
+        ],
+        [
+          "快速烤燃条件下B炸药战斗部的临界泄压面积，爆炸与冲击，2023，通讯作者，(EI)"
+        ],
+        [
+          "钨合金破片侵彻钢靶的穿靶能量研究，哈尔滨工程大学学报，2023，通讯作者，(EI: 20233714709982"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "成型装药多模战斗部原理，新型破甲战斗部技术"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "2023年授权专利"
+        ],
+        [
+          "一种XXX方法，Zl202018015838.4，2023"
+        ],
+        [
+          "一种利用xxx的战斗部结构"
+        ],
+        [
+          "一种强约束下多层陶瓷金属复合装甲 授权"
+        ],
+        [
+          "一种基于破片xx的评估方法"
+        ],
+        [
+          "一种控制破片xx的装置和方法"
+        ],
+        [
+          "一种xxx弹药的泄压结构"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年3月21日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKY9X4AgtY5X001VJGYvxQO9Wvan!CzoxZsNURZrShU-",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=12w3U-zhDvIb!qRDBqVI0Q==&yxsh=h0hmWxvmvA0=&zydm=3Irxp9QFS9M="
+}

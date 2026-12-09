@@ -1,0 +1,139 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "钱林方*",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "钱林方*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1961年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lfqian@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315790(o)"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "082603|火炮、自动武器与弹药工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、火炮系统总体 主要研究火炮系统总体结构优化、性能分析效能分析等，为新一代火炮武器设计提供理论手段。 2、先进材料应用 主要研究先进复合材料在火炮系统中的应用方法和理论，为提高武器的性能、减轻系统重量，提高机动性提供新途径。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "080203|机械设计及理论"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、机械结构振动与控制 主要研究机械结构动态特性，主动/半主动控制的理论和方法，为提高机械结构振动性能提供实用手段。 2、先进材料的应用 主要研究先进复合材料在机械结构中应用的方法和理论，并寻求提高机械结构动态性能的技术途径。"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省振动工程学会理事长 中国火炮学会副主任委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.无锡锡通公司的LQL5000型 2.无锡锡通公司的智能环保型自动粉碎机的研制 3.机械XX系统多功能技术 4.机械XX系统总体技术"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1.Qian, LF; Batra, RC; Chen, LM, Free and forced vibrations of thick rectangular plates uing higher-order shear and normal deformable plate theory and meshless Petrov-Galerkin (MLPG) method, CMES-COMPUTER MODELING IN ENGINEERING & SCIENCES, 4(5):519-534 OCT 2003 2.Qian, LF; Batra, Rc; Chen, LM, Elastostatic deformations of a thick plate by using a higher-order shear and normal deformable plate theory and two Meshless Local Petrov-Galerkin (MLPG) methods, CMES-COMPUTER MODELING IN ENGINEERING & SCIENCES, 4(1):161-175 FEB 2003 3.Qian, LF; Batra, RC; Chen, LM, Title: Static and dynamic dformations of thick functionally graded elastic plates by using higher-order shear and normal deformable plate theory and meshless local Petrov-Galerkin method, COMPOSITES PART B-ENGINEERING, 3(6-8):685-697 2004 4.Qian, LF; Batra, RC, Transient thermoelastic deformations of a thick functionally graded plate, JOURNAL OF THERMAL STRESSES, 27(8):705-740 AUG 2004 5.Qian, LF; Batra, RC; Chen, LM, Analysis of cylindrical bending thermoelastic dformations of functionally graded plates by a meshless local Petrov-Galerkin method, COMPUTATIONAL MECHANICS, 33(4):263-273 MAR 2004 6.Batra, RC; Qian, LF; Chen, LM, Natural frequencies of thick square plates made of orthotropic, trigonal, monoclinic, hexagonal and triclinic materials, JOURNAL OF SOUND AND VIBRATION, 270(4-5): 1074-1086 MAR 5 2004 7.Qian, LF; Ching, HK, Static and dynamic analysis of 2-D functionally graded elasticity by using meshless local Petrov-Galerkin method, JOURNAL OF THE CHINESE INSTITUTE OF ENGINEERS, 27(4):491-503 JUL 2004 8.L.F.Qian and R.C. Batra, Design of Bidirectional Functionally Graded Plate for Optimal Natural Frequencies, J of Sound and Vibration, 20, 415-424, 2005 9.L.F.qian and R.C.Batra, Three-Dimnsional Transient Heat Coonduction in a Functionally Graded Thick Plate with a Higher-Order Plate Theory and a Meshless Local Petrov-Galerkin Method, Computational Mechanics, 35,214-226,2005 10.A.J.M.Ferreira, R.C.Batra, C.M.C. Roque, L.F.Qian and P.A.L.S.Martins, Static Analysis of Functionally Graded Plates Using Third-order Shear Deformation Theory and a Meshless Method, Composite Structures, 69, 449-457, 2005 11.A.J.M. Ferreira, R.C.Batra, C.M.C. Roque, L.F. Qian, R.M.N. Jorge, Natural Frequencies of Functionally Graded Plates by a Meshless Method, Composite Structures, (accepted), 2006"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2021年5月5日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=IS-33xDYjX92OvTE5-kheQ==&yxsh=h0hmWxvmvA0=&zydm=ZIZsr0qYD8I="
+}

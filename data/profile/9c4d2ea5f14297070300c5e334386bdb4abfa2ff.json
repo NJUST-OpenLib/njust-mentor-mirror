@@ -1,0 +1,386 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "乐贵高",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "乐贵高"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1964年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江西崇仁"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "leguigao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学机械工程学院火箭导弹发射工程系"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "082602|兵器发射理论与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、火箭导弹发射系统流体力学数值模拟 2、火箭导弹发射系统结构动力学及优化 3、运载火箭起飞阶段复杂热力环境研究 4、跨介质环境下飞行器发射多物理场研究"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "080202|机械电子工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、机、电、液系统设计、控制与仿真 2、复杂机械系统动力学及优化 3、微电子等半导体器件加工环境温度快速检测与控制技术 4、自适应机器人技术（运动轨迹规划、运动控制和总体设计技术）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1994年10月，南京理工大学 机械工程学院 助理研究员"
+        ],
+        [
+          "1999年5月，南京理工大学机械工程学院 副研究员、硕士生导师"
+        ],
+        [
+          "2005年5月，南京理工大学机械工程学院 研究员"
+        ],
+        [
+          "2010年5月，南京理工大学机械工程学院 研究员 博士生导师"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024年荣获江苏省优秀博士学位论文指导教师。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "现任中国兵工学会会员、《气体物理》第三、四届编委会委员、《兵工学报》、《工程力学学报》、《航空动力学报》、《航空学报》、《北京理工大学学报》、《南京理工大学学报》、《上海航天》、《Journal of Spacecraft and Rockets》和《Chinese Journal of Aeronautics》等杂志评审专家、教育部创新基金评审、以及科技部国家科学技术奖评审专家。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、子级再入返回热环境预示与热防护仿真工具研制，上海宇航系统工程研究所，2024-2025"
+        ],
+        [
+          "2、XX动力学仿真，西安现代控制技术研究所，2024"
+        ],
+        [
+          "3、通用固定发射台燃气流计算，上海宇航系统工程研究所，2023-2024"
+        ],
+        [
+          "4、XX高精度动力学仿真工具开发，中国航天科技集团公司一院研发中心，2024-2025"
+        ],
+        [
+          "5、XX发射燃气流仿真，北京特种机械研究所，2023-2024"
+        ],
+        [
+          "6、某无人机发射动力学仿真，中国航空集团公司3207厂，2024"
+        ],
+        [
+          "7、引射器与施放环结构优化仿真，中国兵器装备集团西南技术工程研究所，2023-2024"
+        ],
+        [
+          "8、XX装置设计及试验，中国船舶集团有限公司第七一九研究所，2022-2024"
+        ],
+        [
+          "9、火星CO2大气发动机底部热环境计算，上海宇航系统工程研究所，2025"
+        ],
+        [
+          "10、系留试车和起飞过程喷水降温仿真计算，中国航天科技集团商业火箭有限公司，2025-2026"
+        ],
+        [
+          "11、某集装箱发射燃气流仿真，北京特种机械研究所，2025-2026"
+        ],
+        [
+          "12、某火箭一级、二级底部热环境预测，星火时空（成都）科技有限公司上海分公司，2025"
+        ],
+        [
+          "13、某车载发射台燃气流仿真，北京特种机械研究所，2025-2026"
+        ],
+        [
+          "14、某运载火箭级间分离仿真分析，御风图蓝火箭公司，2025-2026"
+        ],
+        [
+          "15、某运载火箭海上发射燃气导流装置仿真分析，上海航天设备制造总厂，2025-2026"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在国内外期刊和学术会议发表论文140余篇，其中，ISTP收录20余篇，EI收录40篇，SCI收录20余篇。发表论文的期刊主要包括：Applied Mathematical Modelling、Physical Review E、 International Journal of Numerical Methods for Heat and Fluid Flow、Transactions of the Institute of Measurement and Control、IET Control Theory and Applications、Journal of Spacecraft and Rockets、Defence Technology、Applied Thermal Engineering、Applications of Computational Fluid Mechanics、Advances in Space Research、Aerospace Science and Technology、宇航学报、兵工学报、爆炸力学、工程力学、航空学报、航空动力学学报、工程热物理学报、上海交通大学学报、空气动力学学报、弹箭制导与控制学报、弹道学报、固体火箭技术、兵器装备工程学报、推进技术和液压与机床等。"
+        ],
+        [
+          "最近发表的论文："
+        ],
+        [
+          "1.Zhitan Zhou, Xin Wang, Chenyu Lu, Guigao Le, et al. Numerical Analysis on Thermal Environment of Liquid Rocket with Afterburning under Different Altitudes. Applied Thermal Engineering, 2020, 178: 115584. (SCI/ JCR一区)；"
+        ],
+        [
+          "2.Zhitan Zhou, Liangjun Zhang, Guigao Le. Numerical Study for Flame Deflflector Design of Four-Engine Liquid Rockets, Engineering Applications of Computational Fluid Mechanics, 2020, 14(1):726-737. (SCI/ JCR一区)；"
+        ],
+        [
+          "3.Zhitan Zhou, Xiaoyang Liang, Guigao Le, et al. Investigations of Base Thermal Environment on Four-Nozzle Liquid Launch Vehicle at High Altitude. Journal of Spacecraft and Rockets, 2020, 57(1): 1-9. (SCI/ JCR二区)；"
+        ],
+        [
+          "4.Zhitan Zhou, Chenyu Lu, Guigao Le, et al. Numerical Simulations of Water Spray on Flame Deflflector During the Four-engine Rocket Launching. Advances in Space Research, 2020, 65(4): 1296-1305. (SCI/ JCR二区)；"
+        ],
+        [
+          "5.Zhitan Zhou, Changfang Zhao, Guigao Le. Numerical Studies on Four-Engine Rocket Exhaust Plume Impinging on Flame Deflflectors with Afterburning. Defence Technology, Article in advance. (SCI/ JCR二区)；"
+        ],
+        [
+          "6.Zhitan Zhou, Guigao Le, Liangjun Zhang. Numerical Studies of Afterburning on Impingement FlowField of the Four-Engine Rockets. Journal of Spacecraft and Rockets, Vol. 57, No. 6 (2020), pp. 1284-1294 doi: doi/abs/10.2514/1.A34672 (SCI/ JCR二区)；"
+        ],
+        [
+          "7.Zhitan Zhou, Changfang Zhao, Guigao Le. Numerical Studies on Flowfifield Characteristics of Four-Engine Rockets Impinging Jet with Different Flame Deflflectors. International Conference on DT. (EI收录会议，并在会议上进行全英文PPT汇报，荣获大会优秀论文奖)；"
+        ],
+        [
+          "8.周志坛, 丁逸夫, 乐贵高, 等. 高空飞行环境中液体运载火箭底部热环境研究. 宇航学报, 2019, 40(5):93-100. (EI);"
+        ],
+        [
+          "9.周志坛, 乐贵高, 梁晓扬, 等. 多喷管运载火箭尾焰对导流槽的冲击特性研究. 工程热物理学报, 2019, 40(9):2027-2035. (EI)"
+        ],
+        [
+          "10.Chenyu Lu，Zhitan Zhou，Yue Shi，Yiying Bao，Guigao Le.Numerical Simulations of Water Spray on Launch Pad During Rocket Launching. Journal of Spacecraft and Rockets, 2021，58(2): 566-574. (SCI/ JCR二区)"
+        ],
+        [
+          "11. Chenglong Xing, Guigao Le, Lin Shen. Numerical Investigations on Acoustic Environment of Multi-nozzle Launch Vehicle at Lift-off. Aerospace Science and Technology, 2020, 105.(SCI/JCR: 一区/ 业内顶级期刊);"
+        ],
+        [
+          "12.邢成龙, 乐贵高, 沈林,等. 导流槽构型对火箭起飞时流场和声场的影响. 航空动力学报, 2020, 35(03):589-596. (EI)"
+        ],
+        [
+          "13.陆辰昱，乐贵高，王鑫，等.运载器式潜射导弹水面分离运动特性研究. 宇航学报，2021，42（4）：1-8（EI）"
+        ],
+        [
+          "14. Farhad A Amiri， Guigao Le， Qing Chen，Junfeng Zhang . Accuracy Improvement for Immersed Boundary Method Using Lagrangian Velocity Interpolation. Journal of Computational Physics, v 423, 15 December 2020（SCI四区）；"
+        ],
+        [
+          "15. Lu, Chenyu; Zhou, Zhitan; Liang, Xiaoyang; Le, Guigao. Investigation on the Thermal Environment of Launch Pads during Rocket Launching, Journal of Spacecraft and Rockets, 2021年7月26日 收到正式录用通知。(SCI/ JCR二区刊源)"
+        ],
+        [
+          "16. Xing Chenglong, Le Guigao, Zhao Changfang, and Zheng Hao. Investigations on the influence of one and two-sided jet deflector on acoustic environment of multi-nozzle launch vehicle at lift-off. 2020 International Conference on Defence Technology, 2020, 1507：102015-102015. (EI: 20203108983589)；"
+        ],
+        [
+          "17. Liang Xiaoyang，Lu Chenyu，Su Yifei，Le Guigao. Afterburning Effects on Thermal Environment of Liquid Oxygen/Kerosene Rocket Under Low Altitudes[J]. Journal of Spacecraft and Rockets, 2022: 1-8（SCI收录 IF=1.360，WOS::000790934300001，中科院四区）"
+        ],
+        [
+          "18. Xing Chenglong, Le Guigao, Deng Hanyu. Numerical study on jet noise suppression with water injection during one-nozzle launch vehicle lift-off. Engineering Applications of Computational Fluid Mechanics. (SCI收录 IF=8.391, 2022, 16(1): 1173-1194，中科院二区)；"
+        ],
+        [
+          "19. Lu Chenyu，Liang Xiaoyang，Zhou Zhitan，Le Guigao. Investigation of Afterburning Effects on the Thermal Environment of Flame Deflectors[C]. 2021 7th International Conference on Mechanical Engineering and Automation Science (ICMEAS), pp.118-24"
+        ],
+        [
+          "20. Ren Rui, Le Guigao, Zhong Jianlin, Ma Dawei, He Qiang. Numerical research on elasto-plastic behaviors of fiber-reinforced polymer based composite laminates. Composite Structures，2019，207：364–372（SCI收录 IF=6.603, 中科院一区）"
+        ],
+        [
+          "21. Ren Rui, Zhong Jianlin, Le Guigao, Ma Dawei. Research on intralaminar load reversal damage modeling for predicting composite laminates’ low velocity impact responses. Composite Structures，2019：220：481–493（SCI收录 IF=6.603, 中科院一区）"
+        ],
+        [
+          "22. Le Guigao, Zhang Junfeng. A non-iterative mathematical description of three-dimensional bifurcation geometry for biofluid simulations. Applied Mathematical Modelling，2015，39： 654–666（SCI收录 IF=5.336，中科院一区）"
+        ],
+        [
+          "23. 梁晓扬，苏逸飞，乐贵高. 导弹从发射箱热发射过程的数值分析. 航空动力学报，网络首发时间：2022-07-11 10:55:43"
+        ],
+        [
+          "24. 梁晓扬，陆辰昱，乐贵高. 发射箱后盖构型对箱内初始冲击波形成的影响，兵工学报，网络首发时间：2022-06-17 10:55:55"
+        ],
+        [
+          "25. 刘冰，程栋，卢丙举，陈霄瀚，乐贵高. 含适配器的潜射导弹运载器跨介质发射分离建模与仿真. 兵工学报，网络首发时间：2022-07-01 14:50:55"
+        ],
+        [
+          "26. 刘冰，刘科，薛瑞娟，张凌雲，乐贵高. 含弹性适配器的运载器式潜射导弹分离研究. 兵器装备工程学报，2022，43（3）：137–144"
+        ],
+        [
+          "27. Zhao Changfang, Lee Heow Pueh, Goh Kheng Lim, Zhong Jianlin, Zhang Kebin, Zhang Zhengdong, Ren Jie, Le Gguigao. Preparation process and compression mechanics of carbon fiber reinforced plastics negative Poisson’s ratio structure (CFRP+NPRS) [J]. Composite Structures, 2022, 292(Jul.): 115667. https://doi.org/10.1016/j.compstruct.2022.115667 (SCI、EI双收录，中科院一区Top，2022年IF=6.603，WOS: 000826377500001，EI: 20221912100836)"
+        ],
+        [
+          "28. Zhao Changfang, Zhou Zhitan, Liu Xinxin, Tang Ziruo, Zhang Kebin, Zhang Peng, Ren Jie, Liu Zhilin, Le Guigao, Zhong Jianlin. The in-plane stretching and compression mechanics of Negative Poisson’s ratio structures: Concave hexagon, star shape, and their combination[J]. Journal of Alloys and Compounds, 2021, 859(Apr.): 157840. https://doi.org/10.1016/ j.jallcom.2020.157840 (SCI、EI双收录，中科院二区Top，2022年IF=6.371, WOS: 000614114500087, EI: 20204709510688)"
+        ],
+        [
+          "29. Zhao Changfang, Ren Rui, Zhong Jianlin, Goh Kheng Lim, Zhang Kebin, Zhang Zhengdong, Le Guigao. Intralaminar crack propagation of glass fiber reinforced composite laminate[J]. Structures, 2022, 41(Jul.): 787-803. https://doi.org/10.1016/j.istruc.2022.05.064 (SCI收录，中科院三区，2022年IF=4.1, WOS: 000815673900002)"
+        ],
+        [
+          "30. Zhao Changfang, Zhou Zhitan, Zhang Kebin, Zhu Hongwei, Zhong Jianlin, Sun Chuanbin, Ren Jie, Le Guigao. Experimental Study on Tensile Mechanics of Arrow Combination Structure with Carbon Fiber-Epoxy Resin Composite[J]. Arabian Journal for Science and Engineering, 2021, 46: 2891-2900. https://doi.org/10.1007/s13369-020-05202-1 (SCI收录，中科院四区，2022年IF=2.807, WOS: 000610525500018)"
+        ],
+        [
+          "31. Zhao Changfang, Zhou Zhitan, Zhao Changxing, Zhu Hongwei, Zhang Kebin, Zhong Jianlin, Ren Jie, Le Guigao. Research on compression properties of unidirectional carbon fiber reinforced epoxy resin composite (UCFREP) [J]. Journal of Composite Materials, 2021, 55(11): 1447-1458. https://doi.org/10.1177/0021998320972176 (SCI、EI双收录，中科院四区，2022年IF=3.191, WOS: 000640881100002, EI: 20204509461789)"
+        ],
+        [
+          "32. Zhao Changfang, Zhou Zhitan, Ren Jie, Xing Chenglong, Zhan Kebing, He Bin, Zhong Jianlin, Le Guigao. Investigation of the Compression Mechanics with Strain Rate-dependent: Forged/Laminated Carbon Fiber-Epoxy Resin Composites[J]. Composites: Mechanics, Computations, Applications: An International Journal, 2020, 11(4): 341-367. doi: 10.1615/CompMechComputApplIntJ.2020033979 (EI正刊收录，EI: 20210209765533)"
+        ],
+        [
+          "33. 赵昌方, 周志坛, 朱宏伟, 邢成龙, 任杰, 仲健林, 乐贵高. 锻造/层合碳纤维-环氧树脂复合材料压缩性能实验与仿真[J]. 材料导报, 2021, 35(12): 12209-12213+12219. (EI正刊收录，EI: 20213310779820)"
+        ],
+        [
+          "34. 赵昌方, 孙船斌, 乐贵高, 马大为，任杰，仲健林. 八轴连通式油气悬架车辆行驶性能和通过性能研究[J]. 振动与冲击, 2021, 40(04): 188-194. (EI正刊收录，EI: 20211210100909)"
+        ],
+        [
+          "35． Zhao Changfang, Ren Jie, Kuai Tengfei, Zhou Zhitan, Zhang Kebin, Zu Xudong, Le Guigao. Theoretical Analysis of Residual Head Velocity after the Jet Penetrating the Multi-layer Metal-Liquid Composite Structure[C]// 2019 International Conference on Optoelectronic Science and Materials, Hefei, China. IOP Conference Series: Materials Science and Engineering, 2020, 711: 012061. doi: 10.1088/1757-899X/711/1/012061 (EI会议收录，EI: 20202208730204)"
+        ],
+        [
+          "36. 赵昌方, 周志坛, 张克斌, 仲健林*, 任杰, 乐贵高. 碳纤维复合材料燃气射流热冲击研究: 冲蚀形貌及热力分析[J]. 湘潭大学学报(自然科学版), 2022, 44(03): 37-45+71. doi:10.13715/j.cnki.nsjxu.2022.03.005. （科技核心收录）"
+        ],
+        [
+          "37. Yifei Su, Peijie Sun, Yangwen Cui, and Guigao Le. Re-entry rocket basic flow characteristics and thermal environment of different retro-propulsion modes.Chinese Journal of Aeronautics, 2024,37(7):190-203（中科院 1 区，全球航空航天SCI期刊第2名，Q1)"
+        ],
+        [
+          "38. Yifei Su, Xuxin Lu, Guigao Le, Guanghua Li, and Benshuai Fu. Numerical simulations of seawater spraying on launch platform during CZ-8X offshore launching. Advance in Space Research, 2023,72 :3631–3644. (中科院 3 区，全球航空航天SCI期刊第7名，Q1)"
+        ],
+        [
+          "39. Chengeng Zhao, Yifei Su, and Guigao Le. Drift and afterburning effect on rocket exhaust plume impingement and optimization of deflector. Advance in Space Research, 2024,73:3963–3975 (中科院 3 区，全球航空航天 SCI 期刊第7名，Q1)"
+        ],
+        [
+          "40. Yifei Su, Yangwen Cui, and Guigao Le. Numerical simulations of water spraying on deflector during rocket offshore launching. 2024 3rd International Conference on AAME. (EI)"
+        ],
+        [
+          "41. Chengeng Zhao, Guigao Le, Yifei Su. Investigations on Thermal Environment of Launch Pads during the Two-Nozzle Launch Vehicle Launching. Journal of Aerospace Power. (EI)"
+        ],
+        [
+          "42. Chengeng Zhao, Guigao Le, Yifei Su. Investigating the control of the base thermal environment of multi-stage launch vehicle at high altitude. Journal of Aerospace Power. (EI)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1、乐贵高、邢成龙. 预测单喷管运载火箭射流噪声的数值方法，国家发明专利，CN110457804B，2022.9"
+        ],
+        [
+          "2、周志坛、乐贵高. 关于液体火箭高空环境下底部热环境的数值计算方法，国家发明专利，CN109800488B，2022.9"
+        ],
+        [
+          "3、周志坛、乐贵高. 关于多喷管火箭流场及对流/辐射耦合换热的仿真方法，国家发明专利，CN109359325B，2022.9"
+        ],
+        [
+          "4、赵昌方、任杰、祖旭东、乐贵高. 一种射流侵彻进书-液体复核结构剩余头部速度计算方法，国家发明专利，CN110427665B，2022.9"
+        ],
+        [
+          "5、魏科鹏、王鑫、乐贵高. 基于SVM和XGBOOST的印制电路板电阻元件焊点自动光学检测方法，ZL201910778254.9，国家发明专利，CN11610199B，2022.9"
+        ],
+        [
+          "6、乐贵高、赵启明. 一种水下航行器涡激振荡自适应抑制装置. 国家发明专利，CN109018275B，2020.7"
+        ],
+        [
+          "7、赵昌方, 郑浩, 邢成龙, 乐贵高, 王鑫, 王亮. 一种用于车载火箭发射的燃气流导流装置. CN110425057B, 2021-06-11, 发明授权"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "任职以来，指导硕士研究生共计32名，博士研究生共计19名。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "欢迎有志从事国家科技创新研究的青年加入本研究团队。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年9月30日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIfCVOP2pVQJ1M8G8C-dA-occnDlSK2PntN1Rc-6rwEW",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ASdqd5QiZDMdDdve3Re9vQ==&yxsh=h0hmWxvmvA0=&zydm=ZIZsr0qYD8I="
+}

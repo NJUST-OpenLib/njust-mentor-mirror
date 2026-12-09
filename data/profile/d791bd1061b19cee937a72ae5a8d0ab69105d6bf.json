@@ -1,0 +1,259 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "朱日宏",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "朱日宏"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1964年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏大丰"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "主任"
+        },
+        {
+          "label": "Email",
+          "value": "zhurihong@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "先进发射协同创新中心"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315027"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、精密光学仪器理论与技术：主要以光干涉原理为基础，研究激光在光学测量中各种物理量的测量原理和技术；研究高精度数字激光干涉仪、激光干涉测速仪和光学姿态测量仪等精密光学系统；研究衍射光学元件的设计理论、加工工艺和检测方法；研究高光谱干涉成像的标定、光谱反演和成像技术。 2、高能激光技术：主要研究高能光纤激光器、光纤光栅等关键器件；高能激光光谱合束和发射技术。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1991年10月 至 1997年7月 南京理工大学 电光学院 教师"
+        ],
+        [
+          "1997年10月 至 2006年7月 南京理工大学 电光学院 副院长"
+        ],
+        [
+          "2006年10月 至 2013年10月 南京理工大学 研究生院 常务副院长"
+        ],
+        [
+          "2013年10月 至今 南京理工大学 先进发射协同创新中心 主任"
+        ],
+        [
+          "先进固体激光工信部重点实验室 主任"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表论文情况："
+        ],
+        [
+          "1. Ma Jun, Pruss Christof , Zhu Rihong, Gao Zhishan, Yuan Caojin, Osten Wolfgang. An absolute test for axicon surfaces. Optics Letters, 2011, 36(11), 2005-2007."
+        ],
+        [
+          "2. Ma Jun, Pruss Christof , Hafner Matthias, Heitkamp Bernd, Zhu Rihong, Gao Zhishan, Yuan Caojin, Osten Wolfgang. Systematic analysis of the measurement of cone angles using high line density computer-generated holograms. Optical Engineering, 2011, 50, 055801-1-055801-9."
+        ],
+        [
+          "3. Ma Jun, Gao Zhishan, Zhu Rihong, He Yong, Chen Lei, Li Jianxin, et al. Problems on fabrication of computer generated holograms for testing aspheric surfaces. Chinese Optics Letters, 2009, 7(1):70-73."
+        ],
+        [
+          "4. Ma Jun, Pruss Christof , Hafner Matthias, Zhu Rihong, Gao Zhishan, Yuan Caojin, Osten Wolfgang. Axicon metrology using high line density computer-generated holograms. Proc. SPIE, 2011, 8082:80821I-1-80821I-10."
+        ],
+        [
+          "5. Zhu Rihong, Chen Lei, Gao Zhishan, He Yong, Wang Qing, Guo Renhui, Li Jianxin, Deng Shaogeng, Ma Jun. Near infrared large aperture interferometer system development. Stutgart, Conference Fringe 09(2009)"
+        ],
+        [
+          "6. Suning Li, Rihong Zhu, Jianxin Li. Super-resolution spectral reconstruction based on minimum variance frequency estimation and linear fitting. Optical Engineering, 2011, 50(3): 033602-1-033602-9."
+        ],
+        [
+          "7. Suning Li, Rihong Zhu, Jianxin Li. Research on new spectral reconstruction solutions for Fourier-transform spectrometer. Optica Applicata, 2011, 41(1): 121-133."
+        ],
+        [
+          "8. Suodong Ma, Chenggen Quan, Cho Jui Tay, Rihong Zhu, Bo Li. Phase error correction for digital fringe projection profilometry[J]. Physics Procedia, 2011, 19:227-232."
+        ],
+        [
+          "9. Suodong Ma, Rihong Zhu, Chenggen Quan, Bo Li, Cho Jui Tay, Lei Chen. Blind phase error suppression for color-encoded digital fringe projection profilometry[J]. Optics Communications, 2012, 285:1662-1668."
+        ],
+        [
+          "10. Suodong Ma, Chenggen Quan, Rihong Zhu, Lei Chen, Bo Li, and Cho Jui Tay. A fast and accurate gamma correction based on Fourier spectrum analysis for digital fringe projection profilometry[J]. Optics Communications, 2012, 285:533-538."
+        ],
+        [
+          "11. Suodong Ma, Chenggen Quan, Rihong Zhu, and Cho Jui Tay. Investigation of phase error correction for digital sinusoidal phase-shifting fringe projection profilometry[J]. Optics and Lasers in Engineering, accepted, 2012."
+        ],
+        [
+          "12. Suodong Ma, Rihong Zhu, Chenggen Quan, Cho Jui Tay, and Lei Chen. A flexible structured-light-based three-dimensional profile reconstruction method [J]. Applied Optics, accepted, 2012."
+        ],
+        [
+          "13. S. Ma, C. Quan, R. Zhu, C.J. Tay, L. Chen, Z. Gao. Micro-profile measurement based on windowed Fourier transform in white-light scanning interferometry[J]. Optics Communications, 2011, 284(10-11):2488-2493."
+        ],
+        [
+          "14. S. Ma, C. Quan, R. Zhu, C.J. Tay, L. Chen, Z. Gao. Application of least-square estimation in white-light scanning interferometry[J]. Optics and Lasers in Engineering, 2011, 49(7):1012-1018."
+        ],
+        [
+          "15. Suodong Ma, Chenggen Quan, Rihong Zhu, Cho Jui Tay and Lei Chen. Surface profile measurement in white-light scanning interferometry using a three-chip color CCD[J]. Applied Optics, 2011, 50(15):2246-2254."
+        ],
+        [
+          "16. Shen Hua, Zhu Rihong, Wang Qing, Xu Linhua. Effect of process conditions on the abrasion resistance of broadband AR films prepared by electron-beam evaporation[J]. Chinese Optics Letters, 2010, 8(S1):78-82."
+        ],
+        [
+          "17. 王小鹏，朱日宏，苏俊宏，陈磊. 空间载频干涉法全场测量长度技术[J]. 光子学报, 2010, 39(11): 2031-2035."
+        ],
+        [
+          "18. 李苏宁, 朱日宏, 高志山, 李建欣. 共轭傅立叶变换校正成像光谱重构. 光学学报, 2011, 31(4): 0412010-1-0412010-7."
+        ],
+        [
+          "19. 李苏宁, 朱日宏, 沈华. Sagnac 棱镜对旋对光谱仪光谱分辨率影响的校正方法. 中国激 光, 2010, 37(3): 652-657."
+        ],
+        [
+          "20. 李苏宁, 朱日宏, 李建欣, 王琰. 傅里叶干涉成像光谱技术中的重构方法. 应用光学, 2009, 30(2): 268-272."
+        ],
+        [
+          "21. 李苏宁, 朱日宏, 李建欣, 王琰. Sagnac 型干涉成像光谱仪中棱镜偏移量对光谱分辨率 影响的讨论. 大气与环境光学学报, 2009, 4(3): 223-228."
+        ],
+        [
+          "22. 马锁冬,朱日宏,李建欣,高志山,罗红娥,王海林,单小琴. 瞬态飞行目标三维面形的多视 角测量系统[J]. 中国激光, 2010, 37(12):3091-3097."
+        ],
+        [
+          "23. 翟洋,沈华,朱日宏,马锁冬,李建欣,陈磊,顾金良. 基于多通道光谱玻尔兹曼直线拟合的 瞬态温度测试技术[J]. 中国激光, 2009, 36(s2):238-242."
+        ],
+        [
+          "24. 翟洋,沈华,朱日宏,马锁冬,李建欣,陈磊,顾金良. 多光谱辐射瞬态高温测温计的研制[J]. 光谱学与光谱分析, 2010, 30(11):3161-3165."
+        ],
+        [
+          "25. 翟洋，朱日宏，沈华，顾金良. 激光诱导击穿光谱(LIBS)光谱诊断与元素分析及激光 功率、入射角度以及测试距离的改变对结果影响[J]. 光谱学与光谱分析, 2011, 31(10):2634-2638."
+        ],
+        [
+          "26. 陆振宇,朱日宏,陈磊等.光学移相干涉仪抗振系统的鲁棒控制系统仿真分析.光子学报, 2007,36(2):332-334"
+        ],
+        [
+          "27. 何跃娟,朱日宏,沈中华等.圆管中激光激发表面瑞利波极性的有限元分析.中国激光,2006,33(6):765-769"
+        ],
+        [
+          "28. 李建欣,朱日宏,丁绪星.基于子带四叉树合并的图像位平面编码.中国图象图形学报,2006,11(4):458-464"
+        ],
+        [
+          "29. 丁绪星,朱日宏,李建欣.基于自适应提升小波变换的图像压缩.光子学报,2004,33(2):225－228"
+        ],
+        [
+          "30. 朱日宏,李建欣.光学成像系统中非线性畸变的数字校正方法.南京理工大学学报,2004,28(4):414-416"
+        ],
+        [
+          "31. 吴栋,朱日宏,陈磊等.干涉仪环境振动的外差检测与自适应控制.光子学报,2004,33(12):1493-1496"
+        ],
+        [
+          "32. 吴栋,朱日宏,陈磊等.移相器类进动现象对干涉测量的影响.中国激光,2004,31(7):861-864"
+        ],
+        [
+          "33. 陈进榜,朱日宏,高志山等.激光棒波前畸变测试仪.中国激光,2003,30(10):938-942"
+        ],
+        [
+          "34. 朱日宏,王青,陈磊等.压电晶体位移特性曲线干涉自动测量方法.光子学报,1998,27(2):180-184"
+        ],
+        [
+          "35. 朱日宏,王青,陈磊等.移相干涉技术的移相器的自校正方法.光学学报,1998,18(7):932-937"
+        ],
+        [
+          "36. 朱日宏,陈进榜,王青等.移相干涉术的一种新算法:重叠四步平均法.光学学报,1994,14(12):1288-1293"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "现行光学元件与国际标准，科学技术出版社，2009.7.1"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "光学精密测量理论与技术团队 12 人 （教授5人 副教授6人 讲师1人）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年10月18日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPk3nXzbWobyybrA0YVj-IJ8tDHi!tAZkk3",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=vTECHGqxVupCKI4hQ0BySg==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

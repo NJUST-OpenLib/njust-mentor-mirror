@@ -1,0 +1,121 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张毅*",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0801 力学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张毅*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1964年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏苏州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "Email",
+          "value": "zhy@mail.usts.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "苏州科技大学"
+        },
+        {
+          "label": "单位电话",
+          "value": "0512-68080070"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080101|一般力学与力学基础"
+        },
+        {
+          "label": "招生类别",
+          "value": "博士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.约束系统动力学; 2.力学中的数学方法"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1.中国力学学会第九届动力学与控制专业委员会委员（2011-2015）； 2.中国交叉科学学会常务理事（2010-2014）； 3.Interdisciplinary Sciences编委（2008—）； 4.江苏省力学学会副理事长（2011-2015）； 5.苏州市力学学会理事长（2012-2016）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金项目\"基于分数阶模型的约束力学系统的变分问题与对称性研究“（批准号：11272227；批准金额80万）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1.Zhang Yi*, Zhou Yan. Symmetries and conserved quantities for fractional action-like Pfaff variational problems. Nonlinear Dynamics, 2013, 73(1-2): 783-793 2.Zhai Xiang-Hua, Zhang Yi*. Noether symmetries and conserved quantities for Birkhoffian systems with time delay. Nonlinear Dynamics, 2014, 77(1-2): 73–86 3.Long Zi-Xuan, Zhang Yi*. Noether’s theorem for fractional variational problem from El-Nabulsi extended exponentially fractional integral in phase space. Acta Mechanica, 2014, 225(1): 77-90 4.Chen Ju, Zhang Yi*. Perturbation to Noether symmetries and adiabatic invariants for disturbed Hamiltonian systems based on El-Nabulsi nonconservative dynamics model. Nonlinear Dynamics, 2014, 77(1-2): 353–360 5.张毅*. 非保守动力学系统Noether对称性的摄动与绝热不变量. 物理学报, 2013, 62(16): 164501 6.张毅*. 相空间中非完整非保守力学系统的一个动力学逆问题. 兵工学报，2012, 33(5): 600-604 7.Zhang Yi*. The method of variation on parameters for integration of a generalized Birkhoffian system. Acta Mechanica Sinica, 2011, 27(6):1059-1064 8.Zhang Yi*. The method of Jacobi last multiplier for integrating nonholonomic systems. Acta Physica Polonica A, 2011, 120 (3): 443-446 9.张毅*. 非完整力学系统的Hamilton对称性. 中国科学: 物理学 力学 天文学, 2010, 40(9): 1130-1137 10.张毅*. 恰普雷金系统相对运动的稳定性. 兵工学报, 2010, 31(1): 58-62"
+        ]
+      ]
+    }
+  ],
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Fs2!VsdBc6Q=&yxsh=NdvS6jFHEMk=&zydm=eSzLbFSLgRw="
+}

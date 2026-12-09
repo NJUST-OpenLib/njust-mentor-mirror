@@ -1,0 +1,135 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "洪玮",
+  "yxsh": "132",
+  "college": "集成电路学院（微电子学院）",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "洪玮"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1980年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hongwei@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "微电子学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "鼎新楼A548"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "集成电路学院（微电子学院）"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向 1. 集成光学器件、芯片及制备 2. 高能微波 3. 人工智能辅助设计 4. 光子芯片 欢迎各位同学邮箱联系 hongwei@njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近5年代表性论文："
+        ],
+        [
+          "1. W. Hong, H.L. Gao, C.S. Shen, Y.Z. Zhuang, Z.F. Chen, C.Q. Zhang, P. Pan, J.J. Feng, N.F. Bai, Inverse Design of Electron Gun with Transfer Learning Based on Neural Network. IEEE Transactions on Electron Devices, 2025, 72(6):3185-3191."
+        ],
+        [
+          "2. Irshad Hussain, Yuewen Gao, Yu Gu, Wei Hong, Toshiaki Iitaka, Haibin Su, and Zhi Li, Origin of electro-optic response in trigonal lithium tantalate LiTaO3, Phys. Rev. B, 2025, 112, 085202"
+        ],
+        [
+          "3. Lei Zhou, Wei Hong, Changgui Lv, Zhaofu Chen, Changsheng Shen, Hehong Fan, Qilong Wang, and Ningfeng Bai, Brillouin zone folding THz metamaterial for nonreciprocal transmission, Optics Letters, 2025, 50(10): 3201-3204."
+        ],
+        [
+          "4. Lei Zhou, Wei Hong, Changgui Lv, Zhaofu Chen, Changsheng Shen, Hehong Fan, Qilong Wang, and Ningfeng Bai, Nonvolatile switchable dual-functional THz metamaterial with selective transmission and adjustable absorption empowered by q-BICs, Optics Express, 2025, 33(3): 6505-6513."
+        ],
+        [
+          "5. Y.Y. Cao, W. Hong, Y. Xie, X. Zeng, P. Pan, J. Cai, J.J. Feng, N.F. Bai, Inverse Design of a Broad Bandwidth W-Band Meta-Surface Window for Gyro-TWT Based on Bidirectional Machine Learning. IEEE TRANSACTIONS ON PLASMA SCIENCE,2024, 52(3): 721-726."
+        ],
+        [
+          "6. W. Hong, S.Y. Liu, X. B. Sui, X. Hu, W.H. Gu, Ultra-sensitive refractive index sensor based on quasi-BIC formed in rectangular-split solid-ring metasurface with thin film lithium niobate, Optics and Laser Technology, 2024, 175:110776."
+        ],
+        [
+          "7. S.Y. Liu, W. Hong, X. Sui, X. Hu，High-Efficiency Second-Harmonic Generation Using Quasi-Bound State in LiNbO3 Metasurface, Photonics, 2023, 10:661."
+        ],
+        [
+          "8. X.T. Zhu, W. Hong, N.F. Bai, X.H. Sun, Theoretical investigation of compact high-resolution interleaved arrayed waveguide gratings with multi-layer structures, OSA CONTINUUM, 2020, 3(12): 3332-3342."
+        ],
+        [
+          "9. N.F. Bai, X.T. Zhu, W. Hong, X.H. Sun, Tri-layer gradient and polarization-selective vertical couplers for interlayer transition, OPTICS EXPRESS, 2020, 28(15): 23048-23059."
+        ],
+        [
+          "10. Y. Xie, N.F. Bai, W. Hong, X.H. Sun, Study of a hexagonal lattice defect photonic crystal waveguide slow wave structure for G-band traveling wave tube, JOURNAL OF ELECTROMAGNETIC WAVES AND APPLICATIONS, 2021, 36(6): 843-855."
+        ],
+        [
+          "11. N.F. Bai, Y. Xie, W. Hong, X.H. Sun, A Terahertz Traveling-Wave Tube Based on Defect Photonic Crystal Waveguide, IEEE TRANSACTIONS ON PLASMA SCIENCE, 2020, 48(6), 1936-1941."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年9月10日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=O!YR!Bxu2giNn5t!4nw2Hg==&yxsh=VjcQ6IqvBH8=&zydm=r0XVbgt5k90="
+}

@@ -1,0 +1,298 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "沈哲",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "沈哲"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年7月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "shenzhe@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫街200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://jszy.njust.edu.cn/dzgd/sz/list.psp"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "光场调控与微纳光学：表面等离激元光子学与超表面；结构光光镊与深度学习；显微成像与传感"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017/09-至今，南京理工大学，电子工程与光电技术学院，副教授、硕导、博导、特聘教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1. 2013/10-2017/07，利物浦大学（英），光学工程，博士，导师：Prof. Yaochun Shen & Lei Su"
+        ],
+        [
+          "2. 2010/09-2013/06，南开大学，光学工程，硕士，导师：袁小聪 教授"
+        ],
+        [
+          "3. 2006/09-2010/06，南开大学、天津大学（合办），光电子技术科学，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "“2013年中国光学重要成果”，2018江苏省“双创博士”，2022,2023,2024,2025校优秀硕士学术学位论文指导教师"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国激光杂志社青年编委兼《光学学报》青年编委，Photonics期刊青年编委，40余种国际知名SCI期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以唯一第一作者或唯一通讯作者在光学知名期刊上发表SCI论文36余篇（中科院二区以上17篇）。"
+        ],
+        [
+          "Selected publications:"
+        ],
+        [
+          "1. Ming Huang, Kaiwen Jiang, and Zhe Shen*. Structured illumination microscopy with talbot effect through metal gratings. Optics & Laser Technology, 2026, 195(c): 114505."
+        ],
+        [
+          "2. Yaokun Shi, Zhe Shen*; Metasurface-based generated circle Pearcey beam for enhanced trapping. 光学学报, 2026, 46(4): 03."
+        ],
+        [
+          "3. Ming Huang, Zhe Shen*. Over 8 times resolution enhancement via structured illumination microscopy mediated by tunable bulk plasmon polaritons. Optics Express, 2025, 33(25): 52446-52457."
+        ],
+        [
+          "4. Yaokun Shi, Zhiyuan Xiang and Zhe Shen*. Metasurface-based wide amplitude modulated Airy beams for particle manipulation. IEEE Photonics Technology Letters, 2025, 37(21):1225-1228"
+        ],
+        [
+          "5. Zhe Shen*, Ning Liu. Optical tweezers with optical vortex based on deep learning, ACS Photonics, 2025, 12(4): 2212-2218."
+        ],
+        [
+          "6. Ming Huang, Kaiwen Jiang, and Zhe Shen*. Enhancing plasmonic structured illumination microscopy with surface plasmon coupled emission. Optics Letters, 2025, 50(2): 483-486"
+        ],
+        [
+          "7. Zhe Shen*, Sen Lu, and Xiong Xiong. The optical generation and continuous transformation of plasmonic skyrmions. Optics Express, 2024, 32(27): 48289-48301"
+        ],
+        [
+          "8. Yaokun Shi, Zhe Shen*. Wide-field large-angle beam splitters based on polarization-insensitive coding metasurfaces. JOSA A, 2024, 41(12): 2327-2332"
+        ],
+        [
+          "9. Xiong Xiong, Yutong Zhou, Sen Lu, and Zhe Shen*. Enantioselective optical trapping of chiral nanoparticles by tightly focused fractional vector beams. Optics Express, 2024, 32(20): 34639-34650"
+        ],
+        [
+          "10. Xiaojun Lin, Zhe Shen*, Dingxin Huang. Broadband circular polarization selector and converter based on multilayer metamaterials with stacked split-rings. Physical Review Materials, 2024, 8(1): 015203"
+        ],
+        [
+          "11. Zhe Shen*, Xiaojun Lin. A review of metasurface polarization devices. Optical Materials, 2023, 146: 114567"
+        ],
+        [
+          "12. Zhe Shen*, Dingxin Huang, Xiaojun Lin. Dual-band chirality-selective absorbing by plasmonic metasurfaces with breaking mirror and rotational symmetry. Optics Express, 2023, 31(22): 35730-35741"
+        ],
+        [
+          "13. Hongda Yu, Zhe Shen*, Kaiwen Jiang. Visualizing lateral optical force through surface plasmon-coupled emission. Optics Letters, 2023, 48(19): 5073-5076"
+        ],
+        [
+          "14. Zhe Shen*, Xiaojun Lin, Dingxin Huang. Dual-mode dual-band circular polarization device based on three-layer plasmonic metasurface. APL Materials, 2023, 11(9): 091108"
+        ],
+        [
+          "15. Zhe Shen* and Xin-Yu Huang. Optical pulling force in non-paraxial bessel tractor beam generated with polarization-insensitive metasurface. Chinese Physics Letters, 2023, 40(5): 053701"
+        ],
+        [
+          "16. Zhe Shen*, Hongda Yu, Lin Zhang, and Yikai Chen. Refractive index sensing based on surface plasmon-coupled emission excited by reverse Kretschmann or Tamm structure. Optics Letters, 2022, 47(19): 5068-5071"
+        ],
+        [
+          "17. Zhe Shen*, Longyin Teng, Zhiyuan Xiang, Le Li, Yunjie Rui, Yaochun Shen. Generation of polarization-insensitive perfect vortices by dielectric metasurfaces with diverging or converging axicon phases. Optics & Laser Technology, 2022, 155: 108409"
+        ],
+        [
+          "18. Zhe Shen* and Quan He. Mutual circular polarization conversions in asymmetric transmission and reflection modes by three-layer metasurface with gold split-rings. Optics Express, 2021, 29(21): 34850-34862"
+        ],
+        [
+          "19. Zhe Shen* and Mengyuan Du. High-performance refractive index sensing system based on multiple Fano resonances in polarization-insensitive metasurface with nanorings. Optics Express, 2021, 29(18): 28287-28296"
+        ],
+        [
+          "20. Zhe Shen*, Xuefei Zi, Mengyuan Du, Lin Zhang, Yaochun Shen, Maohai Hu. Virtual probe stimulated tip-enhanced Raman spectroscopy: The extreme field enhancement in virtual-real probe dimer. Journal of Applied Physics, 2021, 129(13): 133104 (Editors' Pick)"
+        ],
+        [
+          "21. Zhe Shen*, Rui Li, Shijie Huang, Baifu Zhang, Qinnan Chen. Generation of needle beams through focusing of azimuthally polarized vortex beam by polarization-insensitive metasurfaces. JOSA B, 2021, 38(6): 1869-1876"
+        ],
+        [
+          "22. Mengyuan Du, Zhe Shen*. Enhanced and tunable double Fano resonances in plasmonic metasurfaces with nanoring dimers. Journal of Physics D: Applied Physics, 2021, 54(14): 145106"
+        ],
+        [
+          "23. Zhe Shen, Lei Su, Xiaocong Yuan, and Yaochun Shen*. Trapping and rotating of a metallic particle trimer with optical vortex. Applied Physics Letters, 2016, 109(24): 241901"
+        ],
+        [
+          "24. Zhe Shen, Lei Su, and Yaochun Shen*. Vertically-oriented nanoparticle dimer based on focused plasmonic trapping. Optics Express, 2016, 24(14): 16052-16052"
+        ],
+        [
+          "25. Zhe Shen and Lei Su*. Plasmonic trapping and tuning of a gold nanoparticle dimer. Optics Express, 2016, 24(5): 4801-4811"
+        ],
+        [
+          "26. Changjun Min#, Zhe Shen#, Junfeng Shen, Yuquan Zhang, Hui Fang, Guanghui Yuan, Luping Du, Siwei Zhu, Ting Lei, Xiaocong Yuan*. Focused plasmonic trapping of metallic particles. Nature Communications, 2013, 4: 2891"
+        ],
+        [
+          "27. Zhe Shen#, Zhijian Hu#, Guanghui Yuan, Changjun Min*, Hui Fang, Xiaocong Yuan*. Visualizing orbital angular momentum of plasmonic vortices. Optics Letters, 2012, 37(22): 4627-4629"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "Zhe Shen and Ning Liu. Nano-Engineering at Functional Interfaces for Multidisciplinary Applications (Chapter 7: Nano-engineering metasurfaces for myriad photonic applications). Elsevier, 2024-10-22, ISBN: 978-0-443-21691-6."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请国家发明专利11项，已授权10项。"
+        ],
+        [
+          "1. 沈哲; 刘宁; 周雨彤; 施尧坤; 一种用于激光雷达的双层超表面光束扫描元件, 2025-3-12, 中国, ZL202510291621.8."
+        ],
+        [
+          "2. 沈哲; 姜凯文; 黄鸣; 用于显微成像的等波长周期光栅纵向深度结构光照明发生器, 2024-3-12, 中国, ZL202410274994.X."
+        ],
+        [
+          "3. 沈哲; 施余豪; 冉亚男; 熊立翔; 一种石墨烯金属超表面Fano共振可调吸收器, 2024-1-17, 中国, ZL202311613373.1."
+        ],
+        [
+          "4. 沈哲; 施余豪; 熊立翔; 冉亚男; 一种双光子晶体光栅耦合共振传感器, 2024-1-12, 中国, ZL202311606146.6."
+        ],
+        [
+          "5. 沈哲; 施尧坤; 黄鼎鑫; 基于超透镜产生聚焦杂化偏振矢量光束的光链生成方法, 2023-10-23, 中国, ZL202310616046.5."
+        ],
+        [
+          "6. 沈哲; 伍资哈; 王淼; 通过引入附加相位调控变焦超透镜焦距范围的方法, 2022-5-10, 中国, ZL202210503690.7."
+        ],
+        [
+          "7. 沈哲; 资雪飞; 张林; 一种引入金属探针的聚焦表面等离子体共振传感器, 2022-3-5, 中国, ZL202210211356.4."
+        ],
+        [
+          "8. 沈哲; 李睿; 黄时杰; 一种环形孔径式几何相位型超表面光学针发生器, 2021-5-24, 中国, ZL202110566144.3."
+        ],
+        [
+          "9. 沈哲; 黄鼎鑫; 赵含章; 一种二次相位调制的双层超表面消单色像差广角成像镜头, 2021-5-28, 中国, ZL202110592930.0."
+        ],
+        [
+          "10. 沈哲; 王子尧; 一种产生艾里光束的几何相位型超透镜, 2021-2-25, 中国, ZL202110211592.1."
+        ],
+        [
+          "11. 沈哲; 黄鼎鑫; 梁学靖; 黎小聪; 一种适用于无人机移动拍摄的双层超表面消彗差成像镜头, 2020-8-24, 中国, CN202010857525.2."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程《固体光学》，研究生课程《成像系统噪声理论》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "协助指导博士生3名，指导硕士生20余名；指导本科生毕业设计和科研训练；担任本科电子信息大类班导师、光电信息科学与工程专业班导师、钱学森学院学习导师和专业导师；学生毕业后在一流高校深造或在知名企业发展"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月12日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KHfngq2K!cxFGmTC66AVyfM10C1lRIliJLCjwmTSa9n5",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=3FvFuwrFkkMQ-nVX2qS1-Q==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

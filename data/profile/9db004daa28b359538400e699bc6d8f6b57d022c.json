@@ -1,0 +1,203 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "褚慧",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0810 信息与通信工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "褚慧"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "南通市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chuhui45@163.com"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "微波/毫米波天线，微波/毫米波无源器件"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "02/2014-02/2017:新加坡国立大学，电子与计算机工程，研究员(Research Fellow)"
+        ],
+        [
+          "03/2018-至今：南京理工大学，电子工程与光电技术学院，教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "09/2003-07/2007: 南京理工大学，电子与信息工程, 本科"
+        ],
+        [
+          "09/2007-10/2012: 南京理工大学，信息与通信工程, 硕博连读研究生"
+        ],
+        [
+          "01/2015-05/2017: 新加坡国立大学，电子与计算机工程，第二博士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] H. Chu, Y. X. Guo, T.-G Lim, Y. M. Khoo, and X. Q. Shi, “135-GHz micromachined on-chip antenna and antenna Array”, IEEE Transactions on Antennas and Propagation, vol. 60, no. 10, pp. 4582-4588, Oct. 2012."
+        ],
+        [
+          "[2] H. Chu, Y. X. Guo, and Z. L. Wang, “60-GHz LTCC wideband vertical off-center dipole antenna and arrays”, IEEE Transactions on Antennas and Propagation, vol. 61, no. 1, pp. 153-161, Jan. 2013."
+        ],
+        [
+          "[3] H. Chu, C. Jin, J. X. Chen, and Y. X. Guo, “A 3-D millimeter-wave filtering antenna with high selectivity and low cross-polarization, ” IEEE Transactions on Antennas and Propagation. vol. 63,no. 5 pp. 2375–2380, May 2015."
+        ],
+        [
+          "[4] H. Chu, C. Jin, W. J. Sun, J. X. Chen, and Y. X. Guo, “Substrate integrated millimeter-wave short backfire antenna excited by a novel quad-slot cavity backed feed,” IEEE Transactions on Components, Packaging and Manufacturing Technology, vol. 5, no. 11, pp. 1694–1699, Nov. 2015."
+        ],
+        [
+          "[5] H. Chu, S. Luo, J. X. Chen, and Y. X. Guo, “A millimeter-wave filtering monopulse antenna array based on substrate integrated waveguide technology,” IEEE Transactions on Antennas and Propagation. vol. 64,no. 1 pp. 316–321, Jan. 2016."
+        ],
+        [
+          "[6] W. Lei, H. Chu, Y.X. Guo, “Design of a circularly polarized ground radiation antenna for biomedical applications,” IEEE Transactions on Antennas and Propagation. vol. 64, no. 6 pp. 2535–2540, Jun. 2016."
+        ],
+        [
+          "[7] H. Tang, J. X. Chen, H. Chu, G. Q. Zhang, Y. J. Yang, and Z. H. Bao, “Integration design of filtering antenna with load-insensitive multilayer balun filter,” IEEE Transactions on Components, Packaging and Manufacturing Technology, vol. 6, no. 9, pp. 1408–1416, Sept. 2016."
+        ],
+        [
+          "[8] H. Chu, J. X. Chen, and Y. X. Guo, “An efficient gain enhancement approach for 60 GHz LTCC antenna using fully integrated vertical metallic walls in LTCC,” IEEE Transactions on Antennas and Propagation, vol. 64, no. 10, pp. 4513–4518, Oct. 2016."
+        ],
+        [
+          "[9] H. Chu and Y. X. Guo, “A novel approach for millimeter-wave dielectric resonator antenna array designs by using the substrate integrated technology,” IEEE Transactions on Antennas and Propagation, vol. 65, no. 2, pp. 909-914, Feb. 2017."
+        ],
+        [
+          "[10] P. Li, H. Chu*, and R. S. Chen, “Design of compact bandpass filters using quarter-mode and eighth-mode SIW cavities,” IEEE Transactions on Components, Packaging and Manufacturing Technology, vol. 7, no. 6, pp. 956–963,July 2017."
+        ],
+        [
+          "[11] H. Chu and Y. X. Guo, “A Filtering Dual-Polarized Antenna Subarray Targeting for Base Stations in Millimeter-Wave 5G Wireless Communications,” IEEE Transactions on Components, Packaging and Manufacturing Technology, vol. 7, no. 6, pp. 964–973,July 2017."
+        ],
+        [
+          "[12] H. Chu and J.-X. Chen, “Dual-band substrate integrated waveguide balun bandpass filter with high selectivity,” IEEE Microwave and Wireless Component Letters, vol.24, no.6, pp. 379-381, Jun. 2014."
+        ],
+        [
+          "[13] H. Chu, P. Li, and J.-X. Chen, “Balanced substrate integrated waveguide bandpass filter with high selectivity and common-mode suppression,” IET Microwave, Antennas and Propagation, vol. 9, no. 2, pp. 133-141, Feb. 2015."
+        ],
+        [
+          "[14] H. Chu J.-X. Chen, and Y.-X. Guo, \"Substrate integrated waveguide differential filtering power divider with good common-mode suppression and high selectivity\", Electronics Letters. vol. 51, no. 25, pp. 2115-2117, Dec. 2015."
+        ],
+        [
+          "[15] P. Li and H. Chu*, “A compact dual-band balanced SIW bandpass filter with improved common-mode suppression,” IEEE Microwave and Wireless Component Letters, vol.27, no.4, pp. 347-349, Apr. 2017."
+        ],
+        [
+          "[16] C. Jin, J.-X. Chen, H. Chu, and Z.-H. Bao, “X-band differential bandpass filter with high"
+        ],
+        [
+          "common-mode suppression using substrate integrated waveguide cavity”, Electronics Letters, vol. 50, no. 2, pp. 88-89, Jan. 2014."
+        ],
+        [
+          "[17] P. Li, H. Chu* and R. S. Chen, \"SIW magic-T with bandpass response\", Electronics Letters. vol. 51, no. 14, pp. 1078-1080, Jul. 2015."
+        ],
+        [
+          "[18] H. Chu, “Comments on SIW Hybrid Feeding Network-Integrated 2D DRA Array: Simulations and Experiments,” IEEE Antennas and Wireless Propagation Letters, vol. 15, pp. 2008–2008, 2016."
+        ],
+        [
+          "[19] H. Chu, L. Bian, and Y.-X. Guo, “A novel 3D cavity diplexer with compact size using LTCC technologies for V-band wireless communication systems ,” International Journal of RF and Microwave Computer-Aided Engineering, vol. 25, no. 2, pp. 141-145, Jan. 2015."
+        ],
+        [
+          "[20] H. Chu, P. Li, C. Jin, and J.-X. Chen, “An unbalanced-to-balanced diplexer based on substrate integrated waveguide,” International Journal of RF and Microwave Computer-Aided Engineering, vol. 25, no. 2, pp. 173-177, Feb. 2015."
+        ],
+        [
+          "[21] P. Li, H. Chu*, and R. S. Chen, “A novel differential filtering SIW power divider with high selectivity,” International Journal of RF and Microwave Computer-Aided Engineering, vol. 26, no. 2, pp. 182-188, Feb. 2016."
+        ],
+        [
+          "[22] H. Chu, S. Luo, L. Bian, and Y. X. Guo, “An SIW filtering antenna array with quasi-elliptic gain response based on intercavity bypass coupling,” International Journal of RF and Microwave Computer-Aided Engineering, vol. 26, no. 3, pp. 191-198, Mar. 2016."
+        ],
+        [
+          "[23] H. Chu, J.X. Chen, L. Bian, W. Lei, and Y.X. Guo, “A cavity-backed quad-slot antenna with novel aperture-coupled feed for circular polarization,” International Journal of RF and Microwave Computer-Aided Engineering, vol. 26, no. 7, pp. 588-594, Sep. 2016."
+        ],
+        [
+          "[24] H. Chu and X. Q. Shi, “Compact ultra-wideband bandpass filter based on SIW and DGS technology with a notch band,” Journal of Electromagnetic Waves and Applications, vol. 25, no. 4, pp. 589–596, 2011."
+        ],
+        [
+          "[25] H. Chu, Y. X. Guo, H. Wong, and X. Q. Shi, “Wideband self-complementary quasi-yagi antenna for millimeter-wave systems,” IEEE Antennas and Wireless Propagation Letters, vol. 10, pp. 322–325, 2011."
+        ],
+        [
+          "[26] H. Chu, Y. X. Guo, and X. Q. Shi, “60 GHz LTCC 3D cavity bandpass filter with two finite transmission zeros”, Electronics Letters, vol. 47, no. 5, pp. 324-326, Mar. 2011."
+        ],
+        [
+          "[27] H. Chu, Y. X. Guo, Y. L. Song, and Z. L. Wang, “40/50 GHz diplexer design in LTCC technology”, Electronics Letters, vol. 47, no. 4, pp. 260-262, Feb. 2011."
+        ],
+        [
+          "[28] J. Shi, J.-X. Chen, H. Chu and X. Wu, “Dual-band bandpass filter with wide stopband using one stepped-impedance ring resonator with shorted stubs,” IEEE Microwave and Wireless Components Letters, vol. 24,no.7, Jul. 2014."
+        ],
+        [
+          "[29] G.-Q. Zhang, J.-X.Chen, J. Shi, H. Tang, H. Chu, and Z.-H. Bao, \"Design of multilayer balun filter with independently controllable dual passbands\", IEEE Microwave and Wireless Components Letters, vol.25, no.1, pp. 10-12, Jan. 2015."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2020年6月11日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7YYqBNc43qwF51RGAfoxRwXUmZI7cz!uQ",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=NLyrxkkCFLi4r!x75xhd4Q==&yxsh=nViOLrEun5w=&zydm=Ua!A8sJvASs="
+}

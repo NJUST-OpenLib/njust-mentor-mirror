@@ -1,0 +1,301 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "赵奕鑫",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "赵奕鑫"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1982年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东临沂市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yixin.zhao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "自动化学院6004"
+        },
+        {
+          "label": "单位电话",
+          "value": "17396803899"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向： （1）深度学习 （2）智能优化算法 （3）神经网络 2026年度拟招收5名硕士研究生,还有名额，可直接拨打电话17396803899或者发送邮件yixin.zhao@njust.edu.cn联系。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2016.08 -- 现在 南京理工大学 自动化学院自动控制系"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010.06 -- 2016.07 瑞典林雪平大学 博士"
+        ],
+        [
+          "2007.08 -- 2010.02 瑞典斯德哥尔摩大学 硕士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "荣获2021年度“南京市高层次人才”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "指挥控制协会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "某军品横向科研项目 “某多链协同技术研究” 主持 2026.03-2026.09"
+        ],
+        [
+          "某军品横向科研项目 “某多层级智能体自主协同技术研究” 主持 2026.02-2027.02"
+        ],
+        [
+          "某军品横向科研项目 “某多层次资源匹配技术研究” 主持 2025.11-2026.06"
+        ],
+        [
+          "某军品横向科研项目 “某规则研究” 主持 2025.09-2026.03"
+        ],
+        [
+          "信息系统纵向基金项目 “分布式机动平台自主协同感知规划技术” 主持 2024.03 -2026.03"
+        ],
+        [
+          "信息系统纵向基金项目 “异质级联目标体系关键节点打击排序方法研究” 主持 2024.02 -2026.02"
+        ],
+        [
+          "某民品横向科研项目 “面向智慧仓储的多车调度及信息系统集成”项目 主持 2023.08-2024.07"
+        ],
+        [
+          "某军品横向科研项目 “某目标分析系统模型算法设计及其软件开发” 主持 2023.08-2024.03"
+        ],
+        [
+          "某军品横向科研项目 “某任务划分系统模型算法设计及其软件开发”主持 2023.07-2024.04"
+        ],
+        [
+          "某军品横向科研项目 “某运输保障系统模型算法设计及其软件开发” 主持 2023.06-2024.06"
+        ],
+        [
+          "信息系统纵向基金项目 “基于多智能体理论的边缘指控节点任务分配技术研究” 主持 2022.11 -2023.11"
+        ],
+        [
+          "某军品横向科研项目 “某战斗能力评估系统” 主持 2022.12-2023.07"
+        ],
+        [
+          "国家自然科学基金项目 “面向列生成的能量限制下的多无人机动态覆盖路径规划研究” 主持 2022.01-2024.12"
+        ],
+        [
+          "某民品横向科研项目 \"无人行车防摇定位技术合作研发”主持 2021.09-2023.09"
+        ],
+        [
+          "某军品纵向基础科研项目 “某导航信息智能动态分析与决策理论” 主研 2020.09-2023.09"
+        ],
+        [
+          "民品横向科研项目 “无人行车三维扫描和智能调度技术合作研发\" 主持 2020.12-2022.12"
+        ],
+        [
+          "江苏省自然科学基金科研项目 “基于列生成的元启发式算法的理论与应用研究”? 主持 2018.07-2021.06"
+        ],
+        [
+          "十三五装备预研领域基金科研项目 “基于合作与竞争协同策略的多任务分配方法” 主持 2017.12-2019.12"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在读研究生近期所发表论文："
+        ],
+        [
+          "-Jinlong Zheng; Yixin Zhao; Yinya Li; Jianfeng Li; Qingwei Wang, \"Dynamic emergency resource allocation via graph attention networks and hierarchical reinforcement learning\",Information Processing and Management[J]，Volume 63, Issue 6, 2026 March, doi:https://doi.org/10.1016/j.ipm.2026.104777."
+        ],
+        [
+          "-Jinlong Zheng; Yixin Zhao; Jianfeng Li; Wencong She; Yinya Li; \"Integrated scheduling of material delivery and processing\"[J], Computers amp; Industrial Engineering, 2024,201(110863);"
+        ],
+        [
+          "-Jinlong Zheng; Yixin Zhao; Yinya Li; Jianfeng Li; Liangeng Wang; Di Yuan; “Dynamic flexible flow shop scheduling via cross-attention networks and multi-agent reinforcement learning”[J], Journal of Manufacturing Systems, 2025, 80(2025): 395-411；"
+        ],
+        [
+          "-Qitong Li, YixinZhao, \"Dynamic Resource Allocation Method Based on Multi-Agent Deep Reinforcement Learning\",2025 IEEE 7th International Conference on Communications, Information System and Computer Engineering;"
+        ],
+        [
+          "-Shaokun Zhou, Yixin Zhao, “A DQN-Driven Multi-Objective Strike Sequence Optimization: An Enhanced Hyper-“Heuristic Approach”，2025 8th International Conference on Advanced Algorithms and Control Engineering；"
+        ],
+        [
+          "佘文聪，“基于TC-PA的无人集群打击任务规划研究” 最佳论文奖 中国指挥控制会议发展论坛，2023年3月."
+        ],
+        [
+          "“Research on mission planning of unmanned swarm strike based on TC-PA”，中国指挥控制第十一届会议。"
+        ],
+        [
+          "蒋禹涛，“有无人机协同控制决策关键技术浅析”，中国指挥控制会议发展论坛，2023年3月。"
+        ],
+        [
+          "刘行，“有人无人机军用救援任务模式探析”，中国指挥控制会议发展论坛，2023年3月。"
+        ],
+        [
+          "翟依琳，“考虑作业适用限制的分布式置换流水车间调度”，2023第三届国际自主无人系统大会（ICAUS）。"
+        ],
+        [
+          "张自强，\"Mixed Strategy-Based Improved Pelican Optimization Algorithm\",第四届IEEE 计算机工程与智能通信国际研讨会（ISCEIC 2023）IEEE Xplore。"
+        ],
+        [
+          "刘富贵，“基于NSGA-III 算法的无人机路径规划”，2023第三届国际自主无人系统大会（ICAUS）。"
+        ],
+        [
+          "相玉涛，“基于局部极小点势场修改策略的改进人工势场法路径规划”，2023第三届国际自主无人系统大会（ICAUS）。"
+        ],
+        [
+          "钟震宇，“基于模糊自适应的改进动态窗口法”，中国指挥控制第十一届会议。"
+        ],
+        [
+          "段胜龙，\"Centroid Opposite honey badger algorithm based on adaptive t-distribution variation”，2023第三届国际自主无人系统大会（ICAUS）。"
+        ],
+        [
+          "李鹏程，\"Artificial Hummingbird Algorithm Based on Tent Mapping and Levy Mutation”,2023第三届国际自主无人系统大会（ICAUS）。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利："
+        ],
+        [
+          "\"面向模糊条件下异质级联目标体系关键节点打击排序方法及系统\"，授权号ZL202510426680.1，授权时间2026年2月3日；"
+        ],
+        [
+          "\"多智能体同任务分配方法\",授权号ZL2019112226009.3,授权日期2022年9月6日。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "教学课程 “指挥控制系统规划与应用”"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "学生就业去向：军品种某研究所，中电科某研究所，无人装备系统某研究所，互联网企业研发中心等。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队项目均为智能优化、大数据机器学习等模型、算法类的项目，可以为同学们充分提供优良的学习与锻炼的机会，能够很好的与小论文、毕业论文研究方向、以及潜在的未来工作机会与平台进行结合与匹配，为毕业后面试高薪的技术工作，丰满简历，奠定项目经历基础。"
+        ],
+        [
+          "团队已经成功推荐数名学生到各大科研院所就业，中电科某研究所，某军品种研究所，某指挥院校教职工作等。"
+        ],
+        [
+          "欢迎各位同学加入我们实验室（实验室为每位同学在就读期间提供小型电动车一辆）。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月9日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJii9na-TD3nNC3AGLvC1NDzdikUAhXxVHaqmr-KcSZD",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=KGXr4rR6ASwmI1cD9OQV3A==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

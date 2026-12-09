@@ -1,0 +1,152 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张轶哲",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张轶哲"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年4月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhangyizhe@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://yizhezhang.com/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "生物医学图像处理与分析，机器学习，算法设计，大模型应用，多模态信号处理与分析等。每年招2～3名硕士研究生，确保每位学生能做自己感兴趣，有意思，且较有前途的研究课题。欢迎同学们联系我。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "副教授，南京理工大学，南京，中国，2021年8月至今\n研究员， 高通人工智能研究中心，圣地亚哥，美国，2020年1月至2021年7月\n研究实习生，高通人工智能研究中心，圣地亚哥，美国， 2017年5月至2017年7月"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "博士，计算机科学与工程，圣母大学，美国"
+        ],
+        [
+          "硕士，计算机科学，纽约大学，美国"
+        ],
+        [
+          "学士，计算机科学与技术，河海大学，中国"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. CVPR 2022 best demo honorable mention (AuxAdapt demo).\n2. CVPR 2021 outstanding reviewer.\n3. AAAI 2019 student travel award.\n4. 2017 PNAS Cozzarelli Prize (with M. A. Fredericksen, M. L. Hazen, R. G. Loreto, C. A. Mangold, D. Z. Chen, and D. P. Hughes) for our work “Three-dimensional Visualization and a Deep Learning Model Reveal Complex Fungal Parasite Networks in Behaviorally Manipulated Ants.”\n5. CSE outstanding teaching assistant, University of Notre Dame, April 2016."
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省人工智能学会医学图像处理分委会，委员"
+        ],
+        [
+          "MICS医学图像计算青年研讨会，委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1项国自然青年在研（主持），1项省自然青年在研（主持）。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "详情请参考我的谷歌学术页面：https://scholar.google.com/citations?hl=en&user=u93s1AUAAAAJ&view_op=list_works"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年8月11日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPk2fA0TAyKkRR4lHnYk5ft9ptepohEpZHb",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=kq!HDTEaLKjZffAvsi8Q!Q==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

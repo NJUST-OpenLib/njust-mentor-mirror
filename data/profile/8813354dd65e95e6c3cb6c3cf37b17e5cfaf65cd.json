@@ -1,0 +1,305 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "于文韬",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0803 光学工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "于文韬"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wtyu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "物理学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、低维材料的光谱学与非线性光学； 2、基于低维材料的新原理全光与光电器件； 3、光学/光电智能计算及类脑视觉"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2012.09 - 2017.06 博士 北京大学 光学 导师：施可彬 研究员（优青）龚旗煌（院士）"
+        ],
+        [
+          "2008.09 - 2012.06 学士 东南大学 光信息科学与技术"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2021.07 – 至今 教授 南京理工大学"
+        ],
+        [
+          "2017.07 – 2021.07 博士后 北京大学 凝聚态物理 合作导师：刘开辉 研究员（杰青）"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "l 2025年第六届中国新材料产业发展大会“重大产业领域特邀召集人”，大会副秘书长"
+        ],
+        [
+          "l 2022年江苏省双创博士"
+        ],
+        [
+          "l 2021中国光学十大进展”提名奖（基础研究类）论文共同一作"
+        ],
+        [
+          "l 南京理工大学“青年拔尖人才选聘计划”（2021）"
+        ],
+        [
+          "l 北京大学优秀毕业生（2017）"
+        ],
+        [
+          "l 博士研究生国家学业奖学金、北京大学李慧荣奖学金、博士生专项奖学金 （2016）"
+        ],
+        [
+          "l 北京大学三好学生、北京大学物理学院钟盛标学术论坛二等奖 （2016）"
+        ],
+        [
+          "l 中国光学学会学术大会优秀学生报告 （2015）"
+        ],
+        [
+          "l 第二届五校联盟博士生学术论坛-口头报告二等奖（2015）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省类脑智能机组按专业委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然基金委面上项目（2024-2027） 主持"
+        ],
+        [
+          "江苏省自然科学基金-青年基金（2022-2025）结题 主持"
+        ],
+        [
+          "固体微结构物理国家重点实验室开放课题(2022-2024) 结题 主持"
+        ],
+        [
+          "南京理工大学“青年拔尖人才选聘计划”（2021-2024）结题 主持"
+        ],
+        [
+          "北京市科技计划-石墨烯全光纤型锁模激光器研制（2018-2021），结题 主要参与者"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Yonggang Zuo#, Wentao Yu#, Can Liu#, Xu Cheng, Ruixi Qiao, Jing Liang, Xu Zhou, Jinhuan Wang, Muhong Wu, Yun Zhao, Peng Gao, Shiwei Wu, Zhipei Sun, Kaihui Liu*, Xuedong Bai* and Zhongfan Liu*; Optical fibres with embedded two-dimensional materials for ultrahigh nonlinearity, Nature Nanotechnology 2020, 15(12), 987–991 （共同一作）"
+        ],
+        [
+          "Fengrui Yao#, Wentao Yu#, Can Liu#, Yingze Su, Yilong You, He Ma, Ruixi Qiao, Chunchun Wu, Chaojie Ma, Peng Gao, Fajun Xiao, Jianlin Zhao, Xuedong Bai, Zhipei Sun, Shigeo Maruyama, Feng Wang, Jin Zhang and Kaihui Liu*; Complete structural characterization of single carbon nanotubes by Rayleigh scattering circular dichroism, Nature Nanotechnology, 2021, 16(10), 1073–1078 （共同一作）"
+        ],
+        [
+          "Wentao Yu, Ziheng Ji, Dashan Dong, Xusan Yang, Yunfeng Xiao, Qihuang Gong, Peng Xi* and Kebin Shi*; Super-resolution deep imaging with hollow Bessel beam STED microscopy, Laser & Photonics Reviews 2016, 10(1), 147-152 （独立一作，封底文章）"
+        ],
+        [
+          "Wentao Yu#, Shuxian Wang#, Zhaoming Liang, Xinyu Cui, Yanwei Cui, Fanqiang Chen, Chen Pan*, Shi-Jun Liang and Bin Cheng*; Optical anisotropy in WS2/ReS2 heterostructure with one dimensional moiré pattern, Applied Physics Letters, 2025, 126, 053103（第一作者）"
+        ],
+        [
+          "Zhiyi Zhang#, Mingxue Ren#, Yuekun Yang#, Wentao Yu#, Qian Zhang, Zhaoming Liang, Yi Kong, Shuang Wang, Pengfei Wang, Zhu-An Li, Chen Pan, Bin Cheng, Shi-Jun Liang*, Xinyi Cui* and Feng Miao*; One-shot detection of light ellipticity using a two-dimensional quantum material device, Applied Physics Letters, 2025, 126, 171107（共同一作）"
+        ],
+        [
+          "Wentao Yu, Long Zhao, Yanfei Gao, Shiping Gao, Yuekun Yang, Chen Pan*, Shi-Jun Liang* and Bin Cheng*; Gate-tunable high-responsivity photodiode based on 2D ambipolar semiconductor, Chinese Physics B, 2025, 34(1), 018703（第一作者，封面文章）"
+        ],
+        [
+          "Chen Pan#, Pincheng Su#, Wentao Yu*, Pengfei Wang, Yuekun Yang, Cong Wang, Shi-Jun Liang*, Bin Cheng* and Feng Miao; Drain self-blocking ambipolar transistors for complementary circuit applications, Applied Physics Letters, 2024, 125, 183504 （共同通讯）"
+        ],
+        [
+          "Yi Cheng#, Wentao Yu#, Jin Xie#, Ruoyu Wang, Guang Cui, Xu Cheng, Mengwen Li, Kun Wang, Junliang Li, Zhipei Sun, Ke Chen*, Kaihui Liu* and Zhongfan Liu*; Controllable growth of graphene photonic crystal fibers with tunable optical nonlinearity, ACS Photonics, 2022, 9(3), 961-968 （共同一作）"
+        ],
+        [
+          "Xu Cheng, Xu Zhou, Chen Huang, Can Liu, Chaojie Ma, Hao Hong, Wentao Yu*, Kaihui Liu* and Zhongfan Liu*; Tunable and highly sensitive graphene photonic crystal fiber temperature sensor, Chinese Physics B, 2021, 30(11), 118103（共同通讯）"
+        ],
+        [
+          "Xu Cheng#, Xu Zhou#, Langyi Tao#, Wentao Yu#, Can Liu, Yi Cheng, Chaojie Ma, Nianze Shang, Jin Xie, Kaihui Liu* and Zhongfan Liu*; Sandwiched graphene/hBN/graphene photonic crystal fibers with high electro-optical modulation depth and speed, Nanoscale 2020, 12(27), 14472-14478 （共同一作）"
+        ],
+        [
+          "Xing-Jian Yangdong#, Cong Wang#*, Yichen Zhao#, Zi-Chun Wang, Zaizheng Yang, Zenglin Liu, Wentao Yu, Zhoujie Zeng, Shuang Wang, Wei Wei, Yu Shen, Dehe Kong, Shuo Ding, Xu Wang, Chen Pan, Shi-Jun Liang* and Feng Miao*; Ultrahigh-precision analog computing using memory-switching geometric ratio of transistors, Science Advances, 2025, 11(37), eady4798"
+        ],
+        [
+          "Yi Cheng#*, Xu Cheng#, Jin Xie#, Guang Cui, Shuting Cheng, Xiao Li, Jiajie Gan, Han Dong, Yuyao Yang, Wentao Yu, Ke Chen, Hao Hong, Xu Zhou, Meng Pang, Xin Jiang, Zhipei Sun*, Kaihui Liu* and Zhongfan Liu*; Vertically stacked boron nitride/graphene heterostructure for tunable antiresonant hollow-Core fiber, Journal of the American Chemical Society, 2025, 147(137), 33735−33742"
+        ],
+        [
+          "Ding Zhong#, Jiajie Gan#, Jiantao Peng#, Guodong Xue#, Zhiwei Liang, Quanlin Guo, Yu Fu, Xinyao Shan, Han Dong, Xu Cheng, Wentao Yu, Yonggang Zuo, Xin Jiang, Kaihui Liu*, Zhongfan Liu*, Xu Zhou* and Can Liu*; 2D molybdenum disulfide embedded photonic crystal fiber for all‐fiber phase retarder, Advanced Materials, 2025, e04464"
+        ],
+        [
+          "Zhu-An Li#, Chen Pan#, Pengfei Wang#, Yuekun Yang*, Wentao Yu, Yichen Zhao, Gongjie Ruan, Cong Wang, Jiadong Mei, Peiyu Zeng, Xiaomu Wang, Zhenhua Ni, Bin Cheng, Shi-Jun Liang* and Feng Miao*; In-pixel dual-band intercorrelated compressive sensing based on MoS2/h-BN/PdSe2 Vertical Heterostructure, ACS Nano, 2025, 19(6), 6263-6270"
+        ],
+        [
+          "Jin Xie#, Xu Cheng#, Guodong Xue#, Xiao Li#, Ding Zhong, Wentao Yu, Yonggang Zuo, Chang Liu, Kaifeng Lin, Can Liu, Meng Pang, Xin Jiang, Zhipei Sun, Zhe Kang, Hao Hong*, Kaihui Liu* and Zhongfan Liu*; Critical-layered MoS2 for the enhancement of supercontinuum generation in photonic crystal fibre, Advanced Materials, 2024, 2403696"
+        ],
+        [
+          "Xuan Pan, Jingwen Shi, Wentao Yu, Yichen Zhao, Yuekun Yang, Bin Cheng, Shi-Jun Liang* and Feng Miao*; Rotation-invariant image recognition using interconnected floating-gate phototransistor, Applied Physics Letters, 2024, 125, 133103"
+        ],
+        [
+          "Shiping Gao#, Chen Pan#*, Pincheng Su, Xing-Jian Yangdong, Wentao Yu, Zhoujie Zeng, Yu Shen, Jingwen Shi, Yanwei Cui, Pengfei Wang, Yuekun Yang, Cong Wang, Bin Cheng, Shi-Jun Liang* and Feng Miao*; High precision current mirror circuit based on two-dimensional material transistors, Science China Information Sciences, 2024, 67(8), 189405"
+        ],
+        [
+          "Yuekun Yang#, Chen Pan#, Yixiang Li#, Xingjian Yangdong, Pengfei Wang, Zhu-An Li, Shuang Wang, Wentao Yu, Guanyu Liu, Bin Cheng, Zengfeng Di, Shi-Jun Liang* and Feng Miao*; In-sensor dynamic computing for intelligent machine vision, Nature Electronics 2024, 7, 225–233"
+        ],
+        [
+          "Ziheng Ji, Wentao Yu, Dashan Dong, Hong Yang, Kaihui Liu, Yun-Feng Xiao, Qihuang Gong, Qinghai Song* and Kebin Shi*; High spatial resolution collinear chiral sum-frequency generation microscopy, Advanced Photonics Nexus, 2024, 3(2), 026006"
+        ],
+        [
+          "Xuan Pan#, Jingwen. Shi#, Pengfei Wang, Shuang Wang, Chen Pan, Wentao. Yu, Bin Cheng, Shijun Liang* and Feng Miao*; Parallel perception of visual motion using light-tunable memory matrix, Science Advances, 2023, 9(39), eadi4083"
+        ],
+        [
+          "Xu Zhou*, Qingyan Deng, Wentao Yu, Kaihui Liu* and Zhongfan Liu*; The rise of graphene photonic crystal Fibers, Advanced Functional Materials, 2022, 32(42), 2202282"
+        ],
+        [
+          "Shuang Wang#, Xuan Pan#, Lingyuan Lyu, Chen-Yu Wang, Pengfei Wang, Chen Pan, Yuekun Yang, Jingwen Shi, Bin Cheng, Wentao Yu, Shi-Jun Liang* and Feng Miao*; Nonvolatile van der Waals heterostructure phototransistor for encrypted optoelectronic logic circuit, ACS Nano, 2022, 16(3), 4528-4535"
+        ],
+        [
+          "Xinzhu Xu, Kun Zhao, Wei Ren, Zhaoyang Wu, Wentao Yu, Chendi Shao, Kebin Shi* and Peng Xi*; A protocol for single-source dual-pulse stimulated emission depletion setup with Bessel modulation, Microscopy Research and Technique, 2022, 85(2), 813-823"
+        ],
+        [
+          "Jing Liang#, Teng Tu#, Guanchu Chen, Yuanwei Sun, Ruixi Qiao, He Ma, Wentao Yu, Xu Zhou, Chaojie Ma, Peng Gao*, Hailin Peng*, Kaihui Liu* and Dapeng Yu; Unveiling the fine structural distortion of atomically thin Bi2O2Se by third‐harmonic generation, Advanced Materials, 2020, 32(31), 2002831"
+        ],
+        [
+          "Jing Liang#, He Ma#, Jinhuan Wang, Xu Zhou, Wentao Yu, Chaojie Ma, Muhong Wu, Peng Gao, Kaihui Liu* and Dapeng Yu; Giant pattern evolution in third-harmonic generation of strained monolayer WS2 at two-photon excitonic resonance, Nano Research 2020, 13(12), 3235–3240"
+        ],
+        [
+          "Hao Hong, Yang Cheng, Chunchun Wu, Chen Huang, Can Liu, Wentao Yu, Xu Zhou, Chaojie Ma, Jinhuan Wang, Zhihong Zhang, Yun Zhao, Jie Xiong and Kaihui Liu*; Modulation of carrier lifetime in MoS2 monolayer by uniaxial strain, Chinese Physics B, 2020, 29(7), 077201"
+        ],
+        [
+          "Ke Chen#, Xu Zhou#, Xu Cheng#, Ruixi Qiao, Yi Cheng, Can Liu, Yadian Xie, Wentao Yu, Fengrui Yao, Zhipei Sun, Feng Wang, Kaihui Liu* and Zhongfan Liu*; Graphene photonic crystal fibre with strong and tunable light-matter interaction, Nature Photonics, 2019, 13(11), 754-759"
+        ],
+        [
+          "Yonggang Lv, Ziheng Ji, Wentao Yu and Kebin Shi*; Beam propagation method for wide field nonlinear wave mixing microscope, Chinese Physics B, 2015, 24(9), 16"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "专利：于文韬，赵龙，潘晨，程斌；一种栅极可调的高响应光电同质结场效应器件及其制法与光电响应控制方法，已授权，ZL CN 202411796791.3"
+        ],
+        [
+          "专利：刘忠范、刘开辉、程熠、于文韬；具有石墨烯-氮化硼异质结构的光纤及其制备方法，已授权，ZL CN 202010397157.8"
+        ],
+        [
+          "专利：施可彬、邵陈荻、于文韬、董大山、李向平、曹耀宇、杨宏、龚旗煌；一种基于GB-STED的深层超分辨激光直写系统及其实现方法，已授权，ZL CN 202010069141.4"
+        ],
+        [
+          "专利：刘开辉、左勇刚、于文韬、刘灿、梁晶；一种过渡金属硫族化合物复合光纤材料的制备方法，已授权，ZL CN 201910772548.0"
+        ],
+        [
+          "专利：刘开辉、左勇刚、于文韬、刘灿、梁晶；一种快速制备过渡金属硫族化合物复合光纤材料的方法，已授权，ZL CN 201910772550.8"
+        ],
+        [
+          "专利：施可彬、纪子衡、于文韬、杨宏、龚旗煌；一种基于径向偏振光束的手性和频产生显微镜及成像方法，已授权，ZL CN 201711275182.3"
+        ],
+        [
+          "专利：施可彬，席鹏，于文韬，龚旗煌。一种基于一阶贝塞尔光束的STED超分辨显微镜及其调节方法，已授权，ZL CN 201510612186.0， PCT/CN2015/095118， US10088656B2"
+        ],
+        [
+          "专利：闫志学、于文韬、尚念泽、董皓南、刘开辉、刘忠范；环境传感器，已授权，ZL CN 202020509676.4 （实用新型）"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "隶属南京理工大学物理学院“物质科学交叉研究中心”科研团队。团队老师包括：程斌教授(国家优青，从事低维材料的量子物性研究)，杨东教授（入选国家海外高层次人才青年项目和江苏省特聘教授，从事化学体系智能计算研究），潘晨副教授（从事类脑智能与类脑视觉研究），郝松副教授（从事CVD低维材料生长与功能器件研究）"
+        ],
+        [
+          "每年计划招收硕士研究生2-3名、博士研究生1-2名。"
+        ],
+        [
+          "诚邀物理、光学工程、电子信息、通信工程等相关背景，并对我们研究方向抱有浓厚兴趣与热情的同学与我们联系，进一步深入交流。\n欢迎有意者来信详聊具体事宜。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年4月19日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KGu8aEUHJEUF4MnAkvHIzeZaqJVyRvheQy7ed-EcKZ6h",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Mgrc-3I4CgRDqzsRw9So0A==&yxsh=NdvS6jFHEMk=&zydm=Teq9QL5fm90="
+}

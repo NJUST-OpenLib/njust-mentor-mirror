@@ -1,0 +1,512 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "蒋雪峰",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0808 电气工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "蒋雪峰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "重庆"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系副主任"
+        },
+        {
+          "label": "Email",
+          "value": "jxf@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫200号南京理工大学自动化学院7034"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、高可靠电驱动系统设计与容错控制； 2、航空航天/武器装备/机器人系统伺服运动控制； 3、基于AI的电气系统故障诊断与智能驱动控制等。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、高可靠电驱动系统设计与容错控制； 2、航空航天/武器装备/机器人系统伺服运动控制； 3、基于AI的电气系统故障诊断与智能驱动控制； 4、新能源发电与电能变换等。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.07-至今，南京理工大学，自动化学院电气工程系，副教授"
+        ],
+        [
+          "2017.11-2021.06，南京理工大学，自动化学院电气工程系，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011.09-2013.03，南京航空航天大学，电力电子与电力传动专业，硕士（免试提前攻博）"
+        ],
+        [
+          "2013.04-2017.10，南京航空航天大学，电力电子与电力传动专业，工学博士"
+        ],
+        [
+          "2020.03-2020.11，英国谢菲尔德大学，电子与电气工程系，访问学者"
+        ],
+        [
+          "2019.12-2023.06，南京理工大学，控制科学与工程，在职博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "科学研究个人获奖与荣誉："
+        ],
+        [
+          "[1] 江苏省高层次双创计划人才入选者"
+        ],
+        [
+          "[2] 江苏省科技副总、江苏省创新创业优秀博士后"
+        ],
+        [
+          "[3] 市级高层次创新创业领军人才计划入选者"
+        ],
+        [
+          "[4] 2026年中国发明协会第十二届国际发明展金奖（第1排名）"
+        ],
+        [
+          "[5] 2024年江苏省轻工协会科学技术奖一等奖（第1排名）"
+        ],
+        [
+          "[6] 2020年度江苏省电工科学技术奖一等奖（第1排名）"
+        ],
+        [
+          "[7] 工信部工信创新创业一等奖（2018）"
+        ],
+        [
+          "[8] 江苏省装备制造领域行业十大科技进展奖（2024）"
+        ],
+        [
+          "[9] 教育部“博士研究生国家奖学金”、“硕士研究生国家奖学金”、“本科生国家奖学金”"
+        ],
+        [
+          "[10] 南京理工大学“优秀教师”、“优秀硕士学位论文指导老师”、“优秀本科毕业设计指导教师”"
+        ],
+        [
+          "指导学生双创赛事获奖："
+        ],
+        [
+          "[1] 2021年第七届中国国际“互联网+”大学生创新创业大赛全国总决赛金奖"
+        ],
+        [
+          "[2] 2021年第十六届中国研究生电子设计竞赛全国总决赛一等奖、全国最佳路演奖"
+        ],
+        [
+          "[3] 2022年第十七届中国研究生电子设计竞赛全国总决赛一等奖"
+        ],
+        [
+          "[4] 2023年第十三届“挑战杯”中国大学生创业计划竞赛全国铜奖"
+        ],
+        [
+          "[5] 2024年第十九届中国研究生电子设计竞赛全国总决赛二等奖"
+        ],
+        [
+          "[6] 2025年第二十届中国研究生电子设计竞赛全国总决赛一等奖、全国最佳路演奖"
+        ],
+        [
+          "[7] 多次获得中国研究生电子设计竞赛全国总决赛优秀指导教师"
+        ],
+        [
+          "个人和指导学生在数学建模竞赛获奖："
+        ],
+        [
+          "[1] 2011年第八届全国研究生数学建模竞赛全国一等奖第一名"
+        ],
+        [
+          "[2] 2013年第十届全国研究生数学建模竞赛全国一等奖"
+        ],
+        [
+          "[3] 多次获MathorCup高校数学建模挑战赛全国优秀指导教师、APMCM亚太地区大学生数学建模竞赛优秀指导教师"
+        ],
+        [
+          "[4] 曾指导学生荣获包括美赛特等奖提名、国赛全国一等奖、电工杯全国特等奖、MathorCup全国一等奖、APMCM亚太一等奖、HiMCM特等奖提名等在内的100多项国际/国家级奖项"
+        ],
+        [
+          "[5] 2021-2026年（第十三至十八届）“中国电机工程学会杯”全国大学生电工数学建模竞赛指导学生荣获全国特等奖2项、全国一等奖11项、全国二等奖30项、全国三等奖51项"
+        ],
+        [
+          "[6] 2022-2025年（第十二至十五届）MathorCup高校数学建模/数学应用挑战赛指导学生荣获全国一等奖9项、全国二等奖14项"
+        ],
+        [
+          "[7] 2022年（第十九届）、2024（二十一届）、2025年（二十二届）中国研究生数学建模竞赛指导学生荣获全国二等奖2项、全国三等奖3项"
+        ],
+        [
+          "[8] 南京理工大学本科生竞赛优秀指导教师"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE Senior Member、IEEE交通电气化专委会委员"
+        ],
+        [
+          "中国电工技术学会电控系统与装置专业委员会委员"
+        ],
+        [
+          "中国自动化学会电气自动化专业委员会委员"
+        ],
+        [
+          "Journal of Electrical Engineering & Technology、Processes等SCI期刊编委或青年编委"
+        ],
+        [
+          "《南京理工大学学报》、《空天技术》、《电力工程技术》、《航空工程进展》等中文核心期刊青年编委"
+        ],
+        [
+          "江苏省自动化学会伺服与运动控制专业委员会委员"
+        ],
+        [
+          "南京市智能保障车控制工程技术研究中心主任"
+        ],
+        [
+          "国家自然科学基金评审专家、智利国家科技发展基金评审专家"
+        ],
+        [
+          "教育部学位与研究生教育发展中心硕博士学位论文评审专家"
+        ],
+        [
+          "科技部国家科技评估中心评审专家、全国创新创业导师"
+        ],
+        [
+          "江苏省、广东省等科技咨询专家库专家、市级高层次创新创业人才评审专家"
+        ],
+        [
+          "数维杯全国大学生数学建模挑战赛全国组委会委员、优秀评审专家"
+        ],
+        [
+          "APMCM亚太地区大学生数学建模竞赛专家委员会委员"
+        ],
+        [
+          "MathorCup数学应用挑战赛江苏赛区组委会委员、评审专家"
+        ],
+        [
+          "中国电工技术学会高级会员、中国电源学会高级会员"
+        ],
+        [
+          "知名国际会议IEEE ICEMS、CPESE、ICPEE等技术委员会委员或分会主席"
+        ],
+        [
+          "《IEEE Transactions on Industrial Electronics》、《IEEE Transactions on Power Electronics》、"
+        ],
+        [
+          "《中国电机工程学报》等40余个国际SCI顶级期刊或国内核心期刊审稿专家"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金面上项目、青年科学基金项目，中国航空科学基金、中国博士后科学基金、江苏省科技计划项目，以及航天、航空、兵器、中船、国网等企事业单位横向合作项目，累计20余项。部分主持项目："
+        ],
+        [
+          "[1]碳化硅基多相永磁电机驱动系统多工况容错控制理论与方法研究，国家自然科学基金面上项目，主持"
+        ],
+        [
+          "[2]基于双绕组永磁容错电机的高可靠电驱动系统关键技术研究，国家自然科学基金青年项目，结题优秀，主持"
+        ],
+        [
+          "[3]高可靠电驱动系统的故障诊断与容错控制技术研究，中国博士后科学基金，主持"
+        ],
+        [
+          "[4]面向局部能源电动泵的永磁电机驱动系统智能健康监测技术研究，中国航空科学基金，主持"
+        ],
+        [
+          "[5]智能高可靠性伺服系统，江苏省双创计划项目，主持"
+        ],
+        [
+          "[6]车载后勤保障设备用电机及控制系统研发，江苏省科技计划项目，主持"
+        ],
+        [
+          "[7]电动汽车用高可靠双绕组永磁容错电机驱动系统容错运行关键技术研究，中央高校基本科研专项，主持"
+        ],
+        [
+          "[8]容错伺服系统的关键技术研发，市级科研项目，主持"
+        ],
+        [
+          "[9]智能电网电能质量健康监测与评估分析研究，市级科研项目，主持"
+        ],
+        [
+          "[10]多相容错伺服电机驱动控制系统技术研究，航天科工合作项目，主持"
+        ],
+        [
+          "[11]大容量全功率海上风电变流器关键技术研究，国电南瑞合作项目，主持"
+        ],
+        [
+          "[12]面向驱动作动一体化伺服系统的驱动器关键技术研究，航天科工合作项目，主持"
+        ],
+        [
+          "[13]力矩电机直接驱动对拖系统，中国船舶合作项目，主持"
+        ],
+        [
+          "[14]无人运载平台电驱系统，中国兵器合作项目，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "一作/通讯作者发表SCI、EI等学术论文60余篇，其中IEEE TIE、TPE等SCI一区Top期刊论文10多篇。"
+        ],
+        [
+          "发表的部分论文："
+        ],
+        [
+          "[1] X. Jiang*, W. Zhou, J. Ma, et al. Model Predictive Fault-Tolerant Control Strategy for Two-Phase Open-Circuit Faults in Five-Phase FTPMM Based on Indirect Optimization Method[J]. IEEE Transactions on Transportation Electrification, 2026, 12(2): 2194-2206.(SCI一区, Top期刊)"
+        ],
+        [
+          "[2] X. Jiang*,J. Niu, J. Xu, et al. Design and Optimization of a Lightweight Five-Phase Permanent Magnet Fault-Tolerant Motor Based on Improved NSGA-III[J]. IEEE Transactions on Transportation Electrification, 2026, 12(2): 2899-2909. (SCI一区, Top期刊)"
+        ],
+        [
+          "[3]X. Jiang*, S. Yang, X. Weng, et al. Research on Open Circuit Fault Diagnosis Strategy for DFPMM Drive System Based on Grey Prediction Theory With the Introduction of Euler Algorithm[J]. IEEE Transactions on Industrial Electronics, 2025, 72(3): 2169-2179.(SCI一区, Top期刊)"
+        ],
+        [
+          "[4] X. Jiang*, Z. Zhang, K. Ma, et al. Design and Analysis of a Fault-Tolerant Permanent Magnet Steering Motor for Electric Vehicles[J]. IEEE Transactions on Energy Conversion, 2025, 40(2): 970-983.(SCI一区, Top期刊)"
+        ],
+        [
+          "[5]X. Jiang*, J. Zhou, K. Wang, et al. Open-Circuit Fault Diagnosis Strategy for Novel DFPMM Drive Based on Fuzzy Logic[J]. IEEE Transactions on Industrial Electronics, 2024,71(7):6753-6763.(SCI一区, Top期刊)"
+        ],
+        [
+          "[6] X. Jiang*, Z. Wei, R. Xue,et al. Dual Mode Fault-tolerant Control Strategy for Dual Winding Fault-tolerant Permanent Magnet Motor Drive System[J].IEEE Transactions on Power Electronics, 2024,39(10):12690-12701.(SCI一区, Top期刊)"
+        ],
+        [
+          "[7] X. Jiang*, S. Wang, J. Li, et al. A Strong Robustness Open-Circuit Fault Diagnosis Strategy for Novel Fault-Tolerant Electric Drive System Based on D-Q-Axis Current Signal[J]. Chinese Journal of Aeronautics, 2021, 34(10):115-127. (SCI一区, Top期刊)"
+        ],
+        [
+          "[8] X. Jiang*, Q. Li, W. Huang, et al. A Dual-Winding Fault-Tolerant Motor Drive System Based on the Redundancy Bridge Arm[J].IEEE Transactions on Industrial Electronics,2019, 66(1): 654-662. (SCI一区, Top期刊)"
+        ],
+        [
+          "[9] X. Jiang*, D. Xu, L. Gu, et al. Short-Circuit Fault-Tolerant Operation of Dual-Winding Permanent-Magnet Motor under the Four-Quadrant Condition[J]. IEEE Transactions on Industrial Electronics, 2019, 66(9): 6789-6798. (SCI一区, Top期刊)"
+        ],
+        [
+          "[10] X. Jiang*, W. Huang, R. Cao, et al. Electric Drive System of Dual-Winding Fault-Tolerant Permanent-Magnet Motor for Aerospace Applications[J]. IEEE Transactions on Industrial Electronics, 2015, 62(12): 7322-7330. (SCI一区, Top期刊)"
+        ],
+        [
+          "[11] K. Ma, Y. Sun, J. niu, Y. Gao, X. Tang, X. Jiang*. Design and Optimization of High-Speed Five-Phase Fault-Tolerant Permanent Magnet Motor for Aerospace Applications[J].IEEE Transactions on Industry Applications, 2025, 61(4): 6327-6335.(SCI Q1区期刊)"
+        ],
+        [
+          "[12] J. Liu, X. Weng,Y. Sun, X. Tang, Y. Gao, S.Yang, Z. Wei, X. Jiang*.Open-circuit Fault Diagnosis Strategy for Five-phase Permanent Magnet Fault-tolerant Servo Motor Drive Systems Based on Phase Voltage[J].IEEE Transactions on Industry Applications, 2025, 61(3): 3612-3622.(SCI Q1区期刊)"
+        ],
+        [
+          "[13] W. Zhou, X. Jiang*, J. Xu , et al. A Novel Model Predictive Control for Five‐Phase Fault‐Tolerant Permanent Magnet Motor Using an Improved Vector Selection[J]. International Journal of Circuit Theory and Applications, 2026, 54(2):888-904.(SCI三区期刊)"
+        ],
+        [
+          "[14]K. Wang, X. Jiang*,S. Wang, et al. Power Switch Open Circuit Fault Diagnosis Strategy for Novel Fault-tolerant Electric Drive System Based on Fuzzy Logic[J]. Energy Reports,2022,8:914-921.(SCI三区期刊)"
+        ],
+        [
+          "[15]蒋雪峰*,黄文新,郝振洋,曹瑞武,李伟,盛燕. 双绕组永磁容错电机驱动的垂直提升系统研究[J]. 中国电机工程学报, 2016, 36(11): 3054-3061. (EI收录，电气领域中文顶级期刊)"
+        ],
+        [
+          "[16]蒋雪峰*,李强,王绍帅,夏玲芳.基于双绕组永磁容错电机驱动系统的强鲁棒性开路故障诊断策略研究[J].中国电机工程学报,2019, 39(15): 4550-4557. (EI收录，电气领域中文顶级期刊)"
+        ],
+        [
+          "[17]蒋雪峰*,吴道宇,李强,李运之,蒋奎,李磊.基于DFPMM的共母线型双逆变器驱动系统缺任意两相容错运行研究[J].中国电机工程学报, 2022, 42(21): 7982-7995. (EI期刊，电气领域中文顶级期刊)"
+        ],
+        [
+          "[18]X. Jiang*, D. Wu, L. Li, et al. Analysis of Highly Reliable Electric Drive System Based on Dual-Winding Fault-Tolerant Permanent Magnet Motor[C]. 2021 IEEE International Magnetic Conference (INTERMAG), 2021: 1-5.(国际会议论文，EI收录)"
+        ],
+        [
+          "[19]Z. Wei, X. Jiang*, S. Yang, et al. Research on Fault-Tolerant Control Strategy of Fault-Tolerant Permanent Magnet Motor Based on Cascaded Model Prediction Algorithm[C]. 2022 25th IEEE International Conference on Electrical Machines and Systems (ICEMS), 2022:1-6. (国际会议论文，EI收录)"
+        ],
+        [
+          "[20]X. Jiang*, H. Liu, S. Wang, et al. Design and Analysis of High Reliability Fault Tolerant Permanent Magnet Steering Motor[C]. 2022 IEEE 5th International Electrical and Energy Conference (CIEEC), 2022:2546-2551. (国际会议论文，EI收录)"
+        ],
+        [
+          "[21]S. Yang, X. Jiang*, Z. Wei, et al. Open-circuit Fault Diagnosis Strategy for Partial Energy Electric Pump System Based on Grey Prediction Theory[C]. 2022 25th IEEE International Conference on Electrical Machines and Systems (ICEMS), 2022:1-5. (国际会议论文，EI收录)"
+        ],
+        [
+          "[22]薛荣泽,蒋雪峰*,孙延超,等.基于降阶解耦的五相容错伺服电机驱动系统容错控制策略[J].电气工程学报,2023,18(04):124-133.（中文核心）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权国家发明专利30余项，其中以第一发明人授权国家发明专利20余项，获得国家计算机软件著作权10余项。"
+        ],
+        [
+          "部分授权国家发明专利(本人或学生为第一发明人)如下："
+        ],
+        [
+          "[1]一种永磁电机故障的智能诊断装置及方法,授权发明专利号：ZL 201810877466.8"
+        ],
+        [
+          "[2]基于模糊逻辑理论的电驱动系统开路故障诊断方法,授权发明专利号：ZL 202010798911.9"
+        ],
+        [
+          "[3]一种永磁容错电机位置传感器的故障诊断,授权发明专利号：ZL 202010877268.9"
+        ],
+        [
+          "[4]基于灰色预测理论的电驱动系统开路故障容错控制方法,授权发明专利号：ZL 202010842923.7"
+        ],
+        [
+          "[5]一种综合节能与减噪的电力变压器多目标优化设计方法, 授权发明专利号：ZL201210184775.X"
+        ],
+        [
+          "[6]一种永磁同步电机控制方法, 授权发明专利号：ZL 201310175533.9"
+        ],
+        [
+          "[7]双绕组永磁容错电机驱动系统的控制方法,授权发明专利号：ZL 201410851950.5"
+        ],
+        [
+          "[8]双绕组永磁容错电机驱动系统的开路故障诊断方法,授权发明专利号：ZL 201510528008.X"
+        ],
+        [
+          "[9]一种电驱动系统的故障诊断方法, 授权发明专利号：ZL 201510579927.X"
+        ],
+        [
+          "[10]基于三相四桥臂的双绕组永磁容错电驱动系统及其控制方法, 授权发明专利号：ZL 201610921588.3"
+        ],
+        [
+          "[11]一种碳化硅基高可靠电驱动系统多模态容错控制方法, 授权发明专利号：ZL 202111219414.X"
+        ],
+        [
+          "[12]一种五相永磁同步电机驱动系统多工况容错控制方法, 授权发明专利号：ZL 202410027808.2"
+        ],
+        [
+          "[13]一种五相永磁同步电机驱动系统的智能故障诊断方法, 授权发明专利号：ZL202410720078.4"
+        ],
+        [
+          "[14]基于五相永磁电机驱动系统的双模态多工况容错控制策略, 授权发明专利号：ZL202410722003.X"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "[1]本科生专业必修课课程负责人：交直流调速系统、电气领域创新创业与实践"
+        ],
+        [
+          "[2]全国大学生电工数学建模竞赛培训与指导（南理工负责人）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "[1] 已指导研究生30多名，10多人获硕士研究生国家奖学金，10多人作为项目负责人获批江苏省研究生科研与实践创新计划项目，50多人次获得江苏省优秀毕业生、南理工学生个人最高荣誉“校长奖章”、小米特等奖学金、华为奖学金、南瑞继保奖学金、先导智能•王燕清奖学金、苏州工业园区奖学金、奥特维奖学金、南理工优秀研究生、优秀研究生干部、优秀毕业研究生、社会活动先进个人等。"
+        ],
+        [
+          "[2] 毕业研究生主要就业去向：航天科技、航天科工、中国兵器、中航工业、中车等科研院所，华为、台达、国家电网、南瑞继保、上汽等世界500强企业或国央企。"
+        ],
+        [
+          "[3]完成和正在指导本科生毕业设计（含校优秀本科毕业设计）、科研训练（含国家级、省级以及优秀结题科研训练项目）、全国大学生电工数学建模竞赛等500多人。"
+        ],
+        [
+          "[4]兼任南理工电能变换与控制工作室常驻竞赛指导教师，以第一指导教师身份指导学生获得中国国际“互联网+”大学生创新创业大赛全国总决赛金奖、中国研究生电子设计竞赛全国总决赛一等奖、全国大学生电工数学建模竞赛全国特等奖、MathorCup高校数学建模挑战赛全国一等奖等全国奖100多项。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月12日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMYR4zFVCtubs-xfHSo1MOvkq7LCmaPC3QIatvS0cs82",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=XfJ67Y9ktNkQKfaSynAkUA==&yxsh=wx3VkFtexLA=&zydm=C0KH!bYnMa0="
+}

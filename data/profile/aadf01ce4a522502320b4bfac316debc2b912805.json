@@ -1,0 +1,402 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "雷武",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "雷武"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1971年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "leiwuhao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315190"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、先进表面处理、电镀、涂覆、缓蚀技术：恶劣环境中金属的腐蚀与防护，采用COMSOL仿真、VASP、MS模拟等理论手段系统研究表面工程中的相关机理。 2、电/光/磁传感界面的构建及其在环境安全和生命科学中的应用：主要涉及功能化纳米材料的制备，光/电/磁多维度传感材料的设计制备、免疫侧流层析的构建及其应用，多功能、多信号输出模式传感器件的设计。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "纳米材料的结构设计、制备及其在环境、能源及分析中的应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "(1) 2016.6-至今, 南京理工大学, 化工学院, 研究员"
+        ],
+        [
+          "(2) 2004.4-2016.5, 南京理工大学, 化工学院, 副研究员"
+        ],
+        [
+          "(3) 1998.11-2004.3, 南京理工大学, 化工学院, 助理研究员"
+        ],
+        [
+          "(4) 1993.8-1998.10, 南京理工大学, 化工学院, 助教"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "(1) 2001.9–2006.7, 南京理工大学, 应用化学, 博士, 导师: 陆路德"
+        ],
+        [
+          "(2) 1995.9–1998.3, 南京理工大学, 物理化学, 硕士, 导师: 陈民生"
+        ],
+        [
+          "(3) 1989.9–1993.7, 南京工业大学, 化机, 学士, 导师: 赵英凯"
+        ],
+        [
+          "(4) 2002.9-2004.9 德国雷根斯堡大学分析化学研究所留学期间，师从国际荧光领域的知名专家Prof. Otto Wolfbeis教授"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "获中国石油和化学工业联合会科技进步三等奖2项（排名第二）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表SCI论文160余篇，引用4000余次，近年来部分代表性论文情况："
+        ],
+        [
+          "Zongdeng Wu, Boyuan Liu, Haiyan Jing, Haiwen Gao, Bin He, Xifeng Xia, Wu Lei*, Qingli Hao*, Porous carbon framework decorated with carbon nanotubes encapsulating cobalt phosphide for efficient overall water splitting, Journal of Colloid and Interface Science 629 (2023) 22-32. (SCI)"
+        ],
+        [
+          "Fubin Pei, Shasha Feng, Yuehua Zhang, Yi Wu, Chenglong Chen, Yue Sun, Zihao Xie, Qingli Hao, Yang Cao, Zhaoyang Tong*, Wu Lei*, A photoelectrochemical immunosensor based on Z-scheme CdS composite heterojunction for aflatoxin B1, Biosens. Bioelectron. 214 (2022) 114500. (SCI)"
+        ],
+        [
+          "Shasha Feng, Wei Hu, Fubin Pei, Zhiwei Liu, Bin Du, Xihui Mu, Bing Liu, Qingli Hao, Wu Lei*, Zhaoyang Tong*. A Highly Sensitive Fluorescence and Screen-Printed Electrodes—Electrochemiluminescence Immunosensor for Ricin Detection Based on CdSe/ZnS QDs with Dual Signal. Toxins 2022, 14, 710."
+        ],
+        [
+          "Yi Wu, Keren Lu, Fubin Pei, Yanghao Yan, Shasha Feng, Qingli Hao, Mingzhu Xia*, Wu Lei*, Construction of g-C3N4/Au/NH2-UiO-66 Z-scheme heterojunction for label-free photoelectrochemical recognition of D-penicillamine, Talanta 248 (2022) 123617. (SCI)"
+        ],
+        [
+          "Zihao Xie, Shasha Feng, Fubin Pei, Mingzhu Xia, Qingli Hao, Bing Liu, Zhaoyang Tong, Jiang Wang, Wu Lei*, Xihui Mu*, Magnetic/fluorescent dual-modal lateral flow immunoassay based on multifunctional nanobeads for rapid and accurate SARS-CoV-2 nucleocapsid protein detection, Anal. Chim. Acta 1233 (2022) 340486. (SCI)"
+        ],
+        [
+          "Shasha Feng, Jingjing Lv, Fubin Pei, Yi Wu, Qingli Hao, Zhaoyang Tong*, Wu Lei*, Guangyu He, One-pot synthesis of BN-CDs fluorescent probe for determination of FOX-7, Optical Materials 124 (2022) 112019. (SCI)"
+        ],
+        [
+          "Fubin Pei, Yi Wu, Shasha Feng, Hualai Wang, Guangyu He, Qingli Hao, Wu Lei*, Palladium Nanoparticle-Modified Carbon Spheres @ Molybdenum Disulfide Core-Shell Composite for Electrochemically Detecting Quercetin, Chemosensors 10(2) (2022) 56. (SCI)"
+        ],
+        [
+          "Longgang Lu, Bin Zhang, Juanjuan Song, Haiwen Gao, Zongdeng Wu, Honglong Shen, Yujunwen Li, Wu Lei *, Qingli Hao*, Synthesis of MnO-Sn cubes embedding in nitrogen-doped carbon nanofibers with high lithium-ion storage performance, Nanotechnology 33(11) (2022) 115403. (SCI)"
+        ],
+        [
+          "Yi Wu, Shuai Mao, Chun Liu, Fubin Pei, Fengyun Wang, Qingli Hao, Mingzhu Xia*, Wu Lei*, Enhanced degradation of chloramphenicol through peroxymonosulfate and visible light over Z-scheme Photocatalysts: Synergetic performance and mechanism insights, Journal of Colloid and Interface Science 608 (2022) 322-333. (SCI)"
+        ],
+        [
+          "Chenglong Chen, Shaopeng Li, Peter H. L. Notten, Yuehua Zhang, Qingli Hao*, Xiaogang Zhang*, Wu Lei*, 3D Printed Lithium-Metal Full Batteries Based on a High-Performance Three-Dimensional Anode Current Collector, ACS Appl. Mater. Interfaces 13(21) (2021) 24785-24794. (SCI)"
+        ],
+        [
+          "Anzhou Yang, Qiuzi Huang, Ziqi Wei, Zehan Yu, Meifeng Cui, Wu Lei*, Yawen Tang*, Xiaoyu Qiu* l-Lysine derived fabrication of Cu@Ni core-satellite nanoassemblies as efficient non-Pt catalysts for the methanol oxidation reaction, Crystengcomm 24(36) (2022) 6400-6407. (SCI)"
+        ],
+        [
+          "Jia Yu, Haiyan Jing, Peng Zhao, Keren Lu, Juanjuan Song, Zongdeng Wu, Haoxuan Wu, Boyuan Liu, Wu Lei*, Qingli Hao*, Defect-rich walnut-like copper-doped Ni(PO3)2 catalyst towards ammonia borane electrooxidation reaction with high performance, Journal of Materials Chemistry A 10(4) (2022) 2035-2044. (SCI)"
+        ],
+        [
+          "Zongdeng Wu, Jia Yu, Ke Wu, Juanjuan Song, Haiwen Gao, Honglong Shen, Xifeng Xia, Wu Lei*, Qingli Hao*, Ultrafine CuS anchored on nitrogen and sulfur Co-doped graphene for selective CO2 electroreduction to formate, Applied Surface Science 575 (2022) 151796. (SCI)"
+        ],
+        [
+          "Fubin Pei, Shasha Feng, Yi Wu, Xuchu Lv, Hualai Wang, Shen-Ming Chen, Qingli Hao, Yang Cao, Wu Lei *, Zhaoyang Tong*, Label-free photoelectrochemical immunosensor for aflatoxin B1 detection based on the Z-scheme heterojunction of g-C3N4/Au/WO3, Biosens. Bioelectron. 189 (2021) 113373. (SCI)"
+        ],
+        [
+          "Zongdeng Wu, Haitao Ye, Bin Zhang, Juanjuan Song, Yang Wang, Di Yao， Chengxin Wang, Xifeng Xia, Wu Lei*, Qingli Hao*, CuCo2O4 Hollow Microspheres with Graphene Composite Targeting Superior Lithium-Ion Storage, Langmuir 37(28) (2021) 8426-8434."
+        ],
+        [
+          "Yu Ouyang, Bin Zhang, Chengxin Wang, Xifeng Xia, Wu Lei*, Qingli Hao*, Bimetallic metal-organic framework derived porous NiCo2S4 nanosheets arrays as binder-free electrode for hybrid supercapacitor, Applied Surface Science 542 (2021) 148621. (SCI)"
+        ],
+        [
+          "Keerthika Devi Ramadhass, Muthusankar Ganesan, Tse-Wei Chen, Shen-Ming Chen*, Qingli Hao, Wu Lei*, Gopalakrishnan Gopu, Porous-coral-like cerium doped tungsten oxide/graphene oxide micro balls: A robust electrochemical sensing platform for the detection of antibiotic residue, Colloids and Surfaces A-Physicochemical and Engineering Aspects 628 (2021) 127275. (SCI)"
+        ],
+        [
+          "Bin Zhang, Yang Wang, Honglong Shen, Juanjuan Song, Haiwen Gao, Xiaoqiang Yang, Jia Yu, Zongdeng Wu, Wu Lei*, Qingli Hao*, Hollow Porous CoSnOx Nanocubes Encapsulated in One-Dimensional N-Doped Carbon Nanofibers as Anode Material for High-Performance Lithium Storage, ACS Appl. Mater. Interfaces 13(1) (2021) 660-670. (SCI)"
+        ],
+        [
+          "Di Yao, Zongdeng Wu, Juanjuan Song, Li Cai, Yu Ouyang, Wu Lei*, Sanjay Mathur*, Fengqin Wu, Qingli Hao*, Oxygen Vacancy Modulated LiMnxOy@C Three-Dimensional Nanosheet Arrays on Nickel Foam for Lithium-Ion Capacitor with High Performance, Acs Applied Energy Materials 3(5) (2020) 4840-4851. (SCI)"
+        ],
+        [
+          "Yi Wu, Yuting Wu, Xuchu Lv, Wu Lei*, Yong Ding, Chenglong Chen, Jingjing Lv, Shasha Feng, Shen-Ming Chen*, Qingli Hao, A sensitive sensing platform for acetaminophen based on palladium and multi-walled carbon nanotube composites and electrochemical detection mechanism, Materials Chemistry and Physics 239 (2020) 121977. (SCI)"
+        ],
+        [
+          "Sadaf Mutahir, Chengxin Wang, Juanjuan Song, Liang Wang, Wu Lei*, Xinyan Jiao, Muhammad Asim Khan, Baojing Zhou, Qin Zhong, Qingli Hao*, Pristine Co(BDC)TED0.5 a pillared-layer biligand cobalt based metal organic framework as improved anode material for lithium-ion batteries, Appl. Mater. Today 21 (2020) 100813. (SCI)"
+        ],
+        [
+          "Xuchu Lv, Fubin Pei, Shasha Feng, Yi Wu, Shen-Ming Chen*, Qingli Han*, Wu Lei*, Facile Synthesis of Protonated Carbon Nitride/Ti3C2Tx Nanocomposite for Simultaneous Detection of Pb2+ and Cd2+, Journal of the Electrochemical Society 167(6) (2020) 067509. (SCI)"
+        ],
+        [
+          "Chenglong Chen, Jiangmin Jiang, Wenjie He, Wu Lei*, Qingli Hao*, Xiaogang Zhang*, 3D Printed High-Loading Lithium-Sulfur Battery Toward Wearable Energy Storage, Advanced Functional Materials 30(10) (2020) 1909469. (SCI)"
+        ],
+        [
+          "Chengxin Wang, Sadaf Mutahir*, Liang Wang, Wu Lei*, Xifeng Xia, Xinyan Jiao, Qingli Hao *, Hierarchical MOF-derived layered Fe3O4 QDs@C imbedded on graphene sheets as a high-performance anode for Lithium-ion storage, Applied Surface Science 509 (2020) 144882. (SCI)"
+        ],
+        [
+          "Anzhou Yang, Keying Su, Shangzhi Wang, Yingzi Wang, Xiaoyu Qiu*, Wu Lei*, Tang Yawen, Self-stabilization of zero-dimensional PdIr nanoalloys at two-dimensional manner for boosting their OER and HER performance, Applied Surface Science 510 (2020) 145408. (SCI)"
+        ],
+        [
+          "Chenglong Chen, Xuchu Lv, Wu Lei*, Yi Wu, Shasha Feng, Yong Ding, Jingjing Lv, Qingli Hao, Shen-Ming Chen*, Amoxicillin on polyglutamic acid composite three-dimensional graphene modified electrode: Reaction mechanism of amoxicillin insights by computational simulations, Anal. Chim. Acta 1073 (2019) 22-29. (SCI)"
+        ],
+        [
+          "Yong Ding, Shasha Feng, Muhammad Asim Khan, Jingjig Lv, Shen-Ming Chen*, Qingli Hao, Wu Lei*, Highly sensitivity electrochemical sensor based on ErGO/MWCNTs nanohybrid for 2,4-dinitroanisole electroanalysis, Microchem J. 151 (2019) 104226. (SCI)"
+        ],
+        [
+          "Cheng Zhang, Liang Wang, Wu Lei*, Yuting Wu, Caiwei Li, Muhammad Asim Khan, Yu Ouyang, Xinyan Jiao, Haitao Ye, Sadaf Mutahir, Qingli Hao*. Achieving quick charge/discharge rate of 3.0 V s−1 by 2D titanium carbide (MXene) via N-doped carbon intercalation, Materials Letters, 2019, 234: 21-25."
+        ],
+        [
+          "Xinyan Jiao, Qingli Hao*, Xifeng Xia, Di Yao, Yu Ouyang, Wu Lei*. Boosting long-cycle-life energy storage with holey graphene supported TiNb2O7 network nanostructure for lithium ion hybrid supercapacitors, Journal of Power Sources, 2018, 403: 66-75."
+        ],
+        [
+          "Lei Lu, Jiawei Fan, Wu Lei*, Yu Ouyang, Di Yao, Xifeng Xia, Qingli Hao*. Multiple Metal (Cu, Mn, Fe) Centered Species Simultaneously Combined Nitrogen‐doped Graphene as an Electrocatalyst for Oxygen Reduction in Alkaline and Neutral Solutions. ChemCatChem, 2018, 10(11): 2471-2480."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《现代大学化学》 化学工业出版社978-7-122-06258-1"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "近年来部分获得授权专利情况："
+        ],
+        [
+          "一种磷镍化学镀老化液的再生处理方法202211062798.3 2022/08/31"
+        ],
+        [
+          "一种3D打印三维负极的方法CN202011310242.2020/11/20"
+        ],
+        [
+          "LiMn_xO_y@C三维纳米片阵列、制备方法及其应用CN201911156111.0 2019/11/22"
+        ],
+        [
+          "科琴黑/NiCo2O4混合超级电容器电极材料的制备方法CN201911156085.1 2019/11/22"
+        ],
+        [
+          "泡沫镍上自生长双金属MOF及其衍生物电极材料CN201911153485.7 2019/11/22"
+        ],
+        [
+          "一种循环水膦系缓蚀阻垢剂零磷排放处理工艺CN201911118694.8 2019/11/15"
+        ],
+        [
+          "Fe掺杂Co1.11Te2@NCNTFs纳米复合材料及其制备方法2019109933562 2019/10/18"
+        ],
+        [
+          "羟基乙叉二膦酸/羟基磷灰石有机无机杂化复合材料及其制备方法CN201910800481.7 2019/08/28"
+        ],
+        [
+          "纳米结构LiNbO3/石墨烯电极材料及其制备方法和应用CN 201910604834.6 2019/07/05"
+        ],
+        [
+          "一种空心Ni2P/Co2P/Fe2P纳米复合电催化剂的制备方法CN 201910656815.8 2019/07/19"
+        ],
+        [
+          "功能石墨烯/蒙脱土/硼酸镧复合材料润滑油添加剂CN 201910651015.7 2019/07/18"
+        ],
+        [
+          "石墨烯/硼酸镧/高岭土复合材料润滑油添加剂CN 201910651029.9 2019/07/18"
+        ],
+        [
+          "一种功能润滑油添加剂及其制备方法和应用CN 201910650989.3 2019/07/18"
+        ],
+        [
+          "一种功能石墨烯/蒙脱土/改性硫化钼润滑油添加剂CN 201910650394.8 2019/07/18"
+        ],
+        [
+          "一种蒙脱土-氮化钛-功能石墨烯复合材料润滑油添加剂 CN 201910650389.7 2019/07/18"
+        ],
+        [
+          "石墨烯/钴基配合物锂电负极材料及其制备方法CN 201910428897.0 2019/05/22"
+        ],
+        [
+          "一种邻菲罗啉钙配离子改性膨润土的制备方法ZL201510407934.1 2019/04/16"
+        ],
+        [
+          "用于锂离子电池的Co2(BDC)2(ted) 负极材料CN 201910076404.1 2019/01/26"
+        ],
+        [
+          "3-羟基-2-苯基丙酸的合成方法CN201810543256.5 2018/05/31"
+        ],
+        [
+          "凹凸棒/氮掺杂石墨烯修饰玻碳电极及其制备方法和应用201810530244.9 2018/5/29"
+        ],
+        [
+          "(PANI/RGO)n/Hemin修饰电极及其对过氧化氢的电化学检测方法201410552642.2 2018/9/4"
+        ],
+        [
+          "一种NiCo2S4超级电容器材料及其制备方法201610035794.4 2018/4/20"
+        ],
+        [
+          "一种聚吡咯/氢氧化镍/泡沫镍一体化电极及其制备方法201710161635.3 2018/5/18"
+        ],
+        [
+          "微波辅助法合成的Hemin-石墨烯/聚（3,4-乙撑二氧噻吩）三元复合物的应用201410133311.5 2016/1/5"
+        ],
+        [
+          "一种从煤焦油中提纯异喹啉的方法201310643798.7 2016/5/23"
+        ],
+        [
+          "一种PEDOT/GO/GCE电极对药物对乙酰氨基酚的电化学检测方法201310584763.0 2016/3/29"
+        ],
+        [
+          "一种用于农药吡虫啉快速检测的电化学方法201310401644.7 2016/10/12"
+        ],
+        [
+          "过氧化PEDOT/GO修饰电极及其对农药吡虫啉的电化学检测方法201310401634.3 2017/6/16"
+        ],
+        [
+          "聚（9-芴甲醇）及其对农药吡虫啉的检测方法201310419732.X 2016/10/26"
+        ],
+        [
+          "P3MT/GE修饰玻碳电极以及在检测药物扑热息痛的应用201310401982.0 2015/12/2"
+        ],
+        [
+          "P3MT/N-GE修饰玻碳电极以及在检测农药辛硫磷的应用201310402047.6 2015/11/6"
+        ],
+        [
+          "基于PPy/RGO修饰玻碳电极对农药吡虫啉的电化学检测方法201310402107.4 2015/5/14"
+        ],
+        [
+          "一种聚咔唑修饰电极及其对炸药黑索金的检测方法201310584406.4 2015/11/5"
+        ],
+        [
+          "硼掺杂石墨烯-聚苯胺纳米复合物及其制备方法201310149975.6 2015/7/1"
+        ],
+        [
+          "一种含木质素磺酸盐的无磷缓蚀阻垢剂及其应用201310375136.6 2015/7/1"
+        ],
+        [
+          "含苯并咪唑高温铜缓蚀剂及其制备方法201310371878.1 2015/7/1"
+        ],
+        [
+          "一种适用于工业循环冷却水的无磷复合缓蚀阻垢剂201310401633.9 2015/5/13"
+        ],
+        [
+          "奥美拉唑中间体生产废水的一种处理方法201310419734.9 2015/3/11"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "团队自2000年成立以来，毕业的博/硕士已达300余人，他们为师弟师妹的就业及发展提供了非常好的机会。多名博士生、硕士生获得“研究生国家奖学金”，工程硕士获得“工程硕士实习实践优秀成果获得者”称号。研究生多次成功申请获批各个层次的科研创新工程项目。另外，指导学生参加各种类型的科技创新竞赛，取得了满意的成绩。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年4月28日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPknrVUQ-3KE2Jj7i0wc5sgxdKs20htjeQ8",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Xh3WnFTVnGA5vYMFTE4Y0Q==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

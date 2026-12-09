@@ -1,0 +1,213 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "樊振宏",
+  "yxsh": "132",
+  "college": "集成电路学院（微电子学院）",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "樊振宏"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1978年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏靖江"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国民主同盟盟员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhfan@mail.njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315845"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "集成电路学院（微电子学院）"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.计算电磁学及电磁仿真软件 2.电磁散射与辐射： 3.现代天线设计、优化与分析技术 4.微波/毫米波/射频系统的分析与设计 5.微波成像和目标电磁特性及识别"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "“青蓝工程”优秀青年骨干教师；"
+        ],
+        [
+          "江苏省“六大人才高峰”高层次人才计划；"
+        ],
+        [
+          "团队协同, 致力研究生创新能力培养，江苏省研究生培养模式改革改革成果一等奖，2015 (排第3）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "已发表的论文："
+        ],
+        [
+          "[1] 樊振宏， 刘志伟，丁大志，陈如山. Preconditioning matrix interpolation technique for fast analysis of scattering over broad frequency band. IEEE Trans. on Antennas and Propagation 58(7): 2484 - 2487, 2010."
+        ],
+        [
+          "[2] 樊振宏，陈明，陈如山，丁大志. An efficient Parallel FE-BI Algorithm for Large-scale Scattering Problems. The Applied Computational Electromagnetics Society Journal. 26(10):831-840,2011."
+        ],
+        [
+          "[3] 樊振宏, Z. Jiang, R. Chen, T. Wan, K. Zhu. Efficient version of multilevel compressed block decomposition for finite-element-based analysis of electromagnetic problems. IET Microwaves, Antennas & Propagation, 6 （5）: 527 – 532，2012."
+        ],
+        [
+          "[4] 樊振宏, 陈如山, 陈华,丁大志. Weak form nonuniform fast Fourier transform method solving volume integral equations. PIER 89: 275-289, 2009."
+        ],
+        [
+          "[5] 樊振宏, 刘金权, 胡云琴, 陈如山. 有耗半空间上方导体目标电磁散射的多层快速多极子算法, 计算物理 27(1):95-100, 2010."
+        ],
+        [
+          "[6] 樊振宏, 陈明, 汪书娜, 陈如山, 杜彪, 梁赞明. 有限周期频率选择面的电磁特性分析, 电波科学学报 24(4): 724-728, 2009."
+        ],
+        [
+          "[7] 樊振宏, 朱剑, 曹海平,陈如山. 复杂媒质电磁散射特性的有限元-边界元方法分析 . 电波科学学报, 24(3), pp 452-456, 2009."
+        ],
+        [
+          "[8] 樊振宏,丁大志, 陈如山. 多层快速多极子技术分析微带天线.电波科学学报 23(2):235-238, 2008."
+        ],
+        [
+          "[9] 樊振宏, 丁大志, 陈如山. The Efficient Analysis of Electromagnetic Scattering from Composite Structures Using Hybrid CFIE-IEFIE. PIER B 10(131-143): 2008."
+        ],
+        [
+          "[10] 樊振宏, 陈如山. Combining Pseudospectral Discretization with Method of Lines in Full-Wave Analysis of Cylindrical Microstrip. PIER Letters 5: 109-121, 2008."
+        ],
+        [
+          "[11] 庄伟,樊振宏(通信作者),胡云琴. Adaptive integral method combined with the loose GMRES algorithm for planar structures analysis. International Journal of RF and Microwave Computer-Aided Engineering 19(1):24-32, 2009."
+        ],
+        [
+          "获得的专利： 1. XXX加载电磁波吸收材料 2. XXX电磁波吸收材料 3. 微带缝耦合半球形双层介质谐振器天线 4. 同轴线激励的宽带通信折叠缝天线 5. 3G双极化移动通信基站天线 6. 3G移动通信基站天线用微带功分器"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "丁大志,陈如山,樊振宏. 电磁分析中的低秩压缩分解方法. 科学出版社.2019."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权专利："
+        ],
+        [
+          "1) 陈如山; 樊振宏; 丁大志; 许浩; 盛亦军. 无条件稳定和有条件稳定混合的时域谱元电磁分析方法.ZL104951580B. 2019.03.29"
+        ],
+        [
+          "2) 陈如山; 樊振宏; 丁大志. 雷电脉冲下碳纤维材料飞行目标内的电磁分布预估方法.中国发明专利. ZL201310714758.7 2018"
+        ],
+        [
+          "3) 陈如山; 樊振宏; 丁大志; 苏婷. 复杂多目标电磁散射的多次旋转等效仿真方法. 中国发明专利. ZL201310666685.9 2018"
+        ],
+        [
+          "4) 樊振宏; 胡帅帅; 陈如山; 丁大志; 王珂琛。 快速分析非均匀目标电磁散射特性的有限元边界积分方法。发明专利. ZL201510251514.9. 2020.06.19"
+        ],
+        [
+          "5) 樊振宏; 陈如山; 丁大志; 顾鹏飞.一种加速分析介质目标电磁散射特性的复点源求解方法. 发明专利. ZL106294898B. 2020.04.10"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "研究生课程："
+        ],
+        [
+          "计算电磁学；"
+        ],
+        [
+          "天线理论与技术;"
+        ],
+        [
+          "高等电磁场理论。"
+        ],
+        [
+          "本课程课程："
+        ],
+        [
+          "天线与电波传播"
+        ],
+        [
+          "电磁场与电磁波。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年7月29日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=eiv55bvgp0f5xfzhA-4M3A==&yxsh=VjcQ6IqvBH8=&zydm=r0XVbgt5k90="
+}

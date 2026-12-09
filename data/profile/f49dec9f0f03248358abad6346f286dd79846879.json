@@ -1,0 +1,356 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "曾志勇",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "曾志勇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1984年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "福建三明市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhiyong.zeng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "18061291350(非微信号)"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1，深度学习驱动的智能控制策略研究； 2，机器人与无人机高可靠功率变换器研究； 3，电力电子在电力系统中的应用(光伏、风电等并网发电技术以及多电平变换器优化与控制)； 4，非侵入式神经电磁调控技术(脑机接口)； 课题组经费充足，科研设施齐备， 每年招收博士1名、硕士2-4名（同时招收电气工程和控制工程的学术型与专业型硕士）。 欢迎自动化、电气、计算机等学科背景的同学 ，尤其欢迎对硬件开发与装置控制有浓厚兴趣的同学加入。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.03 - 至今 教授，南京理工大学，自动化学院"
+        ],
+        [
+          "2016.10 - 2021.02 博士后，美国杜克大学"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010.09 - 2016.06 博士，浙江大学，导师：赵荣祥教授"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家级(海外)青年人才"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国际电工学会储能专委会委员"
+        ],
+        [
+          "江苏省脑机接口标准化技术委员会委员"
+        ],
+        [
+          "江苏省智能医学工程学会脑机接口专委会委员"
+        ],
+        [
+          "江苏省脑机接口研究院学术委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家级(海外)青年人才项目“多维参数可编程脉冲功率系统及控制技术”，300万，主持"
+        ],
+        [
+          "国家自然科学基金面上项目 “基于路径规划的并联型多电平变换器开关时序优化统一理论研究”， 50万，主持"
+        ],
+        [
+          "江苏省人民医院“揭榜挂帅”项目 “面向临床神经精准干预的下一代可编程磁刺激系统平台研制”，150万，主持"
+        ],
+        [
+          "南京理工大学高层次人才专项“多维参数可控的经颅磁刺激仪器研制”， 150万，主持"
+        ],
+        [
+          "高新技术企业横向 “多并联交流器小型化高功率密度技术研究”， 128万，主持"
+        ],
+        [
+          "江苏省前沿技术研发计划“缺血性脑血管病的全域全周期精准防治关键技术研究”， 800万，课题二负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一作者身份发表SCI期刊论文20余篇，其中学科顶级期刊论文如下:"
+        ],
+        [
+          "1. Zhiyong Zeng, W. Huang, Y. Tong and S. M. Goetz, \"A Unified Method for Suppressing Both Zero-Sequence and Intraphase Circulating Currents in Two-Parallel Three-Phase Power Converters,\" in IEEE Transactions on Power Electronics, vol. 41, no. 6, pp. 8786-8802, June 2026. (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "2. Zhiyong Zeng, Y. Tong and Stefan M Gotez, \"A General Low-Frequency Zero-Sequence Circulating Current Suppression Approach for Coordinated PWM Schemes in Two-Parallel Three-Phase Two-Level Power Converters,\" IEEE Transactions on Power Electronics, vol. 41, no. 1, pp.371-384, Jan. 2026. (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "3. Zhiyong Zeng, Chong Zhu and Stefan M Gotez, \"Fault-Tolerant Multiparallel Three-Phase Two-Level Converters With Adaptive Hardware Reconfiguration,\" IEEE Transactions on Power Electronics, vol. 39, no. 4, pp. 3925-3930, Apr. 2024. (入选ESI高被引论文，前1%） (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "4. Zhiyong Zeng and Stefan M Gotez, \"A General Modeling and Analysis of Impacts of Unbalanced Inductance on PWM Schemes for Two-Parallel Interleaved Power Converters,\" IEEE Transactions on Power Electronics, vol. 39, no. 10, pp. 12235-12248, Oct. 2024. (入选ESI热点论文，前0.1%） (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "5. Zhiyong Zeng and Stefan M Gotez, \"A General Interchanged Interleaving Carriers for Eliminating DC/Low-Frequency Circulating Currents in Multiparallel Three-Phase Power Converters,\" IEEE Transactions on Power Electronics, vol. 39, no. 10, pp. 12323-12335, Oct. 2024. (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "6. Zhiyong Zeng, Lari M Koponen, Rena Hamdan, Zhongxi Li, Stefan M Gotez and Angel V Peterchev, \"Modular multilevel TMS device with wide output range and ultrabrief pulse capability for sound reduction\", Journal of Neural Engineering, vol. 19, no.2, pp. 1-16. Mar. 2022. (入选ESI高被引论文，前1%） (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "7. Zhiyong Zeng, Zhongxi Li and Stefan M Gotez, \"Optimal Discontinuous Space Vector PWM for Zero-Sequence-Circulating Current Reduction in Two Paralleled Three-Phase Two-Level Converter,\" IEEE Transactions on Industrial Electronics. vol. 68, no. 2, pp. 1252-1262, Feb. 2021. (入选ESI高被引论文，前1%）学科顶级期刊，中科院一区)"
+        ],
+        [
+          "8. Zhiyong Zeng, Zhongxi Li and Stefan M Gotez, \"Line Current Ripple Minimization PWM Strategy with Reduced Zero-Sequence Circulating Current for Two Parallel Interleaved Three-Phase Converters,\" IEEE Transactions on Power Electronics. vol. 35, no. 7, pp. 6931 - 6943. Jul. 2020. (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "9. Zhiyong Zeng, Zhongxi Li and Stefan M Gotez, \"A High Performance Interleaved Discontinuous PWM Strategy for Two Parallel Three-Phase Converter,\" IEEE Transactions on Power Electronics. vol. 35, no. 12, pp. 13042-13052, Dec. 2020. (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "10. Zhiyong Zeng, Chong Zhu and Xiaoliang Jin et al. \"Hybrid Space Vector Modulation Strategy for Torque Ripple Minimization in Three-Phase Four-Switch Inverter-Fed PMSM Drives,\" IEEE Transactions on Industrial Electronics. vol. 64, no. 3, pp. 2122 - 2134. Mar. 2017. (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "11. Zhiyong Zeng, Weiyi Zheng, and Rongxiang Zhao, \"Performance Analysis of the Zero-Voltage Vector Distribution in Three-Phase Four-Switch Converter Using a Space Vector Approach,\" IEEE Transactions on Power Electronics. vol. 32, no. 1, pp 260-273. Jan. 2017. (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "12. Zhiyong Zeng, Weiyi Zheng, and Rongxiang Zhao et al. \"The Comprehensive Design and Optimization of the Post-Fault Grid-Connected Three-Phase PWM Rectifier,\" IEEE Transactions on Industrial Electronics. vol. 63, no. 3, pp. 1629-1642, Mar. 2016. (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "13. Zhiyong Zeng, Weiyi Zheng, and Rongxiang Zhao. \"Space-Vector-Based Hybrid PWM Strategy for Reduced DC-Link Capacitor Current Stress in the Postfault Grid-Connected Three-Phase Rectifier,\" IEEE Transactions on Industrial Electronics. vol. 63, no. 8, pp. 4989 - 5000. Aug. 2016. (学科顶级期刊，中科院一区)"
+        ],
+        [
+          "14. Zhiyong Zeng, Weiyi Zheng, and Rongxiang Zhao et al. \"Modeling, Modulation, and Control of the Three-Phase Four-Switch PWM Rectifier Under Balanced Voltage,\" IEEE Transactions on Power Electronics. vol. 31, no. 7, pp. 4892 - 4905. Jul. 2016. (学科顶级期刊，中科院一区)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "以第一发明人获授权专利10项，其中PCT国际专利2项(美国专利)："
+        ],
+        [
+          "[1] Carrier Reconstruction Method for Eliminating DC and Low-Frequency Circulating Currents in Multi-Parallel Converters , (美国专利), 专利号：US 12,374,986B1，授权公告日：2025.7.29"
+        ],
+        [
+          "[2] Single Vector-Based Finite Control Set Model Predictive Control Method of Two Parallel Power Converters, (美国专利), 专利号：US11848624，授权公告日：2023.12.19"
+        ],
+        [
+          "[3]基于冗余单元的三相多并联变流器自适应故障容错拓扑结构, 专利号：ZL 2023 1 1583485.7，授权公告日：2025.9.16"
+        ],
+        [
+          "[4]基于多比例电感配置的多并联变流器拓扑, 专利号：ZL 2025 1 0991657.7，授权公告日：2025.7.18"
+        ],
+        [
+          "[5]针对两并联变流器单相环流抑制的最优开关时序设计和调制方法, 专利号：ZL 2025 1 1044805.0，授权公告日：2025.7.29"
+        ],
+        [
+          "[6]一种消除多并联变流器直流及低频环流的载波重构方法, 专利号：ZL202410115777.6，授权公告日：2024.7.23"
+        ],
+        [
+          "[7]一种两并联变流器的开关时序优化设计及其载波调制方法, 专利号：ZL202310738308.5，授权公告日：2023.12.1"
+        ],
+        [
+          "[8]基于路径规划的并联型多电平变换器开关时序统一构造方法, 专利号：ZL 202210885407.1，授权公告日：2023.4.21"
+        ],
+        [
+          "[9]一种基于深度学习的变流器输出频谱定制方法, 专利号：ZL 202210443343.X，授权公告日：2023.2.14"
+        ],
+        [
+          "[10]基于有限集单矢量的两并联功率变流器模型预测控制方法, 专利号：ZL202210443341.0，授权公告日：2022.10.28"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲本科生课程《信号与系统》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "博士研究生："
+        ],
+        [
+          "* * 阳 2026级硕博连读 控制科学与工程"
+        ],
+        [
+          "* * 圆 2025级硕博连读 控制科学与工程"
+        ],
+        [
+          "* * 原 2025级硕博连读 控制科学与工程"
+        ],
+        [
+          "* * 航 2025级硕博连读 控制科学与工程"
+        ],
+        [
+          "* * 静 2025级普博 控制科学与工程"
+        ],
+        [
+          "* * 萌 2025级普博 控制科学与工程"
+        ],
+        [
+          "* * 蔚 2025级普博(春季) 电子信息"
+        ],
+        [
+          "* * 楷 2023级普博 控制科学与工程"
+        ],
+        [
+          "硕士研究生："
+        ],
+        [
+          "* * 茜 2026级学硕 控制科学与工程"
+        ],
+        [
+          "* * 铭 2026级学硕 电气工程"
+        ],
+        [
+          "* * 萱 2026级学硕 电气工程"
+        ],
+        [
+          "* * 鹄 2026级学硕 控制科学与工程"
+        ],
+        [
+          "* * 颖 2026级学硕 电气工程"
+        ],
+        [
+          "* * 鹏 2025级学硕 控制科学与工程"
+        ],
+        [
+          "* * 阳 2025级专硕 控制工程 (2026年组内硕博连读)"
+        ],
+        [
+          "* * 旭 2025级学硕 智能科学与技术"
+        ],
+        [
+          "* * 墨 2025级专硕 控制工程"
+        ],
+        [
+          "* * 原 2024级学硕 控制科学与工程 (2025年组内硕博连读)"
+        ],
+        [
+          "* * 瀚 2024级学硕 控制科学与工程"
+        ],
+        [
+          "* * 明 2024级专硕 电气工程"
+        ],
+        [
+          "* * 炜 2024级专硕 电气工程"
+        ],
+        [
+          "* * 野 2023级学硕 控制科学与工程 (毕业去向：中国电子科技集团第四十三研究所)"
+        ],
+        [
+          "* * 圆 2023级专硕 控制工程 (2025年组内硕博连读)"
+        ],
+        [
+          "* * 航 2023级专硕 电气工程 (2025年组内硕博连读)"
+        ],
+        [
+          "* * 煴 2023级专硕 电气工程 (毕业去向：国家电网江苏南通供电公司)"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月3日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPu9gkl3jDGcO8BcE1I42wYsdkIsXReBSVtmkncDhGX8",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=lQ0HQYfh2X!X0jFUpKOgrQ==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

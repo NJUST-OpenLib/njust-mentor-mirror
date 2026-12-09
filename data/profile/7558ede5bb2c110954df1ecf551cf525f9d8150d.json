@@ -1,0 +1,445 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "倪俊",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "倪俊"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "扬州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系副主任"
+        },
+        {
+          "label": "Email",
+          "value": "junnee@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "学科和专业：0802 机械工程、080201 机械制造及其自动化。 研究方向：数字化装配、流-热-固耦合优化分析、智能设计、检测与控制，制造业信息化方向。 工程应用领域：成形工艺装备、速冻设备、航空燃气涡轮、通用风机、CAD/CAE/CAM/PDM/ERP软件等。 技术专长： 具有结构强度与系统可靠性工程经验； 从事大尺寸雷达、锻压设备、速冻设备、航空涡轮、通用风机等工业领域流-热-固耦合分析、产品优化设计、装配仿真与精度控制、温度和位移测量与控制、故障分析与诊断、CAD/CAE/CAM/PDM/ERP软件研发等方面研究； 从事电磁热等多物理场驱动柔性机器人技术研究； 从事面向生产效率、装配精度和操作可达性的航管雷达、相控阵雷达等天线产品的多种铆接和焊接工艺过程控制技术研究。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.7-",
+          "南京理工大学",
+          "机械工程学院",
+          "副教授"
+        ],
+        [
+          "2016.6-2021.7",
+          "南京理工大学",
+          "机械工程学院",
+          "讲师"
+        ],
+        [
+          "2019.12-2020.12",
+          "艾伯塔大学",
+          "工学院机械工程系",
+          "访问学者"
+        ],
+        [
+          "2016.12-2020.7",
+          "南京理工大学、扬力集团",
+          "机械工程学院",
+          "博士后"
+        ],
+        [
+          "2009.4-2010.12",
+          "总参六十所",
+          "飞行器强度与系统可靠性室",
+          "助理工程师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011.2-2016.6",
+          "东南大学",
+          "机械工程学院",
+          "机械制造及其自动化",
+          "(数字化装配与信息化方向)",
+          "博士生"
+        ],
+        [
+          "2006.9-2009.4",
+          "西北工业大学",
+          "力学与土木建筑学院",
+          "工程力学系",
+          "固体力学",
+          "硕士生"
+        ],
+        [
+          "2002.9-2006.6",
+          "西北工业大学",
+          "工程力学系",
+          "工程力学",
+          "本科生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2021年",
+          "江苏省科学技术奖三等奖",
+          "数控高速精密冲压成套装备技术及其应用"
+        ],
+        [
+          "2020年",
+          "江苏省科学技术奖三等奖",
+          "高效精密热模锻智能化柔性生产线"
+        ],
+        [
+          "2018年",
+          "扬州市科学技术奖特等奖",
+          "高效大吨位精密热模锻关键技术及其智能化生产系统"
+        ],
+        [
+          "2018年4月",
+          "南通市科学技术进步奖二等奖",
+          "立式V型防波板罐式集装箱"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "受邀数字化装配成形等方向论文同行评议，主要期刊有：① IEEE Transactions on Industrial Informatics；②Bio-Design and Manufacturing；③Assembly Automation；④International Journal of Machine Tools and Manufacture；⑤ Energy；⑥ Journal of the Energy Institute；⑦ Reliability Engineering and System Safety；⑧ IEEE Transactions on Reliability；⑨ Nature Scientific Reports等。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持完成国家自然基金青年基金、中国博士后基金面上项目、科技委领域基金、技术成果转让项目；参与863计划先进制造技术项目、十二五先进制造预研、国家科技重大专项、省成果转化和重点研发项目、企业委托横向项目等。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表论文"
+        ],
+        [
+          "1. Jun Ni, Rui Liu, and Yu Sun. Multidisciplinary assessment of blade number and manufacturing parameters for the performance of centrifugal fans. Proc. IMechE Part A: Journal of Power and Energy, June 2021, Vol.235, Issue.4, pp. 766-782, (SCI WOS: 000571152600001). 风机设计与制造参数的多物理场评估方法。"
+        ],
+        [
+          "2. Jun Ni, Rui Liu, and Yu Sun. A Dynamic Dimensional Accumulation with Propagations of Part Mating Gaps for Series-parallel Assembly Operations. Proc. IMechE Part C: Journal of Mechanical Engineering Science, April 2021, Vol. 235, Issue. 8, pp. 1401-1417, (SCI WOS: 000552013400001). 一般结构件在装配过程中随着安装进度的变形动态回弹现象。"
+        ],
+        [
+          "3. Jun Ni, Rui Liu, and Yu Sun. Algorithm for Accumulating Part Mating Gaps to Evaluate Solid and Fluid Performances. Journal of Mechanical Design – Transactions of ASME, April 2021, 143(4): 043501, DOI: 10.1115/1.4047910. (SCI WOS: 000629088100012). 装配形状变化对产品多物理场性能的影响。"
+        ],
+        [
+          "4. Jun Ni, Wuxue Ding. Solid riveting process optimization for the reduction of key point distortions caused by locating. Assembly Automation, April 2019, Vol. 39, Issue. 1, pp.34-44. (SCI WOS:000466754800004) 零件定位误差所引起的装配体变形的铆接工艺补偿方法。"
+        ],
+        [
+          "5. Jun Ni, Wencheng Tang, Minghui Pan, Xiaoli Qiu, Yan Xing. Assembly sequence optimization for minimizing the riveting path and the overall dimensional error. Proc. IMechE Part B: Journal of Engineering Manufacture, February 2018, Vol. 232, Issue. 14, 2605-2615. (SCI WOS:000450340900014) 面向铆接路径和全局装配误差的装配序列优化方法。"
+        ],
+        [
+          "6. Jun Ni, Wen Cheng Tang, Yan Xing. Assembly process optimization for reducing the dimensional error of antenna assembly with abundant rivets. Journal of Intelligent Manufacturing, January 2018, Vol. 29, Issue.1, pp. 245-258. (SCI WOS:000419167400016). 数以千计铆接装配工艺优化方法。"
+        ],
+        [
+          "7. Jun Ni, Wen Cheng Tang, Yan Xing. Performance of reducing the dimensional error of an assembly by the rivet upsetting direction optimization. Proc. IMechE Part B: Journal of Engineering Manufacture, October 2017, Vol. 231, Issue.12, pp. 2133-2144. (SCI WOS:000411757000008). 铆钉镦粗方向优化。"
+        ],
+        [
+          "8. Jun Ni, Wen Cheng Tang, Yan Xing, Kecun Ben, Ming Li. A local-to-global dimensional error calculation framework for the riveted assembly using finite element analysis. Journal of Manufacturing Science and Engineering – Transactions of ASME, October 2015, Vol. 138, Issue. 3, pp. 031004-031004-13. (SCI WOS: 000369666000004). 铆接固有应变法。"
+        ],
+        [
+          "9. Jun Ni, Wen Cheng Tang, Yan Xing. Three-dimensional Precision Analysis with Rigid and Compliant Motions for Sheet Metal Assembly. International Journal of Advanced Manufacturing Technology. 2014, Vol.73, Issue.5, pp. 805-819. (SCI WOS: 000340420000021). 三维弹性装配精度计算方法。"
+        ],
+        [
+          "10. Jun Ni, Wen Cheng Tang, Yan Xing. A Simple Algebra for Fault Tree Analysis of Static and Dynamic Systems. IEEE Transactions on Reliability, December 2013, Vol. 62, Issue. 4, pp. 846-861 (SCI WOS: 000327953900010). 动静态系统故障分析方法。"
+        ],
+        [
+          "11. 倪俊，汤文成，幸研. 双弯曲反射面天线卧立转换尺寸偏差分析方法. 机械工程学报, 2015年9月, 第51卷, 第17期, 120-127. (EI Accession number: 20153901318456)."
+        ],
+        [
+          "12. 倪俊，虞跨海，岳珠峰. 基于可靠性的涡轮叶片双循环多学科设计优化. 航空动力学报，2009年9期, 2051-5056. (EI Accession number: 20094512421123)."
+        ],
+        [
+          "13. 倪俊，刘军，邵小军，岳珠峰. 反对称犬骨状连接试件的应力分析及寿命研究. 机械强度，2009年2期，293-296."
+        ],
+        [
+          "14. Rui Liu, Yu Sun, Jun Ni. Geometric deformation prediction of a centrifugal impeller considering welding distortion and fluid-structure interaction[J]. Journal of Manufacturing Processes, 27 April 2023, June, 96: 80-98. (SCI WOS:000990444400001) 气动载荷反作用力和焊接应变作用下的风机形变计算方法。"
+        ],
+        [
+          "15. Rui Liu, Yu Sun, Jun Ni. Prediction of distortion in a thin-plate structure with intermittent fillet joints using a local-to-global approach[J]. Journal of Manufacturing Processes, 3 June 2023, 99: 718-734. (SCI WOS:001011562900001) 电弧焊工艺仿真及薄壁件变形预测。"
+        ],
+        [
+          "16. Chong Chen, Yu Sun, Jun Ni. Optimization of flexible fixture layout using N-M principle. International Journal of Advanced Manufacturing Technology, June 1, 2018, v 96, n 9-12, p 4303-4311. (WOS:000432974100101)汽车内饰件修切机器人装夹布局设计方法。"
+        ],
+        [
+          "17. Ming-hui Pan, Wen-cheng Tang, Yan Xing, Jun Ni. The Clamping Position Optimization and Deformation Analysis for an Antenna Thin Wall Parts Assembly with ASA, MIGA and PSO Algorithm. International Journal of Precision Engineering and Manufacturing, 2017, 18(3): 345-357. (WOS:000396238700008)天线薄壁件布局优化方法对比研究。"
+        ],
+        [
+          "18. Ming-hui Pan, Wencheng Tang, Yan Xing, Jun Ni. Numerical simulation analysis for deformation deviation and experimental verification for an antenna thin-wall parts considering riveting assembly with finite element method [J]. Journal of Central South University, 2018, 25(1): 60–77. DOI: 10.1007/s11771-018-3717-8. (WOS:000426085200007)铆接部装变形计算与试验验证。"
+        ],
+        [
+          "19. 李明, 贲可存, 倪俊. 大型阵面天线装配工装的布局设计方法. 机械设计与研究. 2020年2月，第36卷，第1期，130-133."
+        ],
+        [
+          "20. 乔家鹏,幸研,倪俊. 天线铆接装配工艺优化系统研究与开发. 现代制造技术与装备, 2016 (6) :93-94."
+        ],
+        [
+          "21. 赵理金, 幸研, 仇晓黎, 贲可存, 倪俊. 天线装配工装定位优化设计. 机械工程与自动化, 2015年，第4期, 33-35."
+        ],
+        [
+          "22. Jiang Nianzhao, Ni Jun, Zhou Guangming, Zhang Xun, Dai Yong, Zhang Zhiqing. High cycle fatigue reliability analysis on rotor hub based on approximation technique. Transactions of Nanjing University of Aeronautics & Astronautics, 2013, Vol. 30, No. 4, pp.335-342. 旋翼安装座疲劳可靠性分析。"
+        ],
+        [
+          "23. 虞跨海，岳珠峰，杨茜，倪俊. 基于响应面的涡轮叶片冷却通道设计优化. 航空学报，2009年，第9期，1630-1634. (EI Accession number: 20094512438373)."
+        ],
+        [
+          "24. Jun Ni, Kai Wu, Yu Sun. Boolean algebra - based dimensional error accumulation in solid and fluid domain for turbines. ASME International Mechanical Engineering Congress and Exposition, November 11–14, 2019, Salt Lake City, Utah, USA, doi.org/ 10.1115/IMECE2019 -10231, (EI Accession number: 20200608124405). 基于逻辑代数的涡轮装配变形固流传递机制。"
+        ],
+        [
+          "25. Jun Ni, Chun Ping Cao, Yu Li. Effect of the tool temperature deviations on the stress distribution of a hot die forging tool for gear blanks. The 17th International Conference on Metal Forming (Metal Forming 2018). 6-19 September 2018, Toyohashi, Japan, Procedia Manufacturing 2018, vol. 15, pp. 451-458. 模具温度对热模锻结构应力和表面质量的影响。"
+        ],
+        [
+          "26. Jun Ni, Yu Sun, Wuxue Ding. Simulation and Experiment on the Dimensional Error for the Large-scale Assembly Linked by Abundant Solid Rivets. 2017 International Conference on Applied Mechanics and Mechanical Automation, Hong Kong on June 23-24, 2017, doi: 10.12783/dtetr/ amma2017/13345. (WOS:000426967800017)大尺寸铆接件装配误差仿真与试验研究。"
+        ],
+        [
+          "27. Jun Ni, Wen Cheng Tang, Yan Xing. Computer-Aided Production Control of Automobile Injection Molds Based on Process Perception. Advanced Materials Research, 2013, Vols. 655-657, pp. 1682-1686 (EI Accession number: 20130916062139). 基于过程感知的汽车注塑模具的计算机辅助生产控制方法。"
+        ],
+        [
+          "28. 倪俊，姜年朝，张逊，张志清，宋军，戴勇. 基于S-N曲线的桨叶安装座高周疲劳寿命计算. 第二十六届全国直升机年会论文. 2010, pp. 704-707."
+        ],
+        [
+          "29. 倪俊，姜年朝，宋军，戴勇，张逊. 多学科设计优化在无人机结构设计中的应用. 尖兵之翼:第3届中国无人机大会论文集. 航空工业出版社. 2010.6.1."
+        ],
+        [
+          "30. Rui Liu, Yu Sun, Jun Ni. Research on Flow and Heat Transfer Characteristics of Multiple Impinging Jets on a Moving Conveyor Belt. ASME International Mechanical Engineering Congress and Exposition, November 16–19, 2020, Virtual, Online, doi.org/10.1115/IMECE 2020-23272, (EI Accession number: 20210809975021) .流化床输送带气流与传热特性研究。"
+        ],
+        [
+          "31. Kuahai Yu, Jun Ni, Xi Yang, Zhufeng Yue. Uncertainty Propagation Analysis for Turbine Cooling Blade Multidisciplinary Design. Applied Mechanics and Materials, Vols. 26-28(2010) pp. 789-793. (EI Accession number: 20110213557297).涡轮冷却叶片多学科设计的不确定性传递分析。"
+        ],
+        [
+          "32. 潘明辉， 汤文成， 倪俊. 基于有限元的天线工装部件平面铣削加工变形仿真分析. 第七届全国机械工程博士论坛论文集, 75-81."
+        ],
+        [
+          "33. 倪俊，王禹，孙宇.《现代制造技术综合实验》研究生新课建设初探，教育现代化， 2021年，第8卷，第1期，78–81."
+        ],
+        [
+          "34. Han Zheng, Yu Sun, Jun Ni, WuXue Ding. Knowledge-guided particle swarm optimization of multi-link systems for cold and warm forging presses. The 20th International Conference on Metal Forming (Metal Forming 2024). 15-18 September 2018, Krakow, Poland, Materials Research Proceedings 44 (2024) 538-547. 知识引导的多连杆系统粒子群优化及其在冷温锻压机上的应用"
+        ],
+        [
+          "35. Jun Ni, Yu Sun, Yu Wang, Kai Wu. A customized design tool incorporating web and client functions for new mechanical presses. The 20th International Conference on Metal Forming (Metal Forming 2024). 15-18 September 2018, Krakow, Poland, Materials Research Proceedings 44 (2024) 558-568. 一款同时具备网页端与客户端功能的新型机械压力机定制化设计工具"
+        ],
+        [
+          "36. Ruoda Wang, Yu Sun, Jun Ni, Han Zheng. Identification of product definition patterns in mass customization by multi-information fusion weighted support vector machine. Engineering Application of Artificial intelligence, 2024, 137: 109253 基于多信息融合加权支持向量机的大规模定制中产品定义模式识别"
+        ],
+        [
+          "37. Ruoda Wang, Yu Sun, Jun Ni, Xuze Wu, Han Zheng. An improved case-based reasoning approach for mechanical design by enhancing the retrieval accuracy and leveraging the implicit knowledge. Advanced Engineering Informatics 2024, 60: 102374一种融合检索精度提升与隐性知识利用的机械设计改进型案例推理方法"
+        ],
+        [
+          "38. Qinsong Xing, Jun Ni, Yu Sun, Xuze Wu, Han Zheng. Hierarchical gradient-aware PINN for high-gradient thermo-hydrodynamic fields of sliding bearings [J]. International Communications in Heat and Mass Transfer, 2026, 176: 111381高梯度热流动力场的分层梯度感知PINN"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "专利"
+        ],
+        [
+          "1．孙宇; 查子延; 倪俊; 王禹; 武凯; 丁武学; 曹春平. 一种可自展开的微型螺旋桨无人机，发明专利号：202311741188.0."
+        ],
+        [
+          "2．孙宇; 查子延; 王禹; 倪俊; 武凯; 曹春平; 丁武学. 一种可自展开与限位的铰接装置，发明专利号：202311741185.7."
+        ],
+        [
+          "3． 孙宇; 刘睿; 倪俊; 王禹; 曹春平; 武凯; 丁武学. 一种电弧焊接结构构件力学性能的快速计算方法， 发明，申请日期2023.08.01，专利号ZL 202310960005.8."
+        ],
+        [
+          "4． 倪俊; 刘睿; 王禹; 武凯; 丁武学; 孙宇. 电弧焊接工艺二维固有应变库的创建方法， 发明，申请日期2023.08.01，专利号ZL 202310966307.6."
+        ],
+        [
+          "5． 丁武学; 王子毓; 倪俊; 孙宇. 一种温度场驱动的可折叠蠕动机器人及其驱动方法， 发明，申请日期2021.05.11，授权日期2023.03.31，专利号ZL 202110511455.X."
+        ],
+        [
+          "6． 倪俊;刘睿;王禹;武凯;孙宇;丁武学;曹春平. 一种装配关系表征与变形传递方法, 发明, 申请日期2021.7.28, ZL 202110856052.9，授权日期2025年3月13日"
+        ],
+        [
+          "7． 孙宇; 倪俊; 孙晓康; 王禹; 丁武学; 曹春平. 一种磁场驱动的轮式折纸机器人，南京理工大学，发明，申请日期2021.6.23, 授权日期2021.11.30，专利号ZL 202110697919.0."
+        ],
+        [
+          "8． 孙宇; 孙晓康; 王禹; 倪俊. 一种利用电磁场驱动的可折叠机器人，南京理工大学，发明, 申请日期2021.3.25, 授权日期2022.06.24，专利号ZL 202110317347.9"
+        ],
+        [
+          "9． 倪俊; 武凯; 孙宇; 丁武学; 曹春平; 刘睿. 一种离心叶轮的通用点焊工装, 发明, 授权日期2024 年02月04日, ZL201810178308.3"
+        ],
+        [
+          "10．曹春平; 倪俊; 李猛; 孙宇; 丁武学. 基于专家系统的压力机故障诊断系统，南京理工大学，发明，申请日期2017.06.30，授权日期2020.04.21，专利号ZL201710522387.0."
+        ],
+        [
+          "11．丁武学; 孙宇; 武凯; 倪俊; 曹春平. 一种齿轮齿条驱动双肘杆增力大吨位伺服压力机及其方法，南京理工大学，发明，申请日期2016.12.30，授权日期2019.04.16，专利号ZL201611255251.X."
+        ],
+        [
+          "12． 武凯; 孙宇; 王强; 倪俊. 一种同步控制机械手，南京理工大学，发明，申请日期2017.12.29，授权日期2020.12.04，专利号ZL201711482088.5."
+        ],
+        [
+          "13． 丁武学; 彭斌彬; 武凯; 倪俊; 孙宇. 直缝焊管三点弯曲柔性冷弯成形辊位确定方法，南京理工大学，发明，申请日期2016.12.30，授权日期2019.06.04，专利号ZL201611258378.7."
+        ],
+        [
+          "14． 王禹; 孙宇; 武凯; 王栓虎; 倪俊. 一种非开挖钻具在线自动解脱装置，南京理工大学，发明，申请日期2018.11.12，授权日期2020.10.02，专利号ZL201811338986.8."
+        ],
+        [
+          "15． 丁武学; 孙宇; 倪俊; 武凯; 王禹. 一种多工位双面覆皮发泡台架及发泡方法, 发明, 2019.12.05."
+        ],
+        [
+          "16． 武凯、孙宇、华晨光、倪俊、曹春平. 一种可实时检测模辊间挤压力的压辊, 发明, 2019.04.25"
+        ],
+        [
+          "17． 丁武学、孙宇、武凯、王禹、倪俊. 一种翻转式仪表台装配工装, 发明, 2020.04.07"
+        ],
+        [
+          "18． 武凯、孙宇、华晨光、倪俊、王禹. 一种环模制粒机模辊间隙调整结构的控制方法及系统, 发明, 2019.10.11"
+        ],
+        [
+          "19． 汤文成、倪俊、幸研、仇晓黎、赵勇、吴晓飞、庄建凯. 金属薄壁件铆接装配的铆钉镦粗方向确定方法，发明，ZL 201310185506. X."
+        ],
+        [
+          "20. 倪俊，王禹，吴申奥，武凯，曹春平，孙宇，丁武学，一种轴流涡轮转子装配与坐标测量装置及使用方法, 发明, 授权, 2025年08月15日, ZL 202410351124.8"
+        ],
+        [
+          "21. 倪俊，倪念念，王禹，武凯，曹春平，孙宇，丁武学，一种基于单位面点阵坐标的零件加工粗糙面生成方法，发明，实审，2024.8.2，ZL 202411054788.4"
+        ],
+        [
+          "22. 倪俊, 吴申奥, 武凯, 王禹, 孙宇, 曹春平,丁武学, 一种基于知识工程和多物理场耦合分析的冷风机智能设计方法，发明，受理，2026.2.2，CN 202610142606.1"
+        ],
+        [
+          "23. 倪俊, 胡福龙, 曹春平, 王禹, 武凯, 孙宇, 丁武学， 一种防止冷库开门跑冷的横向循环风幕系统及其控制方法，发明，受理，2026.2.6，CN 202610173328.6"
+        ],
+        [
+          "软件"
+        ],
+        [
+          "1. 天线装配工艺序列优化软件（Assem PA & PO V1.0），登记号2014SR135835，批准日期2014年9月10日。"
+        ],
+        [
+          "2.天线装配工装设计系统软件（AF Designer V1.0），登记号2014SR136376，批准日期2014年9月11日。"
+        ],
+        [
+          "3. 天线现场装配BOM信息跟踪软件（ABOM Tracker V1.0），登记号2014SR136372，批准日期2014年9月11日。"
+        ],
+        [
+          "4. 机械压力机多目标智能设计技术及软件。"
+        ],
+        [
+          "5. 压力机智能化定制设计平台。"
+        ],
+        [
+          "6. 输送设备数字化设计平台。"
+        ],
+        [
+          "7. 结构容差分配优化设计工具。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科：机械制造技术基础（中、英）、机械工程专业综合实践、机械制造专业生产实习等。"
+        ],
+        [
+          "研究生：现代成型装备及技术。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在团队有教授2人，副教授4人，研究生40多人。承担了国家科技重大专项、省重大成果转化、省重点研发计划等省部级项目关及企业委托项目百余项，获国家、省部级科技进步奖20多项，授权发明专利20余件，发表研究论文200余篇，出版专著5部，编写教材2部。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年7月11日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KXh4oQR-KtMip7n3N0OR4WU-gE8Y!uvmT6",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=YJZk0ISq!Wrv3abHIVSh3g==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

@@ -1,0 +1,247 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "周春霞",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周春霞"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏启东市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhouchx@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "近程高速目标探测技术国防重点学科实验室"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080904|电磁场与微波技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "微波滤波器及无源电路；射频组件及收发系统；硅基CMOS集成电路芯片设计"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "(1) 2018-07至现在, 南京理工大学，电子工程与光电学院，副研究员"
+        ],
+        [
+          "(2) 2012-06至2018-06, 南京理工大学，电子工程与光电学院，讲师"
+        ],
+        [
+          "(3) 2012-12至2013-08，中国工程物理研究院，太赫兹科学研究技术中心，研究学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010-09至2012-02，新加坡国立大学，电子工程系，联合培养博士，导师：郭永新"
+        ],
+        [
+          "2007-09至2012-06，南开大学，物理电子学系，博士，导师：阎少林"
+        ],
+        [
+          "2003-09至2007-06，南开大学，电子信息科学与技术系，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "优秀毕业设计指导教师"
+        ],
+        [
+          "研究生电子设计竞赛二等奖指导教师"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金青年项目，基于CMOS工艺的毫米波可调滤波器研究"
+        ],
+        [
+          "2. 军委科技委，基于××××技术研究"
+        ],
+        [
+          "3. 145预研，毫米波×××技术"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊文章："
+        ],
+        [
+          "[27]Chen Zhan; Zhou Chunxia; Wu Wen; Magnetless microstrip circulators based on differential spatiotemporal modulation of resonators. International Journal of RF and Microwave Computer-Aided Engineering, 2021, mmce.23010: 1-8"
+        ],
+        [
+          "[26] Xie, Hao-Wei; Zhou, Kang; Zhou, Chun-Xia; Wu, Wen; Analysis of four-stage stepped-impedance resonators and their application to quad-band microstrip bandpass filter. International Journal of RF and Microwave Computer-Aided Engineering, 2020, 30(4): 0-e22116."
+        ],
+        [
+          "[25]Xie, Hao-Wei; Zhou, Kang; Zhou, Chun-Xia; Wu, Wen; Compact SIW Diplexers and Dual-Band Bandpass Filter With Wide-Stopband Performances. IEEE TRANSACTIONS ON CIRCUITS AND SYSTEMS II-EXPRESS BRIEFS, 2020, 67(12): 2933-2937."
+        ],
+        [
+          "[24] Xie, Hao-Wei; Zhou, Kang; Zhou, Chun-Xia; Wu, Wen; Wide-Stopband SIW Filters Using Modified Multi-Spurious Modes Suppression Technique. IEEE TRANSACTIONS ON CIRCUITS AND SYSTEMS II-EXPRESS BRIEFS, 2020, 67(12): 2883-2887."
+        ],
+        [
+          "[23]Zhou, Kang; Zhou, Chun-Xia; Xie, Hao-Wei; Wu, Wen; Synthesis Design of SIW Multiband Bandpass Filters Based on Dual-Mode Resonances and Split-Type Dual- and Triple-Band Responses. IEEE Transactions on Microwave Theory and Techniques, 2019, 67(1): 151-161."
+        ],
+        [
+          "[22] Xie, Hao-Wei; Zhou, Kang; Zhou, Chun-Xia; Wu, Wen; Stopband-Improved SIW Triplexer and Triple-Band Filters Using Alternately Cascaded Triple- and Single-Mode Cavities. IEEE Access, 2019, 7: 56745-56752."
+        ],
+        [
+          "[21] Xie, Hao-Wei; Zhou, Kang; Zhou, Chun-Xia; Wu, Wen; Substrate-Integrated Waveguide Triple-Band Bandpass Filters Using Triple-Mode Cavities. IEEE Transactions on Microwave Theory and Techniques, 2018, 66(6): 2967-2977."
+        ],
+        [
+          "[20] Zhou, Kang; Zhou, Chun-Xia; Wu, Wen; Compact SIW Diplexer With Flexibly Allocated Bandwidths Using Common Dual-Mode Cavities. IEEE Microwave and Wireless Components Letters, 2018, 28(4): 317-319."
+        ],
+        [
+          "[19]Zhou, Kang; Ding, Jiang-Qiao; Zhou, Chun-Xia; Wu, Wen; W-Band Dual-Band Quasi-Elliptical Waveguide Filter With Flexibly Allocated Frequency and Bandwidth Ratios. IEEE Microwave and Wireless Components Letters, 2018, 28(3): 206-208."
+        ],
+        [
+          "[18]Han, Si-Qi; Zhou, Kang; Zhang, Jin-Dong; Zhou, Chun-Xia; Wu, Wen; Novel Substrate Integrated Waveguide Filtering Crossover Using Orthogonal Degenerate Modes IEEE MICROWAVE AND WIRELESS COMPONENTS LETTERS, 2017, 27(9): 803-805."
+        ],
+        [
+          "[17]Zhou, Kang; Zhou, Chunxia; Wu, Wen; Substrate integrated waveguide dual-band filter with wide-stopband performance Electronics Letters, 2017, 53(16): 1121-1122."
+        ],
+        [
+          "[16] Zhou, Chun-Xia; Guo, Pei-Pei; Zhou, Kang; Wu, Wen; Design of a Compact UWB Filter With High Selectivity and Superwide StopbandIEEE Microwave and Wireless Components Letters, 2017, 27(7): 636-638."
+        ],
+        [
+          "[15]Zhou, Kang; Zhou, Chun-Xia; Wu, Wen; Resonance Characteristics of Substrate-Integrated Rectangular Cavity and Their Applications to Dual-Band and Wide-Stopband Bandpass Filters Design. IEEE Transactions on Microwave Theory and Techniques, 2017, 65(5): 1511-1524."
+        ],
+        [
+          "[14] Shi, Yanjia; Zhou, Kang; Zhou, Chunxia; Wu, Wen; Compact QMSIW quasi-elliptic filter based on a novel electric coupling structure. ELECTRONICS LETTERS, 2017, 53(23): 1528-1529."
+        ],
+        [
+          "[13]Zhou, Kang; Zhou, Chun-Xia; Wu, Wen; Substrate-Integrated Waveguide Dual-Mode Dual-Band Bandpass Filters With Widely Controllable Bandwidth Ratios, IEEE TRANSACTIONS ON MICROWAVE THEORY AND TECHNIQUES, 2017, 65(10): 3801-3812."
+        ],
+        [
+          "[12]Zhou, Chun-Xia; Zhu, Chuan-Ming; Wu, Wen; Tunable Dual-Band Filter Based on Stub-Capacitor-Loaded Half-Mode Substrate Integrated Waveguide. IEEE Transactions on Microwave Theory and Techniques, 2017, 65(1): 147-155."
+        ],
+        [
+          "[11] 林彬彬; 周春霞; 王玉洁; 赵艳飞; 吴文; 基于半模基片集成波导的滤波功分器设计, 微波学报, 2017, 33(S1): 140-143."
+        ],
+        [
+          "[10]王玉洁; 周春霞; 林彬彬; 赵艳飞; 吴文; 基于基片集成波导的双通带滤波功分器设计,微波学报, 2017, 33(S1): 148-151."
+        ],
+        [
+          "[9] 赵艳飞; 周春霞; 郭欣; 吴文; 基于基片集成波导的四通带滤波器设计, 微波学报, 2017, 33(S1): 152-156."
+        ],
+        [
+          "[8] Zhou, C. X.; Li, Yihu; Xiong, Y. Z.; Wu, W; Active Metamaterial Transmission Line with Gain in SiGe BiCMOS Technology\nApplied Computational Electromagnetics Society Journal, 2016, 31(5): 551-554. SCI."
+        ],
+        [
+          "[7] Zhou, Chunxia; Guo, Yongxin; Wu, Wen; Design of Lowpass Filter and Lowpass-Highpass Diplexer with LTCC Technology\nApplied Computational Electromagnetics Society Journal, 2016, 31(7): 817-822. SCI."
+        ],
+        [
+          "[6] 郭培培; 周春霞;基于基片集成波导的微波双通带滤波器设计,微波学报, 2016, (S2): 149-152"
+        ],
+        [
+          "[5]Qian, Xiao;Zhou, Chunxia;Design of Balanced SIW Filter with TransmissionZeroes and Linear Phase, The Applied Computational Electromagnetics Society, 2015, 30(9): 1019-1023."
+        ],
+        [
+          "[4] Zhou, Chunxia; Guo, Yongxin; Wang, Lei; Wu, Wen; DESIGN OF COMPACT DUAL-BAND FILTER IN MULTILAYER LTCC WITH CROSS COUPLING PROGRESS IN ELECTROMAGNETICS RESEARCH-PIER, 2013, 135: 515-525."
+        ],
+        [
+          "[3]Zhou C X; Guo Y X; Yan S L;Efficient design of SIW filters with knowledge-embedded space mapping technique\nInternational Journal of RF and Microwave Computer-Aided Engineering, 2012, 22(5): 603-609."
+        ],
+        [
+          "[2]Zhou C X; Guo Y X; Yan S L; Wang Z L; Multilayered LTCC triplexer with star-junction topology Electronics Letters, 2011, 47(20): 1131-1132."
+        ],
+        [
+          "[1] Zhou C X; Guo Y X; Yan S L; Wang Z L; Dual-band UWB filter with LTCC technology,Electronics Letters, 2011, 47(22): 1230-1232."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "国省级、校级科研训练"
+        ],
+        [
+          "本科毕设"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2022年10月25日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!OWZG3ZGoNKLgTDz1!Xbmw==&yxsh=nViOLrEun5w=&zydm=r0XVbgt5k90="
+}

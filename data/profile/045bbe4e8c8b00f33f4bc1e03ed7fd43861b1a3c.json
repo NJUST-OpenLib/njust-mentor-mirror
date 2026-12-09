@@ -1,0 +1,406 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "戴琪",
+  "yxsh": "121",
+  "college": "瞬态物理国家重点实验室",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "戴琪"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏省新沂市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国民主同盟盟员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "daiqi@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "瞬态物理重点实验室"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫街200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.researchgate.net/profile/Qi_Dai7"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "应用研究：水下高速发射、超空泡射弹、高速跨介质弹道、AI4CFD 基础研究：可压缩湍流、气固/液多相流动、超声速燃烧的数值模拟（计算流体力学）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019年12月-至今 南京理工大学 瞬态物理全国重点实验室 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014年09月-2019年12月 浙江大学 动力工程及工程热物理 工学博士"
+        ],
+        [
+          "导师：樊建人 教授、岑可法 院士、罗坤 教授"
+        ],
+        [
+          "2010年08月-2014年06月 浙江大学 能源与环境系统工程（热能） 工学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 国防科学技术进步奖一等奖"
+        ],
+        [
+          "2. 第十届中国科协青年人才托举工程"
+        ],
+        [
+          "3. 江苏省高层次创新创业人才引进计划“双创博士”"
+        ],
+        [
+          "4. 中国工程热物理学会青年学者陈学俊奖"
+        ],
+        [
+          "5. 国家超级计算广州中心“天河之星”优秀应用奖"
+        ],
+        [
+          "6. 南京理工大学校级一类奖励先进个人优秀教师"
+        ],
+        [
+          "7. 首届未来颗粒前沿论坛优秀报告"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 第21届国际计算流体力学会议“多介质、多相流与运动交界面”分会主席"
+        ],
+        [
+          "2. 《宇航学报》、《弹道学报》青年编委"
+        ],
+        [
+          "3. 国际燃烧学会会员、欧洲流体力学学会会员"
+        ],
+        [
+          "4. 中国力学学会会员、中国兵工学会会员、中国工程热物理学会会员、中国颗粒学会会员"
+        ],
+        [
+          "5. 江苏省对外科学技术促进会科技青年智库"
+        ],
+        [
+          "6. Combustion and Flame、Physics of Fluids、Aerospace Science and Technology、兵工学报、宇航学报等期刊独立审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金面上项目，高速入水可压缩空化多相流高精度数值方法与弹道稳定机理研究，2027.01-2030.12，50万元，主持"
+        ],
+        [
+          "2. 国家自然科学基金青年基金，高温燃气中超声速气固两相掺混机理及其斜激波强化机制的高精度数值模拟研究，2024.01-2026.12，30万元，主持"
+        ],
+        [
+          "2. 国防科技173计划技术领域基金，××××水下快速发射与空化特性研究，2021.10-2023.10，90万元，主持"
+        ],
+        [
+          "3. 江苏省基础研究计划（自然科学基金）青年基金，超声速可压缩气液两相剪切湍流反应流特性与相间耦合机理的研究，2021.07-2024.06，20万元，主持"
+        ],
+        [
+          "4. 国防科技重点实验室基金，水下××××高精度数值模拟研究，2021.11-2023.06，30万元，主持"
+        ],
+        [
+          "5. 装备重大基础研究项目，高速入水××××控制方法研究，2022.12-2025.12，3331万元，参与"
+        ],
+        [
+          "6. 中央高校基本科研业务费，可压缩气固两相剪切湍流的相间耦合机理与亚格子模型研究，2024.07-2026.07，10万元，主持"
+        ],
+        [
+          "7. 空天飞行空气动力科学与技术全国重点实验室开放课题，高速可压缩两相流动的相界面捕捉算法研究，2024.12-2026.12，10万元，参与"
+        ],
+        [
+          "8. 南京理工大学科研启动费，强可压缩气液两相剪切湍流燃烧的多尺度耦合特性与机理研究，2020.04-2022.12，15万元，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "总计发表学术论文31篇，其中在流体力学和燃烧领域顶级期刊Journal of Fluid Mechanics、Physics of Fluids、Fuel等发表SCI论文19篇，卓越计划期刊兵工学报、推进技术等发表EI论文10篇"
+        ],
+        [
+          "SCI论文："
+        ],
+        [
+          "19. Yufei Zhang, Zijie Zhao*, Qi Dai*, Biaojun Zhou, Xiaohan Liu, Anhua Wang. Cavity dynamics during water entry in waves governed by actual water-entry angle. Physics of Fluids, 2026, 38(8): 083305."
+        ],
+        [
+          "18. Xiaohan Liu, Biaojun Zhou, Anhua Wang, Yufei Zhang, Dianfeng Hou, Qi Dai, Zijie Zhao. Numerical investigation of asymmetric cavity dynamics during high-speed water exit at shallow angles. Physics of Fluids, 2026, 38(6): 063323."
+        ],
+        [
+          "17. Yunxia Xu, Xin Yuan, Xin Zhang, Chi Zhang (本科生), Yuyang Yang (本科生), Jiahe Li (本科生), Zijie Zhao, Qi Dai*. Numerical study on the supercavitating flow around an underwater high-speed projectile near the unsteady free surface. AIP Advances, 2025, 15(9): 095022."
+        ],
+        [
+          "16. Anhua Wang, Xiaohan Liu, Biaojun Zhou, Haoyong Li, Weiguang Yao, Qi Dai*, Zijie Zhao*. Experimental investigation on the cavity sealing transformation of elliptical cylinders during water entry. Physics of Fluids, 2024, 36(12): 123379."
+        ],
+        [
+          "15. Zeqing Guo, Haoyong Li, Qi Dai*, Zhihua Chen. Effects of droplet evaporation on turbulence characteristics in a supersonic mixing layer. Physics of Fluids, 2024, 36(12): 123346."
+        ],
+        [
+          "14. Biaojun Zhou, Zijie Zhao, Qi Dai, Weiguang Yao, Xiaohan Liu, Yufei Zhang, Anhua Wang, Hui Zhang. Numerical study on the cavity dynamics of water entry and exit for a high-speed projectile crossing a wave. Physics of Fluids, 2024, 36(6): 063321. (Editor’s Pick)"
+        ],
+        [
+          "13. Qi Dai, Xin Zhang, Xin Yuan, Wenbin Feng. Direct numerical simulation of turbulent structures and asymmetric properties in the supersonic non-isothermal mixing layer. Physics of Fluids, 2022, 34(12): 125118. (TOP)"
+        ],
+        [
+          "12. Qi Dai, Xiang Wang, Wenbin Feng, Zijie Zhao, Zeqing Guo, Zhihua Chen. Direct numerical simulation of turbulence anisotropy and growth rate in the supersonic non-isothermal mixing layer. Physics of Fluids, 2022, 34(8): 085127. (TOP)"
+        ],
+        [
+          "11. Qi Dai*, Kun Luo, Jianren Fan, Zeqing Guo, Zhihua Chen. Fluctuations of thermodynamic variables in compressible isotropic turbulence laden with inertial particles. Physics of Fluids, 2021, 33(9): 093312. (TOP)"
+        ],
+        [
+          "10. Qi Dai, Tai Jin, Kun Luo, Wei Xiao, Jianren Fan. Effects of heat release on turbulence characteristics in a three-dimensional spatially developing supersonic droplet-laden mixing layer. Fuel, 2021, 301: 121030. (中科院一区, TOP)"
+        ],
+        [
+          "9. Wei Xiao, Tai Jin, Kun Luo, Qi Dai, Jianren Fan. Eulerian–Lagrangian direct numerical simulation of preferential accumulation of inertial particles in a compressible turbulent boundary layer. Journal of Fluid Mechanics, 2020, 903: A19. (流体力学领域Top 1)"
+        ],
+        [
+          "8. Qi Dai, Tai Jin, Kun Luo, Jianren Fan. Direct numerical simulation of a three-dimensional spatially evolving compressible mixing layer laden with particles. I. Turbulent structures and asymmetric properties. Physics of Fluids, 2019, 31(8): 083302. (TOP)"
+        ],
+        [
+          "7. Qi Dai, Tai Jin, Kun Luo, Wei Xiao, Jianren Fan. Direct numerical simulation of a three-dimensional spatially evolving compressible mixing layer laden with particles. II. Turbulence anisotropy and growth rate. Physics of Fluids, 2019, 31(8): 083303. (TOP)"
+        ],
+        [
+          "6. Kun Luo, Qi Dai, Xiaofei Liu, Jianren Fan. Effects of wall roughness on particle dynamics in a spatially developing turbulent boundary layer. International Journal of Multiphase Flow, 2019, 111: 140-157."
+        ],
+        [
+          "5. Qi Dai, Tai Jin, Kun Luo, Jianren Fan. Direct numerical simulation of particle dispersion in a three-dimensional spatially developing compressible mixing layer. Physics of Fluids, 2018, 30: 113301. (TOP)"
+        ],
+        [
+          "4. Qi Dai, Kun Luo, Tai Jin, Jianren Fan. Direct numerical simulation of turbulence modulation by particles in compressible isotropic turbulence. Journal of Fluid Mechanics, 2017, 832: 438-482. (流体力学领域Top 1)"
+        ],
+        [
+          "3. Tai Jin, Kun Luo, Qi Dai, Jianren Fan. Simulations of Cellular Detonation Interaction with Turbulent Flows. AIAA Journal, 2016, 54: 419-433. (航空航天领域Top 1)"
+        ],
+        [
+          "2. Tai Jin, Kun Luo, Qi Dai, Jianren Fan. Direct numerical simulation on supersonic turbulent reacting and non-reacting spray jet in heated coflow. Fuel, 2016, 164: 267-276. (中科院一区, TOP)"
+        ],
+        [
+          "1. Tai Jin, Kun Luo, Qi Dai, Jianren Fan. Numerical study on three-dimensional CJ detonation waves interacting with isotropic turbulence. Science Bulletin, 2016, 61: 1756-1765. (卓越计划领军期刊, TOP)"
+        ],
+        [
+          "EI论文："
+        ],
+        [
+          "10. 王安华, 赵子杰, 刘霄汉, 周标军, 侯典俸, 戴琪. 水下超音速燃气射流推力特性实验研究[J]. 兵工学报, 2026, 47(7): 4-17. (封面论文, 卓越计划领军期刊)"
+        ],
+        [
+          "9. 张鑫, 周标军, 赵子杰, 李浩永, 戴琪*. 横流环境中水下电磁发射出筒空泡与弹道特性的数值模拟[J]. 兵工学报, 2025, 46(5): 1-13. (卓越计划领军期刊)"
+        ],
+        [
+          "8. Yufei Zhang, Qi Dai*, Biaojun Zhou, Xiaohan Liu. The influence of wave curvature on the trajectory characteristics of a high-speed projectile vertical water entry. Journal of Physics: Conference Series, 2024, 2891: 142017."
+        ],
+        [
+          "7. Xiaowei Xue, Qi Dai*, Ming Zhao. SiamMask RAM for Underwater Target Tracking in Sonar Images. Journal of Physics: Conference Series, 2024, 2891: 032031."
+        ],
+        [
+          "6. Xin Yuan, Zijie Zhao, Biaojun Zhou, Qi Dai*. Numerical simulation of cavitation and hydrodynamic characteristics of supercavitating projectiles in the shear flow. Journal of Physics: Conference Series, 2023, 2478: 112027."
+        ],
+        [
+          "5. 刘越, 赵子杰, 戴琪, 王安华, 张辉. 航行体水下高膛压与高速发射载荷特性[J]. 兵工学报, 2023, 44(4): 1126-1138. (卓越计划领军期刊)"
+        ],
+        [
+          "4. 戴琪*, 罗坤, 樊建人, 郭则庆, 陈志华. 可压缩气固两相湍流的热力学脉动特性研究[J]. 工程热物理学报, 2022, 09: 2389-2396."
+        ],
+        [
+          "3. 戴琪, 金台, 罗坤, 樊建人. 驻定斜爆轰波起爆条件与结构的数值模拟研究[J]. 推进技术, 2018, 10: 2357-2362. (卓越计划梯队期刊)"
+        ],
+        [
+          "2. 戴琪, 金台, 罗坤, 樊建人. 可压缩均匀湍流中颗粒对湍流调制的数值研究[J]. 工程热物理学报, 2018, 04: 793-799."
+        ],
+        [
+          "1. Tai Jin, Kun Luo, Qi Dai, Jianren Fan. Simulations of cellular detonation structure with turbulent inflow. ASPACC 2015 - 10th Asia-Pacific Conference on Combustion, 2015."
+        ],
+        [
+          "核心论文："
+        ],
+        [
+          "2. 胡玉婷 (本科生), 王智元 (本科生), 唐志豪 (本科生), 张鑫, 袁馨, 赵子杰, 戴琪*. 近壁面超空泡航行体的空泡运动特性数值研究[J]. 空气动力学学报, 2025, 43(12): 42−51."
+        ],
+        [
+          "1. 袁馨, 周标军, 戴琪*, 赵子杰, 张辉. 剪切来流下超空泡射弹空化与水动力特性的数值研究[J]. 弹道学报, 2023, 35(01): 42-51."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "国家发明专利"
+        ],
+        [
+          "1. 戴琪, 张鑫, 王安华, 林庆华, 赵子杰, 郭则庆. 一种基于电磁线圈弹射的水下高速射弹构型装置. 专利号: ZL 2024 1 1037902.2. 授权公告日：2025-10-03."
+        ],
+        [
+          "2. 戴琪, 蒋鸿斌, 李浩永. 任意复杂外形固体入水气液固多相耦合的数值模拟方法. 受理号: 202611182550.9. 受理日: 2026-08-05."
+        ],
+        [
+          "软件著作权"
+        ],
+        [
+          "6. 王湘, 任芊烨, 曹馨月, 陈思诺, 戴琪. 超声速可压缩气固两相均匀剪切湍流的直接数值模拟软件. 登记号: 2024SR1385241. 授权公告日: 2024-09-18."
+        ],
+        [
+          "5. 戴琪, 赵子杰, 张鑫, 王安华, 周标军, 张雨菲. 可压缩气液界面捕捉的高精度数值模拟软件. 登记号: 2023SR1031770. 授权公告日: 2023-09-08."
+        ],
+        [
+          "4. 戴琪, 罗坤, 金台, 樊建人. 超声速气液两相湍流燃烧的直接数值模拟软件. 登记号: 2022SR1474621. 授权公告日: 2022-11-04."
+        ],
+        [
+          "3. 戴琪, 金台, 罗坤, 樊建人. 三维可压缩气固两相湍流混合层的直接数值模拟软件. 登记号: 2022SR1474508. 授权公告日: 2022-11-04."
+        ],
+        [
+          "2. 金台, 戴琪, 罗坤, 樊建人. 三维超音速单相射流燃烧的直接数值模拟软件. 登记号: 2016SR343667. 授权公告日: 2016-11-28."
+        ],
+        [
+          "1. 秦亚飞, 戴琪, 林军, 等. 大气污染物控制装备评估与决策支持系统. 登记号: 2013SR048177. 授权公告日: 2013-05-22."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：《弹道学与人类文明》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1. 指导2026级硕士研究生3名"
+        ],
+        [
+          "2. 指导2025级硕士研究生2名"
+        ],
+        [
+          "3. 指导2024级硕士研究生2名"
+        ],
+        [
+          "4. 指导2023级硕士研究生1名"
+        ],
+        [
+          "5. 指导2022级硕士研究生2名，分别荣获2026年度南京理工大学优秀硕士学术学位论文和专业学位论文"
+        ],
+        [
+          "6. 协助指导2020级硕士研究生1名，荣获2024年度南京理工大学优秀硕士学术学位论文"
+        ],
+        [
+          "7. 指导6名本科生承担2026年校级重点大学生创新创业训练计划和校级大学生创新创业训练计划"
+        ],
+        [
+          "8. 指导3名本科生承担2025年校级大学生创新创业训练计划"
+        ],
+        [
+          "9. 指导3名本科生承担2024年校级重点大学生创新创业训练计划，结题优秀"
+        ],
+        [
+          "10. 指导3名本科生承担2023年江苏省大学生科研训练项目"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "“水中弹道”团队"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月29日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN!jkQKthOaXRKCIKwyQucyJCPXo7WfTtRQJ6kV04Sjd",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=1gwNIiC1J3l3RGw18!MQFQ==&yxsh=QzH4oUyuFJQ=&zydm=ZIZsr0qYD8I="
+}

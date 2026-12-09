@@ -1,0 +1,309 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "颜端武",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1205 信息资源管理",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "颜端武"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年8月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "管理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yanwu123@sina.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学经济管理学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "120502|情报学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "网络信息资源管理、数据挖掘与知识发现，技术预测与技术机会、信息行为与人机交互等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2010/5-至今，南京理工大学，经济管理学院信息管理系，副教授"
+        ],
+        [
+          "2003/9-2010/4，南京理工大学，经济管理学院信息管理系，讲师"
+        ],
+        [
+          "2001/7-2003/8，南京理工大学，经济管理学院信息管理系，助教"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2004/9–2007/6，南京理工大学，管理科学与工程，博士"
+        ],
+        [
+          "1998/9–2001/6，武汉大学，情报学，硕士"
+        ],
+        [
+          "1994/9–1998/6，武汉大学，科技信息，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2015年度江苏省科技情报学会“优秀科技情报工作者”；参与江苏省信息管理与信息系统品牌专业、工信部信息管理与信息系统特色专业建设，参与江苏省教改项目1项，获江苏省教学改革成果二等奖1项、南京理工大学校级教改成果奖2项；近年来，获得江苏省本专科优秀毕业设计（论文）团队奖1项，南京理工大学优秀本科毕业设计（论文）3项；指导本科生科研训练10余项，其中国、省级本科科研训练4项，指导获得全国大学生计算机设计大赛奖3项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "（一）期刊论文"
+        ],
+        [
+          "1. 李铁军, 颜端武, 杨雄飞. 基于情感加权关联规则的微博推荐研究[J]. 数据分析与知识发现, 2020, 4(04): 27-33."
+        ],
+        [
+          "2. 颜端武, 苏琼, 任婷, 张馨月. 基于引文主路径和时序主题的科学发现知识演进分析[J]. 情报理论与实践, 2020, 43(06): 102-108+122."
+        ],
+        [
+          "3. 颜端武, 张馨月, 汤佳丽, 苏琼. 基于共享心智模型的在线旅游信息协作搜索团队认知研究[J]. 现代情报, 2020, 40(02): 72-83."
+        ],
+        [
+          "4. 白敬毅, 颜端武, 陈琼. 基于主题模型和曲线拟合的新兴主题趋势预测研究[J]. 情报理论与实践, 2020, 43(07): 130-136+193."
+        ],
+        [
+          "5. 颜端武, 张馨月, 汤佳丽, 苏琼. 学习团队协作信息搜索的共享心智模型研究[J]. 图书情报工作, 2020, 64(08): 3-12."
+        ],
+        [
+          "6. 颜端武, 杨雄飞, 李铁军. 基于产品特征树和LSTM模型的产品评论情感分析[J]. 情报理论与实践, 2019, 42(12): 134-138."
+        ],
+        [
+          "7. 颜端武, 苏琼, 张馨月. 基于时序主题关联演化的科学领域前沿探测研究[J]. 情报理论与实践, 2019, 42(7): 144-150."
+        ],
+        [
+          "8. 颜端武, 江蕊, 颜雄飞. 网络产品评论细粒度意见挖掘研究综述[J]. 现代情报, 2018, 38(7): 165-170."
+        ],
+        [
+          "9. 颜端武, 任婷, 陶志恒. 基于双语词典和歧义消解的中英双语专利信息检索研究. 情报理论与实践, 2018, 41(2): 138-142+154."
+        ],
+        [
+          "10. 颜端武, 刘秋艳, 陈坤. 基于专利计量的电动汽车领域技术创新网络演化研究.现代情报, 2016, 36(7): 144-150."
+        ],
+        [
+          "11. 颜端武, 魏雪艳, 赵飞. 基于知识组件的产品设计知识重用方法研究. 现代图书情报技术, 2016 (5): 72-79."
+        ],
+        [
+          "12. 颜端武, 陶志恒, 李兰彬. 一种基于HDP模型的主题文献自动推荐方法及应用研究. 情报理论与实践, 2016, 39(1): 128-132."
+        ],
+        [
+          "13. 丁玉飞, 颜端武, 王曰芬. 知识重用中的实例检索方法研究及应用: 以产品设计为例. 情报理论与实践, 2015, 38(1): 115-118+134."
+        ],
+        [
+          "14. 李佳南, 王曰芬, 颜端武. 馆藏资源语义知识库及服务平台构建探究——以台湾问题为例. 图书馆学研究, 2014(22): 29-35+5."
+        ],
+        [
+          "15. 丁玉飞, 王曰芬, 颜端武. 知识进化的理论研究及其应用. 技术经济, 2014, 33(9): 49-53+96."
+        ],
+        [
+          "16. 赵飞, 颜端武. 基于知识库的产品辅助设计系统研究. 情报理论与实践, 2014, 37(8): 128-132+144."
+        ],
+        [
+          "17. 颜端武, 李兰彬, 曲美娟. 基于N-gram复合分词的领域概念自动获取方法研究 . 情报理论与实践, 2014, 37(2): 122-126."
+        ],
+        [
+          "18. 吴鹏, 王曰芬, 丁晟春, 颜端武, 高升. 基于本体的机械产品设计知识表示研究. 情报理论与实践, 2013, 36(10): 91-95."
+        ],
+        [
+          "19. 李晓鹏, 颜端武, 蔡金霞, 成晓. 利用本体资源标注实现站内检索语境导航. 现代图书情报技术, 2013(231): 8-13."
+        ],
+        [
+          "20. 王曰芬, 王雪芬, 颜端武. 基于社会网络的科技咨询专家库的原型系统设计与实现. 情报学报, 2012, 31(3): 250-258."
+        ],
+        [
+          "21. 颜端武, 刘国晓. 近年来国外技术接受模型研究综述. 现代情报, 2012, 32(2): 167-177."
+        ],
+        [
+          "22. 许应楠, 甘利人, 岑咏华, 颜端武. 用户认知对推荐技术接受行为的影响研究. 情报学报, 2012, 31(4): 423-435."
+        ],
+        [
+          "23. 刘国晓, 颜端武, 许应楠. 用户技术接受影响因素的探索性研究. 情报理论与实践, 2012, 35(1): 20-24."
+        ],
+        [
+          "24. 颜端武, 刘明岩, 许应楠. 基于领域本体的细粒度用户兴趣建模研究. 情报学报, 2010, 29(3): 433-442."
+        ],
+        [
+          "25. 李晓鹏, 颜端武, 陈祖香. 国内外知识服务研究现状、趋势与主要学术观点. 图书情报工作, 2010, 54(6): 107-111."
+        ],
+        [
+          "26. 马彪, 刘明岩, 颜端武. 论高校招生取消分批次录取. 教育探索, 2015(1): 81-83."
+        ],
+        [
+          "27. 赵建宁, 符耀章, 颜端武, 马彪. “08方案”下江苏高考招生录取系统的建设与应用. 信息系统工程, 2012(12): 55-58."
+        ],
+        [
+          "28. Yan Duanwu, Xia Beibei. Study on Factors Affecting User Technology Acceptance of Literature Database System . Geomatics and Information Science of Wuhan University. 2016(41): 28-33. EI"
+        ],
+        [
+          "29. Yan Duanwu, Chen Kun, Ju Ning. The Empirical Analysis of Technology Innovation Network Evolution Based on Patentometrics. Geomatics and Information Science of Wuhan University. 2016(41): 112-116. EI"
+        ],
+        [
+          "30. Yan Duanwu, Wei Xueyan. An integration framework of multi-source digital literature resources based on semantic heterogeneity adapter. Geomatics and Information Science of Wuhan University. 2014(39):67-71. EI"
+        ],
+        [
+          "31. Yan Duanwu, Wang Yuefen, Chen Zuxiang. Construction and Application Research of Mapping Knowledge Domain in Scientometric Analysis (I): Description Methods for Different Application Results. Geomatics and Information Science of Wuhan University. 2010(35): 87-91. EI"
+        ],
+        [
+          "（二）会议论文"
+        ],
+        [
+          "1. Duanwu Yan, Qiong Su, Xinyue Zhang, Zhu Fu. A semantic modeling method for dynamic knowledge management and reuse during product conceptual design[C]// 2020 3rd International Conference on Advanced Electronic Materials, Computers and Software Engineering, AEMCSE 2020, Shenzhen, China, 2020.4. EI"
+        ],
+        [
+          "2. Duanwu Yan, Rui Jiang, Tiejun Li. Scientometric Analysis of Global Flexible Display Technology[C] // Proceedings of the 5th International Conference on Humanities and Social Science Research (ICHSSR 2019), Guilin, China, 2019.4. CPCI"
+        ],
+        [
+          "3. Duanwu Yan, Xinyue Zhang, Qiong Su. The Willingness to Use Mobile Libraries in Colleges: Cognitive Lock-In[C]// Proceedings of the 5th Annual International Conference on Management, Economics and Social Development (ICMESD 2019), Suzhou, China, 2019."
+        ],
+        [
+          "4. 颜端武, 李铁军, 杨雄飞. Design and Implementation of Parallelized LDA Topic Model Based on MapReduce[C], 2018 International Conference on Computer, Communication and Network Technology (CCNT2018), June29-30, 2018, Wuzhen, China EI"
+        ],
+        [
+          "5. 颜端武, 鞠宁, 陈坤. A Knowledge Reuse Method for Product Design-knowledge Component[C]. 2017 International Conference on Electronic Industry and Automation (EIA 2017), 2017.8, 中国苏州. CPCI"
+        ],
+        [
+          "6. 汤佳丽, 颜端武. The Influence of Online Brand Community Experience on Brand Loyalty[C]. 4th Annual International Conference on Modern Education and Social Science, April 20-22, 2018, Wuhan, China."
+        ],
+        [
+          "7. 颜端武, 夏贝贝. Study on Belief Change of Information Service Users During Technology Acceptance Process[C]. The 7th Asia-Pacific Conference on Library & Information Education and Practice, Nanjing, China, 2017-11-03."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "出版专著"
+        ],
+        [
+          "1. 颜端武, 吴鹏, 李晓鹏. 信息服务活动中用户技术接受行为研究. 北京: 科学出版社, 2017年"
+        ],
+        [
+          "2. 颜端武, 王曰芬. 信息获取与用户服务. 北京: 科学出版社, 2010年"
+        ],
+        [
+          "软件著作权和专利"
+        ],
+        [
+          "1. “一带一路”沿线国家专利技术合作可视化分析系统. 软著授权号2020SR0983555"
+        ],
+        [
+          "2. 科技文献主题分析与前沿探测系统, 软著授权号2020SR0261262"
+        ],
+        [
+          "3. 科技文献计量与新兴主题趋势预测系统, 软著授权号2020SR0258164"
+        ],
+        [
+          "4. 科技文献主题分析系统, 软著授权号2018SR10634"
+        ],
+        [
+          "5. 网页资源自动采集系统，软著授权号2016SR11S053034"
+        ],
+        [
+          "6. 科技文献情报信息处理系统，软著授权号2015SR031260"
+        ],
+        [
+          "7. 一种复杂产品设计的本体构建方法, 2015.12.30, 中国, 专利号2014102557950."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "先后承担《大学计算机基础》、《C/C++程序设计》、《数据结构》、《数据库原理与应用》、《网页制作与网站建设》、《管理信息系统》、《专业课程设计》等本科生课程教学任务；"
+        ],
+        [
+          "先后承担《信息检索技术》、《数据仓库与数据挖掘》、《数据挖掘原理与应用》、《信息系统开发工具》、《信息系统分析、设计与项目管理》等硕士生课程教学任务。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年3月17日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-kSwKjGgFov0HhyVeC1XYD7543pk1Qmnl1II2BJTrI",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=1HBqfL906KUgM0Yp7433Iw==&yxsh=gjNoFncFP1g=&zydm=KnRS9qhA3e4="
+}

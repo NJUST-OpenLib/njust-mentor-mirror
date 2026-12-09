@@ -1,0 +1,222 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "熊玮",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "熊玮"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年6月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wei.xiong@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "爆炸与冲击动力学、新概念毁伤与防护技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.7-2024.05 南京理工大学 讲师"
+        ],
+        [
+          "2024.05-至今 南京理工大学 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.09-2013.06 南京理工大学 武器系统与工程(弹药方向) 本科"
+        ],
+        [
+          "2013.09-2019.06 南京理工大学 兵器科学与技术 硕博连读"
+        ],
+        [
+          "2016.10 至 2017.10 英国利物浦大学 博士研究生联合培养"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "新概念侵彻技术, 中华人民共和国工业和信息化部，**技术发明奖三等奖(排名第二)"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国力学学会爆炸力学专业委员会计算爆炸力学专业组组员；"
+        ],
+        [
+          "《爆炸与冲击》、《含能材料》期刊青年编委；"
+        ],
+        [
+          "《Defence Technology》、《Materials & Design》等国内外知名期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 含能结构材料复合装甲抗射流侵彻机理研究，国家自然科学基金面上项目，2024.01-2027.12 ，主持；"
+        ],
+        [
+          "2. 含能结构材料冲击反应力-热-化学耦合作用机制与跨尺度计算方法，国家自然科学基金青年科学基金项目，2021.01- 2023.12，主持；"
+        ],
+        [
+          "3. 新型活性金属***方法研究，***技术领域基金，2023.11-2025.11，主持；"
+        ],
+        [
+          "4. ***对***冲击引爆机制，***基础研究项目子课题，2020.11-2024.09，主持；"
+        ],
+        [
+          "5. 含能结构材料复合装甲设计及抗射流侵彻机理研究，爆炸科学与技术国家重点实验室(北京理工大学)开放基金，2021.01-2022.12，主持。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在J Phys Chem C、J Alloy Compd、Acta Mech Sinica、Defence Technology、兵工学报等国内外高水平期刊发表论文50余篇，主要论文如下："
+        ],
+        [
+          "[1] W. Xiong, X. Zhang, M. Tan, C. Liu, X. Wu, The Energy Release Characteristics of Shock-Induced Chemical Reaction of Al/Ni Composites, J Phys Chem C 120(43) (2016) 24551-24559."
+        ],
+        [
+          "[2] W. Xiong, X. Zhang, Y. Wu, Y. He, C. Wang, L. Guo, Influence of additives on microstructures, mechanical properties and shock-induced reaction characteristics of Al/Ni composites, J Alloy Compd 648 (2015) 540-549."
+        ],
+        [
+          "[3] W. Xiong, X. Zhang, L. Zheng, K. Bao, H. Chen, Z. Guan, The shock-induced chemical reaction behaviour of Al/Ni composites by cold rolling and powder compaction, J Mater Sci 54(8) (2019) 6651-6667."
+        ],
+        [
+          "[4] W. Xiong, X. Zhang, H. Chen, M. Tan, C. Liu, Multiscale modeling of the shock-induced chemical reaction in Al/Ni composites, J Mater Sci 57 (2022) 20224–20241."
+        ],
+        [
+          "[5] W. Xiong, X. Zhang, Z. Guan, Y. He, L. Qiao, L. Guo, Study of simple plane wave generator with an air-metal barrier, Defence Technology 10(2) (2014) 190-197."
+        ],
+        [
+          "[6] 熊玮, 张先锋, 陈海华, 刘闯, 谈梦婷, Al/Ni粉末复合材料冲击反应细观机制, 兵工学报 43(8) (2022) 1823-1834."
+        ],
+        [
+          "[7] 熊玮, 张先锋, 陈亚旭, 丁力, 包阔, 陈海华, 冷轧成型Al/Ni多层复合材料力学行为与冲击释能特性研究, 爆炸与冲击 39(05) (2019) 130-138."
+        ],
+        [
+          "[8] 熊玮, 张先锋, 陈海华, 杜宁, 包阔, 谈梦婷, Al/Ni类含能结构材料冲击压缩特性细观模拟, 含能材料 28(10) (2020) 984-994."
+        ],
+        [
+          "[9] 熊玮, 张先锋, 李逸, 谈梦婷, 刘闯, 侯先苇, 活性材料冲击压缩及反应行为模拟方法研究进展, 北京理工大学学报 43(10) (2023) 995-1015."
+        ],
+        [
+          "[10] XIONG W, ZHANG W, WANG J, et al. Hypervelocity impact resistance of sandwich panels with Al/PTFE cores subjected to metal jet penetration [J]. Acta Mech Sinica, 2026, 42(12)."
+        ],
+        [
+          "[11]FANG Y, XIONG W, MA L, et al. Rapid prediction of shaped charge jet impact initiation of confined explosives under complex encounter conditions: A machine learning approach integrated with simulation data [J]. Defence Technology, 2026."
+        ],
+        [
+          "[12] 杜逸飞, 熊玮, 耿恒恒, et al. Zr基非晶合金的高温动态力学行为与局域失稳机制 [J]. 力学学报, 2026, 58(11): 3109-20."
+        ],
+        [
+          "[13] 耿恒恒, 玮 熊, 王彬州, et al. 不同气氛环境下Ni/Al活性材料冲击释能行为研究 [J]. 含能材料, 2026."
+        ],
+        [
+          "[14] 闫光泽, 熊玮, 张先锋, et al. Al/PTFE夹芯复合装甲背板变形行为对其抗射流侵彻性能的影响机制 [J]. 复合材料学报, 2026."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] X.F. Zhang, W. Xiong, Shock Compression and Chemical Reaction of Multifunctional Energetic Structural Materials, Elsevier 2022."
+        ],
+        [
+          "[2] ZHANG X, TAN M, XIONG W, et al. Impact Mechanics of Ceramic Armor [M]. Elsevier, 2025."
+        ],
+        [
+          "[3] 张先锋，黄正祥，熊玮，杜宁，郑应民，弹药试验技术，国防工业出版社(ISBN 978-7-118-1229-9)，2021."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月29日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDRUet1qozMpNbgD!7!c8ffbfgFGCvpbjbAdTtezI2Ga",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Ev6694FvURD6xd80FgBILA==&yxsh=h0hmWxvmvA0=&zydm=ZIZsr0qYD8I="
+}

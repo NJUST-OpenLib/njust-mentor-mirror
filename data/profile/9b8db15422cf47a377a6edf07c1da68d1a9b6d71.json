@@ -1,0 +1,287 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "时龙",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0810 信息与通信工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "时龙"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "longshi@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学电光学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "电光学院楼A258"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "无线通信网络；分布式人工智能；网络安全"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "香港中文大学（博士后研究员）；新加坡科技设计大学（研究员）；澳大利亚新南威尔士大学（博士）"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家高层次海外青年人才"
+        ],
+        [
+          "江苏省特聘教授"
+        ],
+        [
+          "江苏省双创博士（海外名校）"
+        ],
+        [
+          "南京理工大学青年拔尖人才"
+        ],
+        [
+          "IEEE Wireless Communications Letters 模范审稿人奖"
+        ],
+        [
+          "2021 IEEE CPSCOM 最佳论文奖"
+        ],
+        [
+          "2022 Wiley威立中国开放科学年度作者奖"
+        ],
+        [
+          "2023 中国电子学会网络空间安全大会优秀论文"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE高级会员；中国通信学会高级会员；CCF会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金委面上项目，“边缘智能网络中基于区块链的可信资源优化”， 主持"
+        ],
+        [
+          "国家自然科学基金委青年项目，“下一代无线通信系统中的全分集空时分组编码技术”， 主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "L. Shi, T. Wang, J. Li, S. Zhang, and Song Guo, “Pooling is not favorable: decentralize mining power of PoW blockchain using age-of-work,\" IEEE Transaction on Cloud Computing."
+        ],
+        [
+          "L. Shi, T. Wang, M. Zhen, J. Li, and X.-G. Xia, Revisiting Non-coherent Detection of Differential PSK: A Factor Graph Perspective, IEEE Communications Letters."
+        ],
+        [
+          "X. Deng, J. Li, C. Ma, L. Shi, M. Ding, W. Chen, and H. V. Poor, “Blockchain assisted federated learning over wireless channels: dynamic resource allocation and client scheduling,\" IEEE Transactions on Wireless Communcations."
+        ],
+        [
+          "T. Wang, L. Shi, H. Wang, Z. Wang, and S. Zhang, “Building trust via blockchain in UAV-assisted ultra-dense 6G cellular networks,” IET Blockchain."
+        ],
+        [
+          "Y. Du, J. Li, L. Shi, Z. Wang, T. Wang, and Z. Han, ``A novel oracle-aided industrial IoT blockchain: architecture, challenges, and potential solutions,\" IEEE Networks."
+        ],
+        [
+          "C. Ma, J. Li, L. Shi, M. Ding, T. Wang, Z. Han, and H. V. Poor, ``When federated learning meets blockchain: a new distributed learning paradigm,'' IEEE Computational Intelligence Magazine, vol. 17, no. 3, pp. 26-33, Aug. 2022."
+        ],
+        [
+          "Y. Du, Z. Wang, J. Li, L. Shi, W. Chen, and Z. Han, ``Blockchain-aided edge computing market: smart contract and consensus mechanisms,'' IEEE Transactions on Mobile Computing."
+        ],
+        [
+          "J. Li, Yumeng Shao, Kang Wei, M. Ding, Chuan Ma, L. Shi*, Z. Han, and H. V. Poor, ``Blockchain assisted decentralized federated learning (BLADE-FL): performance analysis and resource allocation,'' IEEE Transactions on Parallel and Distributed Systems, vol. 33. no. 10, pp. 2401-2415, Oct. 2022."
+        ],
+        [
+          "L. Shi, K. Cai, Wentu Song, Z. Wang, and J. Li, ``Asymmetric decentralized caching with coded prefetching under non-uniform requests,'' IEEE Systems Journal, vol. 16, no. 1, pp. 197-208, Mar. 2022."
+        ],
+        [
+          "Mingjin Gao, Rujing Shen, L. Shi, Wei Qi, J. Li, and Yonghui Li, ``Task partitioning and offloading in DNN-task enabled mobile edge computing networks,'' IEEE Transactions on Mobile Computing."
+        ],
+        [
+          "Kunlun Wang, Yong Zhou, J. Li, L. Shi, W. Chen, and Lajos Hanzo, ``Energy-efficient task offloading in massive MIMO-aided multi-pair fog-computing networks,'' IEEE Transactions on Communications, vol. 69, no. 4, pp. 2123-2137, Apr. 2021."
+        ],
+        [
+          "L. Shi, K. Cai, T. Yang, T. Wang, and J. Li, ``Linear network coded wireless caching in cloud radio access network,'' IEEE Transactions on Communications, vol. 69, no. 2, pp. 701-715, Feb. 2021."
+        ],
+        [
+          "Yu Du, J. Li, L. Shi*, Tingting Liu, F. Shu, and Zhu Han, ``Two-tier matching game in small cell networks for mobile edge computing,'' IEEE Transactions on Services Computing, vol. 15, no. 1, pp. 254-265, Jan. 2022."
+        ],
+        [
+          "Xiumei Deng, J. Li, L. Shi*, Zhiqiang Wei, Xiaobo Zhou, and J. Yuan, ``Wireless powered mobile edge computing: dynamic resource allocation and throughput maximization,\" IEEE Transactions on Mobile Computing, vol. 21, no. 6, pp. 2271-2288, Jun. 2022."
+        ],
+        [
+          "Y. Qian, L. Shi, J. Li, Zhe Wang, H. Guan, F. Shu, and H. V. Poor, ``A workflow-aided internet of things paradigm with intelligent edge computing,'' IEEE Network, vol. 34, no. 6, pp. 92-99, Nov. 2020."
+        ],
+        [
+          "T. Wang, L. Shi*, K. Cai, Lining Tian, and S. Zhang, ``Non-coherent NOMA with massive MIMO,'' IEEE Wireless Communications Letters, vol. 9, no.2, pp.134-138, Feb. 2020."
+        ],
+        [
+          "Y. Qian, Liuqiang Shi, L. Shi*, K. Cai, J. Li, and F. Shu, ``Cache-enabled power line communication networks in smart grid: caching node selection and backhaul energy optimization,'' IEEE Transactions on Green Communication and Networking, vol. 4, no. 2, pp. 606-615, Jun. 2020."
+        ],
+        [
+          "Y. Qian, Shi Li, L. Shi*, J. Li, F. Shu, N. K. Jayakody, and Jinhong Yuan, ``Cache-enabled MIMO power line communications with precoding design in smart grid,\" IEEE Transactions on Green Communication and Networking, vol. 4, no. 1, pp. 315-325, Mar. 2020."
+        ],
+        [
+          "L. Shi and K. Cai, ``Linear network coded wireless caching in cloud radio access network,\" IEEE COMSOC MMTC Communications-Frontiers, vol. 14, no. 3, pp. 8-10, May 2019 (invited paper)."
+        ],
+        [
+          "Y. Qian, L. Shi*, J. Li, X. Zhou, F. Shu, and Jiangzhou Wang, ``An edge-computing paradigm for Internet of Things over power line communication networks,'' IEEE Network, vol. 34, no. 2, pp. 262-269, Feb. 2020."
+        ],
+        [
+          "Qian Liu, L. Shi, Linlin Sun, J. Li, M. Ding, and F. Shu, ``Path planning for UAV-mounted mobile edge computing with deep reinforcement learning,'' IEEE Transactions on Vehicular Technology, vol. 69, no. 5, pp. 5723-5728, May 2020."
+        ],
+        [
+          "Zhen Mei, K. Cai, L. Shi, and Xuan He, ``On channel quantization for spin-torque transfer magnetic random access memory,'' IEEE Transactions on Communications, vol. 67, no. 11, 7526-7539, Nov. 2019."
+        ],
+        [
+          "P. Wu, J. Li, L. Shi*, Ming Ding, K. Cai, and Fuli Yang, ``Dynamic content update for wireless edge caching via deep reinforcement learning,'' IEEE Communications Letters, vol. 23, no. 10, pp. 1773-1777, Oct. 2019."
+        ],
+        [
+          "Y. Qian, Feifei Wang, J. Li, L. Shi*, K. Cai, and F. Shu, ``User association and path planning for UAV-aided mobile edge computing with energy restriction,'' IEEE Wireless Communications Letters, vol. 8, no. 5, pp. 1312-1315, Oct. 2019."
+        ],
+        [
+          "T. Wang, L. Shi*, Shengli Zhang, and H. Wang, ``Gaussian mixture message passing for blind known interference cancellation,'' IEEE Transactions on Wireless Communications, vol. 18, no. 9, pp. 4268-4282, Sep. 2019."
+        ],
+        [
+          "Fei Song, J. Li, M. Ding, L. Shi*, F. Shu, Meixia Tao, Wen Chen, and H. Vincent Poor, ``Probabilistic caching for small-cell networks with terrestrial and aerial users,'' IEEE Transactions on Vehicular Technology, vol. 68, no. 9, pp. 9162-9177, Sep. 2019."
+        ],
+        [
+          "Zhaopeng Xie, P. Chen, Z. Mei, L. Shi*, K. Cai, and Y. Fang, ``Polar-coded physical layer network coding over two-way relay channels,'' IEEE Communications Letters, vol. 23, no. 8, pp. 1301-1305, Aug. 2019."
+        ],
+        [
+          "P. Chen, L. Shi*, S. C. Liew, Y. Fang, and K. Cai, ``Channel decoding for nonbinary physical-layer network coding in two-way relay systems,'' IEEE Transactions on Vehicular Technology, vol. 68, no. 1, pp. 628-640, Jan. 2019."
+        ],
+        [
+          "L. Shi, Tao Yang, K. Cai, P. Chen, and Tao Guo, ``On MIMO linear physical-layer network coding: full-rate full-diversity design and optimization,'' IEEE Transactions on Wireless Communications, vol. 17, no. 5, pp. 3498-3511, Mar. 2018."
+        ],
+        [
+          "P. Chen, L. Shi, Yi Fang, Guofa Cai, Lin Wang, and Guanrong Chen, ``A coded DCSK modulation system over Rayleigh fading channels,'' IEEE Transactions on Communications, vol. 66, no. 9, pp.3930-3942, Apr. 2018."
+        ],
+        [
+          "Qian Xu, Lei Xing, Zhihao Tian, Yongjiu Zhao, Xinlei Chen, L. Shi, and Yi Huang, ``Statistical distribution of the enhanced backscatter coefficient in reverberation chamber,'' IEEE Transactions on Antennas and Propagation, vol. 66, no. 4, pp. 2161-2164, Apr. 2018."
+        ],
+        [
+          "L. Shi and S. C. Liew, ``Complex linear physical-layer network coding,'' IEEE Transactions on Information Theory, vol. 63, no. 8, pp. 4949-4981, Aug. 2017."
+        ],
+        [
+          "L. Shi, Soung Chang Liew, and Lu Lu, ``On the subtleties of q-PAM linear physical-layer network coding,'' IEEE Transactions on Information Theory, vol. 62, no. 5, pp. 2520-2544, Mar. 2016."
+        ],
+        [
+          "Taotao Wang, S. C. Liew, and L. Shi, ``Optimal rate-diverse wireless network coding,'' IEEE Transactions on Communications, vol. 65, no. 6, pp, 2411-2426, Jun. 2017."
+        ],
+        [
+          "Pingping Chen, S. C. Liew, and L. Shi, ``Bandwidth-efficient coded modulation schemes for physical-layer network coding with high-order modulations,'' IEEE Transactions on Communications, vol. 65, no. 1, pp. 147-160, Jan. 2017."
+        ],
+        [
+          "Binyue Liu, L. Shi, and X.-G. Xia, ``Robust rank-two multicast beamforming under a unified CSI uncertainty model,'' IEEE Signal Processing Letter, vol. 23, no. 10, pp. 1419-1423, Oct. 2016."
+        ],
+        [
+          "L. Shi, W. Zhang, and X.-G. Xia, ``Space-time block code designs for two-user MIMO X channels,'' IEEE Transactions on Communications, vol. 61, no. 9, pp. 3806-3815, Sep. 2013."
+        ],
+        [
+          "L. Shi, W. Zhang, and X.-G. Xia, ``Space-frequency codes for MIMO-OFDM systems with partial interference cancellation group decoding,'' IEEE Transactions on Communications, vol. 61, no. 8, pp. 3270-3280, Aug. 2013."
+        ],
+        [
+          "L. Shi, W. Zhang, and X.-G. Xia, ``On designs of full diversity space-time block codes for two-user MIMO interference channels,'' IEEE Transactions on Wireless Communications, vol. 11, no. 11, pp. 4184-4191, Nov. 2012."
+        ],
+        [
+          "L. Shi, Wei Zhang, and Xiang-Gen Xia, ``High-rate and full-diversity space-time block codes with low complexity partial interference cancellation group decoding,'' IEEE Transactions on Communications, vol. 59, no. 5, pp. 1201-1207, May 2011."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前指导在读博士生1名，在读硕士生8名；协助指导在读博士生3名，已毕业硕士4名和博士1名。"
+        ],
+        [
+          "欢迎有意愿攻读硕士和博士学位的同学加入！"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年8月27日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KGu8aEUHJEUFGkJHp2jWsYliQAGe2M9bqrh7D8ThcxmC",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=!yNDJh6DpLPeJGLndbVa6g==&yxsh=nViOLrEun5w=&zydm=Ua!A8sJvASs="
+}

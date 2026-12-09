@@ -1,0 +1,103 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "方峻",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "方峻"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1974年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏海门"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "13813872656@139.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080201|机械制造及其自动化"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、CAD/CAE； 2、机电系统可靠性； 3、KBE（基于知识的工程）与专家系统； 4、制造业信息化； 5、塑性成形工艺"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "工作以主要承担或参与的科研项目有： 1)航空关键件剩余寿命与可靠性预测研究； 2）管件精锻技术与工艺参数优化； 3）特种机械产品的系统协同仿真建模与集成优化； 4）开式曲柄压力机的参数化设计和性能分析； 5）新能源汽车性能分析专用软件系统；6）某机电一体化产品的总体方案优化与评估； 7）特种机械产品的一体化快速设计与变批量生产管理应用平台； 8）特种机械产品的计算机辅助公差设计； 9）特种机械产品的智能制造集成应用；10）特种机械产品的可靠性耐久性建模与试验技术研究"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年5月26日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7NL4rMcki71Iy7o7Er8N2i4!OsoGiHO2D",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=OkREkIX3a6WFRVb6lV5ATA==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

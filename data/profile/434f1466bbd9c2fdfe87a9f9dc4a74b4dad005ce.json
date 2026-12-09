@@ -1,0 +1,489 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "冯君",
+  "yxsh": "121",
+  "college": "瞬态物理国家重点实验室",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "冯君"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏南通市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jun.feng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "瞬态物理国家重点实验室"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "Agent工程；多模态深度神经网络；可解释人工智能"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "晶体塑性有限元；复合材料力学"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022-今：南京理工大学瞬态物理国家重点实验室 副研究员；"
+        ],
+        [
+          "2016-2021：南京理工大学瞬态物理国家重点实验室 讲师；"
+        ],
+        [
+          "2017-2018：日本东京大学生产技术研究所，特任研究员（合作导师：Nobuhiro Yoshikawa）；"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011-2016：南京理工大学机械工程学院，力学博士（导师：王晓鸣）；"
+        ],
+        [
+          "2013-2015：美国西北大学理论与应用力学中心，访问学者（合作导师：Gianluca Cusatis）；"
+        ],
+        [
+          "2007-2011：南京理工大学理学院工程力学专业，学士；"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. ICDT2018，青年作者奖；"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. Defence Technology杂志，青年编委；"
+        ],
+        [
+          "2. 第十一届爆炸力学实验技术专题研讨会，组织委员；"
+        ],
+        [
+          "3. ICDT2020，分会场主席；"
+        ],
+        [
+          "4. Polymers杂志，客座编委；"
+        ],
+        [
+          "5. ICDT2022，学术委员；"
+        ],
+        [
+          "6. Frontiers in Microbiology评审编委；"
+        ],
+        [
+          "7. 欧美同学会（留学人员联谊会）人选；"
+        ],
+        [
+          "8. 江苏省产品质量鉴定专家；"
+        ],
+        [
+          "9. 江苏省科技副总；"
+        ],
+        [
+          "10. 全国研究生教育评估监测专家库专家；"
+        ],
+        [
+          "11. International Ballistics Society Member；"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "“缩比弹体侵彻混凝土问题中尺寸效应的机理研究”，国家自然科学基金青年项目，2020.01-2022.12，负责人"
+        ],
+        [
+          "“离散元多尺度模拟混凝土研究及其在侵彻问题中的应用”，江苏省自然科学基金青年项目，2017.07-2020.06，负责人"
+        ],
+        [
+          "“混凝土材料离散单元多尺度模拟及其在热固耦合分析侵彻问题中的应用”，南京理工大学自主科研专项自由探索项目，2017.01-2018.12，负责人"
+        ],
+        [
+          "“碳纤维缠绕复合材料压力容器多尺度研究及其强度、疲劳寿命分析”，山西省科技重大专项子专题项目，2020.06-2024.06，负责人"
+        ],
+        [
+          "“强冲击作用下金属柱壳膨胀断裂中间态跨尺度研究”，国家自然科学基金面上项目，2020.01-2023.12，主要研究人员"
+        ],
+        [
+          "“复合材料火箭发动机壳体轻量化设计仿真研究”，全国重点实验室基金，2023.01-2024.12，负责人"
+        ],
+        [
+          "“一种新型动能侵彻体对混凝土的侵彻机理研究”，西安近代化学研究所开放基金项目，2020.01-2021.12，主要研究人员"
+        ],
+        [
+          "“复合材料缠绕壳体结构失效机制精细化仿真及其封头补强优化遗传算法研究”，实验室基金，2024.05-2026.05，负责人"
+        ],
+        [
+          "“多目标分离姿态六自由度仿真分析”，2023.08-2024.08，负责人"
+        ],
+        [
+          "“新疆晶诺新能源抗爆墙三维仿真计算评估”，2023.06-2023.12，负责人"
+        ],
+        [
+          "“含能穿甲弹超高速侵彻装甲钢耦合毁伤机理及仿真方法研究”，实验室基金，2024.09-2026.08，负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "57.Xichen Sun, Jingnan Huang, Weiwei Sun, Bingcheng Chen, Huiming Shen, Yang Wang, Jun Feng. Incubation temperature effect on bacterial self-healing capabilities of cementitious mortar cracks: Deep learning based crack sealing rates evaluations[J]. Construction and Building Materials, 2024, 441: 137489."
+        ],
+        [
+          "56.Chucai Peng, Jingnan Huang, Xichen Sun, Yifei Nan, Yaohui Chen, Kun Chen, Jun Feng. Projectile Penetration into Calcareous Sand Subgrade Airport Runway Pavement with Genetic Algorithm Optimization[J]. Materials, 2024, 17: 5696."
+        ],
+        [
+          "55.Runtian Zhao, Zhihui Wang, Xiaodong Li, Haifeng Gao, Ting Wu, Yinhui Li, Jianglin Liu, Zhanchun Chen, Jun Feng, Jianguo Liang. A fast and effective stiffness prediction method for short fiber reinforced composites with skin-core structure[J]. Polymer Composites. 2024: 1-16."
+        ],
+        [
+          "54.孙溪晨, 李伟兵, 黄昌伟, 付佳维, 冯君. 基于自注意力机制增强的CNN-LSTM的榴弹轨迹多步超前预测[J]. 兵工学报, 2024, 45(1): 51-59."
+        ],
+        [
+          "53.Weiwei Sun, Wei Zhang , Jun Yuan, Xudong Gao , Yuqing Wu, Wenze Ni, Jun Feng. Multi-scale study on penetration performance of steel fiber reinforced ultra-high performance concrete[J]. Construction and Building Materials, 2024, 422: 135846."
+        ],
+        [
+          "52.Chenyang Li, Zelin Qin, Yinhui Li, Zhanchun Chen, Jianglin Liu, Jianguo Liang, Jun Feng. Investigation on mechanical behaviors under fatigue load of stacking sequences considering autofrettage process for highly reliable hydrogen storage vessel[J]. Journal of Energy Storage, 2024, 82: 110538."
+        ],
+        [
+          "51.Weiwei Sun, Xiaoyu Cui, Jun Yuan, Chong Cui, Yuqing Wu, Wenze Ni, Jun Feng. Performance comparison analysis of cold isostatic pressing and vibrational method for reactive powder concrete[J]. Construction and Building Materials, 2024, 431: 136476."
+        ],
+        [
+          "50.冯君, 张楠, 宋梅利, 陈杨, 赵晓冬, 梁建国. 基于渐进均匀化方法的CFRP缠绕储氢气瓶多尺度仿真研究[J]. 复合材料科学与工程, 2024, 1: 66-73."
+        ],
+        [
+          "49.Wenze Ni, Xiaoyu Cui, Jun Yuan, Weiwei Sun, Chong Cui, Yuqing Wu, Jun Feng. The influence of fiber, aggregate and cementitious materials on the mechanical properties of ultra-high content steel fiber reinforced reactive powder concrete[J]. Construction and Building Materials, 2024, 431: 136530."
+        ],
+        [
+          "48.李佳, 宋梅利, 冯君, 汤海斌. 面向激光增材制造的仿生薄壁结构抗冲击研究[J]. 工程设计学报, 2024, 31(1): 1-7."
+        ],
+        [
+          "47.Chucai Peng, Chufan Ding, Bin Chen, Xichen Sun, Weibing Li, Taotao Qin, Jun Feng. Air-Backed Aluminum Shells Subjected to Underwater Penetration: Torpedo Interception Simulations[J]. Journal of Marine Science and Engineering, 2023, 11(2): 392."
+        ],
+        [
+          "46.Jianguo Liang, Lihua Liu, Zelin Qin, Xiaodong Zhao, Zhi Li, Uwayezu Emmanuel, Jun Feng. Experimental Study of Curing Temperature Effect on Mechanical Performance of Carbon Fiber Composites with Application to Filament Winding Pressure Vessel Design[J]. Polymers, 2023, 15(4): 982."
+        ],
+        [
+          "45.Xiaodong Zhao, Jianguo Liang, Jianglin Liu, Jun Feng, Zelin Qin, Haifeng Gao, Zhangxin Guo, Zhaotun Jia. A novel multi-filament winding technique for type III composite pressure vessel: From CFRP cross-undulation concept to structural performance validation[J]. International Journal of Hydrogen Energy, 2023, 48(45): 17237-17250."
+        ],
+        [
+          "44.孙溪晨, 陈柄丞, 汪洋, 冯君. 细菌ECC的自愈合及力学性能研究[J]. 硅酸盐通报, 2023, 42(06):1960-1969+1979."
+        ],
+        [
+          "43.Bingcheng Chen, Lufei Du, Jun Yuan, Xichen Sun, Madura Pathirage, Weiwei Sun, Jun Feng. A Experimental Study on Engineered Cementitious Composites (ECC) Incorporated with Sporosarcina pasteurii[J]. Buildings, 2022, 12(5): 691."
+        ],
+        [
+          "42.Nan Zhang, Shuai Gao, Meili Song, Yang Chen, Xiaodong Zhao, Jianguo Liang, Jun Feng. A Multiscale Study of CFRP Based on Asymptotic Homogenization with Application to Mechanical Analysis of Composite Pressure Vessels[J]. Polymers, 2022, 14(14): 2817."
+        ],
+        [
+          "41.Bo Pu, Xiaoming Wang, Weibing Li, Jun Feng. Analytical Model Formulation of Steel Plate Reinforced Concrete Walls against Hard Projectile Impact[J]. Applied Sciences, 2022, 12(1): 518."
+        ],
+        [
+          "40.Jun Feng, Weiwei Sun, Le Chen, Bingcheng Chen, Emran Arkin, Lufei Du, Madura Pathirage. Engineered Cementitious Composites using Chinese local ingredients: Material preparation and numerical investigation[J]. Case Studies in Construction Materials, 2022, 16: e00852."
+        ],
+        [
+          "39.Weiwei Sun, Zhenping Wang, Jun Feng, Wentao Gu. Surface Wind Pressure Distribution of Molten-Salt Power Tower by CFD Analysis[J]. Arabian Journal for Science and Engineering, 2022, 1-11."
+        ],
+        [
+          "38.Qiang He, Yonghui Wang, Hang Gu, Jun Feng, Honggen Zhou. The dynamic behavior of fractal-like tubes with Sierpinski hierarchy under axial loading[J]. Engineering with Computers, 2022, 38(2): 1285-1298."
+        ],
+        [
+          "37.Yu Chen, Jun Feng, Qiang He, Yu Wang, Yu Sun, Chengtao Yu. A methodology for dynamic behavior analysis of the slider-crank mechanism considering clearance joint[J]. International Journal of Nonlinear Sciences and Numerical Simulation, 2021, 22(3-4): 373-390."
+        ],
+        [
+          "36.Yu Chen, Jun Feng, Xu Peng, Yu Sun, Qiang He, Chengtao Yu.An approach for dynamic analysis of planar multibody systems with revolute clearance joints[J]. Engineering with Computers, 2021, 37(3): 2159-2172."
+        ],
+        [
+          "35.Bingcheng Chen, Weiwei Sun, Xichen Sun, Chong Cui, Jianzhong Lai, Yang Wang, Jun Feng. Crack sealing evaluation of self-healing mortar with Sporosarcina pasteurii: Influence of bacterial concentration and air-entraining agent[J]. Process Biochemistry, 2021, 107: 100-111."
+        ],
+        [
+          "34.Jun Feng, Bingcheng Chen, Weiwei Sun, Yang Wang. Microbial induced calcium carbonate precipitation study using Bacillus subtilis with application to self-healing concrete preparation and characterization[J]. Construction and Building Materials, 2021, 280: 122460."
+        ],
+        [
+          "33.Le Chen, Weiwei Sun, Bingcheng Chen, Ze Shi, Jianzhong Lai, Jun Feng. Multiscale study of fibre orientation effect on pullout and tensile behavior of steel fibre reinforced concrete[J]. Construction and Building Materials, 2021, 283: 122506."
+        ],
+        [
+          "32.Weiwei Sun, Jun Feng, Fengtao Mao. Pressure distribution of central cone silos during filling and discharge: Multi-scale experimental study[J]. Structures, 2021, 34: 42-50."
+        ],
+        [
+          "31.Xichen Sun, Jie Chen, Siyi Lu, Miaomiao Liu, Siyu Chen, Yifei Nan, Yang Wang, Jun Feng. Ureolytic MICP-based self-healing mortar under artificial seawater incubation[J]. Sustainability, 2021, 13(9): 4834."
+        ],
+        [
+          "30.冯君, 陈柄丞, 卢思怡, 胡玮, 许欣, 张耀. 基于生物矿化机理的自愈合混凝土制备与表征[J]. 功能材料, 2021, 52(3): 3026-3033."
+        ],
+        [
+          "29.Weiwei Sun, Jianping Zhu, Xudong Zhang, Chenchen Wang, Lei Wang, Jun Feng. Multi-scale experimental study on filling and discharge of squat silos with aboveground conveying channels[J]. Journal of Stored Products Research, 2020, 88: 101679."
+        ],
+        [
+          "28.Jun Feng, Weibing Li , Chufan Ding, Dacheng Gao, Ze Shi, Jianguo Liang. Numerical and analytical investigations on projectile perforation on steel–concrete–steel sandwich panels[J]. Results in Engineering, 2020, 8: 100164."
+        ],
+        [
+          "27.Weiwei Sun, Ze Shi, Bingcheng Chen, Jun Feng. Numerical study on RC multilayer perforation with application to GA-BP neural network investigation[J]. Civil Engineering Journal, 2020, 6: 806-819."
+        ],
+        [
+          "26. Jun Feng, Weiwei Sun, Lei Wang, Le Chen, Sainan Xue, Weixin Li. Terminal ballistic and static impactive loading on thick concrete target[J]. Construction and Building Materials, 2020, 251: 118899."
+        ],
+        [
+          "25. Le Chen, Weiwei Sun, Bingcheng Chen, Sen Xu, Jianguo Liang, Chufan Ding, Jun Feng. A Comparative Study on Blast-Resistant Performance of Steel and PVA Fiber-Reinforced Concrete: Experimental and Numerical Analyses[J]. Crystals, 2020, 10(8):707."
+        ],
+        [
+          "24. Wenjin Yao, Weiwei Sun, Ze Shi, Bingcheng Chen, Le Chen, Jun Feng. Blast-Resistant Performance of Hybrid Fiber-Reinforced Concrete (HFRC) Panels Subjected to Contact Detonation[J]. Applied Science, 2020, 10:241."
+        ],
+        [
+          "23. Qiang He, Jun Feng, Yunjiang Chen, Honggen Zhou. Mechanical properties of spider-web hierarchical honeycombs subjected to out-of-plane impact loading[J]. Journal of Sandwich Structures and Materials, 2020, 22(3):771-796."
+        ],
+        [
+          "22. Dacheng Gao, Wenjin Yao, Yang Ren, Qi Wu, Jun Feng. FBG testing on inside strain capturing of concrete blocks subjected to hard projectiles penetration[C]. Journal of Physics: Conference Series, 2020, 1507:032053."
+        ],
+        [
+          "21. Lei Shen, Weixin Li, Xinwei Zhou, Jun Feng, Giovanni Di Luzio, Qiangwen Ren, Gianluca Cusatis. Multiphysics Lattice Discrete Particle Model for the simulation of concrete thermal spalling[J]. Cement and Concrete Composites, 2020, 106: 103457."
+        ],
+        [
+          "20. Jun Feng, Xudong Gao, Jizheng Li, Haolin Dong, Wenjin Yao, Xingsheng Wang, Weiwei Sun. Penetration resistance of hybrid-fiber-reinforced high-strength concrete under projectile multi-impact[J]. Construction and Building Materials, 2019, 202: 341-352."
+        ],
+        [
+          "19.Qiang He, Jun Feng, Zhou Honggen. A numerical study on the in-plane dynamic crushing of self-similar hierarchical honeycombs[J]. Mechanics of Materials, 2019, 138: 103151."
+        ],
+        [
+          "18. Jun Feng, Xudong Gao, Jizheng Li, Haolin Dong, Qiang He, Jianguo Liang, Weiwei Sun. Influence of fiber mixture on impact response of ultra-high-performance hybrid fiber reinforced cementitious composite[J]. Composites Part B: Engineering, 2019, 163: 487-496."
+        ],
+        [
+          "17. Qiang He, Jun Feng, Honggen Zhou. A numerical study on the in-plane dynamic crushing of self-similar hierarchical honeycombs[J]. Mechanics of Materials, 2019, 138: 103151."
+        ],
+        [
+          "16. Qiang He, Jun Feng, Honggen Zhou, Guizhong Tian. Numerical study on the dynamic behavior of circular honeycomb structure with concentrated filling inclusions defects[J], Journal of Mechanical Science and Technology, 2018, 32 (8): 3727-3735."
+        ],
+        [
+          "15. Jun Feng, Weiwei Sun, BaoMing Li. Numerical study of size effect in concrete penetration with LDPM[J], Defence Technology , 2018, 14(5): 560-569."
+        ],
+        [
+          "14. Jun Feng, Meili Song, Weiwei Sun, Lei Wang,Weibing Li, Wenbin Li. Thick plain concrete targets subjected to high speed penetration of 30CrMnSiNi2A steel projectiles: tests and analyses[J]. International Journal of Impact Engineering, 2018, 122: 305-317"
+        ],
+        [
+          "13. Jun Feng, Meili Song, Qiang He, Weiwei Sun, Lei Wang, Kaijing Luo. Numerical study on the hard projectile perforation on RC panels with LDPM[J], Construction and Building Materials, 2018, 183: 58-74."
+        ],
+        [
+          "12. 冯君, 李文彬, 徐磊, 陈宇, 陈曦. 刚性弹体对素混凝土厚靶侵彻响应的LDPM数值模拟研究[J]. 振动与冲击, 2018, 37(8):75-81."
+        ],
+        [
+          "11. Jun Feng, Weiwei Sun, Hongzhou Zhai, Lei Wang, Haolin Dong, Qi Wu. Experimental study on hybrid effect evaluation of fiber reinforced concrete subjected to drop weight impacts. Materials, 11(12) (2018) 2563."
+        ],
+        [
+          "10. Jun Feng, Wenjin Yao, Weixin Li, Wenbin Li. Lattice discrete particle modeling of plain concrete perforation responses[J], International Journal of Impact Engineering, 2017 109: 39–51."
+        ],
+        [
+          "9. J. Feng, W.B. Li, G.W. Pan, X.M. Wang. Cavitation analysis of spherical shock waves evolution in concrete medium[J]. Acta Mechanica, 2017, 228: 401-414."
+        ],
+        [
+          "8. 冯君, 孙巍巍, 刘志林, 王晓鸣. 带装甲钢背板的钢纤维混凝土靶抗侵彻试验及数值模拟研究[J]. 兵工学报, 2017, 38(6):4-14."
+        ],
+        [
+          "7. 冯君, 孙巍巍, 张武满, 刘志林, 王晓鸣. 离散元模拟钢筋混凝土靶板贯穿响应研究[J]. 弹道学报, 2017, 29(2): 26-33."
+        ],
+        [
+          "6. Jun Feng, Weiwei Sun, Zhilin Liu, Chong Cui, Xiaoming Wang. An armour-piercing projectile penetration in a double-layered target of ultra-high-performance fiber reinforced concrete and armour steel: experimental and numerical analyses[J]. Materials & Design, 2016, 102: 131-141."
+        ],
+        [
+          "5. 宋梅利, 李文彬, 王晓鸣, 冯君, 刘志林. 弹体高速侵彻效率的实验和量纲分析 [J]. 爆炸与冲击, 2016, 36(6):752-758."
+        ],
+        [
+          "4. 刘志林, 孙巍巍, 王晓鸣, 冯君. 基于盖帽模型的混凝土动态球型空腔膨胀模型和侵彻阻力分析[J]. 兵工学报, 2015, 36(12):2209-2216."
+        ],
+        [
+          "3. Jun Feng, Wenbin Li, Xiaoming Wang, Meili Song, Huaqing Ren, Weibing Li. Dynamic spherical cavity expansion analysis of rate-dependent concrete material with scale effect[J], International Journal of Impact Engineering, 2015, 84: 24–37."
+        ],
+        [
+          "2. J. Feng, W.W. Sun, X.M. Wang, X.Y. Shi. Mechanical analyses of hooked fiber pullout performance in ultra-high-performance concrete[J]. Construction and Building Materials, 2014, 69: 403-10."
+        ],
+        [
+          "1. Jun Feng, Xiaoming Wang, Weiwei Sun. ANALYSIS OF PARAMETERS FOR CONCRETE DYNAMIC SPHERICAL CAVITY EXPANSION MODEL IN GENERAL FORM[C], In: 27th International Symposium on Ballistic, Freiburg, Germany; 2013. p. 1788-99."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 冯君，孙溪晨，杜鲁飞，等. 基于真空预压的脲酶催化加固钙质砂岛礁的方法及系统，专利号：ZL202211049931.1"
+        ],
+        [
+          "2. 冯君，丁初帆，李伟兵，等. 超疏水表面微型多用途水下无人潜航器壳体平台，专利号：ZL202110797176.4"
+        ],
+        [
+          "3. 冯君，孙溪晨，陈捷，等. 一种骨仿生水泥基梯度弹道材料及其制备方法，专利号：ZL202110403098.5"
+        ],
+        [
+          "4. 冯君，孙溪晨，陈柄丞，等. 混凝土渗水性测评用混凝土试件、测评装置及测试方法，专利号：ZL202010964936.1"
+        ],
+        [
+          "5. 冯君，陈乐，孙巍巍，等. 一种混杂纤维混凝土的建模方法，专利号：ZL201910373828.4"
+        ],
+        [
+          "6. 冯君，吴樾，陈乐，等. 控制钢纤维混凝土中钢纤维分布方向的分层浇筑工艺，专利号：ZL201910552590.1"
+        ],
+        [
+          "7. 冯君，高达成，姚文进，等. 一种双重增益战斗部，专利号：ZL201911068838.3"
+        ],
+        [
+          "8. 冯君，陈柄丞，汪洋，等. 裂缝自修复混凝土及其制备与修复方法，专利号：ZL201911372348.2"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1. 指导学生荣获2022年江苏省研究生“先进生物与绿色环保技术”创新实践大赛三等奖。"
+        ],
+        [
+          "2. 指导学生荣获2021年度挑战杯大学生创业计划竞赛校赛铜奖奖项。"
+        ],
+        [
+          "3. 指导学生荣获2020年江苏省高校创新创业“金种子”孵育五星级项目、最佳团队奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1.王磊，2020届土木工程专业硕士，学位论文题目“动能弹侵彻混凝土厚靶的试验与仿真研究”；"
+        ],
+        [
+          "2.吴樾，2020届土木工程专业硕士，学位论文题目“工程水泥基复合材料的模拟分析”；"
+        ],
+        [
+          "3.施泽，2020届兵器科学与技术专业学士（保研北理工），学位论文题目“基于物质点法的动能弹侵彻混凝土研究”；"
+        ],
+        [
+          "4.谢惟肖，2020届中法工程师学院学士（东南大学读研），学位论文题目“自愈合混凝土材料制备及其修复评价”；"
+        ],
+        [
+          "5.陈乐，2021届土木工程专业硕士（国奖），学位论文题目“PVA和钢纤维混凝土抗爆性能的多尺度研究”；"
+        ],
+        [
+          "6.陈柄丞，2022届土木工程专业硕士（国奖），学位论文题目“基于微生物矿化的自愈合水泥基材料制备与表征”；"
+        ],
+        [
+          "7.张楠，2023届机械工程专业硕士（国奖），学位论文题目“碳纤维缠绕IV型储氢压力容器的跨尺度分析”；"
+        ],
+        [
+          "8.高帅，2023届机械工程专业硕士，学位论文题目“碳纤维缠绕车载储氢气瓶结构设计与有限元分析”；"
+        ],
+        [
+          "9.丁初帆，2023届兵器工程专业硕士，学位论文题目“动能侵彻体对水下壳体的毁伤机理数值模拟研究”；"
+        ],
+        [
+          "10.南毅飞，2023届工程力学专业学士（哈工大读研），学位论文题目“基于空腔膨胀理论的机场跑道复合介质侵彻机理研究”；"
+        ],
+        [
+          "11.卢思怡，2023届工程力学专业学士，学位论文题目“3D打印金属蜂窝结构的压缩吸能特性研究”；"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年4月12日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7RxDquAaQlNxlZsHIMQCi0wwr4Mry3IWU",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=WVqjMeIp1srH5XdG-kQOhA==&yxsh=QzH4oUyuFJQ=&zydm=ZIZsr0qYD8I="
+}

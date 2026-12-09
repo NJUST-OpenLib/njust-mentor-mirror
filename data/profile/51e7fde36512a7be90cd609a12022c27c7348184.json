@@ -1,0 +1,364 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "花伟杰",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0702 物理学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "花伟杰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1982年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏南通"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wjhua@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "理学院应用物理系"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "理学院746"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://jszy.njust.edu.cn/lxy/hwj_en/list.psp"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、招收专业方向 硕士: 物理学（专业代码：0702） 方向1）X射线物理 博士: 物理学（专业代码：0702） 方向1) 半导体材料结构与X射线光谱学 方向2) 晶体材料光物理与X射线光谱学 方向3) 分子光化学与超快X射线光谱学 2、招收说明 o 关于调剂硕士研究生： 欢迎计算机/软件工程相关专业方向学生的参加南京理工大学物理学院的硕士研究生调剂面试。愿意接受对计算机程序、人工智能等在物质科学中的应用感兴趣的学生。 调剂信息发布于物理学院网站：https://physics.njust.edu.cn/18249/list.htm。是否有报考资格，可咨询物理学院负责研究生招生的老师（电话、邮件信息可通过该网页找到）。 可发简历至邮箱wjhua@njust.edu.cn咨询。 o For International Students Pursuing a Master's or Doctoral Degree: Currently, our group are looking for applicants with a background in computer science, software engineering, or artificial intelligence. We usually do not accept international students with a background in physics or chemistry, unless there is a specific relevant match. 3、研究领域方向介绍 o 研究方向： X射线光谱学与超快动力学 1901年，伦琴因发现X射线获得了首届诺贝尔物理学奖。一百多年以来，X射线已经成为探测物质结构和超快动力学的有效工具，广泛应用于各种气相分子与离子、凝聚相材料。实验测量主要依赖于同步辐射光源、X射线自由电子激光，均为大科学装置。其中，同步辐射光源中国仅四台（北京、上海、合肥、台湾新竹），而X射线自由电子激光（因造价更昂贵）仅一台（上海）。上海的软X射线自由电子激光装置2023年初刚开始对用户开放。我们的研究是大科学装置相应的理论研究。主要通过解薛定谔方程来解释前沿的实验和预言新实验。我们结合物理（原子分子与光学物理、固体物理、非线性光学）、化学（量子化学、分子动力学、光化学），自主开发程序软件，并结合使用商业/开源软件，开展研究。研究组与中国、欧洲（瑞典、德、意）、美国的理论与实验组有广泛的交流与合作。 o 研究性质: 理论模拟（利用软件解量子力学薛定谔方程） o 领域入门文章: [1] W. Hua, B. Gao, Y. Luo, 化学进展 2012, 24, 964, First-principles simulation of soft X-ray spectroscopy, https://manu56.magtech.com.cn/progchem/EN/Y2012/V24/I06/964, 期刊网站高下载文章（所有时间排名第5） [2] W. Hua, Structure and spectroscopy of bio- and nano-materials from first-principles simulations, ISBN:978-91-7415-928-8, Stockholm: Universitetetsservice AB, Sweden, 2011, https://www.diva-portal.org/smash/get/diva2:407490/FULLTEXT01.pdf"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "(1) 2016.12至今，南京理工大学，应用物理系，“青年拔尖人才选聘计划”教授"
+        ],
+        [
+          "(2) 2015.5-2016.12 瑞典皇家工学院，博士后"
+        ],
+        [
+          "(3) 2013.4-2015.4 美国加利福尼亚大学尔湾分校，博士后"
+        ],
+        [
+          "(4) 2011.5-2013.3 瑞典皇家工学院，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "(1) 2007.12-2011.4 瑞典皇家工学院，生物技术学院，生物技术博士"
+        ],
+        [
+          "(2) 2004.9-2010.12 南京大学，化学化工学院，化学博士"
+        ],
+        [
+          "(3) 2000.9-2004.6 南京大学，化学化工学院，化学系, 理学学士，化学本科。"
+        ],
+        [
+          "2000.9-2002.6 南京大学，基础学科教育学院（现匡亚明学院）基地班，本科大理科强化教育"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2017 江苏省“双创”计划双创博士"
+        ],
+        [
+          "2016 入选南京理工大学\"青年拔尖人才选聘计划\""
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国化学学会高级会员、中国物理学会会员、江苏省物理学会会员。"
+        ],
+        [
+          "Phys. Rev. Lett., Chem. Sci., Chem. Comm., J. Phys. Chem. Lett./A/B/C，PCCP 等三十多个杂志审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家级科研项目："
+        ],
+        [
+          "国家自然科学基金(面上项目, 12274229 ), 2023-2026, [项目负责人]"
+        ],
+        [
+          "国家自然科学基金(面上项目, 11774174), 2018-2021, [项目负责人]"
+        ],
+        [
+          "国家自然科学基金(青年项目, 21703105), 2018-2020, [项目负责人]"
+        ],
+        [
+          "瑞典科学基金会，2016-2019，[共同负责人]（总人数2，本人排名第2）"
+        ],
+        [
+          "瑞典Lars Hierta纪念基金会，2012， [项目负责人]"
+        ],
+        [
+          "主持省级科研项目："
+        ],
+        [
+          "江苏省双创计划“双创博士”，2018-2020，已结题"
+        ],
+        [
+          "江苏省自然科学基金青年项目（BK20170833），2017.7-2020.6,[项目负责人]，已结题"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性论文"
+        ],
+        [
+          "[1] Transient X-ray Absorption Signatures of Photodissociation Pathways and Conical Intersection Dynamics in Phenol, G. Ge, S.-Y. Wang, W. Hua*, JACS Au 2026, 00, 000"
+        ],
+        [
+          "[2] MCNOX: A code for computing and interpreting ultrafast nonlinear X-ray spectra of molecules at the multiconfigurational level, W. Hua*, Comput. Phys. Commun. 2024, 296, 109016"
+        ],
+        [
+          "[3] Thermally Activated Delayed Fluorescence in an Organic Cocrystal: Narrowing the Singlet Triplet Energy Gap via Charge Transfer, L. Su#, W. Hua#, Y. Liu, G. Tian, M. Chen, M. Chen, F. Yang, S. Wang, X. Zhang, Y. Luo, W. Hu*, Angew. Chem. Int. Ed. 2019, 58, 11311"
+        ],
+        [
+          "[4] Manipulating Spatial Alignment of Donor and Acceptor in Host-Guest MOF for TADF, X. Liu#, W. Hua#, H. X. Nie, M. Chen, Z. Chang*, X. H. Bu*, Natl. Sci. Rev. 2022, 9, nwab222"
+        ],
+        [
+          "[5] Study of double core hole excitations in molecules by X-ray double-quantum-coherence signals: a multi-configuration simulation, W. Hua, K. Bennett, Y. Zhang, Y. Luo, S. Mukamel, Chem. Sci. 2016, 7, 5922"
+        ],
+        [
+          "[6] Mapping Hydrogen Positions along the Proton Transfer Pathway in an Organic Crystal by Computational X ray Spectra, G. Ge, J.-R. Zhang, S.-Y. Wang, M. Wei, Y. Ji, S. Duan, K. Ueda, W. Hua*, J. Phys. Chem. Lett. 2024, 15, 23, 6051–6061"
+        ],
+        [
+          "[7] Transient X-ray absorption spectral fingerprints of the S1 dark state in uracil, W. Hua*, S. Mukamel*, Y. Luo, J. Phys. Chem. Lett. 2019, 10, 7172"
+        ],
+        [
+          "[Supplementary journal cover]"
+        ],
+        [
+          "[Highlighted by ACS Live Slides] (Video in MP4 format)"
+        ],
+        [
+          "[8] Global Impact and Balancing Act: Deciphering the Effect of Fluorination on B 1s Binding Energies in Fluorinated h-BN Nanosheets, Y. Xiao#, J.-R. Zhang#, S.-Y. Wang, W Hua*, Precis. Chem. 2024, 2, 239"
+        ],
+        [
+          "[9] Interpreting the Cu−O2 Antibonding Nature in Two Cu−O2 Complexes from Cu L?Edge X?ray Absorption Spectra, S.-Y. Wang, J.-R. Zhang, M. Guo, and W. Hua*, Inorg. Chem .2023, 62,17115 [Supplementary journal cover]"
+        ],
+        [
+          "[10] Accurate K-edge X-ray photoelectron and absorption spectra of g-C3N4 nanosheet by first-principles simulations and reinterpretations, J. Zhang#, Y. Ma#, S. Wang, J. Ding, B. Gao, E. Kan, W. Hua*, PCCP 2019, 21, 22819, [2019 Hot PCCP Article]"
+        ],
+        [
+          "[11] Monitoring conical intersections in the ring opening of furan by Attosecond Stimulated X-ray Raman Spectroscopy, W. Hua#, S. Oesterling#, J. D. Biggs, Y. Zhang, H. Ando, R. de Vivie-Riedle, B. P. Fingerhut, and S. Mukamel, Struct. Dyn. 2016, 3, 023601."
+        ],
+        [
+          "[Most Read Articles in Structural Dynamics in 2016]"
+        ],
+        [
+          "[12] Core Hole Effect to Valence Excitations: Tracking and Visualizing the Same Excitation in XPS Shake-Up Satellites and UV Absorption Spectra, J. Zhang, S. Wang, W. Hua*, J. Chem. Theory Comput. 2024, 20, 14, 6125"
+        ],
+        [
+          "#共同一作 *通讯作者"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "软件程序贡献："
+        ],
+        [
+          "http://jszy.njust.edu.cn/lxy/hwj_en/list.psp"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科教学课程："
+        ],
+        [
+          "1、《诺贝尔物理、化学奖选讲：光、量子与结构》（Selected topics of Nobel Prizes in Physics and Chemistry: light, quanta, and structure），主讲 （1学分），本科公选，本科生新生研讨课, 开课时间 ：2020春-（新开课）, 主讲 （1学分），本科公选"
+        ],
+        [
+          "2024年，本课程入选江苏省普通本科高校课程思政典型案例。"
+        ],
+        [
+          "2、《X射线光谱学基础与前沿》，QY000050，2024春，主讲 （1学分），本科公选"
+        ],
+        [
+          "研究生教学课程：\n1、《现代电子结构理论》（Modern Electronic Structure Theory），研究生课，开课时间 ：2021春- ，主讲（3学分），物理/化学/材料博士生"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "团队主要研究方向：X射线光谱学与超快动力学。研究方向属于物理、化学、计算机学科的交叉。\nGroup\nProf. Weijie Hua （花伟杰）\nAssoc. Prof. Junxiang Zuo （左俊祥）\nMinrui Wei AI for X-ray spectroscopy\nSheng-Yu Wang Transition metal complexes\nJun-Rong Zhang Single-atom catalysis\nGuoyan Ge Photochemistry and ultrafast X-ray spectroscopy\nQingfang Mu MOF, TADF materials\nLu Zhang High-resolution X-ray spectroscopy\nZhe Hou Ultrafast X-ray spectroscopy\nYang Xiao 2D materials\nJinyu Li Interstellar molecules (co-supervised by JZ)\nYing Xing PES and reactions (co-supervised by JZ)\nYuye Wu PES and reactions (co-supervised by JZ)\nCheng Zhang\nHaoyu Liu\nJingfang Liu\nYubo Jiang\nGroup News\n2026.3 祝贺王胜雨文章被 Commun. Chem.接收！\n2026.3 祝贺邢颖文章被 J. Chem. Phys.接收！\n2026.2 祝贺葛国燕文章被 JACS Au 接收！\n2026.2 祝贺魏敏锐文章被 J. Chem. Theory Comput. 接收！\n2025年，魏敏锐博士入选“江苏省卓越博士后”计划。\n2025年，张俊荣同学博士论文《精确计算二维非金属材料软X射线光谱的方法发展与应用》获评 2025年度南京理工大学优秀博士学位论文（学院共3人）。\n2025年，张璐同学硕士论文《双原子分子与阳离子振动分辨X射线光谱的理论研究》获评 2025年度南京理工大学优秀硕士学术学位论文。\n2024年，张璐同学被评为2024届“优秀毕业研究生”。\n2023年，魏敏锐同学入选南京理工大学“优秀博士生培养项目”（学院共3人）。\n2022年，组内4名学生（3名博士、1名硕士）获得了一等奖学金。\n指导本科毕业论文\n2018.5（物理系2人）\nXinzhe Du （中科大读研）, Zuoyu Huang\n2019.5（物理系1人，计算机学院1人）\nKaijun Shen（美国Rice大学读研）, Haodong Yang（合肥某软件公司）\n2020.5（物理系1人-校内导师））\nWei Lin （华东师范大学读研）\n2021.5（物理系1人，数学系1人）\nLonghui Deng, Zhuowen Zhang\n2022.5（化院1人-校内导师）\nGuangda Luo （中科大读研）\n2023.5 （物理1人）\nHaokan Jia\n2024.5（物理系1人，化院1人-校内导师））\nChenqian Jiao （中科大读研）Hengjia Zhang（中科大读研）\n2025.5 （物理1人）\nQingling Wei\n招生\n（1） 招硕士研究生：\n欢迎对物理、化学、材料、生物领域理论计算研究感兴趣的硕士研究生加入研究团队学习。\n硕士报考: 0702 物理学\n10）X射线物理\n（2） 招博士研究生：\n欢迎对物理、化学、材料、生物领域理论计算研究感兴趣的博士研究生加入研究团队学习。\n博士报考: 0702 物理学\n09) 半导体材料结构与X射线光谱学\n10) 晶体材料光物理与X射线光谱学\n11) 分子光化学与超快X射线光谱学\n（3） 招博士后（Postdoc）：\n欢迎有（满足以下其中一项即可）理论计算研究背景/经历的博士后加入研究团队工作。\n1）有任意语言的编程经验，或物理、化学领域理论方法发展研究的经历\n2）分子动力学，特别是势能面、波包动力学、非绝热动力学相关的研究经历\n3）分子物理，特别是多参考水平电子结构计算相关研究的经历\n4）理论化学/量子化学，特别是多参考量子化学计算、光化学模拟相关的研究经历\n5）分子与材料的光谱、非线性光学相关研究经历\n江苏省卓越博士后：\nhttps://rs.njust.edu.cn/a7/ea/c13149a305130/page.htm\n领域入门参考\n[1] W. Hua, B. Gao, Y. Luo, 化学进展 2012, 24, 964, First-principles simulation of soft X-ray spectroscopy, https://manu56.magtech.com.cn/progchem/EN/Y2012/V24/I06/964, 期刊网站高下载文章（所有时间排名第5）\n[2] W. Hua, Structure and spectroscopy of bio- and nano-materials from first-principles simulations, ISBN:978-91-7415-928-8, Stockholm: Universitetetsservice AB, Sweden, 2011, https://www.diva-portal.org/smash/get/diva2:407490/FULLTEXT01.pdf"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "Falculty"
+        ],
+        [
+          "?Prof. Weijie Hua （花伟杰）"
+        ],
+        [
+          "?Assoc. Prof. Junxiang Zuo （左俊祥，国家级青年人才）"
+        ],
+        [
+          "?Lecturer Zailan Zhang （张再兰）"
+        ],
+        [
+          "Postdoc and Graduate students"
+        ],
+        [
+          "?Minrui Wei (Postdoc) AI for X-ray spectroscopy"
+        ],
+        [
+          "?Sheng-Yu Wang Transition metal complexes"
+        ],
+        [
+          "?Jun-Rong Zhang Single-atom catalysis"
+        ],
+        [
+          "?Guoyan Ge Photochemistry and ultrafast X-ray spectroscopy"
+        ],
+        [
+          "?Qingfang Mu MOF, TADF materials"
+        ],
+        [
+          "?Lu Zhang High-resolution X-ray spectroscopy"
+        ],
+        [
+          "?Zhe Hou Ultrafast X-ray spectroscopy"
+        ],
+        [
+          "?Yang Xiao 2D materials"
+        ],
+        [
+          "?Jinyu Li Interstellar molecules (co-supervised by JZ)"
+        ],
+        [
+          "?Ying Xing Machine learning PES and reactions (co-supervised by JZ)"
+        ],
+        [
+          "?Yuye Wu Machine learning PES and reactions (co-supervised by JZ)"
+        ],
+        [
+          "?Longhao Wang Wavepacket method"
+        ],
+        [
+          "?Peiyao Qu Organic Scintillation Crystals"
+        ],
+        [
+          "?Junyan Zhang Single-atom catalysis"
+        ],
+        [
+          "Undergraduate students："
+        ],
+        [
+          "?Cheng Zhang, Haoyu Liu, Jingfang Liu, Yubo Jiang"
+        ],
+        [
+          "Talented Secondary School Students (through Jiangsu Province’s ‘Talent Program’ 江苏省中学生英才计划)"
+        ],
+        [
+          "?Haoxuan Feng, Haoran Wang, Zuoyi Yang, Jinyi Yu, Junhan Zuo"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年6月26日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7zbxaR!CVM1FhpmXbJ8MxSkniainiiN7U",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=g-fgxJOY!TdHm0RHmnXqtw==&yxsh=NdvS6jFHEMk=&zydm=us2YWEyBrnc="
+}

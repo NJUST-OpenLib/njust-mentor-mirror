@@ -1,0 +1,93 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陈庆伟",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈庆伟"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1963年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "cqwnjust@hotmail.com"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84303049"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081101|控制理论与控制工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、智能控制与智能系统 研究模糊控制、神经网络控制和其于生物机理的智能控制理论和方法 2、网络化控制系统 主要研究网络化控制系统的建模、系统分析、设计方法以及调度和控制协同设计等。 3、运动体高精度跟踪控制系统 研究运动体跟踪控制系统的新型结构、非线性控制器的设计。"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "《兵工学报》编委，中国自动化学会空间及运动体控制委员会委员，中国自动化学会智能自动化委员会委员，江苏省自动化学会理事。"
+        ]
+      ]
+    }
+  ],
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=-jJwXUVZONHJ9ut68Bl3Sg==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

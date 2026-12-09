@@ -1,0 +1,226 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "彭澎",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0804 仪器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "彭澎"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年7月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "p.peng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学机械工程学院419室"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.scholarmate.com/psnweb/homepage/show?module=pub"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0804|仪器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、动态测试计量及信号处理技术；2、引导式智能的边缘感知与性能预测；3、新质新域毁伤评估技术；"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020.12—2023.10，南京理工大学，航空宇航科学与技术，博士后"
+        ],
+        [
+          "2023.11—至今，南京理工大学，仪器科学与技术，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.09—2020.11，南京理工大学，仪器科学与技术，硕博连读"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2022.09，军委科技委军事技术发明奖二等奖，2/4"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《海军航空大学学报》、《应用基础与工程科学学报》、《弹箭与制导学报》青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金青年科学基金项目、173基础加强计划技术领域基金项目、装备发展部国防预研项目等，作为核心骨干成员参加了装备发展部毁伤专项、军委科技委创新特区项目、国防技术基础、总装预研，以及横向课题等10余项国防项目。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Peng Peng, Yongjian Zhang, Changan Di*. Dynamic parameter estimation method of impact between bourrelet and barrel based on experimental value correction[J].Alexandria Engineering Journal, 2023, 65: 983-995."
+        ],
+        [
+          "[2] Dahai Li, Peng Peng*, Cong Xu, Yongjian Zhang, Changan Di*. Study on the mechanical-electric effect law of dynamic output voltage of board level mounted BaTiO3-MLCC under high impact[J]. Measurement, 2022, 190: 110639."
+        ],
+        [
+          "[3] Yongjian Zhang, Peng Peng*, Tiantian Liu, Dahai Li, Changan Di. A measurement method of in-bore projectile motion acceleration based on bottom pressure correction [J]. Measurement Science and Technology, 2024, 35(8): Online."
+        ],
+        [
+          "[4] 彭澎, 狄长安, 张永建, 陈昊飞，宋炜，尹强. 基于可调谐半导体激光吸收光谱的武器发射气体浓度在线检测研究[J]. 兵工学报, 2018, 39(7): 1397-1403."
+        ],
+        [
+          "[5] 彭澎, 狄长安, 王哲军. 基于位移传感器阵列的卡膛几何参数测量方法[J]. 兵工学报, 2017,38(2): 240-245."
+        ],
+        [
+          "[6] Peng Peng, Chang’an Di, Linfang Qian, Guangsong Chen. Parameter Identification and Experimental Investigation of Sphere-Plane Contact Impact Dynamics[J]. Experimental Techniques, 2017, 41: 547-555."
+        ],
+        [
+          "[7] Peng Peng, Chang’an Di, Guangsong Chen. An Experimental Correction Method for Relative Indentation of Normal Contact [J]. Journal of Mechanics, 2020, 36(6): 971-984."
+        ],
+        [
+          "[8] Peng Peng, Chang’an Di, Long Chen, Guangsong Chen, Dahai Li. Simple and Fast Evaluation of the Dynamic Characteristics of a Force Measurement System[J]. 2019 IEEE SENSORS, Montreal, Canada."
+        ],
+        [
+          "[9] Yongjian Zhang, Changan Di*, Peng Peng, Dahai Li, Xinge Si, Bin Ji. Research on somatosensory shock wave pressure measurement method based on PVDF film[J]. Thin-Walled Structures, 2024, 196: 111520."
+        ],
+        [
+          "[10] 林涛, 彭澎, 司欣格, 李大海, 张永建, 狄长安. 六分力测试静态性能标定方法研究[J]. 航空动力学报, 2025, 40(3): 20230335."
+        ],
+        [
+          "[11] Yahui Hou, Changan Di, Yingkun Li, Jianrong Zhang, Peng Peng*. Error analysis of projectile attitude measurement by high-speed camera[J]. Journal of Physics Conference Series, 2021, 2033(1): 1-7."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 彭澎 (3/5). 一种面向冲击损伤测试环境的多通道信号采集装置及方法: ZL 202410694232.5."
+        ],
+        [
+          "[2] 彭澎 (8/8). 一种电子类目标功能易损性分析与验证方法: ZL 202410724883.4."
+        ],
+        [
+          "[3] 彭澎 (3/4). 一种基于改进EEMD算法和自相关降噪的信号降噪方法: ZL 202310158366.0."
+        ],
+        [
+          "[4] 彭澎 (3/5). 一种轴力测量传感器: ZL 201910419530.2."
+        ],
+        [
+          "[5] 彭澎 (4/8). 一种基于双目视觉的XXX方法: ZL 201718003530.6."
+        ],
+        [
+          "[6] 彭澎 (3/6). 一种冲击波压力传感器现场校准装置及方法: ZL 201910821509.5."
+        ],
+        [
+          "[7] 彭澎 (3/6). 一种基于位移传感器的火炮弹丸卡膛姿态测试方法: ZL 201610440151.8."
+        ],
+        [
+          "[8] 彭澎 (2/3). 基于数字图像的小口径管道内壁缺陷识别装置: ZL 201910549077.7."
+        ],
+        [
+          "[9] 彭澎 (2/2). 一种对中夹持装置: ZL 201510920009.9."
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "特种装备效能动态感知与评估中心负责人狄长安教授，团队目前共有教师7名，外聘人员5名，硕博士研究生30余名。团队下设三个方向：传感器及精密机械（传感器设计、精密实验台设计、计量技术及校准系统设计）、智能测试及仪器(嵌入式系统开发、测试系统设计、上下位机软件开发)、数字智能及效能评估（测试系统建模与辨识、多传感器信息融合、机器学习与人工智能、新质新域毁伤评估）。"
+        ],
+        [
+          "中心拥有工作站、雷尼绍激光干涉仪、徕卡TS60全站仪、六自由度并联机器人、激光测振仪、PSD高精度对中调整及位移测量系统、激光位移传感器、多通道高精度数据采集系统以及冲击波场、温度场、加速度、速度、破片测量系统等实验设备。"
+        ],
+        [
+          "团队一直以一流实验室条件建设、一流学生的培养及一流团队建设为目标，欢迎敢担当、有情怀、主动思考、持续专注青年俊才的交流和加盟。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年7月18日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDmsD3zux!CSlcNeo1he5YDWqrmq9HfjgumjY8v6i!ep",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=9mm0!-lQZFfar0VMTsl0!w==&yxsh=h0hmWxvmvA0=&zydm=8OUccPold9g="
+}

@@ -1,0 +1,363 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "杨文胜",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1201 管理科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨文胜"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1969年7月"
+        },
+        {
+          "label": "籍贯",
+          "value": "合肥"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yangwsh@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学经济管理学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "13851938426"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "（1）供应连与物流管理； （2）生产运作管理； （3）决策建模与优化"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2011/04 – 至 今, 南京理工大学,经济管理学院,管理科学与工程系, 教授"
+        ],
+        [
+          "2005/04 – 2011/03, 南京理工大学,经济管理学院,管理科学与工程系, 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2002/03–2005/02, 华中科技大学, 管理学院， 管理科学与工程专业, 管理学博士,"
+        ],
+        [
+          "1997/09–2000/08, 合肥工业大学, 机械与汽车工程学院, 机械设计理论及方法专业, 工学硕士,"
+        ],
+        [
+          "1987/09–1991/06, 合肥工业大学, 机械工程系, 机械制造工艺及设备专业, 工学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "[1] 2011.10，江苏省第四期“333工程”培养对象"
+        ],
+        [
+          "[2] 2007.12，江苏省第十届哲学社会科学优秀成果三等奖（排名1）"
+        ],
+        [
+          "[3] 2006.12，江苏省高校第五届哲学社会科学研究优秀成果奖（排名2）"
+        ],
+        [
+          "[4] 2006.12，湖北省优秀博士学位论文奖"
+        ],
+        [
+          "[5] 2007.02，江苏省高校“青蓝工程”骨干教师"
+        ],
+        [
+          "[6] 2007.05，南京理工大学董事会基金奖优秀后备学科带头人奖"
+        ],
+        [
+          "[7] 2008.12，南京理工大学“卓越计划紫金之星（第一类）”教师"
+        ],
+        [
+          "[8] 2008.12，南京理工大学2008年度“先进科技工作者”"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 2019.09立项，主持江苏省社科基金项目“大数据驱动的电子优惠券效应测评与投放策略研究”(19GLB009)"
+        ],
+        [
+          "[2] 2016.01-2018.12，主持教育部人文社科基金项目“资金约束下的供应链契约设计与利益分配模型研究”（No: 15YJA630087.）"
+        ],
+        [
+          "[3] 2014.01-2016.12，主持教育部博士点基金博导类项目：“单件生产模式的供应链适应性管理方法研究”（No:20133219110033）"
+        ],
+        [
+          "[4] 2009.01-2011.12, 主持国家自然科学基金项目：“交货期敏感的单件模式产品供应链的协调优化”（No: 70871060）"
+        ],
+        [
+          "[5] 2010.01 - 2012.12，参与国家自然科学基金项目“中小制造企业在线直销与传统分销的双渠道协调与决策支持模型研究” (No. 70971065)，项目第2负责人"
+        ],
+        [
+          "[6] 2008.01-2011.12, 参与国家自然科学基金重点项目：“供应链管理：协调、优化及其计算实现”（70731002）”中专题1：“面向供应链协调的适应性谈判机制研究”；"
+        ],
+        [
+          "[7] 2006.07-2008.06，主持完成江苏省高校哲社项目：“时间敏感需求下的供应链响应时间协同决策建模研究(06SJD630001)”；"
+        ],
+        [
+          "[8] 2007.07-2009.06，主持江苏省博士后科研资助计划项目：“交货期敏感的供应链响应时间协同机制与决策建模研究（0701032C）”；"
+        ],
+        [
+          "[9] 2017.06 -2018.05，主持完成企业委托项目：“基于南京行狐电子商务公司优惠券数据的分析与预测研究”."
+        ],
+        [
+          "[10] 2014.03-2014.10，主持完成企业委托项目：“波司登集团公司分销物流渠道调整优化研究” ."
+        ],
+        [
+          "[11] 2012.08-2013.07，主持完成政府委托项目：“常熟市汽车零部件产业发展规划研究”."
+        ],
+        [
+          "[12]2008.10 -2009.09，主持完成高校合作项目：“开放环境下多服务主体信用评估、管理和分析技术研究”."
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Zonghuo Li, Wensheng Yang*, Xiaohong Liu, Shanliang Li. Coupon strategies for competitive products in an omnichannel supply chain. Electronic Commerce Research and Applications, 2022, 55: 101189（SSCI,SCIE）"
+        ],
+        [
+          "[2] Zonghuo Li，Di Wang，Wensheng Yang，HS Jin. Price, online coupon, and store service effort decisions under different omnichannel retailing models[J], Journal of Retailing and Consumer Services，2022, 64:102787 （SSCI）"
+        ],
+        [
+          "[3] Zonghuo Li，Wensheng Yang, Yinyuan Si. Dynamic pricing and coupon promotion strategies in a dual-channel supply chain based on differential game. Kybernetes, 2022,51(11): 3201-3225（SCIE）"
+        ],
+        [
+          "[4]李宗活, 杨文胜, 刘晓红, 司银元.考虑公平关切的双渠道制造商电子优惠券定价策略[J].系统工程学报, 2022(2):219-230."
+        ],
+        [
+          "[5] Zonghuo Li, Wensheng Yang, Xintong Chen. Omnichannel inventory models accounting for Buy-Online-Return-to-Store service and random demand. Soft Computing, 2021, 25: 11691-11710.（SCIE）"
+        ],
+        [
+          "[6]李宗活,杨文胜,孙浩. 全渠道环境下制造商品牌和零售商自有品牌优惠券促销[J].中国管理科学. 2021,29(12): 157-167."
+        ],
+        [
+          "[7] Wensheng Yang, Yinyuan Si, Jinxing Zhang, Sen Liu，Andrea Appolloni. Coordination Mechanism of Dual-Channel Supply Chains Considering Retailer Innovation Inputs[J] . Sustainability. 2021, 13(2)：00813.1-22. （SSCI）"
+        ],
+        [
+          "[8] 杨文胜，李宗活，司银元，田应东. BOPS零售模式下考虑信息共享的电子优惠券投放策略[J].工业工程与管理. 2021, 26(2)：179-187"
+        ],
+        [
+          "[9] Zonghuo Li，Wensheng Yang*，Hyun Seung Jin，Di Wang. Omnichannel retailing operations with coupon promotions[J], Journal of Retailing and Consumer Services，2021, 58 (1):102324. （SSCI）"
+        ],
+        [
+          "[10] Huang Jing , Yang Wensheng, Tu Yiliu. Financing mode decision in a supply chain with financial constraint[J], International Journal of Production Economics, 2020, 220：107441.（SSCI/SCIE）"
+        ],
+        [
+          "[11] Zonghuo Li, Wensheng Yang *, Xiaohong Liu, Yinyuan Si. Coupon promotion and its two-stage price intervention on dual-channel supply chain[J]，Computers & Industrial Engineering，2020,145 : 106543. （SCIE/EI）"
+        ],
+        [
+          "[12] 李宗活,杨文胜,刘晓红,司银元. 全渠道零售企业在线投放优惠券的渠道整合策略[J],系统工程理论与实践， 2020, 40(3)，630-640. （EI）"
+        ],
+        [
+          "[13] 李宗活，杨文胜，司银元，李娟.基于电子优惠券投放和服务创新的线上线下渠道竞争分析[J]．运筹与管理, 2020,10: 212-220."
+        ],
+        [
+          "[14] 李宗活, 杨文胜, 刘晓红. 考虑随机市场需求和不同博弈地位的双渠道供应链策略分析[J]. 工业工程, 2020, 04: 36-42+52."
+        ],
+        [
+          "[15] 司银元, 杨文胜,刘森,李宗活. 基于消费者意愿的竞争性企业定向优惠券投放策略研究[J]，工业工程与管理. 2020, 25(5): 8-14+22."
+        ],
+        [
+          "[16] 司银元，杨文胜，刘森，李宗活，考虑消费者网购偏好行为的企业定向优惠券投放策略[J]，系统工程，2020, 38(1), 36-44."
+        ],
+        [
+          "[17] 司银元，杨文胜，刘森，李宗活.考虑定向能力的竞争性企业优惠券定向投放与定价策略[J]. 控制与决策，2020,12：3035-3044. （EI）"
+        ],
+        [
+          "[18] 司银元，杨文胜，李宗活，陈庶伟. 双渠道模式下定向优惠券投放策略研究[J], 工业工程与管理. 2020,25(1):118-126."
+        ],
+        [
+          "[19] 田应东;杨文胜;王亚萌;李娟，电子优惠券营销市场参与主体决策行为演化博弈研究，软科学，2020, 34(08)：123-132."
+        ],
+        [
+          "[20] Zonghuo Li, Wensheng Yang *, Xiaohong Liu. Coordination strategies in dual-channel supply chain considering innovation investment and different game ability[J], Kybernetes, 2020,49(6) - 1581～1603（SCIE/EI）"
+        ],
+        [
+          "[21] Huang Jing , Yang Wensheng, Tu Yiliu. Supplier credit guatantee loan in supply chain with financial constraint and bargaining[J], International Journal of Production Research, 2019, 57(22): 7158-7173（SSCI/SCIE）"
+        ],
+        [
+          "[22] 李宗活, 杨文胜, 陈信同. 基于零售商创新投入的双渠道供应链协调策略[J], 控制与决策，2019, 34(8):1754-1760. （EI）"
+        ],
+        [
+          "[23] 李宗活, 杨文胜, 司银元, 刘晓红，短视型与策略型消费者并存的双渠道两阶段动态定价策略[J],系统工程理论与实践，2019,39 (8): 2080-2090.（EI）"
+        ],
+        [
+          "[24] 司银元，杨文胜.考虑消费者转移成本和优惠券的竞争性企业歧视定价与对策，企业经济，2018, 8: 111-118."
+        ],
+        [
+          "[25] 黄晶，杨文胜.考虑广告效应的非股权众筹产品价格和质量决策研究[J]．管理学报，2017，14 (12): 1882-1889"
+        ],
+        [
+          "[26] 黄晶，杨文胜. 基于CVaR和供应商承诺回购的供应链决策模型[J]．管理学报，2016，13 (8): 1250-1256."
+        ],
+        [
+          "[27] 黄晶，杨文胜. 基于信用担保的资金约束供应链订货与定价决策[J]．控制与决策，2016, 31(10):1803-1810.（EI）"
+        ],
+        [
+          "[28] 黄晶，杨文胜，李莉. 随机需求下的交货期和质量关联定价决策[J]. 计算机集成制造系统，2016, 22(7):1747-1758.（EI）"
+        ],
+        [
+          "[29] Jian Zhang, Wensheng Yang, Yiliu Tu. Scheduling with compressible and stochastic release dates[J]. Computers & Operations Research, 2013,40 (7) :1758–1765. （SCIE/EI）"
+        ],
+        [
+          "[30] Jian Liu, Peng Liu, Si-feng Liu, Yi-zhong Ma, Wen-sheng Yang. Handover Optimization in Business Processes via Prediction[J]. Kybernetes. 2013 , 42(7): 1101-1127. （SCIE/EI）"
+        ],
+        [
+          "[31] Jian Zhang, Barrie R Nault, Wensheng Yang, Yiliu Tu. Dynamic price quotation in a responsive supply chain for one-of-a-kind production [J]. International Journal of Production Economics, 2012, 139 (1): 275-287. （SSCI/SCIE）"
+        ],
+        [
+          "[32] Yang Wensheng, Zhang Jing, Li Li, Shen Zhaohan. Buyback contract modeling and analyzing with multiple loss-averse distributors[J]. International Journal of Information Technology and Management Research, 2009 , (1):1-9."
+        ],
+        [
+          "[33] 杨文胜, 李莉, 陈国华, 盛昭瀚. 电子市场中时间价格敏感需求下的交货期定价决策[J]．管理工程学报，2008, 22(3):90-94."
+        ],
+        [
+          "[34] Yang W., Li L., Ma S. Coordinating supply chain response-time: a bi-level programming approach[J]. The International Journal of Advanced Manufacturing Technology, 2007, 31(10) : 1034-1043. （SCIE/EI）"
+        ],
+        [
+          "[35] 杨文胜，李莉.基于Stackelberg模型的准时交货激励契约分析[J]. 系统工程理论与实践, 2006, 26(3) : 17-24. （EI）"
+        ],
+        [
+          "[36] 李莉，杨文胜，蔡淑琴．质量敏感需求下的网络营销企业质量相关定价决策[J]．系统工程理论与实践，2006，26(2):19-26. （EI）"
+        ],
+        [
+          "[37] 杨文胜，李莉.基于响应时间的供应链契约协同分析[J]. 系统工程学报, 2006, 21(1) : 24-31."
+        ],
+        [
+          "[38] 李莉，杨文胜，谢阳群．面向网络营销企业的营销信号选择博弈分析[J]．管理工程学报，2006, 20(4) : 135-138."
+        ],
+        [
+          "[39] 杨文胜，李莉. 响应时间不确定下交货期相关定价模型[J]. 中国管理科学, 2005, 13(2) : 56-62."
+        ],
+        [
+          "[40] 李莉, 杨文胜.基于电子市场中介的交易风险控制模型[J]．管理科学学报，2005，8(3): 56-63 ."
+        ],
+        [
+          "[41] 杨文胜，马士华，李莉.供应链中准时采购的Stackelberg模型及决策分析[J].系统工程理论方法应用，2005, 14(1)：68-73."
+        ],
+        [
+          "[42] 马士华，杨文胜，李莉. 基于二层规划的供应链多阶响应周期决策模型[J]. 管理科学学报，2005, 8(6) : 51-59."
+        ],
+        [
+          "[43] 李莉，杨文胜．平均风险偏好下的网络中介交易风险控制决策分析[J]. 系统工程学报，2005，20（2）：172-179．"
+        ],
+        [
+          "[44] 杨文胜，马士华，李莉.基于供应链响应时间的协同计划模型[J]．预测，2004，23(5): 52-56."
+        ],
+        [
+          "[45] Yang Wensheng, Ma Shihua, Li Li．Grey Situation Decision of Supplier Appraisement [J]．The Journal of Grey System，2004, 16(2): 187-190"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] 杨文胜，黄晶，李莉著. 资金约束下的供应链契约机制与融资策略[M]．北京：科学出版社，2020.11（ISBN 978-7-03-059657-4）"
+        ],
+        [
+          "[2] 杨文胜，李莉，涂忆柳著. OKP企业供应链的协调优化研究[M]. 北京：科学出版社，2012,5.（ISBN:978-7-03-034127-3）"
+        ],
+        [
+          "[3] 杨文胜著. 基于响应时间的供应链协同决策与优化模型[M]. 武汉:湖北科学技术出版社,2005,3. (ISBN:7-5352-3366-X/F·439)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科教学：管理统计、运筹学"
+        ],
+        [
+          "研究生教学：系统建模与仿真、生产运作管理、项目管理、生产运营管理专题（博）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年3月9日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KG1d6b5SrbrAd6erIDlRYckbI4QMNhdaifJGpNBmrjMZ",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=pkCV9HuYbI-8YGZmwWECtQ==&yxsh=gjNoFncFP1g=&zydm=KeRlTJb2UC8="
+}

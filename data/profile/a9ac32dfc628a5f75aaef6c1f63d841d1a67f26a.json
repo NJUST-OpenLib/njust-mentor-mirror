@@ -1,0 +1,296 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "冯延晖",
+  "yxsh": "108",
+  "college": "能源与动力工程学院",
+  "discipline": "0808 电气工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "冯延晖"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "广东"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "无党派人士"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yanhui.feng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学能源与动力工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "能动学院401栋523"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0807|动力工程及工程热物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "AI+海上风能/海上光伏/功率变流器（硕士生/博士生）"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "功率变流器/新能源电力（硕士生）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2011- 南京理工大学"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008-2011 英国杜伦大学 博士后\n2004-2008 英国莱斯特大学 博士学位\n1996-2001 华南理工大学 双学士学位\n1990-1996 广东广雅中学"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省“六大人才高峰”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国振动工程学会故障诊断专委会理事, 江苏省低碳技术学会理事, 江苏省工程热物理学会会员, 国际ISO认证二级振动分析师\n《测试技术》,《振动与冲击》, 国际期刊 Wind Energy, Mechanical Systems and Signal Processing, IET Renewable Power Generation, IEEE Industrial Electronics, IEEE I&M, IEEE Sustainable Energy, Energies, ISA Transactions 审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家重点研发计划项目(2024YFB4207000, 海上光伏系统仿真与实证测试平台关键技术)\n国家重点研发计划项目(2019YFE0104800, 海上风电场智能运行控制技术研究)"
+        ],
+        [
+          "国家自然科学基金重大研究计划(92270101，基于理论指导可解释人工智能模型的具有时空相关尾流影响风电场功率预测研究)\n国家自然科学基金(51505225), 江苏省自然科学基金(BK20131350), 江苏省绿色船舶技术重点实验室基金(2019Z05), 江苏省六大人才高峰项目(ZBZZ-045)"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "部分代表作:"
+        ],
+        [
+          "Yi Liu,, Yingning Qiu, Yanhui Feng, Chengyong Zhu, A new 3D asymmetric double-Gaussian wake analytical model for horizontal-axis wind turbines, Journal of Wind Engineering and Industrial Aerodynamics 247 (2024) 105685. (二区Top)"
+        ],
+        [
+          "W. Qin, Y. Qiu and Y. Feng, An improved discontinuous SVM based fault-tolerant control of AC/DC converter for all-DC offshore wind power system, in CSEE Journal of Power and Energy Systems, Vol. 11, no. 1, pp. 184-195. (二区)"
+        ],
+        [
+          "Huanyu Zhou, Yingning Qiu,"
+        ],
+        [
+          "Yanhui Feng"
+        ],
+        [
+          ", Jing Liu, Power prediction of wind turbine in the wake using hybrid physical process and machine learning models, Renewable Energy, Volume 198, 2022, pp568-586. (一区，IF=8.0)"
+        ],
+        [
+          "Xuyang Li, Yingning Qiu,"
+        ],
+        [
+          "Yanhui Feng"
+        ],
+        [
+          ", Zheng Wang, Wind turbine power prediction considering wake effects with dual laser beam LiDAR measured yaw misalignment, Applied Energy, Vol 299 (117308), 2021. (一区，IF=9.7)"
+        ],
+        [
+          "Wanqiu Chen, Yingning Qiu, Yanhui Feng, Ye Li, Andrew Kusiak, Diagnosis of wind turbine faults with transfer learning algorithms, Renewable Energy, Vol 163, (2021), 2053-2067. (一区，IF=8.0)\nW. Qin, Y. Qiu, C. Sun and Y. Feng, \"Modified SVPWM Scheme for Fault-Tolerant Control of AC–DC PWM Converter,\" in IEEE Journal of Emerging and Selected Topics in Power Electronics, vol. 9, no. 4, pp. 4715-4725, Aug. 2021. (二区，IF=4.47)"
+        ],
+        [
+          "Yingning Qiu, Yanhui Feng, David Infield, Fault Diagnosis of Wind Turbine with SCADA Alarms Based Multidimensional Information Processing Method, Renewable Energy, Vol145 (2020) , 1923-1931. (一区，IF=8.0)\nYingning Qiu, Yanhui Feng, Juan Sun, Wenxiu Zhang, David Infield. \"Applying Thermophysics for Wind Turbine Drivetrain Fault Diagnosis using SCADA Data\", IET Renewable Power Generation, 2016. DOI: 10.1049/iet-rpg.2015.0160. (二区，IF=3.93)\nW Yang, P Tavner, C Crabtree, Y Feng, Y Qiu,\"Wind turbine condition monitoring:technical and commercial challenges\",Wind Energy,Feb 2012,DOI:10.1002/we.1508. (ESI高被引论文)"
+        ],
+        [
+          "部分发表中文论文(2015-):\n施耀华, 冯延晖, 徐晨, 邱颖宁. 基于智能算法实时矢量优化的永磁同步风电系统变流器容错控制方法研究[J].中国电机工程学报:1-13[2021-09-27].https://doi.org/10.13334/j.0258-8013.pcsee.211032.\n施耀华, 冯延晖, 任铭, 邱颖宁. 融合电流和振动信号的永磁同步风电系统变流器故障诊断方法研究[J]. 中国电机工程学报, 2020, v.40;No.658(23):278-288.\n秦伟, 冯延晖, 邱颖宁, 黄凯, 任铭, 基于等模补偿比和SVPWM八扇区划分的直驱式风力发电系统变流器容错控制, Vol 39 (No.2),中国电机工程学报, 2019.\n熊中杰, 邱颖宁, 冯延晖,等. 基于机器学习的风电机组变桨系统故障研究[J]. 太阳能学报, 2020, 041(005):85-90.\n叶春霖, 邱颖宁, 冯延晖. 基于警报信号和D-S证据理论的风电机组故障诊断[J]. 太阳能学报, 2019, 040(012):3613-3620.\n秦伟, 冯延晖, 赵勇,等. 一种基于电路等效替换的整流器容错控制方法[J]. 太阳能学报, 2019, 040(010):2806-2813.\n赵勇, 冯延晖, 邱颖宁, 一种考虑损耗的风电系统MPPT控制方法研究, 太阳能学报, 39(11), 2018.\n叶春霖, 邱颖宁, 冯延晖, 基于数据挖掘的风电机组叶片结冰故障诊断, 噪声与振动控制 , 2018 (s2).\n李丹, 邱颖宁, 冯延晖, 风力发电系统警报信号故障诊断, 太阳能学报, 2017 (11) :3138-3143"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《潮流能发电及发电场设计》, 李晔, 杨文献, 冯延晖, 汪小勇 等编, 机械工业出版社, 2021. (十三五国家重点出版物出版规划项目面向可持续发展的土建类工程教育丛书)\n《海上风电场开发概述》, 邱颖宁,李晔,冯延晖,张竹 等编, 中国电力出版社,2018.(十三五普通高等教育规划教材)\n《海上风电场经济性与风险评估》,冯延晖,陈小海,邱颖宁,张新刚 等编, 中国电力出版社,2018.(十三五普通高等教育规划教材)\n《海上风电场施工建设》,陈小海,张新刚,张竹, 冯延晖 等编, 中国电力出版社,2018.(十三五普通高等教育规划教材)\n《海上风能开发: 海上风电场成功安装的全面指南》,Kurt E. Thomsen著, 冯延晖 等译, 机械工业出版社,2016."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "获授权发明专利："
+        ],
+        [
+          "邱颖宁, 李润泽, 冯延晖. 一种基于XAI方法的风电机组功率曲线提取方法, ZL202510015172.4"
+        ],
+        [
+          "冯延晖, 郑芊诺, 邱颖宁. 一种单电感非隔离型三端口DC-DC转换器及其控制方法, ZL202411484250.7"
+        ],
+        [
+          "冯延晖, 刘祉麟, 邱颖宁. 一种NPC三电平多管容错型整流器及其控制方法, ZL202411380561.9"
+        ],
+        [
+          "冯延晖, 刘磊, 邱颖宁. 一种并联型变流器的调制方法, ZL202411298138.4"
+        ],
+        [
+          "冯延晖, 郑立冬, 邱颖宁. 一种多工作状态三相电机驱动器及其容错控制方法, ZL202411185644.2"
+        ],
+        [
+          "冯延晖, 孔繁伟, 邱颖宁. 一种升压型三相电驱动器及其容错控制方法, ZL202211075441.9"
+        ],
+        [
+          "冯延晖, 黄光远, 邱颖宁, 一种转轴动静态扭矩测量系统及方法, ZL202110567432.0"
+        ],
+        [
+          "冯延晖, 汤海山, 邱颖宁, 苏建国, 基于虚拟仪器技术的风电机组测试系统设计方法, ZL.201811042006.X"
+        ],
+        [
+          "冯延晖, 秦伟, 黄凯, 邱颖宁, 孙超, 基于等轴补偿比的十二扇区两电平整流器容错控制方法, ZL.2018109276547"
+        ],
+        [
+          "邱颖宁, 黄凯, 秦伟, 冯延晖, 一种直驱式永磁风力发电机组变流器开路故障诊断方法, ZL.2017112174135"
+        ],
+        [
+          "邱颖宁, 黄凯, 冯延晖, 秦伟, 基于电流幅值的风电变流器开路故障检测方法, ZL.2018106177605"
+        ],
+        [
+          "邱颖宁, 孙超, 冯延晖, 基于SVPWM扇区号的三相整流器开路故障诊断方法, ZL.2018106177592"
+        ],
+        [
+          "冯延晖, 秦伟, 邱颖宁, 黄凯, 基于等模补偿比的八扇区两电平PWM整流器容错控制方法, ZL.2018109280400"
+        ],
+        [
+          "冯延晖, 秦伟, 邱颖宁, 黄凯, 基于扇区缓冲的两电平PWM整流容错控制方法, ZL.2018109285160"
+        ],
+        [
+          "冯延晖, 秦伟, 孙超, 邱颖宁, 黄凯, 任铭, 基于积分抗饱和的两电平PWM整流器容错控制方法, ZL.201910149595X"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科专业必修课:《电力电子技术》,《风力发电系统与控制技术》,《工业电子学》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "研究生\n2026级：韩林书，陈卓(ZZB)，徐甲申\n2025级：何信宏，宋一同\n2024级：陈斯文，汤明奇，ilsa Khurshid\n2023级：刘磊，张旭\n2022级：郑立冬，刘祉麟，郑芊诺（博）\n2021级：刘振新，徐嘉麟\n2020级：汪聪莹，丁若望，孔繁伟，岳春晓\n2019级：施耀华（博），Amir Shahzad(扎米德)\n2018级：黄光远，李绪阳，徐晨，Hafiz Ali Farhan(方寒)\n2017级：Muhammad Waseem(万星)\n2016级：秦伟，苏建国，汤海山\n2015级：陈浪\n2014级：赵勇\n2013级：于永生，李家伟"
+        ],
+        [
+          "研究生2人获江苏省优秀硕士论文：秦伟，李绪阳\n研究生5人次获国家奖学金：刘磊，施耀华，秦伟，陈浪，于永生\n研究生获中国可再生能源学会“绿色风能-研究生优秀学位论文”：陈浪，李家伟\n团队部分研究生毕业去向 (初次就业：大学大厂央国企，能源与科创)：\n东南大学（南京），国家能源集团国华江苏（南京），国家电网（天津、武汉、山东、湖南等地），中国核电工程（北京），华电新能源（山西、浙江）；施耐德电气(上海)，特变电工（南京），金风科技(北京，无锡)，远景能源(无锡)，浙江运达风电(杭州)，南瑞新能源（南京），汇川技术(南京)，思源电气（南京），合力（天津）机器人，中国人民解放军军事科学院，中国航发控制系统研究所，中国电科32所，中船709所，中融60所，中车株洲（北京），阳光电源（合肥），中兴通信（南京），上海电气，山东艾诺智能仪器，宁波润华全芯微，烟台睿创微纳，以及国内外高校读博。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "科研团队每年研究生固定招收博士生3-4名、硕士生6-8名。团队服务于未来能源、人工智能、海洋强国三大国家战略，聚焦新兴交叉。欢迎充满热情的同学加入，投身AI+能源+海洋事业，拥抱新一轮科技与能源的革命浪潮，冲击人生巅峰。\n科研经费充足，实践条件优越，强调理论结合实际，提供参与国家级省部级以及各类重点科技项目机会。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年12月6日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KH2S3e-GotKS4CvPUHRybzY9JGgyxW3YilaFecSuzPkO",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=fiIiDeIK!HlPYunZlIMHLQ==&yxsh=z0ZhFq3CtZw=&zydm=C0KH!bYnMa0="
+}

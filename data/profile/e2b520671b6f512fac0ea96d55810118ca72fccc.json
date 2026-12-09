@@ -1,0 +1,274 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李涛",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0702 物理学",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李涛"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年8月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "tao.li@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "信息物理与工程系"
+        },
+        {
+          "label": "通讯地址",
+          "value": "物理学院820室"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.researchgate.net/profile/Tao-Li-191"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "量子信息与量子光学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "量子物理与非厄米物理"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014年博士毕业于北京师范大学光学专业。先后在清华大学龙桂鲁教授课题组、理化学研究所 Franco Nori 教授课题组从事博士后研究工作。研究兴趣包括量子通信网络、测量设备无关的量子通信、固态量子信息处理、量子精密测量、非厄米物理以及手性量子光学、光电子集成器件与系统设计等。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 中国通信学会量子通信专业委员会委员；"
+        ],
+        [
+          "2. 中国计算机学会(CCF)量子计算专业组执行委员；"
+        ],
+        [
+          "3. Frontiers in Physics (SCI 3区) Associate Editor；"
+        ],
+        [
+          "4. Phys. Rev. (Lett., A, B, Appl.), Sci. China Phys. Mech. Astron., Appl. Phys. Lett., Opt. Lett., Opt. Express, Photon. Res., Optica Quantum, New J. Phys. 等二十余个期刊审稿人，并获评2021年度SCPMA优秀审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近期研究成果："
+        ],
+        [
+          "1. Yuhang Wang, Yifeng Qiu, Haixiao Meng, Ye Tian(*), Jiancheng Lai, Zhenhua Li, and Tao Li(*), Robust Nanoparticle Sensing with Higher-Order Exceptional Surfaces, under review"
+        ],
+        [
+          "2. Mengkai Xu, Ye Tian(*), Wendu Han, Tangming Gu, Jiahu Shen, Xinbang Zhang, and Tao Li, Inverse design of efficient waveguide crossing with phase correction, under review"
+        ],
+        [
+          "3. Wenbo Zhang(本科生), Jing Zheng, Yimin Wang(*), and Tao Li(*),Resource-efficient parallel entanglement generation for multimode quantum networks via time-bin multiplexing, Appl. Phys. Lett. in press (2026)"
+        ],
+        [
+          "4. Zhihao Xie, Adam Miranowicz, Zhenhua Li, Tao Li(*), and Franco Nori, Parallel distributed quantum gates for dual-species quantum emitters Phys. Rev. A 113, 042628 (2026)"
+        ],
+        [
+          "5. 李涛, 王雪琦, 解志浩, 量子多模下的非局域量子纠缠制备研究进展. 物理学报. Research progress of nonlocal entanglement generation based on quantum multiplexing, Acta Phys. Sin. 74 (16) 160302 (2025)"
+        ],
+        [
+          "6. Zhenyi Yue(本科生), Tao Li(*), Zhenhua Li(*), and Keyu Xia(*), Deterministic single phonon-to-photon quantum transducer for distributed quantum networks, Phys. Rev. A 111(18), 022623 (2025)."
+        ],
+        [
+          "7. Tianqi Liu, Jianchen Lai, Zhenhua Li, and Tao Li(*), Measurement-device-independent quantum-secret-sharing networks with linear Bell-state analysis, Phys. Rev. Applied 23, 034057 (2025)."
+        ],
+        [
+          "8. Yachuan Feng(本科生), Yimin Wang, Zhenhua Li, and Tao Li(*), Enhanced sensing and broadened absorption with higher-order scattering zeros, Optics Express 32(18), 32283 (2024)."
+        ],
+        [
+          "9. Jialun Li(本科生), Zhihao Xie, Yachen Li, Yansen Liang, Zhenhua Li, and Tao Li(*), Heralded entanglement between error-protected logical qubits for fault-tolerant distributed quantum computing, Sci. China-Phys. Mech. Astron. 67, 220311 (2024).【编辑部highlight并撰文点评】"
+        ],
+        [
+          "10. Zhihao Xie, Yimin Wang, Zhenhua Li, and Tao Li(*), Enhanced rotation sensing with high-order exceptional points in a multi-mode coupled-ring gyroscope, Optics Letters 49(13), 3810-3813 (2024)."
+        ],
+        [
+          "11. Wanhua Su, Wei Qin, Adam Miranowicz, Tao Li(*), and Franco Nori, Heralded quantum entangling gate for distributed quantum computation in a decoherence-free subspace, Phys. Rev. A 110, 052612 (2024)."
+        ],
+        [
+          "12. Zehui Guo, Zhihao Xie, Zhenhua Li, and Tao Li(*), Reconfigurable high-order exceptional points in coupled optical parametric oscillators for enhanced sensing, Journal of Physics D-Applied Physics 57, 255103 (2024)."
+        ],
+        [
+          "13. Zehui Guo, Zhihao Xie, Yimin Wang(*), Zhenhua Li, and Tao Li(*), Heralded and robust W-state generation for distant superconducting qubits with practical microwave pulse scattering, Applied Physics Letters 123(26), 264002 (2023). AIPP学术推广"
+        ],
+        [
+          "14. Zhihao Xie, Guangyu Wang(*), Zehui Guo, Zhenhua Li, and Tao Li(*), Heralded quantum multiplexing entanglement between stationary qubits via distribution of high-dimensional optical entanglement, Optics Express, 31, 37802 (2023)."
+        ],
+        [
+          "15. Lan Jiang, Zhenhua Li, Tao Li(*), Nonlocal generalized quantum measurement of product observables with mixed entanglement, Optics Express 31, 12508 (2023)."
+        ],
+        [
+          "16. Hui Zhou, Tao Li(*), and Keyu Xia, Parallel and heralded multiqubit entanglement generation for quantum networks, Phys. Rev. A 107, 022428 (2023)."
+        ],
+        [
+          "17. Yuyan Wei(本科生), Siying Wang, Yajing Zhu, and Tao Li(*), Sender-controlled measurement-device-independent multiparty quantum communication, Frontiers of Physics 17, 21503 (2022)."
+        ],
+        [
+          "18. 危语嫣(本科生), 高子凯, 王思颖, 朱雅静,李涛(*), 基于单光子双量子态的确定性安全量子通信, 物理学报 71, 050302 (2022)."
+        ],
+        [
+          "19. Zhihao Xie, Yijie Liu, Xiang Mo, Tao Li(*), and Zhenhua Li,Quantum entanglement creation for distant quantum memories via time-bin multiplexing, Physical Review A 104, 062409 (2021)."
+        ],
+        [
+          "20. Tao Li, Zikai Gao, and Keyu Xia(*), Nonlinear-dissipation-induced nonreciprocal exceptional points, Optics Express 29, 17613 (2021)."
+        ],
+        [
+          "21. Zikai Gao, Tao Li(*), and Zhenhua Li(*), Deterministic measurement-device-independent quantum secret sharing, Sci. China-Phys. Mech. Astron. 63, 120311 (2020)."
+        ],
+        [
+          "22. Tao Li(*) and Gui-Lu Long(*), Quantum secure direct communication based on single-photon Bell-state measurement, New J. Phys. 22, 063017 (2020). 【2022年度“IOP中国高被引论文奖”】"
+        ],
+        [
+          "23. Tao Li(*), Zhenkai Wang, and Keyu Xia(*), Multipartite quantum entanglement creation for distant stationary systems, Optics Express 28, 1316 (2020)."
+        ],
+        [
+          "24. Tao Li(*), Zikai Gao, and Zhenhua Li(*), Measurement-device-independent quantum secure direct communication: direct quantum communication with imperfect measurement device and untrusted operator, EPL 131, 60001 (2020)【特邀Perspective综述论文，入选EPL 2020 highlights】"
+        ],
+        [
+          "25. Tao Li, Adam Miranowicz, Keyu Xia, and Franco Nori, Resource-efficient analyzer of Bell and Greenberger-Horne-Zeilinger states of multiphoton systems, Physical Review A 100, 052302 (2019)."
+        ],
+        [
+          "26. Zikai Gao, Tao Li(*), and Zhenhua Li(*), Long-distance measurement-device–independent quantum secure direct communication, EPL 125, 40004 (2019). 【ESI高被引论文，入选EPL 2019 highlights，2021年度“IOP中国高被引论文奖”】"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "李涛，周辉，一种量子网络中非局域的多体纠缠态的并行制备方法, 2022-03-01至, 中国, ZL202210198799.4 (专利)."
+        ],
+        [
+          "李涛，蒋岚， 基于离子阱系统的强度可变的两体非局域量子测量方法, 2023-03-03, 中国, ZL202310201987.2 (专利)."
+        ],
+        [
+          "李涛，苏万华，基于腔原子耦合系统的分布式量子计算系统、方法及介质, 2023-03-03, 中国, ZL202310200400.6 (专利)."
+        ],
+        [
+          "梁焱森，李亚宸，李佳仑，解志浩，李涛，一种容错逻辑量子比特非局域量子纠缠态制备方法, 2023-06-07, 中国, ZL202310667773.4 (专利)."
+        ],
+        [
+          "邱一峰，冯亚川，章鑫镑，陈锐，李涛，一种基于高阶散射零点增强型相位传感平台, 2025-02-14, 中国, ZL202510162928.8 (专利)"
+        ],
+        [
+          "李涛, 高子凯, 李振华, 确定的与测量设备无关的多方量子通信方法,系统及计算机设备，2020-01-17, 中国，ZL202010052273.6 (专利)."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1人获评江苏省优秀硕士论文；"
+        ],
+        [
+          "1人获评南京理工大学优秀毕业研究生；"
+        ],
+        [
+          "3人获评南京理工大学优秀硕士论文；"
+        ],
+        [
+          "1人获评江苏省优秀本科毕业论文；"
+        ],
+        [
+          "3人获评南京理工大学优秀本科毕业论文。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年5月5日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEsiVE0u1AjyDwd5OL4c6wlax0oSO7I9oJkJNS1G6sBL",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Ol3b-MA!9WJM6Lexe8m!6Q==&yxsh=NdvS6jFHEMk=&zydm=us2YWEyBrnc="
+}

@@ -1,0 +1,95 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "于冰冰",
+  "yxsh": "133",
+  "college": "安全科学与工程学院（应急管理学院）",
+  "discipline": "0837 安全科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "于冰冰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "威海市环翠区"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yubingbing210@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "安全科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0837|安全科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "安全科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向： （1）武器毁伤与工程防护（2）特种装备和试验装备研发（3）金属材料的动态力学行为研究"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2025年9月16日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCOkzD7AmXM9rthZfFtQxqPzeHTz7IS6m5F5oXATuLbD",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=i2LM9CC3cJxs5CoUqzPlMw==&yxsh=CI6NskFnyVQ=&zydm=8NratLj9loI="
+}

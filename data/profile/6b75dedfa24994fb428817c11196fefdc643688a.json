@@ -1,0 +1,1975 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "孔金明",
+  "yxsh": "102",
+  "college": "环境与生物工程学院",
+  "discipline": "0831 生物医学工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孔金明"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1965年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山西"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "九三学社社员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "j.kong@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "孝陵卫200号南京理工大学"
+        },
+        {
+          "label": "单位电话",
+          "value": "84303109"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0831|生物医学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2011- 南京理工大学环境与生物工程学院，教授"
+        ],
+        [
+          "2009-1010 英国南安普顿大学化学学院，研究员"
+        ],
+        [
+          "2005-2009 新加坡微电子研究院高级研究工程师"
+        ],
+        [
+          "2003-2005 新加坡南洋理工大学 博士后研究员"
+        ],
+        [
+          "2002-2003 国立新加坡大学 博士后研究员"
+        ],
+        [
+          "1992-1998 北京日用化学研究所 工程师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1981. 9—1985. 6 郑州大学化学系，物理化学专业，本科。"
+        ],
+        [
+          "1988. 9—1992. 1 北京医科大学药学院，药物化学专业，硕士。"
+        ],
+        [
+          "1998. 3—2001. 8 新加坡南洋理工大学, 化学专业，博士。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "作为项目负责人的基金："
+        ],
+        [
+          "新加坡科技研究局项目"
+        ],
+        [
+          "Nucleic Acids Electrical Sensing by Using Phosphate Backbond-Pectin Templated Silver Nanowire"
+        ],
+        [
+          "起止时间 2007.07— 2008.07 资助额度 25万新元"
+        ],
+        [
+          "Ultrasensitive Electrical Detection of Nucleic Acids by Hematin Catalysed Silver Nanoparticle Formation"
+        ],
+        [
+          "in Nanogap Biosensor"
+        ],
+        [
+          "起止时间 2007.07— 2008.07 资助额度 20万新元"
+        ],
+        [
+          "中国国内基金项目"
+        ],
+        [
+          "3. 国家自然科学基金面上项目 74.6万(项目批准号：21974068),2020.01-2023.12"
+        ],
+        [
+          "基于叉指微电极阵列和ATRP的肺癌microRNA高灵敏电检测"
+        ],
+        [
+          "4. 国家自然科学基金面上项目 76.64万(项目批准号：21575066),2016.01-2019.12"
+        ],
+        [
+          "基于肽核酸入侵的微电极阵列高灵敏双链DNA直接测定研究"
+        ],
+        [
+          "5. 国家自然科学基金主任基金项目10万(批准号21345002),2014.01-2014.12"
+        ],
+        [
+          "叉指微电级器件上的核酸分子超灵敏电检测研究"
+        ],
+        [
+          "6. 国家高技术研究发展计划（863计划）253万（批准号2014AA022107）,2014.01-2016.12"
+        ],
+        [
+          "基因工程菌高密度发酵表达胶原蛋白及高效分离工艺的关键技术及其产业化"
+        ],
+        [
+          "7.南京理工大学 10万,2011.12-2013.12"
+        ],
+        [
+          "多糖辅助的生物分子超灵敏电化学检测及其在肿瘤早期诊断中的应用"
+        ],
+        [
+          "8.南京留学人员科技活动项目择优资助项目 2万, 2013.1-2013.12"
+        ],
+        [
+          "作为项目参加人的基金："
+        ],
+        [
+          "10. 国家自然科学基金项目 78万 （第二参加人）(批准号21271104), 2013.1-2016.12"
+        ],
+        [
+          "哺乳类动物中血红素蛋白调控的硫化物新陈代谢机理"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Tiantian Li, Peng Zhao, Kefeng Ma, Jingming Kong*"
+        ],
+        [
+          "Cerium Oxide Mimetic Enzyme Based Colorimetric Detection of Oesophageal Cancer Biomarkers"
+        ],
+        [
+          "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 2025, 325,125060"
+        ],
+        [
+          "Siyu Chen, Yunliang Qiu, Shuaibing Yu, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Eu-MOF Fluorescent Sensor Based on a Two-ligand Strategy for Trace Detection of Flunitrazepam"
+        ],
+        [
+          "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 2025, 326, 125226"
+        ],
+        [
+          "Liang Zhou, Wen Xu, Xueji Zhang, Jinming Kong*"
+        ],
+        [
+          "CRISPR: The Frontier Technology of Next-Generation RNA Detection"
+        ],
+        [
+          "Biochemical Engineering Journal, 2024, 211, 109480"
+        ],
+        [
+          "Pengnan Yao, Wen Xu, Xueji Zhang, Jinming Kong*"
+        ],
+        [
+          "Supramolecular Catalyst in Polymerization Amplification for Biomolecule Detection"
+        ],
+        [
+          "ChemistrySelect, (In press)"
+        ],
+        [
+          "Zhengjun Wang, Nan Ma, Jian Zhang, Kefeng Ma, Kong Jinming*, Xueji Zhang"
+        ],
+        [
+          "Bacteria-instructed Synthesis of Free Radical Polymers for Highly Sensitive Detection of Foodborne Pathogens"
+        ],
+        [
+          "Analytica Chimica Acta 2024,1329, 343259"
+        ],
+        [
+          "Thao NguyenThi, Huifang Wang, Gengzhi Sun, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Ultrasensitive Electrochemical MicroRNA-21 Detection Based on MXene and ATRP Photocatalytic Strategy"
+        ],
+        [
+          "Microchimica Acta, 2024, 191, 472"
+        ],
+        [
+          "Shuaibing Yu, Guoli Wei, Peng Zhao, Jian Zhang, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Organic Small Molecule Catalytic PET-RAFT Electrochemical Signal Amplification Strategy for miRNA-21 Detection"
+        ],
+        [
+          "Chemical Engineering Journal, 2024, 152380"
+        ],
+        [
+          "Jiao Wang, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Sulfur-free RAFT Emulsion Polymerization Strategy for Electrochemical Analysis of Protein Kinase A Activity."
+        ],
+        [
+          "ACS Applied Polymer Materials, 2024, 6, 9859-9865"
+        ],
+        [
+          "Jiao Wang, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Riboflavin-induced Photo-ATRP Electrochemical Strategy for Detection of Biomarker Trypsin"
+        ],
+        [
+          "Talanta, 2024, 126386"
+        ],
+        [
+          "Ma Nan, Wenhao Qiu, Guoli Wei, Jian Zhang, Hang Yu*, Kong Jinming*, Zhang Xueji"
+        ],
+        [
+          "GOX Mediated Oxygen Tolerance ATRP for Detection of Esophageal Cancer Biomarker miRNA-144. Chemical Engineering Journal, 2024, 153543"
+        ],
+        [
+          "Ma Nan, Shuqi Wang*, Mengyuan Liu, Hao Zhu, Qianzuo Liu, Jinming Kong*, Ting Zhang*"
+        ],
+        [
+          "Controllable Radical Polymerization of TEMPO Redox for Stable and Sensitive Enzyme Electrode Interface"
+        ],
+        [
+          "Biosensors and Bioelectronics, 2024, 259, 116417"
+        ],
+        [
+          "Nan Ma, Jian Zhang, Jinming Kong*, and Xueji Zhang"
+        ],
+        [
+          "Fluorescence Sensing of Eclampsia Biomarkers via Immuno-ATRP Assay"
+        ],
+        [
+          "Analytical Chemistry, 2024, 96(21), 8450-8457"
+        ],
+        [
+          "Shuaibing Yu, Jingliang Liu, Lianzhi Li, Kefeng Ma, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "An Electrochemical Biosensor for the Amplification of Thrombin Activity by Pyrene-mediated Photoinitiated Polymerization"
+        ],
+        [
+          "Analytica Chimica Acta, 2024, 342494"
+        ],
+        [
+          "Wenhao Qiu, Jian Zhang, Nan Ma, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "FADH2-mediated Radical Polymerization Amplification for MicroRNA-21 Detection\nSpectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 2024, 306, 123548"
+        ],
+        [
+          "Lianshun Zhang, Peiran Zhao, Shuaibing Yu, Jinming Kong, Lei Gao*, Lianzhi Li*"
+        ],
+        [
+          "Dansyl-modified Tryptophan Fluorescence Sensor for Highly Sensitive and Selective Detection of Hg2+in Aqueous Solutions"
+        ],
+        [
+          "Microchemical Journal, 2024, 200, 110520"
+        ],
+        [
+          "Yu Zhao, Jian Zhang, Nan Ma, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Vitamin B12-catalyzed Electro-polymerization for Ultrasensitive RNA Detection"
+        ],
+        [
+          "Bioelectrochemistry, 2024,155, 108578"
+        ],
+        [
+          "Weibo Huang, Nan Ma, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Electrochemical Biosensor for Ultrasensitive Detection of MicroRNA-21 through In Situ Synthesis of Palladium Nanoparticles"
+        ],
+        [
+          "ChemistrySelect, 2023, 8, e202300641"
+        ],
+        [
+          "Tiantian Li, Shiyuan Li, Kefeng Ma*, Jinming Kong*"
+        ],
+        [
+          "Application Potential of Senolytics in Clinical Treatment"
+        ],
+        [
+          "Biogerontology, 2023, (https://doi.org/10.1007/s10522-023-10084-5)"
+        ],
+        [
+          "Siyu Chen, Weibo Huang, Yunliang Qiu, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Detection of Flunitrazepam in Biological Fluids and Beverages:A Review"
+        ],
+        [
+          "ChemistrySelect 2023, 8, e202301659"
+        ],
+        [
+          "Nan Ma, Jingliang Liu, Shuaibing Yu, Shiyu Liu, Lianzhi Li, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Cyanocobalamin (VB12) Bionic Enzyme-Assisted Photocatalytic Chain-Growth Polymerization for Detection of Lung Cancer Biomarker"
+        ],
+        [
+          "Analytical Chemistry, 2023, 95(28), 10557–10564"
+        ],
+        [
+          "Xianfa Zhang, Shuaibing Yu, Xuliang Pan, Xiaochen Ren, Bo Zhang, Lei Wang, Jinming Kong,"
+        ],
+        [
+          "Lianzhi Li*"
+        ],
+        [
+          "Solvent-directed Multiple Correspondence Fluorescent Probe for Highly Selective and Sensitive Detectionof Cu2+ and Mg2+"
+        ],
+        [
+          "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 2023, 303, 123205"
+        ],
+        [
+          "Shuaibing Yu, Jian Zhang, Yaodong Hu, Lianzhi Li, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Ultrasensitive Detection of miRNA-21 by Click Chemistry and Fluorescein-mediated Photo-ATRP Signal Amplification"
+        ],
+        [
+          "Analytica Chimica Acta, 2023, 1277, 341661"
+        ],
+        [
+          "Jiao Wang, Jingliang Liu, Lianzhi Li, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Mn-MOF Catalyzed Multi−Site Atom Transfer Radical Polymerization-Enhanced Electrochemical Sensing of miRNA-21"
+        ],
+        [
+          "Microchimica Acta, 2023, 190, 317"
+        ],
+        [
+          "Jiao Wang, Jian Zhang, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Host-guest Mediated Electrochemical MiRNA-21 Sensing via Nanozymes Mn-PCN-222 Catalysis"
+        ],
+        [
+          "Microchemical Journal, 2023, 193, 109073"
+        ],
+        [
+          "Shuaibing Yu, Lianzhi Li, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Metal-free DNA Sensor Based on 10-phenylphenothiazine Photo-ATRP Signal Amplification Microchemical Journal, 2023, 191, 108816"
+        ],
+        [
+          "Haobo Sun, Liu Jingliang, Kong Jinming*, Zhang Jian*, Zhang Xueji"
+        ],
+        [
+          "Ultrasensitive miRNA-21 Biosensor Based on Zn(TCPP) PET-RAFT Polymerization Signal Amplification and Multiple Logic Gate Molecular Recognition"
+        ],
+        [
+          "ACS Appl. Mater. Interfaces, 2023, 15(14), 17716–17725"
+        ],
+        [
+          "Kexuan Chen, Nan Ma, Haobo Sun, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Dichromatic Plasmonic ELISA CD81 Protein Sensor for Ultrasensitive Detection of Preeclampsia"
+        ],
+        [
+          "Analyst, 2023, 148, 1587 - 1594"
+        ],
+        [
+          "Zhiwei Liu, Nan Ma, Shuaibing Yu, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Hemin-catalyzed SI-RAFT Polymerization for Thrombin Detection ?"
+        ],
+        [
+          "Microchemical Journal, 2023, 189, 108521"
+        ],
+        [
+          "陈戈慧, 马楠, 于帅兵, 王娇, 孔金明*, 张学记"
+        ],
+        [
+          "可卡因免疫及适体生物传感器的最新进展"
+        ],
+        [
+          "《化学进展》2023, 35 (5) , 757-770"
+        ],
+        [
+          "Lianshun Zhang, Mengqing Jia, Xi Wang, Lei Gao, Bo Zhang, Lei Wang, Jinming Kong,"
+        ],
+        [
+          "Lianzhi Li*"
+        ],
+        [
+          "A Novel Fluorescence Sensor for Uranyl Ion Detection Based on a Dansyl-modified Peptide"
+        ],
+        [
+          "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 2023, 292, 122403"
+        ],
+        [
+          "Ma Nan, Zhao Yu, Li Lianzhi, Kong Jinming*, Zhang Xueji"
+        ],
+        [
+          "Ferritin-enhanced Direct MicroRNA Detection via Controlled Radical Polymerization"
+        ],
+        [
+          "Analytical Chemistry, 2023, 95(2), 1273-1279"
+        ],
+        [
+          "Yaodong Hu, Shuaibing Yu, Nan Ma, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Rose Bengal-Mediated Photoinduced Atom Transfer Radical Polymerization for High Sensitivity Detection of Target DNA"
+        ],
+        [
+          "Talanta, 2023, 253, 124104"
+        ],
+        [
+          "Meng Wang, Jiao Wang, Nan Ma, Shuaibing Yu, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "A Novel Colorimetric Detection of Glutathione Based on Stable Free Radical TEMPO Oxidation of 3,3’,5,5’−tetramethylbenzizine (TMB) via Copper(II) Acetylacetonate Catalysis"
+        ],
+        [
+          "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy 2023, 285, 121875"
+        ],
+        [
+          "Fuchun Si*, Zenghui Liu, Jinge Li, Huaixia Yang*, Yanju Liu, Jinming Kong*"
+        ],
+        [
+          "Sensitive Electrochemical Detection of A549 Exosomes Based on DNA/ferrocene-modified Single-walled Carbon Nanotube Complex"
+        ],
+        [
+          "Analytical Biochemistry, 2023, 660, 11497"
+        ],
+        [
+          "Huaixia Yang*, Zhenyu Jin, Zhenzhen Cui, Liang Guo*, Jinming Kong*"
+        ],
+        [
+          "A Specific Sensor System Based on in-situ Synthesis Fluorescent Polymers by ARGET ATRP Achieving Sensitive Exosome Detection"
+        ],
+        [
+          "Talanta, 2023, 253, 124059"
+        ],
+        [
+          "Nan Ma, Jingliang Liu, Bang Liu, Lianzhi Li, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Coenzyme-catalyzed Electroinitiated RAFT Polymerization for Highly Sensitive Electrochemical DNA Detection"
+        ],
+        [
+          "Talanta, 2022, 236, 122840 (IF = 5.339)"
+        ],
+        [
+          "邱云亮, 柳志伟, 马楠, 鲁玺龙, 廖平文, 孔金明"
+        ],
+        [
+          "蓖麻毒素检测分析方法的研究进展"
+        ],
+        [
+          "毒理学杂志 2022, 36(6)，521-527"
+        ],
+        [
+          "Si Fuchun, Sun Yuzhi, Ba, Yanyan Guo, Liang Liu, Yanju, Kong Jinming"
+        ],
+        [
+          "Metal-free Photochemically Mediated ATRP for Ultrasensitive Quantification of CYFRA 21-1 for Detection of Early Stage Non-small Cell Lung Cancer"
+        ],
+        [
+          "Journal of The Electrochemical Society, 2022, 169, 097509"
+        ],
+        [
+          "Nan Ma, Jingliang Liu, Lianzhi Li, Weibo Huang, Wenhao Qiu, Jian Zhang, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Hemoglobin-catalyzed Atom Transfer Radical Polymerization for Ultrasensitive Electrochemical DNA Detection"
+        ],
+        [
+          "Biosensors and Bioelectronics, 2022, 213, 114485"
+        ],
+        [
+          "Nan Ma, Jingliang Liu, Gehui Chen, Kexuan Chen, Jinming Kong*, Yuexi Wang, Xueji Zhang"
+        ],
+        [
+          "Stable Nitronyl Nitroxide Monoradical MATMP as Novel Monomer of Reversible Addition Fragmentation Chain Transfer (RAFT) Polymerization for Ultrasensitive DNA Detection"
+        ],
+        [
+          "Analytica Chimica Acta, 2022, 1222, 340167"
+        ],
+        [
+          "Haobo Sun, Jingliang Liu, Yunliang Qiu, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "High Sensitive Electrochemical Methamphetamine Detection in Serum and Urine via Atom Transfer Radical Polymerization Signal Amplification"
+        ],
+        [
+          "Talanta, 2022, 238, 123026 (IF = 5.339)"
+        ],
+        [
+          "Jing Lu, Daoxiang Li, Lele Ma, Mingsan Miao, Yanju Liu*, Jinming Kong*"
+        ],
+        [
+          "Fluorescent Assay of Alkaline Phosphatase Activity via Atom Transfer Radical Polymerization"
+        ],
+        [
+          "Microchimica Acta, 2022, 189, 84"
+        ],
+        [
+          "Wang Qingyu, Yu Shuaibing, Zhang Lianshun, Wang Lei, Kong Jinming*, Li Lianzhi*, Zhang Xueji"
+        ],
+        [
+          "Sensitive Electrochemiluminescence Analysis of Lung Cancer Marker miRNA-21 Based on RAFT Signal Amplification"
+        ],
+        [
+          "Chemical Communication, 2022, 58, 1701 – 1703"
+        ],
+        [
+          "Jiao Wang; Yunliang Qiu; Lianzhi Li; Xianghua Qi; Bin An; Kefeng Ma; Jinming Kong*; and Xueji Zhang."
+        ],
+        [
+          "A Multi−Site Initiation Reversible Addition−Fragmentation Chain−Transfer Electrochemical Cocaine Sensing"
+        ],
+        [
+          "Microchemical Journal, 2022, 181,107714"
+        ],
+        [
+          "Jinge Li, Liying Zhao, Wenbin Wang, Yanju Liu, Huaixia Yang*, Jinming Kong*, Fuchun Si*"
+        ],
+        [
+          "Polymer-functionalized Carbon Nanotubes Prepared via Ring-opening Polymerization for Electrochemical Detection of Carcinoembryonic Antigen"
+        ],
+        [
+          "Sensors & Actuators: B. Chemical, 2021, 328, 129031"
+        ],
+        [
+          "Xuchun Wang*, Qianrui Liu; Jiaohong Shu; Dongdong Ouyang; Xuemei Zhang; Junming Chen; Huaguang Zhou; Yuyang Zhang; Jinming Kong*"
+        ],
+        [
+          "The Preparation and Electrochemical Performance Analysis of Different Porous Silicon Composites"
+        ],
+        [
+          "(https://doi.org/10.1007/s12633-021-01522-5)"
+        ],
+        [
+          "Qianrui Liu, Huifang Xie, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Cu-mediated NIR Potoinduced Plymerization for Hghly Sensitive Eectrochemical Nucleic Acid Detection"
+        ],
+        [
+          "Sensors and Actuators B: Chemical, 2021, 349, 130797"
+        ],
+        [
+          "Michael Engda Asgodom, Dingyi Liu, Haibin Fu, Huifang Xie*, Jinming Kong*"
+        ],
+        [
+          "Effect of the Near-infrared Activated Photocatalyst Cu2(OH)PO4 Nanoparticles on the Growth of Harmful Algal Blooms Causing Microcystis aeruginosa"
+        ],
+        [
+          "Environmental Science and Pollution Research, 2021, 28, 20762–20771, ((IF = 3.056)"
+        ],
+        [
+          "Jiao Wang, Jingliang Liu, Meng Wang, Yunliang Qiu, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "A Host Guest Interaction Enhanced Polymerization Amplification for Electrochemical Detection of Cocaine"
+        ],
+        [
+          "Analytica Chimica Acta, 2021, 1184, 339041"
+        ],
+        [
+          "Xin Zhu, Wenbin Wang, Jing Lu, Lulu Hao, Huaixia Yang, Yanju Liu*, Fuchun Si*, Jinming Kong*"
+        ],
+        [
+          "Grafting of Polymers via Ring-opening Polymerization for Electrochemical Assay of Alkaline Phosphatase Activity"
+        ],
+        [
+          "Analytica Chimica Acta, 2021,1185, 339069"
+        ],
+        [
+          "Sun Haobo, Qian Lisheng, Kong Jinming*, Zhang Xueji*"
+        ],
+        [
+          "Ultra-sensitive Nucleic Acid Detection Based on Target Cycling of Triple Helix Molecular Switch and ATRP Double Signal Amplification"
+        ],
+        [
+          "Sensors & Actuators: B. Chemical, 2021, 337, 129791"
+        ],
+        [
+          "Qingyu Wang, Jingliang Liu, Shuaibing Yu, Haobo Sun, Lei Wang, Lianzhi Li, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "A Highly Sensitive Assay for Matrix Metalloproteinase 2 via Signal Amplification Strategy of eATRP"
+        ],
+        [
+          "Microchemical Journal, 2021, 164, 10615"
+        ],
+        [
+          "Zenghui Liu, Hesen Wang, Jinge Li, Mengli Wang, Huaixia Yang*, Fuchun Si*, Jinming Kong*"
+        ],
+        [
+          "Detection of Exosomes via an Electrochemical Biosensor Based on C60-Au-Tb Composite"
+        ],
+        [
+          "Microchemical Journal, 2021, 170, 106772"
+        ],
+        [
+          "Yanju Liu, Lulu Hao, Wenbin Wang, Huaixia Yang*, Fuchun Si, Jinming Kong*"
+        ],
+        [
+          "Functionalized GO in situ Initiated Ring Opening Polymerization for Highly Sensitive Sensing of Cytokeratin-19 Fragment\nMicrochimica Acta, 2021,188, 123"
+        ],
+        [
+          "Yawen Zhang, Xia Wang, Xiang Fang, Xianxian Yuan, Yang Huaixia*, Jinming Kong*"
+        ],
+        [
+          "Label-free electrochemical Immunoassay for Detecting CYFRA 21-1 Using poly(ε-caprolactone)-b-poly(ethylene oxide) Block Copolymer"
+        ],
+        [
+          "Microchemical Journal, 2021, 165, 106119"
+        ],
+        [
+          "Qingyu Wang, Haobo Sun, Dongxiao Wen, Lei Wang, Lianzhi Li*, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Ultrasensitive Electrochemical Detection of miRNA Based on Polymerization Signal Amplification"
+        ],
+        [
+          "Talanta, 2021, 235, 122744"
+        ],
+        [
+          "Haobo Sun, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Application of Peptide Nucleic Acid in Electrochemical Nucleic Acid Biosensors"
+        ],
+        [
+          "Biopolymers, 2021;112:e23464"
+        ],
+        [
+          "Jianfang Dong, Lei Gao, Bo Zhang, Tao Xu, Lei Wang, Jinming Kong，Lianzhi Li*"
+        ],
+        [
+          "Synthesis, Crystal Structure, Hirshfeld Surface Analysis, DNA binding, DNA Cleavage Activity and"
+        ],
+        [
+          "Molecular Docking of a New Schiff Base Nickel(II) Complex"
+        ],
+        [
+          "Journal of Biomolecular Structure and Dynamics, 2021, 39(14), 5224-5234"
+        ],
+        [
+          "Qianrui Liu, Huifang Xie, Jingliang Liu*, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "A Novel Electrochemical Biosensor for Lung Cancer-related Gene Detection Based on Copper Ferrite-enhanced Chain-growth Amplification"
+        ],
+        [
+          "Analytica Chimica Acta, 2021, 1179, 338843"
+        ],
+        [
+          "Jiamin Cheng, Kai Hu*, Qianrui Liu, Yanju Liu, HuaiXia Yang*, Jinming Kong*"
+        ],
+        [
+          "Electrochemical Ultrasensitive Detection of CYFRA21-1 Using Ti3C2Tx-MXene as Enhancer and Covalent Organic Frameworks as Labels"
+        ],
+        [
+          "Analytical and Bioanalytical Chemistry, 2021, 413, 2543–2551"
+        ],
+        [
+          "Yanyan Ba, Jingyu Zhang, Yuzhi Sun, Yanju Liu, Huaixia Yang*, Jinming Kong*"
+        ],
+        [
+          "Novel Fluorescence Biosensor for Carcinoembryonic Antigen Determination via Atom Transfer Radical Polymerization with Macroinitiator"
+        ],
+        [
+          "New Journal of Chemistry, 2021,45, 3112-3119"
+        ],
+        [
+          "Xin Zhu, Zenghui Liu, Jinge Li, Zutian Li, Fuchun Si, Jinming Kong*, Huaixia Yang*"
+        ],
+        [
+          "Dual Signal Amplification based on Polysaccharide-initiated Ring-opening Polymerization and Click Polymerization for Exosomes Detection"
+        ],
+        [
+          "Talanta, 2021, 233, 122531"
+        ],
+        [
+          "Xiaofei Li, Yawen Zhang, Lulu Hao, Yanju Liu, Xia Wang*, Huaixia Yang*, Jinming Kong*"
+        ],
+        [
+          "Ultrasensitive Label-free Detection for Lung Cancer CYFRA 21-1 DNA Based on Ring-opening Polymerization"
+        ],
+        [
+          "Talanta, 2021, 223, 121730"
+        ],
+        [
+          "Mengyan Wang, Jinge Li, Jianshuang Chen, Yawen Zhang, Yongyan Jia, Huaixia Yang*, Jinming Kong*"
+        ],
+        [
+          "Ultrasensitive Electrochemical Immunosensor via RAFT Polymerization Signal Amplification for the Detection of Lung Cancer Biomarker"
+        ],
+        [
+          "Journal of Electroanalytical Chemistry, 2021, 882, 11497"
+        ],
+        [
+          "Zhu Xin, Wang Wenbin, Lu Jing, Hao Lulu, Yang Huaixia, Liu Yanju* Si Fuchun, Kong Jinming"
+        ],
+        [
+          "Grafting of Polymers via Ring-opening Polymerization for Electrochemical Assay of Alkaline Phosphatase Activity"
+        ],
+        [
+          "Analytica Chimica Acta, 2021, 1185, 339069"
+        ],
+        [
+          "Michael Engda Asgodom, Dingyi Liu, Haibin Fu, Huifang Xie*, Jinming Kong*"
+        ],
+        [
+          "Effect of the Near-infrared Activated Photocatalyst Cu2(OH)PO4 Nanoparticles on the Growth of Harmful Algal Blooms Causing Microcystis aeruginosa"
+        ],
+        [
+          "Environmental Science and Pollution Research, 2021, 28, 20762–20771"
+        ],
+        [
+          "Shuaibing Yu, Zhaolu Wang, Lei Gao, Bo Zhang, Lei Wang, Jinming Kong, Lianzhi Li*"
+        ],
+        [
+          "A Highly Selective and Sensitive Peptide-Based Fluorescent Ratio Sensor for Ag+"
+        ],
+        [
+          "Journal of Fluorescence, 2021, 31, 237–246"
+        ],
+        [
+          "Qianrui Liu, Jingliang Liu, Huaixia Yang, Xuchun Wang*, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Highly Sensitive Lung Cancer DNA Detection via GO Enhanced E-ATRP Signal Amplification"
+        ],
+        [
+          "Microchemical Journal, 2021, 160, 105766"
+        ],
+        [
+          "Yan Han, Fengxia An, Jingliang Liu*, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "High Sensitive Determination of DNA via New Type of Electrochemical Zirconium Signaling Probe"
+        ],
+        [
+          "New Journal of Chemistry, 2020, 44, 20770-20775"
+        ],
+        [
+          "Jingyu Zhang, Qianrui Liu, Yanyan Ba, Jiamin Cheng, Huaixia Yang*, Ying Cui*, Jinming Kong*; Xueji Zhang"
+        ],
+        [
+          "F-containing Initiatior for Ultrasensitive Fluorescent Detection of Lung Cancer DNA via Atom Transfer Radical Polymerization"
+        ],
+        [
+          "Analytica Chimica Acta, 2020, 1094, 99-105"
+        ],
+        [
+          "Chen Wang, Jingliang Liu, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Nitronyl Nitroxide Monoradical TEMPO as New Electrochemical Label for Ultrasensitive Detection"
+        ],
+        [
+          "of Nucleic Acids"
+        ],
+        [
+          "Analytica Chimica Acta, 2020, 1136, 19-24"
+        ],
+        [
+          "Haobo Sun, Yunliang Qiu, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Ultrasensitive DNA Electrochemical Biosensor Based on MnTBAP Biomimetic Catalyzed AGET ATRP Signal Amplification Reaction"
+        ],
+        [
+          "Chemical Communications, 2020, 56, 6636 - 6639"
+        ],
+        [
+          "Lulu Hao, Liying Zhao, Guangbao Li, Yingying Li, Ligang Ma, Yanju Liu*, Wenbin Wang, Jinming Kong*"
+        ],
+        [
+          "Ultrasensitive Detection of CYFRA 21-1 DNA via SI-RAFT Based in-situ Metallization Signal Amplification"
+        ],
+        [
+          "Microchemical Journal, 2020, 158, 105216"
+        ],
+        [
+          "Hu Kai, Cheng Jiamin, Li Jinge, Ye Shan, Yang Huaixia, Liu Yanju, Kong Jinming"
+        ],
+        [
+          "Perfluorosulfonic Acid Polymer Based eATRP for Ultrasensitive Detection of CYFRA21-1 DNA"
+        ],
+        [
+          "Analytical Methods, 2020,12, 2827-2834"
+        ],
+        [
+          "Jianfang Dong, Lei Gao, Bo Zhang, Tao Xu, Lei Wang, Jinming Kong, Lianzhi Li*"
+        ],
+        [
+          "Synthesis, Crystal Structure, Hirshfeld Surface Analysis, DNA Binding, DNA Cleavage Activity and Molecular Docking of a New Schiff Base Nickel(II) Complex"
+        ],
+        [
+          "Journal of Biomolecular Structure and Dynamics, 2020, (DOI: 10.1080/07391102.2020.1784789)"
+        ],
+        [
+          "Jianfang Dong, Lei Gao, Peiran Zhao, Bo Zhang, Lei Wang, Jinming Kong, Lianzhi Li*"
+        ],
+        [
+          "A Chiral Binuclear Nickel (II) Complex with Schiff Base Ligand: Synthesis, Crystal Structure, DNA/BSA Binding Interactions and SOD Activity"
+        ],
+        [
+          "Transition Metal Chemistry, 2020, 45:381-390"
+        ],
+        [
+          "Jinge Li, Liying Zhao, Dongxiao Wen, Xiaofei Li, Huaixia Yang*, Dazhong Wang*, Jinming Kong*"
+        ],
+        [
+          "Electrochemical CYFRA21-1 DNA Sensor with PCR-like Sensitivity Based on AgNPs and Cascade Polymerization"
+        ],
+        [
+          "Analytical and Bioanalytical Chemistry, 2020, 412; 4155–4163"
+        ],
+        [
+          "Wenwen Liu, Ligang Ma, Zhuangzhuang Guo, Tao Liu, Yanju Liu*, Huaixia Yang*, Jinming Kong*"
+        ],
+        [
+          "A Fluorescent Biosensor Based on RAFT Polymerization for the Early Diagnosis of Non-small Cell Lung Cancer"
+        ],
+        [
+          "Analytical Sciences, 2020, 36(6), 681-686"
+        ],
+        [
+          "Qiangwei Wang, Haobo Sun, Qianrui Liu, Lianzhi Li, Jinming Kong*"
+        ],
+        [
+          "PEDOT/PANI Based Sensor for Simultaneous Sensitive Detection of Ascorbic acid, Dopamine and Uric Acid"
+        ],
+        [
+          "ChemistrySelect, 2020, 5, 1 – 7"
+        ],
+        [
+          "Qianrui Liu, Lihe Jian, Ruiqian Liu, Huaixia Yang, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Metal-free Photoinduced Atom Transfer Radical Polymerization for Highly Sensitive Detection of Lung Cancer DNA"
+        ],
+        [
+          "Chemistry - A European Journal, 2020, 26,1633 –1639"
+        ],
+        [
+          "Liying Zhao, Huaixia Yang*, Xiaoke Zheng, Jinge Li, Lihe Jian, Weisheng Feng*, Jinming Kong*"
+        ],
+        [
+          "Dual Signal Amplification by Polysaccharide and eATRP for Ultrasensitive Detection of CYFRA 21-1 DNA"
+        ],
+        [
+          "Biosensors and Bioelectronics, 2020, 150, 111895"
+        ],
+        [
+          "Ligang Ma, Qianrui Liu, Lihe Jian, Shan Ye, Xiaoke Zheng*, Jinming Kong*"
+        ],
+        [
+          "Intramolecular Photoinitiator Induced Atom Transfer Radical Polymerization for DNA Electrochemical Detection"
+        ],
+        [
+          "Analyst, 2020, 145, 858–864"
+        ],
+        [
+          "Xia Wang, Yawen Zhang, Liying Zhao, Dazhong Wang, Huaixia Yang*, Kong Jinming*"
+        ],
+        [
+          "Polysaccharide Enhanced ARGET ATRP Signal Amplification for Ultrasensitive Fluorescent Detection of Lung Cancer CYFRA 21-1 DNA"
+        ],
+        [
+          "Analytical and Bioanalytical Chemistry, 2020, 412, 2413–2421"
+        ],
+        [
+          "Jingyu Zhang, Yanyan Ba, Qianrui Liu, Liying Zhao, Dazhong Wang*, Huaixia Yang*, Jinming Kong*"
+        ],
+        [
+          "CuBr2/EDTA-mediated ATRP for Ultrasensitive Fluorescence Detection of Lung Cancer DNA"
+        ],
+        [
+          "Journal of Advanced Research, 2020, 22, 77–84"
+        ],
+        [
+          "Xiaoke Zheng, Liying Zhao, Dongxiao Wen, Xiaolan Wang, Weisheng Feng*, Jinming Kong*"
+        ],
+        [
+          "Ultrasensitive Fluorescent Detection of HTLV-II DNA Based on Magnetic Nanoparticles and Atom Transfer Radical Polymerization Signal Amplification"
+        ],
+        [
+          "Talanta, 2020, 207, 120290"
+        ],
+        [
+          "Bang Liu, Haobo Sun, Lianzhi Li, Jian Zhang*, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "A Dual Signal Amplification Strategy Combining Thermally Initiated SI-RAFT Polymerization and DNA-Templated Silver Nanoparticles for Electrochemical Determination of DNA"
+        ],
+        [
+          "Microchimica Acta, 2020, 187: 35"
+        ],
+        [
+          "Xuliang Pang, Jianfang Dong, Lei Gao, Lei Wang, Huiyun Feng, Jinming Kong, Lianzhi Li*"
+        ],
+        [
+          "Dansyl-peptide Dual-functional Fluorescent Chemosensor for Hg2+ and Biothiols"
+        ],
+        [
+          "Dyes and Pigments, 2020,173, 107888"
+        ],
+        [
+          "Qiong Hu, Jinming Kong*, Dongxue Han, Yu Bao, Xueji Zhang*, Yuwei Zhang*, Li Niu"
+        ],
+        [
+          "Ultrasensitive Peptide-based Electrochemical Detection of Protein Kinase Activity Amplified by RAFT Polymerization"
+        ],
+        [
+          "Talanta, 2020, 206, 120173"
+        ],
+        [
+          "Qiangwei Wang, Wen Xu, Jinming Kong*"
+        ],
+        [
+          "Recent Progress on Uric Acid Detection：A Review"
+        ],
+        [
+          "Critical Reviews in Analytical Chemistry, 2020, 50(4), 359-375"
+        ],
+        [
+          "Xiaoke Zheng, Qianrui Liu, Manman Li, Huaixia Yang, Weisheng Feng*, Jinming Kong*"
+        ],
+        [
+          "Dual Atom Transfer Radical Polymerization for Ultrasensitive Electrochemical DNA Detection"
+        ],
+        [
+          "Bioelectrochemistry, 133 (2020) 107462"
+        ],
+        [
+          "Haobo Sun, Jinming Kong*, Qiangwei Wang, Qianrui Liu, Xueji Zhang*"
+        ],
+        [
+          "Dual Signal Amplification by eATRP and DNA Templated Silver Nanoparticles for Ultrasensitive Electrochemical Detection of Nucleic Acids"
+        ],
+        [
+          "ACS Appl. Mater. Interfaces, 2019, 11(31), 27568-27573"
+        ],
+        [
+          "Xianfa Zhang, Xuliang Pang, Jianfang Dong, Peiran Zhao, Lei Wang, Jinming Kong, Lianzhi Li*"
+        ],
+        [
+          "Study on DNA Binding Interaction with Schiff Bases of Nitroanilines"
+        ],
+        [
+          "Indian Journal of Heterocyclic Chemistry, 2019, 29(04), 397-402"
+        ],
+        [
+          "Qianrui Liu, Dongxiao Wen, Lianzhi Li, Xueji Zhang, Jinming Kong*"
+        ],
+        [
+          "Highly Sensitive Thrombin Detection by Combination of ATRP and Click Chemistry"
+        ],
+        [
+          "Journal of the Electrochemical Society, 2019, 166(15), B1387-B1391"
+        ],
+        [
+          "Zhuangzhuang Guo, Jinfa Tang, Manman Li, Yanju Liu*, Huaixia Yang*, Jinming Kong*"
+        ],
+        [
+          "An Ultrasensitive Fluorescent Aptasensor Based on Truncated Aptamer and AGET ATRP for the Detection of Bisphenol A"
+        ],
+        [
+          "Analytical and Bioanalytical Chemistry, 2019, 411(29), 7807–7815"
+        ],
+        [
+          "Manman Li, Zhuangzhuang Guo, Xiaoke Zheng, Huaixia Yang*, Weisheng Feng*, Jinming Kong*"
+        ],
+        [
+          "An Electrochemical Aptasensor Based on eATRP Amplification for the Detection of Bisphenol A"
+        ],
+        [
+          "Analyst, 2019,144, 5691-5699"
+        ],
+        [
+          "Yang Xinxiu, Liu Qianrui, Wen Dongxiao, Gao Meng, Zhang Dongjian, Jin Qiaomei, Kong Jinming*, Zhang Jian*"
+        ],
+        [
+          "Ultrasensitive Fluorescence Detection of Sequence-specific DNA via Click Chemistry and AGET ATRP"
+        ],
+        [
+          "Analytica Chimica Acta, 2019, 1088, 144-149"
+        ],
+        [
+          "Qiong Hu, Jinming Kong*, Dongxue Han, Li Niu*, Xueji Zhang*"
+        ],
+        [
+          "Electrochemical DNA Biosensing via Electrochemically Controlled Reversible Addition-Fragmentation Chain Transfer Polymerization"
+        ],
+        [
+          "ACS Sensors, 2019, 4 (1), 235–241"
+        ],
+        [
+          "Xuliang Pang, Lei Wang, Lei Gao, Huiyun Feng, Jinming Kong, Lianzhi Li*"
+        ],
+        [
+          "Multifunctional Peptide-based Fluorescent Chemosensor for Detection of Hg2+, Cu2+ and S2- Ions"
+        ],
+        [
+          "Luminescence, 2019, 34, 585–594"
+        ],
+        [
+          "Sun Haobo, Xu Wen, Liu Bang, Liu Qianrui, Wang Qiangwei, Li Lianzhi*, Kong Jinming*,"
+        ],
+        [
+          "Zhang Xueji"
+        ],
+        [
+          "DNA Ultrasensitive Detection via SI-eRAFT and In Situ Metallization Dual-Signal Amplification"
+        ],
+        [
+          "Analytical Chemistry, 2019，91(14), 9198-9205"
+        ],
+        [
+          "Dongxiao Wen; Qianrui Liu; Huaixia Yang*; Jinming Kong*"
+        ],
+        [
+          "Ultrasensitive Aptamer Fluorometric Detection of IFN-γ by Dual Atom Transfer Radical Polymerization Amplification"
+        ],
+        [
+          "Sensors and Actuators B: Chemical, 2019, 295, 40-48"
+        ],
+        [
+          "Di Cheng, Yaping Zhang, Dongxiao Wen, Zhuangzhuang Guo, Huaixia Yang*, Yanju Liu*,"
+        ],
+        [
+          "Jinming Kong*"
+        ],
+        [
+          "Hairpin Probes Based Click Polymerization for Label-free Electrochemical Detection of Human T-lymphotropic Virus Types II"
+        ],
+        [
+          "Analytica Chimica Acta，2019, 1059，86-93"
+        ],
+        [
+          "Yanju Liu, Manman Li, Keith Man-Chung Wong, Yan Tong, Huaixia Yang*, Jinming Kong*"
+        ],
+        [
+          "A New Quinone Based Fluorescent Probe for High Sensitive and Selective Detection of Biothiols"
+        ],
+        [
+          "and its Application in Living Cell Imaging"
+        ],
+        [
+          "International Journal of Analytical Chemistry, 2019, Article ID 7536431"
+        ],
+        [
+          "Manman Li, Zhuangzhuang Guo, Huaixia Yang, Yanju Liu*, Yan Tong, Jinming Kong*"
+        ],
+        [
+          "Electrochemical Sensor based on Polyethyleneimine-AuNPs Anthraquinone-2-carboxylic Acid Nanocomposite for Cysteine Detection"
+        ],
+        [
+          "International Journal of Analytical Chemistry，2019, 14, 943-956"
+        ],
+        [
+          "Qiong Hu, Jinming Kong*, Dongxue Han, Yuwei Zhang*, Yu Bao, Xueji Zhang, Li Niu*"
+        ],
+        [
+          "Electrochemically Controlled RAFT Polymerization for Highly Sensitive Electrochemical"
+        ],
+        [
+          "Biosensing of Protein Kinase Activity"
+        ],
+        [
+          "Analytical Chemistry, 2019, 91 (3), 1936–1943"
+        ],
+        [
+          "Zhang Jingyi，Zhang Qing, Nguyen Thi Oanh, Hongxia Qu, Xie Huifang*, Kong Jinming"
+        ],
+        [
+          "Biomimetic Prepared Polyaniline/Molybdenum Disulfide Nanosheet based Electrochemical"
+        ],
+        [
+          "Detection of Bisphenol A"
+        ],
+        [
+          "Desalination and Water Treatment, 2019,139, 319–326"
+        ],
+        [
+          "Haobo Sun, Yunliang Qiu, Yan Huang, Qiangwei Wang, Qianrui Liu, Dongxiao Wen, Xueji"
+        ],
+        [
+          "Zhang, Qingyun Liu*, Guodong Liu*, Jinming Kong*"
+        ],
+        [
+          "Ultrasensitive Detection of DNA by Electrochemically Mediated Surface-Initiated Atom"
+        ],
+        [
+          "Transfer Radical Polymerization"
+        ],
+        [
+          "Biosensors and Bioelectronics 2019, 131, 193–199"
+        ],
+        [
+          "Dongxiao Wen, Qianrui Liu, Ying Cui, Jinming Kong*, Huaixia Yang*, Qingyun Liu*"
+        ],
+        [
+          "DNA Based Click Polymerization for Ultrasensitive IFN-γ Fluorescent Detection"
+        ],
+        [
+          "Sensors and Actuators B: Chemical, 2018, 276, 279–287"
+        ],
+        [
+          "孙浩波，刘倩蕊，陈乌桥，邱云亮*，孔金明*"
+        ],
+        [
+          "生物检材中甲基苯丙胺分析方法研究进展"
+        ],
+        [
+          "中国法医学杂志, 2019, 34(1), 67-70"
+        ],
+        [
+          "Qianrui Liu, Qiong Hu, Jinming Kong*, Yunliang Qiu, Lianzhi Li, Wuqiao Chen"
+        ],
+        [
+          "BisPNA-Assisted Detection of Double-Stranded DNA via Electrochemical Impedance Spectroscopy"
+        ],
+        [
+          "Electroanalysis, 2019, 31, 160 –166"
+        ],
+        [
+          "Peiran Zhao, Shanshan Zhai, Jianfang Dong, Lei Gao, Xinru Liu, Lei Wang, Jinming Kong,"
+        ],
+        [
+          "Lianzhi Li*"
+        ],
+        [
+          "Synthesis, Structure, DNA Interaction and SOD Activity of Three Nickel(II) Complexes"
+        ],
+        [
+          "Containing L-Phenylalanine Schiff Base and 1, 10-Phenanthroline"
+        ],
+        [
+          "Bioinorganic Chemistry and Applications, 2018, Article ID 8478152,"
+        ],
+        [
+          "Dongxiao Wen; Minhui He; Kefeng Ma; Ying Cui; Huaixia Yang*; Jinming Kong*; Qingyun Liu*"
+        ],
+        [
+          "Highly Sensitive Fluorometric Determination of Thrombin by On-chip Signal Amplification Initiated by Terminal Deoxynucleotidyl Transferase"
+        ],
+        [
+          "Microchimica Acta, 2018,185, 380"
+        ],
+        [
+          "Xuliang Pang, Lei Gao, Huiyun Feng, Yuehao Li, Lei Wang, Jinming Kong, Lianzhi Li*"
+        ],
+        [
+          "A Peptide-based Multifunctional Fluorescent Probe for Cu2+, Hg2+ and Biothiol"
+        ],
+        [
+          "New Journal of Chemistry, 2018, 42, 15770-15777"
+        ],
+        [
+          "Qianqian Qian, Qiong Hu, Li Li, Peipei Shi, Jinyuan Zhou, Jinming Kong*, Gengzhi Sun*,"
+        ],
+        [
+          "Xueji Zhang, Wei Huang"
+        ],
+        [
+          "Sensitive Fiber Microelectrode Made of Nickel Hydroxide Nanosheets Embedded in Highly-Aligned Carbon Nanotube Scaffold for Nonenzymatic Glucose Detection"
+        ],
+        [
+          "Sensors and Actuators B: Chemical, 2018, 257, 23–28"
+        ],
+        [
+          "Qiangwei Wang, Kefeng Ma, Zhuojun Yu, Junting Ding, Qiong Hu, Qianrui Liu, Haobo Sun,"
+        ],
+        [
+          "Dongxiao Wen, Qingyun Liu*, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "The Peroxidase-like Activity of Ferrocene and its Application in the Synthesis of Polyaniline"
+        ],
+        [
+          "New Journal of Chemistry, 2018, 42, 13536–13540"
+        ],
+        [
+          "Dongxiao Wen, Qianrui Liu, Ying Cui, Huaixia Yang*, Jinming Kong*"
+        ],
+        [
+          "TEMPO-Functionalized Nanoporous Au Nanocomposite for the Electrochemical Detection of H2O2"
+        ],
+        [
+          "International Journal of Analytical Chemistry, 2018, Article ID 1710438, 11 pages"
+        ],
+        [
+          "Qianrui Liu, Kefeng Ma, Dongxiao Wen, Qiangwei Wang, Haobo Sun, Qingyun Liu*, Jinming Kong*"
+        ],
+        [
+          "Electrochemically Mediated ATRP (eATRP) Amplification for Ultrasensitive Detection of Glucose"
+        ],
+        [
+          "Journal of Electroanalytical Chemistry, 2018, 823, 20–25"
+        ],
+        [
+          "Hu Qiong, Wang Qiangwei, Jiang Cuihua, Zhang Jian, Kong Jinming*, Zhang Xueji*"
+        ],
+        [
+          "Electrochemically Mediated Polymerization for Highly Sensitive Detection of Protein Kinase Activity"
+        ],
+        [
+          "Biosensors and Bioelectronics, 2018, 110, 52–57"
+        ],
+        [
+          "Huifang Xie*, Shumei Gu, Jingyi Zhang, Qiong Hu, Xuehua Yu, Jinming Kong*"
+        ],
+        [
+          "Novel PEI-AuNPs-MnIIIPPIX Nanocomposite with Enhanced Peroxidase-like Catalytic Activity"
+        ],
+        [
+          "in Aqueous Media"
+        ],
+        [
+          "Comptes Rendus Chimie, 2018, 21(2), 104–111"
+        ],
+        [
+          "Minhui He, Qiong Hu, Yaqi Mei, Baojing Zhou, Jinming Kong*, Xueji Zhang"
+        ],
+        [
+          "Naked-eye Sensitive Colorimetric System for Alkaline Phosphatase Activity Assay in Serum"
+        ],
+        [
+          "Analytical Sciences, 2018, 34(3), 341-347"
+        ],
+        [
+          "Qiong Hu, Qiangwei Wang, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Electrochemically Mediated in situ Growth of Electroactive Polymers for Highly Sensitive"
+        ],
+        [
+          "Detection of Double-stranded DNA without Sequence-preference"
+        ],
+        [
+          "Biosensors and Bioelectronics, 2018, 101, 1– 6"
+        ],
+        [
+          "Yaqi Mei, Qiong Hu, Baojing Zhou, Yonghui Zhang, Minhui He, Ting Xu, Feng Li, Jinming Kong*"
+        ],
+        [
+          "Fluorescence Quenching Based Alkaline Phosphatase Activity Detection"
+        ],
+        [
+          "Talanta, 2018, 176, 52–58"
+        ],
+        [
+          "杨成丽，孔金明，李大力*，石若夫，樊燕蓉"
+        ],
+        [
+          "MOOC 视频运用和翻转课堂教学实践的探索"
+        ],
+        [
+          "高教学刊, 2018, 3, 106-110"
+        ],
+        [
+          "Gong Feilong, Lu Shuang, Peng Lifang, Zhou Jing, Kong Jinming, Jia Dianzeng, Li Feng*"
+        ],
+        [
+          "Hierarchical Mn2O3 Microspheres In-situ Coated with Carbon for Supercapacitors with Highly"
+        ],
+        [
+          "Enhanced Performances"
+        ],
+        [
+          "Nanomaterials, 2017, 7, 409"
+        ],
+        [
+          "Qiong Hu, Qiangwei Wang, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Electrochemically Mediated Surface-Initiated de novo Growth of Polymers for Amplified Electrochemical Detection of DNA"
+        ],
+        [
+          "Analytical Chemistry, 2017, 89, 9253−9259"
+        ],
+        [
+          "Qianrui Liu, Qiong Hu, Lianzhi Li, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Click Chemistry-based Aptasensor for High Sensitive Electrochemical Detection of Thrombin"
+        ],
+        [
+          "Analytical Methods, 2017, 9, 3825–3830"
+        ],
+        [
+          "Qiong Hu, Li Li, Gengzhi Sun, Dali Li, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Biomimetic Synthesis of Polyaniline Nanoplatelet Using 5-Carboxyfluorescein as Artificial Peroxidase"
+        ],
+        [
+          "Journal of Materials Chemistry B, 2017, 5, 5937–5941"
+        ],
+        [
+          "Qiong Hu, Kefeng Ma, Yaqi Mei, Minhui He, Jinming Kong,* and Xueji Zhang*"
+        ],
+        [
+          "Ligand-to-Metal Charge-Transfer: Applications to Visual Detection of β-Galactosidase"
+        ],
+        [
+          "Activity and Sandwich Immunoassay"
+        ],
+        [
+          "Talanta, 2017, 167, 253–259"
+        ],
+        [
+          "Feng Huiyun, Gao Lei, Ye Xinhui, Wang Lei, Xue Zechun, Kong Jinming, Li Lianzhi*"
+        ],
+        [
+          "Synthesis of a Heptapeptide and Its Application in the Detection of Mercury(II) Ion"
+        ],
+        [
+          "Chemical Research in Chinese Universities, 2017, 33(2), 155–159"
+        ],
+        [
+          "Qiong Hu, Baojing Zhou, Pengyun Dang, Lianzhi Li, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Facile Colorimetric Assay of Alkaline Phosphatase Activity Using Fe(II)-phenanthroline Reporter"
+        ],
+        [
+          "Analytica Chimica Acta, 2017, 950, 170–177"
+        ],
+        [
+          "Qiong Hu, Minhui He, Yaqi Mei, Wenjie Feng, Su Jing, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Sensitive and Selective Colorimetric Assay of Alkaline Phosphatase Activity with"
+        ],
+        [
+          "Cu(II)-phenanthroline Complex"
+        ],
+        [
+          "Talanta, 2017, 163, 146–152"
+        ],
+        [
+          "Huifang Xie*, Mei Yan, Qing Zhang, Jinming Kong, Hongxia Qu*"
+        ],
+        [
+          "Hemin-based Biomimetic Synthesis of PANI@iron Oxide and its Adsorption of Dye"
+        ],
+        [
+          "Desalination and Water Treatment, 2017, 67, 346–356"
+        ],
+        [
+          "张青，宋冰清，孟令易，严梅，谢慧芳*，孔金明*"
+        ],
+        [
+          "复合材料CMC@PANI的仿生制备及其对水中染料的高效吸附"
+        ],
+        [
+          "林产化学与工业, 2017, 37(02): 85-92"
+        ],
+        [
+          "严梅，张青，谢慧芳*，孔金明*，曲虹霞"
+        ],
+        [
+          "纳米Fe3O4仿生负载PANI对染料的协同催化降解"
+        ],
+        [
+          "中国环境科学, 2017, 37(04): 1394-1400"
+        ],
+        [
+          "Shumei Gu, Kefeng Ma, Jinming Kong,* Khalid A. Al-Ghanim, Shahid Mahboob,"
+        ],
+        [
+          "Ying Liu, Xueji Zhang*"
+        ],
+        [
+          "Functionalized Polyethyleneimine-gold Nanoparticles-porphyrin Nanocomposite"
+        ],
+        [
+          "for Electrochemical Glucose Biosensing"
+        ],
+        [
+          "International Journal of Electrochemical Science, 2017, 12, 5092–5103"
+        ],
+        [
+          "Weiwen Hu, Xuehua Yu, Qiong Hu, Jinming Kong*, Lianzhi Li, Xueji Zhang*"
+        ],
+        [
+          "Methyl Orange Removal by a Novel PEI-AuNPs-hemin Nanocomposite"
+        ],
+        [
+          "Journal of Environmental Sciences, 2017, 53, 278–283"
+        ],
+        [
+          "李景红, 边琳, 田素燕，孔金明，李连之*"
+        ],
+        [
+          "Spectroscopic Study on the Interaction of Human Cytoglobin with Copper (II) Ion"
+        ],
+        [
+          "光谱学与光谱分析，2017, 37(1), 321–326"
+        ],
+        [
+          "Qiong Hu, Baojing Zhou, Feng Li, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Turn-On Colorimetric Platform for Dual Activity Detection of Acid and Alkaline"
+        ],
+        [
+          "Phosphatase in Human Whole Blood"
+        ],
+        [
+          "Chemistry - An Asian Journal, 2016, 11, 3040–3045"
+        ],
+        [
+          "Mei Yan, Huifang Xie*, Qing Zhang, Hongxia Qu, Jinyou Shen, Jinming Kong"
+        ],
+        [
+          "Hemin Based Biomimetic Oxidative Degradation of Acid Orange 7"
+        ],
+        [
+          "Journal of Materials Science and Chemical Engineering, 2016, 4, 26–34"
+        ],
+        [
+          "Weiwen Hu, Jian Zhang*, Jinming Kong*"
+        ],
+        [
+          "Fluorescence Detection of DNA Based on Non-covalent π-π Stacking Interaction"
+        ],
+        [
+          "Between 1-Pyrenebutanoic Acid and Hypericin"
+        ],
+        [
+          "Analytical Science, 2016, 32(5), 523–7"
+        ],
+        [
+          "Qiang Wei, Jianfang Dong, Peiran Zhao, Manman Li, Fengling Cheng, Jinming Kong,"
+        ],
+        [
+          "Lianzhi Li*"
+        ],
+        [
+          "DNA Binding, BSA Interaction and SOD Activity of Two New Nickel(II) Complexes"
+        ],
+        [
+          "with Glutamine Schiff Base Ligands"
+        ],
+        [
+          "Journal of Photochemistry & Photobiology, B: Biology, 2016, 161, 355–367"
+        ],
+        [
+          "Zhouzhou Feng, JiaJie Yu, Jinming Kong*, Tianhe Wang*"
+        ],
+        [
+          "A Novel Porous Al2O3 Layer/AgNPs-Hemin Composite for Degradation of Azo Dyes"
+        ],
+        [
+          "under Visible and UV Irradiation"
+        ],
+        [
+          "Chemical Engineering Journal, 2016, 294, 236–245"
+        ],
+        [
+          "Qiong Hu; Jinming Kong*, Yajie Li; Xueji Zhang*"
+        ],
+        [
+          "A Signal-on Electrochemical DNA Biosensor based on Potential-assisted Cu(I)-catalyzed Azide-alkyne"
+        ],
+        [
+          "Cycloaddition Mediated Labeling of Hairpin-like Oligonucleotide with Electroactive Probe"
+        ],
+        [
+          "Talanta, 2016, 147, 516–522"
+        ],
+        [
+          "Jinming Kong*, Xuehua Yu, Weiwen Hu, Qiong Hu, Sailan Shui, Lianzhi Li, Xiaojun Han,"
+        ],
+        [
+          "Huifang Xie, Xueji Zhang*; Tianhe Wang*"
+        ],
+        [
+          "A Biomimetic Enzyme Modified Electrode for H2O2 Highly Sensitive Detection"
+        ],
+        [
+          "Analyst, 2015, 140, 7792–7798"
+        ],
+        [
+          "Weiwen Hu, Yong Ning, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Formation of Copper Nanoparticles on Poly(thymine) Through Surface-initiated Enzymatic"
+        ],
+        [
+          "Polymerization and Its Application for DNA Detection"
+        ],
+        [
+          "Analyst, 2015, 140, 5678–5684"
+        ],
+        [
+          "Weiwen Hu, Yong Ning, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Highly Sensitive Detection of Sequence-specific DNA with Morpholino-functionalized"
+        ],
+        [
+          "Magnetic Microspheres"
+        ],
+        [
+          "Analytical Methods, 2015, 7, 6712–6717"
+        ],
+        [
+          "Qiong Hu, Xianbao Deng, Jinming Kong*, Yuanyuan Dong, Qianrui Liu, Xueji Zhang*"
+        ],
+        [
+          "Simple and Fast Electrochemical Detection of Sequence-specific DNA via Click Chemistry"
+        ],
+        [
+          "Mediated Labeling of Hairpin DNA Probes with Ethynylferrocene"
+        ],
+        [
+          "Analyst, 2015, 140, 4154–4161"
+        ],
+        [
+          "Weiwen Hu, Ge Fu, Jinming Kong*, Shufeng Zhou, Nikki Scafa, Xueji Zhang*"
+        ],
+        [
+          "Advantages of Morpholino in the Development of Nucleic Acid Biosensors"
+        ],
+        [
+          "American Journal of Biomedical Sciences, 2015, 7(1), 40–51"
+        ],
+        [
+          "Weiwen Hu, Qiong Hu, Lianzhi Li, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Detection of Sequence-specific DNA with Morpholino-functionalized Silicon Chip"
+        ],
+        [
+          "Analytical Methods, 2015, 7, 2406–2412"
+        ],
+        [
+          "Qiong Hu, Xianbao Deng, Weiwen Hu, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "One-step Conjugation of Aminoferrocene to Phosphate Groups as Electroactive Probes"
+        ],
+        [
+          "for Electrochemical Detection of Sequence-specific DNA"
+        ],
+        [
+          "Biosensors and Bioelectronics, 2015, 65, 71–77"
+        ],
+        [
+          "Qiong Hu, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Ultrasensitive Electrochemical DNA Biosensor by Exploiting Hematin as Efficient"
+        ],
+        [
+          "Biomimetic Catalyst toward in situ Metallization"
+        ],
+        [
+          "Biosensors and Bioelectronics, 2015, 63, 269–275"
+        ],
+        [
+          "Qiong Hu, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "PNA-based DNA Assay with Attomolar Detection Limit Based on Polygalacturonic"
+        ],
+        [
+          "Acid Mediated in situ Deposition of Metallic Silver on a Gold Electrode"
+        ],
+        [
+          "Microchimica Acta, 2015, 182(1), 427–434"
+        ],
+        [
+          "Weiwen Hu, Derrick Boateng, Jinming Kong*, Xueji Zhang*"
+        ],
+        [
+          "Advancement of Fluorescent Methods for Detection of Nitric Oxide"
+        ],
+        [
+          "Austin Journal of Biosensors and Bioelectronics, 2015, 1(1), 1003"
+        ],
+        [
+          "于雪花, 孔金明*, 李连之, 张学记*"
+        ],
+        [
+          "基于聚3,4-乙撑二氧噻吩和1-芘丁酸构建的新型铁卟啉仿生传感器"
+        ],
+        [
+          "及其对邻苯二酚的催化研究"
+        ],
+        [
+          "分析化学, 2014, 42 (10), 1400–1407"
+        ],
+        [
+          "李大力, 单丹, 孔金明*, 石若夫"
+        ],
+        [
+          "探究式教学模式下生物工程专业综合实验成绩评价体系的构建"
+        ],
+        [
+          "高校生物学教学研究 (电子版) , 2014, 4(3), 23–25"
+        ],
+        [
+          "(高校生物学教学研究 (电子版) 2014-2015年度优秀论文）"
+        ],
+        [
+          "胡佳慧，侯万丰，孔金明*, 张健*"
+        ],
+        [
+          "金丝桃素药理研究进展"
+        ],
+        [
+          "药物生物技术, 2014, 04, 377–380"
+        ],
+        [
+          "Xuehua Yu, Jinming Kong*, Xiaojun Han, Xueji Zhang*"
+        ],
+        [
+          "Combination of Hematin and PEDOT via 1-Pyrenebutanoic acid: A New Platform"
+        ],
+        [
+          "for Direct Electrochemistry of Hematin and Biosensing Applications"
+        ],
+        [
+          "RSC Advance, 2014, 4 (87), 46980–46986"
+        ],
+        [
+          "李大力, 杨成丽, 孔金明*, 单丹"
+        ],
+        [
+          "网络环境中探究式分子生物学课程教学模式的构建"
+        ],
+        [
+          "大学教育, 2013, 19 (23), 63-65"
+        ],
+        [
+          "Lei Huang, Lianzhi Li*, Haili Li, Suyan Tian, Hui Cui, Jinming Kong*"
+        ],
+        [
+          "Interaction between Neuroglobin and Caffeine by Multi-spectroscopic Methods"
+        ],
+        [
+          "Spectroscopy Letters, 2013, 46, 433–440"
+        ],
+        [
+          "Kong Jinming*"
+        ],
+        [
+          "Application Review of Biochip Technology in the Food Safety Field"
+        ],
+        [
+          "Journal of Zhengzhou University of Light Industry: Natural Science, 2013, 28(119), 1–6"
+        ],
+        [
+          "Lin Bian, Lianzhi Li*, Qingfu Zhang, Jianfang Dong, Tao Xu, Jinghong Li, Jinming Kong*"
+        ],
+        [
+          "Synthesis, Crystal Structures, DNA Binding and Cleavage Studies of Two Oxovanadium(IV)"
+        ],
+        [
+          "Complexes of 1, 10-Phenanthroline and Schiff Bases Derived from Tryptophan"
+        ],
+        [
+          "Transition Metal Chemistry, 2012, 37, 783–790"
+        ],
+        [
+          "Yan Li, Lianzhi Li*, Xuewei Pu, Guolin Ma, Erqiong Wang, Jinming Kong, Zhipeng Liu, Yangzhong Liu"
+        ],
+        [
+          "Synthesis of a Ratiometric Fluorescent Peptide Sensor for the Highly Selective Detection of Cd2+"
+        ],
+        [
+          "Bioorganic & Medicinal Chemistry Letters, 2012, 22, 4014–4017"
+        ],
+        [
+          "Bin Yang* and Jinming Kong"
+        ],
+        [
+          "Silicon-based Interdigitated Electrode Array for Highly Sensitive Heavy Metal Ion Sensing"
+        ],
+        [
+          "Chemistry Letters, 2009, 38(11), 1072–1073"
+        ],
+        [
+          "J. M. Kong*, A. R. Ferhan, X. T. Chen, N. Balasubramanian, L. Zhang"
+        ],
+        [
+          "Polysaccharide-Pectin Templated Silver Nanowire for Ultrasensitive Electrical Detection"
+        ],
+        [
+          "of Nucleic Acids"
+        ],
+        [
+          "Analytical Chemistry, 2008, 80(19), 7213–7217"
+        ],
+        [
+          "C. Fang*, Y. Fan, J.M. Kong, Z.Q. Gao, N. Balasubramanian"
+        ],
+        [
+          "Electrical Detection of Oligonucleotide Using an Aggregate of Gold Nanoparticles as"
+        ],
+        [
+          "Conductive Tag"
+        ],
+        [
+          "Analytical Chemistry, 2008, 80 (24), 9387–9394"
+        ],
+        [
+          "Kong Jinming*, Zhang Hao, Chen Xian Tong;"
+        ],
+        [
+          "Ultrasensitive Electrical Detection of Nucleic Acids by Hematin Catalysed Silver"
+        ],
+        [
+          "Nanoparticle Formation in Sub-Microgapped Biosensor"
+        ],
+        [
+          "Biosensors and Bioelectronics, 2008, 24 (4), 793–797"
+        ],
+        [
+          "J. M. Kong*, C.V. Wong, Z. Q. Gao, X. T. Chen"
+        ],
+        [
+          "Preparation of Silver Nanoparticles by Microwave-hydrothermal Technique"
+        ],
+        [
+          "Synthesis and Reactivity in Inorganic, Metal-Organic, and Nano-Metal Chemistry,"
+        ],
+        [
+          "2008, 38 (2), 186–188"
+        ],
+        [
+          "Fang, C*, Fan, Y, Kong, J. M., Gao, Z. Q, Balasubramanian, N."
+        ],
+        [
+          "Preparation of Nanochain and Nanosphere by Self-assembly of Gold Nanoparticles"
+        ],
+        [
+          "Applied Physics Letters, 2008, 92, 263108–1 to 263108–3"
+        ],
+        [
+          "Yi Fan, Xiantong Chen, Jinming Kong, Chih-hang Tung, and Zhiqiang Gao*"
+        ],
+        [
+          "Direct Detection of Nucleic Acids by Tagging Phosphates on Their Backbones with"
+        ],
+        [
+          "Conductive Nanoparticles"
+        ],
+        [
+          "Angewandte Chemie International Edition, 2007, 46 (12), 2051–2054"
+        ],
+        [
+          "Yi Fan, Xiantong Chen, Chih-hang Tung, Jinming Kong, and Zhiqiang Gao*"
+        ],
+        [
+          "Detection of MicroRNAs using Target-guided Formation of Conducting Polymer"
+        ],
+        [
+          "Nanowires in Nanogaps"
+        ],
+        [
+          "Journal of the American Chemical Society, 2007, 129 (17), 5437–5443"
+        ],
+        [
+          "Zhiqiang Gao*, Ajay Agarwal, Alastair D. Trigg, Navab Singh, Cheng Fang, Chih-Hang Tung,"
+        ],
+        [
+          "Yi Fan, Kavitha D. Buddharaju, and Jinming Kong"
+        ],
+        [
+          "Silicon Nanowire Arrays for Label-Free Detection of DNA"
+        ],
+        [
+          "Analytical Chemistry, 2007, 79 (9), 3291–3297"
+        ],
+        [
+          "C. Fang*, Y. Fan, J.M. Kong, G.J. Zhang, L. Linn and S. Rafeah"
+        ],
+        [
+          "DNA-templated Preparation of Palladium Nanoparticles and Their Application"
+        ],
+        [
+          "Sensors and Actuators B: Chemical, 2007, 126 (2), 684–690"
+        ],
+        [
+          "Liu Y. H*., Kong J. M., Chia L.S.and Goh N.K."
+        ],
+        [
+          "The Synergistic Effect of Traditional Chinese Medicine"
+        ],
+        [
+          "Asian Journal of Chemistry, 2007, 19 (2), 867–882"
+        ],
+        [
+          "Jin Ming KONG* and Yinghong LIU"
+        ],
+        [
+          "New Bioactive Compounds from Herbs"
+        ],
+        [
+          "Innovation, 2006, 6 (2), 10–11"
+        ],
+        [
+          "KONG Jin-Ming*, TAN Swee-Ngin, LEE Kam-Wah Lucille, CHIA Lian-Sai, GOH Ngoh-Khang"
+        ],
+        [
+          "Comparative Study of CE and HPLC on the Separation of Flavonoids"
+        ],
+        [
+          "Natural Product Research and Development, 2004, 16 (5), 451–457"
+        ],
+        [
+          "Kong J. M*., Li L. Z., Chia L. S., Goh N. K.,"
+        ],
+        [
+          "Antioxidant Capacity Measurement of Flavonoids by Chemiluminescence Method"
+        ],
+        [
+          "Natural Product Research and Development, 2004, 1, 46–49"
+        ],
+        [
+          "J. M. Kong*, K. S. Tan, N. K. Goh & L S. Chia"
+        ],
+        [
+          "Traditional Chinese Medicine"
+        ],
+        [
+          "Asia Pacific Biotechnology, 2004, 8 (23), 790–797"
+        ],
+        [
+          "J. M. Kong, N. K. Goh, L. S. Chia*, R. Brouillard"
+        ],
+        [
+          "Analysis and Biological Activities of Anthocyanins"
+        ],
+        [
+          "Phytochemistry, 2003, 64 (5), 923–933"
+        ],
+        [
+          "from 2003 to now for consecutive 14 years, and over 10 times ranked the first."
+        ],
+        [
+          "J. M. Kong, N. K. Goh, L. S. Chia*, T. F. Chia"
+        ],
+        [
+          "Recent Advances in Traditional Plant Drugs and Orchids"
+        ],
+        [
+          "Acta Pharmacological Sinica, 2003, 24(1), 7–21"
+        ],
+        [
+          "C. A. Willams*, J. Greenham, J. B. Harborne, J. M. Kong, N. K. Goh, L. S. Chia, N. Saito,"
+        ],
+        [
+          "K. Toki, F. Tatsuzawa"
+        ],
+        [
+          "Acylated Anthocyanins and Flavonol from Purple Flowers of Dendrobium cv. ‘Pompadour’"
+        ],
+        [
+          "Biochemical Systematics and Ecology, 2002, 30 (7), 667–675"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年10月18日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=CVdCDcf-GJwuk24OvsAbEQ==&yxsh=RbLgfe3wnYE=&zydm=I!uHDbqrTpo="
+}

@@ -1,0 +1,288 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "柳伟",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0808 电气工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "柳伟"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年7月"
+        },
+        {
+          "label": "籍贯",
+          "value": "泰兴"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wliu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "自动化学院9006"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "博士/硕士研究方向包含但不限于： 1. 人工智能配微灵活协同控制（智控组） 2. 数智驱动的预测评估及优化（数智组） 3. 新型配电系统自主可控仿真（仿真组）"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "硕士研究方向包含但不限于： 1. 人工智能配微灵活协同控制（智控组） 2. 数智驱动的预测评估及优化（数智组） 3. 新型配电系统自主可控仿真（仿真组）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "南京理工大学，正高/博导"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 江苏省科技进步奖二等奖（排名第1）"
+        ],
+        [
+          "2. 第50届日内瓦国际发明展金奖（排名第1）"
+        ],
+        [
+          "3. 中国发明协会创业奖创新奖二等奖（排名第1）"
+        ],
+        [
+          "4. 教育部自然奖二等奖（高等学校科学研究成果优秀成果奖）"
+        ],
+        [
+          "5. 中国仿真学会科学技术奖一等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省科技副总"
+        ],
+        [
+          "IEEE Senior Member"
+        ],
+        [
+          "中国仿真学会-电力系统仿真专委会委员"
+        ],
+        [
+          "中国电工技术学会高级会员"
+        ],
+        [
+          "中国人工智能学会会员"
+        ],
+        [
+          "中国自动化学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金面上项目2项、青年科学基金项目1项；"
+        ],
+        [
+          "主持江苏省自然科学基金1项；"
+        ],
+        [
+          "承担江苏省重点研发计划项目任务1项；"
+        ],
+        [
+          "主持国家电网、南方电网、南瑞继保等民品横向科技项目20余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在国内外高质量期刊发表论文30余篇"
+        ],
+        [
+          "[1] T. Hu, W. Liu*, X. Zhang, et al. Reinforcement Learning-Based Virtual Inertia Pinning Control for Heterogeneous VSGs[J]. IEEE Transactions on Sustainable Energy, 2026, 17(4): 3769-3783."
+        ],
+        [
+          "[2] Z. Lyv, W. Liu*, W. Du, et al. Lightweight Edge-Deployable Voltage Prediction Method for Distribution Networks With High Photovoltaic Penetration[J]. IEEE Transactions on Indusrial Informatics, 2026, 22(7): 6022-6033."
+        ],
+        [
+          "[3] W. Liu, W. Gu, J. Wang, et al. Game Theoretic Non-Cooperative Distributed Coordination Control for Multi-Microgrids[J]. IEEE Transactions on Smart Grid, 2018, 9(6): 6986-6997."
+        ],
+        [
+          "[4] W. Liu, W. Gu, W. Sheng, et al. Pinning-based Distributed Cooperative Control for Autonomous Microgrids under Uncertainty Communication Topologies[J]. IEEE Transactions on Power Systems. 2016, 31(2): 1620-1629."
+        ],
+        [
+          "[5] W. Liu, W. Gu, W. Sheng, et al. Decentralized Multi-Agent System Based Cooperative Frequency Control for Autonomous Microgrid with Communication Constraints[J]. IEEE Transactions on Sustainable Energy, 2014, 5(2): 446-456."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1. 顾伟, 柳伟, 李培鑫, 曹戈等. 可再生能源发电集群实时仿真与测试. 科学出版社"
+        ],
+        [
+          "2. 顾伟, 楼冠男, 柳伟. 微电网分布式控制理论与方法. 科学出版社"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权国家发明专利20余项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "电力系统分析（本科）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "全程指导朱泽、施馨媛、曹冉等20多位硕士研究生顺利毕业，其中国家奖学金获奖者多位，优秀毕业研究生、优秀研究生干部等多名；指导胡添欢、胡恺元、蒋竺宴等博士研究生6名；"
+        ],
+        [
+          "指导学生获第十一届中国研究生智慧城市技术与创意设计大赛国赛二等奖，2025年；"
+        ],
+        [
+          "指导学生获首届江苏省研究生智慧电力科技创新大赛二等奖，2023年；"
+        ],
+        [
+          "指导学生获“互联网+”江苏省二等奖，2023年；"
+        ],
+        [
+          "已毕业学生就业去向：国网江苏南京/苏州/南通/扬州/泰州等公司、国网浙江/山东/河南等公司、南网贵州公司、国电南自、南瑞集团、比亚迪、施耐德等。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "课题组以“快乐科研”为核心基调"
+        ],
+        [
+          "“科研与福利齐飞，创新伴幸福同行”"
+        ],
+        [
+          "以提升自主科研能力为主旨，重点培养独立创新能力、解决问题能力和团队协同能力。"
+        ],
+        [
+          "欢迎力争上游的有志青年加入！"
+        ],
+        [
+          "团队凝聚力强，配合默契，协同创新。"
+        ],
+        [
+          "1. 培养机制：推行多年级梯度小组制，以\"传帮带\"为核心，通过基础培训、专题组会、导师辅导构建全周期培养体系，低中高年级协同成长，培养解决问题的能力，全方位提升自主科研及创新能力。"
+        ],
+        [
+          "2. 奖励机制：建立\"过程-结果\"\"个人-团队\"双维度激励体系，设月度进步奖、季度突破奖、优秀小组奖及年终论文/科研之星奖等，覆盖日常积累、阶段成果与技术突破，全方位激发科研动力。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月11日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN3lKNxACN-uKFgdpdH-HQ4aJRqyoqakJLEMJgNHLnX6",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=rLPDg64qjDgWXZ1X-k1ixA==&yxsh=wx3VkFtexLA=&zydm=C0KH!bYnMa0="
+}

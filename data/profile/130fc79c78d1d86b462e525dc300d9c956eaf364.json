@@ -1,0 +1,191 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "颜克冬",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "颜克冬"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "邳州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yan@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "数据挖掘，神经网络形式化验证，优化理论及应用"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "人工智能安全与隐私保护"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.6-现在，南京理工大学，计算机科学与工程学院，副教授"
+        ],
+        [
+          "2017.6-2022.5，南京理工大学，计算机科学与工程学院，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.9-2017.2，高丽大学，信息管理工程，工学博士"
+        ],
+        [
+          "2005.9-2009.7，哈尔滨工业大学，计算机科学与技术，工学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省双创博士，2018"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 国家重点实验室开放基金，2022"
+        ],
+        [
+          "[2] 国家自然科学基金青年项目，2019 – 2021"
+        ],
+        [
+          "[3] 江苏省博士后项目，2019 – 2020"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Kedong Yan, Hong Seo Ryoo. Graph, Cliques and Facets of Boolean Logical Polytope: Journal of Global Optimization 82(4): 1015–1052 (2022)."
+        ],
+        [
+          "[2] Kedong Yan, Dongjing Miao, Cui Guo, Chanying Huang. Efficient Feature Selection for Logical Analysis of Large-scale Multi-class Datasets: Journal of Combinatorial Optimization 42: 1–23 (2021)."
+        ],
+        [
+          "[3] Kedong Yan, Hong Seo Ryoo. A Multi-term, Polyhedral Relaxation of a 0-1 Multilinear Function for Boolean Logical Pattern Generation: Journal of Global Optimization 74(4): 705–735 (2019)."
+        ],
+        [
+          "[4] Kedong Yan, Hong Seo Ryoo. Strong Valid Inequalities for Boolean Logical Pattern Generation: Journal of Global Optimization 69(1): 183–230 (2017)."
+        ],
+        [
+          "[5] Kedong Yan, Hong Seo Ryoo. 0-1 Multilinear Programming as a Unifying Theory for LAD Pattern Generation: Discrete Applied Mathematics 218: 21–39 (2017)."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "研究生课程：智能软件的形式化验证方法"
+        ],
+        [
+          "本科生课程：编译原理，Python程序设计，Python课程设计"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年7月2日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN!jkQKthOaX2w77YTSWU1tJSW45VklsPCRw1d0sEZFS",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=uTJQIaxR06GysZ19-pSveg==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

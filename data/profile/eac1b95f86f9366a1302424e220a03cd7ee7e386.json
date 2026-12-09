@@ -1,0 +1,744 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "付安民",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0835 软件工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "付安民"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖北通城县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "fuam@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "人工智能安全、网络与系统安全、数据安全与隐私保护 每年可以招收2~3名博士生（含工程博士）、4名左右硕士生。欢迎做事踏实，具有较好英语、数学或编程能力，并对人工智能安全、网络与系统安全、数据安全与隐私保护感兴趣的同学与我联系！"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0835|软件工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "人工智能安全、网络与系统安全、数据安全与隐私保护 每年可以招收2~3名博士生（含工程博士）、4名左右硕士生。欢迎做事踏实，具有较好英语、数学或编程能力，并对人工智能安全、网络与系统安全、数据安全与隐私保护感兴趣的同学与我联系！"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023年10月-2025年11月 海南省工业和信息化厅信息产业处 副处长（挂职，中组部选派）"
+        ],
+        [
+          "2011年7月-至今 南京理工大学计算机科学与工程学院 讲师、副教授、教授"
+        ],
+        [
+          "2016年6月-至今 南京理工大学计算机科学与工程学院 博士生导师"
+        ],
+        [
+          "2020年01月-2020年02月 新加坡管理大学安全移动中心 高级访问学者"
+        ],
+        [
+          "2017年11月-2018年11月 澳大利亚伍伦贡大学网络安全与密码研究所 访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008年08月-2011年6月 西安电子科技大学通信工程学院 信息安全 博士"
+        ],
+        [
+          "2005年08月-2008年3月 西安电子科技大学通信工程学院 密码学 硕士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "人才称号："
+        ],
+        [
+          "3、江苏省“青蓝工程”中青年学术带头人，2023年"
+        ],
+        [
+          "2、江苏省科技副总，2022年"
+        ],
+        [
+          "1、江苏省“六大人才高峰”高层次人才，2016年"
+        ],
+        [
+          "科研获奖："
+        ],
+        [
+          "7、2025年度中国通信学会科技奖一等奖-大规模网络流量精准感知与可信治理关键技术及应用"
+        ],
+        [
+          "6、2025年度江苏省网络空间安全学会科技进步奖一等奖-人工智能系统数据安全与模型可信关键技术研发"
+        ],
+        [
+          "5、2024年度江苏省信息技术应用学会科学技术奖二等奖-基于网络流量的高效协议逆向分析关键技术及应用"
+        ],
+        [
+          "4、2021年度中国电子学会科技进步二等奖-面向城市路网的交通决策支持与智能管控关键技术及应用"
+        ],
+        [
+          "3、2021年度江苏省科技进步三等奖-面向城市路网的交通决策支持与智能管控关键技术及应用"
+        ],
+        [
+          "2、2013年度江苏省科技进步三等奖-基于复杂事件处理的智慧城市管理系统"
+        ],
+        [
+          "1、南京理工大学2013-2014年度青年教师进步奖"
+        ],
+        [
+          "教学获奖："
+        ],
+        [
+          "8、2024 年中国高校计算机教育大会教学案例大赛二等奖-沉浸式项目化教学的《嗅探与反嗅探》案例"
+        ],
+        [
+          "7、2023年第三届全国高校教师教学创新大赛一等奖-网络编程技术"
+        ],
+        [
+          "6、2023年第三届江苏省高校教师教学创新大赛特等奖-网络编程技术"
+        ],
+        [
+          "5、2022年度南京理工大学教学成果特等奖-“师生共建，项目驱动、立体浸润”的校企协同网络编程创新教学模式研究与探索"
+        ],
+        [
+          "4、2021年江苏省高校微课教学比赛二等奖-ARP协议的原理与应用"
+        ],
+        [
+          "3、2020年度南京理工大学教学成果一等奖-“实践问道、知行合一”，网络工程创新人才培养模式探索与实践"
+        ],
+        [
+          "2、2020年度南京理工大学教师教学创新大赛二等奖"
+        ],
+        [
+          "1、2012年度南京理工大学教学成果二等奖-网络工程专业知识体系研究"
+        ],
+        [
+          "荣誉称号："
+        ],
+        [
+          "14、2024年度海南省工业和信息化厅优秀共产党员"
+        ],
+        [
+          "13、2023年度江苏省网络空间安全学会优秀科技工作者"
+        ],
+        [
+          "12、2020年度江苏省计算机学会优秀科技工作者"
+        ],
+        [
+          "11、第二届中国研究生网络安全创新大赛优秀指导教师，2023年11月"
+        ],
+        [
+          "10、2022年度江苏省计算机学会优秀博士学位论文指导教师奖"
+        ],
+        [
+          "9、2021年第六届、2019年第五届和2017年第三届全国密码技术竞赛优秀指导教师"
+        ],
+        [
+          "8、2021年第十四届、2019年第十二届全国大学生信息安全大赛优秀指导教师"
+        ],
+        [
+          "7、2019年第二届江苏省大学生网络空间安全知识技能大赛优秀指导教师"
+        ],
+        [
+          "6、2018年度、2017年度南京理工大学钱学森学院优秀学习导师"
+        ],
+        [
+          "5、2018年江苏省研究生网络空间安全科研创新实践大赛最佳指导老师"
+        ],
+        [
+          "4、2018年江苏省网络空间安全保密知识技能大赛优秀指导教师"
+        ],
+        [
+          "3、2017年度南京理工大学本科生学科竞赛优秀指导教师"
+        ],
+        [
+          "2、2016~2017年度南京理工大学优秀班导师"
+        ],
+        [
+          "1、2012年度南京理工大学军工保密资格认证工作先进个人"
+        ],
+        [
+          "指导学生竞赛获奖："
+        ],
+        [
+          "南京理工大学网安创新工作室和南理工CTF战队负责人，近年先后共计指导学生获中国研究生网络安全创新大赛、全国大学生信息安全大赛、全国密码技术竞赛一等奖在内奖项60多项并发现近100个工控设备和重要信息系统的高危漏洞，包括CVE-2025-57639、CVE-2025-57638、CNVD-2025-14707、CNVD-2024-36681、CVE-2024-46316、CVE-2024-44845、CVE-2024-33114、CVE-2023-30054、CVE-2022-4136、CVE-2023-27216、CNVD-2023-15074和CNVD-2023-16187等，获代表性奖项如下："
+        ],
+        [
+          "[10] 第二届中国研究生网络安全创新大赛一等奖（并以总分排名第一获网安之星），机器学习后门攻击的检测与防御系统，杨晟远、周纯毅、王平涛、谷超，2023年11月"
+        ],
+        [
+          "[9] 2022 NIPS 深度学习模型木马检测世界挑战赛亚军，邱虎鸣，王尚，2022年12月"
+        ],
+        [
+          "[8] 第六届全国密码技术竞赛一等奖，适用于医疗影像的隐私保护联邦学习系统，王尚，戴值洋，赵家雪，2021年11月"
+        ],
+        [
+          "[7] 第十四届全国大学生信息安全大赛一等奖，基于多维行为特征的攻击溯源系统，候闻达，孟繁宇，董鹤鸣，裴开羽， 2021年9月"
+        ],
+        [
+          "[6] 第五届全国密码技术竞赛一等奖，基于国密的物联网设备安全认证系统，丁纬佳，骆志成，张健猛，2019年11月"
+        ],
+        [
+          "[5]第十二届全国大学生信息安全大赛一等奖，基于程序识别符的物联网节点安全认证系统，许悦玥，张健猛，李天舟，王博超， 2019年8月"
+        ],
+        [
+          "[4]2018首届江苏省研究生网络空间安全科研创新实践大赛一等奖，具有隐私保护的朴素贝叶斯分类外包系统，吴介、周纯毅、曾凡健，2018年12月"
+        ],
+        [
+          "[3] 2022第五届江苏省大学生网络空间安全知识技能大赛一等奖，余杲，卞明宇，2022年12月"
+        ],
+        [
+          "[2] 第三届江苏省青少年网络信息安全知识竞赛特等奖，李仁杰、李天舟、吴比良瑜，2018年11月"
+        ],
+        [
+          "[1] 2018年江苏省网络空间安全保密知识技能大赛本科组一等奖，曹颖杰，杨朝明，李天舟，2018年9月"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1、中国计算机学会高级会员、中国密码学会会员、中国保密协会会员；"
+        ],
+        [
+          "2、中国计算机学会计算机安全专业委员会委员、中国计算机学会网络与系统安全专委会委员、中国保密协会隐私保护专委会委员；"
+        ],
+        [
+          "3、江苏省密码学会常务理事、江苏省网络空间安全学会理事；"
+        ],
+        [
+          "4、江苏省网络空间安全学会人工智能安全专委会主任；"
+        ],
+        [
+          "5、江苏省网络空间安全学会数据安全专委会副主任；"
+        ],
+        [
+          "6、江苏省计算机学会信息安全专委会副主任；"
+        ],
+        [
+          "7、Security and Communication Networks期刊编委，《计算机学报》、《计算机研究与发展》、《通信学报》、《信息安全学报》期刊专辑特邀编委。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "先后主持国家自然科学基金、江苏省自然科学基金面上项目、中国高校产学研创新基金等40余项。"
+        ],
+        [
+          "承担的代表性纵向科研项目："
+        ],
+        [
+          "7、国家自然科学基金面上项目，多源数据协同的深度学习机密性和可靠性保护技术研究，2024.1-2027.12"
+        ],
+        [
+          "6、国家自然科学基金面上项目，大数据环境下具有隐私保护的分布式深度学习外包计算技术，2021.1-2024.12"
+        ],
+        [
+          "5、国家自然科学基金面上项目，云存储中具有隐私保护的群组共享数据完整性公开审计技术，2016.1-2019.12"
+        ],
+        [
+          "4、国家自然科学基金青年基金，面向WiMAX-WLAN异构网络的快速切换认证理论与方法研究，2013.1-2015.12"
+        ],
+        [
+          "3、江苏省自然科学基金面上项目，多源数据协同的分布式深度学习隐私保护与安全技术, 2021.7-2024.6"
+        ],
+        [
+          "2、江苏省自然科学基金面上项目，异构无线网络安全融合若干关键问题研究, 2014.7-2017.6"
+        ],
+        [
+          "1、江苏省教育厅未来网络科研基金重点项目，工业互联网网络关键技术研究，2022.1-2023.12"
+        ],
+        [
+          "承担的代表性横向科研项目："
+        ],
+        [
+          "9、国网江苏省电力有限公司信息通信分公司，电力物联网嵌入式软硬件安全测评及增强技术研究，2025.6-2026.12"
+        ],
+        [
+          "8、宁波前湾信息技术有限公司，基于人工智能的网络攻防技术研发，2023.3-2028.3"
+        ],
+        [
+          "7、国家工业信息安全发展研究中心, IPv6资产发现与漏洞扫描模型与组件研发支撑服务，2023.12-2024.12"
+        ],
+        [
+          "6、南京莱克贝尔信息技术有限公司，网络协议逆向分析技术，2021.5-2026.5"
+        ],
+        [
+          "5、南京赛宁信息技术有限公司，基于人工智能的自动化网络攻击溯源系统研发，2022.1-2022.12"
+        ],
+        [
+          "4、中国高校产学研创新基金，基于FPGA的物联网数据一体化综合处理技术研究，2021.6-2022.5"
+        ],
+        [
+          "3、北京计算机技术及应用研究所，数控系统测试验证仿真试验台，2021.12-2022.12"
+        ],
+        [
+          "2、赛尔网络下一代互联网技术创新项目，IPv6环境下的网络攻击高速识别与溯源技术研究，2019.12-2020.12"
+        ],
+        [
+          "1、赛尔网络下一代互联网技术创新项目，基于IPv6的工业互联网智能设备动态远程证明技术研究，2019.12-2020.12"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在网络与信息安全领域顶会IEEE S&P、ACM CCS、NDSS、USENIX Security和顶刊IEEE TDSC、IEEE TIFS等CCF推荐A类国际期刊和会议发表论文40多篇，获授权国家发明专利30多项，制定信息安全领域国家标准4项，企业标准2项，获省部级科技奖6项。代表性论文如下："
+        ],
+        [
+          "代表性国际会议论文："
+        ],
+        [
+          "[7] Na Li, Yansong Gao, Hongsheng Hu, Boyu Kuang*, Anmin Fu*, “CompLeak: Deep Learning Model Compression Exacerbates Privacy Leakage”, The 35th USENIX Security Symposium（USENIX Security 2026），Aug. 12-14, 2026, BALTIMORE, MD, USA（国际网安领域四大顶会，获杰出技术成果奖Distinguished Artifact Award）"
+        ],
+        [
+          "[6] Bo Zhang, Yansong Gao, Changlong Yu, Boyu Kuang, Zhi Zhang, Hyoungshick Kim, Anmin Fu*, “TAPAS: An Efficient Online APT Detection with Task-guided Process Provenance Graph Segmentation and Analysis”, The 34th USENIX Security Symposium（USENIX Security 2025），Aug. 13-15, 2025, SEATTLE, WA, USA（国际网安领域四大顶会）"
+        ],
+        [
+          "[5] Yansong Gao, Huaibing Peng, Hua Ma, Zhi Zhang, Shuo Wang, Rayne Holland, Anmin Fu, Jason (Minhui) Xue, Derek Abbott, “Try to Poison My Deep Learning Data? Nowhere to Hide Your Trajectory Spectrum!”, Network and Distributed System Security Symposium（NDSS 2025）（国际网安领域四大顶会）"
+        ],
+        [
+          "[4]Hua Ma，Shang Wang，Yansong Gao，Zhi Zhang，Huming Qiu，Minhui Xue，Alsharif Abuadbba，Anmin Fu，Surya Nepal，Derek Abbott, “Watch Out! Simple Horizontal Class Backdoor Can Trivially Evade Defense”, 31st ACM Conference on Computer and Communications Security (ACM CCS 2024), Oct. 14-18 2024（国际网安领域四大顶会）"
+        ],
+        [
+          "[3] Yansong Gao，Huming Qiu，Zhi Zhang，Binghui Wang，Hua Ma，Alsharif Abuadbba，Minhui Xue，Anmin Fu，Surya Nepal, “DeepTheft: Stealing DNN Model Architectures through Power Side Channel”, 45th IEEE Symposium on Security and Privacy（IEEE S&P 2024）, May 20-23 2024（国际网安领域四大顶会，AR=49/230=21.3%）"
+        ],
+        [
+          "[2] Chunyi Zhou, Yansong Gao, Anmin Fu*, Kai Chen, Zhiyang Dai, Zhi Zhang, Minhui Xue, and Yuqing Zhang, “PPA: Preference Profiling Attack Against Federated Learning”,Network and Distributed System Security Symposium（NDSS 2023）, Feb.27-Mar. 3 2023（国际网安领域四大顶会，AR=94/591=15.91%）"
+        ],
+        [
+          "[1]Shang Wang，Yansong Gao, Anmin Fu*, Zhi Zhang, Yuqing Zhang,Willy Susilo, and Dongxi Liu, “CASSOCK: Viable Backdoor Attacks against DNN in the Wall of Source-Specific Backdoor Defenses”, ACM AsiaCCS 2023，Jul.10-14, 2023（网安领域著名国际会议，获Distinguished Paper Award）"
+        ],
+        [
+          "代表性英文期刊论文："
+        ],
+        [
+          "[26] Chunfei Pan, Lei Zhou, Anmin Fu*, Zhenzhu Chen, Huaqun Wang, Yifeng Zheng, Yansong Gao, “Blockchain-Enabled Efficient Deduplication and Mixed Auditing for Dynamic Cloud Data”, IEEE Transactions on Dependable and Secure Computing, vol. 23, no. 2, pp. 3554-3570, Mar. 2026. (CCF A类期刊)"
+        ],
+        [
+          "[25] Qihao Dong, Zhiyang Dai, Yansong Gao, Yifeng Zheng, Anmin Fu*, and Willy Susilo, FORCE: Byzantine-Resilient Decentralized Federated Learning via Game-Theoretic Contribution Aggregation, IEEE Transactions on Information Forensics and Security, vol. 21, pp. 3182-3196, Mar. 2026. (CCF A类期刊)"
+        ],
+        [
+          "[24] Anmin Fu,Pengyu Xu, Jichunyang Li, Boyu Kuang, and Yansong Gao*, “InstructRepair: Instruct Large Language Models with Rich Bug Information for Automated Program Repair”, IEEE Transactions on Information Forensics and Security, vol. 20, pp. 10864-10878, Oct. 2025. (CCF A类期刊)"
+        ],
+        [
+          "[23] Zhiyang Dai, Yansong Gao, Boyu Kuang*, Yifeng Zheng, Ajmal Mian, Ruimin Wang, and Anmin Fu, “Division and Union: Latent Model Watermarking”, IEEE Transactions on Information Forensics and Security, vol. 20, pp. 9523-9538, Sept. 2025. (CCF A类期刊)"
+        ],
+        [
+          "[22]Tao Huang, Yansong Gao, Yifeng Zheng, Zhanfeng Wang, Chao Hu, Anmin Fu*,“FineBID: Fine-grained Protocol Reverse Engineering for Bit-level Field IDentification”, IEEE Transactions on Dependable and Secure Computing, vol. 22, no. 3, pp. 2670-2686, May. 2025. (CCF A类期刊)"
+        ],
+        [
+          "[21]Chunyi Zhou, Yansong Gao, Anmin Fu*, Kai Chen, Zhi Zhang, Minhui Xue, Zhiyang Dai, Shouling Ji, and Yuqing Zhang, “TruVRF: Towards Triple-Granularity Verification on Machine Unlearning”, IEEE Transactions on Information Forensics and Security, vol. 20, pp. 4844-4859, April. 2025. (CCF A类期刊)"
+        ],
+        [
+          "[20] Zhiyang Dai, Yansong Gao, Chunyi Zhou, Anmin Fu*, Zhi Zhang, Minhui Xue, Yifeng Zheng, and Yuqing Zhang, “Decaf: Data Distribution Decompose Attack against Federated Learning”, IEEE Transactions on Information Forensics and Security, vol. 20, pp. 405-420, Jan. 2025. (CCF A类期刊)"
+        ],
+        [
+          "[19] Bo Zhang, Yansong Gao, Boyu Kuang*, Changlong Yu, Anmin Fu, and Willy Susilo. “A Survey on Advanced Persistent Threat Detection: A Unified Framework, Challenges, and Countermeasures”, ACM·Computing Surveys, vol. 57, no. 3,62:1-36, Nov. 2024.（国际顶级综述期刊）"
+        ],
+        [
+          "[18]Qihao Dong, Shengyuan Yang, Zhiyang Dai, Yansong Gao, Shang Wang, Yuan Cao, Anmin Fu*, Willy Susilo, “CareFL: Contribution Guided Byzantine-Robust Federated Learning”, IEEE Transactions on Information Forensics and Security, vol. 19, pp. 9714-9729, Oct. 2024. (CCF A类期刊)"
+        ],
+        [
+          "[17] Hua Ma, Huming Qiu, Yansong Gao, Zhi Zhang, Alsharif Abuadbba, Minhui Xue, Anmin Fu, Jiliang Zhang. Said F. Al-Sarawi, Derek Abbott,“Quantization Backdoors to Deep Learning Commercial Frameworks”, IEEE Transactions on Dependable and Secure Computing, vol. 21, no. 3, pp. 1155-1172, May. 2024. (CCF A类期刊)"
+        ],
+        [
+          "[16] Huaibing Peng, Huming Qiu, Hua Ma, Shuo Wang, Anmin Fu, Said F. Al-Sarawi, Derek Abbott, Yansong Gao, “On Model Outsourcing Adaptive Attacks to Deep Learning Backdoor Defenses”, IEEE Transactions on Information Forensics and Security, vol. 19, pp. 2356-2369, Jan. 2024. (CCF A类期刊)"
+        ],
+        [
+          "[15] Huming Qiu, Hua Ma, Zhi Zhang, Alsharif Abuadbba, Wei Kang, Anmin Fu, Yansong Gao, “Towards A Critical Evaluation of Robustness for Deep Learning Backdoor Countermeasures”, IEEE Transactions on Information Forensics and Security, vol. 19, pp. 455-468, Jan. 2024. (CCF A类期刊)"
+        ],
+        [
+          "[14] Yinshan Li, Hua Ma, Zhi Zhang, Yansong Gao*, Alsharif Abuadbba, Minhui Xue, Anmin Fu, Yifeng Zheng, Said F. Al-Sarawi, Derek Abbott, “NTD: Non-Transferability enabled Deep Learning Backdoor Detection”, IEEE Transactions on Information Forensics and Security, vol. 19, pp. 104-119, Jan. 2024. (CCF A类期刊)"
+        ],
+        [
+          "[13] Lei Zhou, Anmin Fu*, Guomin Yang, Huaqun Wang, and Yuqing Zhang, “Efficient Certificateless Multi-Copy Integrity Auditing Scheme Supporting Data Dynamics”, IEEE Transactions on Dependable and Secure Computing, vol. 19, no. 2, pp. 1118-1132, Mar. 2022.(ESI高被引论文，CCF A类期刊)"
+        ],
+        [
+          "[12] Lei Zhou, Anmin Fu*, Guomin Yang, Yansong Gao, Shui Yu, and Robert H. Deng, “Fair Cloud Auditing Based on Blockchain for Resource-Constrained IoT Devices”, IEEE Transactions on Dependable and Secure Computing, vol. 20, no. 5, pp. 4325-4342, Sept. 2023. (CCF A类期刊)"
+        ],
+        [
+          "[11] Boyu Kuang, Anmin Fu*, Yansong Gao, Yuqing Zhang, Jianying Zhou, Robert H. Deng, “FeSA: Automatic Federated Swarm Attestation on Dynamic Large-Scale IoT Devices”, IEEE Transactions on Dependable and Secure Computing, vol. 20, no. 4, pp. 2954-2969, Jul. 2023. (CCF A类期刊)"
+        ],
+        [
+          "[10] Zhenzhu Chen, Shang Wang, Anmin Fu*, Yansong Gao, Shui Yu, and Robert H. Deng, “LinkBreaker: Breaking the Backdoor-Trigger Link in DNNs via Neurons Consistency Check”, IEEE Transactions on Information Forensics and Security, vol. 17, pp. 2000-2014, May. 2022. (CCF A类期刊)"
+        ],
+        [
+          "[9] Anmin Fu*, Zhenzhu Chen, Yi Mu, Willy Susilo, Yinxia Sun, Jie Wu, “Cloud-based Outsourcing for Enabling Privacy-Preserving Large-scale Non-Negative Matrix Factorization”, IEEE Transactions on Services Computing, vol. 15, no. 1, pp. 266-278, Jan. 2022. (ESI高被引论文，CCF A类期刊)"
+        ],
+        [
+          "[8] Anmin Fu, Xianglong Zhang, Naixue Xiong*, Yansong Gao, Huaqun Wang and Jing Zhang, “VFL: A Verifiable Federated Learning with Privacy-Preserving for Big Data in Industrial IoT”, IEEE Transactions on Industrial Informatics, vol. 18, no. 5, pp. 3316-3326, May. 2022.（ESI高被引论文，中科院一区期刊）"
+        ],
+        [
+          "[7] Anmin Fu*, Shui Yu, Yuqing Zhang, Huaqun Wang, Chanying Huang, “NPP: A New Privacy-Aware Public Auditing Scheme for Cloud Data Sharing with Group Users”, IEEE Transactions on Big Data, vol. 8, no. 1, pp. 14-24, Feb. 2022.（ESI高被引论文，CCF C类期刊）"
+        ],
+        [
+          "[6] Anmin Fu*, Weijia Ding, Boyu Kuang, Qianmu Li, Willy Susilo, Yuqing Zhang,“FH-CFI: Fine-Grained Hardware-Assisted Control Flow Integrity for ARM-based IoT Devices”, Computers & Security, 116 (2022) 102666, May. 2022.（中科院二区，CCF B类期刊）"
+        ],
+        [
+          "[5] Boyu Kuang, Anmin Fu*,Willy Susilo, Shui Yu, and Yansong Gao, “A Survey of Remote Attestation in Internet of Things: Attacks, Countermeasures, and Prospects”, Computers & Security, 112 (2022) 102498, Jan. 2022.（中科院二区，CCF B类期刊）"
+        ],
+        [
+          "[4] Boyu Kuang, Anmin Fu*, Lu Zhou, Willy Susilo, and Yuqing Zhang, “DO-RA: Data-Oriented Runtime Attestation for IoT Devices”, Computers & Security, 97 (2020) 101945, Oct. 2020.（中科院二区，CCF B类期刊）"
+        ],
+        [
+          "[3] Anmin Fu, Yuqing Zhang, Zhenchao Zhu, Qi Jing and Jingyu Feng, “An Efficient Handover Authentication Scheme with Privacy Preservation for IEEE 802.16m Network”, Computers & Security, vol. 31, no. 6, pp. 741-749, September 2012. (中科院二区，CCF B类期刊)"
+        ],
+        [
+          "[2] Zhenzhu Chen, Anmin Fu*, Robert H. Deng, Ximeng Liu, Yang Yang, Yinghui Zhang, “Secure and Verifiable Outsourced Data Dimension Reduction on Dynamic Data”, Information Sciences, vol. 573, pp. 182-193, Sept. 2021. (中科院二区，CCF B类期刊)"
+        ],
+        [
+          "[1] Lei Zhou, Anmin Fu*, Yi Mu, Huaqun Wang, Shui Yu, and Yinxia Sun, “Multicopy Provable Data Possession Scheme Supporting Data Dynamics for Cloud-Based Electronic Medical Record System”, Information Sciences, vol. 545, pp. 254-276, Feb. 2021. (中科院二区，CCF B类期刊)"
+        ],
+        [
+          "代表性中文论文："
+        ],
+        [
+          "[14] 许鹏宇，况博裕，苏铓，付安民*，“基于大语言模型的自动代码修复技术综述”，计算机研究与发展, vol. 62, no. 8, pp. 2040-2057, 2025年8月"
+        ],
+        [
+          "[13] 黄涛，王郅伟，刘家池，龙千禧，况博裕，付安民*，张玉清，“工控协议安全综述”，通信学报, vol. 45, no. 6, pp. 60-74, 2024年6月"
+        ],
+        [
+          "[12] 周纯毅，陈大卫，王尚，付安民*，高艳松，“分布式深度学习隐私与安全攻击研究进展与挑战”，计算机研究与发展, vol. 58, no. 5, pp. 927-943, 2021年5月（2021年发表论文高被引TOP10）"
+        ],
+        [
+          "[11] 况博裕，张兆博，杨善权，苏铓，付安民*，“HMFuzzer：一种基于人机协同的物联网设备固件漏洞挖掘方案”，计算机学报, vol. 47, no. 3, pp. 703-716, 2024年3月（获2025年江苏省网络空间安全学科优秀学术成果论文一等奖）"
+        ],
+        [
+          "[10] 况博裕，李雨泽，顾芳铭，苏铓，付安民*，“车联网安全研究综述：威胁、对策与未来展望”，计算机研究与发展, vol. 60, no. 10, pp. 2304-2321, 2023年10月"
+        ],
+        [
+          "[9] 陈珍珠，周纯毅，苏铓，高艳松，付安民*，“面向机器学习的安全外包计算研究进展”，计算机研究与发展, vol. 60, no. 7, pp. 1450-1466, 2023年7月"
+        ],
+        [
+          "[8] 王尚，李昕，宋永立，苏铓，付安民*，基于自定义后门的触发器样本检测方案，信息安全学报, vol. 7, no. 6, pp. 48-61, 2022年11月"
+        ],
+        [
+          "[7] 周磊，陈珍珠，付安民*，苏铓，俞研，“支持密钥更新与审计者更换的云安全审计方案”，计算机研究与发展, vol. 59, no. 10, pp. 2247-2260, 2022年10月"
+        ],
+        [
+          "[6] 黄涛，付安民*，季宇凯，毛安，王占丰，胡超，“工控协议逆向分析技术研究进展与挑战”，计算机研究与发展, vol. 59, no. 5, pp. 1015-1034, 2022年5月"
+        ],
+        [
+          "[5] 陈大卫，付安民*，周纯毅，陈珍珠，“基于生成式对抗网络的联邦学习后门攻击方案”，计算机研究与发展, vol. 58, no. 11, pp. 2364-2373, 2021年11月"
+        ],
+        [
+          "[4] 陈思，付安民*，柯海峰，苏铓，孙怀江，“MCDP：基于神经网络的多集群分布式差分隐私数据发布方法”，电子学报, 45(12): 2863-2872, 2019年12月"
+        ],
+        [
+          "[3] 苏铓,吴槟,付安民,俞研,张功萱，“基于代理重加密的云数据访问授权确定性更新方案”，软件学报，31(5): 1563-1572, 2020年5月"
+        ],
+        [
+          "[2] 李帅，付安民*，苏铓，陈珍珠，孙银霞，“基于单服务器的可完全验证的群上幂指数安全外包计算方案”，计算机研究与发展, vol. 55, no. 11, pp. 2482-2489, 2018年11月"
+        ],
+        [
+          "[1] 付安民*, 宋建业, 苏铓, 李帅，“云存储中密文数据的客户端安全去重方案”，电子学报, 45(12): 2863-2872, 2017"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] 《网络空间攻防技术与实践》，电子工业出版社，2019.12"
+        ],
+        [
+          "[2] 《网络工程综合实践教程》，电子工业出版社，2017.4"
+        ],
+        [
+          "[3] 《网络安全理论与应用》，人民邮电出版社，2016.2"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "制定国家标准"
+        ],
+        [
+          "[4] 《信息安全技术 恶意软件事件预防和处理指南》（GB/T 40652-2021），2022年05月起实施"
+        ],
+        [
+          "[3] 《信息安全技术 蓝牙安全指南》（GB/T 38648-2020）,2020年11月起实施"
+        ],
+        [
+          "[2] 《安全漏洞标识与描述规范》(GB/T 28458-2012)，2012年10月起实施"
+        ],
+        [
+          "[1] 《信息安全应急响应计划规范》（GB/T 24363-2009），2009 年12 月起实施"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "在读博士生："
+        ],
+        [
+          "侯金鹏（硕博连读）、张博（硕博连读）、李娜（直博）、戴值洋（硕博连读）"
+        ],
+        [
+          "杨善权（硕博连读）、张嘉一（直博）、蒋永琦、李雨泽（硕博连读）、余长龙（硕博连读）"
+        ],
+        [
+          "汤东阳、黄景烁（直博）"
+        ],
+        [
+          "在读硕士生："
+        ],
+        [
+          "2026级："
+        ],
+        [
+          "张志城、韩轩、边英杰、余坤轩、冯泽越"
+        ],
+        [
+          "2025级："
+        ],
+        [
+          "余杲、董旭旸、邱天、胡卓斌"
+        ],
+        [
+          "2024级："
+        ],
+        [
+          "顾磊、潘春妃、肖酉、李永杰、陆震、张阳"
+        ],
+        [
+          "毕业博士生："
+        ],
+        [
+          "2025届："
+        ],
+        [
+          "董起豪（浙江财经大学），硕博连读，博士期间发表包括网络安全顶刊TIFS论文在内高水平论文4篇"
+        ],
+        [
+          "黄涛（苏州职业技术大学），在职博士，博士期间发表包括网络安全顶刊TIFS论文在内高水平论文5篇"
+        ],
+        [
+          "2024届："
+        ],
+        [
+          "周纯毅（浙江大学博士后），硕博连读，博士期间发表包括网络安全顶会NDSS论文在内论文8篇，获第二届中国研究生网络安全创新大赛一等奖（并以总分排名第一获网安之星），2025年获江苏省网络空间安全学会优秀博士毕业论文"
+        ],
+        [
+          "陈思（南京理工大学），在职博士，博士期间在电子学报、Journal of Network and Computer Applications等高水平期刊发表论文4篇"
+        ],
+        [
+          "2023届："
+        ],
+        [
+          "况博裕（南京理工大学网络空间安全学院副教授，2023年入选江苏省卓越博士后），硕博连读，博士期间赴新加坡科技设计大学Jianying Zhou教授实验室学习一年，发表包括网络安全顶刊IEEE TDSC论文在内论文10多篇，先后获博士研究生国家奖学金（奖金：3万)和北方工业奖学金（奖金：3万），2024年获江苏省网络空间安全学会优秀博士毕业论文"
+        ],
+        [
+          "2022届："
+        ],
+        [
+          "陈珍珠（西南财经大学），硕博连读，博士期间赴新加坡管理大学Robert H. Deng教授实验室学习两年，发表包括网络安全顶刊IEEE TIFS论文在内论文5篇，2023年获江苏省网络空间安全学会优秀博士毕业论文"
+        ],
+        [
+          "2021届："
+        ],
+        [
+          "周磊（宿迁学院副教授），硕博连读，博士期间发表IEEE TDSC论文2篇，2020年获博士研究生国家奖学金（奖金：3万），2022年获江苏省计算机学会、江苏省网络空间安全学会优秀博士毕业论文"
+        ],
+        [
+          "毕业硕士生："
+        ],
+        [
+          "2026届："
+        ],
+        [
+          "葛翔宇（广联达）、陈慧（深圳 新凯来）、李智（沈飞集团）、陈炜昊（中电科西北集团）、许鹏宇（南京大学攻读博士）、陶驰宇（菜鸟集团）、孟繁宇（字节跳动）"
+        ],
+        [
+          "2025届："
+        ],
+        [
+          "彭怀兵（上海华为）、骆挺（南京拓界）、龙千禧（深圳华为）、孔维一（北京百度）、顾芳铭（南京宇翔高远）、刘家池（安阳纪委监委）"
+        ],
+        [
+          "2024届："
+        ],
+        [
+          "游洋（字节跳动）、路广平（613所）、陈科（中兴）、陈昱驰（宁波网信办）、杨晟远（华泰证券）、颜欣晔（中国银行）、朱一凡（上海交通大学无锡区块链高等研究中心）"
+        ],
+        [
+          "2023届："
+        ],
+        [
+          "季宇凯（华为）、张兆博（中国移动）、毛安（烽火科技）、郑旭（菜鸟）、程驰（中国电信）、王尚（悉尼科技大学攻读博士）"
+        ],
+        [
+          "2022届："
+        ],
+        [
+          "陈大卫（美团）、田野（国电南瑞）、胡迩腾（海康威视）"
+        ],
+        [
+          "2021届："
+        ],
+        [
+          "丁纬佳（招银网络科技）、曾凡健（拼多多）、骆志成（字节跳动）、张翔龙（山东大学攻读博士）"
+        ],
+        [
+          "2020届："
+        ],
+        [
+          "李晓波（江苏政法单位）、吴介（华为）、严雯雯（华为）、连政（国家电网）"
+        ],
+        [
+          "2019届："
+        ],
+        [
+          "朱一明（华泰证券）、柯海峰（华为——》阿里）"
+        ],
+        [
+          "2018届："
+        ],
+        [
+          "李 帅（华为）， 2017年获中国互联网发展基金会网络安全专项奖学金（奖金：5万）"
+        ],
+        [
+          "李雨含（安天——》安恒）"
+        ],
+        [
+          "郭晓勇 （中兴）"
+        ],
+        [
+          "2017届："
+        ],
+        [
+          "宋建业（海能达软件科技有限公司——》华为），获南京理工大学优秀硕士学位论文，2016年获中国互联网发展基金会网络安全专项奖学金（奖金：5万）"
+        ],
+        [
+          "黄振涛（华为）"
+        ],
+        [
+          "2016届："
+        ],
+        [
+          "秦宁元（未来网络创新研究院——》平安科技），获南京理工大学优秀硕士学位论文， 2015年获硕士研究生国家奖学金（奖金：3万）"
+        ],
+        [
+          "树雅倩（阿里巴巴）"
+        ],
+        [
+          "2015届 :"
+        ],
+        [
+          "陈守国 （中兴——》新华三——》华为）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月7日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKXcH7cXZPNHRl-Xnrgop7AvpuJzoX005yCy2mVjEdds",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=2WT1Q5U9jtrZWbB2-RwR!g==&yxsh=z70ppxVSQAs=&zydm=wRjd14Qd3Zc="
+}

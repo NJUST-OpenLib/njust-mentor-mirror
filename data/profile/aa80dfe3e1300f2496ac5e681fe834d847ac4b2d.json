@@ -1,0 +1,240 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "冯帅",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "冯帅"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年2月"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "s.feng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫街200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://sfengcontrol.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "方向一 网络化控制、分布式系统 方向二 信息安全、隐私保护"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024至今，南京理工大学，教授，博导"
+        ],
+        [
+          "2022-2023，南京理工大学，副教授，硕导"
+        ],
+        [
+          "2020-2021，格罗宁根大学（荷兰），博士后，指导教师：Prof. Jacquelien M. A. Scherpen"
+        ],
+        [
+          "2019, 东京工业大学，博士后，指导教师：Prof. Hideaki Ishii"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014-2018，格罗宁根大学（荷兰），博士，指导教师：Prof. Claudio De Persis, Prof. Pietro Tesi"
+        ],
+        [
+          "2011-2013，东北大学，硕士"
+        ],
+        [
+          "2007-2011，武汉科技大学，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国指挥与控制学会网络科学与工程专业委员会委员"
+        ],
+        [
+          "中国指挥与控制学会云控制与决策专业委员会委员"
+        ],
+        [
+          "中国自动化学会会员"
+        ],
+        [
+          "中国指挥与控制学会高级会员"
+        ],
+        [
+          "IEEE会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持："
+        ],
+        [
+          "国家自然科学基金面上项目"
+        ],
+        [
+          "国家自然科学基金优秀青年科学基金（海外）"
+        ],
+        [
+          "国家自然科学基金青年项目"
+        ],
+        [
+          "江苏省自然科学基金青年项目"
+        ],
+        [
+          "南京理工大学高层次人才专项"
+        ],
+        [
+          "南京理工大学自主科研专项项目（结题）"
+        ],
+        [
+          "南京市留学人员科技创新项目择优资助（结题）"
+        ],
+        [
+          "航天一院创新基金（结题）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "部分期刊论文（全部论文请见个人主页及谷歌学术）："
+        ],
+        [
+          "Shuai Feng, Junsoo Kim*. Asymptotic tracking control of dynamic reference over homomorphically encrypted data with finite modulus, Automatica, 188: 112956, 2026."
+        ],
+        [
+          "梁宪魁，冯帅*. 基于LWE全同态加密的渐近动态跟踪控制. 南京理工大学学报（自然科学版）, 49(5): 547-556，2025."
+        ],
+        [
+          "Shuai Feng, Maojiao Ye*, Lihua Xie, Shengyuan Xu. Quantized distributed Nash equilibrium seeking under DoS attacks, IEEE Transactions on Control of Network Systems, 12(3): 1856 - 1868, 2025."
+        ],
+        [
+          "Shuai Feng, Maopeng Ran, Baoyong Zhang, Lihua Xie and Shengyuan Xu*. The bottleneck and ceiling effects in quantized tracking control of heterogeneous multi-agent systems under DoS attacks, Automatica, 160: 111424, 2024."
+        ],
+        [
+          "Shuai Feng, Maopeng Ran, Hideaki Ishii and Shengyuan Xu*. Dynamic quantized consensus under DoS attacks: Towards a tight zooming-out factor, IEEE Transactions on Control of Network Systems, 11(1), 340-352, 2024."
+        ],
+        [
+          "Shuai Feng, Michele Cucuzzella*, Thijs Bouman, Linda Steg and Jacquelien M. A. Scherpen. An intergrated human-cyber-physical framework for control of microgrids, IEEE Transactions on Smart Grid, 14(5): 3388-3400, 2023."
+        ],
+        [
+          "Shuai Feng*, Ahmet Cetinkaya, Hideaki Ishii, Pietro Tesi and Claudio De Persis. Resilient quantized control under Denial-of-Service: Variable bit rate quantization, Automatica, 141: 110302, 2022."
+        ],
+        [
+          "Shuai Feng* and Hideaki Ishii. Dynamic quantized consensus of general linear multi-agent systems under DoS attacks, IEEE Transactions on Control of Network Systems, 9(2): 562-574, 2022."
+        ],
+        [
+          "Shuai Feng*, Ahmet Cetinkaya, Hideaki Ishii, Pietro Tesi and Claudio De Persis. Networked control under Denial-of-Service attacks: Trade-offs between resilience and data rate, IEEE Transactions on Automatic Control, 66(1): 460-467, 2021."
+        ],
+        [
+          "Shuai Feng and Pietro Tesi*. Resilient control under Denial-of-Service: Robust design, Automatica, 79:42–51, 2017."
+        ],
+        [
+          "Shuai Feng* and Pietro Tesi. Networked control systems under Denial-of-Service: Co-located vs. remote architectures, Systems & Control Letters, 108:40–47, 2017."
+        ],
+        [
+          "Mingming Shi, Shuai Feng* and Hideaki Ishii. Quantized state feedback stabilization of nonlinear systems under Denial-of-Service, Automatica, 139: 110180, 2022."
+        ],
+        [
+          "Maopeng Ran, Shuai Feng, Juncheng Li and Lihua Xie*. Quantized Consensus under Data-Rate Constraints and DoS Attacks: A Zooming-In and Holding Approach, IEEE Transactions on Automatic Control , 68(9): 5397-5412, 2023."
+        ],
+        [
+          "Kawano Yu*, Michele Cucuzzella, Shuai Feng and Jacquelien M.A. Scherpen. Krasovskii and Shifted Passivity Based Output Consensus, Automatica, 155: 111167, 2023."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "课题组当前有博士生2名，硕士生5名。"
+        ],
+        [
+          "1.每年招收硕士生2-3名。课题组学习方式与学习时间灵活。根据学生的基础与职业规划，提供面向无人车、物联网的算法设计或者硬件开发等多样的课题。对于有读博意愿的同学，可指导发表高水平论文并留组攻博。"
+        ],
+        [
+          "2.每年招收博士生1名。欢迎具有优化、网络化控制、隐私计算、机器人背景的同学联系。"
+        ],
+        [
+          "欢迎有兴趣读硕、读博的同学邮箱联系：s.feng@njust.edu.cn"
+        ],
+        [
+          "For prospective international students interested in our group, unfortunately, we currently have no positions available."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月24日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEt3l-kj6Pp0oZzww31Q5D8BgHXrYrieu8o3jzxHo!q0",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=pXdysOmJwgqRwch29Zs4nw==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

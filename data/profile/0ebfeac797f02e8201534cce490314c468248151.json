@@ -1,0 +1,275 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "练智超",
+  "yxsh": "127",
+  "college": "网络空间安全学院",
+  "discipline": "0839 网络空间安全",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "练智超"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年6月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lzcts@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "网络空间安全学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "数据安全、人工智能算法安全"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "081203|计算机应用技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "图像处理、模式识别"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.6-至今， 教授、博导， 院长助理，南京理工大学网络空间安全学院"
+        ],
+        [
+          "2021.11-2023.6， 副教授、博导， 南京理工大学网络空间安全学院"
+        ],
+        [
+          "2014.7-2021.11， 副教授， 南京理工大学计算机科学与工程学院"
+        ],
+        [
+          "2012.11-2014.6， 博士后， 耶鲁大学统计系"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008.8-2013.12 博士 新加坡南洋理工大学电气电子工程学院"
+        ],
+        [
+          "2005.9-2008.6 硕士 吉林大学计算机科学与技术学院"
+        ],
+        [
+          "2001.9-2005.7 本科 吉林大学计算机科学与技术学院"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "2018年起，中国图像图形学学会交通视频专委会委员"
+        ],
+        [
+          "2022年起，中国指挥与控制学会信息融合专业委员会委员"
+        ],
+        [
+          "2022年起，《指挥控制与仿真》青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "近年来主持十余项国家级、省部级科研项目。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "已发表学术专著章节二章，论文60余篇，其中SCI收录20余篇，其中近三年代表性论文包括："
+        ],
+        [
+          "1. Qingfu Huang, Zhichao Lian*, Qianmu Li, Attention based Adversarial Attacks with low perturbations, IEEE International Conference on Multimedia and Expo 2022,(多媒体研究领域旗舰类国际学术会议之一，CCF B类会议，Oral)"
+        ],
+        [
+          "2. Jingze Li, Zhichao Lian*, Min Li. A Novel Contrastive Learning Framework For SelfSupervised Anomaly Detection.ICIP 2022 . (CCF C类会议)"
+        ],
+        [
+          "3. Yating Ma, Zhichao Lian*, AN EFFECTIVE FUSION METHOD TO ENHANCE THE ROBUSTNESS OF CNN, ICIP 2022 . (CCF C类会议)"
+        ],
+        [
+          "4. Tengfei Li, Shuo Wang, Huiyun Jing, Zhichao Lian*, Shunmei Meng, Qianmu Li，Fused Pruning based Robust Deep Neural Network Watermark Embedding，ICPR 2022. (CCF C类会议)"
+        ],
+        [
+          "5. Luopu Liang, Bowen Guo,Zhichao Lian*, Qianmu Li, Huiyun Jing. IMPGA: An Effective and Imperceptible Black-Box Attack against Automatic Speech Recognition Systems, The Asia Pacific Web (APWeb) and Web-Age Information Management (WAIM) Joint International Conference (APWeb-WAIM 2022) . (CCF C类会议)"
+        ],
+        [
+          "6. Zhukai Jiang and Zhichao Lian*, Mutil-level Local Alignment and Semantic Matching Network for Image-Text Retrieval, ICANN20222. (CCF C类会议)"
+        ],
+        [
+          "7. Jie Song;Liang Xiao;Mohsen Molaei;Zhichao Lian. Sparse Coding Driven Deep Decision Tree Ensembles for Nucleus Segmentation in Digital Pathology Images.IEEE Transactions on Image Processing,2021,30:8088 - 8101. (CCF A类期刊)"
+        ],
+        [
+          "8. Zhichao Lian*, Shuai Shao, Chanying Huang. A Real Time Face Tracking System based on Multiple Information Fusion. Multimedia Tools and Applications, 2020, 79:16751–16769. (CCF C类期刊)"
+        ],
+        [
+          "9. Huicong Wu;Liang Xiao;Zhichao Lian;Hiuk Jae Shim. Locally Low-Rank Regularized Video Stabilization With Motion Diversity Constraints.IEEE Transactions on Circuits and Systems for Video Technology. 2019, 29(10):2873 - 2887.(CCF B类期刊)"
+        ],
+        [
+          "10. Jie Song, L. Xiao, and Z.C. Lian. Contour-Seed Pairs Learning-Based Framework for Simultaneously Detecting and Segmenting Various Overlapping Cells/Nuclei in Microscopy Images, IEEE Transactions on Image Processing, 2018, 27 (12): 5759-5774.(CCF A类期刊)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "获得国家发明专利授权13项，拥有8项软件著作权，部分明细如下："
+        ],
+        [
+          "1. 一种基于单个卷积神经网络的面部多特征点定位方法，专利号：201710967121.7, 授权公告日：2021.04.21，授权公告号：CN107808129B"
+        ],
+        [
+          "2. 基于卷积神经网络的高分辨率密集目标计数方法，专利号：202110775324.2，授权公告日：2021.09.28，授权公告号：CN113239904B"
+        ],
+        [
+          "3. 一种基于图像分块打乱的人脸伪造检测方法，专利号：202110810798.6，授权公告日：2021.09.28，授权公告号：CN113269167B"
+        ],
+        [
+          "4. 基于多尺度结构的实时语义分割方法，专利号：202110867844.6，授权公告日：2021.11.19，授权公告号：CN113313721B"
+        ],
+        [
+          "5. 一种基于全局和局部对齐的多模态特征对齐方法，专利号：202111291575.X，授权公告日：2022.2.8，授权公告号：CN113742556B"
+        ],
+        [
+          "6. 基于对比自学习的伪造人脸检测方法，专利号：202111372828.6，授权公告日：2022.2.25，授权公告号：CN113822377B"
+        ],
+        [
+          "7. 一种基于面部补丁映射的人脸图像真伪识别方法，授权公告号： CN113537173A，公开（公告）日 : 2021.10.22"
+        ],
+        [
+          "8. 基于注意力机制的低扰动对抗攻击方法，专利号：202210261232.7，授权公告日：2022.5.27 ，授权公告号：CN114332569B."
+        ],
+        [
+          "9. 基于鲁棒水印的深度学习模型保护方法，专利号：202210215226.8，授权公告日：2022.6.10 ，授权公告号：CN114329365B."
+        ],
+        [
+          "10. 混合动作表示的高保真人脸重现方法，专利号：202210459830.5，授权公告日：2022.08.02，授权公告号：CN114581612B"
+        ],
+        [
+          "11. 基于对比学习的自编码器异常检测方法，专利号：202210649810.4，授权公告日：2022.08.02"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "2020年获得国家一流课程《数据结构》（2/5）"
+        ],
+        [
+          "2016年南京理工大学研究生教育教学优秀建设项目"
+        ],
+        [
+          "2016年度全英语课程讲课竞赛一等奖"
+        ],
+        [
+          "2015年江苏高校省级外国留学生英文授课精品课程《Pattern Recognition》"
+        ],
+        [
+          "2015年南京理工大学研究生教育优秀工程全英文授课建设项目《Pattern Recognition》"
+        ],
+        [
+          "2015年南京理工大学研究生教育优秀工程研究生课程引进外版教材项目《Bayesian Data Analysis(Third Edition)》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导超过30名研究生，包含多名外国留学生"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年12月4日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KBWy4Tz5KBYjTBRmXJrh7nnCA5fJLAEFQn9ZZgSenJ!L",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=M3kK3EWHXJc6xzMaFrhOQA==&yxsh=VPIfiCKNxmw=&zydm=KOa4tmKZCW4="
+}

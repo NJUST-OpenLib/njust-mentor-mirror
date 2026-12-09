@@ -1,0 +1,332 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王禹",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王禹"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏扬州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wy@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/jxgc/wy_13003/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "塑性成形技术及装备、智能制造装备及系统"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024年05月 ~ 至 今",
+          "南京理工大学机械工程学院",
+          "副教授",
+          "机械工程"
+        ],
+        [
+          "2021年11月 ~ 2024年05月",
+          "南京理工大学机械工程学院",
+          "博士后",
+          "航空宇航科学与技术"
+        ],
+        [
+          "2018年06月 ~ 2024年04月",
+          "南京理工大学机械工程学院",
+          "讲 师",
+          "机械工程"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013年9月 ~ 2018年5月",
+          "南京理工大学机械工程学院",
+          "机械工程",
+          "硕博连读"
+        ],
+        [
+          "2009年9月 ~ 2013年6月",
+          "南京理工大学机械工程学院",
+          "机械工程及其自动化",
+          "本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2021.11 中国粮油学会科学技术奖二等奖;"
+        ],
+        [
+          "2021.12 江苏省微课教学比赛南京理工大学校赛三等奖;"
+        ],
+        [
+          "2023.12 南京理工大学教师教学竞赛三等奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "ISO TC293 WG4 Safety 专家组成员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持的主要项目如下："
+        ],
+        [
+          "1、江苏省自然科学基金项目：秸秆粉体常温致密成型黏弹塑性力学行为与高效成型机理研究（BK20190473）；"
+        ],
+        [
+          "2、江苏省科技成果转化专项资金项目：智能高效高可靠精密锻造柔性生产线研发及产业化（BA2021067）；"
+        ],
+        [
+          "3、国家标准制修订项目：《饲料加工厂 智能化技术导则》国家标准制修订项目（T-ZBCL-2022-368-001）；"
+        ],
+        [
+          "4、科技成果转化项目：辐轮齿组复合同步驱动自堆式双螺旋输送装置（专利许可）；"
+        ],
+        [
+          "5、企业委托横向项目：三维五轴数控激光切割机优化与性能测试；"
+        ],
+        [
+          "6、企业委托横向项目：专家会诊隐患整改—净化磷酸装置控制室抗爆墙分析计算评估；"
+        ],
+        [
+          "7、企业委托横向项目：搅拌摩擦焊接与固相ZC工艺数据管理系统开发。"
+        ],
+        [
+          "为主参与的主要项目如下："
+        ],
+        [
+          "1、国家科技重大专项子课题：3500吨高效智能挤压成形装备及工艺的示范应用（2019ZX04029001）；"
+        ],
+        [
+          "2、江苏省科技成果转化专项资金项目：节能环保型钢桶包装容器智能化高效柔性成形生产线的研发及产业化（BA2021058）；"
+        ],
+        [
+          "3、江苏省科技成果转化专项资金项目：农产品绿色智能冷藏保鲜成套装备与系统的研发及产业化（BA2023061）。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Wang Y, Wu K, Sun Y. Pelletizing properties of wheat straw blending with rice straw[J].Energy & Fuels, 2017, 31(5): 5126-5134."
+        ],
+        [
+          "[2] Wang Y, Wu K, Sun Y. Effects of raw material particle size on the briquetting process of rice straw[J]. Journal of the Energy Institute, 2016, 91(1): 153-162."
+        ],
+        [
+          "[3] Wang Y, Wu K, Sun Y. Effects of waste engine oil additive on the pelletizing and pyrolysis properties of wheat straw[J]. Bioresources, 2019, 14(1): 537-553."
+        ],
+        [
+          "[4] Wang Y, Wu K, Sun Y. Methods to determine the interactions between the biomass and the pellet channel during biomass pelletizing process[J]. Waste and Biomass Valorization, 2020, 11(8): 4469-4480."
+        ],
+        [
+          "[5] Wang Y, Wu K, Sun Y. Research on the mechanical behavior of the biomass densification process based on a thick walled cylinder[J]. Bioresources, 2020, 15(3): 4932-4946."
+        ],
+        [
+          "[6] Wang Y, Wu K, Sun Y, et al. Investigation on the mechanical properties in the production process of biomass fuel pellets[J]. Bioresources, 2023,18(2): 3560-3575."
+        ],
+        [
+          "[7] Jia H P, Wu K, Wang Y ,et al. Conveyor belt structure of belt dryer: Analysis and optimization[J]. Engineering Failure Analysis, 2020, 115: 104686."
+        ],
+        [
+          "[8] 李俊虹，王禹，孙宇，等. 基于FEM的法兰挤压铸造工艺设计及数值模拟[J]. 特种铸造及有色合金, 2020，40（10）：1076-1079."
+        ],
+        [
+          "[9] 孙万峰，王禹，孙宇，等. 基于光滑粒子流体动力学（SPH）方法的环模制粒成型数值模拟方法研究[J]. 饲料工业, 2022，43（17）：9-14."
+        ],
+        [
+          "[10] Li J H, Sun Y, Wang Y, et al. Optimization of squeeze casting process of gearbox cover based on FEM and Box-Behnken design. Int J Adv Manuf Technol,2022, 118: 3421–3430."
+        ],
+        [
+          "[11] 王禹，孙万峰，孙宇，等.油性添加剂对秸秆致密成型过程力学行为的影响规律研究[J]. 中国农机化学报，2023，44（7）：25-130."
+        ],
+        [
+          "[12] 孙万峰，王禹，孙宇，等. 基于FSDD和MAC的复杂工况滚动轴承在线故障诊断方法[J]. 机电工程, 2023, 40（1）: 55-61."
+        ],
+        [
+          "[13] Li J H, Sun Y , Wang Y ,et al. Research on the squeeze casting process of large wheel hub based on FEM and RSM[J]. The International Journal of Advanced Manufacturing Technology, 2023, 128: 197-208."
+        ],
+        [
+          "[14] Sun W F, Sun Y, Wang Y. Integrated fault diagnosis of rolling bearings based on improved multichannel singular spectrum analysis and frequency–spatial domain decomposition[J]. Measurement Science and Technology, 2023, 34: 035116."
+        ],
+        [
+          "[15] Sun W F, Wang Y, He HM, et al. Compression prediction from single pellet press to industrial production presses[J]. Powder Technology, 2023, 427: 118719."
+        ],
+        [
+          "[16] Sun W F, Wang Y, He HM, et al. Analysis of densification mechanisms of feed pelleting[J]. Biosystems Engineering, 2023, 234: 92-107."
+        ],
+        [
+          "[17] Chen G , Wu K , Wang Y, et al. Quantitative study on the correlation between microstructure and mechanical properties of additive friction stir deposited 6061-T6 Al-Mg-Si alloy[J]. Journal of Materials Research and Technology, 2023, 25: 6725-6736."
+        ],
+        [
+          "[18] Sun W F, Sun Y, Wang Y, et al. Prediction of mixture pelleting based on compression parameters[J]. Journal of Food Engineering, 2024, 365:111825."
+        ],
+        [
+          "[19] Sun W F, Sun Y, Wang Y, et al. Calibration and experimental verification of discrete element parameters for modelling feed pelleting[J]. Biosystems Engineering, 2024, 237: 182-195."
+        ],
+        [
+          "[20] He H M, Wang Y, Sun Y, et al. From raw material powder to solid fuel pellet: A state-of-the-art review of biomass densification[J]. Biomass & Bioenergy, 2024, 186: 107271."
+        ],
+        [
+          "[21] He H M, Wang Y, Sun W, et al. Effects of different biomass feedstocks on the pelleting process and pellet qualities[J]. Sustainable Energy Technologies and Assessments, 2024, 69: 103912."
+        ],
+        [
+          "[22] He H M, Wang Y, Sun Y, et al. Effects of biomass feedstock and applied pressure on the binding mechanism and pellet qualities[J]. Industrial Crops and Products, 2024, 222: 119519."
+        ],
+        [
+          "[23] He H M, Wu K, Wang Y, et al. Co-pelleting of biomass feedstock: Effects of blend types and ratios on mechanical behavior and physical properties[J]. Renewable Energy, 2025,244: 122578."
+        ],
+        [
+          "[24] 王乾安, 王禹, 武凯. 生物质致密成型模孔受力与数值模拟分析[J]. 机械设计与制造, 2025,1: 121-130."
+        ],
+        [
+          "[25] Chen C, Wang Y, Sun Y. Foundry of 4032 aluminum alloy scrolls using squeeze casting process[J]. Materials and Manufacturing Process, 2025."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "工业和信息化部“十四五”规划教材：机械制造技术基础，机械工业出版社（ISBN 978-7-111-73586-1），2023.08，本人排序第5."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "起草国家标准："
+        ],
+        [
+          "1、牵头（1/13）起草国家标准：《GB/T 42088-2022 饲料加工厂 智能化技术导则》，2022年12月发布；"
+        ],
+        [
+          "2、为主（2/16）起草国家标准：《GB/T 41851-2022 饲料机械 安全设计要求》，2022年10月发布。"
+        ],
+        [
+          "主要发明专利情况如下："
+        ],
+        [
+          "1、一种松散物料压制成型力学性能测试装置，ZL202110615260.X；"
+        ],
+        [
+          "2、一种松散物料致密成型摩擦磨损试验装置，ZL202010835127.0；"
+        ],
+        [
+          "3、一种非开挖钻具在线自动解脱装置，ZL201811338986.8；"
+        ],
+        [
+          "4、一种数控装备智能冗余控制系统及方法，ZL202111245366.1；"
+        ],
+        [
+          "5、被动攫取式松散物料开式压制成型工艺试验装置，CN202310038230.6；"
+        ],
+        [
+          "6、基于同步时序逻辑的压力机动态特性测试方法，CN202410971263.0；"
+        ],
+        [
+          "7、基于案例推理的机械装备智能设计方法，CN202411395104.7。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年2月28日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KXJbH5GkJTcVvOIMzjDnMEsPI1NGMqWde2",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=-IHLKdUMhDggq0J0ajRA3A==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

@@ -1,0 +1,255 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "万援",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0808 电气工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "万援"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wy19870328@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.7.4 南京理工大学 讲师"
+        ],
+        [
+          "2024.5.29 南京理工大学 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2019.4毕业于哈尔滨工业大学，获工学博士学位"
+        ],
+        [
+          "2022.4-2024.12 东南大学溧阳研究院在职博后"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2020江苏省双创博士称号"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国电机工程学会会员，中国自动化协会会员 ，担任IEEE Transactions on Transportation Electrification、IEEE Transactions on Magnetics、IEEE Transactions on Energy conversion等多个期刊,2020 International Conference on Electrical Machines (ICEM)、2022 Joint MMM-Intermag Conference (INTERMAG)、International Conference on Mechanical, Electric and Industrial Engineering (MEIE2022)、14th IEEE International Electric Machines & Drives Conference (IEMDC2023)等多个国际会议的审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.抗匝间短路故障的APU用背绕式绕组高速永磁电机设计研究，国家自然科学基金青年项目，2024/1-2025/12，**万元，在研，主持。"
+        ],
+        [
+          "2. 航空用高速永磁电机的环磁轭抗匝间短路故障方法研究，国家博士基金面上项目，2023M740618，**万元，在研，主持。"
+        ],
+        [
+          "3.永磁电机增材制造绕组拓扑研究，2022/12-2023/11，南京某大学，**万元，在研，主持。"
+        ],
+        [
+          "4.高速永磁电机用扁线背绕式绕组的设计与增材制造，2023/1-2024/12，国家某实验室开放课题，**万元，在研，主持。"
+        ],
+        [
+          "5.高阻抗大功率高速永磁电机研制，2022/3-2023/5，某研究中心，**万元，在研，主持。"
+        ],
+        [
+          "6.多相永磁电动机研制，2020/1-2020/12，某研究中心，**万元，结题，主持。"
+        ],
+        [
+          "7.中央高校科研启动项目，定子侧具有不导磁间隔的无齿槽高速永磁电机的流热特性，2019/8-2022/7，**万元，在研，主持。"
+        ],
+        [
+          "8.国家某研究计划，2017YFB0102404，商用车电机系统总成共性化技术平台与商用车产业化，2017/01-2021/6，610万元，已结题，参加。"
+        ],
+        [
+          "9.压缩机用高效永磁同步电机的效率与噪声优化，2013/12-2014/12，50万元，广东美芝制冷设备有限公司（GMCC美芝），已结题，参加。"
+        ],
+        [
+          "10.调速型磁力耦合器的优化设计，6万，大连液力耦合器，已结题，参加。"
+        ],
+        [
+          "11.教育部重大项目培育基金，新型低压兆瓦级多支路三相交流电动机及其最优冗余控制技术研究，708027，80万，参加。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] 万援*，张续，郭健，李文龙. 背绕式绕组高速永磁发电机的抗匝间短路特性分析[J]. 中国电机工程学报，20241232"
+        ],
+        [
+          "[2] Wan Yuan*, Meng Nan, Jia Yuqi and Zhu Lingfeng.Research on Interturn Short-circuit Characteristic of the High-speed Permanent-magnet Machine with Gramme-ring Windings[J]. IEEE Transactions on Magnetics, 2022, 1-6. （SCI期刊论文）"
+        ],
+        [
+          "[3] Wan Yuan*, Li Qiang, Guo Jian, Cui Shumei, Thermal analysis of a Gramme-ring-winding high-speed permanent-magnet motor for pulsed alternator using CFD [J]. IET Electric Power Applications, July 2020,14(11):2202-2211.（SCI期刊论文）"
+        ],
+        [
+          "[4] Wan Yuan, Wu Shaopeng, Cui shumei* and Song Liwei. Electromagnetic design and losses analysis of a high-Speed PMSM with toroidal windings [J]. Energies, 2018, 11(3):1-21.（SCI期刊论文）"
+        ],
+        [
+          "[5] 万援，崔淑梅*，吴绍朋，Igor M. Milyaev and Sergei O. Yuryevich. 扁平大功率高速永磁同步电机的护套设计及其强度优化[J]. 电工技术学报，2018, 33（1）：55-63. （EI期刊论文）"
+        ],
+        [
+          "[6] Yuan Wan, Shumei Cui*, Shaopeng Wu, Liwei Song, Igor M. Milyaev and Sergei O. Yuryevich.Shock-Resistance Rotor Design of A High-Speed PMSM for Integrated Pulsed Power System [J]. IEEE Transactions on Plasma Science, 2017, 45(7): 1399-1405.（SCI期刊论文）"
+        ],
+        [
+          "[7] Wan Yuan, Wu Shaopeng, Cui shumei*. Choice of pole spacer materials for a high-speed PMSM based on the temperature rise and thermal Stress [J]. IEEE Transactions on Applied Superconductivity, 2016, 26(7): 1-5.（SCI期刊论文）"
+        ],
+        [
+          "[8] Wan* Yuan, Zhang Xu and Li Wenlong. Design of the Tri-redundant Permanent-Magnet Synchronous Machine for More-electric Aircraft [C]. 2023 IEEE 6th International Electrical and Energy Conference (CIEEC), Hefei, China, May 12-14 , pp. 4201-4206."
+        ],
+        [
+          "[9] Yuan Wan*, Lingfeng Zhu, Nan Meng, Xu Zhang, Jian Guo, and Qiang Li. Thermal Analysis and Cooling Enhancement of a Slotless High-Speed Permanent Magnet Motor Based on CFD [C]. 2022 25th International Conference on Electrical Machines and Systems (ICEMS), Chiangmai, Nov.29-Dec.2, pp.1-6.（EI 会议，收录号：DOI: 10.1109/ICEMS56177.2022.9982865."
+        ],
+        [
+          "[10] Lingfeng Zhu, Yuan Wan*, Yuqi Jia, Jian Guo, Qiang Li, and Xuefeng Jiang. Design of Litz Wire for a Slotless High-speed Permanent Magnet Motor with Gramme-ring Windings [C].2022 Joint MMM-Intermag Conference (INTERMAG), New Orleans, Jan. 10-14, pp.1-5.（EI 会议，收录号：20223412610003）"
+        ],
+        [
+          "[11] Yuan Wan*, Lingfeng Zhu, Yuqi Jia, Jian Guo, Qiang Li, and Xuefeng Jiang. Design and Optimization of a Slotless High-speed Permanent-Magnet Synchronous Motor with Non-magnetic Fillers in Stator [C]. 2021 IEEE International Magnetic Conference (INTERMAG), Lyon, Apr. 26-30, pp. 1-5.（EI会议，收录号: 000784782500005）"
+        ],
+        [
+          "[12] Y. Wan, S. Cui*, and S. Wu. Design and temperature rise analysis of a high speed PMSM for pulsed power system[C]. IEEE 2015 International Conference on Applied Superconductivity and Electromagnetic Devices (ASEMD), Shanghai, Nov. 20-23, pp.177-178.（EI会议）"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《Classical Electric Machines for Electric and Hybrid Vehicles，Springer，2024年12月出版"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 万援，王舒晨，赵璇，仲达，张煜涵，王林娜，高速永磁电机的多相绕组拓扑及其高速永磁电机，中国，2024.04.23，ZL 2024 1 0487897.9 (授权专利，授权时间：2024-10-22)"
+        ],
+        [
+          "[2] 万援，张续，贾宇琪，郭健，李文龙, 具有梯度绝缘利兹线、高速永磁电机定子、电机及方法，中国，2023.07.20，ZL202310895504.3 (授权专利，2024-12-17)"
+        ],
+        [
+          "[3] 万援, 祝灵峰，李强，郭健，李念，定子侧具有不导磁间隔的背绕式绕组无齿槽超高速永磁电机, 中国，2020.4.21，ZL 202010319310.5 (授权专利，授权时间：2023-1-24)"
+        ],
+        [
+          "[4] 崔淑梅，万援，王少飞，具有叠片式金属磁极间隔的表贴式高速永磁同步电机转子, 中国，2016.12.7，ZL 2016 1 1115857.3 (授权专利，授权时间：2019-03-15)"
+        ],
+        [
+          "[5] 万援，祝灵峰，崔淑梅，内水冷背绕式绕组高速永磁电机定子, 中国，2020.4.30，CN202010358148.8 (申请专利)"
+        ],
+        [
+          "[6] 万援，孟楠，黄旭珍，李文龙，郭健，一种基于3D打印扁线背绕式绕组的高速永磁电机定子，中国，2022.01.12，CN202210033276.4 (申请专利)"
+        ],
+        [
+          "[7] 司文豪，万援，陈旭，费亮，郭健，一种双定子永磁电机的内定子冷却结构及双定子永磁电机，中国，2023.07.17，CN202310874065.8 (申请专利)"
+        ],
+        [
+          "[8] 万援，耿耀雄，刘仪，施赟杰，韩世玉，郭健，一种背绕式绕组高速永磁电机的冷却结构及电机，CN202411317739.5 (申请专利2024.9.20)"
+        ],
+        [
+          "[9] 李念，吴刚，张子昕，孙乐，李强，徐妲，万援，郭健，一种定子永磁型轴向磁场永磁电机的冷却系统，ZL 202111248819.6 (授权专利，授权时间：2023.05.05)"
+        ],
+        [
+          "[10] 张子昕，李昂，毛圣杰，李念，徐妲，李强，万援,一种用于永磁电机的任意块对称型Halbach阵列，ZL 202111137931.2 (授权专利，授权时间：2023.02.24)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已指导硕士研究生三届"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年7月14日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKCmyxLCsuPfqWxwRzk!Ns4V07mlY0zq3iwLikZL4Lzy",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ahhUqIVtKO49WNR!ju83eg==&yxsh=wx3VkFtexLA=&zydm=C0KH!bYnMa0="
+}

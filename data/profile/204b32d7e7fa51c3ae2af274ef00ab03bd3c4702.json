@@ -1,0 +1,349 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "高尚",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0804 仪器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "高尚"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系总支书记"
+        },
+        {
+          "label": "Email",
+          "value": "shang.gao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0804|仪器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、物联网与先进无线传感器网络 2、无线无源智能传感器 3、航空结构健康监测与新型行业无损检测 4、面向军、民（低空经济）的无人系统与人工智能（无人车，机器狗、小型无人机） 5、大型智慧工厂设备故障先进诊断技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2010/04–2011/07 华为技术有限公司 企业网AR路由器硬件驱动部门后备Project Leader。"
+        ],
+        [
+          "2017/11至今，南京理工大学机械工程学院测试仪器系。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012/04 -2017/11 南京航空航天大学机械结构力学与控制国家重点实验室（博士） 测试计量技术及仪器"
+        ],
+        [
+          "2014/11-2015/05 英国纽卡斯尔大学电气电力电子工程系学术访问 英国诺桑比亚大学电子通信系学术访问"
+        ],
+        [
+          "2007/09-2010/04 南京航空航天大学（硕士） 测试计量技术及仪器"
+        ],
+        [
+          "2003/09-2007/06 南京航空航天大学（学士） 飞行器设计与工程"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "IEEE international conference on wireless for space and extreme environment最佳Poster奖"
+        ],
+        [
+          "第十一届全国博士生学术年会优秀论文奖"
+        ],
+        [
+          "2015年入选江苏省高层次“六大人才”高峰资助计划"
+        ],
+        [
+          "南京市科学技术进步二等奖"
+        ],
+        [
+          "江苏省轻工业科学技术进步二等奖"
+        ],
+        [
+          "南京市江宁区科学技术进步二等奖奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE Transactions on Industrial Electronics, IEEE Transactions on Industrial Informatics, IEEE Internet of Things, IEEE Transactions on Mechatronics，IEEE Transactions Instrumentation and Measurement, IEEE Sensors Journal，IEEE Systems Journal，Measurement，Sensors，Smart material and Structures等期刊长期审稿人。IEEE会员（93046120），IET会员（1100393483），航空学会会员（E289200914A），电子学会会员（E190011467M）。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持或参与国家自然科学基金，国家博士后基金，江苏省自然科学基金，科研院所GF纵、横向课题等科研项目十余项，近3年年均科研经费300万元以上，经费充足，具有优厚的科研条件。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1.Shang Gao*;Gui Yun Tian;Xuewu Dai;Qing Zhang;Zhiling Wang;Xinge Yang;Qiaomu Wang;Naishu Jia.A Lightweight Wireless Overpressure Node based Efficient Monitoring for Shock Waves[J].IEEE/ASME Transactions on Mechatronics,2020.DOI: 10.1109/TMECH.2020.3025955(SCI, 1区,IF:5.673);"
+        ],
+        [
+          "2.Shang Gao*, Guiyun Tian, Xuewu Dai, Xuefeng Jiang, Deren Kong, Yan Zong, Qiuji Yi. A B-Spline Method With AIS Optimization for 2-D IoT-Based Overpressure Reconstruction[J]. IEEE Internet of Things Journal, 2020, 7(3): 2005-2013. (SCI, 1区, IF:9.515)；"
+        ],
+        [
+          "3.Shang Gao*, Xuehui Zhang, Cuicui Du. A Multichannel Low-Power Wide-Area Network with High-Accuracy Synchronization Ability for Machine Vibration Monitoring[J]. IEEE Internet of Things Journal, 2019, 6(3):5040-5047. (SCI, 1区, IF:9.515)；"
+        ],
+        [
+          "4.Shang Gao*, Guiyun Tian，Xuewu Dai，Mengbao Fan，Xingjuan Shi，Jinjie Zhu，Kongjing Li. A Novel Distributed Linear-Spatial-Array Sensing System Based on Multichannel LPWAN for Large-Scale Blast Wave Monitoring[J]. IEEE Internet of things Journal, 2019, 6(6), 9679-9688.(SCI, 1区, IF:9.515)；"
+        ],
+        [
+          "5.Shang Gao*, Yujie Lin, Zhu Jinjie. The Effects of Mounting Structure and Incident Angle on the Measurement of Piezoelectric Pressure Probe Sensors in Free-field Testing[J]. IEEE Sensors Journal, 2019, 19(17): 7226-7233.(SCI, 2区, IF:3.067)；"
+        ],
+        [
+          "6.Shang Gao*, Fei Shang, Cuicui Du. Design of MultiChannel and MultiHop Low-Power Wide-Area Network for Aircraft Vibration Monitoring[J]. IEEE Transactions Instrumentation and Measurement, 2019, 68(12): 4887-4895. (SCI, 3区, IF:3.067)；"
+        ],
+        [
+          "7.Shang Gao*, WeiBo Yang, Qian Ji. Research on Path Loss for Airplane Wing Wireless Monitoring System[J]. IEEE Antennas and Wireless Propagation Letters, 2018, 17(6):1090-1094.( SCI，2区，IF:3.51)；"
+        ],
+        [
+          "8.Cuicui Du, Shang Gao*, Naishu Jia, Deren Kong, Jian Jiang, Guiyun Tian, Yan Su, Qiaomu Wang, Chaoqun Li. A High-Accuracy Least-Time-Domain Mixture Features Machine Fault Diagnosis Based on Wireless Sensor Network[J]. IEEE Systems Journal, 2020. DOI:10.1109/JSYST.2020.2993337. (SCI, 2区, IF:4.463)；"
+        ],
+        [
+          "9.张子瑞,高尚*.无线无源多栅格结构式温压传感器设计与制备[J].微纳电子技术,2024,61(3):112-119、"
+        ],
+        [
+          "10. 江正峰,高尚*,江剑.波导谐振环微带阵列多裂纹检测传感器设计[J].电子测量与仪器学报,2024,38(1):1-8"
+        ],
+        [
+          "11. 刘建航,高尚*,江剑.基于对称型双谐振电路的LTCC温湿传感器[J].微纳电子技术,2024,61(2):94-102"
+        ],
+        [
+          "12. 张 猛,江 剑,高 尚*,张子瑞.基于空间滤波器的三明治装甲复合材料结构损伤监测研究[J].国外电子测量技术,2023,42(01):119-125."
+        ],
+        [
+          "13.胡崇琳, 高尚*, 王浩. 嵌套型开口谐振环阵列设计及其在冰层检测中的应用[J].电子测量与仪器学报，2025,47(8):128-136."
+        ],
+        [
+          "14.王贤,高尚*,杨尚可. 基于开口谐振环的小型化无线无源应变传感器阵列设计[J].电子测量与仪器学报，2025,12(2):23-34."
+        ],
+        [
+          "15.潘诚浩，高尚*. 热防护材料缺陷红外脉冲热波光流成像检测[J].红外与激光工程(EI收录)，2025,13(12):3-13."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "Xuewu Dai, Shang Gao, Kewen Pan, Jiwen Zhu and Habib F Rashvand，Chapter10 Wireless Piezoelectric Sensor Systems for Damage Detection and Localization，John Wiley出版社，2017。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明授权号CN101713814B 基于边界扫描的Flash芯片检测方法（排名第一）"
+        ],
+        [
+          "发明授权号CN101782869B 一种基于Bash shell脚本板件功能测试方法（排名第一）"
+        ],
+        [
+          "发明申请号CN201610011759.9 无线传感监测网络中数据连续实时采集和传输方法（排名第一）"
+        ],
+        [
+          "发明申请号CN201510509436.8 一种高传输率多跳无线传感器网络（排名第一）"
+        ],
+        [
+          "实用新型授权号ZL201620133845.2 多信道物联网网关运营级装置（排名第一）"
+        ],
+        [
+          "实用新型授权号ZL201620133844.8一种多射频中转物联网工业级装置（排名第一）"
+        ],
+        [
+          "实用新型授权号ZL201620133896.5一种智能救护车数据传输集成化系统（排名第一）"
+        ],
+        [
+          "实用新型授权号 ZL201620133897.X一种多导联心电医疗级节点装置和系统（排名第一）"
+        ],
+        [
+          "实用新型授权号 ZL201220145216.3基于RFID和无线传感的矿井实时定位预警系统（排名第二）"
+        ],
+        [
+          "实用新型授权号 ZL201220145212.5基于物联网的矿井氧气浓度监测系统（排名第二）"
+        ],
+        [
+          "实用新型授权号 ZL201220144931.5基于云计算的矿井无线传感网络火情远程监控系统（排名第二）"
+        ],
+        [
+          "实用新型授权号 ZL201220145212.5一种基于zigbee技术的扭摆振动系统的光电传感器节点（排名第三）"
+        ],
+        [
+          "实用新型授权号 ZL201220145212.5一种基于物联网的矿井温、湿度监测系统（排名第三）"
+        ],
+        [
+          "发明授权号CN103323527B 基于多维阵列和空间滤波器的损伤无波速成像定位方法（排名第六）"
+        ],
+        [
+          "发明授权号CN104215528B基于能量加权因子的复合材料结构冲击区域定位方法（排名第五）"
+        ],
+        [
+          "PCT专利14767467 Method for locating impact area of composite structure based on energy weighted factor（排名第五）"
+        ],
+        [
+          "软著登记号2015SR084275无线传感连续实时采集传输通用机制软件（排名第一）"
+        ],
+        [
+          "软著登记号2015SR085325高速率多跳无线传感网络组网软件（排名第一）"
+        ],
+        [
+          "软著登记号2015SR084307基于细胞免疫自修复方法的无线传感网络节点软件（排名第一）"
+        ],
+        [
+          "软著登记号2015SR084287基于无线传感网络的室内定位系统软件（排名第一）"
+        ],
+        [
+          "软著登记号2015SR084312基于多主体技术的无线传感网络平台协议软件（排名第一）"
+        ],
+        [
+          "软著登记号2015SR084885基于大规模无线传感网络时间同步协议软件（排名第一）"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "在教学方面，参与了本科生专业基础课《测试技术》教学，独立承担本科留学生专业基础课英文课程《Testing Technology》，2020年独立承担研究生课程《无线传感器网络》与本科生选修课《无线传感器网络》的教学，2020年“基于导波的结构微小损伤定位实验”本科创新性开放实验教学项目获得立项。"
+        ],
+        [
+          "在无线传感器网络课程教学中，除了课程基本知识的教学外，本人还创新性融合C语言程序设计、微机原理、操作系统等课程的知识，引导学生通过课程能够融会贯通学习，以增强学生实战能力的方式和角度来激发学生对科研和学习的兴趣。基于本人前期在华为技术有限公司的工作经历以及10多年来的项目案例经验，传授与仪器学科相关的主流企业单位如何进行项目开发和分工协作具体流程等方面的知识，引导他们如何利用当前主流的大型Sourceinsight、Merge等高级商业开发工具进行代码精准阅读和高效嵌入式开发，培养他们学会如何分析和调试复杂代码，特别针对仪器学科学生培养其在软硬件方面的研发问题定位和解决问题能力，增强其未来在科研项目开发和未来工作中的实践实战能力和解决问题的能力。在留学生英文课程《Testing Technology》教学中，充分结合留学生自身的学习和能力情况，将课程的基础理论知识通俗易懂地进行传授。基于上述教学体会和经验，已撰写教改论文“机械工程专业《无线传感器网络》实验式引导教学新方法”和“高校计算机C编程语言教学中学生编程思维项目式创新培养”分别投稿于核心期刊高教探索、实验室研究与探索中。"
+        ],
+        [
+          "作为本科生班导师，深刻学习师德师风建设、科学道德与学风建设、本科生品格培养与心理健康，跟踪本科生教育改革新政策、国家和学校有关学位与研究生教育的规章制度、工作程序。坚持“一切为了学生，为了学生的一切”，树立正确的人才观，重视对每个学生的全面素质和良好个性的培养，与每一个学生建立平等、和谐、融洽、相互尊重的关系，努力发现和开发每一个学生的潜在优秀品质。疫情期间，传达学校最新的疫情防控措施、并通过电话、微信等形式对学生进行日常指导，平稳学生的心态。在学习上，要求博士生和有学术潜力的本科生每周阅读综述、研究论文，并进行汇报，通过微信、邮件对同学进行耐心指导和热烈的讨论。此外，积极引导本科生从大一开始树立科研意识，培养学生的科研兴趣。对于本班成绩经常挂科的同学，积极地和他们交流，帮助他们分析挂科原因，引导其走出挂科的阴影重新建立学习的兴趣和自信。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1.2025年中国国际互联网＋大赛省赛二等奖"
+        ],
+        [
+          "2、2025年南京理工大学研究生教育教学改革课题1项，2024年江苏省研究生实践创新计划项目立项1项，2023年江苏省研究生实践创新计划项目立项1项。"
+        ],
+        [
+          "3.指导研究生获得2024年荣获“兆易创新杯 ”第十九届中国研究生电子设计竞赛商业计划书专项赛全国初赛一等奖，2023年“兆易创新杯”第十八届中国研究生电子设计竞赛商业计划书专项赛二等奖，中国工业互联网大赛优胜奖。"
+        ],
+        [
+          "4.2024届毕业生分别获得校优秀毕业生，国家奖学金，一等奖学金等荣誉。"
+        ],
+        [
+          "5. 指导6名本科生开展“发展助农，蜂路同行”项目已被中国共青团杂志报道，已获2022年江苏省大中专学生志愿者暑期文化科技卫生“三下乡”社会实践活动优秀实践团队奖1项，并被选为“挑战杯”红色之旅院内重点培育项目。\n6. 指导4名本科生以“智能无线传感器网络评价”项目获得2022年第六届江苏省智能虚拟仪器竞赛一等奖1项，并获优秀指导教师奖。\n7. 指导3名本科生，2名硕士生获得2022年第十三届全国软件和信息技术专业人才大赛“蓝桥杯”江苏省二等奖3项，三等奖2项。\n8.指导13名本科生获得2022年院内“慧创杯”大学生课外学术科技作品竞赛特等奖1项；2021年校内“挑战杯”大学生创业计划竞赛校内银奖1项，本人获竞赛优秀指导教师奖；2022年校内“互联网+”大赛二等奖1项和三等奖1项；2022年校内“创新杯”大学生课外学术科技作品竞赛一等奖1项。"
+        ],
+        [
+          "9.以通讯作者身份指导1名博士研究生在IEEE Systems Journal A类期刊上发表论文1篇，指导1名硕士生获得1项校内大学生课外创新基金资助，发表1篇核心期刊论文和4篇软著。指导2名本科生分别申请获得了国家基金委优秀本科生国际交流留学资格赴加拿大阿尔伯塔大学机械工程系与剑桥大学进行合作交流、1名本科生申请新加坡南洋理工大学机械和航空工程学院攻读硕士学位。"
+        ],
+        [
+          "鼓励和支持优秀的本科生和研究生学生将来赴国外高水平大学进修，引导其在本科阶段树立高水平科研的意识和创新思维，同时指导他们如何撰写国外大学访学申请书，培养学习能力较强的学生撰写SCI高水平期刊论文。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "科研方向：无线传感器网络(传感器设计、组网通信设计、嵌入式系统开发、深度学习、时间同步)、无线无源传感器、结构健康监测与无损检测（微波系统感知、涡流热成像、压电系统感知）、腐蚀监测与分析、无人系统与人工智能（机器狗、无人车）3个组。"
+        ],
+        [
+          "实验室拥有电化学工作站、集成多通道压电扫查系统、微波感知系统、声发射系统、ECPT热成像仪、网络分析仪、频谱分析仪、高精度同步系统、多通道高精度数据采集系统等实验设备。"
+        ],
+        [
+          "团队一直以一流实验室条件建设、一流学生的培养及一流团队建设为目标，欢迎敢担当、有情怀、主动思考、持续专注青年俊才的交流和加盟，鼓励跨专业有学习能力的学生报考。与美国斯坦福大学、英国剑桥大学、英国纽卡斯尔大学、英国诺桑比亚大学建立了长期的合作关系。可推荐优秀研究生到他们的实验室进行进修联合培养或攻读博士学位。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年4月8日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDOYa5Ja6wRMpupUZIVazfM6P69vqtgdKmzUag7VTe!y",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Zhewd-0B!V0!vaCi2UzaVw==&yxsh=h0hmWxvmvA0=&zydm=8OUccPold9g="
+}

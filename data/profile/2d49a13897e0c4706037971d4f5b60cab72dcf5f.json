@@ -1,0 +1,576 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "赵子博*",
+  "yxsh": "133",
+  "college": "安全科学与工程学院（应急管理学院）",
+  "discipline": "0837 安全科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "赵子博*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "聊城市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "九三学社社员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "Email",
+          "value": "zbzhao@imr.ac.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "单位电话",
+          "value": "13664126402"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0837|安全科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博士"
+        },
+        {
+          "label": "所在学院",
+          "value": "安全科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、航空航天用高性能合金的结构与工艺；2、金属材料的动态力学行为及损伤机理研究；3、新型防护材料的设计开发"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2015.01-2017.09 中国科学院金属研究所 助理研究员"
+        ],
+        [
+          "2017.10-2022.10 中国科学院金属研究所 副研究员"
+        ],
+        [
+          "2022.11-2023.10 中国科学院金属研究所 研究员"
+        ],
+        [
+          "2023.11-今 昱华先进材料研究院 院长"
+        ],
+        [
+          "2023.11-今 宝鸡西工钛合金制品有限公司 总经理"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005.09-2009.07 聊城大学 材料学 学士"
+        ],
+        [
+          "2009.09-2014.12 中国科学院金属研究所 材料学 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2020入选中国科学院青年创新促进会"
+        ],
+        [
+          "2021年获得中国产学研合作创新与促进奖"
+        ],
+        [
+          "2021年获青年优秀学者奖"
+        ],
+        [
+          "2022年获第六届师昌绪青年科技人才基金"
+        ],
+        [
+          "2024年获三秦英才创新创业人才"
+        ],
+        [
+          "2025年获地方领军人才"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "2018年起担任中航工业宏远锻造外聘专家"
+        ],
+        [
+          "2018年担任青海大学科技园创新创业导师"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 2012.01，600℃高温钛合金棒材、锻件研制，国家部委，子课题负责人；"
+        ],
+        [
+          "[2] 2012.10，XX导弹600~700℃短时热强性钛合金研制，国家部委，子课题负责人；"
+        ],
+        [
+          "[3] 2014.09，某发动机离心叶轮用高温钛合金棒材，国家部委，子课题负责人；"
+        ],
+        [
+          "[4] 2016.01，TC17大规格棒材研制及工程化，国家部委，子课题负责人；"
+        ],
+        [
+          "[5] 2017.10，耐热650℃钛合金箔材及宽幅板材工程化研制，国家部委，子课题负责人；"
+        ],
+        [
+          "[6] 2019.01，整体机匣用XX大规格棒材制备技术研究，国家部委，课题负责人；"
+        ],
+        [
+          "[7] 2020.01，高温钛合金中微织构与组织均匀性的关联性研究，中科院，课题负责人；"
+        ],
+        [
+          "[8] 2020.06，某发动机关键材料工艺攻关课题，企业，课题负责人；"
+        ],
+        [
+          "[9] 2020.11，XX高温钛合金精密环轧与形性控制技术，国家部委，课题负责人；"
+        ],
+        [
+          "[10] 2021.01，XX钛合金整体叶盘、离心叶轮制备与应用技术基础，国家部委，项目技术负责人及子课题2负责人；"
+        ],
+        [
+          "[11] 2021，粉体构筑热稳定材料及一体化制造，中科院，课题负责人；"
+        ],
+        [
+          "[12] 2021.06，XX锻件的性能退化抑制研究，中科院，课题负责人；"
+        ],
+        [
+          "[13] 2022.08，钛合金盘坯/棒料研制及高温摩擦性能评价，国家部委，课题负责人。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Z.B. Zhao, Q.J. Wang*, J.R. Liu, R. Yang. Effect of heat treatment on the crystallographic orientation evolution in a near-α titanium alloy Ti60. Acta Mater. 131 (2017)305-314."
+        ],
+        [
+          "[2] Z.B. Zhao, Q.J. Wang*, Q.M. Hu, J.R. Liu, B.B. Yu, R. Yang. Effect of β (110) texture- -intensity on α-variant selection and microstructure morphology during β→α phase transformation in near α titanium alloy. Acta Mater. 126 (2017) 372-382."
+        ],
+        [
+          "[3] Z.B. Zhao, Q.J. Wang*, J.R. Liu, J. Tan, R. Yang. The Evolution of Parent βTexture and Its Effect on the α Variant Selection During Hot Working in Ti60Alloy. MMTA 49(10) (2018) 4937-4946."
+        ],
+        [
+          "[4] Z.B. Zhao, B.H. Zhang, H. Sun, Q.J. Wang, J.R. Liu, R. Yang. Influence of Globularization Process on Local Texture Evolution of a Near-α Titanium Alloy with a Transformed Microstructure, MMTA (2023)."
+        ],
+        [
+          "[5] Z.B. Zhao, B.H. Zhang, Q.J. Wang, H. Sun, J.X. Yang, Y.J. Liu, J.R. Liu, R. Yang. Microtexture Evolution of Titanium Alloy During Hot Deformation: For Better Understanding the Role of Primary α Grains, MMTA (2023)."
+        ],
+        [
+          "[6] Z.B. Zhao, Z. Liu, Q.J. Wang*, J.R. Liu, R. Yang. Analysis of local crystallographic orientation in an annealed Ti60 billet. JMST 35(4) (2019)591-595."
+        ],
+        [
+          "[7] Z.B. Zhao, Q.J. Wang*, J.R. Liu, R. Yang. Characterizations of microstructure and crystallographic orientation in a near-α titanium alloy billet. J. Alloys Compd. 712 (2017) 179-184."
+        ],
+        [
+          "[8] Z.B. Zhao, Q.J. Wang*, H. Wang, J.R. Liu, R. Yang. Determining theorientation of parent [beta] grain from one [alpha] variant in titanium alloys. J. Appl. Crystallogr. 51(4) (2018)1125-1132."
+        ],
+        [
+          "[9] Z.B. Zhao, Q.J. Wang, J.R. Liu. Texture of Ti60 alloy precision bare and its effect on tensile properties [J]. Acta Metallurgica Sinica 2015,51(05):561-568."
+        ],
+        [
+          "[10] Z. Liu, Z.B. Zhao*, J.R. Liu, L. Wang, S.X. Zhu, G. Yang, S.L. Gong, Q.J. Wang, R. Yang. Deformation behaviors of as-built and hot isostatically pressed Ti-6Al-4V alloys fabricated via electron beam rapid manufacturing[J]. 2019, 35(11):2019.04.032."
+        ],
+        [
+          "[11] Z. Liu, Z.B. Zhao*, J.R. Liu, L. Wang, G. Yang, S.L. Gong, Q.J. Wang, R. Yang. Effect of α texture on the tensile deformation behavior of Ti–6Al–4V alloy produced via electron beam rapid manufacturing, Materials Science and Engineering: A 742(2019) 508-516."
+        ],
+        [
+          "[12] Z. Liu, Z.B. Zhao*, J.R. Liu, Q.J. Wang, Z.H. Guo, J. Wang, G. Yang, S.L. Gong. Anisotropy in microstructure and tensile properties of Ti–5Al–5Mo–5V–1Cr–1Fe produced via additive manufacturing[J], Materials Science & Engineering A 798 (2020)140093."
+        ],
+        [
+          "[13] Y.H. Liu, Z.B Zhao*, C.B. Zhang, Q.J. Wang, H. Sun, N. Li. Thermal and mechanical induced texture evolution of inertia friction welding in α + β titanium alloy[J], Materials Letters. 277 (2020)128329."
+        ],
+        [
+          "[14] N. Li, Z.B. Zhao*, S.X. Zhu, T.Y. Zhou, Q.J. Wang, H. Sun, Y.H. Liu, Analysis of the active slip mode during compression of the near-α titanium alloy in the α + β phase-field: Insights from the results of electron backscattered diffraction, Mater. Lett.288 (2021)."
+        ],
+        [
+          "[15] Z. Liu, Z.B. Zhao*, J.R. Liu, Q.J. Wang, Z.H. Guo, Y.D. Zeng, G. Yang, S.L. Gong. Effects of the crystallographic and spatial orientation of α lamellae on the anisotropic in-situ tensile behaviors of additive manufactured Ti–6Al–4V[J], Journal of Alloys and Compounds 850 (2021) 156886."
+        ],
+        [
+          "[16] Z. Liu, Z.B. Zhao*, J.R. Liu, Q.J. Wang, Z.H. Guo, Z.M. Liu, Y.D. Zeng, G. Yang, S.L. Gong. Effects of solution-aging treatments on microstructure features, mechanical properties and damage behaviors of additive manufactured Ti–6Al–4V alloy[J], Materials Science & Engineering A 800 (2021) 140380."
+        ],
+        [
+          "[17] H. Sun, Z.B. Zhao*, Q.J. Wang, T.Y. Zhou, N. Li, Y.H. Liu. Effects of TiB on the variant selection and spheroidization of secondary α phases at different cooling rates in TiB-TC25G composites[J], Intermetallics 133 (2021) 107176."
+        ],
+        [
+          "[18] H. Sun, Z.B. Zhao*, J.X. Yang, Q.J. Wang. Effect of TiB on the local texture of α phases in titanium matrix composites, Journal of Materials Science 57(6) (2022) 4153-4165."
+        ],
+        [
+          "[19] S.T. He, W.D. Zeng, Z.B. Zhao*, J.W. Xu, D.D. Zhou. Analysis of anisotropy mechanism in relation with slip activity in near α titanium alloy pipe after Pilger cold rolling[J], Journal of Alloys and Compounds 909 (2022)164785."
+        ],
+        [
+          "[20] R.C. Jia, W.D. Zeng, Z.B. Zhao*, P.H. Zhang, J.W. Xu, Q.J. Wang. In-situ investigation on the deformation mechanism of duplex microstructure of a near α titanium alloy[J], Journal of Alloys and Compounds 893 (2022) 162184."
+        ],
+        [
+          "[21] B.N. Wang, W.D. Zeng, Z.B. Zhao*, R.C. Jia, J.W. Xu, Q.J. Wang. In-situ investigation on tensile deformation and fracture behaviors of Ti60 alloy rolled sheet with equiaxed microstructure[J], Journal of Alloys and Compounds 923(2022) 166464."
+        ],
+        [
+          "[22] H.B. Tan, Z.B. Zhao*, J.X. Yang, Q.J. Wang, J.R. Liu, S.X. Zhu. Connection Between Local Microstructure Heterogeneity and Local Texture in Deformed Near-α Titanium Alloy[J], Rare Metal Materials and Engineering 51(12) (2022) 4385-4388."
+        ],
+        [
+          "[23] R.C. Jia, W.D. Zeng, Z.B. Zhao*, P.H. Zhang, J.W. Xu, Q.J. Wang. Growth mechanism of αp and interface relationships between αp and αs during cooling of a near α titanium alloy[J], Materials & Design 223(2022)111191."
+        ],
+        [
+          "[24] N. Li, Z.B. Zhao*, H. Sun, T.Y. Zhou, Q.J. Wang, J.X. Yang, Y.H. Liu. Effects of heat treatment on microstructure evolution and mechanical properties of Ti–22Al–24Nb-0.5Mo alloy[J], Materials Science & Engineering A857(2022)144052."
+        ],
+        [
+          "[25] B.N. Wang, W.D. Zeng, Z.B. Zhao*, R.C. Jia, J.W. Xu, Q.J. Wang. Effect of micro-texture and orientation orientation incompatibility on the mechanical properties of Ti60 alloy[J], Materials Science & Engineering A 881 (2023) 145419."
+        ],
+        [
+          "[26] Z. Liu, Y.R. Zhang, L. Bai, L.H. Jiang, Y.J. Liu, Z.B. Zhao*, Q. Zhang, Q.Z. Yang. Effect of lamellar α orientation on the mechanical behavior of Ti-6Al-4V alloy manufactured by electron beam directed energy deposition[J], Materials Science & Engineering A 885 (2023) 145559."
+        ],
+        [
+          "[27] R.C. Jia, W.D. Zeng, Z.B. Zhao*, B.N. Wang, J.W. Xu, Q.J. Wang. In situ EBSD/HR-DIC-based investigation on anisotropy mechanism of a near α titanium plate with strong transverse texture[J], Materials Science & Engineering A, 867 (2023) 144743."
+        ],
+        [
+          "[28] B.H. Zhang, Z.B. Zhao*, Q.J. Wang, J.R. Liu, R. Yang. The effect of deformation temperature on the microstructure and crystallographic orientation evolution of Ti60 alloy after annealing[J], Materials Science & Engineering A 880 (2023) 145360."
+        ],
+        [
+          "[29] B.N. Wang, W.D. Zeng, Z.B. Zhao*, R.C. Jia. Crack initiation mechanisms of micro-textured Ti60 alloys with different dwell sensitivities subjected to fatigue and dwell fatigue loading. International Journal of Plasticity, 177 (2024) 103986."
+        ],
+        [
+          "[30] R.C. Jia, W.D. Zeng, Z.B. Zhao*. Crack nucleation and dislocation activities in titanium alloys with the strong transverse texture: Insights for enhancing dwell fatigue resistance, International Journal of Plasticity. 175 (2024) 103938."
+        ],
+        [
+          "[31] Y.H. Liu, H. Sun, Z.B Zhao*, N. Li, J.X. Yang, Q.J. Wang. The microstructural morphology of transformed α induced by <111> β fiber texture in a dissimilar inertia friction weld between near-α and α+β[J], Journal of Materials Research and Technology 29(2024) 3185-3191."
+        ],
+        [
+          "[32] T.Y. Zhao, J.X. Yang, N. Li, Z.B. Zhao*, et al. Martensite decomposition under thermal-mechanical coupling conditions to fabricate an ultrafine-grained Ti6Al4Mo4Zr1W0.2Si alloy[J], Journal of Materials Science & Technology 168(2024)157-168."
+        ],
+        [
+          "[33] Y.H. Liu, Z.B. Zhao*, Q.J. Wang, J.X. Yang, Y.J. Liu, J.R. Liu, R. Yang. An Orientation Relationship Between Parent Grains and Its Application to Variant Selection of Transformed α in Titanium Alloys[J], Metallurgical and Materials Transactions A. 56A (2025)801-804."
+        ],
+        [
+          "[34] Z. Liu, Z.B. Zhao*, J.R. Liu, Q.J. Wang, R. Yang. Distinct dendritic α phase emerging on the surface of primary α phase in a compressed near-α titanium alloy, Journal of Materials Science & Technology 34.04 (2018) 666-669."
+        ],
+        [
+          "[35] Y.H. Liu, Z.B. Zhao*, C.B. Zhang, Q.J. Wang, H. Sun, N. Li. Corrigendum to ‘Characterization of the microstructure and the texture of inertia friction welding in TC25G titanium alloy’, Materials Letters 300(2021) 130052."
+        ],
+        [
+          "[36] D.L. Gong, D. Li, Y.X. Zhang, K.Y. Chen, C.Q. Lu, W.J. Wang, Z.B. Zhao, Y.J. Liu, H.L. Wang, R. Yang, Y.L. Hao. Overcoming the strength-ductility trade-off via a decomposition-induced dual-phase microstructure in a Ti-Nb-based alloy[J], Materials Science & Engineering A 926 (2025) 147953."
+        ],
+        [
+          "[37] Y.H. Liu, H. Sun, Z.B. Zhao, J.X. Yang, N. Li, Q.J. Wang. Microstructure features of transformed α induced by β texture in electron beam welded joint of TC25G titanium alloy, Materials Letters 351 (2023) 135109."
+        ],
+        [
+          "[38] B.H. Zhang, Y. Yang, Z.B. Zhao, K. Zhang, S.W. Xin, S.Y. Zhang, H. Wang, Q.J. Wang, A.J. Huang, L.C. Zhang. Lenticular twinning within α’ martensite in Ti-6Al-4V at early deformation stage, Materialia 30(2023)101838."
+        ],
+        [
+          "[39] Z.C. Meng, J.H. Zhang, D. Li, H. Guo, H. Wang, D.S. Xu, Z.B. Zhao, Q.J. Wang, R. Yang. Formation mechanism of three-fold {101-1} α twins during β to α phase transformation in titanium, Journal of Materials Science & Technology 194 (2024) 138-141."
+        ],
+        [
+          "[40] D.J. Yu, D.S. Xu, H. Wang, Z.B. Zhao, G.Z. Wei, R. Yang. Refining constitutive relation by integration of finite element simulations and Gleeble experiments, Journal of Materials Science & Technology 35 (2019) 1039-1043."
+        ],
+        [
+          "[41] B.N. Wang, W.D. Zeng, Z.B. Zhao, R.C. Jia, J.W. Xu, Q.J. Wang. Near-α titanium alloy dwell load-induced deformation twinning to coordinate the deformation mechanism associated with crack initiation, International Journal of Plasticity 182(2024)104116."
+        ],
+        [
+          "[42] W.Y. Li, J.R. Liu, Z.Y. Chen, Z.B. Zhao, Q.J. Wang. Effect of Microstructure and Texture on Room Temperature Strength of Ti60 Ti-Alloy Plate[J]. Chinese Journal of Materials Research, 2018, 32:455-463."
+        ],
+        [
+          "[43] B.B. Yu, Z.Y. Chen, Z.B. Zhao, J.R. Liu, Q.J. Wang. Microstructure and mechanical properties of electron beam weldment of titanium alloy TC17 [J]. Acta Metallurgica Sinica (English Letters) 2016,52(07):831-841."
+        ],
+        [
+          "[44] Z. Liu, J.R. Liu, Z.B. Zhao, L. Wang, Q.J. Wang, R. Yang. Microstructure and Tensile Property of TC4 Alloy Produced via Electron Beam Rapid Manufacturing [J]. Acta Metallurgica Sinica (English Letters) 2019,55(06):692-700."
+        ],
+        [
+          "[45] S.T. He, W.D. Zeng, Z.B. Zhao, J.W. Xu. Calculation of the CRSS Ratios of Ti80 Alloy and its Application in Accurate Simulation of Texture in Pilger Cold Rolling[J]. SSRN Electronic Journal 31(2023)821-832."
+        ],
+        [
+          "[46] J. Zang, H. Sun, B.H. Zhang, Z.B. Zhao, J.R. Liu. Influence of laser treatment on the microstructural evolution and performance of Ti65 alloy[J]. Journal of Materials Research and Technology 30(2024):9028-9036."
+        ],
+        [
+          "[47] J.J Cui, B.K. Li, Z.G. Liu, Y.G. Xiong, F.S. Qi, Z.B. Zhao, S.X. Zhu. Numerical Investigation of Grain Structure Under the Rotating Arc Based on Cellular Automata-Finite Element Method During Vacuum Arc Remelting Process[J]. Metallurgical and Materials Transactions B, 2023, 54(2):661-672."
+        ],
+        [
+          "[48] G.Q. Wang, Z.B. Zhao, B.B. Yu, et al. Effect of Base Material on Microstructure and Texture Evolution of a Ti–6Al–4V Electron-Beam Welded Joint[J]. Acta Metallurgica Sinica (English Letters) 2017, 30(005):499-504."
+        ],
+        [
+          "[49] 王国强, 赵子博, 于冰冰, 等. 热处理工艺对Ti6246钛合金组织与力学性能的影响[J]. 材料研究学报, 2017, 31(05): 352-358."
+        ],
+        [
+          "Wang G. Q., Zhao Z. B., Yu B. B., et al. Effect of heat treatment process on microstructure and mechanical properties of Ti6246 titanium alloy[J]. Chinese Journal of Materials Research, 2017, 31(05): 352-358."
+        ],
+        [
+          "[50] 李文渊, 刘建荣, 陈志勇, 赵子博, 等. Ti60合金板材的室温强度与其显微组织和织构的关系[J]. 材料研究学报, 2018, 32(06): 455-463."
+        ],
+        [
+          "Li W. Y., Liu J. R., Chen Z. Y., Zhao Z. B., et al. Relationship between room-temperature strength and microstructure/texture of Ti60 alloy sheet[J]. Chinese Journal of Materials Research, 2018, 32(06): 455-463."
+        ],
+        [
+          "[51] 赵子博, 王国强, 杨晓龙, 等. Ti-6246中α相转变织构的形成机制[J]. 材料研究学报, 2017, 31(10): 796-800."
+        ],
+        [
+          "Zhao Z. B., Wang G. Q., Yang X. L., et al. Formation mechanism of α-phase transformation texture in Ti-6246 alloy[J]. Chinese Journal of Materials Research, 2017, 31(10): 796-800."
+        ],
+        [
+          "[52] 张潇, 陈立佳, 赵子博, 等. 冷却方式对BT25y钛合金显微组织和拉伸性能的影响[J]. 稀有金属材料与工程, 2018, 47(01): 321-325."
+        ],
+        [
+          "Zhang X., Chen L. J., Zhao Z. B., et al. Effect of cooling method on microstructure and tensile properties of BT25y titanium alloy[J]. Rare Metal Materials and Engineering, 2018, 47(01): 321-325."
+        ],
+        [
+          "[53] 赵子博, 葛敬鲁, 陈志勇, 等. Ti-55钛合金板材的超塑性变形行为[J]. 中国有色金属学报, 2010, 20(S1): 847-851."
+        ],
+        [
+          "Zhao Z. B., Ge J. L., Chen Z. Y., et al. Superplastic deformation behavior of Ti-55 titanium alloy sheet[J]. The Chinese Journal of Nonferrous Metals, 2010, 20(S1): 847-851."
+        ],
+        [
+          "[54] 孙昊, 刘征, 赵子博, 等. 热处理工艺对Ti60合金持久性能的影响[J]. 钛工业进展, 2020, 37(01): 22-26."
+        ],
+        [
+          "Sun H., Liu Z., Zhao Z. B., et al. Effect of heat treatment process on stress rupture properties of Ti60 alloy[J]. Titanium Industry Progress, 2020, 37(01): 22-26."
+        ],
+        [
+          "[55] 唐军, 秦卫东, 王清江, 赵子博, 等. TC25G钛合金整体叶盘锻件的组织和力学性能研究[J]. 热加工工艺, 2019, 48(01): 39-42."
+        ],
+        [
+          "Tang J., Qin W. D., Wang Q. J., Zhao Z. B., et al. Study on microstructure and mechanical properties of TC25G titanium alloy integral blisk forging[J]. Hot Working Technology, 2019, 48(01): 39-42."
+        ],
+        [
+          "[56] 张少平, 郭会明, 赵子博, 等. 高温热暴露对Ti60钛合金高周疲劳性能的影响[J]. 材料热处理学报, 2024, 45(07): 69-78."
+        ],
+        [
+          "Zhang S. P., Guo H. M., Zhao Z. B., et al. Effect of high-temperature thermal exposure on high-cycle fatigue properties of Ti60 titanium alloy[J]. Journal of Materials Heat Treatment, 2024, 45(07): 69-78."
+        ],
+        [
+          "[57] 岳旭, 张明玉, 杨嘉珞, 赵子博, 等. 热处理工艺对亚稳定β型钛合金组织与拉伸性能的影响[J]. 金属热处理, 2023, 48(07): 187-192."
+        ],
+        [
+          "Yue X., Zhang M. Y., Yang J. L., Zhao Z. B., et al. Effect of heat treatment process on microstructure and tensile properties of metastable β titanium alloy[J]. Heat Treatment of Metals, 2023, 48(07): 187-192."
+        ],
+        [
+          "[58] 谭海兵, 臧健, 梁弼宁, 刘建荣, 赵子博, 等. 中温热处理对Ti65合金淬火组织及室温拉伸性能的影响[J]. 材料研究学报, 2023, 37(12): 881-888."
+        ],
+        [
+          "Tan H. B., Zang J., Liang B. N., Liu J. R., Zhao Z. B., et al. Effect of intermediate-temperature heat treatment on quenched microstructure and room-temperature tensile properties of Ti65 alloy[J]. Chinese Journal of Materials Research, 2023, 37(12): 881-888."
+        ],
+        [
+          "[59] 夏春林, 叶俊青, 叶康源, 李文渊, 赵子博, 等. Ti150合金离心叶轮锻件工艺优化[J]. 精密成形工程, 2022, 14(06): 86-92."
+        ],
+        [
+          "Xia C. L., Ye J. Q., Ye K. Y., Li W. Y., Zhao Z. B., et al. Process optimization of Ti150 alloy centrifugal impeller forging[J]. Journal of Netshape Forming Engineering, 2022, 14(06): 86-92."
+        ],
+        [
+          "[60] 陈明, 叶俊青, 曾卫东, 雷临苹, 赵子博, 等. TC17合金β锻管形件近等温挤压成形工艺研究[J]. 精密成形工程, 2022, 14(06): 20-27."
+        ],
+        [
+          "Chen M., Ye J. Q., Zeng W. D., Lei L. P., Zhao Z. B., et al. Near-isothermal extrusion forming process of TC17 alloy β-forged tubular component[J]. Journal of Netshape Forming Engineering, 2022, 14(06): 20-27."
+        ],
+        [
+          "[61] 赵子博, 王清江, 刘建荣, 等. Ti60钛合金的热压缩变形行为[J]. 中国有色金属学报, 2013."
+        ],
+        [
+          "Zhao Z. B., Wang Q. J., Liu J. R., et al. Hot compression deformation behavior of Ti60 titanium alloy[J]. The Chinese Journal of Nonferrous Metals, 2013."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《航空航天概论》"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 赵子博, 王清江, 刘建荣, 一种500~600 ℃用高强钛合金及其加工方法, 中国, CN112195363B, 授权, 2020-08-29."
+        ],
+        [
+          "[2] 赵子博, 王清江, 孙昊, 一种700~800 ℃用高强钛合金的制备方法, 中国, CN114606408B, 授权, 2023-07-25."
+        ],
+        [
+          "[3] 赵子博, 杨九旭, 李文渊, 王清江, 一种TC11钛合金铸件的热处理工艺, 中国, CN114790533B, 授权, 2022-04-09."
+        ],
+        [
+          "[4] 赵子博, 王清江, 刘建荣, 一种TC25G钛合金锻件的热加工工艺, 中国, CN111235506B, 授权, 2020-02-15."
+        ],
+        [
+          "[5] 赵子博, 杨九旭, 李文渊, 王清江, 一种TC25G钛合金铸件的热处理工艺, 中国, CN114774816B, 授权, 2023-07-21."
+        ],
+        [
+          "[6] 杨九旭, 李文渊, 赵子博, 王清江, 一种TC25合金铸件的热处理工艺, 中国, CN114703395B, 授权, 2023-05-12."
+        ],
+        [
+          "[7] 赵子博, 王清江, 一种Ti2AlNb基合金锻件的制备工艺, 中国, CN112247043B, 授权, 2023-04-12."
+        ],
+        [
+          "[8] 赵子博, 王清江, 一种Ti2AlNb基合金环件的制备工艺, 中国, CN112207220B, 授权, 2021-07-02."
+        ],
+        [
+          "[9] 赵子博, 王清江, 刘建, 李文渊, 一种Ti60合金铸件的热处理工艺, 中国, CN114703435B, 授权, 2022-04-11."
+        ],
+        [
+          "[10] 赵子博, 王清江, 刘巧沐, 朱绍祥, 刘建荣, 张博华, 杨久旭, 陈志勇, 孙昊, 李文渊, 一种Ti175合金转子叶片及其制备方法, 中国, CN115288803B, 授权, 2025-04-08."
+        ],
+        [
+          "[11] 赵子博, 杨久旭, 孙昊, 王清江, 刘建, 一种提高厚截面或变截面TC25G合金锻件性能稳定性的热处理工艺, 中国, CN114836702B, 授权, 2023-05-12."
+        ],
+        [
+          "[12] 赵子博, 孙昊, 王清江, 一种双钛组织钛基复合材料的加工制造方法, 中国, CN113862499B, 授权, 2022-10-11."
+        ],
+        [
+          "[13] 赵子博, 刘玉敬, 信云鹏, 谭海兵, 吴子舒, 李峰博, 赵小东, 吴玉常, 李楠, 一种高品质TC4钛合金大规格棒材制备装置及方法, 中国, CN118617184A, 授权, 2024-09-10."
+        ],
+        [
+          "[14] 赵子博, 刘玉敬, 信云鹏, 谭海兵, 吴子舒, 李峰博, 李鹏, 赵小东, 吴玉常, 李楠, TC11高温钛合金大规格棒材的制备方法, 中国, CN118600279A, 授权, 2024-09-06."
+        ],
+        [
+          "[15] 赵子博, 信云鹏, 谭海兵, 刘玉敬, 吴子舒, 李峰博, 李鹏, 赵小东, 吴玉常, 李楠, 550 ℃～650 ℃用高温钛合金整体叶盘锻件及其热加工工艺, 中国, CN118268490A, 授权, 2024-07-02."
+        ],
+        [
+          "[16] 赵子博, 杨久旭, 张博华, 王清江, 刘建, 一种提高厚截面或变截面Ti60合金锻件性能稳定性的热处理工艺, 中国, CN114959527A, 授权, 2022-08-30."
+        ],
+        [
+          "[17] 赵子博, 杨久旭, 王清江, 刘建, 一种提高厚截面或变截面TC11合金锻件性能稳定性的热处理工艺, 中国, CN114959528A, 授权, 2022-08-30."
+        ],
+        [
+          "[18] 赵子博, 刘远宏, 王清江, 一种预测钛合金晶界处子相变体选择难易程度的方法, 中国, CN113884521A, 授权, 2022-01-04."
+        ],
+        [
+          "[19] 赵子博, 王清江, 刘远宏, 一种钛合金原始β晶粒晶体取向的确定方法, 中国, CN113884522A, 授权, 2022-01-04."
+        ],
+        [
+          "[20] 赵子博, 刘远宏, 王清江, 一种通过钛合金β母相晶体取向预测α子相形貌的方法, 中国, CN113889195A, 授权, 2022-01-04."
+        ],
+        [
+          "[21] 赵子博, 刘远宏, 王清江, 一种多晶材料中晶粒取向关系的运算方法, 中国, CN113889200A, 授权, 2022-01-04."
+        ],
+        [
+          "[22] 赵子博, 孙昊, 王清江, 一种新型双态组织钛基复合材料的加工制造方法, 中国, CN113862499A, 授权, 2021-12-31."
+        ],
+        [
+          "[23] 赵子博, 熊威, 刘玉敬, 吴子舒, 李峰博, 李鹏, 赵小东, 吴玉常, 李楠, 一种用于高温合金的玻璃防护润滑剂及其制备方法和应用, 中国, CN118440760B, 授权, 2025-04-15."
+        ],
+        [
+          "[24] 赵子博, 李峰博, 吴子舒, 李鹏, 赵小东, 吴玉常, 张帅, 房杰超, 何英杰, 岳超, 一种钛合金零件加工辅助装置, 中国, CN221792167U, 授权, 2024-10-01."
+        ],
+        [
+          "[25] 赵子博, 李峰博, 吴子舒, 李鹏, 赵小东, 吴玉常, 张帅, 房杰超, 何英杰, 岳超, 一种用于钛合金单面锻造夹具装置, 中国, CN221983816U, 授权, 2024-11-12."
+        ],
+        [
+          "[26] 赵子博, 刘玉敬, 李峰博, 吴子舒, 李鹏, 赵小东, 吴玉常, 张帅, 房杰超, 何英杰, 岳超, 一种用于钛合金生产的切割设备, 中国, CN222094839U, 授权, 2024-12-03."
+        ],
+        [
+          "[27] 王清江, 赵子博, 一种高断裂韧性, 低各向异性Ti2AlNb小内径环件的制造方法, 中国, CN115404422B, 授权, 2023-05-12."
+        ],
+        [
+          "[28] 赵子博, 王清江, 一种高断裂韧性Ti2AlNb基合金锻件的制备工艺, 中国, CN114790524B, 授权, 2023-11-10."
+        ],
+        [
+          "[29] 赵子博, 王清江, 一种高均匀低损耗Ti2AlNb基合金大规格棒材的制备工艺, 中国, CN114833285B, 授权, 2024-03-22."
+        ],
+        [
+          "[30] 赵子博, 王清江, 刘建荣, 一种提高Ti2A1Nb基合金持久和蠕变性能的热处理工艺, 中国, CN112063945B, 授权, 2021-12-10."
+        ],
+        [
+          "[31] 赵子博, 王清江, 杨久旭, 朱绍祥, 孙昊, 张博华, 刘建荣, 陈志勇, 王磊, 李文渊, 一种热强性高温钛合金及其热加工方法, 中国, CN115261671B, 授权, 2023-12-29."
+        ],
+        [
+          "[32] 赵子博, 王清江, 孙昊, 一种700～800 ℃用高强钛合金的制备方法, 中国, CN114606408B, 授权, 2023-07-25."
+        ],
+        [
+          "[33] 赵子博, 杨久旭, 王清江, 孙昊, 刘建荣, 陈志勇, 朱绍祥, 李文渊, 王磊, 刘建, 一种高均匀性600 ℃用高温钛合金大尺寸细晶整体叶盘的制备工艺, 中国, CN115488276A, 授权, 2022-12-20."
+        ],
+        [
+          "[34] 赵子博, 杨久旭, 王清江, 孙昊, 张博华, 刘建荣, 陈志勇, 朱绍祥, 李文渊, 王磊, 刘建, 一种高均匀性TC25G高温钛合金大尺寸细晶整体叶盘的制备工艺, 中国, CN115338353A, 授权, 2022-11-15."
+        ],
+        [
+          "[35] 赵子博, 王清江, 刘建荣, 一种高温, 高强钛合金及其加工方法, 中国, CN112195364A, 授权, 2021-01-08."
+        ],
+        [
+          "[36] 赵子博, 刘远宏, 熊威, 王清江, 杨久旭, 一种钛合金相变取向差可视化的方法, 中国, CN115547432A, 授权, 2022-12-30."
+        ],
+        [
+          "[37] 赵子博, 王清江, 刘建荣, 一种高强, 高韧性TC25G钛合金环件的制备工艺, 中国, CN111235505B, 授权, 2022-02-18."
+        ],
+        [
+          "[38] 赵子博, 王清江, 刘建荣, 一种高蠕变抗力, 高断裂韧性TC25G钛合金锻件的制备工艺, 中国, CN111390081B, 授权, 2022-08-09."
+        ],
+        [
+          "[39] 赵子博, 孙昊, 王清江, 一种双态组织钛基复合材料的加工制造方法, 中国, CN113862499B, 授权, 2022-10-11."
+        ],
+        [
+          "[40] 赵子博, 杨九旭, 孙昊, 王清江, 刘建, 一种提高厚截面或变截面TC25G合金锻件性能的热处理工艺, 中国, CN114836702B, 授权, 2023-05-12."
+        ],
+        [
+          "[41] 赵子博, 王清江, 刘建荣, 一种网篮组织钛合金大规格环件的制造方法, 中国, CN111318581B, 授权, 2021-12-10."
+        ],
+        [
+          "[42] 赵子博, 孙昊, 王清江, 一种新型双态组织高强韧高温钛合金的加工制造方法, 中国, CN113862512B, 授权, 2022-10-11."
+        ],
+        [
+          "[43] 赵子博, 王清江, 李文渊, 朱绍祥, 王磊, 一种用于700~750 ℃的短纤维增强高温钛合金棒材的制备方法, 中国, CN111020414B, 授权, 2021-11-09."
+        ],
+        [
+          "赵子博, 李文渊, 刘建, 王清江, 刘建荣, 一种用于改善Ti65合金铸件组织的热处理工艺, 中国, CN114774818B, 授权, 2023-05-12."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年7月28日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KL5ymfrGXvKkaQW8GUCfyU-7yG6kONu1oWwRh7RCXdfB",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Oujpisk7ANno11oegidpow==&yxsh=CI6NskFnyVQ=&zydm=8NratLj9loI="
+}

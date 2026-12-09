@@ -1,0 +1,255 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "黄波",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "黄波"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1980年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖南醴陵市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "huangbo@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://huang-njust.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "硕士、博士：人工智能，智能搜索与调度，深度强化学习，Transformer大模型，遥感目标检测，Petri网建模分析，半导体与智能制造，多机器人系统"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0835|软件工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "人工智能，智能搜索与调度，深度强化学习，Transformer大模型，遥感目标检测，Petri网建模分析，半导体与智能制造，多机器人系统"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1998-2002，南京理工大学计算机系计算机应用专业，本科"
+        ],
+        [
+          "2002-2006 ，南京理工大学计算机学院，博士"
+        ],
+        [
+          "2013，赴美国密苏里大学做访问教授"
+        ],
+        [
+          "2014-2015，在美国新泽西理工学院进行合作研究"
+        ],
+        [
+          "2019-2020，在美国新泽西理工学院进行合作研究"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "学术讲座"
+        ],
+        [
+          "时间",
+          "特邀讲座名称",
+          "合作院校与机构"
+        ],
+        [
+          "2015年6月",
+          "“Fast Synthesis of Optimal Supervisors for FMSs”学术报告",
+          "IEEE Northern Jersey Section"
+        ],
+        [
+          "2018年3月",
+          "“Symbolically Scheduling of FMS with Petri nets”学术报告",
+          "暨南大学"
+        ],
+        [
+          "2020年11月",
+          "“Scheduling and Control of Resource Allocation Systems”学术报告",
+          "IEEE Northern Jersey Section"
+        ],
+        [
+          "2022年4月",
+          "“Petri网技术及其在高效路由算法中的应用”学术报告",
+          "华为，数通研究部"
+        ],
+        [
+          "2022年12月",
+          "“基于可达图的资源分配系统死锁避免与调度优化” 学术报告",
+          "华侨大学"
+        ],
+        [
+          "社会任职"
+        ],
+        [
+          "时间",
+          "担任职务"
+        ],
+        [
+          "2017, 2018, 2023",
+          "IEEE SMC、IEEE ICNSC分会主席"
+        ],
+        [
+          "2018",
+          "智利国家科学与技术研究基金项目(CONICYT)国际评委"
+        ],
+        [
+          "2022-",
+          "Frontiers in Control Engineering编委"
+        ],
+        [
+          "2022-",
+          "Frontiers in Manufacturing Technology编委"
+        ],
+        [
+          "国家自然科学基金函评专家"
+        ],
+        [
+          "Automatica, T-SMC, T-II, T-IE, T-ITS, T-ASE, 自动化学报中英文版，控制理论与应用等评审专家"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "在Wiley出版英文专著一部《Supervisory Control and Scheduling of Resource Allocation Systems》。保存"
+        ],
+        [
+          "在ACM顶级期刊《ACM Computing Surveys》, IFAC会刊《Automatica》, IEEE汇刊《T-SMC》、《T-II》、《T-ASE》、《T-CST》以及《IJPR》, 《CIE》, 《IJAMT》, 《自动化学报英文版》, 《自动化学报中文版》等发表论文70余篇，申请和授权国家发明专利16项。"
+        ],
+        [
+          "先后开展国家自然科学基金项目、江苏省科技成果转化专项资金项目、江苏省科技支撑项目等多项课题。"
+        ],
+        [
+          "个人英文主页 (Bio sketch)：https://huang-njust.github.io/"
+        ],
+        [
+          "已毕业研究生去向：华为，中兴，思杰，腾讯，远景智能，科大讯飞，中科院，南京大学，中国建设银行，中国联通，深圳农业商业银行"
+        ],
+        [
+          "招收博士生与硕士生"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "学术专著:"
+        ],
+        [
+          "Bo Huang, MengChu Zhou. Supervisory Control and Scheduling of Resource Allocation保存 Systems. IEEE-Wiley, 2020 (ISBN-13: 978-1119619680)."
+        ],
+        [
+          "Selected Papers:"
+        ],
+        [
+          "[c15] ZhuTao Yao, Bo Huang*, JianYong Lv, XiaoYu Lu. Scheduling of Robotic Cellular Manufacturing Systems with Timed Petri Nets and Reinforcement Learning. IROS 2024, Abu Dhabi, UAE, Oct 14-18, 2024\n[j47] JY Lv, B. Huang*. A Petri-Net-based Anytime A* Search for Scheduling Resource Allocation Systems. IEEE Transactions on Industrial Informatics, Feb. 2024, 20(2): 2865-2872.\n[j46] Bo Huang, MengChu Zhou, XiaoYu Sean Lu, and Abdullah Abusorrah. Scheduling of Resource Allocation Systems with Timed Petri Nets: A Survey. ACM Computing Surveys, Feb. 2023, 55(11): 1-27.\n[c14] ChuanYang Ren, XiaoYu Lu, NanXiang Li, JianYong Lv, Bo Huang*. A Hybrid Heuristic Scheduling Method for FMSs Based on Timed Petri Nets. ASCMSE 2023, Kaifeng China, May 26-28, 2023. (Excellent Papers Award)\n[j45] FengLian Yuan, QingLing Zhao, Bo Huang*, ChunRong Pan. Scheduling of Time-Constrained Single-Arm Cluster Tools with Purge Operations in Wafer Fabrications (晶圆制造). Journal of Systems Architecture. 2023, 134, 102788.\n[j44] 袁凤连, 黄波*, 王际鹏, 潘春荣. 基于Petri网的(半导体晶圆制造)组合设备建模与调度综述. 自动化学报, 2023, 49(5): 929-948.\n[j43] Bo Huang, MengChu Zhou. Symbolic Scheduling of Robotic Cellular Manufacturing Systems with Timed Petri Nets. IEEE Transactions on Control Systems Technology, 2022, 30(5): 1876-1887.\n[j42] Bo Huang, MengChu Zhou, Abdullah Abusorrah, Khaled Sedraoui. Scheduling Robotic Cellular Manufacturing Systems with Timed Petri Net, A* Search and Admissible Heuristic Function. IEEE Transactions on Automation Science and Engineering, 2022, 19(1): 243-250.\n[j41] Bo Huang, MengChu Zhou, Cong Wang, Abdullah Abusorrah, Yusuf Al-Turki. Deadlock-free Supervisor Design for Robotic Manufacturing Cells with Uncontrollable and Unobservable Events. IEEE/CAA Journal of Automatica Sinica, 2021, 8(3): 597-605.\n[j40] Chong Yu, Bo Huang*, JianGen Hao. Multiobjective Heuristic Scheduling of Automated Manufacturing Systems based on Petri Nets. International Journal of Machine Learning and Computing, 2021, 11(2): 176-181.\n[j39] Bo Huang, et. al. Supervisor Synthesis for FMS based on Critical Activity Places. IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2019, 49(5): 881-890.\n[j38] Bo Huang, MengChu Zhou, PeiYun Zhang, Jian Yang. Speedup Techniques for Multiobjective Integer Programs in Designing Optimal and Structurally Simple Supervisors of AMS. IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2018, 48(1): 77-88.\n[j35] Bo Huang, MengChu Zhou, GongXuan Zhang. Synthesis of Petri net supervisors for FMS via redundant constraint elimination. Automatica, 2015, 61: 156-163. (JCR Top Journal)\n[j34] Bo Huang, MengChu Zhou, GongXuan Zhang, Ahmed Chiheb Ammari, Ahmed Alabdulwahab, Ayman G. Fayoumi. Lexicographic multiobjective integer programming for optimal and structurally minimal Petri net supervisors of automated manufacturing systems. IEEE Transactions on Systems, Man, and Cybernetics: Systems. 2015, 45(11): 1459-1470.\n[j33] Bo Huang,Hang Zhu, GongXuan Zhang, XianLing Lu. On Further Reduction of Constraints in Nonpure Petri Net Supervisors for Optimal Deadlock Control of Flexible Manufacturing Systems. IEEE Transactions on Systems, Man, and Cybernetics: Systems, March 2015, 45(3): 542-543.\n[j32] Bo Huang, RongXi Jiang, GongXuan Zhang. Search strategy for scheduling flexible manufacturing systems simultaneously using admissible heuristic functions and nonadmissible heuristic functions. Computers and Industrial Engineering, May 2014, 71: 21-26.\n[j31] Bo Huang, RongXi Jiang, GongXuan Zhang. Comments on Heuristic search for scheduling flexible manufacturing systems using lower bound reachability matrix. Computers and Industrial Engineering, Jan. 2014, 67: 235-236.\n[j30] Bo Huang, RongXi Jiang, GongXuan Zhang. Heuristic search for scheduling flexible manufacturing systems using multiple heuristic functions. Modern Advances in Applied Intelligence. Springer International Publishing, June 2014: 178-187.\n[j25] Bo Huang, XingXi Shi, Nan Xu. Scheduling FMS with alternative routings using Petri nets and near admissible heuristic search. International Journal of Advanced Manufacturing Technology, December 2012, 63(9): 1131-1136.\n[j19] Bo Huang, Yu Sun, YaMin Sun, ChunXia Zhao. A hybrid heuristic search algorithm for scheduling FMS based on Petri net model, International Journal of Advanced Manufacturing Technology, June 2010, 48(9-12): 925-933.\n[j12] Bo Huang, Yu Sun, YaMin Sun. Scheduling of flexible manufacturing systems based on Petri nets and hybrid heuristic search. International Journal of Production Research, August 2008, 46(16): 4553-4565."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年7月5日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KATGiWWYrzRjfzqCSB!1RnVd9tf6NRWJjj8KmyqfBE1u",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=hH2ZeddNxTjE5K8tTTZjoQ==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

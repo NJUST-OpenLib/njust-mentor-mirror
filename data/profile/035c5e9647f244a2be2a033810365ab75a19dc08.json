@@ -1,0 +1,210 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "秦绪功",
+  "yxsh": "127",
+  "college": "网络空间安全学院",
+  "discipline": "0839 网络空间安全",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "秦绪功"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年4月"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "qinxugong@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "网络空间安全学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "多媒体内容安全、人工智能安全"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.08至今，南京理工大学，网络空间安全学院，讲师"
+        ],
+        [
+          "2021.07-2022.06，百度，视觉技术部，研究实习生"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2017.09-2022.06，中国科学院信息工程研究所，网络空间安全，博士"
+        ],
+        [
+          "2014.09-2017.01， 哈尔滨工业大学，控制工程，硕士"
+        ],
+        [
+          "2009.09-2013.07，哈尔滨工业大学，自动化，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国科学院大学 优秀毕业生 2022"
+        ],
+        [
+          "北京市高等普通学校 优秀毕业生 2022"
+        ],
+        [
+          "中国科学院信息工程研究所 所长优秀奖 2020"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "长期担任CVPR/ICCV/ECCVACM MM/ICML/NeurIPS/ICLR/AAAI/TIP/TMM/TCSVT/PR等会议期刊审稿人"
+        ],
+        [
+          "CSIG文档图像分析与识别专委会 委员"
+        ],
+        [
+          "CSIG多媒体专委会 委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金-青年科学基金项目（C类），62606232，2027.01-2029-12，主持"
+        ],
+        [
+          "2. 江苏省基础研究计划-青年基金项目，BK20251441，2025.09-2028.08，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Xugong Qin, Peng Zhang, Jun Jie Ou Yang, Gangyan Zeng, Yubo Li, Yuanyuan Wang, Wanqian Zhang, Pengwen Dai: CLIP is Almost All You Need: Towards Parameter-Efficient Scene Text Retrieval without OCR. CVPR 2025: 24873-24883 (CCF-A)"
+        ],
+        [
+          "[2] Hao Guo, Xugong Qin*, Jun Jie Ou Yang, Peng Zhang, Gangyan Zeng, Yubo Li, Hailun Lin: Towards Natural Language-Based Document Image Retrieval: New Dataset and Benchmark. CVPR 2025: 29722-29732 (CCF-A)"
+        ],
+        [
+          "[3] Yubo Li, Xugong Qin, Peng Zhang, Hailun Lin, Gangyan Zeng, Kexin Zhang: Towards Training-Free Scene Text Editing. CVPR 2026 (CCF-A)"
+        ],
+        [
+          "[4] Xugong Qin, Pengyuan Lyu, Chengquan Zhang, Yu Zhou, Kun Yao, Peng Zhang, Hailun Lin, Weiping Wang: Towards Robust Real-Time Scene Text Detection: From Semantic to Instance Representation Learning. ACM Multimedia 2023: 2025-2034 (CCF-A)"
+        ],
+        [
+          "[5] Xugong Qin, Yu Zhou, Youhui Guo, Dayan Wu, Zhihong Tian, Ning Jiang, Hongbin Wang, Weiping Wang: Mask is All You Need: Rethinking Mask R-CNN for Dense and Arbitrary-Shaped Scene Text Detection. ACM Multimedia 2021: 414-423 (CCF-A)"
+        ],
+        [
+          "[6] Peng Zhang, Yuanyuan Wang, Xugong Qin*, Jiahan Chen, Gangyan Zeng, Xiaoyu Lu, Kexin Zhang, Pengwen Dai, Xizhao Luo: HRU: Harmonizing Reading and Understanding for Parameter-Efficient Scene-Text Aware Cross-Modal Retrieval. ACM Multimedia 2026: 14626-14635 (CCF-A)"
+        ],
+        [
+          "[7] Pengwen Dai, Xiaomeng Wen, Feiyang He, Xiaoru Cai, Xugong Qin*, Sanyi Zhang: End-to-end Multi-face Forgery Detection via Progressively Explicit Queries. ACM Trans. Multim. Comput. Commun. Appl. 22(10): 285:1-285:19 (2026) (CCF-B)"
+        ],
+        [
+          "[8] Xunquan Tong, Pengwen Dai, Xugong Qin, Rui Wang, Wenqi Ren: Granularity-Aware Single-Point Scene Text Spotting With Sequential Recurrence Self-Attention. IEEE Trans. Circuits Syst. Video Technol. 34(12): 12524-12534 (2024) (CCF-B)"
+        ],
+        [
+          "[9] Zhibin Ma, Pengwen Dai, Wei Zhuo, Xugong Qin: One2Seq: One-Token Wise Decoder for Efficient Scene Text Recognition. AAAI 2026: 7883-7891 (CCF-A)"
+        ],
+        [
+          "[10] Zhibin Ma, Pengwen Dai, Yi Liu, Xugong Qin, Chenyun Yu, Xiaochun Cao: Embedding Rotation Invariance for Provable Multi-oriented Scene Text Recognition. ECCV (5) 2026: 138-155 (CCF-B)"
+        ],
+        [
+          "[11] Gangyan Zeng, Yuan Zhang, Jin Wei, Dongbao Yang, Peng Zhang, Yiwen Gao, Xugong Qin, Yu Zhou: Focus, Distinguish, and Prompt: Unleashing CLIP for Efficient and Flexible Scene Text Retrieval. ACM Multimedia 2024: 2525-2534 (CCF-A)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "人工智能安全，本科生课程，2023-2026"
+        ],
+        [
+          "人工智能安全实训，本科生课程，2023-2026"
+        ],
+        [
+          "人工智能基础，本科生课程，2023、2025"
+        ],
+        [
+          "机器学习，研究生课程，2022、2024-2026"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "网络信息内容安全团队"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月11日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KFNBS-1216gp5R3BaKZkDAG2!rYzyWklLDDzUTbrMcTz",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Eb-MVUHh-YlIIuHStkX8zw==&yxsh=VPIfiCKNxmw=&zydm=KOa4tmKZCW4="
+}

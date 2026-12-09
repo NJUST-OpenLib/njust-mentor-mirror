@@ -1,0 +1,221 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陈旸",
+  "yxsh": "116",
+  "college": "材料科学与工程学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈旸"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国民主同盟盟员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yang.chen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "材料科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "从事空天动力高端装备先进金属材料研究 1. 高温轻合金组织调控与力学行为 2. 电子束3D打印技术 3. 高强韧特种钢材 4. 高温高强钛合金"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "陈旸，南京理工大学材料学院教授，国家级领军人才"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.09-2020.09 美国加利福尼亚大学洛杉矶分校（UCLA） 博士"
+        ],
+        [
+          "2012.09-2014.06 美国密歇根大学安娜堡分校（UMich, Ann Arbor） 硕士"
+        ],
+        [
+          "2008.09-2011.12 美国佐治亚理工学院（Georgia Tech） 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 国家级领军人才"
+        ],
+        [
+          "2. 国家海外高层次人才（青年项目）"
+        ],
+        [
+          "3. 省领军人才"
+        ],
+        [
+          "4. 市劳动模范"
+        ],
+        [
+          "5. 获省部级一等奖2项等"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 中国有色金属学会轻合金专业委员会副秘书长"
+        ],
+        [
+          "2. 《特种铸造及有色合金》青年编委"
+        ],
+        [
+          "3. 《精密成型工程》专题副主编"
+        ],
+        [
+          "4. 《Crystal》Guest Editor"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持科研项目16项，项目总经费2200万元"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在Acta Materialia等高水平期刊发表SCI论文30篇，代表性论文如下："
+        ],
+        [
+          "1. Yan S, Qi Z, Chen Y, et al. Interlamellar boundaries govern cracking. Acta Materialia, 2021, 215.（共一）"
+        ],
+        [
+          "2. Chen Y, Cao Y, Qi Z, et al. Increasing high-temperature fatigue resistance of polysynthetic twinned TiAl single crystal by plastic strain delocalization. Journal of Materials Science & Technology, 2021, 93: 53-59.（一作）"
+        ],
+        [
+          "3. Chen Y, Dai W, Liu Y, et al. Surface protrusion induced by inter-diffusion on Cu-Sn micro-pillars. Materials & Design, 2022, 224.（一作）"
+        ],
+        [
+          "4. Qi Z, Zhu Q, Wang J, et al. Revealing interface-assisted plastic anisotropy via in situ transmission electron microscopy tension of lamellar TiAl. SCIENCE CHINA Materials, 2023, 66(11).（通讯）"
+        ],
+        [
+          "5. Su X, Lei Y, Chen Y, et al. Precipitating thermally reinforcement phase in aluminum alloys for enhanced strength at 400 °C. Journal of Materials Science & Technology, 2024, 172: 71-82.（通讯）"
+        ],
+        [
+          "6. Li M, Qi Z, Peng H, et al. Lamellar orientation modulation of Fe–Al alloys. Materials Science and Engineering: A, 2025, 939: 148523.（通讯）"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1.《新材料概论》，科学出版社，科学出版社，2023"
+        ],
+        [
+          "2.《金属材料高性能化原理与方法》（上、下），科学出版社，2024"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1.获授权发明专利6项"
+        ],
+        [
+          "2.获批软件著作权2项"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导学生获“2024年中国大学生机械工程创新创意大赛材料热处理创新创业赛（华东赛区）金奖”"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "见课题组网页：amim.njust.edu.cn"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年5月28日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=cTkHcG5ErYGVnhiTsbATaQ==&yxsh=KuMKlhrvnHk=&zydm=hqcUY5OLMGc="
+}

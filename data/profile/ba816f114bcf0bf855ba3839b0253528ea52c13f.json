@@ -1,0 +1,338 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李爽",
+  "yxsh": "116",
+  "college": "材料科学与工程学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李爽"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lishuang@njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "数据驱动材料设计： 锂硫电池的理论研究； 表面催化。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2013/3-至今， 南京理工大学， 材料学院， 副教授"
+        ],
+        [
+          "2012/1 - 2013/2，比利时安特卫普大学，理论物理，博士后"
+        ],
+        [
+          "2010/8 - 2011/12，香港城市大学高等研究院，物理与计算材料，研究员"
+        ],
+        [
+          "2008/8 - 2010/07，中山大学，物理科学与技术，助理研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2002/9 - 2008/6，吉林大学，材料学，博士"
+        ],
+        [
+          "1998/9 - 2002/6，吉林大学，材料科学与工程，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Nature Electronics；Nature Communications；Physical Review Letters；Advanced Materials； Advanced Functional Materials等期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家及省部级基金五项"
+        ],
+        [
+          "国家自然科学基金22579086 面向锂硫电池正极材料应用的高熵MXene设计及其非均质表面统计催化机制研究"
+        ],
+        [
+          "江苏省自然科学基金BK 20221495 基于人工智能的描述符预测肖特基势垒"
+        ],
+        [
+          "国家自然科学基金 51602155 金属表面硅烯的形核生长机理与缺陷控制"
+        ],
+        [
+          "江苏省自然科学基金BK 20130752 缺陷结构及镶嵌金属原子对硅烯电磁性能的影响"
+        ],
+        [
+          "教育部留学启动基金 2013 基于硅烯的纳米材料的第一性原理计算"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "论文发表列表网站："
+        ],
+        [
+          "https://www.researchgate.net/profile/Shuang-Li-179"
+        ],
+        [
+          "https://orcid.org/0000-0001-5578-5034"
+        ],
+        [
+          "目前已发表SCI论文78篇，其中包括 JACS, AM, NC, AFM 等国际顶级期刊文章，代表文章如下："
+        ],
+        [
+          "39. Tao Shen (沈涛）, Jichang Ren, Xinyi Liu, Shuang Li* et al, van der Waals Stacking Induced Transition from Schottky to Ohmic Contacts: 2D Metals on Multilayer InSe, J. Am. Chem. Soc. 2019, 141, 3110-3115。(高被引文章，在InSe与金属接触中率先提出了应用二维金属构建范德瓦尔斯金属/半导体界面，通过去除界面钉扎实现了肖特基势垒的可控设计，为二维器件设计提供了新思路，被Nature Electronics 和Science等期刊引用212次。高被引)"
+        ],
+        [
+          "38. Min Fang（方敏）, Jiawei Han, Shiyu He, Ji-Chang Ren*, Shuang Li* et al, Effective Screening Descriptor for MXenes to Enhance Sulfur Reduction in Lithium−Sulfur Batteries, J. Am. Chem. Soc. 2023, 145, 23, 12601-12608. 高被引."
+        ],
+        [
+          "37. Yonghui Wang （王勇辉）, Sha Yang, Miguel Fuentes-Cabrera, Shuang Li* et al, Enhancing Enantiomeric Separation with Strain：The Case of Serine on Cu (531), J. Am. Chem. Soc. 2017, 139, 8167-8173."
+        ],
+        [
+          "36. Panpan Xu (徐盼盼), Jiawei Han, Weishu Chen, Ji-Chang Ren, Shuang Li* and Hui Xia, An Effective Single‐Atom Catalytic Descriptor for Accelerating Sulfur Reduction Reaction in Lithium‐Sulfur Batteries, Advanced Materials, 2026; 38:e15380https://doi.org/10.1002/adma.2025153801 of 12."
+        ],
+        [
+          "35. Hanghui Liu, Tao Shen, Xiaohui Zhu, Mei Yang*, Yushuai Yao, Eric Jianfeng Cheng, Yue Zhao, Hao Li*, Shuang Li*, Lin Gu, Hui Xia*, Interface-Mediated Jahn–Teller Effect in a Structure-Reinforced LiMnO2 Cathode, J. Am. Chem. Soc. 2026, 148, 7, 7388–7400."
+        ],
+        [
+          "34. Xiaohui Zhu, Jing Xu*, Qinghua Zhang, Tao Shen, Yuhang Zhuang, Tingting Chen, Shuang Li*, Lin Gu* and Hui Xia*, Regulating Na content and Mn defects in birnessite for high-voltage aqueous sodium-ion batteries, Nature Communications 2025, 16, 2828."
+        ],
+        [
+          "33. Tao Shen, Jia Liu, Xinyi Liu, Peng Cheng, Ji-Chang Ren*, Shuang Li* et al, Electric Field Screening in Gate‐Tunable van der Waals 2D-Metal/InSe Junctions, Adv. Funct. Mater. 2022, 32, 2207018."
+        ],
+        [
+          "32. Jia Liu, Tao Shen, Linghui Wang, Ji-Chang Ren, Wei Liu*, and Shuang Li*, An Efficient Descriptor for Rapid Determination of Dipole Moments and Band Alignments of 2D Janus Transition-Metal Dichalcogenides, Adv. Funct. Mater. 2024, 2401737."
+        ],
+        [
+          "31 . Hongyu Chen, Linghui Wang, Deng Long, Yibo Zeng, Shusen Jiang, Weijia Chen, Caiyuan Zhao, Chu Cheng, Yanxin Chen, Miao Lu*, Shuang Li*, Xinyi Chen*, Advancing the ethanol pathway during the competitive photocatalytic CO2 reduction in a defective transition metal dichalcogenide, Appl. Catal. B-Environ. Energy, 2024, 357, 124260. (一区，影响因子22.1)"
+        ],
+        [
+          "30. Hui Li, Li Du, Ying Zhang, Xu Liu, Shuang Li*, Chun-Cheng Yang*, Qing Jiang*, A unique adsorption-diffusion-decomposition mechanism for hydrogen evolution reaction towards high-efficiency Cr, Fe-modified CoP nanorod catalyst, Appl. Catal. B-Environ. Energy, 2024, 346, 123749."
+        ],
+        [
+          "29. Deng Long, Jia Liu, Hongyu Chen, Pei Liu, Kai Zheng, Yibo Zeng, Xinyi Chen*, Shuang Li*, Miao Lu*, Electronegative diversity induced localized built-in electric field in a single phased MoSxSeyNz for selectivity-enhanced visible photocatalytic CO2 reduction, Appl. Catal. B-Environ. Energy, 2023, 330, 122625."
+        ],
+        [
+          "28. Nan Si, Tao Shen, Dechun Zhou, Qin Tang, Yixuan Jiang, Qingmin Ji, Han Huang, Wei Liu, Shuang Li* and Tianchao Niu*, Imaging and Dynamics of Water Hexamer Confined in Nanopores, ACS Nano 2019, 13, 10622-10630."
+        ],
+        [
+          "27. Chao Wang*, Qihong Xie, Taolian Guo, Min Fang, Wei Mao, Yuchen Zhang, Haobo Wang, Xinxi Ma, Yutong Wu, Shuang Li* and Jie Han*, Understanding the Role of Titanium Metal−Organic Framework Nanosheets in Modulating Anode Chemistry for Aqueous Zinc-Ion Batteries, Nano Lett. 2023, 23, 10930-10938."
+        ],
+        [
+          "26. Chao Wang, Haobo Wang, Xinxi Ma, Taolian Guo, Anyu Zheng, Yu Zhao, Xiaoge Li, Yutong Wu, Shuang Li*, and Jie Han*, General Oxygen Vacancy Engineering by Molten Zinc to Regulate Anode Redox for Durable Aqueous Zinc–Iodine Batteries, Nano Letters 2025, 25, 6556-6566."
+        ],
+        [
+          "25. Hui LiXu LiuJia Zhao LiShuang Li*Chun Cheng Yang*Qing Jiang* Hu, A Strategy Integrating “Electronic Modulation–DefectEngineering–Interfacial Water Reconstruction” for Designing High-Efficiency Hydrogen Evolution Reaction Electrocatalysts.Nano Letters 2025, 25, 10114."
+        ],
+        [
+          "24. Min Fang （方敏）, Xinyi Liu, Jichang Ren, Sha Yang, Guirong Su, Qin Fang, Jianzhong Lai, Shuang Li* and Wei Liu*, Revisiting the Anchoring Behavior in Lithium-sulfur Batteries: Many-body Effect on the Suppression of Shuttle Effect. npj Comput. Mater. 2020, 6, 8."
+        ],
+        [
+          "23. Ce Qiu, Jia Liu, Hanghui Liu, Xiaohui Zhu, Liang Xue, Shuang Li*, Mingzhu Ni, Yang Zhao, Tong Wang, Serguei V. Savilov, Sergey M. Aldoshin, Hui Xia*, Suppressed Layered-to-Spinel Phase Transition in δ-MnO2 via van der Waals Interaction for Highly Stable Zn/MnO2 Batteries, Small Method, 2022, 6, 2201142."
+        ],
+        [
+          "22. Xinyi Liu, Peng Cheng, Xiuhai Zhang, Tao Shen, Jia Liu, Ji-Chang Ren, Hongqiang Wang*, Shuang Li* and Wei Liu*, Enhanced the solar-to-hydrogen efficiency for photocatalytic water splitting based on polarized heterostructure: The role of intrinsic dipole in heterostructures, J. Mater. Chem. A, 2021, 9, 14515-14523."
+        ],
+        [
+          "21. Qin Fang, Min Fang, Xinyi Liu, Pengfei Yu, Ji-Chang Ren, Shuang Li* and Wei Liu*, Asymmetric Ti2CO/WS2 Heterostructure as a Promising Anchoring Material for Lithium-Sulfur Batteries. J. Mater. Chem. A, 2020, 8, 13770-13775."
+        ],
+        [
+          "20. Yang Zhao, Qin Fang, Xiaohui Zhu, Liang Xue, Mingzhu Ni, Ce Qiu, Hao Huang, Shuo Sun, Shuang Li* and Hui Xia*, Structure Reinforced Birnessite with an Extended Potential Window for Supercapacitors. J. Mater. Chem. A, 2020, 8, 8969-8978."
+        ],
+        [
+          "19. Linghui Wang, Tao Shen, Jia Liu, Zhong Fang, Ji-Chang Ren, Shuang Li*, Designing triple-layer photocatalytic systems based on direct Z-scheme photocatalytic systems: Toward higher solar-to-hydrogen efficiency, Appl. Surf. Sci., 2023, 608, 155163."
+        ],
+        [
+          "18. Jia Liu, Tao Shen, Ji-Chang Ren, Shuang Li* and Wei Liu*, Role of van der Waals Interactions on the Binding Energies of 2D Transition- Metal Dichalcogenides, Appl. Surf. Sci. 2023, 608, 155163."
+        ],
+        [
+          "17. Xinyi Liu, Jichang Ren, Tao Shen, Shuang Li* and Wei Liu*, Lateral InSe p-n Junction Formed by Partial Doping for Use in Ultrathin Flexible Solar Cells, J. Phys. Chem. Lett. 2019, 10, 7712."
+        ],
+        [
+          "16. Xinyi Liu, Jichang Ren, Shufang Zhang, Miguel Fuentes-Cabrera, Shuang Li* and Wei Liu*, Ultrahigh Conductivity in Two-Dimensional InSe via Remote Doping at Room Temperature, J. Phys. Chem. Lett. 2018, 9, 3897."
+        ],
+        [
+          "15. Shuang Li, Zhimin Ao, Jiaji Zhu, Jichang Ren, Jiabao Yi, Guoxiu Wang, Wei Liu*, Strain Controlled Ferromagnetic-Antiferromagnetic Transformation in Mn-Doped Silicene for Information Transformation Devices, J. Phys. Chem. Lett. 2017, 8, 1484-1488."
+        ],
+        [
+          "14. Qiubo Guo‡, Shuang Li‡(共同一作), Xuejun Liu, Haochen Lu, Xiaoqing Chang, Hongshen Zhang, Xiaohui Zhu, Qiuying Xia, Chenglin Yan*, Hui Xia*, Ultrastable Sodium–Sulfur Batteries without Polysulfides Formation Using Slit Ultramicropore Carbon Carrier. Adv. Sci. 2020, 7, 1903246."
+        ],
+        [
+          "13. Liang Xu‡, Shuang Li‡(共同一作), Tao Shen, Mingzhu Ni, Ce Qiu, Shuo Sun, Hao Geng, Xiaohui Zhu, Hui Xia*, Two-dimensional metal (oxy)hydroxide and oxide ultrathin nanosheets via liquid phase epitaxy. Energy Storage Materials, 2020, 32, 272-280."
+        ],
+        [
+          "12. Qiubo Guo‡, Keun-II Kum‡, Shuang Li‡(共同一作), Alexis M. Scida, Pengfei Yu, Sean K. Sandstrom, Lu Zhang, Shuo Sun, Heng Jiang, Qiao Ni, Dongxu Yu, Michael M. Lerner, Hui Xia*, and Xiulei Ji*, Reversible Insertion of I–Cl Interhalogen in a Graphite Cathode for Aqueous Dual-Ion Batteries, ACS Energy Lett. 2021, 6, 459–467."
+        ],
+        [
+          "11. Jia Liu, Ji-Chang Ren, Tao Shen, Xinyi Liu, Christopher J. Butch, Shuang Li*, and Wei Liu*, Asymmetric Schottky Contacts in van der Waals Metal-Semiconductor-Metal Structures Based on Two-dimensional Janus Materials, Research 2020, 2020, 6727524."
+        ],
+        [
+          "10. Nan Si, Tao Shen, Xinyi Liu, Dechun Zhou, Qingmin Ji, Wei Liu, Shuang Li*, and Tianchao Niu*, Lateral epitaxial growth of two-dimensional heterostructure linked by gold adatoms, Nano Res. 2021, 14, 887–892."
+        ],
+        [
+          "9. Ji-Chang Ren, Jiawei Han, Pengfei Yu, Junjun Zhou, Tianyi Ren, Wei Liu*, and Shuang Li*, MnNi@NG: A Highly Promising Cathode for Accelerating Sulfur Redox Kinetics in Lithium-Sulfur Batteries, J. Phys. Chem. C 2023, 127, 23156-23163."
+        ],
+        [
+          "8. Shuang Li and Guowei Yang*, Phase Transition of II−VI Semiconductor Nanocrystals, J. Phys. Chem. C 2010, 114, 15054-15060."
+        ],
+        [
+          "7. Yifeng Wu, Shuang Li*, Zhigang Ding, Wei Liu, Yonghao Zhao, Yuntian Zhu*, Effect of Charge Redistribution Factor on Stacking-fault Energies of Mg-based Binary Alloys, Scripta Mater. 2016, 112, 1010-105."
+        ],
+        [
+          "6. Shuang Li, Zi Wen, Qing Jiang*, Pressure-induced phase transition of CdSe and ZnO nanocrystals, Scripta Mater. 2008, 59, 526-529."
+        ],
+        [
+          "5. Shuang Li, Weitao Zheng, Qing Jiang*, Size and Pressure Effects on Solid Transition Temperatures of ZrO2, Scripta Mater. 2006, 54, 2091-2094."
+        ],
+        [
+          "4. Shuang Li, Qing Jiang, Guowei Yang*, Uniaxial strain modulated band gap of ZnO nanostructures, Appl. Phys. Lett. 2010, 96, 213101."
+        ],
+        [
+          "3. Shuang Li, Guowei Yang*, Universal scaling of semiconductor nanowires bandgap, Appl. Phys. Lett. 2009, 95, 073106."
+        ],
+        [
+          "2. Shuang Li, Guowei Yang*, Surface effect on the bandgap of BN one-dimensional nanostructures, J. Appl. Phys. 2011, 110, 034317."
+        ],
+        [
+          "1. Shuang Li, Jiling Li, Qing Jiang, Guowei Yang*, Electrical field induced direct-to-indirect bandgap transition in ZnO nanowires, J. Appl. Phys. 2010, 108, 024302."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "出版专著的两个章节"
+        ],
+        [
+          "1. Shuang Li, Qing Jiang, Chapter 10, “Effect of Size on the Phase Stability of Nanostructures”, Vol. 1, General Approaches, in CHEMICAL SENSORS – MODELING AND SIMULATION, G. Korotcenkov (Ed), Momentum Press, New York, USA (2012)"
+        ],
+        [
+          "2.Qing Jiang, Shuang Li, Volume 1, Principles and Methods, Chapter 21, “Thermodynamic Phase Stabilities of Nanocarbon” in HANDBOOK OF NANOPHYSICS, Edited by Klaus D . Sattler CRC Press (2010)."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 李爽；王勇辉；刘伟；杨沙；苏桂荣《通过表面修饰有效提高铜表面对丝氨酸分离能力的方法》ZL 201611239711.X"
+        ],
+        [
+          "2. 李爽；俞鹏飞；刘伟；程鹏《一种具有电催化作用的锂硫电池正极材料的设计方法》ZL 202111510829.7。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲 《金属学原理》《材料科学基础》和《半导体物理》。"
+        ],
+        [
+          "参与大学生MOOC《材料科学基础》的制作。"
+        ],
+        [
+          "2015年获得南京理工大学青年教师讲课大赛二等奖。"
+        ],
+        [
+          "获得学校2022届优秀毕业设计团队奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前独立指导研究生5名(石永力，周彦彤，陈伟树，徐盼盼，杨咏琪)，联合指导博士生3名(沈涛，方敏，刘佳)，已毕业研究生6名（王勇辉，方琴，俞鹏飞，程鹏，韩贾炜，王凌晖） ，已毕业联合培养博士生一名（刘馨逸）。（王勇辉2017年获得国家奖学金;方琴2020年获得国家奖学金）。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "2014年组建 《纳米功能界面团队》，合作教师三名(任吉昌、丁志刚，杨沙)，目前有博士研究生2名，硕士研究生4人。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年3月5日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIRIWKVhuu6757KCVICKXCWJQeBIy8RLv8XDsxWRs-qt",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Abbn6WVdJsU7vW6WEySoPQ==&yxsh=KuMKlhrvnHk=&zydm=hqcUY5OLMGc="
+}

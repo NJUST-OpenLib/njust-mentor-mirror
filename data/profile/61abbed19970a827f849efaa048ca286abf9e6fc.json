@@ -1,0 +1,176 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王冲",
+  "yxsh": "132",
+  "college": "集成电路学院（微电子学院）",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王冲"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wangchong1111@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "功率集成电路设计、数字开关电源控制芯片算法设计"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2018年~至今，南京理工大学，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015/3—2018/11 东南大学（985） 微电子学院 国家ASIC系统工程技术研究中心 电子科学与技术（集成电路工程） 博士"
+        ],
+        [
+          "2012/9—2015/1 东南大学（985） 微电子学院 国家ASIC系统工程技术研究中心 集成电路设计 硕士"
+        ],
+        [
+          "2008/9—2012/06 东南大学（985） 电子科学与工程学院 电子科学与技术 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "承担项目："
+        ],
+        [
+          "1，隔离型有源钳位AC-DC变换器多模式原边反馈数字控制策略研究，国家自然科学基金青年基金，2020年01月—2022年12月，经费24.5万元。"
+        ],
+        [
+          "2隔离型有源钳位AC-DC 变换器多模式原边反馈数字控制策略研究，南京理工大学自主科研专项计划项目，2019年01月—2020年12月，经费10.0万元。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊论文："
+        ],
+        [
+          "1，Chong Wang, Daying Sun, Wenhua Gu, et al, “Digital Voltage Sampling Scheme for Primary-Side Regulation Flyback Converter in CCM and DCM Modes,” IEEE Transactions on Circuits and Systems I: Regular Papers，2022，vol. 69, no. 8，pp. 3438–3449."
+        ],
+        [
+          "2， Chong Wang, Daying Sun, and Wenhua Gu, “Stability Analysis of Constant Current Controlled Primary-Side Regulation Flyback Converter,” IEEE Journal of Emerging and Selected Topics in Power Electronics, 2022，vol. 10, no. 4，pp. 4245–4253."
+        ],
+        [
+          "3，Chong Wang, Daying Sun, Xiang Zhang, et al, “A Constant Current Digital Control Method for Primary-Side Regulation Active-Clamp Flyback Converter,” IEEE Transactions on Power Electronics，2021，vol. 36, no. 6，pp. 7307–7318."
+        ],
+        [
+          "4, Chong Wang, Shen Xu, Weidong Shen, et al, “A single-switched high-switching-frequency quasi-resonant flyback converter,” IEEE Transactions on Power Electronics，2019，vol. 34, no. 9，pp. 8775–8786."
+        ],
+        [
+          "5, Chong Wang, Shen Xu, Xianjun Fan, Shengli Lu, and Weifeng Sun，“Novel digital control method for improving dynamic responses of multimode primary-side regulation flyback converter，” IEEE Transactions on Power Electronics，2017，vol. 32, no. 2，pp. 1457–1468."
+        ],
+        [
+          "6，Chong Wang, Shen Xu, Shengli Lu, and Weifeng Sun, “Analysis of a Time-Length Compensation Algorithm for Elimination of Subharmonic Oscillation and Application in a Digitally Controlled Primary-Side Regulation Flyback Converter,” IEEE Journal of Emerging and Selected Topics in Power Electronics, 2017, vol. 5, no. 4，pp. 1710–1719."
+        ],
+        [
+          "7, Chong Wang, Shen Xu, Shengli Lu, and Weifeng Sun, “A Low Cost Constant Current Control Method for DCM and CCM in Digitally Controlled Primary-Side Regulation Flyback Converter,” IEEE Journal of Emerging and Selected Topics in Power Electronics, 2018, vol. 6, no. 3，pp. 1483–1494."
+        ],
+        [
+          "8, Chong Wang, Shen Xu, Xingpeng Kou, et al. A simple average current control with time‐length equality for primary‐side regulation flyback converter with constant output current control[J]. International Journal of Circuit Theory and Applications, 2018, vol. 5, pp. 1-18."
+        ],
+        [
+          "会议论文："
+        ],
+        [
+          "1，Chong Wang, Daying Sun, Wenhua Gu, et al. An Adaptive Dead Time Prediction Method for Primary-Side Regulation Active-Clamp Flyback"
+        ],
+        [
+          "Converter，IEEE Energy Conversion Congress and Exposition，2022，录用."
+        ],
+        [
+          "2，Chong Wang, Daying Sun, Xiang Zhang, et al. A Constant Current Digital Control Method for Primary-Side Regulation Active-Clamp Flyback Converter in CCM, IEEE Energy Conversion Congress and Exposition，2021, pp. 3501-3506."
+        ],
+        [
+          "3，Chong Wang, Xiang Zhang, Daying Sun, et al. A Constant Current Digital Control Method for Primary-Side Regulation Active-Clamp Flyback Converter, IEEE Energy Conversion Congress and Exposition，2020, pp. 2934-2938."
+        ],
+        [
+          "4，Chong Wang, Shen Xu, Shengli Lu, and Weifeng Sun, “A time-length compensation algorithm for sub-harmonic oscillation elimination in digital controlled primary-side regulation flyback converter,” IEEE Applied Power Electronics Conference and Exposition , 2017, pp. 254 – 258."
+        ],
+        [
+          "5，Chong Wang, Shen Xu, Shengli Lu, and Weifeng Sun, “An Accurate Design Method of RCD Circuit for Flyback Converter Considering Diode Reverse Recovery,” IEEE International Conference on Industrial Technology, 2016, pp. 269-274."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2022年10月25日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCvpYOS0JUBp9xr5NzUpsQSB5DZH!WmlBBCcRX1RBNYL",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=O2EKDhQCa1h374aFPsasOQ==&yxsh=VjcQ6IqvBH8=&zydm=r0XVbgt5k90="
+}

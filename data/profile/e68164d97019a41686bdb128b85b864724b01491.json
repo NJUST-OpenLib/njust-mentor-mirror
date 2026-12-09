@@ -1,0 +1,136 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "管雪元",
+  "yxsh": "121",
+  "college": "瞬态物理国家重点实验室",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "管雪元"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1964年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏常熟"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国民主同盟盟员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "njust_gxy@163.com"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080402|测试计量技术及仪器"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、 信号检测与处理 2、小型化测试系统研究"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "082602|兵器发射理论与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "弹箭电气系统设计与无线遥测技术"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "081105|导航、制导与控制"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、卫星定位与导航 2、小型化组合导航系统研究"
+        }
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "曾获得国家科技进步三等奖一项、省部级科技进部奖多次、优秀教师两次等荣誉。发表文章21篇，其中在核心刊物上发表20篇，EI一篇。获新型实用专利1个，发明专利5个。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2020年3月23日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=oVl36LH3VD3tWx0aWa5k6w==&yxsh=QzH4oUyuFJQ=&zydm=ZIZsr0qYD8I="
+}

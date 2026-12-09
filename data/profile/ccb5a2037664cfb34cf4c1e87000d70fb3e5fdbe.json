@@ -1,0 +1,256 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "张桐",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张桐"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "邳州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "tong.zhang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://vgg-ai.cn/pages/Teacher/ZhangTong/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "当前研究兴趣包括深度图神经网络、变分推理等相关理论，及其在推荐系统、动作识别、情感识别等方面的应用。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.6-至今, 南京理工大学, 计算机科学与工程, 副教授（博导）"
+        ],
+        [
+          "2018.12-2023.6, 南京理工大学, 计算机科学与工程, 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1. 2014.9–2018.11, 东南大学, 信息与通信工程, 博士, 导师: 郑文明"
+        ],
+        [
+          "2. 2011.9–2014.6, 东南大学, 生物医学工程（学习科学）, 硕士, 导师: 王海贤"
+        ],
+        [
+          "3. 2006.9–2011.6, 东南大学, 信息工程, 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2023年，第十八届挑战杯全国大学生课外学术科技作品竞赛“揭榜挂帅”特等奖；"
+        ],
+        [
+          "2019年，国际顶级会议CVPR遥感图像目标检测挑战赛冠军和亚军各一项；"
+        ],
+        [
+          "2017年，人脸和手势自动识别国际会议（FG）中获得表情识别与分析竞赛冠军；"
+        ],
+        [
+          "2016年，多模态交互国际会议(ICMI)中获得国际情感识别大赛季军。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任TMM, TAC, Neurocomputing等期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金面上项目，62676193，基于图交互学习的药物分子设计方法研究，2027.1-2030.12，在研，主持"
+        ],
+        [
+          "2. CCF-腾讯犀牛鸟科研基金，CCF-Tencent RAGR20200109，基于深度图模型的无监督场景自适应人脸识别研究，2020.10.01-2021.12.31，在研，主持"
+        ],
+        [
+          "3. 国家自然科学基金青年基金，61906094，基于时空神经网络的动态表情识别方法研究，2020.1-2022.12，在研，主持"
+        ],
+        [
+          "4. 江苏省自然科学基金青年基金，BK20190452，2019.7-2022.6，在研，主持"
+        ],
+        [
+          "5. 基于人群划分的搜索用户增长策略研究，阿里巴巴AIR项目，2020.10-2021.09，参与。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊论文"
+        ],
+        [
+          "[1]Xudong Wang, Tong Zhang#（共同一作）, Zhen Cui*, Xu Guo, Fuyun Wang, Yuanzhi Wang, Xing Cai & Wenming Zheng, Two-dimensional geometric template diffusion for boosting single-sequence protein structure prediction, Nature Machine Intelligence , 8, pp. 545–558, 2026 （Nature子刊）"
+        ],
+        [
+          "[2] Tong Zhang, Guangbu Liu, Zhen Cui*(通讯作者), Wei Liu*, Wenming Zheng, and Jian Yang, et al. Wasserstein Discriminant Dictionary Learning for Graph Representation. IEEE Transactions on Pattern Analysis and Machine Intelligence, 46 (12): 8619-8635.2024."
+        ],
+        [
+          "[3] Guangbu Liu, Yi Lei, Miao Sun, Tong Zhang*(通讯作者), Xudong Wang, Chuanwei Zhou, Cheng Long , and Zhen Cui. Graph Probabilistic Pooling: From Bernoulli to Poisson Distribution. IEEE Transactions on Neural Networks and Learning Systems, 2025."
+        ],
+        [
+          "[4] Xing Cai, Tong Zhang, Yide Qiu, Xudong Wang, Baotong Su, Zhen Cui. Minimum Description Length-Driven Fragment Mining for Pretraining Molecule Property Prediction Model. IEEE / ACM Transactions on Computational Biology and Bioinformatics, 23 (4): 1747-1760, 2026"
+        ],
+        [
+          "[5] Xudong Wang#, Tong Zhang#(共同一作), Guangbu Liu, Zhen Cui*(通讯作者), et al. LightRoseTTA: High-efficient and Accurate Protein Structure Prediction Using an Ultra-Lightweight Deep Graph Model. Advanced Science, 2024."
+        ],
+        [
+          "[6] Xing Cai, Tong Zhang, Yide Qiu, Zhen Cui, Fragment-Driven Progressive Alternating Diffusion for De Novo Molecular Design. IEEE / ACM Transactions on Computational Biology and Bioinformatics, 22(6): 2650-2660 (2025)"
+        ],
+        [
+          "[7] Tong Zhang, Wenming Zheng, Zhen Cui, Yuan Zong, Chaolong Li, Xiaoyan Zhou, Jian Yang, Deep Manifold-to-Manifold Transforming Network for Skeleton-based Action Recognition, IEEE Transactions on Multimedia, 2020, 22 (11): 2926 - 2937."
+        ],
+        [
+          "[8] Tong Zhang, Wenming Zheng, Zhen Cui, Yuan Zong, Yang Li, Spatial–temporal recurrent neural network for emotion recognition, IEEE Transactions on Cybernetics, 2019, 49 (3): 839-847."
+        ],
+        [
+          "[9] Tong Zhang, Wenming Zheng, Zhen Cui, Yuan Zong, Jingwei Yan, Keyu Yan, A deep neural network-driven feature learning method for multi-view facial expression recognition, IEEE Transactions on Multimedia, 2016, 18 (12): 2528-2536. (高被引论文)"
+        ],
+        [
+          "[10] Xiaoyi Yin, Yue Zhao, Xin Liu, Zhen Cui, Tong Zhang*(通讯作者), Deciphering the Structural Code of Proteins With Deep Graph Learning. IEEE / ACM Transactions on Computational Biology and Bioinformatics, 22(6): 2724-2735 (2025)"
+        ],
+        [
+          "会议论文"
+        ],
+        [
+          "[1] Fuyun Wang, Tong Zhang*(通讯作者), Yuanzhi Wang, Yide Qiu, Xin Liu, Xu Guo, Zhen Cui*(通讯作者), Distribution Prototype Diffusion Learning for Open-set Supervised Anomaly Detection. CVPR 2025: 20416-20426"
+        ],
+        [
+          "[2] Sujia Huang, Yueyang Pi, Tong Zhang*(通讯作者), Wenzhe Liu, Zhen Cui*(通讯作者), Boosting Graph Convolution with Disparity-induced Structural Refinement. WWW 2025: 2209-2221."
+        ],
+        [
+          "[3] Yun Wang#, Tong Zhang#(共同一作), Xueya Zhang, Zhen Cui*(通讯作者), Yuge Huang, Pengcheng Shen, Shaoxin Li, Jian Yang. Wasserstein Coupled Graph Learning for Cross-Modal Retrieval. Proc. IEEE International Conference on Computer Vision (ICCV), 2021."
+        ],
+        [
+          "[4] Tong Zhang#, Yun Wang# (共同一作), Zhen Cui, Chuanwei Zhou, Baoliang Cui, Haikuan Huang, Jian Yang, Deep Wasserstein Graph Discriminant Learning for Graph Classification, in Proc. AAAI, pp. 10914-10922, 2021."
+        ],
+        [
+          "[5] Xiaobin Hong#, Tong Zhang# (共同一作), Zhen Cui, Yuge Huang, Pengcheng Shen, Shaoxin Li, Jian Yang. Graph Game Embedding, in Proc. AAAI, pp. 7711-7720, 2021."
+        ],
+        [
+          "[6] Tong Zhang, Baoliang Cui, Zhen Cui, Haikuan Huang, Jian Yang, Hongbo Deng, Bo Zheng, Cross-Graph Convolution Learning for Large-Scale Text-Picture Shopping Guide in E-Commerce Search, International Conference on Data Engineering (ICDE), pp. 1657-1666, 2020."
+        ],
+        [
+          "[7] Tong Zhang, Zhen Cui, Chunyan Xu, Wenming Zheng, Jian Yang, Variational Pathway Reasoning for EEG Emotion Recognition, AAAI, pp. 2709-2716, 2020."
+        ],
+        [
+          "[8] Xueya Zhang#, Tong Zhang# (共同一作), Xiaobin Hong, Zhen Cui, Jian Yang, Graph Wasserstein Correlation Analysis for Movie Retrieval, European Conference on Computer Vision (ECCV), 2020."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "张桐;刘广部;崔振,一种基于结构敏感图字典嵌入的图分类方法,CN202211630011.9"
+        ],
+        [
+          "崔振;赵月;张桐;许春燕,基于深度图模型的抗体结构预测方法,CN202211374655.6"
+        ],
+        [
+          "崔振;徐功平;张桐;许春燕,一种基于跨图注意力的蛋白质相互作用点位预测方法,CN202211359901.0"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "课程：《离散数学》"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月18日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN!jkQKthOaX6zllan49hM38br5WDzVCT5PgOgPeVWW0",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=mgGbUhA3P9aeGUFmujN6JQ==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

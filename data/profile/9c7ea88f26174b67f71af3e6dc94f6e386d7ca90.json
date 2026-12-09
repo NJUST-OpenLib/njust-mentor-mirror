@@ -1,0 +1,199 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李晓鹏",
+  "yxsh": "116",
+  "college": "材料科学与工程学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李晓鹏"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东安丘市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lxp@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫街200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "18260022588"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://smse.njust.edu.cn/0e/cf/c9180a331471/page.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "新材料及异种材料连接、超快激光加工 增材制造"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2018年4月-2021年9月，南京理工大大学，讲师；"
+        ],
+        [
+          "2021年10月-2023年12月 ， 南京理工大学 ，副研究员；"
+        ],
+        [
+          "2024年01月 至今 ， 南京理工大学 ，教授；"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省双创博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "南京机械工程学会焊接专业委员会副秘书长"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家级、省部级项目11项；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Li Xiaopeng, Zhang Binggang, Wang Ting*, Liu Zheng, The Formation of Full Lamellar Structures from Ni-25at%Si Melts, Journal of Alloys and Compounds, 2016, 672: 578-581.",
+          "Li Xiaopeng, Wang Houqin, Wang Ting, Zhang Binggang,Yu Tao, Li Rui Shan. Microstructural Evolution Mechanisms of Ti600 and Ni-25%Si Joint Brazed with Ti-Zr-Ni-Cu Amorphous Filler Foil, Journal of Materials Processing Technology, 2017, 240: 414-419.",
+          "Li Xiaopeng, Zhang Binggang, Wang Ting*, Liu Zheng, Microstructures and Mechanical Properties of Directionally Solidified Ni-25%Si Full Lamellar in Situ Composites, Materials Science and Engineering: A, 2016, 674: 242-249",
+          "Li Xiaopeng, Wang X, Liang Z, et al. Influence of FSW Repairing Process on the Microstructures and Mechanical Properties of Friction Stir-Welded 6082Al Alloy[J]. Journal of Materials Engineering and Performance, 2019, 28(9): 5299-5306.",
+          "Li Xiaopeng, Zhang B, Wang H, et al. Control of the floating zone stability during electron beam melting process of Ni-25% Si alloy[J]. Journal of Manufacturing Processes, 2019, 45: 702-709.",
+          "Li Xiaopeng, Zhang Zeyu, et al. In situ synthesized nano-Al4C3 reinforced aluminum matrix composites via friction stir processing[J]. Journal of Materials Research and Technology. 2021, 14:2658-2664.",
+          "Li Xiaopeng, Zhang Zeyu, Yang Y, et al. The Crystallization Mechanism of Zr-Based Bulk Metallic Glass during Electron Beam Remelting[J]. Materials, 2020, 13(16):3488.",
+          "李晓鹏, 张泽宇, 王厚勤，等. 镍硅合金与高温钛合金钎焊接头性能及失效机理分析[J]. 焊接学报 2021(4):84-91",
+          "李晓鹏, 张泽宇, 王伟,等. 基于飞秒激光表面修饰的石英玻璃润湿性分析[J]. 焊接学报, 41(11):8.",
+          "Li Xiaopeng, Zhou Jiayue, Yan Dejun, et al. Effects of Concentration and Spin Speed on the Optical and Electrical Properties of Silver Nanowire Transparent Electrodes[J]. Materials,2021,14(9):2219.",
+          "李晓鹏,韩瑞,钱旭升,张秉刚,王克鸿.添加B元素对Ti600/Ni-25%Si接头组织性能的影响规律[J].航空学报:1-9.",
+          "Li, Xiaopeng, Li Chenshuo, Liang, Z. et al. Research on the corrosion behavior of double-side friction stir welded 6082Al alloy thick plate[J]. Journal of Adhesion Science and Technology,2021,35(9):993-1005."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "协助指导博士研究生4名；"
+        ],
+        [
+          "指导硕士研究生14名，多人获得国家奖学金；"
+        ],
+        [
+          "指导本科省14名，3人获得校级优秀毕业论文，1人获得省级优秀毕业论文；"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年6月18日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEXUGbyqEulVDOuCR0J7SFQdK47S4HZHEEmnsQ2vqSup",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=rBd0EIlapTu2G98K-2mi5Q==&yxsh=KuMKlhrvnHk=&zydm=hqcUY5OLMGc="
+}

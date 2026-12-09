@@ -1,0 +1,98 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "郭玲",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "郭玲"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年4月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国民主促进会会员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "laura0955@163.com"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081101|控制理论与控制工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "视频、图像等多媒体信息处理的获取与处理，具体包括：（1）基于深度学习的人工智能算法及其在工业、自动驾驶等领域的物体识别、分类、检测中的应用（2）基于激光、结构光及双目视觉的物体精确三维重建（3）地面机器人、无人机及无人船等多平台机器人的构建、基于视觉与激光等传感器的自主导航及目标识别。"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省系统工程学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1、发表高水平论文二十余篇，其中EI和ISTP收录十余篇 2、主持参与了包括江苏省自然科学基金、省重点攻关计划项目和多项横向课题"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年5月17日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=7FcVymgPh2XbMmXE51yN2Q==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

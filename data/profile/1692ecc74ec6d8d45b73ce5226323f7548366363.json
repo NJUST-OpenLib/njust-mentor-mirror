@@ -1,0 +1,234 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陈光",
+  "yxsh": "116",
+  "college": "材料科学与工程学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈光"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1962年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "昌黎"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "主任"
+        },
+        {
+          "label": "Email",
+          "value": "gchen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "高温轻合金及应用技术全国重点实验室"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315159"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://amim.njust.edu.cn/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080502|材料学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "凝固技术与新材料 ；材料结构与相变；空天动力材料技术；新型金属与先进复合材料；陆海空天军工材料技术 ；纳米材料与非晶合金；先进增材制造（ 3D打印）技术 其内涵是通过系统实验、深入研究，在正确认识、准确把握合金熔体行为、凝固与相变行为、物理化学行为、力学行为、在极端条件下的服役行为基础上，科学设计合金成分、组织结构以及材料复合与制备加工方法，创制先进航空航天材料、新型金属与先进复合材料等，注重新型高性能特种金属材料，特别是高温合金、介金属、活泼金属、难熔金属等单晶、非晶、纳米晶的制备与成形技术、材料复合与加工技术、材料性能与使用效能评价技术的研究。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "080503|材料加工工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "受控凝固与新材料；金属材料与冶金工程；先进增材制造（ 3D打印）技术 其内涵是通过系统实验、深入研究，在正确认识、准确把握合金熔体行为、凝固与相变行为、物理化学行为、力学行为、在极端条件下的服役行为基础上，科学设计合金成分、组织结构以及材料复合与制备加工方法，创制先进航空航天材料，新型金属与先进复合材料等，注重新型高性能特种金属材料，特别是高温合金、介金属、活泼金属、难熔金属等单晶、非晶、纳米晶的制备与成形技术、材料复合与加工技术、材料性能与使用效能评价技术的研究。"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "作为恢复高考制度的首届大学生，1982年3月毕业于河北机电学院（现河北科技大学）铸造专业，学位论文：高铝钢铸造性能研究，指导教师：王志书教授"
+        ],
+        [
+          "1989年获华中理工大学（现华中科技大学）硕士学位，学位论文：厚壁高强高韧球铁的研究，导师：熊国庆教授"
+        ],
+        [
+          "1999年获西北工业大学博士学位，学位论文：熔体热历史对定向凝固界面稳定性的影响，导师：傅恒志院士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国科学院院士，国家教学名师，全国五一劳动奖章、首届全国创新争先奖、陈嘉庚科学奖获得者，享受国务院政府特殊津贴专家。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "现任高温轻合金及应用技术全国重点实验室主任、高等学校教学指导委员会材料类教指委副主任委员、重点新材料研发及应用国家科技重大专项战略咨询顾问专家、国家新材料产业发展专家咨询委员会委员、新材料领域普通高等教育系列教材总主编、江苏省第十四届人大代表等"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在Nature Materials，Acta Materialia，Applied Physics Letters，Scripta Materialia等公开发表学术论文 200 余篇，出版《金属玻璃及其复合材料》、《非平衡凝固新型金属材料》、《新材料概论》等。"
+        ],
+        [
+          "Chen G, Peng YB, Zheng G, Qi ZX, Wang MZ, Yu HC, Dong CL, Liu CT. Polysynthetic twinned TiAl single crystals for high-temperature applications, Nature Materials,15(8)(2016): 876~881(IF38.891)"
+        ],
+        [
+          "Cheng JL，Chen G，Liu CT，Li Y. Innovative approach to the design of low-cost Zr-based BMG composites with good glass formation, Scientific Reports, 3(6140)(2013): 1591~1594"
+        ],
+        [
+          "G. Chen, J.L. Cheng, C.T. Liu. Large-sized Zr-based bulk-metallic-glass composite with enhanced tensile properties，Intermetallics，28 (2012) 25-33"
+        ],
+        [
+          "Cheng JL, Chen G, Gao P, Liu CT, Li Y. The critical cooling rate and microstructure evolution of Zr41.2Ti13.8Cu12.5Ni10Be22.5 composites by Bridgman solidification. Intermetallics，2010；18(1)：115~118 (IF2.231)"
+        ],
+        [
+          "G. Chen, H. Bei, Y. Cao, A. Gali, C. T. Liu, E. P. George. Enhanced plasticity in a Zr-based bulk metallic glass composite with in-situ formed intermetallic phases. Applied Physics Letters, 2009; 95，081908(IF3.554)"
+        ],
+        [
+          "Z. W. Zhang, G. Chen, H. Bei, F. Ye, G. L. Chen, C. T. Liu. Improvement of magnetic properties of an Fe - 6. 5 wt %Si alloy by directional recrystallization. Applied Physics Letters, 2008; 93(19): 191908 (IF3.554)"
+        ],
+        [
+          "Guoli Fang, G. Chen, Jinqiang Liu, Xiong Wang. Ultraviolet-Emitting Bi2O2.33 Nanosheets Prepared by Electrolytic Corrosion of Metal Bi. Journal of Physical Chemistry C, 2010；114（2）：864–867(IF4.224)"
+        ],
+        [
+          "Zhang ZW, Chen G, Chen GL. Dynamics and mechanism of columnar grain growth of pure iron under directional annealing. ACTA MATERIALIA, 2007; 55 (17): 5988-5998 (IF3.76)"
+        ],
+        [
+          "Y. J. Shi, Y. L. Du, G. Chen, G. L. Chen. First principle study on phase stability and electronic structure of YCu. Physics Letters A, 2007; 368(6): 495~498 (IF2.009)"
+        ],
+        [
+          "G. Y. Sun, G. Chen, G. L. Chen. Comparison of microstructures and properties of Zr-based bulk metallic glass composites with dendritic and spherical bcc phase precipitates. Intermetallics，2007；15(5~6)：632~634(IF2.231)"
+        ],
+        [
+          "G. Y. Sun, G. Chen, C. T. Liu, G. L. Chen. Innovative processing and property improvement of metallic glass based composites. Scripta Materialia, 2006; 55: 375~378 (IF2.949)"
+        ],
+        [
+          "Wei Wei, A.V. Nagasekhar, Guang Chen, Yip Tick-Hon, Kun Xia Wei. Origin of inhomogenous behavior during equal channel angular pressing. Scripta Materialia, 2006; 54: 1865~1869 (IF2.949)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "出版《金属玻璃及其复合材料》、《非平衡凝固新型金属材料》、《新材料概论》等。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权发明专利84项，其中国外发明专利4项。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导博士后出站4名、博士生毕业55名（郑功的学位论文被评为江苏省优秀博士学位论文）。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年6月4日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KFDpzfnoNy3vq6Awmwnt0nnfeCOcX2dscehT3ZHxI-8T",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=nn-y1PHgQ0VUofVxGuMU1Q==&yxsh=KuMKlhrvnHk=&zydm=hqcUY5OLMGc="
+}

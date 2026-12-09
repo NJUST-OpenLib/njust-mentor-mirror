@@ -1,0 +1,309 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "颜建虎",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0808 电气工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "颜建虎"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "南京"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yanjianhu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号南京理工大学自动化学院7083"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080801|电机与电器"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "本课题组招收电气工程 学硕以及专硕 研究方向： 1、新型永磁电机设计与优化 ——面向机器人关节模组电机、电动汽车轮毂电机以及汽车悬架直线电机的优化与设计研究 2、高性能电机驱动技术 ——面向机器人关节驱动控制、电动车辆驱动控制以及电磁弹射驱动控制的硬件系统设计与控制算法实现研究 3、电机传感器技术 ——位置传感器、姿态传感器设计与算法研究 欢迎对上述方向有研究兴趣的同学加入本课题组。 办公室：自动化学院7083 实验室：自动化学院5083"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2013.6- 南京理工大学 自动化学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2001.9-2005.6 南京理工大学 电气工程及其自动化 本科/学士"
+        ],
+        [
+          "2007.9-2013.6 东南大学 电气工程 硕博连读/博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "IEEE International Conference on PRECEDE2013 / Session Chair"
+        ],
+        [
+          "2021年获得校优秀教师荣誉称号"
+        ],
+        [
+          "2023年获得校级教学竞赛一等奖"
+        ],
+        [
+          "2025年获得中国高校计算机教育大会教学案例二等奖，该案例获得同元公司MWORKS软件案例认证，并收录于软件帮助文档"
+        ],
+        [
+          "指导硕士研究生获得2025年校级优秀硕士论文一篇"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE Member"
+        ],
+        [
+          "电工技术学会高级会员"
+        ],
+        [
+          "中国兵工学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、主持和参与国家自然科学基金项目各一项"
+        ],
+        [
+          "2、主持和参与江苏省自然科学基金项目各一项"
+        ],
+        [
+          "3、主持多项大型企业和研究所委托横向技术开发课题"
+        ],
+        [
+          "4、参与多项其他纵向课题"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一作者或通讯作者发表学术论文30余篇，其中高水平论文代表作："
+        ],
+        [
+          "1.Yan Jianhu, Lin Heyun, Feng Yi, Guo Xun, Huang Yunkai, Zhu Z.Q. Improved sliding mode model reference adaptive system speed observer for fuzzy control of direct-drive permanent magnet synchronous generator wind power generation system，IET Renewable Power Generation，vol.7, no.1, pp. 29-35, 2013. (SCI)"
+        ],
+        [
+          "2.Yan Jianhu, Lin Heyun, Feng Yi, Zhu Z.Q., Jin Ping, Guo Yujing, Cogging torque optimization of flux-switching transverse flux permanent magnet machine, IEEE Transactions on Magnetics, vol.49, no.5,pp.2169-2172, 2013. (SCI)"
+        ],
+        [
+          "3.Yan Jianhu, Lin Heyun, Feng Yi, Zhu Z.Q. Control of a grid-connected direct-drive wind energy conversion system, Renewable Energy, vol. 66, pp. 371-380. 2014. (SCI) (IF 3.404)"
+        ],
+        [
+          "4. 颜建虎, 林鹤云, 冯奕, 磁通切换型横向磁通永磁风力发电机, 中国电机工程学报, vol. 30, no. 21, pp. 67-72, 2010. (EI)"
+        ],
+        [
+          "5. Jianhu Yan, Qiongfang Zhang, et al. Effect of Slot Opening on the Cogging Torque of Fractional-Slot Concentrated Winding Permanent Magnet Brushless DC Motor, Journal of Magnetics, vol. 21, no. 1, pp. 78-82, 2016. (SCI) (IF 0.421)"
+        ],
+        [
+          "6. Jianhu Yan, Yi Feng. Study on Dynamic Characteristic of Wind Turbine Emulator Based on PMSM. Renewable Energy, vol. 97, pp. 731-736, 2016. (SCI) (IF 3.404)"
+        ],
+        [
+          "7. 颜建虎, 冯奕. 聚磁式横向磁通永磁盘式风力发电机设计与分析. 中国电机工程学报. vol. 37, no. 9, pp. 2964-2700, 2017. (EI)"
+        ],
+        [
+          "8. Yan Jianhu, Yang Kai, Zhang Shangkun, Feng Yi, Chen Yuansheng, Yang Hui. Comparative Investigation of Inset-type and V-type IPMSM for Light Electric Vehicle. International Journal of Applied Electromagnetics and Mechanics. vol. 54, no. 4, pp. 515-524, 2017. (SCI)(IF 0.742)"
+        ],
+        [
+          "9. 颜建虎, 汪盼, 费晨. 模块化开关磁阻式横向磁通电机设计与分析. 中国电机工程学报. 2018,38(22):6723-6730. (EI)"
+        ],
+        [
+          "10. 费晨, 颜建虎, 汪盼, 言钊. 基于改进的转矩分配函数法的开关磁阻电机转矩脉动抑制. 电工技术学报, 2018, 33(S2): 394-400. (EI)"
+        ],
+        [
+          "11. Chi Song, Yan Jianhu, Shan Liang, Wang Pan. Detent Force Minimizing for Moving-Magnet-Type Linear Synchronous Motor. IEEE Transactions on Magnetics, 2019, 55(6): 8102005. (SCI)"
+        ],
+        [
+          "12. Yan Jianhu, Song Tongyue, Chi Song, Ying Zhanfeng, High Frequency Pulse Injected Double Stage Filtering Method for Linear Permanent Magnet Motor Position Error Compensation Considering Parameter Asymmetry. Journal of Power Electronics, 2021, 21(9): 1343-1351. (SCI)"
+        ],
+        [
+          "13. Wang Jing, Yan Jianhu, Ying Zhanfeng, Initial Rotor Position and Inductance Estimation of PMSMs Utilizing Zero-Current-Clamping Effect. Journal of Power Electronics, 2022, 22(1): 50-60. (SCI)"
+        ],
+        [
+          "14. 王菁，颜建虎，季国东，单梁，应展烽. 一种基于双位置观测器的永磁同步电机低速无位置传感器控制方法[J]. 电工技术学报, 2023, 38(2): 375-386. (EI)"
+        ],
+        [
+          "15. Chi Song, Yan Jianhu, Guo Jian, Zhang Yuxi. Analysis of Mechanical Stress and Vibration Reduction of High-speed Linear Motors for Electromagnetic Launch System[J]. IEEE Transactions on Industry Applications, 2022, 58(6):7226-7240. (SCI)"
+        ],
+        [
+          "16. Chi Song, Yan Jianhu, Guo Jian, Zhang Jianjie, Zhang Yuxi. Multi-objective optimization design of permanent magnet linear synchronous machine based on stratified strategy[J]. International Journal of Applied Electromagnetics and Mechanics. 2023, 71(3): 237-259."
+        ],
+        [
+          "17. 颜建虎，李彪，时岩，张凌宇，衡培然. 主动悬架用非均匀齿圆筒型永磁直线电机多目标分层优化设计[J]. 兵工学报, 2023, 44(1): 40-50. (EI)"
+        ],
+        [
+          "18. Wang Chenggang, Yan Jianhu, Heng Peiran, Shan Liang, Zhou Xu. Enhanced LADRC for Permanent Magnet Synchronous Motor with Compensation Function Observer[J]. IEEE Journal of Emerging and Selected Topics in Power Electronics. 2023, 11(3): 3424-3434. (一区Top SCI)"
+        ],
+        [
+          "19. Wang Chenggang, Yan Jianhu, Li Wenlong, Shan Liang, Sun Le. Disturbances rejection optimization based on improved two-degree-of-freedom LADRC for permanent magnet synchronous motor systems[J]. Defence Technology, 2024, 33: 518-531. (SCI JCR Q1)"
+        ],
+        [
+          "20. Chi Song, Yan Jianhu, Guo Jian, Wang Chenggang. Double-Sided Single-Set Winding Coordinated Active Levitation Control of Linear Permanent Magnet Motor Considering Mover Air-Gap Offset[J]. IEEE Transactions on Transportation Electrification, 2024, 10(3): 6801-6811. (SCI JCR Q1 Top)"
+        ],
+        [
+          "21. 张予希, 颜建虎, 池松, 等. 考虑端部效应的动子无源型Halbach磁悬浮永磁直线电机电磁力分析[J]. 电机与控制学报, 2024, 28(06): 143-151. DOI:10.15938/j.emc.2024.06.014. (EI)"
+        ],
+        [
+          "22. Jianhu Yan , Chenggang Wang , Zhiyong Duan , Liang Shan , Song Chi. Enhanced Two-Degree-of-Freedom Integrated Position Tracking Control Strategy for PMSM Servo Systems based on SMCFO-LADRC[J]. IEEE Transactions on Transportation Electrification. 2025, 11(1): 3931-3941. DOI 10.1109/TTE.2024.3449143 (SCI JCR Q1 Top)"
+        ],
+        [
+          "23. Wang Yixing, Yan Jianhu, Zhang Long, and Yuan Liming. Three-Dimensional Electromagnetic Analytical Model of 6-DOF Maglev Planar Motor With Passive Halbach PM Mover[J]. IEEE Transactions on Magnetics. May 2025, 61(5): 8300312 doi: 10.1109/TMAG.2025.3550556 (SCI)"
+        ],
+        [
+          "24. Yan Jianhu, Wang Yixing, Zhang Long, and Lin Heyun. Passive Mover Pose Detection of Maglev Planar Motor with Hall Sensor Array Based on BP Neural Network[J]. IEEE Sensors Journal. 2026, 26(2): 2557-2568. doi: 10.1109/JSEN.2025.3637297（SCI）"
+        ],
+        [
+          "25. Zhang Weihang, Yan Jianhu, Wang Hongdian, Cheng Yu, Li Wenlong. A Position-Error-Immune Online Parameter Identification Method for Robust Sensorless Control of Surface-Mounted PMSM[J]. IEEE Journal of Emerging and Selected Topics in Power Electronics. doi: 10.1109/JESTPE.2026.3706749. (SCI, Early Access)"
+        ],
+        [
+          "26. Cheng Yu, Yan Jianhu, Li Weiyi, and Wang Yixing. Transfer-learning-based physics-informed neural networks for 6-DoF pose detection of a passive mover in a maglev planar motor with a Hall sensor array[J]. Measurement Science and Technology, 2026, 37, 376002. doi:10.1088/1361-6501/aea2b5（SCI）"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] 颜建虎, 单梁, 戚志东. MWORKS电力电子与电机系统建模与仿真[M]. 北京: 电子工业出版社, 2025."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 颜建虎，池松，周鑫昇，应展烽，张旭东. 电枢与永磁磁轭同时运动型永磁直线电机及其运行方法. 201810060158.6 (已授权 2019/5/7)"
+        ],
+        [
+          "2. 池松，颜建虎，郭健，异步起动永磁同步直线电机及其控制方法，2022-2-28，中国，ZL201911269646.9 (已授权发明专利)"
+        ],
+        [
+          "3. 颜建虎，张予希，张鉴捷，池松，应展烽. 双边长初级动永磁直线电机动子横向悬浮控制方法. 2022.08.16, 中国, 202110317365.7 (已授权发明专利)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "研究生课程"
+        ],
+        [
+          "Design and Control Simulation of Electrical Machines"
+        ],
+        [
+          "电磁弹射技术"
+        ],
+        [
+          "出版教材"
+        ],
+        [
+          "[1] 颜建虎, 单梁, 戚志东. MWORKS电力电子与电机系统建模与仿真[M]. 北京: 电子工业出版社, 2025."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "近年来已指导硕士研究生20余人，就业单位均为电网公司、国内外著名电气企业、研究所和著名IT企业。此外，部分同学深造攻读博士学位。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年10月3日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkfSMFIO1lrDJ!AhmvIQRUEipcB02Ts05G",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=M6VN3LCHV7sfokDp8-0Ppw==&yxsh=wx3VkFtexLA=&zydm=C0KH!bYnMa0="
+}

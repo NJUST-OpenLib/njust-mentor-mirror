@@ -1,0 +1,166 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "康龙",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "康龙"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽蒙城"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "long.kang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://sites.google.com/view/longkanghomepage"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "长期从事智能机器人系统研发，主要研究方向为机器人与无人系统。机器人方向主要包括具身智能机器人抓取与操作、机器人主从遥操作、机器人创新设计及其在工业与微创医疗等方面的应用等，具有丰富的机器人系统软硬件开发经验，部分研究成果已实现产业转化；无人系统方向主要包括无人机集群协同态势感知（涵盖目标识别、跟踪与定位与多源信息融合）与移动机器人自主导航与场景理解等方面的研究工作。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020-10 至 今, 南京理工大学, 计算机科学与工程学院, 副教授"
+        ],
+        [
+          "2017-09 至 2020-08, Hanyang University，医疗机器人校企产学研中心，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011-09 至 2017-08, Hanyang University, 电子系统工程与机器人工程, 博士"
+        ],
+        [
+          "2007-09 至 2011-07, 哈尔滨工业大学, 机械设计制造及其自动化, 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "海外高层次人才计划（青年项目）"
+        ],
+        [
+          "江苏省双创博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "南京理工大学学报 青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《计算机科学中的建模技术》"
+        ],
+        [
+          "《C++程序设计》"
+        ],
+        [
+          "《Python程序设计》"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "欢迎对机器人与无人系统相关研究方向（包括但不限于具身智能机器人、机器人创新设计与应用、无人机集群协同态势感知、移动机器人自主导航与场景理解）感兴趣的同学与我联系。同时，也欢迎本科生（包括计算机、自动化、光电、机械等专业）联系开展科研训练。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIjWCaFZSx6aJTAUL4IJpBCLS18fRhQC1R5raAk!PvLb",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=gcRHtHyNirFHqGPzpcXyfg==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

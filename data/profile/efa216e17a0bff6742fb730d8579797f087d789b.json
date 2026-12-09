@@ -1,0 +1,506 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "万敏杰",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "万敏杰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏无锡"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "minjiewan1992@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号电光学院A532"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84303905"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/dzgd/wmj1/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "本人隶属于陈钱教授领导的长江学者创新团队、全国首届黄大年式教师团队、极限环境光电动态测试技术与仪器全国重点实验室、江苏省视觉传感与智能感知重点实验室等多个高层次学术平台，长期从事先进光电成像与目标探测方面的研究，尤其是红外与微光夜视成像探测领域的前沿卡脖子难题，主要包括以下几个方向： [1] 极限性能成像技术：极低信噪比、极高动态范围、极高时空分辨率等极限性能红外与微光成像方法研究。 [2] 多维光场重建技术：光谱、偏振、三维空间、时间等多维光场数据的计算光学重建方法研究。 [3] 光学目标探测技术：红外、微光、多光谱、事件等典型光学目标的智能检测、识别与跟踪方法研究。 鼓励优秀本科生参与所在课题组的科研训练及毕业设计课题，欢迎具备光电成像、人工智能、嵌入式开发等理论及实践基础的同学报考课题组硕/博士研究生，我们将提供优质的软硬件平台资源及导师团队指导！感兴趣的同学可通过邮件随时与我联系：minjiewan1992@njust.edu.cn."
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "[1] 2026/06 - 今，南京理工大学，电光学院，研究员，博士生导师；"
+        ],
+        [
+          "[2] 2025/12 - 2026/06，南京理工大学，电光学院，研究员，硕士生导师；"
+        ],
+        [
+          "[3] 2023/06 - 2025/12，南京理工大学，电光学院，副教授，硕士生导师；"
+        ],
+        [
+          "[4] 2022/02 - 2025/12，南京理工大学，电光学院，副教授；"
+        ],
+        [
+          "[5] 2020/01 - 2022/01，南京理工大学，电光学院，博士后（导师：陈钱教授）。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "[1] 2014/09 - 2020/01，南京理工大学，光学工程专业，工学博士（导师：顾国华研究员）；"
+        ],
+        [
+          "[2] 2017/10 - 2018/10，Université Laval，电子信息工程专业，联合培养博士（导师：Xavier Maldague教授）；"
+        ],
+        [
+          "[3] 2010/09 - 2014/06，南京理工大学，电子科学与技术专业，工学学士。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "[1] 第十五届王大珩光学奖（全国仅30名）；"
+        ],
+        [
+          "[2] 第五届江苏青年光学科技奖（全省仅4名）；"
+        ],
+        [
+          "[3] 2024年江苏省对外科学技术促进会科技青年智库；"
+        ],
+        [
+          "[4] 2025年江苏省青年科技人才托举工程。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "[1] 电气与电子工程师协会（Institute of Electrical and Electronics Engineers, IEEE）会员；"
+        ],
+        [
+          "[2] 中国光学学会（Chinese Optical Society, COS）会员；"
+        ],
+        [
+          "[3] 中国光学工程学会（Chinese Society for Optical Engineering，CSOE）会员；"
+        ],
+        [
+          "[4] 江苏省真空学会会员；"
+        ],
+        [
+          "[5] 《南京理工大学学报（自然科学版）》青年编委；"
+        ],
+        [
+          "[6] 《首都师范大学学报（自然科学版）》青年编委；"
+        ],
+        [
+          "[7] Photonics期刊（中科院三区SCI）客座编辑，负责专刊Optical Design and Night Vision Imaging及Progress in Hyperspectral Imaging and Future Prospects；"
+        ],
+        [
+          "[8] Sustainability期刊（中科院三区SCI）客座编辑，负责专刊Sustainability of Intelligent Detection and New Sensor Technology；"
+        ],
+        [
+          "[9] 担任著名国际SCI杂志审稿人：Optics Express (OExp), Applied Optics (AO), Journal of the Optical Society of America A (JOSA A), Optics and Laser in Engineering (OLEN), Optics and Laser Technology (OLT), Optics Communications (OC), Infrared Physics & Technology (IPT), IEEE Geoscience and Remote Sensing Letters (GRSL), Optics Engineering (OE)等。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "本人近年来主持国家自然基金、JKW工程专项、兵器联合基金等重要科研项目十余项，主要包括："
+        ],
+        [
+          "[1] XXX工程重大专项（课题）；"
+        ],
+        [
+          "[2] XXX计划重点研究项目（课题）；"
+        ],
+        [
+          "[3] 防空XXX项目；"
+        ],
+        [
+          "[4] 国家自然基金青年项目；"
+        ],
+        [
+          "[5] 江苏省自然基金青年项目；"
+        ],
+        [
+          "[6] 兵器XXX联合基金项目；"
+        ],
+        [
+          "[7] 航天科技创新基金项目；"
+        ],
+        [
+          "[8] 中国博士后面上项目；"
+        ],
+        [
+          "[9] 江苏省博士后科研资助项目；"
+        ],
+        [
+          "[10] 深海载人装备全国重点实验室开放基金项目；"
+        ],
+        [
+          "[11] 中国融通集团第六十所合作项目；"
+        ],
+        [
+          "[12] 中国航天科技集团第八〇三所合作项目等。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "本人围绕光电成像与目标探测技术，在SCI、EI收录的国内外知名期刊及会议上发表论文100余篇。近年来，以第一/通讯作者身份发表的代表性论文如下："
+        ],
+        [
+          "2027年发表论文："
+        ],
+        [
+          "[1] DSTC-SRNet: A Multi-Frame Super-Resolution Method Based on Deep Spatio-Temporal Collaboration[J]. Expert Systems with Applications, 2027, 333: 133849."
+        ],
+        [
+          "[2] HyperBMU-Net: Broadband mask-guided unfolding network for snapshot hyperspectral image reconstruction[J]. Optics and Lasers in Engineering, 2027, 210: 110281."
+        ],
+        [
+          "2026年发表论文："
+        ],
+        [
+          "[1] GLMDNet: Infrared Few-Shot Object Detection Based on Global-Local Mutual Distillation Network[J]. IEEE Transactions on Geoscience and Remote Sensing, 2026, 64: 3705925."
+        ],
+        [
+          "[2] STDF-Net: Spatio-Temporal Decoupling and Frequency-Aware Fusion Network for Multi-Frame Infrared Small Target Detection[J]. IEEE Transactions on Geoscience and Remote Sensing, 2026, 65: 5011617."
+        ],
+        [
+          "[3] JASTFR-Net: Joint Attention-Based Spatio-Temporal Feature Reconstruction Network for Multi-Frame Infrared Small Target Detection[J]. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 2026, 19: 36612-36632."
+        ],
+        [
+          "[4] IRSD-DETR: A lightweight real-time detection transformer for infrared ship detection[J]. ISPRS Journal of Photogrammetry and Remote Sensing, 2026, 236: 239-254."
+        ],
+        [
+          "[5] A hybrid active contour model driven by local region-based self-organizing map for infrared image segmentation[J]. Pattern Recognition, 2026, 172: 112587."
+        ],
+        [
+          "[6] An optimized additive bias field correction model for infrared image segmentation with intensity non-uniformity[J]. Expert Systems with Applications, 2026, 316: 131787."
+        ],
+        [
+          "[7] Wavelet-enhanced deep unfolding network for compressive aperture-coded image super-resolution reconstruction[J]. Optics & Laser Technology, 2026, 193: 114272."
+        ],
+        [
+          "[8] MPFT-Net: A multiscale pooling feature transformation network-based image denoising method for low-light CMOS sensors[J]. Optics & Laser Technology, 2026, 196: 114660."
+        ],
+        [
+          "[9] NIR-EIGCCNet: A near-infrared edge information-guided color constancy method[J]. Optics & Laser Technology, 2026, 203: 115782."
+        ],
+        [
+          "[10] Adversarial noise generation modeling-based image denoising method for low-light CMOS sensors[J]. Optics & Laser Technology, 2026, 204: 116381."
+        ],
+        [
+          "[11] Multi-parameter polarization bidirectional reflectance distribution function model-based band selection method for camouflaged target discrimination[J]. Optics Communications, 2026: 133656."
+        ],
+        [
+          "[12] Multiplicative bias field correction-based hybrid active contour model for infrared image segmentation[J]. Digital Signal Processing, 2026, 172: 105854."
+        ],
+        [
+          "[13] Adaptive Dual-Frequency Denoising Network-Based Strip Non-Uniformity Correction Method for Uncooled Long Wave Infrared Camera[J]. Applied Sciences, 2026, 16(2): 1052."
+        ],
+        [
+          "[14] 基于局部对比度与方向导数的抗诱饵红外小目标检测算法[J]. 飞控与探测, 2026, 9(2): 69-81."
+        ],
+        [
+          "2025年发表论文："
+        ],
+        [
+          "[1] SGA-YOLO: A Lightweight Real-Time Object Detection Network for UAV Infrared Images[J]. IEEE Transactions on Intelligent Transportation Systems, 2025, 26(12): 22432-22446."
+        ],
+        [
+          "[2] A hybrid active contour model using local region-based K-medoids for infrared image segmentation[J]. Expert Systems with Applications, 2025, 290: 128325."
+        ],
+        [
+          "[3] Image-guided dense depth completion network based on hierarchical feature reconstruction and dynamic weight sampling[J]. Optics and Lasers in Engineering, 2025, 195: 109296."
+        ],
+        [
+          "[4] A Dense Optical Flow Map-Guided Convolutional Neural Network for Multi-Exposure Image Fusion in Dynamic Scenes[J]. Optics & Laser Technology, 2025, 192: 114086."
+        ],
+        [
+          "[5] C2-SqueezeUnet: An achromatic prior-based convolutional neural network for unsupervised color constancy[J]. Optics & Laser Technology, 2025, 192: 113590."
+        ],
+        [
+          "[6] 基于Monte Carlo法的高温尾焰红外偏振辐射传输特性仿真[J]. 物理学报, 2025, 74(11): 114201."
+        ],
+        [
+          "2024年发表论文："
+        ],
+        [
+          "[1] Underwater Image Restoration via Constrained Color Compensation and Background Light Color Space-based Haze-Line Model[J]. IEEE Transactions on Geoscience and Remote Sensing, 2024, 62: 4211615."
+        ],
+        [
+          "[2] WTAPNet: Wavelet Transform-based Augmented Perception Network for Infrared Small Target Detection[J]. IEEE Transactions on Instrumentation and Measurement, 2024, 73: 1-17."
+        ],
+        [
+          "[3] Twofold Structured Features-Based Siamese Network for Infrared Target Tracking[J]. IEEE Transactions on Computational Social Systems, 2024, 11(5): 5577-5592."
+        ],
+        [
+          "[4] Infrared Small Target Detection Based on Sub-maximum Filtering and Local Intensity Weighted Gradient Measure[J]. IEEE Sensors Journal, 2024, 24(14): 22236-22248."
+        ],
+        [
+          "[5] 基于条件生成对抗网络的低照度彩色图像增强算法[J]. 红外与激光工程, 2024, 11(53): 20240238."
+        ],
+        [
+          "2023年发表论文："
+        ],
+        [
+          "[1] Infrared Small Target Detection Based on Local Contrast-Weighted Multidirectional Derivative[J]. IEEE Transactions on Geoscience and Remote Sensing, 2023, 61: 5000816."
+        ],
+        [
+          "[2] Light self-Gaussian-attention vision transformer for hyperspectral image classification[J]. IEEE Transactions on Instrumentation and Measurement, 2023, 72: 1-12."
+        ],
+        [
+          "[3] Hybrid spatial-spectral generative adversarial network for hyperspectral image classification[J]. JOSA A, 2023, 40(3): 538-548."
+        ],
+        [
+          "[4] Global and local multi-feature fusion-based active contour model for infrared image segmentation[J]. Displays, 2023, 78: 102452."
+        ],
+        [
+          "[5] Infrared small target detection method based on multidirectional derivative and local contrast difference[C]//Optoelectronic Imaging and Multimedia Technology IX. SPIE, 2023, 12317: 98-106."
+        ],
+        [
+          "[6] 利用偏振图像加权融合及CLAHE算法的水下成像方法[J]. 飞控与探测, 2023, 6(01): 86-94."
+        ],
+        [
+          "2022年发表论文："
+        ],
+        [
+          "[1] ColorPolarNet: Residual dense network-based chromatic intensity-polarization imaging in low-light environment[J]. IEEE Transactions on Instrumentation and Measurement, 2022, 71: 1-10."
+        ],
+        [
+          "[2] Active non-uniform illumination-based underwater polarization imaging method for objects with complex polarization properties[J]. Optics Express, 2022, 30(26): 46926-46943."
+        ],
+        [
+          "[3] Periodic integration-based polarization differential imaging for underwater image restoration[J]. Optics and Lasers in Engineering, 2022, 149: 106785."
+        ],
+        [
+          "[4] Infrared target tracking based on proximal robust principal component analysis method[J]. Applied Intelligence, 2022, 52(3): 2785-2800."
+        ],
+        [
+          "[5] Unsupervised end-to-end infrared and visible image fusion network using learnable fusion strategy[J]. JOSA A, 2022, 39(12): 2257-2270."
+        ],
+        [
+          "[6] Compressive Bidirectional Reflection Distribution Function-Based Feature Extraction Method for Camouflaged Object Segmentation[J]. Photonics, 2022, 9(12): 915."
+        ],
+        [
+          "[7] Infrared ocean image simulation algorithm based on Pierson–Moskowitz spectrum and bidirectional reflectance distribution function[J]. Photonics, 2022, 9(3): 166."
+        ],
+        [
+          "[8] Residual learning-based two-stream network for RGB-T object tracking[J]. Journal of Electronic Imaging, 2022, 31(6): 063041-063041."
+        ],
+        [
+          "[9] 可见光视频去噪及其FPGA硬件实现[J]. 光学精密工程, 2022, 30(15): 1868-1879."
+        ],
+        [
+          "[10] 地球临边场景红外遥感成像仿真方法[J]. 红外与激光工程, 2022, 51(02): 24-31."
+        ],
+        [
+          "受篇幅限制，所做工作无法一一列举，其他年份发表的论文详见本人Google学术主页：?点击跳转。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "近年来，已授权专利情况如下："
+        ],
+        [
+          "[1] 基于局部区域自组织映射算法的红外图像分割方法，ZL202411250181.3"
+        ],
+        [
+          "[2] 基于多模态损失函数U型编解码网络的图像增强方法，ZL202311224573.8"
+        ],
+        [
+          "[3] 一种基于残差学习的可见光-红外序列目标跟踪方法，ZL202211143352.3"
+        ],
+        [
+          "[4] 基于多帧移位累加的低信噪比小目标检测方法，ZL202210576661.3"
+        ],
+        [
+          "[5] 基于时空聚类的动目标检测方法，ZL202110909898.4"
+        ],
+        [
+          "[6] 基于红外图像的海面舰船检测方法，ZL202110900578.2"
+        ],
+        [
+          "[7] 一种基于多特征信息融合的水平集红外图像分割方法，ZL202011638494.8"
+        ],
+        [
+          "[8] 一种适用于长程跟踪的鲁棒性视觉目标跟踪方法，ZL201810463293.5"
+        ],
+        [
+          "[9] 基于稀疏表示和转移受限粒子滤波的红外小目标跟踪方法，ZL201710792936.6"
+        ],
+        [
+          "[10] 一种用于视觉跟踪的具有光照鲁棒性的色空间构建方法，ZL201611260740.4"
+        ],
+        [
+          "[11] 基于Lowtran7大气软件的地空探测红外成像系统作用距离计算方法，ZL201610319373.4"
+        ],
+        [
+          "[12] 一种基于像素建模的移动相机下运动目标检测方法，ZL201610225318.9"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "[1] 光辐射测量技术，电子科学与技术专业（本科生），专业方向课（南京理工大学思政示范课程）;"
+        ],
+        [
+          "[2] 光电成像与信息感知前沿技术（协助授课），电子科学与技术专业（本科生），专业选修课；"
+        ],
+        [
+          "[3] 成像原理，光学工程、物理电子学、光电信息工程等专业（研究生），专业选修课。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "[1] 培养/协助培养硕士研究生29人，博士研究生6人（包含在读）："
+        ],
+        [
+          "本人自2020年起参与硕士、博士研究生培养工作，秉持“耐心、细心、用心”的“三心”原则，认真指导学生的每一篇论文撰写工作，截至目前已指导研究生以第一作者身份在光学、信息学领域SCI、EI期刊发文40余篇（包含OPTICA、IEEE、SPIE等知名系列期刊）。近3年来，课题组研究生共8人获研究生国家奖学金（2024年2人，2025年2人，2026年4人）。毕业生就业去向包括：华为、中兴、VIVO、斯特威、海康威视、瑞晟、柯达等高端技术公司，航天科技803所、航天科工8511所、中电科28所、兵器205所、兵器214所、上海光机所等优质研究所。"
+        ],
+        [
+          "[2] 担任2020级电子信息类9201040G12班导师；"
+        ],
+        [
+          "[3] 担任2023级电子信息类9231047801班导师，被评为2023-2024学年优秀班导师；"
+        ],
+        [
+          "[4] 指导研究生获2020年第十五届中国研究生电子设计竞赛全国二等奖1项；"
+        ],
+        [
+          "[5] 指导研究生获2020年第十五届中国研究生电子设计竞赛商业计划书专项赛全国三等奖1项；"
+        ],
+        [
+          "[6] 指导研究生获2021年第十六届中国研究生电子设计竞赛江苏省一等奖2项。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "夜视成像探测实验室（INVID Lab）依托于光学工程国家重点一级学科（第五轮教育部学科评估光学工程进入A类学科，2022软科中国最好学科排名光学工程名列全国排名第六），隶属于长江学者创新团队、全国首批黄大年式教学团队、极限环境光电动态测试技术与仪器全国重点实验室、江苏省视觉传感与智能感知重点实验室、教育部高维信息智能感知与系统重点实验室、教育部先进光电成像理论与技术学科创新引智基地等多个高层次研究平台。"
+        ],
+        [
+          "团队长期从事光电成像探测与专用芯片编程方面的科学研究，开放硕士、博士研究生学位攻读名额，同时也欢迎优秀本科生加入科研训练与毕业设计行列。目前，课题组面向研究生的重点培养方向如下："
+        ],
+        [
+          "[1] 红外/微光/高光谱成像机制与图像处理算法研发（侧重深度学习算法设计）；"
+        ],
+        [
+          "[2] 人工智能技术的国产化嵌入式平台编程与专用ISP芯片开发（侧重深度学习模型的嵌入式编程）；"
+        ],
+        [
+          "[3] 真空/固态夜视成像器件的测试研发（侧重测试光路搭建与测试软件编程）。"
+        ],
+        [
+          "【招生信息】欢迎2023级电光学院电子信息大类（电子科学与技术、光电信息科学与工程、电子信息工程等）、微电子学院微电子科学与工程、物理学院光电信息科学与工程（理）等专业保研、考研的优秀学子，以及外校相关专业的优质考生报考课题组研究生，特别诚挚邀请有攻读博士学位意向的本科生（硕博连读、直博）和硕士毕业生加入我们团队。课题组项目研究经费充足，学习氛围浓厚，承诺入学后配备台式机、服务器、嵌入式开发平台等科研工具，每年提供参加国际学术会议的机会。有意愿报考的同学请以邮件形式与我联系：minjiewan1992@njust.edu.cn！"
+        ],
+        [
+          "烦请各位同学动动小手，扫描关注我们的INVID Lab微信公众号！期待在科研的道路上与大家相遇，我会尽全力教好每一位同学！"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月27日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-RwJY-gyGasoNrv0xxnTUleFygHBCgaG-Hn2946D1y",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=js7adNs47gaLrgrupz4-ZQ==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

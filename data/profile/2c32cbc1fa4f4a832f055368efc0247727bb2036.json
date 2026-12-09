@@ -1,0 +1,161 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "刘辽雪",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘辽雪"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1994年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏丰县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党预备党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liaoxueliu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫街200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.11-2025.7 南京理工大学自动化学院 紫金博士后"
+        ],
+        [
+          "2025.7-至今 南京理工大学自动化学院 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013.9-2017.6 南京理工大学自动化学院 本科生"
+        ],
+        [
+          "2017.9- 2022.11 南京理工大学自动化学院 硕博连读"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 2025.1-2027.12 国家自然科学基金青年基金项目，主持，30万"
+        ],
+        [
+          "2. 2024.7- 2027.6 江苏省自然科学基金青年基金项目，主持，20万"
+        ],
+        [
+          "3.2025.1-2026.12上海航天科技创新基金，主持，30万"
+        ],
+        [
+          "4.2024.7- 2027.6 江苏省农业科技自主创新资金项目，参与，195万"
+        ],
+        [
+          "5.2025.7-2026.12 国家电网横向课题，参与，158万"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Liaoxue Liu, Xiutao Gu, Lu Wang, Jian Guo*, Yu Guo. Nonsingular predefined-time dynamic surface control of a flexible-joint space robot with actuator constraints, International Journal of Robust and Nonlinear Control, 2024, 34(6): 4213-4233."
+        ],
+        [
+          "[2] Liaoxue Liu, Yuye Lu, Xiutao Gu, Yifei Wu, Yu Guo*. Post-capture tracking control with fixed-time convergence for a free-flying flexible-joint space robot based on adaptive neural network, Neural Computing and Applications, 2024, 36: 4661-4677."
+        ],
+        [
+          "[3] Liaoxue Liu, Mengqing Hong, Xiutao Gu, Meng Ding, Yu Guo*. Fixed-time anti-saturation compensators based impedance control with finite-time convergence for a free-flying flexible-joint space robot, Nonlinear Dynamics, 2022, 109(3): 1671-1691."
+        ],
+        [
+          "[4] Liaoxue Liu, Wei Yao, Yu Guo*. Prescribed performance tracking control of a free-flying flexible-joint space robot with disturbances under input saturation, Journal of the Franklin Institute, 2021, 358(9): 4571-4601."
+        ],
+        [
+          "[5] Liaoxue Liu, Yu Guo*. Multi-objective optimization for attitude maneuver of liquid-filled flexible spacecraft based on improved hierarchical optimization algorithm, Applied Soft Computing, 2020, 96: 106598."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年12月29日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN!jkQKthOaXSmvsvG2H5aYWvJcsAWGVnSFYbcBmh6lN",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=lNrQ3kPhOiS6GjnIqBad0A==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

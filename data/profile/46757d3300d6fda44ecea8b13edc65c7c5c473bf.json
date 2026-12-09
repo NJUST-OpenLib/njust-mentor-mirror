@@ -1,0 +1,263 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "吴洪军",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0803 光学工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "吴洪军"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东滕州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "医学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wuhongjun2022@njust.edu.c"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、计算光学生物显微成像（计算光学、物理光学、生物医学光子学等理论） 2、荧光超分辨显微技术及应用（细胞生物学、生物技术、现代显微等新兴交叉学科基础）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022-至今 南京理工大学 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2019-2022 北京协和医学院（清华大学医学部） 生物医学工程专业 博士学位"
+        ],
+        [
+          "2016-2019 天津工业大学 生物医学工程专业 硕士学位"
+        ],
+        [
+          "2012-2016 济宁医学院 生物医学工程专业 学士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1、中国光学工程学会 会员"
+        ],
+        [
+          "2、中国光学学会会员 会员"
+        ],
+        [
+          "3、SPIE/OPTICA 会员"
+        ],
+        [
+          "4、中国图象图形学学会三维成像与显示专业委员会，委员"
+        ],
+        [
+          "5、Optics Letters期刊审稿人"
+        ],
+        [
+          "6、Optics Express期刊审稿人"
+        ],
+        [
+          "7、Cell Biochemistry and Biophysics期刊审稿人"
+        ],
+        [
+          "8、Pharmacology Experimental Pharmacology and Drug Discovery期刊审稿人"
+        ],
+        [
+          "9、PhotoniX Life期刊编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、国家自然科学基金青年项目，基于荧光超分辨技术的肿瘤外泌体主要成分及调控机制研究，主持"
+        ],
+        [
+          "2、中 央 高 校 基 本 科 研 业 务 费 专 项 资 金 资 助 ，基于dSTORM超分辨成像技术的干细胞神经分化异质性问题研究，主持"
+        ],
+        [
+          "3、横向合作项目，基于深度学习的单帧复合结构光照明超分辨显微成像技术开发，主持"
+        ],
+        [
+          "4、横向合作项目，用于TIRF-SIM系统的快速、自适应照明参数估计技术开发，主持"
+        ],
+        [
+          "5、横向合作项目，肿瘤外泌体形态特征与生物学功能的多尺度检测与关联分析，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Hongjun Wu, Yalan Zhao, Xiao Zhou, Tianxiao Wu, Jiaming Qian, Shijia Wu, Yongtao Liu, Chao Zuo. Super-resolution microscopy reveals new insights into organelle interactions. Advanced Imaging, 2024."
+        ],
+        [
+          "2. Hongjun Wu#，Chenlu Huang#，Liwei Wang，Qinghua Li，Yuejie Li, Linhua Zhang， Dunwan Zhu. Folate-targeted co-delivery polymersomes for efficient photo-chemo-antiangiogenic therapy against breast cancer and in vivo evaluation via OCTA/NIRF dual-modal imaging, Chinese Chemical Letters, 2022."
+        ],
+        [
+          "3. Hongjun Wu#, Ziyang Zang#, Zhenhua Pan, Jia Shi, Hongli Chen, Zhibo Han, Jianquan Yao. Combined effects of low level laser therapy and inducers on the neural differentiation of mesenchymal stem cells, IEEE Access, 2021."
+        ],
+        [
+          "4. Shijia Wu, Yalan Zhao, Zitong Zhang, Chao Zuo, Hongjun Wu*,Yongtao Liu*. The Advances and Applications of Characterization Technique for Exosomes: From Dynamic Light Scattering to Super-Resolution Imaging Technology. Photonics, 2024."
+        ],
+        [
+          "5. 吴天筱, 孔维龙, 周笑, 吴时佳, 张青清, 吴洪军*，左超*，刘永焘*. 基于上转换纳米颗粒的超分辨显微成像研究进展. 中国激光, 2025."
+        ],
+        [
+          "6. Jiaming Qian, Chunyao Wang, Hongjun Wu*, Qian Chen*，Chao Zuo*. Ensemble deep learning-enabled single-shot composite structured illumination microscopy (eDL-cSIM). PhotoniX,2025."
+        ],
+        [
+          "7. Qiwen Tan, Hongjun Wu, Yongtao Liu, Qian Chen, Chao Zuo. Advances in Axial Resolution Strategies for Super‐Resolution Imaging Systems. Small Methods, 2025."
+        ],
+        [
+          "8. Jiaming Qian, Yu Cao, Ying Bi, Hongjun Wu, Yongtao Liu, Qian Chen, Chao Zuo. Structured illumination microscopy based on principal component analysis. eLight,2023."
+        ],
+        [
+          "9. Yongtao Liu, Jiajia Zhou, Shihui Wen,Fan Wang, Hongjun Wu,Qian Chen*,Chao Zuo*,Da-Yong Jin*. On-Chip Mirror Enhanced Multiphoton Upconversion Super-Resolution Microscopy. Nano letters, 2023."
+        ],
+        [
+          "10.Maoxian Zhang#, Xinyu Han#, Jiaming Qian*, Hongjun Wu, Tianchi Kang, Yuzhen Zhang, Qian Chen*, Chao Zuo*. Breaking the Resolution Barrier in Incoherent Structured Illumination Microscopy via High-Modulation Coefficient Mapping and Principal Component Analysis (PCA-iSIM). Laser & Photonics Reviews, 2026."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "专利"
+        ],
+        [
+          "（1）基于上转换纳米颗粒的超分辨三维定位与追踪方法，CN202410884853.X，202407 /5"
+        ],
+        [
+          "（2）基于主成分分析的平铺和分层自适应三维结构光照明显微成像方法，CN202410513452.3，202404/5"
+        ],
+        [
+          "（3）一种三维荧光辅助吸收和折射率解耦合的系统及方法，CN202410622198.0，202405/5"
+        ],
+        [
+          "（4）基于二分加速参数估计算法的结构光照明显微成像方法，CN202311364466.5，202310/7"
+        ],
+        [
+          "（5）多光子片上增强上转换超分辨显微成像方法，CN202310616113.3，202305/5"
+        ],
+        [
+          "（6）一种基于基态关联的超线性红外共聚焦受激辐射超分辨系统及方法，CN202310386617.0，202304/4"
+        ],
+        [
+          "（7）基于主成分分析的稳健的抗运动结构光照明超分辨显微成像方法，CN202211580285.1，2022/6"
+        ],
+        [
+          "（8）基于主成分分析的结构光照明显微成像方法，CN202211295359.7，2022/5"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《工程项目管理概论》本科课程任课教师；"
+        ],
+        [
+          "《大学生职业生涯规划》本科课程任课教师。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "协助指导研究生5名，其中硕士生4名，博士生1名。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "目前团队已建成为以南理工智能计算成像实验室（基础研究平台），南理工科技园（工程研究平台），南理工产业孵化园（创新创业平台），南理工智能计算成像研究院（产业孵化载体）为核心的“四位一体”式的基础研究与成果转化平台集群。科研成果已布局中国发明专利68项、PCT专利20项、美国专利11项，形成了“智能计算光学成像”从核心原理到关键技术，从国内到国外的“全方位立体保护”。研制出全球首台非干涉多模态定量相位显微镜、我国首台商业化数字全息显微镜与无透镜全息显微镜，实时高速结构光彩色三维成像仪，真三维人脸扫描与识别系统、孔径编码超分辨红外成像系统等，具有完全自主知识产权。研制的全球首台非干涉多模态定量相位显微镜获2022年年度日内瓦国际发明展“特别嘉许金奖”（中国大陆仅2项），研制的培养箱内小型化多模态定量相位显微镜获2022年度首届中国光电仪器品牌榜“金奖”（全国仅10 项）。多项成果应用于国内外知名企业与科研院所，多项技术正依托南理工智能计算成像研究院新型研发机构进行产业孵化，取得了显著的经济效益和社会效益。研究成果对打破我国高端光学仪器依赖进口的不利局面，推动先进光电成像技术与仪器行业转型升级具有重要意义。详细信息见网址：https://scilaboratory.com/"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月15日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCs4uE6PD1rUtNdaQWqfGZ9fLNhl4rJT7asfaY3kIKtG",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=7oX!loavXbSKFyP!1MdQew==&yxsh=nViOLrEun5w=&zydm=Teq9QL5fm90="
+}

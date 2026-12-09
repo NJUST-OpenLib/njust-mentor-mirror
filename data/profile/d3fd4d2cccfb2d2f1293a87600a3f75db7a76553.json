@@ -1,0 +1,273 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "刘东",
+  "yxsh": "108",
+  "college": "能源与动力工程学院",
+  "discipline": "0807 动力工程及工程热物理",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘东"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏南京市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liudong15@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫街200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315776"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://scholar.google.com/citations?user=K_bPlHQAAAAJ"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0807|动力工程及工程热物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "能源有序转化：1）太阳能全光谱利用；2）化石燃料低碳转化；3）可再生能源与化石能源互补转化 热质可控传输：1）传热（热辐射）；2）传质（电化学传质）；3）传光（光与物质相互作用） 催化界面工程：1）二氧化碳还原；2）分解水制氢；3）甲烷干重整；4）光/热/电耦合催化"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2015年7月至今，南京理工大学，能源与动力工程学院"
+        ],
+        [
+          "2018年6月至2018年9月，University of Michigan，访问学者，合作者：L. Jay Guo教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010年9月至2015年7月，清华大学热能工程系，工学博士，导师：段远源教授"
+        ],
+        [
+          "2014年2月至2014年8月，MIT，Device Research Lab，访问学生，合作导师：Evelyn N. Wang教授"
+        ],
+        [
+          "2006年9月至2010年7月，清华大学热能工程系，工学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "5. 全国高校黄大年式教师团队成员，2025"
+        ],
+        [
+          "4. 国防科技创新团队奖成员，2023"
+        ],
+        [
+          "3. 国家自然科学基金优秀青年科学基金获得者，2023"
+        ],
+        [
+          "2. 江苏省优秀青年基金获得者，2020"
+        ],
+        [
+          "1. 入选江苏省创新创业人才引进计划“双创博士”，2016"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 基金委、教育部评审专家"
+        ],
+        [
+          "2. 中国高等教育学会资源能源教育分会理事"
+        ],
+        [
+          "3. 中国工程热物理学会传热传质分会青年委员会、江苏省碳达峰碳中和标准化技术委员会委员"
+        ],
+        [
+          "4. Scientific Reports、热能动力工程期刊编委"
+        ],
+        [
+          "5. Joule、ACS Energy Letters、Angew Chem Int Ed等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "在研项目"
+        ],
+        [
+          "5. 国家自然科学基金优秀青年科学基金，2024.01-2026.12，200万元，主持"
+        ],
+        [
+          "4. 国家重点研发计划项目课题，2021.12-2026.11，391万元，主持"
+        ],
+        [
+          "3. 国家自然科学基金重大科研仪器研制项目，2025.01-2029.12，793万元，参与"
+        ],
+        [
+          "2. 国家自然科学基金基础科学中心项目（第一期结题优秀并获滚动资助），2024.04-2028.12，1000万元，参与"
+        ],
+        [
+          "1. 江苏省重点研发计划项目课题，2022.01-2026.01，430万元，参与"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性论文"
+        ],
+        [
+          "交叉学科"
+        ],
+        [
+          "1. Ji C#, Liu D#*, Zhang C, Guo L J*. Ultrathin-metal-film-based transparent electrodes with relative transmittance surpassing 100%. Nature Communications, 2020, 11: 3367.（影响因子18.1）"
+        ],
+        [
+          "2. Liu N#, Chen L#, Deng K#, Feng H*, Zhang Y, Duan J, Liu D*, Li Q*. Multiscale model to resolve the chemical environment in a pressurized CO2-captured solution electrolyzer. Science Bulletin, 2023, 68, 1143-1152.（影响因子20.7）"
+        ],
+        [
+          "3. Deng K#, Zhang Y#, Feng H#, Liu N, Ma L, Duan J, Wang Y, Liu D*, Li Q*. Efficient solar fuel production with a high-pressure CO2-captured liquid feed. Science Bulletin, 2022, 67, 1467-1476.（影响因子20.7）"
+        ],
+        [
+          "能源学科"
+        ],
+        [
+          "1. Deng K, Feng H, Zhang Y, Liu D*, Li Q*. Ampere-level membrane-less water electrolysis enabled by rose-petal-effect-mimetic interface. Joule, 2023, 7, 1852-1866.（影响因子37.1）"
+        ],
+        [
+          "2. Liu B#, Ma L#, Feng H, Zhang Y, Duan J, Wang Y, Liu D*, Li Q*. Photovoltaic-powered electrochemical CO2 reduction: benchmarking against the theoretical limit. ACS Energy Letters, 2023, 8, 981-987.（影响因子17.5）"
+        ],
+        [
+          "3. Wang R, Liu D*, Li Q, Xuan Y*, Jin H, Guo L. Photothermal catalysis: a viewpoint from exergy. Energy & Environmental Science, 2025, 18, 9302-9311.（影响因子30.5）"
+        ],
+        [
+          "传热学科"
+        ],
+        [
+          "1. Liu D*, Li Q, Xuan Y M. Reticulated porous volumetric solar receiver designs guided by normal absorptance and hemispherical volumetric emittance investigations. International Journal of Heat and Mass Transfer, 2017, 114: 1067-1071."
+        ],
+        [
+          "2. Zhang H, Liu D*, Li Q*. Measurements and correlation of hydraulic resistance for H2O/CO2 mixtures at supercritical pressure. International Journal of Heat and Mass Transfer, 2022, 194, 123095."
+        ],
+        [
+          "3. Zhang H, Liu D*, Li Q*. Deterioration and Instability of Heat Transfer to H2O/CO2 Mixtures in Near-Critical Region for Horizontal Flow. ASME Journal of Heat and Mass Transfer, 2023, 145, 054501."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 授权美国发明专利1项、中国发明专利10余项"
+        ],
+        [
+          "2. 制订江苏省地方计量技术规范1项、企业标准1项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程《工程热力学》"
+        ],
+        [
+          "研究生课程《微尺度传热学》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已（共同）培养博士生6人、硕士生20余人"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月13日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkn5Y1ubcD3gRtLwND9JZbySxkAbEsdbqD",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=J4BTMZR3a4uXrxbdGfG!YQ==&yxsh=z0ZhFq3CtZw=&zydm=VSHenG9Ar-w="
+}

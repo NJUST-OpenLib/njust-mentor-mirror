@@ -1,0 +1,122 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "黄昱铭",
+  "yxsh": "130",
+  "college": "数学与统计学院",
+  "discipline": "0701 数学",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "黄昱铭"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1995年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "常州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yuming.huang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://math.njust.edu.cn/hym/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0701|数学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "几何计算，计算机图形学，智能制造，机器学习"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025 - 至今，南京理工大学，数学与统计学院，副教授。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2018 - 2019 ，香港中文大学，工程学院，硕士；\n2022 - 2025 ，曼彻斯特大学，机械与航空学院，博士。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家海外高层次青年人才， 2026；"
+        ],
+        [
+          "Siggraph Asia 最佳论文奖， 2022。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月28日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPWn08!4a8lcauQja23D7e0PT3JMjZ8p00PtLz!OAwY1",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=FM0Fuc1H83!R-YBy6irQog==&yxsh=zQt1Wl3TClE=&zydm=Mlm5xNQTyuc="
+}

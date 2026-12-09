@@ -1,0 +1,496 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李泽超",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李泽超"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年5月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "院长"
+        },
+        {
+          "label": "Email",
+          "value": "zechao.li@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "报考课题组博、硕士研究生请Email我"
+        },
+        {
+          "label": "单位电话",
+          "value": "报考课题组博、硕士研究生请Email我"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://zechao-li.github.io/; https://imag-njust.net/zcli"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "图像视频智能理解，多模态预训练模型，垂域大模型，视觉异常检测，视觉内容生成，具身智能 具体详见： https://zechao-li.github.io/ https://imag-njust.net/zcli/ 建议致力于发表顶级论文或工程，做出具有影响力成果的学生报考，注重学生的工作态度和研究兴趣，偏爱“四好”学生：态度好，数学好，编程好，英语好。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "07/2025~ 至今 南京理工大学 计算机学院 院长"
+        ],
+        [
+          "07/2023~ 07/2025 南京理工大学 计算机学院 副院长"
+        ],
+        [
+          "07/2018~ 至今 南京理工大学 计算机学院 博士生导师、工信部重点实验室主任"
+        ],
+        [
+          "07/2017~ 至今 南京理工大学 计算机学院 教授（破格）"
+        ],
+        [
+          "09/2016 ~ 06/2017 南京理工大学 计算机学院 副教授"
+        ],
+        [
+          "08/2013 ~ 08/2016 南京理工大学 计算机学院 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "09/2008 ~ 07/2013 中国科学院自动化研究所 模式识别国家重点实验室 工学博士"
+        ],
+        [
+          "09/2004 ~ 07/2008 中国科学技术大学 电子工程与信息科学系 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024年获批国家杰出青年科学基金"
+        ],
+        [
+          "ACM Multimedia Asia 2024最佳论文奖"
+        ],
+        [
+          "2023年中国多媒体优秀服务贡献者"
+        ],
+        [
+          "2022年度中国电子学会自然科学一等奖（排名：2）"
+        ],
+        [
+          "2022-2024年全球前2%顶尖科学家"
+        ],
+        [
+          "2020-2023年爱思唯尔中国高被引学者"
+        ],
+        [
+          "ACM Multimedia Asia 2020最佳论文奖"
+        ],
+        [
+          "2020年度江苏省科学技术一等奖（排名：2）"
+        ],
+        [
+          "国家“万人计划”青年拔尖人才"
+        ],
+        [
+          "2018年上海市科技进步一等奖"
+        ],
+        [
+          "ICIMCS 2018最佳学生论文奖"
+        ],
+        [
+          "2017年度江苏省科学技术一等奖（排名：3）"
+        ],
+        [
+          "2017年获批江苏省杰出青年基金"
+        ],
+        [
+          "中国科学院优秀博士论文奖"
+        ],
+        [
+          "中国计算机学会优秀博士论文奖"
+        ],
+        [
+          "IEEE MMSP 2015论文奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE TPAMI编委"
+        ],
+        [
+          "IEEE TMM编委"
+        ],
+        [
+          "IEEE TCSVT编委"
+        ],
+        [
+          "IEEE TNNLS编委（2021-2025）"
+        ],
+        [
+          "Information Sciences编委（2020-2024）"
+        ],
+        [
+          "Image and Vision Computing编委（2023-2024）"
+        ],
+        [
+          "Multimedia Tools and Applications编委（2023-2024）"
+        ],
+        [
+          "The Visual Computer编委（2023-2024）"
+        ],
+        [
+          "IEEE/CAA Journal of Automatica Sinica（自动化学报英文版）青年编委,（2021.10-）"
+        ],
+        [
+          "JCST编委（2019.01-）"
+        ],
+        [
+          "CAAI Transactions on Intelligence Technology青年编委（2020.04-2022.05）"
+        ],
+        [
+          "Neurocomputing编委（2018-2020）"
+        ],
+        [
+          "KSII Transactions on Internet and Information Systems编委（2016-2021）"
+        ],
+        [
+          "CSIG理事"
+        ],
+        [
+          "CSIG机器视觉专委会常务委员"
+        ],
+        [
+          "CSIG多媒体专委会常务委员"
+        ],
+        [
+          "CCF多媒体专委会副秘书长"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家杰出青年科学基金、新一代人工智能国家科技重大项目、国家重点研发、国家自然基金联合重点项目、国家973青年科学家专题项目、863项目、国家自然基金项目、江苏省攀登项目和杰出青年基金等"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "已发表100+篇论文，其中CCF A类期刊和会议论文60+篇，具体信息见：https://imag-njust.net/zcli/"
+        ],
+        [
+          "部分论文如下："
+        ],
+        [
+          "21. Jingtao Wang (博士生), Hao Tang, Yanpeng Sun, Shengfeng He, Zechao Li. CylindFormer: Image-to-Point Cloud Registration with Cylindrical Transformer. International Journal of Computer Vision (IJCV) 2026."
+        ],
+        [
+          "20. Weihao Bo (博士生), Yanpeng Sun, Yu Wang, Xinyu Zhang, Zechao Li. FedMGP: Personalized Federated Learning with Multi-Group Text-Visual Prompts. Annual Conference on Neural Information Processing Systems (NeurIPS) 2025."
+        ],
+        [
+          "19. Jiawei Gu (博士生), Ziyue Qiao, Xinming Li, Zechao Li. Revitalizing SVD for Global Covariance Pooling: Halley’s Method to Overcome Over-Flattening. Annual Conference on Neural Information Processing Systems (NeurIPS) 2025."
+        ],
+        [
+          "18. Jiawei Gu (博士生), Ziyue Qiao, Zechao Li. Refining Norms: A Post-hoc Framework for OOD Detection in Graph Neural Networks. Annual Conference on Neural Information Processing Systems (NeurIPS) 2025."
+        ],
+        [
+          "17. Peng Xing (博士生), Haofan Wang, Yanpeng Sun, Qixun Wang, Xu Bai, Hao Ai, Jen-Yuan Huang, Zechao Li. CSGO: Content-Style Composition in Text-to-Image Generation. Annual Conference on Neural Information Processing Systems (NeurIPS) 2025."
+        ],
+        [
+          "16. Jiawei Gu (博士生), Ziyue Qiao, Zechao Li. Gradient Short-Circuit: Efficient Out-of-Distribution Detection via Feature Intervention. International Conference on Computer Vision (ICCV) 2025."
+        ],
+        [
+          "15. Peng Xing (博士生), Ning Wang, Yanpeng Sun, Jinhui Tang, Zechao Li*. Refine, Control and Distill: A Text-to-Image Framework for Faithful Image Generation. IEEE Trans. on Pattern Analysis and Machine Intelligence (TPAMI), 2025."
+        ],
+        [
+          "14. Peng Xing (博士生), Ning Wang, Jianbo Ouyang, Zechao Li*. Inv-Adapter: ID Customization Generation via Image Inversion and Lightweight Adapter. IEEE Trans. on Pattern Analysis and Machine Intelligence (TPAMI), 2025."
+        ],
+        [
+          "13. Yu Liu (硕士生), Hao Tang, Haiqi Zhang, Jing Qin, Zechao Li*. OT-DETECTOR: Delving into Optimal Transport for Zero-shot Out-of-Distribution Detection. International Joint Conference on Artificial Intelligence (IJCAI) 2025."
+        ],
+        [
+          "12. Hao Tang (博士生), et al. Complementary Triple-Decoder Network for Robust RGB-T Salient Object Detection. IEEE Trans. on Pattern Analysis and Machine Intelligence (TPAMI), 2025."
+        ],
+        [
+          "11. Yanpeng Sun (博士生), et al. VRP-SAM: SAM with Visual Reference Prompt. CVPR, 2024."
+        ],
+        [
+          "10. Wei Tang (博士生), et al. Context Disentangling and Prototype Inheriting for Robust Visual Grounding. IEEE Trans. on Pattern Analysis and Machine Intelligence (TPAMI), 2024."
+        ],
+        [
+          "9. Yanpeng Sun (博士生), et al. Singular Value Fine-tuning: Few-shot Segmentation requires Few-parameters Fine-tuning. NeuIPS 2022."
+        ],
+        [
+          "8. Zechao Li, Yanpeng Sun (博士生), Liyan Zhang, Jinhui Tang. CTNet: Context-based Tandem Network for Semantic Segmentation. IEEE Trans. on Pattern Analysis and Machine Intelligence (TPAMI), 2022. ESI高被引论文"
+        ],
+        [
+          "7. Zechao Li, Jinhui Tang, Liyan Zhang, Jian Yang. Weakly-supervised Semantic Guided Hashing for Social Image Retrieval. International Journal of Computer Vision (IJCV), 2020. ESI高被引论文"
+        ],
+        [
+          "6. Yonghua Pan (博士生), Zechao Li (通讯作者), Liyan Zhang, Jinhui Tang. Distilling Knowledge in Causal Inference for Unbiased Visual Question Answering. ACM Multimedia Asia 2020. 最佳论文奖"
+        ],
+        [
+          "5. Zechao Li, Jinhui Tang, Tao Mei: Deep Collaborative Embedding for Social Image Understanding. IEEE Trans. on Pattern Analysis and Machine Intelligence (TPAMI) 2019. ESI高被引论文"
+        ],
+        [
+          "4. Hao Tang (博士生), Zechao Li (通讯作者), Zhimao Peng, Jinhui Tang. BlockMix: Meta Regularization and Self-Calibrated Inference for Metric-Based Meta-Learning. ACM Multimedia 2020. Oral"
+        ],
+        [
+          "3. Zhimao Peng (硕士生), Zechao Li (通讯作者), Junge Zhang, Yan Li, Guo-Jun Qi, Jinhui Tang. Few-Shot Image Recognition with Knowledge Transfer. International Conference in Computer Vision (ICCV) 2019."
+        ],
+        [
+          "2. Jie Lin (硕士生), Zechao Li, Jinhui Tang. Discriminative Deep Hashing for Scalable Face Image Retrieval. IJCAI 2017."
+        ],
+        [
+          "1. Zechao Li, Jing Liu, Jinhui Tang, Hanqing Lu. Robust Structured Subspace Learning for Data Representation. IEEE Trans. on Pattern Analysis and Machine Intelligence 37(10): 2085-2098, 2015. ESI高被引论文"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《媒体计算》，新一代人工智能系列教材，高等教育出版社2026，ISBN 978-7-04-066215-3"
+        ],
+        [
+          "Understanding-Oriented Multimedia Content Analysis. Springer Theses, Springer 2017, ISBN 978-981-10-3688-0"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权美国国际专利1项，申请中国发明专利20+项，其中授权14项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《媒体计算基础》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "具体详见：https://imag-njust.net/zcli/"
+        ],
+        [
+          "每年博士生名额2-3名，硕士生2-4名（择优而定）"
+        ],
+        [
+          "博士生："
+        ],
+        [
+          "2026级：杜冠辰、刘超凡、朱芷若、胡刘兵、应子豪"
+        ],
+        [
+          "2025级：张海信、冀超、李晓洁、朱宗信（直博生）、施铮（直博生）、张超（在职）"
+        ],
+        [
+          "2024级：石磊、高乙友、蔡兵、徐凡康、苗心雨（直博生）、张昊（直博生）"
+        ],
+        [
+          "2023级：何成、王京涛、薄维昊"
+        ],
+        [
+          "2022级：马家奇"
+        ],
+        [
+          "硕士生："
+        ],
+        [
+          "2026级：周晋萱"
+        ],
+        [
+          "2025级：董一汉、史锦民、王若琳、孙兰"
+        ],
+        [
+          "2023级：刘励"
+        ],
+        [
+          "中国科协青年科技人才培育工程博士生专项："
+        ],
+        [
+          "薄维昊、徐凡康"
+        ],
+        [
+          "优秀博士论文获得者："
+        ],
+        [
+          "舒祥波（江苏省、中国人工智能学会优博）、唐昊（校优秀博士论文）、孙彦鹏（校优秀博士论文）"
+        ],
+        [
+          "优秀硕士论文获得者"
+        ],
+        [
+          "彭志茂（2021年校优秀硕士论文）、朱帜帆（2022年校优秀硕士论文）"
+        ],
+        [
+          "国家奖学金获得者："
+        ],
+        [
+          "舒祥波、金露、林杰、彭志茂、朱帜帆、房梓晔、邢鹏、蒋鑫、刘宇"
+        ],
+        [
+          "已毕业学生："
+        ],
+        [
+          "博士生："
+        ],
+        [
+          "2022级：蒋鑫（人民日报社传播内容认知全国重点实验室博士后）、邢鹏（阶跃星辰）、张海奇"
+        ],
+        [
+          "2021级：顾嘉伟（博士后）"
+        ],
+        [
+          "2020级：赵恒颢（南京林业大学）、唐伟（扬州大学）、张玉涛（民政部低收入家庭认定指导中心）"
+        ],
+        [
+          "2019级：潘永华（广西科学院）、唐昊（博士后）、孙彦鹏（博士后）"
+        ],
+        [
+          "2014级：王梦荫（大连民族大学）"
+        ],
+        [
+          "2013级：金露（南京理工大学副教授）"
+        ],
+        [
+          "2012级：舒祥波（南京理工大学教授）、王学明（华为）"
+        ],
+        [
+          "硕士生："
+        ],
+        [
+          "2023级：刘宇（出国读博）、李健（中科院自动化所）、秦婧雯（麦当劳）"
+        ],
+        [
+          "2022级：房梓晔（美团）、王浩骅（南京电信）"
+        ],
+        [
+          "2021级：付孝德（荣耀）、丁玉清（得物APP）"
+        ],
+        [
+          "2020级：邢鹏（南理工读博）、潘礼勇（28所）"
+        ],
+        [
+          "2019级：王晓莉（南京林业大学教师）、丁志峰（嘉兴中学教师）、姚翔宇（厦门大学读博）、王锦荟（空空导弹研究院）、袁呈呈（MSRA-苏州）"
+        ],
+        [
+          "2018级：朱帜帆（布里斯托大学读博）、闫昭（中兴）、练连荣（上海途虎）、李煌（好未来）"
+        ],
+        [
+          "2017级：彭志茂（南开大学读博）、黄毅（网易）、孙燮（中兴）、江波（公务员）"
+        ],
+        [
+          "2016级：艾鑫（华为）、张雪晴（Citrix，美国思杰公司）、林杰（阿里）"
+        ],
+        [
+          "2015级：周华君（中山大学读博）、吴倩豪（南京理工大学读博）、胡铜铃（华泰证券）、刘卉（烽火通信）"
+        ],
+        [
+          "2014级：林学飞（华为）"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "智能媒体分析研究中心：https://imag-njust.net/"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月21日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOaNZc2Ps1USPNaKXJTYwgAENq1eBBuYw!k89j9j8sWs",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=0cp1q9!m33aFiXtUSaytcQ==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

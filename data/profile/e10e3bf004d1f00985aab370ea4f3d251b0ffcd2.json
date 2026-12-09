@@ -1,0 +1,196 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "邹文成",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "邹文成"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东日照市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wenchengzou@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "多智能体系统、智能控制、非线性系统、采样控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020年10月-2022年10月 澳门大学 智慧城市物联网国家重点实验室"
+        ],
+        [
+          "2022年10月-今 南京理工大学 自动化学院"
+        ],
+        [
+          "（其中，2024年3月—2025年2月于国家自然科学基金委信息科学部兼聘）"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011年9月-2015年6月 南京理工大学 电气工程及其自动化专业 本科"
+        ],
+        [
+          "2015年9月-2020年6月 南京理工大学 控制科学与工程专业 博士（硕博连读）"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2021年11月 江苏省优秀博士学位论文奖"
+        ],
+        [
+          "2022年12月 中国自动化学会优秀博士学位论文提名奖"
+        ],
+        [
+          "2023年11月 江苏省自然科学百篇优秀成果论文"
+        ],
+        [
+          "2025年3月 第十届中国科协青年人才托举工程"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金委员会，青年基金项目，采样输出交互下异构切换非线性多智能体系统的协同控制，2024.01-2026.12，主持"
+        ],
+        [
+          "江苏省科技厅，江苏省自然科学基金青年项目，异构切换非线性多智能体系统的采样协同控制，2023.07-2026.6，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Wencheng Zou, Jiantao Zhou, A novel neural-network-based consensus protocol of nonlinear multiagent systems. IEEE Transactions on Automatic Control, DOI: 10.1109/TAC.2023.3314653."
+        ],
+        [
+          "[2] Wencheng Zou, Choon Ki Ahn, Zhengrong Xiang, Analysis on existence of compact set in neural network control for nonlinear systems. Automatica, 2020, 120：Article NO. 109155."
+        ],
+        [
+          "[3] Wencheng Zou, Peng Shi, Zhengrong Xiang, Yan Shi, Consensus tracking control of switched stochastic nonlinear multiagent systems via event-triggered strategy. IEEE Transactions on Neural Networks and Learning Systems, 2020, 31 (3): 1036-1045. (入选ESI高被引、多次入选热点论文)"
+        ],
+        [
+          "[4] Wencheng Zou, Peng Shi, Zhengrong Xiang, Yan Shi, Finite-time consensus of second-order switched nonlinear multi-agent systems. IEEE Transactions on Neural Networks and Learning Systems, 2020, 31 (5): 1757-1762. (入选ESI高被引)"
+        ],
+        [
+          "[5] Wencheng Zou, Choon Ki Ahn, Zhengrong Xiang, Fuzzy-approximation-based distributed fault-tolerant consensus for heterogeneous switched nonlinear multiagent systems, IEEE Transactions on Fuzzy Systems, 2021, 29 (10): 2916-2925. (入选ESI高被引、多次入选热点论文)"
+        ],
+        [
+          "[6] Wencheng Zou, Jian Guo, Choon Ki Ahn, Zhengrong Xiang, Sampled-data consensus protocols for a class of second-order switched nonlinear multiagent systems, IEEE Transactions on Cybernetics, 2023, 53 (6): 3726-3737."
+        ],
+        [
+          "[7] Wencheng Zou, Zhengrong Xiang, Choon Ki Ahn, Mean square leader-following consensus of second-order nonlinear multi-agent systems with noises and unmodeled dynamics. IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2019, 49 (12): 2478-2486."
+        ],
+        [
+          "[8] Wencheng Zou, Xiao Wen, Jian Guo, Zhengrong Xiang, Novel reference trajectory-based finite-time consensus protocols for multiagent systems with non-identical nonlinear dynamics. IEEE Transactions on Network Science and Engineering, 2023, 10 (2): 1107-1118."
+        ],
+        [
+          "[9] Wencheng Zou, Jian Guo, Zhengrong Xiang, Sampled-data leader-following consensus of second-order nonlinear multi-agent systems without velocity measurements. International Journal of Robust and Nonlinear Control, 2018, 28 (17): 5634-5651."
+        ],
+        [
+          "[10] Wencheng Zou, Choon Ki Ahn, Zhengrong Xiang, Event-triggered consensus tracking control of stochastic nonlinear multi-agent systems. IEEE Systems Journal, 2019, 13 (4): 4051-4059."
+        ],
+        [
+          "[11] Wencheng Zou, Kewei Qian, Zhengrong Xiang, Fixed-time consensus for a class of heterogeneous nonlinear multiagent systems. IEEE Transactions on Circuits and Systems II: Express Briefs, 2020, 67 (7): 1279-1283."
+        ],
+        [
+          "[12] Wencheng Zou, Yueying Huang, Choon Ki Ahn, Zhengrong Xiang, Containment control of linear multiagent systems with stochastic disturbances via event-triggered strategies. IEEE Systems Journal, 2020, 14 (4): 4810-4819."
+        ],
+        [
+          "[13] Wencheng Zou, Chao Zhou, Jian Guo, Zhengrong Xiang, Global adaptive leader-following consensus for second-order nonlinear multiagent systems with switching topologies. IEEE Transactions on Circuits and Systems II: Express Briefs, 2021, 68 (2): 702-706."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年7月21日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAtq2INRKFjppApAFY0GOvI6K0e2ZrMPNHLN2tNcvvgh",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=EzSzCXBboPp5fxUZ7b8NJw==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

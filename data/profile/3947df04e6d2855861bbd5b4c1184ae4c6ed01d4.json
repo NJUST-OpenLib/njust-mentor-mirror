@@ -1,0 +1,373 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "俞叶峰",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "俞叶峰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏常州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国民主同盟盟员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yf_yu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、超构表面器件与应用；2、微纳光电子器件与应用。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023年01月至 今 ：南京理工大学·微电子学院（集成电路学院） 教授，博导"
+        ],
+        [
+          "2018年06月至2022年12月：南京理工大学·电子工程与光电技术学院 教授，博导"
+        ],
+        [
+          "2011年09月至2018年06月: 新加坡科技发展局·数据存储研究所 科研人员"
+        ],
+        [
+          "2006年07月至2011年09月: 新加坡南洋理工大学 助理研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "博士 法国巴黎东大学数学和通讯科技学院 2007-2012"
+        ],
+        [
+          "硕士 武汉大学物理科学与技术学院 2003-2006"
+        ],
+        [
+          "学士 武汉大学物理科学与技术学院 1998-2002"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2019年 江苏省特聘教授"
+        ],
+        [
+          "2019年 江苏省“双创人才”"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "2019-2021 国家高层次人才项目 介质纳米天线 300万 主持"
+        ],
+        [
+          "2021-2022 横向项目 超构透镜及应用 130万 主持"
+        ],
+        [
+          "2023-2024 重点实验室基金 整形超表面器件研究 10万 主持"
+        ],
+        [
+          "2024-2027 江苏省基础研究基金 量子芯片基础研究 500万 主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "2025年"
+        ],
+        [
+          "40. W. Sun, Y. Xiao, P. Yan, F. Sun, X. Zhang, C. Sheng, Q. Wang, and Y. F. Yu, \"Observation of memristive behavior in PDMS-glass nanofluidic chip,\" Nano Research 18 (2), 94907098 (2025)"
+        ],
+        [
+          "2024年"
+        ],
+        [
+          "39. J. Ding, S. Zhu, Y. Xiao, Z. Zhou, M. Siraj, Y. Shi, and Y. F. Yu, \"Randomized metalens array homogenizer for enhanced laser beam shaping,\" Optics Express 32 (23), 40514-40522 (2024)"
+        ],
+        [
+          "38. Y. Xiao, C. Gao, J. Jin, W. Sun, B. Wang, Y. Bao, C. Liu, W. Huang, H. Zeng, Y. F. Yu, \"Recent Progress in Neuromorphic Computing from Memristive Devices to Neuromorphic Chips,\" Advanced Devices & Instrumentation, 5, 0044, (2024)"
+        ],
+        [
+          "37. Y. Xiao, W. Sun, C. Gao, J. Jin, M. Siraj, P. Yan, F. Sun, X. Zhang, Q. Wang, W. Huang, C. Sheng, and Y. F. Yu, \"Neural functions enabled by a polarity-switchable nanofluidic memristor,\" Nano Letters, 24 (40), 12515-12521, (2024)"
+        ],
+        [
+          "36. C. Liu, J. Jin, Y. Xiao, X. Wang, P. Yan, Y. Cao, L. Jiang, C. Sheng, and Y. Yu, \"Graphene oxide/Al2O3-based diffusive memristor cells: enabling robust crossbar arrays for multidisciplinary applications,\" Rare Metals 43, 3997-4005 (2024)"
+        ],
+        [
+          "2023年"
+        ],
+        [
+          "35. X. Che, Y. Yu, Z. Gao, Q. Yuan, \"A broadband achromatic Alvarez metalens,\" Optics & Laser Technology 159, 10985 (2023)"
+        ],
+        [
+          "34. X. Jin, S. Ye, W. Cheng, J. J. Hou, W. Jin, T. Sheng, L. Hou, J. H. Marsh, Y. Yu, M. Sun, B. Ni, X. Liu, J. Xiong, \"Sub-wavelength visualization of near-field scattering mode of plasmonic nano-cavity in the far-field,\" Nanophotonics 12 (2),297-305 (2023)"
+        ],
+        [
+          "2022年"
+        ],
+        [
+          "33. Y. Shi, Q. Song, I. Toftul, T. Zhu, Y. F. Yu, W. Zhu, D. P. Tsai, Y. Kivshar, and A. Q. Liu, \"Optical manipulation with metamaterial structures,\" Applied Physics Reviews 9 (3), 031303 (2022)"
+        ],
+        [
+          "32. H. Suo, J. Ding, X. Tang, L.K. Chin, C. Qian, Z. Zhu, Y. Liao, Z. Fan, and Y. F. Yu, \"Wide-angle and high-efficiency flat retroreflector,\" Optics Express 30 (15), 27249-27258 (2022)"
+        ],
+        [
+          "31. Y. Shi, Y. Wu, L. K. Chin, Z. Li, J. Liu, M. K. Chen, S. Wang, Y. Zhang, P. Y. Liu, X. Zhou, H. Cai, W. Jin, Y. F. Yu, R. Yu, W. Huang, P. H. Yap, L. Xiao, W. Ser, T. T. B. Nguyen, Y. T. Lin, P. C. W., J. Liao, F. Wang, C. T. Chan, Y. Kivshar, D. P. Tsai, and A. Q. Liu, \"Multifunctional Virus Manipulation with Large-Scale Arrays of All-Dielectric Resonant Nanocavities,\" Laser & Photonics Reviews, 2100197 (2022)"
+        ],
+        [
+          "30. H. Xia, T. Sheng, J. Ding, M. Li, Y. F. Yu, \"High efficient one-dimensional metalens for 3D focusing,\" Optics Letters 47 (7), 1654-1657 (2022)"
+        ],
+        [
+          "29. Y. Shi, L. M. Zhou, A. Q. Liu, M. Nieto-Vesperinas, T. Zhu, A. Hassanfiroozi, J. Liu, H. Zhang, D. P. Tsai, H. Li, W. Ding, W. Zhu, Y. F. Yu, A. Mazzulla, G. Cipparrone, P. C. Wu, C. T. Chan, and C. W. Qiu, \"Superhybrid Mode-Enhanced Optical Torques on Mie-Resonant Particles,\" Nano Letters 22 (4), 1769-1777 (2022)."
+        ],
+        [
+          "28. X. Liang, Y. F. Yu, X. Xu, Y. H. Fu, V. Valuckas, R. Paniagua-Dominguez, and A. I. Kuznetsov, \"Near unity transmission and full phase control with asymmetric Huygens’ dielectric metasurfaces for holographic projections,\" Applied Optics 61 (5), B164-B170 (2022)."
+        ],
+        [
+          "2021年及以前"
+        ],
+        [
+          "27. X. Che, R. Gao, Y. F. Yu, W. Liu, Y. Sun, D. Zhu, W. Qiao, L. Wang, J. Zhang, Q. Yuan, and Z. Gao, \"Generalized phase profile design method for tunable devices using bilayer metasurfaces,\" Optics Express 29 (26), 44214-44226 (2021)."
+        ],
+        [
+          "26. Y. Guo, Y. Liao, Y. F. Yu, Y. Shi, and S. Xiong, \"Nanoparticle trapping and manipulation using a silicon nanotrimer with polarized light,\" Optics Letters 45 (19), 5604-5607 (2020)."
+        ],
+        [
+          "25. L. Ding, Y. F. Yu, D. Morits, M. Yu, T. Y. L. Ang, H. Chu, S. T. Lim, C. E. Png, R. Paniagua-Dominguez, and A. I. Kuznetsov, \"Low loss waveguiding and slow light modes in coupled subwavelength silicon Mie resonators,\" Nanoscale 12 (42), 21713-21718 (2020)."
+        ],
+        [
+          "24. M. Li, S. Li, L. K. Chin, Y. F. Yu, D. P. Tsai, and R. Chen, \"Dual-layer achromatic metalens design with an effective Abbe number\", Optics Express, 28 (18), 26041-26055 (2020)"
+        ],
+        [
+          "23. L. Ding, D. Morits, R. Bakker, S. Li, D. Eschimese, S. Zhu, Y. F. Yu, R. Paniagua-Dominguez, and A. I Kuznetsov, \"All-optical modulation in chains of silicon nanoantennas\" ACS Photonics, 7 (4), 1001-1008 (2020)"
+        ],
+        [
+          "22. Y. Shi, H. Zhao, K. T. Nguyen, Y. Zhang, L. K.Chin, T. Zhu, Y. F. Yu, H. Cai, P. H. Yap, P. Y. Liu, S. Xiong, J. Zhang, C. W. Qiu, C. T. Chan, and A. Q. Liu, \"Nanophotonic array-induced dynamic behavior for label-free shape-selective bacteria sieving\", ACS nano, 13 (10), 12070-12080 (2019)"
+        ],
+        [
+          "21. L. Jin, Z. Dong, S. Mei, Y. F. Yu, Z. Wei, Z. Pan, S. D. Rezaei, X. Li, A. I. Kuznetsov, Y. S. Kivshar, Joel K. W. Yang, and C. W. Qiu, \"Noninterleaved Metasurface for (26-1) Spin- and Wavelength-Encoded Holograms\", Nano Letters, 18(12), 8016-8024 (2018)"
+        ],
+        [
+          "20. J. Ho, Y. H. Fu, Z. Dong, R. Paniagua-Dominguez, E. H. H. Koay, Y. F. Yu, V. Valuckas, A. I. Kuznetsov, and J. K. W. Yang, \"Highly directive hybrid metal–dielectric yagi-uda nanoantennas,\" ACS Nano, 12(8), 8616-8624 (2018)."
+        ],
+        [
+          "19. A. Komar, R. Paniagua-Domínguez, A. Miroshnichenko, Y. F. Yu, Y. S. Kivshar, A. I. Kuznetsov, and D. Neshev, \"Dynamic beam switching by liquid crystal tunable dielectric metasurfaces,\" ACS Photonics, 5, 1742-1748 (2018)."
+        ],
+        [
+          "18. G. P. Zograf, Y. F. Yu, K. V. Baryshnikova, A. I. Kuznetsov, and S. V. Makarov, \"Local crystallization of a resonant amorphous silicon nanoparticle for the implementation of optical nanothermometry,\" JETP Letters, 107, 699-704 (2018)."
+        ],
+        [
+          "17. Z. Pan, Y. F. Yu, V. Valuckas, S. L. K. Yap, G. G. Vienne, and A. I. Kuznetsov, \"Plasmonic nanoparticle lithography: Fast resist-free laser technique for large-scale sub-50 nm hole array fabrication,\" Applied Physics Letters, 112, 223101 (2018)."
+        ],
+        [
+          "16. R. Paniagua-Domínguez*, Y. F. Yu*, E. Khaidarov*, S. Choi, V. Leong, R. M. Bakker, X. Liang, Y. H. Fu, V. Valuckas, L. A. Krivitsky, and A. I. Kuznetsov, \"A metalens with a near-unity numerical aperture,\" Nano Letters, 18, 2124-2132 (2018)，(* Equal contribution, ESI top 1%)"
+        ],
+        [
+          "15. Z. Dong, J. Ho, Y. F. Yu, Y. H. Fu, R. Paniagua-Domínguez, S. Wang, A. I. Kuznetsov, and Joel K. W. Yang, \"Printing beyond srgb color gamut by mimicking silicon nanostructures in free-space\", Nano Letters, (2017)"
+        ],
+        [
+          "14. E. Khaidarov, H. Hao, R. Paniagua-Dominguez, Y. F. Yu, B. Luk'yanchuk, and A. I. Kuznetsov, \"Asymmetric nanoantennas for ultrahigh angle broadband visible light bending\", Nano Letters, 10.1021 (2017)"
+        ],
+        [
+          "13. R. M. Bakker*, Y. F. Yu*, R. Paniagua-Dominguez*, B. Luk'yanchuk, and A. I. Kuznetsov, \"Resonant light guiding along a chain of silicon nanoparticles\", Nano Letters, 17 (6), 3458–3464 (2017), (* Equal contribution)"
+        ],
+        [
+          "12. A. P. Slobozhanyuk, A. N. Poddubny, I. S. Sinev, A. K. Samusev, Y. F. Yu, A. I. Kuznetsov, A. E. Miroshnichenko1 and Y. S. Kivshar, \" Enhanced photonic spin Hall effect with subwavelength topological edge states,\" Laser & Photonics Reviews, 10 (4), 656-664, (2016)"
+        ],
+        [
+          "11. R. Paniagua-Dominguez*, Y. F. Yu*, A. E. Miroshnichenko, L. A. Krivitsky, Y. H. Fu, V. Valuckas, L. Gonzaga, Y. T. Toh, A. Y. S. Kay, B. Luk'yanchuk, and A. I. Kuznetsov, \"Generalized Brewster effect in dielectric metasurfaces,\" Nature Communications, 7, 10362, (2016). (* Equal contribution)"
+        ],
+        [
+          "10. A. E. Miroshnichenko, A. B. Evlyukhin, Y. F. Yu, R. M. Bakker, A. Chipouline, A. I. Kuznetsov, B. Luk’yanchuk, B. N. Chichkov, Y. S. Kivshar, “Nonradiating anapole modes in dielectric nanoparticles”, Nature Communications, 6, 8069, (2015). (ESI top 1%)"
+        ],
+        [
+          "09. Y. F. Yu*, Z. Y. Alexander*, R. Paniagua-Domínguez, Y. H. Fu, B. Luk'yanchuk, and A. I. Kuznetsov, “High transmission dielectric metasurface with 2π phase control at visible wavelengths”, Laser & Photonics Reviews, 9, 412-418 (2015). (* Equal contribution, ESI top 1%)"
+        ],
+        [
+          "08. R. M. Bakker, D. Permyakov, Y. F. Yu, D. Markovich, P. D. R. Jose, A. K. Samusev, Y. Kivshar, B. Luk'yanchuk, and A. I. Kuznetsov, “Magnetic and electric hotspots with silicon nanodimers”, Nano Letters, 15, 2137-2142 (2015). (ESI top 1%)"
+        ],
+        [
+          "07. Y. H. Fu, A. I. Kuznetsov, A. E. Miroshnichenko, Y. F. Yu, and B. Luk'yanchuk, “Directional visible light scattering by silicon nanoparticles,\" Nature Communications, 4, 1527, (2013). (ESI top 1%)"
+        ],
+        [
+          "06. Y. H. Fu, J. B. Zhang, Y. F. Yu, and B. Luk'yanchuk, \"Generating and Manipulating Higher Order Fano Resonances in Dual-Disk Ring Plasmonic Nanostructures,\" ACS Nano, 6, 5130–5137, (2012)."
+        ],
+        [
+          "05. Y. F. Yu, M. Ren, J. B. Zhang, T. Bourouina, C. S. Tan and A. Q. Liu, “Force-induced optical nonlinearity and Kerr-like coefficient in opto-mechanical ring resonators,” Optics Express, 20, 18005-18015, (2012)."
+        ],
+        [
+          "04. Y. F. Yu, J. B. Zhang, T. Bourouina, and A. Q. Liu, \"Optical-force-induced bistability in nanomachined ring resonator systems,\" Applied Physics Letters, 100, 093108, (2012)."
+        ],
+        [
+          "03. Y. F. Yu, Y. H. Fu, X. M. Zhang, A. Q. Liu, T. Bourouina, T. Mei, Z. X. Shen, and D. P. Tsai, “Pure angular momentum generator using a ring resonator,” Optics Express, 18, 21651-21662, (2010)."
+        ],
+        [
+          "02. L. A. G. Lin, A. Q. Liu, Y. F. Yu, C. Zhang, C. S. Lim, S. H. Ng,P. H. Yap, and H. J. Gao, “Cell compressibility studies utilizing non-contact hydrostatic pressure measurements on single living cells in a microchamber,” Applied Physics Letters, 92, 233901, (2008)."
+        ],
+        [
+          "01. A. Q. Liu, H. J. Huang, L. K. Chin, Y. F. Yu, and X. C. Li, “A review: label-free detection with micro-opto-fluidic-system (MOFS),” Journal of Analytical and Bioanalytical Chemistry, 391, 2443-2452, (2008)."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利："
+        ],
+        [
+          "04. 俞叶峰，夏寒，丁继根，李猛猛，“一种片上一维会聚透镜器件及其制备方法”，2021111610318.8，受理；"
+        ],
+        [
+          "03. 俞叶峰，吕晋也，肖亦可，曾晖，“一种具有高可靠性的双态离子门控型类突触场效应管”，202111454213.8，受理；"
+        ],
+        [
+          "02. 俞叶峰，索虹飞，丁继根，廖轶明，“基于二次非球面超构透镜的光角度逆反射器及其制备方法”，202111452497.7，受理；"
+        ],
+        [
+          "01. 俞叶峰，李帅帅，李猛猛，陈如山，“基于多层超构表面的宽带消色差超构透镜组的构建方法”， CN201910632239.3，授权；"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "教授课程"
+        ],
+        [
+          "1 微纳光电子器件与技术 研究生课程 春季 课程编号：B104B004"
+        ],
+        [
+          "2 Nanoelectronics and devices 研究生课程 春季 课程编号：S104B026"
+        ],
+        [
+          "3 微电子机械系统应用 本科生课程 春季 课程编号：04024502"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已毕业学生："
+        ],
+        [
+          "姓名 学位 毕业时间"
+        ],
+        [
+          "吕晋也 硕士 2022"
+        ],
+        [
+          "索虹飞 硕士 2022"
+        ],
+        [
+          "夏 寒 硕士 2022"
+        ],
+        [
+          "焦浩翔 硕士 2022"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "在读硕士研究生：15人；"
+        ],
+        [
+          "在读博士研究生：6人"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年7月16日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPWn08!4a8lcJBSi6J89RlyrIwHeGyAnEXrD8my-9W8L",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=AxIm4bNrNBXERB9PFeqWsw==&yxsh=nViOLrEun5w=&zydm=r0XVbgt5k90="
+}

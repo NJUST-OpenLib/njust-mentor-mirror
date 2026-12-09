@@ -1,0 +1,158 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "严涛",
+  "yxsh": "130",
+  "college": "数学与统计学院",
+  "discipline": "0701 数学",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "严涛"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "tyan@njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "070102|计算数学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "线性与非线性规划; 应用问题中的优化模型及算法；互补问题及均衡约束规划；"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2012.08-2013.01，美国加州州立大学（北岭），访问学者"
+        ],
+        [
+          "2009.04-2009.09, 日本京都大学，访问学者"
+        ],
+        [
+          "2005.07 - 至今， 南京理工大学，理学院信息与计算科学系，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2002.09 – 2005.07，中国科学院数学与系统科学研究院，计算数学，博士"
+        ],
+        [
+          "1999.09 – 2002.07，南京师范大学，计算数学，硕士，"
+        ],
+        [
+          "1995.09 – 1999.07，南京师范大学，计算数学，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省计算数学学会理事\n江苏省运筹学会理事"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1]国家自然科学基金面上项目, 11671205、大规模互补约束数学规划的信赖域算法研究及应用、2017/01-2020/12、主持。\n[2]国家自然科学基金重大研究计划，91330101、高阶非线性偏微分方程图像模型及其基础算法、 2014/01-2016/12、参加。\n[3] 国家自然科学基金青年基金，11101214、对称锥均衡约束规划的算法研、2012/01-2014/12、主持。\n[4] 国家自然科学基金面上项目, 60874038、基于动态规划的模糊最优控制及其应用、2009/01-2011/12、参加。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1]Tao Yan. A new interior-point gradient method for nonlinear minimization with bound constraints, International Journal of Computational and Applied Mathematics, 1-12, vol 10, 2015."
+        ],
+        [
+          "[2]Tao Yan and M.Fukushima, Smoothing method for mathematical programswithsymmetric conecomplementarity constraints, Optimization, 60(2011),113-128."
+        ],
+        [
+          "[3]Tao Yan, A new smoothing scheme for mathematical programs with complementarity constraints, Science in china Series A: Mathematics, 53(7) (2010),1663-1918."
+        ],
+        [
+          "[4]Tao Yan, A modified Broyden-like method for nonlinear complementarity problems, Journal of Applied Mathematics and Computing,32(1)(2010), 177-187."
+        ],
+        [
+          "[5]Tao Yan, A class of smoothing methods for mathematical programswith complementarity constraints，Applied Mathematics and Computation, 186(1)(2007), 1–9."
+        ],
+        [
+          "[6] Yan Tao, Newton-type method for a class of mathematical programswith complementarity constraints, Computers and Mathematics with Applications， 52(12)(2006), 1627-1638."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "祝文娟 2014-2017"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2018年5月16日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkM3f9!38SwwKKgG9tOHSsGVK36f3WxSKY",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=AYfIK2xqWv!FZarsklSYZA==&yxsh=zQt1Wl3TClE=&zydm=Mlm5xNQTyuc="
+}

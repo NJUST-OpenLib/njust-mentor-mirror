@@ -1,0 +1,369 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "戚志东",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0808 电气工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "戚志东"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "qizhidong@sina.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080804|电力电子与电力传动"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.新能源微网发电及能源管理系统； 2.燃料电池/蓄电池/超级电容混合供电UPS系统； 3. 高增益宽输入DC/DC变换及控制技术；4.质子交换膜电堆动态建模及性能管控优化；5. ROS移动机器人导航、路径规划及控制。研究方向与时俱进，追踪学术热点，热烈欢迎立志于新能源发电、控制及能量管理研究的优秀学子加入！"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2006年—至今， 南京理工大学，自动化学院，教师"
+        ],
+        [
+          "2010年—2015， 南京理工大学，计算机科学与技术，博士后流动站"
+        ],
+        [
+          "2016年9月- 2017年9月，美国亚利桑那大学航天与机械工程系访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1995年－1999年，华北电力大学，动力系，工学学士"
+        ],
+        [
+          "1999年—2002年，江苏大学，电气信息学院，工学硕士，导师：朱伟兴教授"
+        ],
+        [
+          "2002年—2006年，上海交通大学，电气信息学院，工学博士，导师：朱新坚教授"
+        ],
+        [
+          "2010年—2015， 南京理工大学，自动化学院， 博士后，导师：徐胜元教授"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2018年校英语讲课竞赛2等奖；"
+        ],
+        [
+          "2018年优秀党员；"
+        ],
+        [
+          "2014年校多媒体竞赛一等奖；"
+        ],
+        [
+          "优秀班导师，"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国家自然科学基金评审专家，教育部学位与研究生教育评审专家，江西省科技业务评审专家"
+        ],
+        [
+          "\"International Journal of Circuit Theory and Applications\", “Asian Journal of Control”,\"SN Applied Science\",“南京理工大学学报”,“山东大学学报”，“东华大学”学报及CCC和CCDC国际会议审稿专家"
+        ],
+        [
+          "TCCT新能源控制学组成员"
+        ],
+        [
+          "2016 国际会议CCDC最优控制会议组副主席"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "参与并完成本单位的多个纵向和横向项目，包括基金项目，校企合作项目等，项目经费充足。参与完成省科技成果鉴定两项，中国国家发明专利10项。"
+        ],
+        [
+          "参与承担国家自然科学基金面上项目“基于多维一致性特征提取的可重构电池模组可用容量评估与均衡优化控制策略研究”；（项目号：52377209）"
+        ],
+        [
+          "主持承担“燃料电池汽车电机控制及能量管理技术研究”。"
+        ],
+        [
+          "主持承担项目“AGV路径规划及无线通信软件设计”的研究。"
+        ],
+        [
+          "参与江苏省自然科学基金面上项目“海上风电运维船接驳系统的建模和协同控制方法研究”。"
+        ],
+        [
+          "主持承担国家自然科学基金面上项目“负载扰动下燃料电池动态特性的分数阶建模与控制研究” ；"
+        ],
+        [
+          "主持承担国家博士后基金项目“面向控制的质子交换膜燃料电池动态特性的分数阶建模”；"
+        ],
+        [
+          "主持承担江苏省博士后基金项目“质子交换膜燃料电池电堆温度的分数阶建模与控制研究”；"
+        ],
+        [
+          "负责完成了南京理工大学自主科研专项计划“PEMFC燃料电池测控平台研制及混合控制策略研究”；"
+        ],
+        [
+          "与三一重机有限公司合作，主持承担项目“基于DSP的小型挖掘机电气系统评测”的研究；"
+        ],
+        [
+          "参与承担国家青年自然基金“路谱扰动下车载伺服系统的分数阶建模和控制研究”"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表论文："
+        ],
+        [
+          "[1]Bai Liyin, Qi Zhidong, Zhou Xuanhao, et al. Switch Capacitor–Based High Step-Up Three-Port DC–DC Converter for Fuel Cell/Battery Integration [J]. International Journal of Circuit Theory and Applications, 2024. (SCI)"
+        ],
+        [
+          "[2]Chu Kaihui, Qi Zhidong, Qin Hao, et al. Novel Model of Proton Exchange Membrane Fuel Cell with Predictive Control Using Hildreth Algorithm Based on Fractional-order Dynamic Model[J]. 中国炼油与石油化工（英文版）,2024,26(3): 122-135. (SCI)"
+        ],
+        [
+          "[3]Zhou Xuanhao, Qi Zhidong, Bai Liyin, et al. A high step-up DC/DC converter with capacitor-clamped double-switch structure for proton exchange membrane fuel cell application. Int J Circ Theor Appl. 2025; 53(1): 259-274. (SCI)"
+        ],
+        [
+          "[4]Qin Hao, Qi Zhidong, Sun Chengshuo, et al. Research on the Optimal Output Power of Proton-Exchange Membrane Fuel Cell Based on Improved Model Predictive Control Strategy [J]. Energy Technology, 2024.2. (SCI)"
+        ],
+        [
+          "[5]Qin Hao, Qi Zhidong, Ye Weiqin, et al. PEMFC identification based on a fractional-order Hammerstein state-space model with ADE-BH optimization [J]. China Petroleum Processing and Petrochemical Technology, 2023, 25(2): 155-164. (SCI)"
+        ],
+        [
+          "[6]Sun Chengshuo, Qi Zhidong, Qin Hao, et al. Research on PEMFC Fractional-order Subspace Identification Model [J]. China Petroleum Processing and Petrochemical Technology, 2022, 24(3): 151-160. (SCI)"
+        ],
+        [
+          "[7]唐钧涛,戚志东,裴进,单梁. 基于电荷泵的燃料电池有源网络升压变换器[J].电工技术学报,2022,37(04):905-917.（EI）"
+        ],
+        [
+          "[8]Juntao Tang, Zhidong Qi, Liang Shan, Weiqin Ye, Caohui Zhao. An innovative"
+        ],
+        [
+          "Interleavedhigh step-up direct current-direct current converter with switched inductor/capacitor diode units for hydrogen fuel cell power system[J]. International Journal of Circuit Theory and Applications, 2021, 49(9): 3007-3030. (SCI)"
+        ],
+        [
+          "[9]Zhidong Qi, Qi Sun, Weiping Ge, Yongkang He. Nonlinear modeling of PEMFC based on fractional order subspace identification. Asian Journal of Control. 2020,22(5): 1892-1900. (SCI)"
+        ],
+        [
+          "[10]Zhidong Qi, Juntao Tang, Jin Pei, Liang Shan. Fractional Controller Design of a DC-DC Converter for PEMFC. IEEE Access, 2020, 8: 120134-120144. (SCI)"
+        ],
+        [
+          "[11]Juntao Tang, Zhidong Qi, Weiqin Ye, Caohui Zhao, Bao Chen. Design and Energy Management of Three Port Converter for PEMFC Hybrid Power System. 2020 Chinese Automation Congress (CAC), Shanghai, China, 2020: 5696-5701. (EI)"
+        ],
+        [
+          "[12]戚志东,何永康,戈卫平,孙琦. 质子交换膜燃料电池分数阶非线性状态空间模型研究. 控制理论与应用. 2019, 36(3): 420-427. (EI)"
+        ],
+        [
+          "[13]戚志东,裴进,胡迪. 基于分数阶PID控制的质子交换膜燃料电池前级功率变换器. 电工技术学报. 2019, 34(1): 235-243. (EI)"
+        ],
+        [
+          "[14]Xianglei Jia, Shengyuan Xu, Zhidong Qi, Zhengqiang Zhang, Yuming Chu. Adaptive output feedback tracking of nonlinear systems with uncertain nonsymmetric dead-zone input. ISA Transactions, 2019, 95: 35-44 (SCI)"
+        ],
+        [
+          "[15]Weifeng Xia, Shengyuan Xu, Qian Ma, Zhidong Qi, Zhengqiang Zhang. Dissipative controller design for uncertain neutral systems with semi-Markovian jumping parameters. Optimal Control Application & Methods. 2018, 39(2):888-903. (SCI）"
+        ],
+        [
+          "[16]Guobao Liu, Shengyuan Xu, Yunliang Wei, Zhidong Qi, Zhengqiang Zhang. New insight into reachable set estimation for uncertain singular time-delay systems. Applied Mathematics and Computation, 2018, 320: 769-780 (SCI）"
+        ],
+        [
+          "[17]Weifeng Xia, Qian Ma, Zhidong Qi, Zhengqiang Zhang. Dissipative controller design for uncertain neutral systems with semi-Markovian jumping parameters. Optimal Control. 2018 39(2): 888-903 (SCI）"
+        ],
+        [
+          "[18]Lu Liu, Liang Shan, Chao Jiang, Yuewei Dai, Chenglin Liu, Zhidong Qi. A Modified PSO Algorithm for Parameters Identification of the Double-Dispersion Cole Model. Journal of Circuits, Systems and Computers, 2018, 27(13): 1850210. (SCI)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "国家发明专利："
+        ],
+        [
+          "[1]戚志东;张扬;周礼锋;沈致远;徐胜元; 基于准Z源与开关电容的三端口DC-DC变换器及竞争控制方法, 2024.05.03, 中国, ZL 2022 1 0960176.6"
+        ],
+        [
+          "[2]沈致远;戚志东;周礼锋;张扬;孙成硕; 燃料电池汽车动力系统的能量管理方法, 2024.10.29, 中国, ZL 2022 10757381.2"
+        ],
+        [
+          "[3]汪昊桢;秦灏;戚志东;陈豹;曹义航;袁文舒;姚楚豪; 基于双滑模面自适应等效滑模控制的燃料电池的MPPT方法, 2024.05.03, 中国, ZL 2022 1 0960176.6"
+        ],
+        [
+          "[4]周礼锋;沈致远;戚志东;徐胜元;张扬;孙成硕; 基于开关电感/电容的电容钳位H型升压变换器, 2024.04.23, 中国, ZL 2021 1 1235897.2"
+        ],
+        [
+          "[5]戚志东;孙琦;裴进;刘翰东;戈卫平;薛长森;,徐民强; 一种质子交换膜燃料电池输出功率的预测控制方法, 2022-4-1, 中国, CN202010366542.6 (专利)"
+        ],
+        [
+          "[6]孙成硕;金饶;戚志东;徐胜元;单梁;周礼锋;张扬;沈致远; 基于ALMBO优化算法的质子交换膜燃料电池子空间辨识方法, 2022-12-27, 中国, CN202111143223.X (专利)"
+        ],
+        [
+          "[7]丁莉;陈豹;戚志东;徐胜元;单梁;田家欣;赵曹辉;唐钧涛;叶伟琴; 一种PEMFC混合供电系统能量管理控制器的建立方法, 2022-9-20, 中国, CN202010507507.1 (专利)"
+        ],
+        [
+          "[8]唐钧涛;杨晓剑;戚志东;单梁;徐胜元;赵曹辉;叶伟琴;陈豹; 基于开关电感/开关电容单元的交错并联DC/DC升压变换器, 2022-5-17, 中国, CN202010366542.6 (专利)"
+        ],
+        [
+          "[9]赵曹辉;叶伟琴;戚志东;唐钧涛;陈豹;张扬;周礼锋; 基于开关电容的高增益三端口DC-DC变换器, 2022-5-27, 中国, CN202110439491.X (专利)"
+        ],
+        [
+          "[10]戈卫平，戚志东，徐民强，薛长森，徐胜元，孙琦，刘翰东，裴进; 一种质子交换膜燃料电池分数阶状态空间模型辨识方法，2021年9月授权，中国，专利号：ZL 201711494739.2"
+        ],
+        [
+          "[11]裴进，戚志东，孙琦，刘翰东，薛长森，徐明强，戈卫平; 一种质子交换膜燃料电池测控系统，2021年2月授权，中国，专利号：ZL 201810221248.9"
+        ],
+        [
+          "[12]应钦，刘懂，戚志东，孙琦，裴进，一种基于功率限值分区控制的变步长MPPT方法，2020年10月授权，中国，专利号：ZL 201910431488.6"
+        ],
+        [
+          "[13]何永康，唐银银，戚志东，胡迪，薛长森，戈卫平，徐民强; 一种质子交换膜燃料电池非线性状态空间模型辨识方法，2020年6月授权，中国，专利号：ZL 201710772967.5"
+        ],
+        [
+          "[14]唐银银，胡迪，戚志东，徐胜元，何永康，薛长森，徐民强，戈卫平; 通用型自动导引运输车控制系统，2019年8月授权，中国，专利号：ZL 201610960715.0"
+        ],
+        [
+          "[15]单梁，赵鹏，李军，戚志东，一种分数阶非线性混沌系统电路; 2019年8月授权，中国，专利号：ZL 201510848949.1"
+        ],
+        [
+          "[16]单梁，赵鹏，李军，戚志东，一种整数阶非线性混沌系统电路; 2019年8月授权，中国，专利号：ZL 201510713054.7"
+        ],
+        [
+          "[17]戚志东，单梁，彭富明，胡聪; NJLGPE-02质子交换膜燃料电池测控平台V1.0，计算机软件著作权专利，2016年公开，登记号：2016SR242764."
+        ],
+        [
+          "[18]戚志东，彭富明，徐胜元，单梁，刘猛，张旭; 质子交换膜燃料电池测控平台，2014年12月授权，中国，专利号：ZL 201310112315.0"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1.本科课程：“控制工程基础（英）”，“新能源技术”\"PLC原理及应用\"；"
+        ],
+        [
+          "2.研究生教学"
+        ],
+        [
+          "指导三年级研究生4名，二年级研究生5名，一年级研究生3名。"
+        ],
+        [
+          "实践教学"
+        ],
+        [
+          "（1）本科毕业设计4-6名每年；"
+        ],
+        [
+          "（2）科研训练项目2项，参与学生6名。"
+        ],
+        [
+          "（3）11101901班班导师"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "2008年至今已有五十名左右研究生顺利毕业！ 就业单位：国家电网公司， 华为技术有限公司（南京、深圳），中兴通讯股份有限公司，许继集团有限公司，中国移动通信有限公司，上海台达电子，青岛海信集团。"
+        ],
+        [
+          "在读硕士生11名，毕业生中累计获得国家奖学金10人！2023年/2024年均获得江苏省优硕论文1篇！2024年3名毕业生获得国家奖学金和优秀毕业研究生并全部进入国家电网工作，2026年3名毕业生获得国家奖学金和优秀毕业研究生。"
+        ],
+        [
+          "完成和正在指导本科生毕业设计、科研训练9人。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队致力于新能源氢能发电系统及功率变换和能量管理策略的研究，长期深耕燃料电池系统的分数阶建模及先进控制策略的设计。欢迎有兴趣的同学加入。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月13日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCvpYOS0JUBp4S6lOt6hslUo!O6VeOAjkOVAr6p87LBt",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=jGBz!7-mw4ftmtR!bzLmeA==&yxsh=wx3VkFtexLA=&zydm=C0KH!bYnMa0="
+}

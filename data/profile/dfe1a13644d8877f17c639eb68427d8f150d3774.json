@@ -1,0 +1,172 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "马吴宁",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "马吴宁"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "kkmwn@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "火箭导弹发射技术"
+        }
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1",
+          "2019.11",
+          "Low-velocity impact response of nanotube-reinforced composite sandwich curved panels，学术论文",
+          "SADHANA-ACADEMY PROCEEDINGS IN ENGINEERING SCIENCES，44（11）（2019）227，SCI WOS: 000494429300001，",
+          "4区 IF 0.849",
+          "1"
+        ],
+        [
+          "2",
+          "2019.01",
+          "Motion control of chaotic permanent-magnet synchronous motor servo system with neural network–based disturbance observer，学术论文",
+          "ADVANCES IN MECHANICAL ENGINEERING，11（1）（2019）1-9，SCI WOS:000460980600001，",
+          "4区 IF 0.848",
+          "1"
+        ],
+        [
+          "3",
+          "2018.08",
+          "Continuous Integral Robust Control of Electro-Hydraulic Systems With Modeling Uncertainties，学术论文",
+          "IEEE ACCESS，6（2018） 2169-3536，SCI WOS:000445144400001，",
+          "2区 IF 3.557",
+          "1"
+        ],
+        [
+          "4",
+          "2018.02",
+          "Analysis of the low velocity impact response of functionally graded carbon nanotubes reinforced composite spherical shells，学术论文",
+          "JOURNAL OF MECHANICAL SCIENCE AND TECHNOLOGY，32（6）（2018）2681–2691，SCI WOS:000435920100025，",
+          "4区 IF 1.194",
+          "2"
+        ],
+        [
+          "5",
+          "2017.09",
+          "Low-velocity impact analysis of carbon nanotube reinforced composite laminates，学术论文",
+          "JOURNAL OF MATERIALS SCIENCE，（2018）53:637–656，SCI WOS:000412900500044，",
+          "2区 IF 2.993",
+          "2"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1",
+          "2019.06",
+          "一种改进的电机位置伺服系统的自适应鲁棒控制方法，发明专利",
+          "ZL 201510646644.2"
+        ],
+        [
+          "2",
+          "2019.03",
+          "电机伺服系统非线性鲁棒自适应位置控制器的实现方法，发明专利",
+          "ZL 201510645072.6"
+        ],
+        [
+          "3",
+          "2018.11",
+          "一种全局稳定的电机伺服系统输出反馈鲁棒控制方法，发明专利",
+          "ZL 201510645516.6"
+        ],
+        [
+          "4",
+          "2018.11",
+          "一种输入受限时电机伺服系统渐进跟踪控制方法，",
+          "发明专利",
+          "ZL 201510650360.0"
+        ],
+        [
+          "5",
+          "2018.11",
+          "一种基于扰动上界估计的电动转台位置跟踪控制方法，发明专利",
+          "ZL 201510650802.1"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2021年8月13日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkHJV0JpoDIAgUy4zrwIK4g6ZkVW77!xHT",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=oARkFi1JiY!zasCd1nij6A==&yxsh=h0hmWxvmvA0=&zydm=ZIZsr0qYD8I="
+}

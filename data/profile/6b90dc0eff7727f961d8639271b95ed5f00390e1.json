@@ -1,0 +1,189 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "代保湖",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "代保湖"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽涡阳县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "bhdai@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫街200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/hgxy/dbh/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 过渡金属氧化物电致变色 2. 无机合成与表界面结构 3. 电化学器件"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023-10至今，南京理工大学，化学系，教授"
+        ],
+        [
+          "2020-02至2023-09，中国科学技术大学，化学系，副研究员"
+        ],
+        [
+          "2017-10至2020-01，中国科学技术大学，化学系，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013-2017，香港大学，化学，PhD"
+        ],
+        [
+          "2009-2013，中国科学技术大学，化学，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金委面上项目"
+        ],
+        [
+          "2. 南京理工大学科研启动经费"
+        ],
+        [
+          "3. GF杰出人才培育基金"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "(1) Baohu Dai; Yueqi Su; Yuqiao Guo; Changzheng Wu*; Yi Xie; Recent strategies for the synthesis of phase-pure ultrathin 1T/1T′ transition metal dichalcogenide nanosheets, Chemical Reviews, 2024, 124: 420."
+        ],
+        [
+          "(2) Baohu Dai; Changzheng Wu*; Yi Xie; Retarding the shuttling ions in the electrochromic TiO2 with extensive crystallographic imperfections, Angewandte Chemie International Edition, 2023, 62: e202213285."
+        ],
+        [
+          "(3) Baohu Dai; Changzheng Wu*; Yi Xie; Boosting the electrochromic performance of TiO2 nanowire film via successively evolving surface structure, Science China Chemistry, 2021, 64:745."
+        ],
+        [
+          "(4) Yuqiao Guo; Baohu Dai; Jing Peng; Changzheng Wu*; Yi Xie; Electron transport in low dimensional solids: A surface chemistry perspective, Journal of the American Chemical Society, 2019, 141: 723."
+        ],
+        [
+          "(5) Baohu Dai; Jinzhuang Wang; Ze Xiong; Xiaojun Zhan; Wei Dai; Chien-Cheng Li; Shien-Ping Feng; Jinyao Tang*; Programmable artificial phototactic microswimmer, Nature Nanotechnology, 2016, 11: 1087."
+        ],
+        [
+          "(6) Jing Zheng#; Baohu Dai#; Jizhuang Wang; Ze Xiong; Ya Yang; Jun Liu; Zhihan Wan; Jinyao Tang*; Orthogonal navigation of multiple visible-light-driven artificial microswimmers, Nature Communications, 2017, 8: 1438."
+        ],
+        [
+          "(7) Jizhuang Wang; Ze Xiong; Xiaojun Zhan; Baohu Dai; Jing Zheng; Jun Liu; Jinyao Tang*; A silicon nanowire as a spectrally tunable light-driven nanomotor, Advanced Materials, 2017, 29: 1701451."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "(1) 吴长征; 代保湖; 谢毅 ; 一种增强二氧化钛电极光学调控能力的方法, 2021-10-1, 中国, CN202011097129.0"
+        ],
+        [
+          "(2) 吴长征; 代保湖; 谢毅 ; 一种二氧化钛单晶外延薄膜的制备方法, 2021-7-6, 中国, CN202011096288.9"
+        ],
+        [
+          "(3) 唐晋尧; 代保湖; 王吉壮 ; 纳米发动机推进, 2016-12-15, 中国, CN201680082034.7"
+        ],
+        [
+          "(4) Jinyao Tang; Baohu Dai; Jinzhuang Wang ; NANOMOTOR PROPULSION, 2016-12-6, 美国, US15/370,783"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年5月7日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIjWCaFZSx6aBRxbyLX6CJD!f5-EQeg6sfRJTkAoJBSe",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=qA5xqtju1UzgVCcxnlJnow==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc="
+}

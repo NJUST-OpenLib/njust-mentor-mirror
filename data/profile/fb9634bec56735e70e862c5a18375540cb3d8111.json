@@ -1,0 +1,374 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "梅镇",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0810 信息与通信工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "梅镇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖北"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "meizhen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "电光楼A371"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究领域：人工智能和信息论在相关交叉领域的理论与技术研究，主要包含以下： 1、鲁棒深度学习：面向非理想因素的神经网络鲁棒训练与容错技术。 2、工业AI：面向工业场景（如异常检测）的大模型、智能体、自监督学习等技术。 3、智能通信：面向跨域跨介质等通信场景的信道大模型、语义通信等智能通信技术。 4、AI+生物/医学：基于AI辅助的蛋白质功能预测、医学图像分割与疾病诊断等。 优先录取有相关背景、自驱力和自律型的同学，优秀同学有机会读博深造或海外访学。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021年10月- 至今 南京理工大学 副教授"
+        ],
+        [
+          "2019年8月 - 2021年9月 华为技术有限公司 系统架构师"
+        ],
+        [
+          "2017年7月 - 2019年7月 新加坡科技设计大学 博士后研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2026年挑战杯中国青年科技创新“揭榜挂帅”擂台赛一等奖（第一指导老师）"
+        ],
+        [
+          "2026InnoCIM存算一体高校挑战赛（存算算法赛道）三等奖（第一指导老师）"
+        ],
+        [
+          "2026年International Conference on Cloud and Network Computing(ICCNC)会议最佳学生论文奖"
+        ],
+        [
+          "2025年全国大数据与计算智能挑战赛二等奖(第一指导老师)"
+        ],
+        [
+          "2025年江苏省系统工程学会第十九届学术年会论文一等奖"
+        ],
+        [
+          "2024年CCF中国信息系统及应用大会(WISA, CCF-C类会议)最佳论文奖"
+        ],
+        [
+          "Wiley威立中国开放科学2022年度作者"
+        ],
+        [
+          "江苏省双创博士（海外名校）"
+        ],
+        [
+          "深圳市海外高层次人才"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "学术任职："
+        ],
+        [
+          "IEEE Member"
+        ],
+        [
+          "中国电子学会会员、中国通信学会会员、中国计算机学会会员"
+        ],
+        [
+          "多个国际会议的Track chair、TPC member和国际旗舰期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持或参与多项国家级和省部级科研项目，包括以下："
+        ],
+        [
+          "1、国家重点研发计划，2026年-2031年。"
+        ],
+        [
+          "2、国家自然科学基金青年项目，2023年-2025年。"
+        ],
+        [
+          "3、国家自然科学基金面上项目，2024年-2027年。"
+        ],
+        [
+          "4、江苏省重点研发计划，2023年-2027年。"
+        ],
+        [
+          "5、移动通信国家重点实验室开放研究基金，2023年-2024年。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在国际主流期刊和会议发表论文60余篇，其中第一作者或通讯作者发表SCI期刊20余篇。"
+        ],
+        [
+          "部分期刊和会议论文（ * 表示通讯作者）："
+        ],
+        [
+          "[48] Y. Bai, Y. Qian, Z. Mei*, L. Shi, W. Zhu, and F. Shu, \" A MIMO-Aided Semantic Covert Communication Approach Using Excess Distortion Exponent Optimization\", IEEE Transactions on Wireless Communications, 2026."
+        ],
+        [
+          "[47] S. Zhang, J. Li, Z. Mei*, P. Xia, Y. Ni, Y. Qian, and F. Shu，\"Consistent Power System Time Series Imputation via Denoising Diffusion Probabilistic Models\", IEEE Transactions on Smart Grid, 2026."
+        ],
+        [
+          "[46] X. Ai, Z. Mei*, X. He, K. Cai, B. Dai, and L. Shi, \"Learning to Maximize Mutual Information for Read Threshold Design in Flash Memories\", IEEE Communications Letters, 2026."
+        ],
+        [
+          "[45] Z. Shen, Y. Zhou, T. Xu, S. Shen, Z. Mei, D. Sun, and Z. Zhang, \"Mask-based Meta-Learning for Stuck-at Faults Tolerance in ReRAM Computing Systems\", Asia and South Pacific Design Automation Conference (ASP-DAC), 2026."
+        ],
+        [
+          "[44] W. Zhu, L. Shi, K. Wei, Z. Mei, Z. Wang, J. Wang, and J. Li, \"When MoE Meets Blockchain: A Trustworthy Distributed Framework of Large Models\", IEEE Communications Magazine, 2026."
+        ],
+        [
+          "[43] Z. Mei, M. Ju, K. Cai, G. Song, X. Zhong, L. Shi, and T. T. Nguyen, \"Meta-Transfer Learning-based Few-Shot Data Detection for Resistive Memory Channels\", IEEE Information Theory Workshop (ITW), 2025."
+        ],
+        [
+          "[42] J. Cui, J. Li, Z. Mei*, Y. Ni, W. Chen, and Z. Li, \"Adversarial Federated Consensus Learning for Surface Defect Classification Under Data Heterogeneity in IIoT\", IEEE Transactions on Instrumentation & Measurement, 2025."
+        ],
+        [
+          "[41] Y. Dai, J. Li, Z. Mei*, Y. Ni, S. Jin, Z. Li, S. Guo, and W. Xiang, \"Semi-Supervised Federated Learning via Dual Contrastive Learning and Soft Labeling for Intelligent Fault Diagnosis\", IEEE Internet of Things Journal, 2025."
+        ],
+        [
+          "[40] Y. Qian, Y. Bai, Z. Mei*, S. Zhang, Y. Ni, and L. Shi, \" Adversarial Machine Learning Assisted Hybrid Chaotic Covert Communication in OFDM with Subcarrier Index Modulation\", IEEE Transactions on Communications, 2025."
+        ],
+        [
+          "[39] Y. Dai, J. Li, Z. Mei*, Y. Ni, S. Guo, and Z. Li, \" Self-Supervised Learning for Multi-Modal Fault Diagnosis with Shapley-Value Weighted Transformers\", IEEE Transactions on Instrumentation & Measurement, 2025."
+        ],
+        [
+          "[38] Z. Wang, L. Shi, Z. Mei, X. Zhao, Z. Wang, and J. Li, \"Iterative Knowledge Distillation and Pruning for Model Compression in Unsupervised Domain Adaptation\", Pattern Recognition, 2025."
+        ],
+        [
+          "[37] X. Han, W. Chen, J. Li, M. Ding, Q. Wu, K. Wei, X. Deng and Z. Mei, \"Energy-Efficient Wireless Federated Learning via Doubly Adaptive Quantization\", IEEE Transactions on Cognitive Communications and Networking, 2025."
+        ],
+        [
+          "[36] C. Wang, Z. Mei*, J. Li, K. Cai, and L. Kong, \"Piecewise Student’s t-distribution Mixture Model-based Estimation for NAND Flash Memory Channels\", IEEE Signal Processing Letters, 2025."
+        ],
+        [
+          "[35] B. Dai, X. Yue, Z. Mei*, F.C.M, Lau, Y. Zou, and T. Li, \"Performance Analysis of HARQ-enabled IRS-NOMA Downlink Systems\", IEEE Internet of Things Journal, 2024."
+        ],
+        [
+          "[34] B. Dai, K. Cai, Z. Mei, and X. Zhong, \"Polar Code Construction for Resistive Memories With Sneak-Path Interference\", IEEE Communications Letters, 2024."
+        ],
+        [
+          "[33] Z. Wang, L. Shi, Z. Mei, X. Zhao, Z. Wang, and J. Li, \"Iterative Transfer Knowledge Distillation and Channel Pruning for Unsupervised Cross-Domain Compression\", International Conference on Web Information Systems and Applications (WISA), 2024. (最佳论文奖)"
+        ],
+        [
+          "[32] Z. Mei, K. Cai, L. Shi, J. Li, L. Chen, and K. A. S. Immink, \"Deep Transfer Learning-based Detection for Flash Memory Channels\", IEEE Transactions on Communications, 2024."
+        ],
+        [
+          "[31] X. Han, J. Li, W. Chen, Z. Mei, K. Wei, M. Ding, and H. V. Poor, \"Analysis and Optimization of Wireless Federated Learning with Data Heterogeneity\", IEEE Transactions on Wireless Communications, 2024."
+        ],
+        [
+          "[30] Y. Dai, Z. Mei*, J. Li, Z. Li, K. Wei, M. Ding, S. Guo, and W. Chen, \"Clustering-based Contrastive Learning for Fault Diagnosis with Few Labelled Samples\", IEEE Transactions on Instrumentation & Measurement, 2024."
+        ],
+        [
+          "[29] J. Cui, J. Li, Z. Mei*, K. Wei, S. Wei, M. Ding, W. Chen, and S. Guo, \"Federated Meta-Learning for Few-Shot Fault Diagnosis with Representation Encoding\", IEEE Transactions on Instrumentation & Measurement, 2023."
+        ],
+        [
+          "[28] Z. Mei , K. Cai, L. Shi and J. Li, \"Quantization Design for Resistive Memories with Multiple Reads\", IEEE Communications Letters, 2023."
+        ],
+        [
+          "[27] B. Dai, X. Yue, Z. Mei, FCM. Lau, Y. Zou and T. Li, \"Outage Performance of HARQ-CC-Assisted IRS-NOMA Systems\", IEEE Global Communications Conference (GLOBECOM) Workshop, 2023."
+        ],
+        [
+          "[26] Z. Mei, K. Cai, L. Shi, J. Li, L. Chen and K. A. S. Immink, \"Data Detection for Non-Volatile Memories via Transfer Learning\", IEEE International Conference on Communications (ICC), 2023."
+        ],
+        [
+          "[25] C. Wang, Z. Mei*, J. Li, F. Shu, X. He, and L. Kong, \"Channel Modeling and Quantization Design for 3D NAND Flash Memory\", Entropy, 2023."
+        ],
+        [
+          "[24] G. Yang, Y. Qian, K. Ren, Z. Mei, F. Shu, X. Zhou, and W. Wu, \"Covert Wireless Communications for Augmented Reality Systems with Dual Cooperative UAVs\", IEEE Journal of Selected Topics in Signal Processing, 2023."
+        ],
+        [
+          "[23] W. Abd-Alaziz, B.A. Jebur, H. Fakhrey, Z. Mei*, and K. Rabie, \"A Low-Complexity Coding Scheme for NOMA\", IEEE Systems Journal, 2023."
+        ],
+        [
+          "[22] Y. Qian, C. Yang, Z. Mei*, X. Zhou, L. Shi, and J. Li, \"On Joint Optimization of Trajectory and Phase Shift for IRS-UAV Assisted Covert Communication Systems\", IEEE Transactions on Vehicular Technology, 2023."
+        ],
+        [
+          "[21] L. Shi, T. Wang, Z. Mei*, J. Li, and X. Xia, \"Revisiting Non-Coherent Detection of Differential PSK: A Factor Graph Perspective\", IEEE Communications Letters, 2022."
+        ],
+        [
+          "[20] P. Li, K. Cai, G. Song, and Z. Mei, “Sneak path interference-aware adaptive detection and decoding for resistive memory arrays\", IEEE Communications Letters, 2022."
+        ],
+        [
+          "[19] X. He, K. Cai, W. Song, and Z. Mei, \"Dynamic programming for sequential deterministic quantization of discrete memoryless channels\", IEEE Transactions on Communications, 2021."
+        ],
+        [
+          "[18] Z. Mei, K. Cai and X. He, “Deep Learning-Aided Dynamic Read Thresholds Design For Multi-Level-Cell Flash Memories”, IEEE Transactions on Communications , 2020."
+        ],
+        [
+          "[17] X. Zhong, K. Cai, Z. Mei, and TQS Quek, \"Deep learning-based decoding of linear block codes for spin-torque transfer magnetic random access memory\", IEEE Transactions on Magnetics, 2020."
+        ],
+        [
+          "[16] Z. Mei , K. Cai, L. Shi and X. He, “On Channel Quantization for Spin-Torque Transfer Magnetic Random Access Memory”, IEEE Transactions on Communications，2019."
+        ],
+        [
+          "[15] Z. Mei , K. Cai and G. Song, “Performance Analysis of Finite-Length LDPC Codes over Asymmetric Memoryless Channels”, IEEE Transactions on Vehicular Technology, 2019."
+        ],
+        [
+          "[14] Z. Mei, K. Cai and X. W. Zhong, “Neural Network-Based Dynamic Threshold Detection for Non-Volatile Memories”, IEEE International Conference on Communications (ICC), 2019."
+        ],
+        [
+          "[13] L. Shi, K. Cai, and Z. Mei, \"Linear network coded computation in mobile edge computing\", IEEE Global Communications Conference (GLOBECOM), 2019."
+        ],
+        [
+          "[12] X. He, K. Cai, and Z. Mei, \"On mutual information-maximizing quantized belief propagation decoding of LDPC codes\", IEEE Global Communications Conference (GLOBECOM), 2019."
+        ],
+        [
+          "[11] X. He, K. Cai, W. Song, and Z. Mei, \"Dynamic programming for quantization of q-ary input discrete memoryless channels\", IEEE International Symposium on Information Theory (ISIT), 2019."
+        ],
+        [
+          "[10] X. He, K. Cai, and Z. Mei, \"On finite alphabet iterative decoding of LDPC codes with high-order modulation\", IEEE Communications Letters, 2019."
+        ],
+        [
+          "[9] Z. Xie, P. Chen, Z. Mei, L. Shi, K. Cai, and Y. Fang, \"Polar-coded physical layer network coding over two-way relay channels\", IEEE Communications Letters, 2019."
+        ],
+        [
+          "[8] B. Dai, R. Liu, C. Gao, and Z. Mei, \"Symbol Flipping Algorithm With Self-Adjustment Strategy for LDPC Codes Over GF(q)\", IEEE Transactions on Vehicular Technology, 2019."
+        ],
+        [
+          "[7] Z. Mei, K. Cai and B. Dai, “Polar Codes for Spin-Torque Transfer Magnetic Random Access Memory”, IEEE Transactions on Magnetics, 2018."
+        ],
+        [
+          "[6] B. Dai, R. Liu, C. Gao, and Z. Mei, \"Noisy gradient descent bit-flipping decoder based on adjustment factor for LDPC codes\", IEEE Communications Letters, 2018."
+        ],
+        [
+          "[5] Z. Mei, K. Cai and L. Shi, “Information Theoretic Bounds Based Channel Quantization Design for Emerging Memories”, IEEE Information Theory Workshop (ITW), 2018."
+        ],
+        [
+          "[4] Z. Mei, K. Cai and B. Dai, “Polar Coding for Spin-Torque Transfer Magnetic Random Access Memory (STT-MRAM)”, IEEE International Magnetics Conference (Intermag), 2018."
+        ],
+        [
+          "[3] Z. Mei, M. Johnston, S. Le Goff and L. Chen, “Performance Analysis of LDPC-Coded Diversity Combining on Rayleigh Fading Channels with Impulsive Noise”, IEEE Transactions on Communications，2017."
+        ],
+        [
+          "[2] B. Dai, R. Liu, Y. Hou, L. Zhao, and Z. Mei, \"EXIT Chart Aided LDPC Code Design for Symmetric Alpha-Stable Impulsive Noise\", IEEE Communications Letters, 2016."
+        ],
+        [
+          "[1] Z. Mei, M. Johnston, S. Le Goff and L. Chen, “Error Probability Analysis of M-QAM on Rayleigh Fading channels with Impulsive Noise”, IEEE international workshop on Signal Processing advances in Wireless Communications (SPAWC), 2016."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "已受理和授权发明专利10余项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担本科生课程《计算机网络与安全技术》"
+        ],
+        [
+          "承担研究生课程《编码理论》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导学生获批2024年国家级科研训练项目，并获得结题优秀评价"
+        ],
+        [
+          "指导多名研究生获得优秀研究生称号，并获得多项国家奖学金。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月26日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-kSwKjGgFoYoOupAQVdxDSrrJIEKDtyAQ9oqGTFwQy",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=RlqgClBgkB16!5BagYdkQw==&yxsh=nViOLrEun5w=&zydm=Ua!A8sJvASs="
+}

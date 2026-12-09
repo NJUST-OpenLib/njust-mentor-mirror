@@ -1,0 +1,323 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "谢国森",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "谢国森"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年5月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "guosen.xie@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://xiepage.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向：计算机视觉、模式识别、具身智能、多模态大模型等方向的理论和应用研究"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022 ~ 至今，南京理工大学计算机科学与工程学院，教授"
+        ],
+        [
+          "2020 ~ 2022，阿联酋人工智能大学（MBZUAI），研究员"
+        ],
+        [
+          "2018 ~ 2020，阿联酋起源人工智能研究院(IIAI)，研究员"
+        ],
+        [
+          "2014 ~ 2015，新加坡国立大学，访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2016年7月于中国科学院自动化研究所 模式识别国家重点实验室，获工学博士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2023年，国家级青年人才"
+        ],
+        [
+          "2022年，江苏特聘教授"
+        ],
+        [
+          "2016年，MMM最佳论文奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "TIP 期刊编委：IEEE Transactions on Image Processing (CCF A, IF=10.8); SCI、中科院1区"
+        ],
+        [
+          "PR 期刊编委：Pattern Recognition (CCF B, IF =7.5); SCI、中科院1区"
+        ],
+        [
+          "AIA 期刊编委：Artificial Intelligence and Applications"
+        ],
+        [
+          "会议 Area Chair：ICLR、NeurIPS"
+        ],
+        [
+          "会议 SPC：AAAI、IJCAI"
+        ],
+        [
+          "学术会议程序委员会委员:CVPR 2019-至今, ICCV 2019-至今, ECCV 2020-至今, AAAI 2020-至今, IJCAI 2020-至今, NeurIPS 2022-至今, ICML 2023-至今, ICLR 2022-至今, WACV 20021-至今等"
+        ],
+        [
+          "学术期刊审稿人: IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), International Journalcomputer Vision (IJCV), IEEE Transactions on Image Processing (TIP), IEEE Transactions on Neural Networks andLearning Systems (TNNLS), IEEE Transactions on Cybernetics (TCYB), IEEE Transactioons on Circuits and Systems forVideo Technology (TCSVT), IEEE Transactions on Multimedia (TMM), IEEE Transactions on Geoscience and RemoteSensing (TGRS), Pattern Recognition (PR), Neural Networks (NN)等"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家高层次青年人才计划，江苏特聘教授计划，国家自然科学基金青年、面上项目，学校启动基金等"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "More than 80 highly-influenced papers have been published, including IEEE TPAMI (IF: 23.6), IJCV (IF: 19.5), Proceedings of the IEEE (IF: 20.6), IEEE TIP (IF: 10.6), IEEE TNNLS (IF: 10.4), IEEE TCYB (IF: 11.8), IEEE TMM (IF: 7.3), IEEE TCSVT (IF: 8.4), PR (IF: 8.0), NeurIPS (CCF A), CVPR (CCF A), ICCV (CCF A), ECCV (CCF B), AAAI (CCF A), IJCAI (CCF A), ACM MM (CCF A), etc."
+        ],
+        [
+          "近期录用论文情况:"
+        ],
+        [
+          "1 ICML 2026 (CCF A); 3 CVPR 26 (CCF A); 3 ECCV 26 (CCF B); 1 ACMMM 26 (CCF A); 1 AAAI 26 (CCF A); 1 MICCAI (CCF B) 等；"
+        ],
+        [
+          "2 ICCV 25 (CCF A); 4 AAAI 25 (CCF A); 1 ACMMM 25 (CCF A); 1 ECAI 25 (CCF B); 1 BIBM 25 (CCF B) 等；"
+        ],
+        [
+          "1 TPAMI 25 (CCF A); 1 TIP 25 (CCF A); 2 TNNLS 25 (CCF B)；1 TMM 25 等；"
+        ],
+        [
+          "【具体请参考我的谷歌学术和对应会议主页，欢迎就这些工作与我交流和讨论】"
+        ],
+        [
+          "Selected Papers:"
+        ],
+        [
+          "G.-S. Xie, X.-Y. Zhang, S. Yan, and C.-L. Liu. SDE: A novel selective, discriminative and equalizing feature representation for visual recognition, International Journal of Computer Vision (IJCV), vol. 124, no.2, pp. 145-168, 2017. (CCF A)"
+        ],
+        [
+          "G.-S. Xie, X.-Y. Zhang, Y. Yao, Z. Zhang, F. Zhao, and L. Shao. VMAN: A Virtual Mainstay Alignment Network for Transductive Zero-Shot Learning, IEEE Transactions on Image Processing (TIP), vol. 30, pp. 4316-4329, 2021. (CCF A)"
+        ],
+        [
+          "G.-S. Xie, L. Liu, X. Jin, F. Zhu, Z. Zhang, J. Qin, Y. Yao, and L. Shao. Attentive region embedding network for zero-shot learning. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), pp. 9384-9393, 2019. (CCF A)"
+        ],
+        [
+          "G.-S. Xie, H. Xiong, J. Liu, Y. Yao, and L. Shao. Few-Shot Semantic Segmentation with Cyclic Memory Network, IEEE International Conference on Computer Vision (ICCV), pp. 7293-7302, 2021. (CCF A)"
+        ],
+        [
+          "G.-S. Xie, L. Liu, F. Zhu, F. Zhao, Z. Zhang, Y. Yao, J. Qin, and L. Shao. Region graph embedding network for zero-shot learning. European Conference on Computer Vision (ECCV), pp. 562-580, 2020. (CCF B)"
+        ],
+        [
+          "G.-S. Xie, X.-Y. Zhang, X. Shu, S. Yan, C.-L. Liu. Task-driven Feature Pooling for Image Classification, IEEE International Conference on Computer Vision (ICCV), pp. 1179-1187, 2015. (CCF A)"
+        ],
+        [
+          "G.-S. Xie, T.-Z. Xiang, X.-Y. Zhang, Z. Zhang, F. Zhao, L. Shao, X. Li. Leveraging Balanced Semantic Embedding for Generative Zero-Shot Learning, IEEE Transactions on Neural Networks and Learning Systems (TNNLS) , vol. 34, no. 11, pp. 9575-9582, 2023. (中科院1区)"
+        ],
+        [
+          "G.-S. Xie, Z. Zhang, L. Liu, F. Zhu, X.-Y. Zhang, L. Shao, and X. Li. SRSC: Selective, robust, and supervised constrained feature representation for image classification，IEEE Trans. on Neural Networks and Learning Systems (TNNLS), vol. 31, no. 10, pp. 4290-4302, 2020. (中科院1区)"
+        ],
+        [
+          "G.-S. Xie, Z. Zhang, G. Liu, F. Zhu, L. Liu, L. Shao, and X. Li. Generalized zero-shot learning with multiple graph adaptive generative networks, IEEE Trans. on Neural Networks and Learning Systems (TNNLS), vol. 33, no. 7, pp. 2903-2915, 2022. (中科院1区)"
+        ],
+        [
+          "G.-S. Xie, X.-Y. Zhang, S. Yan, and C.-L. Liu. Hybrid CNN and Dictionary-Based Models for Scene Recognition and Domain Adaptation, IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), vol.27, no.6, pp. 1263-1274, 2017. (中科院1区)"
+        ],
+        [
+          "X. Shu, L. Zhang, J.Tang, G.-S. Xie, S. Yan. Computational face reader, International Conference on Multimedia Modeling (MMM), pp. 114-126, 2016. (Best Student Paper Award)"
+        ],
+        [
+          "S. Chen, Z. Hong, G.-S. Xie, Y. Song, J. Zhao, X. You, S. Yan, L. Shao, TransZero++: Cross Attribute-Guided Transformer for Zero-Shot Learning, IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), vol.45, no.11, pp. 12844-12861, 2023. (CCF A) (中科院1区)"
+        ],
+        [
+          "For more papers, please kindly refer to my Google Scholar https://scholar.google.com/citations?user=LKaWa9gAAAAJ&hl=en"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生《文献检索与科技论文写作》"
+        ],
+        [
+          "博士生《智能科学技术前沿》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "每年可招收3-4名硕士研究生，1-2名博士研究生。目前指导（协助指导）硕士10余名、博士生4名。毕业生（含协助指导）工作去向主要包括：华为、国企、MBZUAI博士后、南京理工大学教师、中北大学教师等科技公司及大学和研究所。"
+        ],
+        [
+          "最新招生信息："
+        ],
+        [
+          "* 招收 2027 年入学: 1. 推免硕士生、统考硕士生 4 名左右；2. 博士研究生（各类）2 名左右"
+        ],
+        [
+          "欢迎对人工智能、计算机视觉、多模态大模型等研究方向感兴趣的同学联系！欢迎优秀本科生（专业不限）联系并参与科研训练！请发简历至邮箱：guosen.xie@njust.edu.cn ;"
+        ],
+        [
+          "* 将尽最大的努力培养好学生，提供全方位科研指导，培养独立思考能力，孵化高质量成果，塑造优良综合素质;"
+        ],
+        [
+          "* 与中科院自动化所、新加坡国立大学、阿联酋MBZUAI大学、商汤科技等国内外知名研究机构保持密切合作，可以推荐学生去这些地方交流和工作;"
+        ],
+        [
+          "* 尤其青睐 “有自驱力、有进取心、有好体魄” 的同学与我取得联系。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "目前主要的研究方向有："
+        ],
+        [
+          "应用方面："
+        ],
+        [
+          "1、零样本图像、视频分类/检测/分割；"
+        ],
+        [
+          "2、小样本图像、视频分类/检测/分割；"
+        ],
+        [
+          "3、图像、视频缺陷、异常、伪装检测；"
+        ],
+        [
+          "4、弱监督/自监督图像语义分割与理解；"
+        ],
+        [
+          "5、细粒度、多标签、场景图像识别；"
+        ],
+        [
+          "6、多模态大模型应用；"
+        ],
+        [
+          "7、具身智能应用；"
+        ],
+        [
+          "8、医学图像分析。"
+        ],
+        [
+          "理论方面："
+        ],
+        [
+          "1、模式识别基础理论与机器学习；"
+        ],
+        [
+          "2、自监督学习与图神经网络；"
+        ],
+        [
+          "3、小样本学习与元学习；"
+        ],
+        [
+          "4、提示（Prompt）学习与微调；"
+        ],
+        [
+          "5、Mamba网络结构设计；"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月16日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJh1KsThtv-yPCu6iQbRf1bDoaah0PBtjMOD-V8WaisS",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=jiSTjLrf7BhxquUXLjaLbw==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

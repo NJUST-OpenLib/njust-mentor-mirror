@@ -1,0 +1,217 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "杨子",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨子"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "郑州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yangzi@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "13851489502"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "机器视觉，多智能体协同，系统工程"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0861|交通运输"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020至今，南京理工大学自动化学院，讲师"
+        ],
+        [
+          "2017-2020，清华大学自动化系系统工程研究所，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "香港大学哲学博士，2017"
+        ],
+        [
+          "香港中文大学理学硕士，2012"
+        ],
+        [
+          "中山大学理学学士，2011"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "最佳海报论文奖（Best Poster Award），第三届国际自主无人系统大会（ICAUS 2023）。"
+        ],
+        [
+          "杰出特邀报告奖（Outstanding Keynote Speech Award), 第五届轨道交通电气与信息技术国际学术会议2021（EITRT2021）。"
+        ],
+        [
+          "江苏省系统工程青年科技奖二等奖，江苏省系统工程学会，2021。"
+        ],
+        [
+          "江苏省高层次人才工程“双创博士”。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE TITS, IEEE TIV, Accident Analysis and Prevention, Journal of Transportation Engineering, Part A: Systems, Journal of Transport Geography，Travel Behavior and Society，中国公路学报等期刊审稿人。"
+        ],
+        [
+          "ICAUS2023领域编辑Area Editor，无人驾驶系统应用关键技术分论坛主席。"
+        ],
+        [
+          "CICTP2018领域编辑Area Editor，Smart Mobility and Shared Economy分论坛主席。"
+        ],
+        [
+          "UN Global Road Safety Week 2015 event: Forum on Making our Road Transport Safer for Children, Hong Kong，组委会成员。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "江苏省自然科学基金项目，面向安全效应的网联城市道路车辆状态协同感知理论与方法研究，2024-2027，负责人，20万元。"
+        ],
+        [
+          "科技创新2030——“新一代人工智能”重大项目子课题，基于风险研判的安全导向型自适应协同感知通用体系构建，2023-2025，负责人，40万元。"
+        ],
+        [
+          "江苏省高层次人才工程“双创博士”项目，2021-2023，负责人，15万元。"
+        ],
+        [
+          "国家重点研发计划项目子课题，面向混合交通的车辆群体决策与控制机制研究，2019-2021，负责人，100万元。"
+        ],
+        [
+          "国家重点研发计划政府间国际科技创新合作项目，基于智能网联的城市电动公交管控关键技术研究与应用，2020-2023，项目骨干，338万。"
+        ],
+        [
+          "北京市科委项目，智能汽车多目标优化与群决策关键技术研究，2017-2019，主要参与人，200万。"
+        ],
+        [
+          "国家自然科学基金面上项目，自动驾驶与人工驾驶车辆混行条件下的交通安全系统评价理论与方法，2017-2020，主要参与人，49万。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《数字图像处理》《空间信息技术》《交通地理信息技术》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "入学即讨论职业发展路径，有针对性培养！"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年9月24日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPpEp4qFl0UbpC539MfvYJvpQ9TJLLVHXPx3TkNL213H",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=2uFnsaowxB2KqrRFz3C0iw==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

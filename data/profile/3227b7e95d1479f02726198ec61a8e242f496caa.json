@@ -1,0 +1,142 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "朱晨光",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "朱晨光"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1967年6月"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zcg_lnkz@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "082604|军事化学与烟火技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "从事复合含能材料燃烧反应原理、动力学规律、火焰流场及其模型研究，以及复合含能材料、光电对抗干扰材料开发和应用工作。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "081704|应用化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "燃烧合成微纳米材料；高孔隙性材料制备与应用；表面活性剂应用。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "南京理工大学 化学与化工学院应用化学系烟火研究室"
+        ],
+        [
+          "美国南加州大学（University of Southern California，Viterbi School of Engineering）宇航工程系 访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国化学学会、江苏省颗粒学会等学会高级会员。"
+        ],
+        [
+          "曾先后获得国家科学进步奖二等奖、工信部科技进步三等奖、电子工业部科学进步奖三等奖、省科学进步奖三等奖各一项。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持、承担过国家重点工程、973重大基础、国家自然科学基金、部委基金多项。目前主持研究的科研项目有：国家自然科学基金（基于高温燃烧质点效应的烟火药燃烧反应模型、基于微差温度与氧量控制的镁颗粒表界面介尺度多相扩散反应模型）；长期配套研发项目（气溶胶灭火剂研究）。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月27日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPklIeFAKhiPADikRThYHB5jj37UtQ0zA5W",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=xzbKcqMXGhJs!CS4--1j4w==&yxsh=qhqLLOOo0FI=&zydm=-6rMEgNI1z8="
+}

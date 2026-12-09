@@ -1,0 +1,220 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王琪",
+  "yxsh": "132",
+  "college": "集成电路学院（微电子学院）",
+  "discipline": "0809 电子科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王琪"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1995年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "qi.wang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "集成电路学院（微电子学院）"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "集成电路学院（微电子学院）"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向： 主要从事微纳电子器件的制备和应用工作，包括： 1、脉冲传感器技术及其医学应用 2、声学微流控技术及其生物学应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023年6月至今 南京理工大学 微电子学院（集成电路学院） 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014年9月-2018年6月 华东师范大学 学士"
+        ],
+        [
+          "2018年9月-2023年6月 复旦大学 博士（硕博连读）"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024年江苏省双创博士，2024"
+        ],
+        [
+          "复旦大学优秀毕业生，2023"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家外国专家个人类项目（H类） 项目负责人"
+        ],
+        [
+          "南京理工大学自主科研项目 项目负责人"
+        ],
+        [
+          "国家自然科学基金重点项目 重点参与"
+        ],
+        [
+          "国家自然科学基金重大项目 重点参与"
+        ],
+        [
+          "国家重点研发计划 参与"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一/通讯作者发表论文如下："
+        ],
+        [
+          "Q. Wang, Z. Ding, G. Wong, J. Zhou, and A. Riaud, Skipping the boundary layer: high-speed droplet-based immunoassay using Rayleigh acoustic streaming, Analytical Chemistry, 2023, 95 (15). (中科院1区TOP；第一作者)"
+        ],
+        [
+          "J. Zhao, Q. Wang, X. Wang, W. Yuan, Y. Huang, S. Chen, J. Zhou, and A. Riaud, On-chip valley phononic crystal plates with graded interface, Interntional Journal of Mechanical Sciences, 2022, 227, 107460. (中科院1区TOP；共同一作)"
+        ],
+        [
+          "Q. Wang, S. Song, W. Wang, J. Zhou, and A. Riaud, On the Dynamic Stability of Gold Electrodes Exposed to Alternative Voltages in Microfluidic Systems, Journal of the Electrochemical Society, 2022, 169 (3). (JCR 2区；第一作者)"
+        ],
+        [
+          "W. Wang, Q. Wang, J. Zhou, and A. Riaud, Observation of contact angle hysteresis due to inhomogeneous electric fields, Communications Physics, 2021, 4 (1). (中科院1区TOP；共同一作)"
+        ],
+        [
+          "W. Wang, Q. Wang, K. Zhang, X. Wang, A. Riaud and J. Zhou, On-demand contact line pinning during droplet evaporation, Sensors and Actuators B-Chemical, 2020, 312. (中科院1区TOP；共同一作)"
+        ],
+        [
+          "W. Sun, Y. Xiao, P Yan, F Sun, X Zhang, C Sheng, Q. Wang, Y Yu, Observation of memristive behavior in PDMS-glass nanofluidic chip, Nano Research, 2025, 18(2). (中科院1区TOP；共同通讯)"
+        ],
+        [
+          "Wang Q , Song J , Bai Y ,et al. A multi-parameter resistive pulse sensing based on phase multiplexing[J]. Physics of Fluids, 2026, 38, 043105. (中科院二区)"
+        ],
+        [
+          "王琪，宋建超，基于微流控技术的ELISA检测器件常见衬底蛋白孵育方法的探究及应用，南京理工大学学报，2026，50(2) :143-151."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请/授权发明专利及软件著作权7/2项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "教学课程"
+        ],
+        [
+          "本科生课程 《射频与微波系统》"
+        ],
+        [
+          "本科生课程 《射频与微波电路》"
+        ],
+        [
+          "教学论文"
+        ],
+        [
+          "产科教同频共振 全景化电磁感知 电子电气教学学报"
+        ],
+        [
+          "教材研究项目"
+        ],
+        [
+          "2026年度教育部大中小学课程教材研究项目 参与"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "孙伟玲（已毕业，协助指导）"
+        ],
+        [
+          "宋建超（已毕业，协助指导）"
+        ],
+        [
+          "高原（在读硕士，正在实习，协助指导）"
+        ],
+        [
+          "白一帆（在读硕士，协助指导）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年7月18日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KL5ymfrGXvKkH3U7P0fTJJ34zPwGjpeHxRA5DTtWxsS9",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=1FdsrRSeRSB6YOPQQ1BfNg==&yxsh=VjcQ6IqvBH8=&zydm=r0XVbgt5k90="
+}

@@ -1,0 +1,209 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李晶",
+  "yxsh": "102",
+  "college": "环境与生物工程学院",
+  "discipline": "0817 化学工程与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李晶"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东陵县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jingli.seb@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学环境与生物工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 微生物代谢工程、代谢控制发酵；2. 糖基新材料的合成、解析与应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014.06- 南京理工大学，环境与生物工程学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2003.09-2007.06 中国海洋大学，生物工程，本科"
+        ],
+        [
+          "2007.09-2009.06 江南大学，发酵工程，硕士"
+        ],
+        [
+          "2009.09-2014.06 江南大学，发酵工程，博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国环境科学学会会员"
+        ],
+        [
+          "Carbohydrate Polymers、International Journal of Biological Macromolecules、Food Hydrocolloids、Food Chemistry、Journal of Agricultural and Food Chemistry审稿人"
+        ],
+        [
+          "《食品与发酵工业》审稿专家"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "参与国家重点研发计划1项；"
+        ],
+        [
+          "主持或参与国省级课题5项；"
+        ],
+        [
+          "主持重点实验室开放课题2项；"
+        ],
+        [
+          "校自主科研项目2项；"
+        ],
+        [
+          "产学研合作横向课题3项"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "截止2024年底，已发表学术论文34篇（第一作者和通讯作者27篇）；以第一发明人获授权发明专利4项，申请发明专利4项。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 新型产油微生物的代谢工程调控与废弃物增值化利用"
+        ],
+        [
+          "随着经济和社会发展，化石燃料的不可再生性和使用过程中对环境污染的问题突显。为了实现国家双碳战略，发展可再生的绿色清洁能源成为关键。生物柴油是以动植物油脂为主要原料生产的液体可再生燃料，与石化柴油相比具有显著的环保优势，但生物柴油的生产面临“与人争粮”的难题。为解决这一问题，实验室以废甘油作为碳源，从野外筛选到一株产油能力强的圆红酵母，后经过物理/化学复合诱变获得突变株Rhodotorula sp.U13N3，其油脂合成能力进一步提高（World J Microbiol Biotechnol, 2021, 37: 77、World J Microbiol Biotechnol, 2022, 38: 13）。之后通过CRISPR/Cas9基因编辑技术敲除三酰甘油分解途径的关键基因ATG15和AOX2获得一株工程菌GX3，其油脂积累能力达到业界一流水平（Appl Microbiol Biotechnol, 2023, 107: 1491-1501）。通过适应性实验室进化（ALE），使得菌株耐受甲醇的能力提高，极大降低粗甘油处理成本（Biotechnol J, 2024, 19: 2300483）。相关研究获2项授权发明专利（ZL ZL201911241503.7、ZL ZL202011601319.1）。"
+        ],
+        [
+          "2. 新型微生物多糖的结构解析、化学修饰与功能化"
+        ],
+        [
+          "为了获得具有特殊生理活性或者功能的新型天然大分子，对自然界不同环境展开调查，设计筛选策略，成功获得了多种新型微生物胞外多糖，并且综合采用HPLC、FTIR、Methylation-GC-MS、1D/2D NMR技术对多糖化学结构进行了解析。如Paenibacillus edaphicus NUST16多糖POS16（Int J Biol Macromol, 2017, 105: 1-8）、P. mucilaginosus WL412多糖PA（Euro Polym J, 2018, 101: 314-323）；Agrobacterium sp. ZCC3656多糖Riclin（J Appl Microbiol, 2019, 127: 1716-1726）；Paenibacillus sp. ZX1905多糖lubcan（Int J Biol Macromol, 2020, 164: 2641-2650）；Phomopsis liquidambari NJUSTb1多糖PLN-1（Carbohydr Polym, 2021, 253: 117197）；Paenibacillus sp. M21629多糖Floccuronic acid（Carbohydr Polym, 2022, 291: 119561）。此外，还对多糖的基团修饰、结构表征和分子互作开展了一系列研究。如利用乙二胺四乙酸二酐对直链β-1,3-葡聚糖进行功能修饰（J Polym Environ, 2020, 28:1368–1377）；对P. edaphicus UJ1产胞外多糖PUM进行选择性硫酸化修饰，反应产物具有良好的抗炎活性，并利用分子动力学技术分析了硫酸化多糖与受体TLR4互作的机制（Int J Biol Macromol, 2022, 223: 57-66）；另外，通过分子动力学方法分析了18种消毒副产物的环境风险（Environ Sci Technol, 2023, 57: 3228−3237）。对于新型专利多糖及其水凝胶在抗紫外辐射、促进伤口愈合等方面的应用有望实现转化。相关研究获多项授权发明专利（ZL 201610975230.9、ZL 201811493131.2、ZL 202111614132.X）。"
+        ],
+        [
+          "3. 定长寡糖制备与病害生物防控机制解析"
+        ],
+        [
+          "从天然资源中筛选得到一株高产胞外多糖的微生物并对其合成的多糖进行了结构解析和活性分析，发现其具有良好的体外和体内抗炎活性（J Appl Microbiol, 2019, 127: 1716-1726）。进一步研究发现，基于其制备的定长寡糖能够激活马铃薯细胞内水杨酸介导的防御反应，增强抗性相关蛋白的表达，同时发现模式识别受体StLYK3参与了对葡半乳八糖的识别感知（Appl Microbiol Biotechnol, 2021, 105: 7439-7450）。进一步的研究发现，该寡糖呈剂量依赖型改变马铃薯根系防御反应与生长状态，参与马铃薯对防御和生长资源分配的协调（Plant Sci, 2022, 322: 111349）。随后，利用in vitro和in silico技术分析了马铃薯模式识别受体StLYK3与寡糖的相互作用（Biotechnol J, 2024, 19: 2300385）。相关研究获多项授权发明专利（ZL 201510957864.7、ZL 201911241486.7、ZL 202011427267.0）。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担本科生专业必修课《生物仪器分析》（32学时）、《发酵与代谢工程工程实验》（16学时）；"
+        ],
+        [
+          "承担研究生专业课《生物反应器》（35学时）、《生物分离工程》（35学时）的授课任务。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已毕业硕士研究生11人；在读研究生4人"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年10月27日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNZwDzWVSXgiGBmHAXzhTUkGx2RUXAt!hVRR6E9oxiVm",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=GlfNArD5lBpJIHDjxN22Og==&yxsh=RbLgfe3wnYE=&zydm=-6rMEgNI1z8="
+}

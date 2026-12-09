@@ -1,0 +1,255 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "茆晓阳",
+  "yxsh": "109",
+  "college": "设计科学与艺术学院",
+  "discipline": "1305 设计学",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "茆晓阳"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "九三学社社员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "境外学位"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xymao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "设计科学与艺术学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://idsilab.org/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1305|设计学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "设计科学与艺术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "人本智能机器人；智能设计方法；人机交互与协同"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025. 06 — 副教授 南京理工大学，设计学院，工业设计"
+        ],
+        [
+          "2020. 09 — 2025.06 助理教授 南京理工大学，设计学院，工业设计"
+        ],
+        [
+          "2019. 12 — 2020. 08 助理研究员 美国佛罗里达理工学院 (Florida Inst. of Tech.)，机械工程"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015. 08 — 2019. 12 机械工程, 哲学博士, 机械与土木工程学院, 美国佛罗里达理工学院 (Florida Inst. of Tech.)"
+        ],
+        [
+          "2012. 08 — 2015. 07 机械工程, 工学硕士, 机械与航空航天工程学院, 美国佛罗里达理工学院 (Florida Inst. of Tech.)"
+        ],
+        [
+          "2007. 09 — 2011. 06 安全工程, 工学学士, 环境科学与安全工程学院, 天津理工大学"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国人类工效学学会·设计工效学分会 委员",
+          "中国人类工效学学会 会员代表",
+          "《工程设计学报》 青年编委",
+          "《中国安全科学学报》 英文编辑",
+          "期刊 ASME Journal of Mechanisms and Robotics 审稿人",
+          "期刊ASME Journal of Autonomous Vehicles and Systems 审稿人",
+          "中国机械工程学会 高级会员"
+        ],
+        [
+          "美国机械工程师协会 American Society of Mechanical Engineering (ASME) 会员"
+        ],
+        [
+          "Order of the Engineer"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[8] 江苏省自然科学基金青年项目，2023至2026，主持"
+        ],
+        [
+          "[7] 中央高校自主科研青年人才培育项目，2023-07至2025-07，主持"
+        ],
+        [
+          "[6] 国家重点研发计划课题, 2022-11 至 2025-10, 主研（排名第二）"
+        ],
+        [
+          "[5] 国家自然科学基金面上项目, 2022-01 至 2025-12, 主研（排名第二）"
+        ],
+        [
+          "[4] 江苏省自然科学基金面上项目, 2022-07 至 2025-06, 主研（排名第三）"
+        ],
+        [
+          "[3] 教育部人文社科研究青年基金项目, 2022-09 至 2025-09, 主研（排名第二）"
+        ],
+        [
+          "[2] 教育部人文社会科学研究一般项目, 2022-09 至 2025-08, 主研（排名第三）"
+        ],
+        [
+          "[1] 江苏省高校哲学社会科学重大项目, 2022-03 至 2026-03, 主研（排名第二）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊发表："
+        ],
+        [
+          "J8. Guo, T., Ma, D. and Mao, X. (通讯), An Automated Knowledge Extraction and Organization Method for Biomimetic Design, Frontiers in Artificial Intelligence and Applications, 404(2025): 747-758."
+        ],
+        [
+          "J7. Ma, D., Guo, T. and Mao, X. (通讯), Time Media: A GAN Based Interactive Art Creation System, Frontiers in Artificial Intelligence and Applications, 404(2025): 791-800."
+        ],
+        [
+          "J6. 郭天颖, 茆晓阳（通讯）,段齐骏，马迪. “基于知识图谱的地震救援装备智能管理方法”，中国安全科学学报，2024,34(7)"
+        ],
+        [
+          "J5. Mao, X., and Sen, C. , “Formal Qualitative Physics-Based Reasoning for Functional Decomposition of Engineered Systems”, ASME Journal of Computing and Information Science in Engineering (JCISE). Feb. 2024, 24(2)021003. doi: https://doi.org/10.1115/1.4062748.(SCI)"
+        ],
+        [
+          "J4. Wu, X., Zhang, K., Fang, Z., Brumby, D.P., Mao, X., Wang, X. and Li, Q., “Study on The Correlationand Inhibition of Visual Marking and Industrial Icons”, Displays, 78(2023) p.102410. doi: https://doi.org/10.1016/j.displa.2023.102410.(SCI)"
+        ],
+        [
+          "J3. Larochelle, P and Mao, X., “SphereWalker: A Hexapod Walking Machine”, ASME Journal of Autonomous Vechicles and Systems. Jan. 2021; 1(1): 011003, doi: https://doi.org/10.1115/1.4048483. (SCI)"
+        ],
+        [
+          "J2. Mao, X., Galil, O., Parrish, Q., and Sen, C., “Evidence of Cognitive Chunking in Freehand Sketching during Design Ideation”, Design Studies 67 (2020): 1-26, doi: https://doi.org/10.1016/j.destud.2019.11.009. (SCI)"
+        ],
+        [
+          "J1. Mao, X. and Sen, C., “Semantic and Qualitative Physics-based Reasoning on Plain-English Flow Terms for Generating Function Model Alternatives”, ASME Journal of Computing and Information Science in Engineering (JCISE), Aug 2020, 20(4): 041006 (14 pages), doi: https://doi.org/10.1115/1.4045288. (SCI)"
+        ],
+        [
+          "会议论文："
+        ],
+        [
+          "C9. Mao, X. and Sen, C., “Toward Formal Qualitative Reasoning to Support Functional Decomposition”, Proceedings of the ASME 2022 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference, IDETC/CIE-2022, St. Louis, Missouri, USA, August 14 – 17, 2022."
+        ],
+        [
+          "C8. Chowdhury, A., Mao, X., Narasimhon, L.A.V., and Sen, C., (2019), “Finite-State Automata-Based Representation of Device States for Function Modeling and Formal Definitions of Signal-Processing Functions”, in the Proceedings of the ASME 2019 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference, IDETC/CIE-2019, Anaheim, CA, August 18-21, 2019. (EI)"
+        ],
+        [
+          "C7. Narasimhon, L.A.V., Mao, X., Chowdhury, A., and Sen, C., (2019), “Physics-Based Function Features for a Set of Material-Processing Verbs”, in the Proceedings of the ASME 2019 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference, IDETC/CIE-2019, Anaheim, CA, August 18-21, 2019. (EI)"
+        ],
+        [
+          "C6. Sen, C., Summers, J.D., and Mao, X., (2019), “A Physics-Based Formal Vocabulary of Energy Verbs for Function Modeling”, in the Proceedings of the ASME 2019 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference, IDETC/CIE-2019, Anaheim, CA, August 18-21, 2019. (EI)"
+        ],
+        [
+          "C5. Mao, X., Sen, C., and Turner, C.J., (2018), “A Study in Function Modeling Preferences and its Variation with Designer Expertise and Product Types”, in the Proceedings of Design Computing and Cognition, DCC’18, ed. John S. Gero, pp. 683-702, Springer."
+        ],
+        [
+          "C4. Mao, X. and Sen, C., (2018), “Physics-Based Semantic Reasoning for Function Model Decomposition”, ASME 2018 International Design Engineering Technical Conferences & Computers and Information in Engineering Conference, IDETC/CIE, Quebec City, Canada, August 26-29, 2018 (IDETC2018-86273). (EI)"
+        ],
+        [
+          "C3. Du, S., Ebert, T., Ishak, I.B., Li, J., Mao, X., Moffett, M.B., Sundram, J. and Larochelle, P., (2016), “Motivating STEM Studies Through a Space Exploration Robotics Summer Camp”, in the Proceeding of the ASME 2016 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference (pp. V05BT07A067-V05BT07A067), IDETC/CIE-2016, Charlotte, North Carolina, August 21-24, 2016. (EI)"
+        ],
+        [
+          "C2. Mao, X. and Larochelle, P., (2016), “BlueSheep”, Proceeding of the 29th Conference on Recent Advances in Robotics (FCRAR 2016), Miami, Florida, May 12 – 13, 2016."
+        ],
+        [
+          "C1. Mao, X., Lee, G., Lucas, C., Mori, J., Scully, C., and Larochelle, P., (2015), “SphereWalker”, Proceeding of the 28th Conference on Recent Advances in Robotics (FCRAR 2015), Melbourne, Florida, May 14 – 15, 2015."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《自动化概念设计方法探索 - 功能模型智能分解》，2023.11， ISBN: 978-7-227-07868-5"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《设计图学》"
+        ],
+        [
+          "《工业设计工程基础》"
+        ],
+        [
+          "《机器人工业设计》"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年8月27日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Yr9WRgWF8L8i186XmP3CuA==&yxsh=16yIAnw0NvQ=&zydm=fCs!aktZ-EA="
+}

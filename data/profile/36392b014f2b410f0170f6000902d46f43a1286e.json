@@ -1,0 +1,728 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "谢云云",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "谢云云"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "如皋市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系主任"
+        },
+        {
+          "label": "Email",
+          "value": "yunyun-xie@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315467"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "智能电网控制 新能源发电控制"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "弹性电网运行与控制 新能源发电构网控制 电力电子化电力系统控制 电力市场条件下的电力系统调度与控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.6~今，南京理工大学 自动化学院 智能电网信息工程系，教授，博导"
+        ],
+        [
+          "2024.6~2024.7，KU Leuven，Department of Electrical Engineering (ESAT)，访问学者"
+        ],
+        [
+          "2019.6~今，南京理工大学 自动化学院 智能电网信息工程系，副教授"
+        ],
+        [
+          "2019.7~2019.8，Nanyang Technological University，School of Electrical and Electronic Engineering，访问学者"
+        ],
+        [
+          "2017.10~2018.10，Technical University of Denmark，Center for Electric Power and Energy (CEE)，访问学者"
+        ],
+        [
+          "2013.12~2019.6，南京理工大学 自动化学院 智能电网信息工程系，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007.9~2013.12 南京理工大学 自动化学院 硕博连读；"
+        ],
+        [
+          "2003.9~2007.6 南京理工大学 自动化学院 本科。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024年获江苏省科学技术奖二等奖（排名第3）、中国电力奖科技进步二等奖（排名第2）；"
+        ],
+        [
+          "2022年获评江苏省“青蓝工程”优秀青年骨干教师；获电力科学技术奖技术发明三等奖（排名第3）；"
+        ],
+        [
+          "2020年获南瑞继保奖教金；"
+        ],
+        [
+          "2019年获中国自动化学会科技发明二等奖（排名第1）；"
+        ],
+        [
+          "2018年获江苏省电力科学技术进步一等奖；《电力系统自动化》期刊优秀审稿专家；"
+        ],
+        [
+          "2016年获南京理工大学青年教师讲课竞赛一等奖；"
+        ],
+        [
+          "2014年获国家电网公司科学进步二等奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. IEEE Member、中国电机工程学会会员、中国自动化学会会员、中国运筹学学会会员"
+        ],
+        [
+          "2. IEEE Transactions on Power Systems、IEEE Transactions on Smart Grid、IEEE Transactions on Sustainable Energy、International Journal of electrical power and energy systems（IJEPES）等国际期刊审稿人"
+        ],
+        [
+          "3. 《中国电机工程学报》、《电力系统自动化》、《电网技术》等国内期刊审稿人"
+        ],
+        [
+          "4. 国家自然科学基金通讯评审专家"
+        ],
+        [
+          "5. 江苏省电机工程学会第十一届理事会电力系统专业委员会委员"
+        ],
+        [
+          "6. IEEE PES中国区电力系统动态技术委员会---电力系统恢复技术分委会副主席"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "纵向课题："
+        ],
+        [
+          "主持："
+        ],
+        [
+          "3. 国家自然科学基金面上项目：自然灾害下弹性配电网主动预防控制机理与运行控制方法研究，2022.1~2025.12；"
+        ],
+        [
+          "2. 国家自然科学基金青年基金：输电线路脱冰振动机理分析与抑制方法研究，2016.1~2018.12；"
+        ],
+        [
+          "1. 南京理工大学自主科研专项计划项目：大规模可再生能源参与的停电系统恢复分层调度方法研究，2018.1~2019.12；"
+        ],
+        [
+          "参与："
+        ],
+        [
+          "1. 国家自然科学基金青年基金：基于直流电压中枢点的多端直流网络潮流控制方法研究，2019.1~2021.12；"
+        ],
+        [
+          "横向课题："
+        ],
+        [
+          "主持："
+        ],
+        [
+          "19. 国网江苏省电力公司： 面向低压配电网的分布式光伏和电动汽车灵活响应调控技术研究，2024.6~2025.12；"
+        ],
+        [
+          "18. 国网江苏电科院： 无功电压策略调控成效溯因推理及后评估技术研究服务，2024.7~2025.11；"
+        ],
+        [
+          "17. 中电普瑞电力工程有限公司： 构网型变换器主动支撑技术标准化和构网型装备涉网技术调研分析，2024.8~2025.6；"
+        ],
+        [
+          "16. 国网福建经研院： 电动汽车参与电力市场的价格机制与调控能力研究，2024.6~2025.6；"
+        ],
+        [
+          "15. 国网山东经研院： 大型新能源汇集送出系统构网型设备需求分析及优化配置技术研究，2024.9~2024.12；"
+        ],
+        [
+          "14. 中石化江苏油田分公司： 非常规储层基础实验数据管理系统开发，2023.10~2024.12；"
+        ],
+        [
+          "13. 中国电力科学研究院： 新能源场站频率电压交互影响定性分析，2023.10~2023.11；"
+        ],
+        [
+          "12. 国网江苏营销服务中心：需求侧资源可调节潜力评估流程标准化研究服务，2022.11~2023.12；"
+        ],
+        [
+          "11. 国网江苏省电力公司：面向碳中和的风光储一体化能源就地平衡关键技术研究：常规火电机组支撑转型技术，2022.6~2023.12；"
+        ],
+        [
+          "10. 中国电力科学研究院：负荷调控关键技术现状调研和算例测试，2021.12~2022.5；"
+        ],
+        [
+          "9. 南京南瑞集团： 电网多源协同应急恢复控制技术研究，2021.12~2022.5；"
+        ],
+        [
+          "8. 南京南瑞集团：应对风电光伏出力不确定风险的备用容量优化配置与紧急控制技术研究，2021.1~2021.12；"
+        ],
+        [
+          "7. 国网江苏省电力公司：基于储能和新能源电站的火电机组黑启动关键技术研究，2021.1~2021.12；"
+        ],
+        [
+          "6. 中国电力科学研究院：可控负荷参与电网优化调度策略研究，2021.1~2021.12；"
+        ],
+        [
+          "5. 中国电力科学研究院：虚拟电厂分层优化调度研究，2021.1~2021.12；"
+        ],
+        [
+          "4. 东方电气中央研究院：汽轮机控制系统网络安全监测装置和告警装置软件开发，2020.1~2020.12；"
+        ],
+        [
+          "3. 南京天谷电气科技有限公司：电网侧储能支撑电网黑启动技术研究，2019.1~2019.12；"
+        ],
+        [
+          "2. 智能电网保护和运行控制国家重点实验室开放课题：自然灾害下基于人工智能的配电网故障预警与防御技术研究，2018.12~2019.12；"
+        ],
+        [
+          "1. 智能电网保护和运行控制国家重点实验室开放课题：基于大数据的电网灾变情况下运行风险评估与调度决策技术研究，2016.12~2017.12；"
+        ],
+        [
+          "参与："
+        ],
+        [
+          "7. 中国电力科学研究院： 不同灾害下输变电设备灾损模式研究，2023.10~2023.11；"
+        ],
+        [
+          "6. 南瑞科技股份有限公司： 极端自然天气灾害作用下输变电设备的弹性评估方法研究，2023.2~2023.6；"
+        ],
+        [
+          "5. 中国电力科学研究院： 计及分布式灵活调节资源的电力紧平衡状态实时预警及协同处置策略研究，2021.11~2023.12；"
+        ],
+        [
+          "4. 国网江苏省电力公司科技项目：黑启动辅助决策系统研究，2015.1~2016.12；"
+        ],
+        [
+          "3. 国网江苏省电力公司科技项目：利用直流输电的电网黑启动优化路径研究，2014.9~2015.9；"
+        ],
+        [
+          "2. 国网江苏省电力公司科技项目：直流控保闭环测试平台，2014.9~2015.9；"
+        ],
+        [
+          "1. 国家电网公司科技项目：不确定性因素在电力系统可靠性与控制中的处理技术研究，2011.1~2012.12."
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊论文："
+        ],
+        [
+          "[63] Cai S, Zhang Y, Xie Y*, et al. Frequency Constrained Microgrid Formation Method Considering Optimal Pre-Allocation of MEGs[J]. International Journal of Electrical Power & Energy Systems, 2026, 181: 112129. (SCI, 检索号: )"
+        ],
+        [
+          "[62] Shi H, Cai S*, Xie Y, et al. A rolling-horizon-based service restoration strategy for integrated energy distribution system considering spatial-temporal correlation of wind power[J]. Sustainable Energy, Grids and Networks, 2026, 46: 102216. (SCI, 检索号: )"
+        ],
+        [
+          "[61] Cai S, Xie Y*, Tian W, et al. Resilient microgrid formation in unbalanced AC/DC hybrid distribution system considering DC interconnections[J]. Electric Power Systems Research, 2026, 251: 112274. (SCI, 检索号: )"
+        ],
+        [
+          "[60] 朱杰, 张玉坪, 谢云云*, 等. 基于抗饱和辅助的弹性电网分布式二次频率控制方法[J]. 中国电机工程学报, 2026: 已录用. (EI, 检索号: )"
+        ],
+        [
+          "[59] 朱翟畦, 蔡胜*, 谢云云, 等. 极寒天气下考虑电热需求替代的UIES韧性提升策略[J]. 电力系统自动化设备, 2026: 已录用. (EI, 检索号: )"
+        ],
+        [
+          "[58] Tian W, Cai S*, Xie Y, et al. A risk-resistant microgrid formation method considering subsequent line faults and outage propagation[J]. International Journal of Electrical Power & Energy Systems, 2025, 173: 111399. (SCI, 检索号: )"
+        ],
+        [
+          "[57] Zhang Y, Xie Y*, Cai S, et al. Coordinated Control of Grid-Forming Wind Turbines and Grid-Forming Energy Storage Systems for Power System Restoration[J]. IEEE Transactions on Sustainable Energy, 2025, 16(4): 2812-2827. (SCI, 检索号: )"
+        ],
+        [
+          "[56] Cai S, Xie Y*, Zhang Y, et al. Frequency Constrained Proactive Scheduling for Secure Microgrid Formation in Wind Power Penetrated Distribution Systems[J]. IEEE Transactions on Smart Grid, 2025, 16(2): 989-1002. (SCI, 检索号: )"
+        ],
+        [
+          "[55] Zhang M, Cai S*, Xie Y, et al. Supply resilience constrained scheduling of MEGs for distribution system restoration: A stochastic model and FW-PH algorithm[J]. IEEE Transactions on Smart Grid, 2025, 16(1): 194-208. (SCI, 检索号: )"
+        ],
+        [
+          "[54] Xie Y, Cai S*, Qin X, et al. Coordinated Day-Ahead Reactive Power Dispatch in Distribution System Considering Spatial-Temporal Correlation of Wind Power[J]. Sustainable Energy, Grids and Networks, 2025, 41: 101591. (SCI, 检索号: )"
+        ],
+        [
+          "[53] Wu H, Xie Y*, Deconinck G, et al. Distributed Coordinated Restoration of Transmission and Distribution Systems with Repair Crews and Mobile Emergency Generators[J]. IEEE Transactions on Power Systems, 2025, 40(1): 4-17. (SCI, 检索号: )"
+        ],
+        [
+          "[52] Shi H, Xie Y*, Hou K, et al. Two-stage service restoration of integrated electric and heating system with the support of mobile heat sources[J]. Applied Energy, 2025, 379: 124899. (SCI, 检索号: )"
+        ],
+        [
+          "[51] 常康, 郁琛, 谢云云*, 等. 考虑多配电网功率互济的交直流混合配电网灾后抢修策略[J]. 电力系统自动化设备, 2025, 45(3): 194-200. (EI, 检索号: )"
+        ],
+        [
+          "[50] 蔡胜, 徐振钦, 谢云云*, 等. 计及冷负荷启动时变特性的弹性配电网供电恢复方法[J]. 中国电工技术学报, 2025, 40(1): 139-151. (EI, 检索号: )"
+        ],
+        [
+          "[49] Xie Y, Cai S*, Wang J, et al. A MILP-based power system parallel restoration model with the support of mobile energy storage systems[J]. Electric Power Systems Research, 2024, 234: 110592. (SCI, 检索号: 001132788800015)"
+        ],
+        [
+          "[48] Shi H, Cai S*, Xie Y, et al. A Robust Microgrid Formation Method for Risk-resistant Service Restoration Considering Subsequent Contingency[J]. International Journal of Electrical Power & Energy Systems, 2024, 159: 109994. (SCI, 检索号: 001132788800015)"
+        ],
+        [
+          "[47] Cai S, Xie Y*, Zhang M, et al. A Stochastic Sequential Service Restoration Model for Distribution Systems Considering Microgrid Interconnection[J]. IEEE Transactions on Smart Grid, 2024, 15(3): 2396-2409. (SCI, 检索号: 001216877100031)"
+        ],
+        [
+          "[46] Cai S, Xie Y*, Zhang Y, et al. A Simulation-Assisted Proactive Scheduling Method for Secure Microgrid Formation under Static and Transient Islanding Constraints[J]. IEEE Transactions on Smart Grid, 2024, 15(1): 272-285. (SCI, 检索号: 001132788800015)"
+        ],
+        [
+          "[45] Guo L, Yin M*, Cai C, Xie Y and Zou Y. Optimal Decreased Torque Gain Control for Maximizing Wind Energy Extraction Under Varying Wind Speed[J]. Journal of Modern Power Systems and Clean Energy, 2023, 11(3): 853-862. (SCI, 检索号: 001002009900015)"
+        ],
+        [
+          "[44] 蔡胜, 谢云云*, 张玉坪, 等. 计及动态频率稳定性的弹性配电网预防-紧急协同调度方法[J]. 中国电机工程学报, 2024, 44(24): 9607-9617. (EI, 检索号: )"
+        ],
+        [
+          "[43] Cai S, Xie Y*, Wu Q, et al. Two-stage Mobile Emergency Generator Dispatch for Sequential Service Restoration of Microgrids in Extreme Conditions[J]. International Journal of Electrical Power & Energy Systems, 2023, 153: 109312. (SCI, 检索号: 001034648000001)"
+        ],
+        [
+          "[42] Wu H, Xie Y*, Wu Q, et al. A three-stage resilient dispatch of mobile emergency generators in a distribution system against hurricanes[J]. International Journal of Electrical Power & Energy Systems, 2023, 148: 108844. (SCI, 检索号: 000920302200001)"
+        ],
+        [
+          "[41] Wu H, Xie Y*, Li H, et al. Robust load restoration optimization of power system considering the Spatial-Temporal correlation of wind power[J]. International Journal of Electrical Power & Energy Systems, 2023, 147: 108855. (SCI, 检索号: 000912818100001)"
+        ],
+        [
+          "[40] 蔡胜, 谢云云*, 张玉坪, 等. 考虑孤岛微网建立过程功率冲击的弹性配网主动预防调度方法[J]. 中国电工技术学报, 2023, 38(23): 6419-6432. (EI, 检索号: 20240515481732)"
+        ],
+        [
+          "[39] 蔡胜, 谢云云*, 张玉坪, 等. 考虑移动应急电源配置的微电网顺序恢复方法[J]. 中国电机工程学报, 2023, 43(7): 2677-2688. (EI, 检索号: 20231914068672)"
+        ],
+        [
+          "[38] 谢云云*, 严欣腾, 燕子敖, 等. 面向交直流混联电网的虚假数据注入攻击策略优化[J]. 电力工程技术, 2023, 42(4): 94-101."
+        ],
+        [
+          "[37] Cai S, Zhang M, Xie Y*, et al. Hybrid Stochastic-Robust Service Restoration for Wind Power Penetrated Distribution Systems Considering Subsequent Random Contingencies[J]. IEEE Transactions on Smart Grid, 2022, 13(4): 2859-2872. (SCI, 检索号: 000814692300035)"
+        ],
+        [
+          "[36] Cai S, Xie Y*, Wu Q, et al. Active and Reactive Power Coordinated Two-Stage MG Scheduling for Resilient Distribution Systems under Uncertainties[J]. IEEE Transactions on Smart Grid, 2022, 13(4): 2986-2998. (SCI, 检索号: 000814692300044)"
+        ],
+        [
+          "[35] Wu H, Xie Y*, Xu Y, et al. Resilient scheduling of MESSs and RCs for distribution system restoration considering the forced cut-off of wind power[J]. Energy, 2022, 244: 123081. (SCI, 检索号: 000805144900001)"
+        ],
+        [
+          "[34] Wu H, Xie Y*, Xu Y, et al. Robust Coordination of Repair and Dispatch Resources for Post-Disaster Service Restoration of the Distribution System[J]. International Journal of Electrical Power & Energy Systems, 2022, 136: 107611. (SCI, 检索号: 000710508100002)"
+        ],
+        [
+          "[33] 郁琛, 李尚轩, 谢云云*, 等. 考虑交通网与配电网信息融合的台风后配电网抢修策略优化[J]. 电力系统自动化, 2022, 46(4): 15-24. (EI, 检索号: 20220811698113)"
+        ],
+        [
+          "[32] 吕睿, 薛禹胜, 郁琛, 黄天罡, 谢云云. 算法精度评估中的风险观点[J]. 电力系统自动化, 2022, 46(17): 186-193. (EI, 检索号: 20224112865475)"
+        ],
+        [
+          "[31] 谢云云*, 严欣腾, 桑梓,等. 面向交直流混联系统的虚假数据注入攻击方法[J]. 电力工程技术, 2022, 41(1): 165-172."
+        ],
+        [
+          "[30] Cai S, Xie Y*, Wu Q, et al. Distributionally Robust Microgrid Formation Approach for Service Restoration under Random Contingency[J]. IEEE Transactions on Smart Grid, 2021, 12(6): 4926-4937. (SCI, 检索号: 000709090100034)"
+        ],
+        [
+          "[29] Cai S, Xie Y*, Wu Q, et al. Robust Coordination of Multiple Power Sources for Sequential Service Restoration of Distribution Systems[J]. International Journal of Electrical Power & Energy Systems, 2021, 131: 107068. (SCI, 检索号: 000663436800001)"
+        ],
+        [
+          "[28] Xie Y*, Li D, Xu Y, et al. A MILP-based restoration planning method for generator start-up considering flexible re-energizing times of transmission lines[J]. International Journal of Electrical Power & Energy Systems, 2021, 124: 106357. (SCI, 检索号: 000569749300005)"
+        ],
+        [
+          "[27] Xie Y*, Guo W, Wu Q, et al. Robust MPC-based bidding strategy for wind storage systems in real-time energy and regulation markets[J]. International Journal of Electrical Power & Energy Systems, 2021, 124: 106361. (SCI, 检索号: 000573215500005)"
+        ],
+        [
+          "[26] 谢云云*, 杨正婷, 蔡胜, 等. 基于鲁棒模型预测控制的配电网供电恢复策略[J]. 电力系统自动化, 2021, 45(23): 123-131. (EI, 检索号: 20214911284356)"
+        ],
+        [
+          "[25] 谢云云*, 李虹仪, 崔红芬. 考虑电网侧储能调频能力的电力系统负荷恢复策略[J]. 电力工程技术, 2021, 40(6): 43-51. (2021年度《电力工程技术》十佳论文)"
+        ],
+        [
+          "[24] Cai S, Xie Y*, Wu Q, et al. Robust MPC-based microgrid scheduling for resilience enhancement of distribution system[J]. International Journal of Electrical Power & Energy Systems, 2020, 121: 106068. (SCI, 检索号: 000539280100085)"
+        ],
+        [
+          "[23] Xie Y, Liu L, Wu Q*, et al. Robust model predictive control based voltage regulation method for a distribution system with renewable energy sources and energy storage systems[J]. International Journal of Electrical Power & Energy Systems, 2020, 118: 105749. (SCI, 检索号: 000518691600086)"
+        ],
+        [
+          "[22] 谢云云*, 谷志强, 王晓丰,等. 光储系统参与实时能量-调频市场的运行策略[J]. 电网技术, 2020, 44(5): 1758-1765. (EI, 检索号: 20202108704826)"
+        ],
+        [
+          "[21] Xie Y, Li C*, Lyv Y,et al. Predicting lightning outages of transmission lines using generalized regression neural network[J]. Applied Soft Computing, 2019, 78: 438-446. (SCI, 检索号: 000464925800033)"
+        ],
+        [
+          "[20] Xie Y, Chen X, Wu Q*, et al. Second-order conic programming model for load restoration considering uncertainty of load increment based on information gap decision theory[J]. International Journal of Electrical Power & Energy Systems, 2019, 105: 151-158. (SCI, 检索号: 000449447200015)"
+        ],
+        [
+          "[19] Xie Y*, Huang L, Wang D, et al. Modeling and analysis of progressive ice shedding along a transmission line during thermal de-icing[J]. Mathematical Problems in Engineering, 2019. (SCI, 检索号: 000492959600003)"
+        ],
+        [
+          "[18] 刘昌盛, 谢云云*, 王晓丰, 等. 基于IGDT的网架重构过程中风场出力调度[J]. 电力工程技术, 2019, 38(3):27-33."
+        ],
+        [
+          "[17] Xie Y*, Song K, Wu Q, et al. Orthogonal genetic algorithm based power system restoration path optimization[J]. International Transactions on Electrical Energy Systems, 2018: e2630. (SCI, 检索号: 000453906400014)"
+        ],
+        [
+          "[16] 罗剑波, 郁琛, 谢云云, 等. 关于自然灾害下电力系统安全稳定防御方法的评述[J]. 电力系统保护与控制, 2018, 46(6): 158-170."
+        ],
+        [
+          "[15] Xie Y*, Liu C, Wu Q, et al. Optimized dispatch of wind farms with power control capability for power system restoration[J]. Journal of Modern Power Systems and Clean Energy, 2017, 5(6): 908-916. (SCI, 检索号: 000416327000008)"
+        ],
+        [
+          "[14] 刘昌盛, 谢云云*, 周前, 等. 高压直流输电参与的电网恢复路径优化方法研究[J]. 中国电机工程学报, 2017, 37(9): 2579-2588. (EI, 检索号: 20173003988080)"
+        ],
+        [
+          "[13] 宋坤隆, 谢云云*, 殷明慧, 等. 应用网络流理论的停电系统恢复路径混合整数线性优化模型[J]. 电力系统自动化, 2017, 41(3): 25-32. (EI, 检索号: 20171603572758)"
+        ],
+        [
+          "[12] 宋坤隆, 谢云云*, 殷明慧,等. 电力系统网架重构优化中非连通方案的线路编码修正方法[J]. 电网技术, 2017, 41(7): 2300-2307. (EI, 检索号: 20173904199926)"
+        ],
+        [
+          "[11] 宋坤隆, 谢云云*, 陈晞, 等. 基于信息间隙决策理论的电网负荷恢复鲁棒优化[J]. 电力系统自动化, 2017, 41(15): 113-120. (EI, 检索号: 20173604131438)"
+        ],
+        [
+          "[10] 刘昌盛, 谢云云*, 石屹岭, 等. 加快含快速切回机组电网恢复的动态分区策略[J].电力系统自动化,2017, 41(19): 46-53. (EI, 检索号: 20174604393492)"
+        ],
+        [
+          "[9] 谢云云, 金颖, 黄琳雁, 等. 适用于有高差线路的覆冰输电导线ANSYS找形方法[J]. 电力工程技术, 2017, 36(2): 9-13."
+        ],
+        [
+          "[8] 吴勇军, 薛禹胜, 谢云云, 等. 台风及暴雨对电网故障率的时空影响[J]. 电力系统自动化, 2016, 40(2): 20-29. (EI, 检索号: 20160701935548)"
+        ],
+        [
+          "[7] 吴勇军, 薛禹胜, 陆佳政, 谢云云, 等. 山火灾害对电网故障率的时空影响[J]. 电力系统自动化, 2016, 40(3): 14-20. (EI, 检索号: 20161002073025)"
+        ],
+        [
+          "[6] 薛禹胜, 吴勇军, 谢云云, 等. 复合自然灾害下的电力系统稳定性分析[J]. 电力系统自动化, 2016, 40(4): 10-18. (EI, 检索号: 20161102092002)"
+        ],
+        [
+          "[5] 谢云云, 袁晓冬, 孙正洋,等. 基于光伏模拟器的虚增电量特性分析与检测方法[J]. 电网技术, 2016, 40(6): 1703-1708. (EI, 检索号: 20162302464918)"
+        ],
+        [
+          "[4] 谢云云, 薛禹胜, 王昊昊, 等. 电网雷击故障概率的时空在线评估 [J]. 电力系统自动化, 2013, 37(17): 44-51. (EI, 检索号: 20134316894161)"
+        ],
+        [
+          "[3] 谢云云, 薛禹胜, 文福拴, 等. 冰灾对输电线故障率影响的时空评估 [J]. 电力系统自动化, 2013, 37(18): 32-41. (EI, 检索号: 20134316894180)"
+        ],
+        [
+          "[2] 薛禹胜, 谢云云, 文福拴, 等. 关于电力系统相继故障研究的评述 [J]. 电力系统自动化, 2013, 37(19): 1-9. (EI, 检索号: 20134717003292)"
+        ],
+        [
+          "[1] 薛禹胜, 吴勇军, 谢云云, 等. 停电防御框架向自然灾害预警的拓展 [J]. 电力系统自动化, 2013, 37(16): 18-26. (EI, 检索号: 20133816756567)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] 谢云云, 卜京, 邹云. 能源互联电网停电恢复控制技术[M]. 科学出版社, 2022."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "已授权专利："
+        ],
+        [
+          "[1] 一种覆冰输电线路薄弱环节预警方法, 发明专利, 授权日期: 2016.6.6, 申请号: ZL201410399008.X."
+        ],
+        [
+          "[2] 一种基于ANSYS的输电线路导线找形方法, 发明专利, 授权日期: 2016.12.29, 专利号: ZL201410437814.1"
+        ],
+        [
+          "[3] 一种基于遗传算法的输电线路机械除冰次序优化方法, 发明专利, 授权日期: 2017.2.28, 申请号: ZL201410398695.3."
+        ],
+        [
+          "[4] 一种基于广度优先的直流换流站恢复路径生成方法, 发明专利, 授权日期: 2017.8.29, 授权号: ZL201510755824.4."
+        ],
+        [
+          "[5] 一种基于人工蜂群算法的含直流换流站电网的电源恢复路径优化方法, 发明专利, 授权日期: 2017.11.7, 授权号: ZL201511020135.5."
+        ],
+        [
+          "[6] 一种基于隐枚举法的输电线路机械除冰次序优化方法, 发明专利, 授权日期: 2017.9.25, 授权号: 201610922966.X."
+        ],
+        [
+          "[7] 一种基于粒子群算法的输电线路机械除冰次序优化方法, 发明专利, 授权日期: 2017.10.10, 授权号: 201610922967.4."
+        ],
+        [
+          "[8] 一种基于人工蜂群算法的含直流换流站电网的电源恢复路径优化方法, 发明专利, 授权日期: 2017.11.7, 授权号: ZL201511020135.5."
+        ],
+        [
+          "[9] 一种基于差分进化算法的输电线路机械除冰次序优化方法, 发明专利, 授权日期: 2018.7.5, 授权号: 201710473468.6."
+        ],
+        [
+          "[10] 一种考虑机组冷热启动间隙的负荷恢复方法. 发明专利, 授权日期: 2019.7.2, 授权号: ZL201710334427.9."
+        ],
+        [
+          "[11] 基于风电场限功率控制能力的系统恢复过程中风电场出力优化方法. 发明专利, 授权日期: 2019.7.22, 授权号: ZL201710334418.X."
+        ],
+        [
+          "[12] 换流站在黑启动过程中考虑无功的有功投入量优化方法. 发明专利, 授权日期: 2019.8.6, 授权号: ZL201710505848.3."
+        ],
+        [
+          "[13] 一种基于信息间隙决策理论的电网负荷恢复鲁棒优化方法. 发明专利, 授权日期: 2019.8.6, 授权号: ZL201710335119.8."
+        ],
+        [
+          "[14] 一种考虑恢复量不确定的停电电网负荷恢复二阶锥规划方法. 发明专利, 授权日期: 2019.8.6, 授权号: ZL201710334426.4."
+        ],
+        [
+          "[15] 一种基于朴素贝叶斯分类器的风偏闪络预警方法. 发明专利, 授权日期: 2020.4.9, 授权号: ZL201710524131.3."
+        ],
+        [
+          "[16] 考虑系统时变性的微网运行策略优化方法. 发明专利, 授权日期: 2020.6.1, 授权号: ZL201810704037.0."
+        ],
+        [
+          "[17] 一种基于有限质点法的覆冰输电线路不均匀脱冰模拟分析方法. 发明专利, 授权日期: 2020.6.23, 授权号: ZL201710469974.8."
+        ],
+        [
+          "[18] 基于完全分布式算法的配电网分区供电恢复策略优化方法. 发明专利, 授权日期: 2020.7.3, 授权号: 201810704092.X."
+        ],
+        [
+          "[19] 一种基于有限质点法的覆冰输电线路找形方法. 发明专利, 授权日期: 2020.8.20, 授权号: ZL201710471418.4."
+        ],
+        [
+          "[20] 考虑恢复时间的电力系统分区优化算法. 发明专利, 授权日期: 2022.7.1, 授权号: ZL201910581672.9."
+        ],
+        [
+          "[21] 一种光储系统功率分配的鲁棒优化方法. 发明专利, 授权日期: 2022.7.27, 授权号: ZL201910759310.4."
+        ],
+        [
+          "[22] 风储联合发电商参与能量-调频市场的投标策略优化方法. 发明专利, 授权日期: 2022.7.27, 授权号: ZL201910675709.4."
+        ],
+        [
+          "[23] 一种基于场景概率的考虑风电出力相关性的负荷恢复优化方法. 发明专利, 授权日期: 2022.7.29, 授权号: ZL202011637478.7."
+        ],
+        [
+          "[24] 一种计及交通网与配电网信息融合的配电网灾后抢修决策方法. 发明专利, 授权日期: 2022.8.1, 授权号: ZL202011559609.4."
+        ],
+        [
+          "[25] 一种基于RMPC的主动配电网供电恢复方法. 发明专利, 授权日期: 2022.8.11, 授权号: ZL201911305250.5."
+        ],
+        [
+          "[26] 电力系统并行恢复的路径优化方法. 发明专利, 授权日期: 2022.8.15, 授权号: ZL201911261330.5."
+        ],
+        [
+          "[27] 一种台风灾害下风电预防控制优化方法. 发明专利, 授权日期: 2022.8.15, 授权号: ZL202110576800.8."
+        ],
+        [
+          "[28] 一种融冰环境下的输电线路诱发脱冰动态响应分析方法. 发明专利, 授权日期: 2022.8.19, 授权号: ZL201810675685.8."
+        ],
+        [
+          "[29] 考虑可再生能源不确定性的电网恢复混合整数规划方法. 发明专利, 授权日期: 2022.9.7, 授权号: ZL201910570589.1."
+        ],
+        [
+          "[30] 基于鲁棒理论的高可再生能源渗透率电网恢复优化方法. 发明专利, 授权日期: 2023.2.10, 授权号: ZL201910570590.4."
+        ],
+        [
+          "[31] 考虑可再生能源出力不确定性的电压控制策略优化方法. 发明专利, 授权日期: 2023.1.20, 授权号: ZL201910581666.3."
+        ],
+        [
+          "[32] 移动储能参与的主动配电网无功优化调度方法及系统. 发明专利, 授权日期: 2024.4.23, 授权号: ZL202111514660.8."
+        ],
+        [
+          "[33] 一种考虑有功和无功协调的配电网供电恢复方法. 发明专利, 授权日期: 2025.4.3, 授权号: ZL202210539546.9."
+        ],
+        [
+          "[34] 一种考虑可再生能源和负荷不确定性的配电网灾后抢修运行策略优化方法. 发明专利, 授权日期: 2025.6.20, 授权号: ZL202211199143.0."
+        ],
+        [
+          "[35] 基于机会约束模型的台风灾害下小水电停运风险评估方法. 发明专利, 授权日期: 2025.7.1, 授权号: ZL202210211827.1."
+        ],
+        [
+          "[36] 一种计及燃料供给弹性的微电网灾后供电恢复方法及系统. 发明专利, 授权日期: 2025.8.22, 授权号: ZL202510043000.8."
+        ],
+        [
+          "[37] 考虑路径恢复的停电系统分区线性优化方法. 发明专利, 授权日期: 2025.9.22, 授权号: ZL202210213614.2."
+        ],
+        [
+          "[38] 一种考虑台风灾害下风机切机的配电网故障抢修策略优化方法. 发明专利, 授权日期: 2025.11.28, 授权号: ZL202211212429.8."
+        ],
+        [
+          "[39] 基于移动储能的停电系统协同恢复策略优化方法. 发明专利, 授权日期: 2026.1.26, 授权号: ZL202310209035.5."
+        ],
+        [
+          "[40] 基于双侧特征的双向生成对抗网络汽轮机网络入侵检测方法. 发明专利, 授权日期: 2026.3.24, 授权号: ZL202310223386.1."
+        ],
+        [
+          "[41] 一种面向保供负荷的应急资源灾前部署策略优化方法及系统. 发明专利, 授权日期: 2026.7.3, 授权号: ZL202610613157.4."
+        ],
+        [
+          "[42] 考虑负荷冷启动特性的三相配电网有序供电恢复优化方法. 发明专利, 授权日期: 2026.7.6, 授权号: ZL202311074010.5."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "研究生课程：现代电力系统分析"
+        ],
+        [
+          "本科生课程：智能电网导论"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "课题组欢迎保研、考研的同学们加入。"
+        ],
+        [
+          "2025级：周奕，李梓涵，李星瑞，贾明辉，白怡航，刘康成；协助指导：熊钰杰，倪张驰，黄宾斌，燕瑞鹏"
+        ],
+        [
+          "2024级：孙枫，王承志，顾添逸，李一帆，吴一桐，罗滔；协助指导：陈龙"
+        ],
+        [
+          "2023级：徐力，田炜煦，朱杰，王帆，张家豪；协助指导：王新明，朱翟畦"
+        ],
+        [
+          "2022级：徐兴宇（山东电网），蒋昀彤（南瑞集团），杨苗（江苏电网），陈宇欢（北京四方），韩嘉伟（南瑞集团），朱家润（中国能建）；协助指导：郁磊（转博），汤吉（江苏电网）"
+        ],
+        [
+          "2021级：闫慧馨（江苏电网），燕子敖（山东电网），徐振钦（浙江电网），沈智（特变电工），任景瑞（中核集团），卢俊宇（云南电网）；协助指导：刘爱静（中国石化），杨澳萌（山东电网）"
+        ],
+        [
+          "2020级：刘翰林（山东电网），沈宇（江苏电网），覃晓慧（浙江电网），王洁（江苏电网），赵铖冲（南瑞继保），张禹（太钢集团）；协助指导：张玉坪（转博）"
+        ],
+        [
+          "2019级：付豪（江苏电网），王振刚（江苏电网），胡红新（济南腊山航空科技），时涵（转博）；协助指导：罗瑞丰（江西电网）"
+        ],
+        [
+          "2018级：严欣腾（上海铁路设计院），杨皖浙（浙江电网）；协助指导：李虹仪（中电集团），李尚轩（浙江电网）"
+        ],
+        [
+          "2017级：黄详淇（浙江电网），吴昊（转博），谷志强（安徽电网），李德正（山东电网）；协助指导：郭伟清（浙江电网），刘琳（中兴通信）"
+        ],
+        [
+          "2016级：协助指导：宋雯雯（山东电网），蔡胜（转博），李凯嵘（江苏电网），陈佳欣（江苏电网）"
+        ],
+        [
+          "2015级：协助指导：陈晞（上海核工院），黄琳燕（江苏电网），吕友杰（江苏电网）"
+        ],
+        [
+          "2014级：协助指导：石屹岭（江苏电网），唐锐（山东电网），张成（中节能城市节能研究院）"
+        ],
+        [
+          "2013级：协助指导：林莎（南方工业），郑冉（南瑞），许辉（南瑞），张令灏（中航工业），张明宇（上海敬众科技），孙正洋（思源电气）"
+        ],
+        [
+          "2012级：协助指导：金颖（中航工业），张连花（江苏电网）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月9日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7aZIoDMYe6x6QyO8jLSFgVpqbijPTEgPT",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=aJRkHH7Y3iOzOdYi60MDvA==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

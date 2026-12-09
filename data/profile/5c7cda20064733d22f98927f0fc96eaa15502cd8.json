@@ -1,0 +1,154 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "王良明",
+  "yxsh": "108",
+  "college": "能源与动力工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王良明"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1963年7月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏丹阳"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lmwang802@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学能源与动力工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "单位电话",
+          "value": "13809026875"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "082602|兵器发射理论与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、飞行器制导与控制技术，研究飞行器在新技术条件下的制导规律和控制方法； 2、新型弹箭的弹道理论与技术，研究新型弹箭的弹道原理和弹道设计方法； 3、动力学与控制的系统建模及算法研究。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1989年4月毕业于南京理工大学外弹道学专业，同时获得工学博士学位，毕业后留校工作。1993年晋升为副教授，2000年晋升为教授，2005年获博士生导师资格。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1989年4月毕业于南京理工大学外弹道学专业，同时获得工学博士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "旋转稳定二维弹道修正弹在固定舵作用下的角运动特性研究(EI);\nInvariant set based sliding mode control for near-space vehicles with attitude constraints(SCI);\nRobust Adaptive Attitude Control for Airbreathing Hypersonic Vehicle with Attitude Constraints and Propulsive Disturbance(SCI);\nA novel Sliding Mode Control with Unstable Surfaces(EI);\n基于曲面地表的弹箭射程计算方法(EI);\nA Robust Sliding Mode Control For Nonlinear System with Adjustable Chattering Phenomenon(EI);\nA New Direction of the Chattering-free Sliding Mode Control Methods(EI);\n弹箭非线性角运动稳定性Hopf分岔分析(EI)\n再入弹头外形防热优化设计仿真\n地磁传感器标定方法研究及数值模拟\n旋转稳定二维弹道修正弹落点预测制导方法研究\n基于EKF落点预测的二维弹道修正弹制导方法\n两种典型低空风切变对火箭弹弹道特性的影响\n一种基于速度方向修正的旋转稳定弹弹道跟踪制导方法研究\n常规弹箭弹道仿真平台优化设计研究\n基于雷达测量的炮位和落点快速预测方法研究\n零交叉点法测量磁方位角误差分析与研究\n高旋火箭弹GPS/SINS组合测姿方法\n基于Kane方法的双旋弹飞行动力学建模及仿真\nNonlinear attitude controller design of trajectory correction projectile with fixed-canard based on backstepping sliding mode control(EI)\nSliding mode control with unidirectional auxiliary surfaces for Gun-launched UAV(EI)\nOptimizing Design of Configuration Parameters for Reentry Warhead Considering Multiple Constraints(EI)\nA robust sliding mode control for nonlinear system with adjustable chattering phenomenon(EI)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "野战火箭飞行力学"
+        ],
+        [
+          "野战火箭射表理论与技术"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "“新型弹箭射表理论与技术”获省部级一等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生“外弹道学”课程"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2019年12月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPke7OzHmxdeoT4TZLvoritrO4X0bsHoaZz",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=ragCLzVvPMWt8mZrfdVb-A==&yxsh=z0ZhFq3CtZw=&zydm=ZIZsr0qYD8I="
+}

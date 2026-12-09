@@ -1,0 +1,106 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "孙金生",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙金生"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1967年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "吉林"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jssun67@163.com"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315467－401"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081103|系统工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "多智能体系统，质量控制，复杂系统的建模与控制"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然基金项目《多约束条件的满意容错控制》，经费24万。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表论文200多篇，其中SCI收录20多篇，EI收录80多篇。获省科技进步二等奖一项。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2018年8月28日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=N9S2s-WgS1YE1g!A9H0nJw==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

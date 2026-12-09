@@ -1,0 +1,322 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "曾成",
+  "yxsh": "104",
+  "college": "电子工程与光电技术学院",
+  "discipline": "0810 信息与通信工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "曾成"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1997年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "武汉市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "czeng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024.11-2025.2 香港中文大学(深圳） 研究助理 Rui Zhang教授 (新加坡院士)"
+        ],
+        [
+          "2025. 2-至今 南京理工大学 副教授 时龙教授团队"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015.9-2019.6 武汉理工大学 本科"
+        ],
+        [
+          "2019.9-2024.11 东南大学 直博"
+        ],
+        [
+          "2022.10-2023.10 KTH瑞典皇家理工(QS 58) 联培博士 Ming Xiao 教授"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国航天科工二院二十五所揭榜挂帅竞赛特等奖（2025年10月，担任指导教师，获奖项目：基于轻量化国产大模型的高帧频红外弱小目标智能检测系统）"
+        ],
+        [
+          "领航者杯浙江国资国企创新大赛二等奖（2025年10月，浙江省国资委、省经信厅、省科技厅联合指导）"
+        ],
+        [
+          "国家公派联合培养博士研究生奖学金（2022年—2023年，国家留学基金委CSC资助赴瑞典皇家理工学院KTH深造）"
+        ],
+        [
+          "东南大学优秀博士毕业生（2024年6月）"
+        ],
+        [
+          "IEEE Transactions on Communications 热门论文奖（代表作连续5个月入选IEEE TCOM最受欢迎Top 50论文）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "核心期刊编委：担任国内电子通信领域权威核心期刊《电子与信息学报》青年编委、《工矿自动化》青年编委。"
+        ],
+        [
+          "新型研发机构兼职：杭州钱塘高等信息研究院技术专家；依托智能超表面及系统全省重点实验室开展产学研转化工作。"
+        ],
+        [
+          "国际学术共同体审稿人与会员：IEEE Member，中国通信学会会员，中国电子学会会员。长期担任 IEEE JSAC、IEEE TWC、IEEE TCOM、IEEE TVT、IEEE WCL 等十余本国际通信与人工智能领域顶级期刊的独立审稿人，并多次受邀担任 IEEE ICC、GLOBECOM、WCNC 等旗舰国际会议的技术程序委员会（TPC）委员或分会场报告人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "目前主持国家自然科学基金、江苏省自然科学基金等纵向及横向科研项目多项，在研经费充足，核心承担项目如下："
+        ],
+        [
+          "国家自然科学基金青年科学基金项目：复杂海况下基于语义失真演化机理的无人艇通导协同控制方法研究，2027.01—2029.12，项目负责人。"
+        ],
+        [
+          "江苏省自然科学基金青年基金项目：面向江苏近海的语义驱动无人艇智能救援技术研究（编号：BK20251413），2025.10—2027.10，项目负责人。"
+        ],
+        [
+          "毫米波全国重点实验室开放课题：面向受限空间覆盖增强的智能超表面信道建模与调控技术研究，2025—2027，项目负责人。"
+        ],
+        [
+          "南京理工大学自主科研专项：面向无人艇智能搜救的语义感知与自主决策技术研究，2025.05—2027.05，项目负责人。"
+        ],
+        [
+          "江苏省重点研发计划项目：基于信息捷变材料的新一代高可靠无线安全通信技术研发，在研，子课题负责人 / 项目联系人。"
+        ],
+        [
+          "企业产学研合作及横向转化项目：主持及核心参与受限空间低功耗智能超表面补盲系统（流萤系统）、矿井巷道多模态感知与无线导航等工业界横向攻关课题多项，成果已在中煤科工常州研究院、陕煤榆林可可盖煤矿等真实工业场景完成实地部署与落地验证。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. 近5年内发表的5篇代表性论著"
+        ],
+        [
+          "[1] ZENG C, WANG J B, PAN Y J, et al. Collaborative USV-buoy enabled maritime wireless networks: Cache-aided beamforming and trajectory design [J]. IEEE Transactions on Communications, 2025: 1-17. DOI: 10.1109/TCOMM.2025.3551632. 本人标注：唯一第一作者."
+        ],
+        [
+          "[2] ZENG C, WANG J B, XIAO M, et al. Task-oriented semantic communication over rate splitting enabled wireless control systems for URLLC services [J]. IEEE Transactions on Communications, 2024, 72(2): 722-739. 备注：连续5个月选为TCOM最受欢迎的50篇文章之一，引用61."
+        ],
+        [
+          "[3] ZENG C, WANG J B, DING C F, et al. MIMO unmanned surface vessels enabled maritime wireless network coexisting with satellite network: Beamforming and trajectory design [J]. IEEE Transactions on Communications, 2023, 71(1): 83-100. 本人标注：唯一第一作者，引用43."
+        ],
+        [
+          "[4] ZENG C, WANG J B, DING C F, et al. Joint optimization of trajectory and communication resource allocation for unmanned surface vehicle enabled maritime wireless networks [J]. IEEE Transactions on Communications, 2021, 69(12): 8100-8115. 本人标注：唯一第一作者，引用94."
+        ],
+        [
+          "[5] ZENG C, WANG J B, PAN Y, et al. USV-buoy assisted multiuser MIMO transmission in cache-enabled maritime wireless networks [J]. IEEE Transactions on Vehicular Technology, 2025. DOI: 10.1109/TVT.2025.3528915. 本人标注：唯一第一作者."
+        ],
+        [
+          "2. 近5年内发表的其他著作"
+        ],
+        [
+          "[6] ZHENG X, ZHAO W B, WU M, ZENG C，R, et al. Topology-aware embedding network for label-free radio map construction [J]. IEEE Transactions on Wireless Communications, 2026, 25: 20782-20799."
+        ],
+        [
+          "[7] ZHENG X, ZENG C, XU J, RUI Z. Channel estimation and trajectory design for movable antenna-aided communication with time constraint [J]. IEEE Transactions on Wireless Communications, 2026, 25: 18199-18214. 本人标注：通信作者."
+        ],
+        [
+          "[8] SU N, WANG J B, TANG A, ZENG C,et al. D3QN-based collaborative rendering offloading and resource allocation for MEC-enabled VR systems with XL-MIMO transmission [J]. IEEE Transactions on Communications, 2026, 74: 8640-8654. 本人标注：通信作者."
+        ],
+        [
+          "[9] ZHU H, ZENG C, PAN Y, et al. EdgeLF: Edge-guided registration with loftr for visible and infrared images [J]. The Visual Computer, 2026, 42: 41. 本人标注：通信作者."
+        ],
+        [
+          "[10] XU Z, ZENG C, PAN Y, et al. CoMFE-YOLOv5: Coordinate multi-branch feature enhancement YOLOv5 for small object detection in UAVs [J]. Signal Processing: Image Communication, 2026: 117610. 本人标注：通信作者."
+        ],
+        [
+          "[11] WANG L, ZENG C, PAN Y, et al. RMEAGAN: Infrared image super-resolution algorithm based on multi-scale edge attention mechanism generative adversarial network [J]. Signal, Image and Video Processing, 2026, 20: 96. 本人标注：通信作者."
+        ],
+        [
+          "[12] WANG J B, ZENG C, DING C F, et al. Unmanned surface vessel assisted maritime wireless communication toward 6G: Opportunities and challenges [J]. IEEE Wireless Communications, 2022, 29(6): 72-79. 本人标注：唯一通讯作者."
+        ],
+        [
+          "[13] ZHOU J, ZHOU C, ZENG C, et al. Flexible rate-splitting multiple access for near-field integrated sensing and communications [J]. IEEE Transactions on Vehicular Technology, 2025. DOI: 10.1109/TVT.2025.3546254."
+        ],
+        [
+          "[14] TANG A Z, WANG J B, PAN Y J, ZENG C,et al. Channel estimation for XL-MIMO systems with decentralized baseband processing: Integrating local reconstruction with global refinement [J]. IEEE Transactions on Communications, 2025, 73(10): 9421-9436."
+        ],
+        [
+          "[15] ZHANG P, ZHANG H, DAI Y, et al. NTP-INT: Network traffic prediction-driven in-band network telemetry for high-load switches [J]. Journal of Network and Computer Applications, 2025: 104265."
+        ],
+        [
+          "[16] LIU C, WANG J B, ZENG C, et al. Joint optimization of transmission and computation resources for rechargeable multi-access edge computing networks [J]. IEEE Transactions on Green Communications and Networking, 2024, 8(3): 1259-1272."
+        ],
+        [
+          "[17] ZENG C, WANG J B, XIAO M, et al. Generalized optimization method of placement and beamforming design for multiuser MIMO UAV communications [J]. IEEE Wireless Communications Letters, 2024, 13(2): 402-406. 本人标注：唯一第一作者."
+        ],
+        [
+          "[18] SU N, WANG J B, ZENG C, et al. Unmanned-surface-vehicle-aided maritime data collection using deep reinforcement learning [J]. IEEE Internet of Things Journal, 2022, 9(20): 19773-19786."
+        ],
+        [
+          "[19] WAN Y, SUN S, ZENG C. Adaptive similarity embedding for unsupervised multi-view feature selection [J]. IEEE Transactions on Knowledge and Data Engineering, 2021, 33(10): 3338-3350."
+        ],
+        [
+          "（2）近5年在国内外重要学术会议上发表的论文"
+        ],
+        [
+          "[1] ZENG C, WANG J B, PAN Y, et al. Joint power and trajectory control for integrated satellite-USV-terrestrial maritime rescue system [C]// 2024 16th International Conference on Wireless Communications and Signal Processing WCSP. Hefei, China, 2024: 1025-1030."
+        ],
+        [
+          "[2] DING C, ZENG C, SU N, et al. Transmit precoding for MIMO radar and MU-MIMO communication with ISAC [C]// 2023 IEEE Global Communications Conference GLOBECOM. Kuala Lumpur, Malaysia, 2023: 1308-1313."
+        ],
+        [
+          "[3] TANG A, WANG J B, PAN Y, ZENG C, et al. Joint visibility region detection and channel estimation for extra-large MIMO systems [C]// 2024 19th International Symposium on Wireless Communication Systems ISWCS. Rio de Janeiro, Brazil, 2024: 1-6."
+        ],
+        [
+          "[4] ZENG C, WANG J B, ZHANG P, et al. Joint beamforming and rate splitting scheme design for overloaded industrial private networks [C]// 2023 IEEE International Conference on Communications Workshops ICC Workshops. Rome, Italy, 2023: 813-818."
+        ],
+        [
+          "[5] SU N, YAO J, CHEN D, ZENG C, et al. USV aided reliable and efficient data collection in maritime monitoring system [C]// 2022 IEEE 10th Joint International Information Technology and Artificial Intelligence Conference ITAIC. Chongqing, China, 2022: 1010-1015."
+        ],
+        [
+          "[6] ZHANG S, BIAN B, ZHANG Y, , ZENG C, et al. Joint precoding of eMBB and URLLC services in MISO system [C]// 2022 International Symposium on Networks, Computers and Communications ISNCC. Shenzhen, China, 2022: 1-6."
+        ],
+        [
+          "[7] DING C, ZENG C, CHANG C, et al. Joint precoding for MIMO radar and URLLC in ISAC systems [C]// Proceedings of the 1st ACM MobiCom Workshop on Integrated Sensing and Communications Systems. New York, USA, 2022: 12-18."
+        ],
+        [
+          "[8] SU N, WANG J B, ZENG C, et al. Unmanned-surface-vehicle-aided maritime data collection using deep reinforcement learning [J]. IEEE Internet of Things Journal, 2022, 9(20): 19773-19786."
+        ],
+        [
+          "[9] ZENG C, CHANG C, WANG J B, et al. Joint optimization of trajectory and power allocation for USV-assisted maritime wireless network [C]// 2021 13th International Conference on Wireless Communications and Signal Processing WCSP. Changsha, China, 2021: 1-5."
+        ],
+        [
+          "[10] SU N, WANG J B, TANG A, ZENG C,et al. Energy-Efficient Resource Management for MEC-Assisted VR Systems: A D3QN-IL Approach[C] 2026 IEEE International Conference on Communications Workshops (ICC Workshops), Glasgow, United Kingdom, 2026, pp. 1-6, doi: 10.1109/ICCWorkshops63917.2026.11586330."
+        ],
+        [
+          "[11] ZHENG X, ZENG C, XU J, RUI Z. Channel Estimation and MA Trajectory Design with Time Constraint [C] 2026 IEEE Wireless Communications and Networking Conference (WCNC), Kuala Lumpur, Malaysia, 2026, pp. 1-6, doi: 10.1109/WCNC65185.2026.11555662. keywords:"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "始终秉持将前沿科研动态融入基础课堂的教学理念，注重培养学生的数理建模思维与工程实践能力："
+        ],
+        [
+          "本科生课程教学：承担电子工程与光电技术学院通信工程、电子信息工程等专业核心课程与专业选修课程的理论授课及实验教学工作。"
+        ],
+        [
+          "本科生班导师工作：担任电光学院2025级本科生班导师，常态化开展学业规划指导、及保研/升学路径辅导。"
+        ],
+        [
+          "科研育人与第二课堂：指导本科生开展科研训练（校级/省级大创项目）、毕业设计以及挑战杯、航天科工揭榜挂帅等高水平科技竞赛，帮助本科生尽早接触6G移动通信与边缘AI前沿课题。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "课题组坚持因材施教、师生共进，虽建组时间尚短，但在读硕士生与本科生均已展现出强劲的科研产出与竞赛竞争力："
+        ],
+        [
+          "高水平学术论文发表：指导及协助指导研究生、本科生在 IEEE Transactions on Wireless Communications (TWC)、IEEE Transactions on Communications (TCOM)、The Visual Computer、Signal Processing: Image Communication 等国际SCI期刊以及 IEEE GLOBECOM、IEEE WCNC、IEEE ICC Workshops 等通信领域旗舰国际会议发表多篇高水平学术论文，并支持学生赴海外及港澳地区（如澳门 IEEE GLOBECOM 等）参会宣讲论文。"
+        ],
+        [
+          "国家发明专利转化：指导在读硕士生围绕流场通信耦合轨迹规划、信息捷变反向散射通信等核心技术申请国家发明专利多项（学生均作为核心发明人排序）。"
+        ],
+        [
+          "国家级/行业顶级赛事获奖：作为指导教师，带领学生团队斩获中国航天科工二院二十五所揭榜挂帅全国竞赛特等奖（2025年）；指导本科生团队依托云南南华科技帮扶实地调研成果备战挑战杯等全国性双创赛事。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本课题组立足南京理工大学电子工程与光电技术学院，在时龙教授（电光学院副院长）的悉心带领与鼎力支持下，紧密围绕江苏省及长三角区域重大战略需求开展产学研联合攻关。同时，团队与东南大学团队（电磁空间科学与技术研究院 / 毫米波全国重点实验室）、东南大学移动通信全国重点实验室以及杭州钱塘高等信息研究院（智能超表面及系统全省重点实验室）保持着全方位的科研协作、技术攻关与联合培养机制。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月12日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-kSwKjGgFomE3-e7Xw96sLOEc7PB0mPC5LeZLMnhVb",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Ga2alN9553jrY61AEhLQGw==&yxsh=nViOLrEun5w=&zydm=Ua!A8sJvASs="
+}

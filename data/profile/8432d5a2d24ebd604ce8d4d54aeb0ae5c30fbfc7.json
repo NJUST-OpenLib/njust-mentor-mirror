@@ -1,0 +1,356 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "吕明",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0811 控制科学与工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "吕明"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1980年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏泰州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lumtz@163.com"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1）智能火力指挥与控制系统； 2）嵌入式控制系统； 3）智能控制系统； 4）无线传感器网络 5）物联网 6）信息系统等。"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "(1) 基于物联网技术的火灾环境监测及预防反演研究",
+          "江苏省科技厅",
+          "省部级",
+          "2016"
+        ],
+        [
+          "(2) 系统设计与仿真研发环境",
+          "省部级",
+          "2017"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省系统工程学会会员"
+        ],
+        [
+          "中国兵工学会会员"
+        ],
+        [
+          "中国指挥与控制学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "科研项目："
+        ],
+        [
+          "1、 数字语音通信系统"
+        ],
+        [
+          "2、 异构网络数据交换实时性研究"
+        ],
+        [
+          "3、 基于无线传感器网络的油罐区火蔓延及反演技术研究"
+        ],
+        [
+          "4、 无线网络控制系统复杂网络特性及其故障诊断研究"
+        ],
+        [
+          "5、 无线网络环境下复杂网络控制系统故障诊断技术研究"
+        ],
+        [
+          "6、多机器人协同作业控制算法研究"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Discrete Sliding Mode Control for a Class of sensor network with Time-delay and nonlinear characteristic，Journal of Internet Technology. （SCI 收录）"
+        ],
+        [
+          "2. Non-fragile Variance-Constrained H∞ Finite-Horizon Filtering with Randomly Occurred Nonlinearity and Quantization Effects，Neurocomputing. （SCI 收录）"
+        ],
+        [
+          "3. Networked Video Smoke and Fire Monitoring System Based on DM642 and i.MX27，International Journal of Smart Home. (EI 收录)"
+        ],
+        [
+          "4. “H∞ and L2−L∞ Finite-Horizon Filtering with Randomly Occurring Gain Variations and Quantization Effects,” Applied Mathematics and Computation, vol. 298, 1 April, pp.171-187, 2017. （SCI 收录）"
+        ],
+        [
+          "5. “Fault Detection for Network Control Systems with Multiple Communication Delays and Stochastic Missing Measurements,” Mathematical Problems in Engineering, vol. 690461, pp.1-13, 2014. （SCI 收录）"
+        ],
+        [
+          "6. “Robust H∞ Filtering for a Class of Complex Networks with Stochastic Packet Dropouts and Time Delays,” The Scientific World Journal, vol. 560234, pp.1-16, 2014. （SCI 收录）"
+        ],
+        [
+          "7. “Fault Detection for Wireless Network Control Systems with Stochastic Uncertainties and Time delays,” Abstract and Applied Analysis, vol. 250314, pp. 1-9, 2014. （SCI 收录）"
+        ],
+        [
+          "8. “Fault Detection of Networked Control Systems Based on Sliding Mode Observer,” Mathematical Problems in Engineering, vol. 506217, pp. 1-9, 2013. （SCI 收录）"
+        ],
+        [
+          "9. “H∞ Filter Design with Minimum Entropy for Continuous-time Linear Systems,” Mathematical Problems in Engineering, vol. 579137, pp. 1-9, 2013. （SCI 收录）"
+        ],
+        [
+          "10. “无线传感器网络控制系统故障检测,” 南京理工大学学报（自然科学版）, Vol.36, No.6, pp.952-956, 2012. （EI 收录）"
+        ],
+        [
+          "11. “Fault Detection of Robot Control Systems Based on Available Wireless Network Measurements,” Applied Mechanics and Materials, vol. 300, pp. 604-610, 2013. （EI 收录）"
+        ],
+        [
+          "12. “Flame image segmentation algorithm based on background subtraction,” in Proceedings of the 3rd International Conference on Photonics and Image in Agriculture Engineering, Sanya, China, 2013. pp. 1-5. （EI 收录）"
+        ],
+        [
+          "13. “Fault detection for networked control systems based on wireless sensor networks,” Sensors & Transducers Journal, vol. 22, pp. 119-125, 2013. （EI 收录）"
+        ],
+        [
+          "14. “Sliding Mode Control for Multiagent System with Time-Delay and Uncertainties: An LMI Approach,” Mathematical Problems in Engineering, vol. 805492, pp. 1-12, 2013. （SCI 收录）"
+        ],
+        [
+          "15. Fault Detection for Wireless Network Control System based on Sliding Mode Observer. Sensor ＆ Transducers. Vol. 160，Issue 12，pp.202-208, 2013 （EI 收录)"
+        ],
+        [
+          "16. “State estimation for wireless network control system with stochastic uncertainty and time delay based on sliding mode observer,” Abstract and Applied Analysis, vol. 303840, pp. 1-8, 2014. （SCI 收录）"
+        ],
+        [
+          "17. “Fault Detection for Wireless Networked Control Systems with Stochastic Switching Topology and Time Delay,” Abstract and Applied Analysis, vol. 879085, pp. 1-13, 2014. （SCI 收录）"
+        ],
+        [
+          "18. 无线网络控制系统一致性研究。火力与指挥控制, Vol.39, No.12, pp.16-19, 2014.. （核心期刊）"
+        ],
+        [
+          "19. 无线通信网络的建模及故障传播。计算机工程与应用, Vol.51, No.3, pp.1-5, 2015. （核心期刊）"
+        ],
+        [
+          "20. “Fault detection for wireless network control system with multiple-time delay and packet loss,” in Proceedings of the 33rd Chinese Control Conference, Nanjing, China, 2014. pp. 3012-3017. （EI 收录）"
+        ],
+        [
+          "21. “A novel solution for energy hole of wireless sensor network,” in Proceedings of the 33rd Chinese Control Conference, Nanjing, China, 2014. pp. 456-460. （EI 收录）"
+        ],
+        [
+          "22. “Design and Implementation Based on ADXL213 of the Digital Inclinometer,” Applied Mechanics and Materials, vol. 300, pp. 400-406, 2013. （EI 收录）"
+        ],
+        [
+          "23. “行进间射击复合射击门随机穿越特征量的分析,” 兵工学报, Vol.33, No.12, pp.1467-1473, 2012. （EI 收录）"
+        ],
+        [
+          "24. “基于LPC2378的嵌入式多协议网关设计,”工业控制计算机，vol. 27, No.6, pp.24-27, 2014."
+        ],
+        [
+          "25. “存在时延和数据包丢失的网络控制系统故障检测,” 控制与决策, Vol.26, No.6, pp.933-939, 2011. （EI 收录）"
+        ],
+        [
+          "26. “基于模糊模型的无线网络控制系统故障检测,” 系统工程与电子技术, Vol.32, No.4, pp.842-845, 2010. （EI 收录）"
+        ],
+        [
+          "27. “基于神经网络预测的网络控制系统故障检测,” 南京理工大学学报（自然科学版）, Vol.34, No.1, pp.19-23, 2010. （EI收录）"
+        ],
+        [
+          "28. “Robust fault detection for networked control systems with long time delays,” in Proceedings of the 4th International Conference on Wireless Communications, Networking and Mobile Computing, Dalian, China, 2008. pp. 05-02-064. （EI收录）"
+        ],
+        [
+          "29. “Fault detection for networked control systems with control delays,” in Proceedings of the International Conference on Intelligent Control and Information Processing, Dalian, China, 2010. pp. 188-191. （EI收录）"
+        ],
+        [
+          "30. Fault Detection for Networked Control Systems with Multi-Packet Transmission Based on Scheduling[J], Journal of Computational Information Systems，2007，3（3）：1257-1262（EI收录）"
+        ],
+        [
+          "31. Robust Fault Diagnosis of Nonlinear Systems Based on Dominant Subsystem[J], 系统仿真学报, 2007, 19（5）：1161-1164（EI收录）"
+        ],
+        [
+          "32. 具有异步时钟的长时延网络控制系统故障检测[J]，信息与控制, 2007, 36（4）：386-391（EI收录）"
+        ],
+        [
+          "33. 多时滞连续系统的鲁棒容错控制[C]. 第六届全球智能控制与自动化大会, 中国大连，2006: 1999-2002（EI收录）"
+        ],
+        [
+          "34. 多包传输网络控制系统的鲁棒H∞故障检测[J]，控制与决策，2008，23（2）：221-224（EI收录）"
+        ],
+        [
+          "35. 基于异步动态系统的网络控制系统故障检测[J]，控制与决策，2008，23（3）：325-328（EI收录）"
+        ],
+        [
+          "36. 一类非线性网络控制系统的故障检测[J]，控制工程，2007，14（5）：515-517 （核心期刊）"
+        ],
+        [
+          "37. 具有数据包丢失的网络控制系统的容错控制，计算机工程与应用，2007，43（21）：134-136 （核心期刊）"
+        ],
+        [
+          "38. 基于输出反馈的离散时滞系统完整性设计[J]，中国科学技术大学学报, 2005，35：41-44 （核心期刊）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "序号",
+          "专利名称",
+          "专利类型",
+          "申请时间",
+          "授权时间"
+        ],
+        [
+          "1",
+          "一种基于以太网的空中运动目标识别跟踪系统",
+          "实用新型",
+          "2012/12/19",
+          "2013/6/19"
+        ],
+        [
+          "2",
+          "一种基于GPS和IRIG-B直流码的授时系统",
+          "实用新型",
+          "2015/1/5",
+          "2015/6/3"
+        ],
+        [
+          "3",
+          "一种基于无线传感网络的火蔓延信息采集系统",
+          "实用新型",
+          "2015/1/5",
+          "2015/6/3"
+        ],
+        [
+          "4",
+          "基于DSP的目标图像实时传输与跟踪方法及其装置",
+          "民用发明",
+          "2013/4/7",
+          "2016/4/20"
+        ],
+        [
+          "5",
+          "基于DSP的目标图像实时传输与跟踪方法及其装置",
+          "实用新型",
+          "2013/4/7",
+          "2013/9/25"
+        ],
+        [
+          "6",
+          "目标图像实时传输与跟踪系统",
+          "实用新型",
+          "2013/4/7",
+          "2013/9/25"
+        ],
+        [
+          "7",
+          "油罐区火源定位系统及火源定位方法",
+          "民用发明",
+          "2013/2/26",
+          "2015/7/1"
+        ],
+        [
+          "8",
+          "动态无线网络控制系统节点位置预测方法",
+          "民用发明",
+          "2013/12/31"
+        ],
+        [
+          "9",
+          "复杂无线网络控制系统的建模及故障传播研究方法",
+          "民用发明",
+          "2012/12/31",
+          "2016/3/2"
+        ],
+        [
+          "10",
+          "一种基于内容的彩色动物图像检索方法与系统",
+          "民用发明",
+          "2014/3/13"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "我们团队专门从事物联网、信息化、智慧互联、互联网+、软硬件开发以及人工智能辅助决策等方面的教研工作。团队与各大军工院所、部队、银行、铁路、电力、公安、海关、城管、法制等政府部门和上市公司等保持着良好的合作关系，在物联网，互联网+、嵌入式开发、DCS系统、随动系统、智慧城市、智慧仓库、智慧警务等各个方面有着丰富的研发经验。"
+        ],
+        [
+          "团队目前已经完成了100多项的科研项目，科研管理规范，科研氛围浓厚，自建的知识库系统，收纳了历届的研究成果，可供同学们参考和学习；学术传承好，工程经验丰富（案例库多），有许多以往研发经验、程序和电路等可以参考。同时，研发链体系完善，有一整套成熟的产品研发、生产、装配和测试体系。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年4月13日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=WQyNhLdC4tJ8YnjDdD3A5Q==&yxsh=wx3VkFtexLA=&zydm=eNM2K21sgHA="
+}

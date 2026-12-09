@@ -1,0 +1,355 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李伦波",
+  "yxsh": "106",
+  "college": "计算机科学与工程学院",
+  "discipline": "0812 计算机科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李伦波"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏 灌南"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "无党派人士"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "教研室主任"
+        },
+        {
+          "label": "Email",
+          "value": "lunboli@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "84303263-404"
+        },
+        {
+          "label": "单位电话",
+          "value": "84303263-404"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081203|计算机应用技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、深度学习与跨模态视频图像检索等； 2、基于深度学习的目标检测与跟踪； 3、RISC-V CPU设计，低功耗异构处理器系统研究； 4、车辆高级辅助驾驶系统(ADAS)，车载信息融合及数据分析，机动车视觉增强等； 5、智能机器人系统集成与机器视觉等； 6、分布式仿真引擎。"
+        }
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中科院土壤研究所客座研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主要研究方向有：(1)智能无人系统，(2)基于AI的机器视觉，(3)跨模态检索，(4) 分布式仿真引擎，(5) 嵌入式系统。"
+        ],
+        [
+          "年均科研经费50万以上，以主要完成人参与在研面上项目一项，主持在研军品横向课题2项， 民品横向课题1项。"
+        ],
+        [
+          "一、纵向课题"
+        ],
+        [
+          "1、国家自然科学基金项目，生成性零样本图像分类中的多样化特征合成方法研究，2024/01-2027/12，63.8万元，在研，主要完成人。"
+        ],
+        [
+          "2、新疆建设兵团重点领域科技攻关项目，2019BC010，基于系留/放飞双模无人机的多任务浮空平台研制，2019/01-2020/12，140万元，已结题，主要完成人。"
+        ],
+        [
+          "3、核高基重大专项子课题：某智能控制支撑软件系统—数据流与控制流软件系统设计，2015/01-2018/12，科技部，已结题，主持。"
+        ],
+        [
+          "二、横向课题"
+        ],
+        [
+          "1、北京电子工程总体研究所：XXX科研项目，2025/04-2025/12，35.5万，已结题。"
+        ],
+        [
+          "2、中船辽海装备有限责任公司：某型电源模块设计，2025/04-2026/04，75.024万，在研，主持。"
+        ],
+        [
+          "3、上海宇航工程技术研究所：一种集中式高效容错的仿真推演技术研制，2024/04-2025/06，45万，已结题，主持。"
+        ],
+        [
+          "4、北京电子工程总体研究所：某信息处理软件编制，2024/08-2025/03，34万，已结题，主持。"
+        ],
+        [
+          "5、中船辽海装备有限责任公司：某型电源系统设计，2024/01-2024/12，30.0096万，已结题，主持。"
+        ],
+        [
+          "6、海军工程大学项目：某干扰与抗干扰仿真及效能评估，2021/01-2021/12，136.9815万元，结题，已主持。"
+        ],
+        [
+          "7、上海同鸿新能源科技有限公司项目：四通道电池测试仪系统开发，2017/05-2018/05，50万元，已结题，主持。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊论文"
+        ],
+        [
+          "[2023] Exploiting spatial relationships for visual tracking, Pattern Recognition Letters, 2023, 175: 16-22 (SCI)"
+        ],
+        [
+          "[2021] Clustering-driven Deep Adversarial Hashing for scalable unsupervised cross-modal retrieval, Neurocomputing, 2021, 459:152-164 (SCI)"
+        ],
+        [
+          "[2021] Semi-supervised cross-modal hashing with multi-view graph representation, Information Sciences, 2022, 604: 45-60 (SCI)"
+        ],
+        [
+          "[2021] Vulnerability assessment of power grids against cost-constrained hybrid attacks, IEEE Transactions on Circuits and Systems II: Express Briefs, 2021 (SCI)"
+        ],
+        [
+          "[2020] Traffic dynamics on multilayer networks, Digital Communications and Networks 6 (1), 58-63, 2020 (SCI)"
+        ],
+        [
+          "[2019] Traffic-driven epidemic spreading and its control strategies, Digital Communications and Networks 5 (1), 56-61, 2019 (SCI)"
+        ],
+        [
+          "[2017] Entropy-based link prediction in weighted networks, Chinese Physics B 26 (1): 018902, 2017 (SCI)"
+        ],
+        [
+          "[2009] 自然场景下交通标志的检测与分类算法研究. 哈尔滨工业大学学报, 2009, Vol.41, pp. 682-687 (EI)"
+        ],
+        [
+          "[2008] 基于PNN的退化交通标志图像的识别算法研究. 电子与信息学报, 2008, Vol.30, pp. 1703-1707 (EI)"
+        ],
+        [
+          "[2008] 退化交通标志图像的径向基概率神经网络分类算法研究. 吉林大学学报(工学版), 2008, Vol.38, pp. 1429-1433 (EI)"
+        ],
+        [
+          "会议论文"
+        ],
+        [
+          "[2025] Leveraging Pseudotriplet and Flexible Prompt for Zero-shot Composed Image Retrieval, MMAsia2025(CCF C类)"
+        ],
+        [
+          "[2025] Test-time Filtering Boosts Training-free Zero-shot Composed Image Retrieval, MMAsia2025(CCF C类)"
+        ],
+        [
+          "[2025] FAMNet: Frequency-aware MatchingNetwork for Cross-domain Few-shot Medical image Segmentation, AAAI(CCF A类)"
+        ],
+        [
+          "[2024] MTPNet：Learning Multiple Twin-support Prototypes for Few-shot Medical Image Segmentation, BIBM(CCF B类)"
+        ],
+        [
+          "[2023] CSTrack: A Comprehensive and Concise Vision Transformer Tracker, PRCV2023 (CCF C类)"
+        ],
+        [
+          "[2022] Self-Attentive CLIP Hashing for Unsupervised Cross-Modal, MMAsia2022, (CCF B类)"
+        ],
+        [
+          "[2022] Hardware Data Prefetch for XiangShan Processor, 2022 The 7th International Conference on Integrated Circuits and Microsystems(ICICM 2022, EI)"
+        ],
+        [
+          "[2021] Attention-Guided Semantic Hashing for Unsupervised Cross-Modal Retrieval, 2021 IEEE International Conference on Multimedia and Expo (ICME， CCF B类)"
+        ],
+        [
+          "[2015] A Novel Obstacle Detection Method Based on Monocular Camera and Laser Radar. IEEE ISCID2015 (EI)"
+        ],
+        [
+          "[2014] Radiation Fog Detection and Warning System of Highway Based on Wireless Sensor Networks. IEEE ITAIC2014 (EI)"
+        ],
+        [
+          "[2009] Robust Traffic Sign Detection using Fuzzy Shape Recognizer. SPIE Sixth International Symposium on Multispectral Image Processing and Pattern Recognition. 2009, Vol.7496, pp. 0Z1-0Z8 (EI)"
+        ],
+        [
+          "[2009] Traffic Sign Classification Based on Support Vector Machines and Tchebichef Moments. 2009 International Conference on Computational Intelligence and Software Engineering, 2009 (EI)"
+        ],
+        [
+          "[2008] Optimizing the Performance of Probabilistic Neural Networks using PSO in the Task of Traffic Sign Recognition. Lecture Notes in Artificial Intelligence, 2008, Vol.5527 pp. 90-98. (EI)"
+        ],
+        [
+          "[2008] Recognition of Degraded Traffic Sign Symbols Using PNN and Combined Blur and Affine Invariants. The 4th International Conference on Natural Computation (ICNC'08). 2008, Vol. 3, pp. 515-520 (EI)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1 华春梅, 丁淑艳, 李满, 李伦波. OrCAD电路设计及实践. 电子工业出版社, 2009.08"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利："
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主持项目："
+        ],
+        [
+          "1、2026年“本科教学改革与建设工程”项目，“一流实践教学建设-虚拟仿真创新实验室建设”，校级重点项目，2026/5-2028/4，10万元。"
+        ],
+        [
+          "2、教育部产学研项目：“人工智能+X”背景下的嵌入式系统课程体系改革， 上海睿赛德电子科技有限公司，2024/12-2026/12，5万元，在研，主持。"
+        ],
+        [
+          "3、南京理工大学2025年度科研创新能力提升项目：虚实结合无人驾驶实践教学平台，2025/05-2025/12，5万元，已结题，主持。"
+        ],
+        [
+          "4、计算机逻辑设计基础--BASYS3口袋实践课程建设，“2016年教育部产学合作协同育人项目”第二批，2017.1~2017.12，已结题。"
+        ],
+        [
+          "目前讲授课程有："
+        ],
+        [
+          "1、数字信号处理；"
+        ],
+        [
+          "2、嵌入式系统；"
+        ],
+        [
+          "3、硬件课程设计I；"
+        ],
+        [
+          "4、硬件课程设计II。"
+        ],
+        [
+          "曾经开设的课程有："
+        ],
+        [
+          "1、CPU设计入门；"
+        ],
+        [
+          "2、数字音视频处理。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1、指导硕士"
+        ],
+        [
+          "已指导硕士研究生20余名，目前有4人在华为、2人在中兴、3人攻读博士学位，其余就职于电信、移动、专利局与研究所等单位。"
+        ],
+        [
+          "诚招想在工程项目上得到充分锻炼（目标：科研院所、一流IT企业）或在理论上有所建树（目标：顶级科研人员、出国深造）的有志青年。"
+        ],
+        [
+          "为每位学生提供如下条件："
+        ],
+        [
+          "(1) 高性能GPU；"
+        ],
+        [
+          "(2) 软件、硬件开发相关平台；"
+        ],
+        [
+          "(3) 科研补助和科研奖励。"
+        ],
+        [
+          "2、指导本科生"
+        ],
+        [
+          "2022年指导本科生参加第六届龙芯杯系统能力培养大赛团体赛，获国家三等奖。"
+        ],
+        [
+          "2021年指导本科生参加第五届龙芯杯系统能力培养大赛团体赛，获国家三等奖。"
+        ],
+        [
+          "2020年指导的钱学森学院的本科生(许曦然)保送北京大学；"
+        ],
+        [
+          "2017年指导本科生参加第四届物联网创意赛，获华国家级三等奖；"
+        ],
+        [
+          "2016年指导本科生参加第三届物联网创意赛，获华东地区三等奖；"
+        ],
+        [
+          "2012年指导本科生参加江苏省电子设计大赛，获省二等奖；"
+        ],
+        [
+          "2011年指导本科生参加国家电子设计大赛，获国家级二等奖；"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年6月15日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLcm9oX!ILFwhtukTVG31ADP2gkFP7-4Uz1Q9Qd-sZOK",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=wbeCNkqcFAgF8htnw9jLMQ==&yxsh=z70ppxVSQAs=&zydm=SwsWR9zpmmw="
+}

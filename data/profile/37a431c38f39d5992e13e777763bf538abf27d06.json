@@ -1,0 +1,330 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "程远航",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "程远航"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yhcheng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "新能源学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "高效光电材料器件及器件物理研究"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.08-至今 南京理工大学 新能源学院（教授）"
+        ],
+        [
+          "2021.06-2022.07 香港城市大学 材料科学与工程（Research Associate）"
+        ],
+        [
+          "2021.04-2021.05, 新加坡国立大学 光伏研究所（Senior Research Fellow）"
+        ],
+        [
+          "2018.03 -2021.03, 新加坡国立大学 材料系及光伏研究所（Research Fellow）"
+        ],
+        [
+          "2017.08-2018.05, 香港城市大学 材料科学与工程（博士后）"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.09-2017.08, 香港城市大学 物理与材料科学（博士）"
+        ],
+        [
+          "2011.09-2014.07, 中国科学院金属研究所 材料科学与工程（硕士）"
+        ],
+        [
+          "2007.09-2011.07, 合肥工业大学 材料科学与工程（学士）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 2025年6月，Vebleo Fellow"
+        ],
+        [
+          "2. 2024年10月，担任中国感光学会第十一届理事会理事。"
+        ],
+        [
+          "3. 2021年9月，担任中国感光学会光电材料与器件专业委员会副主任。"
+        ],
+        [
+          "4. 2022年11月，担任Frontiers In Chemistry副编辑（Associate Editor）"
+        ],
+        [
+          "5. 2023年3月，担任高起点期刊Nano Research Energy青年编委。"
+        ],
+        [
+          "6. 2023年1月，担任高水平期刊InfoMat（IF=22.7）青年编委。"
+        ],
+        [
+          "7. 2021年10月，担任高起点期刊SusMat（IF=28.4）首届青年编委。"
+        ],
+        [
+          "8. 2022年3月，担任Carbon Energy, Carbon Neutralization青年编委。"
+        ],
+        [
+          "9. 2022年8月，担任上海交通大学与Springer Nature共同创办的期刊Carbon Neutrality首届青年编委。"
+        ],
+        [
+          "10. 受邀担任国际光电能量转换技术期刊International Journal of Photoenergy 的客座编辑(Lead Guest Editor)。"
+        ],
+        [
+          "11. 受邀担任光电纳米器件期刊Journal of Nanoelectronics and Optoelectronics的客座编辑(Guest Editor)。"
+        ],
+        [
+          "12. 受邀担任材料化学期刊Frontiers In Chemistry的客座编辑（Guest Associate Editor）。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 2018-10至2021-09，新加坡国家研究基金委，竞争性研究计划，Solar CRP01(S18-1176)“Large area monolithic perovskite silicon tandem solar cells with efficiency greater than 30%”180万新加坡币, 参与。"
+        ],
+        [
+          "2. 2017-05至2019-01，香港创新与科技署，创新及科技支援项目, ITS/264/16FX“Improving Lifetime of Solution Processed Quantum Dot Light Emitting Diodes with Novel Hyperthermal Hydrogen Cross-linking Method”200万港币，辅助撰写并参与。"
+        ],
+        [
+          "3. 2016-10至2018-07，香港创新与科技署, 创新及科技支援项目, ITS/186/16“Development of Air stable Metal Oxide Nanoparticles with Self Dissociated Surface Ligand for Lifetime Improvement in Perovskite Solar Cells”184万港币，参与。"
+        ],
+        [
+          "4. 2016-07至2020-06，新加坡国家研究基金委, 自然科学基金项目, NRF2015EWT-EIRP003-004“Towards 30% efficient thin film on silicon tandem solar cells”300万新加坡币, 参与。"
+        ],
+        [
+          "5. 2016-01至2019-12，国家自然科学基金委员会，面上项目，61574120“采用新型光谱技术及高介电复合材料突破有机光伏电池的效率极限” 72万人民币，辅助撰写并参与。"
+        ],
+        [
+          "6. 2015-08至2018-08，广东省自然科学基金管理委员会，广东省自然科学基金-自由申请，2015A030313001“激子太阳能电池电荷转移过程及其对器件性能影响的研究”10万人民币, 参与。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "2021年至今，一作及通讯文章"
+        ],
+        [
+          "1. Haoran Yang, Hu Guo, Yunfan Wang, Ruihao Chen, Sai‐Wing Tsang, Yuanhang Cheng*, In-Situ Photoluminescence for Perovskite Crystallization: Bridging Mechanistic Insights and Device Engineering Control, Adv. Mater., 2026, e18643."
+        ],
+        [
+          "2. Xiao Wu, Guoqing Xiong, Ziyao Yue, Ruihao Chen, Sai‐Wing Tsang, Yuanhang Cheng*, A Perspective on Commercializing Perovskite Solar Cells: Unlocking Opportunities in Niche Applications, Small, 2026, e11874."
+        ],
+        [
+          "3. Guoqing Xiong, Xingyu Li, Hu Guo, Miaomiao Li, Sai‐Wing Tsang, Yuanhang Cheng*, Recent Advances on Self-Powered Metal Halide Perovskite Photodetectors, EcoEnergy, 2026, e70031."
+        ],
+        [
+          "4. Jian Xu, Murong He, Hongrun Jin, Xiaoyin Xie, Chen Ye, Mei Ding*, Yuanhang Cheng*, Fuquan Bai, Junwei Zhang, Xuechun Lou, Bo Lu, Chuankun Jia, Dongliang Chao*, Nano-Sponge in Concomitant Swelling Membrane for Redox Flow Batteries with High Operational Stability, Adv. Energy Mater., 2025, 15, e02374."
+        ],
+        [
+          "5. Manting Liu, Jinmei Xu, Haoran Yang, Zhiqiang Guan, Chunhui Zhang, Qian Li, Bo Liu, Kai Yan, Yaocheng Jin, Qing-Dan Yang*, Yanping Huo*, Yuanhang Cheng*，Perovskite Homojunction Solar Cells by Buried Interface Engineering, Angew. Chem., 2025, 137, e202502994."
+        ],
+        [
+          "6. Wenfei Chu, Haoran Yang, Xia Lei, Nan Yan, Fatemeh Arami Ghahfarokhi, Yuxiao Guo*, Zhiqiang Guan, Zhimin Fang*, Esmaeil Sheibani*, Yuanhang Cheng*, Bo Xu*, Rational Design of Methylthio-based Self-Assembled Molecule for Buried Interface Engineering in Perovskite Solar Cells, Chem Eng J, 2025, 519, 165474."
+        ],
+        [
+          "7. Xiao Wu, Haoran Yang, Ziyao Yue, Yunfan Wang, Manting Liu, Jie Zeng, Leyu Bi, Qing-Dan Yang*, Yanping Huo, Liming Ding, Alex K-Y Jen, Sai-Wing Tsang*, Yuanhang Cheng*, Hydroxyl-driven homogeneous and robust SAM anchoring on NiOx for high-performance inverted perovskite solar cells, Chem Eng J, 2025, 520, 166008."
+        ],
+        [
+          "8. Xiaoni Zhao, Haoran Yang, Yuanhang Cheng*, Shengzhong Frank Liu*, Zhimin Fang*, Understanding of chlorine incorporation in wide-bandgap perovskites for efficient and stable solar cells, Nano Research Energy, 2025, 4, e9120172."
+        ],
+        [
+          "9. Zixin Zeng, Yunfan Wang, Shuo Ding, Yang Li, Chaoyu Xiang, Chun-Sing Lee, Yuanhang Cheng*, Sai-Wing Tsang*, Imbalanced Surface Charge Induced Phase Segregation in Mixed Halide Perovskites, Adv. Funct. Mater., 2025, 35, 2404255."
+        ],
+        [
+          "10. Yong Chen, Ziyao Yue, Sai-Wing Tsang, Yuanhang Cheng*, Metal Halide Perovskites for Efficient Solar Energy Conversion and Storage Systems: Principles, Recent Advances, Challenges and Prospects, Nano Energy, 2025, 137, 110782.（封面）"
+        ],
+        [
+          "11. Xiaoyi Chen, Ziyao Yue, Haoran Yang, Bo Xu*, Yuanhang Cheng*, N-type Self-Assembled Monolayers (SAMs): The Next Star Materials in the Perovskite Photovoltaic Field, Small, 2025, 21, 2411312."
+        ],
+        [
+          "12. Hongju Qiu, Zhiyue Tang, Haoran Yang, Cheng Wu, Pengyu Yan, Jie Luo, Liming Ding, Yuanhang Cheng*, Feng Hao*, Efficient tin halide perovskite solar cells with an extended processing window, Green Chem., 2025, 27, 9798."
+        ],
+        [
+          "13. Mingyu Yin, Yong Guo, Pengyu Yan, Liming Ding, Yuanhang Cheng, Feng Hao, Regulating the crystallization behavior of quasi-2D Dion-Jacobson tin perovskites with a non-linear organic spacer, Nanoscale, 2025, 17, 27242."
+        ],
+        [
+          "14. Mingya Li, Ziyao Yue, Zecong Ye, Huixue Li, Huanting Luo, Qing-Dan Yang*, Yecheng Zhou*, Yanping Huo*, Yuanhang Cheng*, Improving the Efficiency and Stability of MAPbI3 Perovskite Solar Cells by Dipeptide Molecules, Small, 2024, 20, 2311400."
+        ],
+        [
+          "15. Xiao Wu, Guoqing Xiong, Ziyao Yue, Ziyao Dong, Yuanhang Cheng*, Defect Passivation Engineering of Wide-bandgap Perovskites for High-Performance Solar Cells, Mater. Chem. Front., 2024, 8, 800."
+        ],
+        [
+          "16. Zixin Zeng, Yunfan Wang, Yue-Min Xie, Zhaohua Zhu, Yajie Yang, Yuhui Ma, Xia Hao, Chun-Sing Lee, Yuanhang Cheng*, Sai-Wing Tsang*, On the Ion Coordination and Crystallization of Metal Halide Perovskites by In Situ Dynamic Optical Probing, Small Methods, 2024, 8, 2300899."
+        ],
+        [
+          "17. Ting Nie, Yuanhang Cheng*, Zhimin Fang*, Nickel oxide for perovskite tandem solar cells, J. Semicond., 2024, 45(11), 110201."
+        ],
+        [
+          "18. Bo Lu, Minghui Yang, Mei Ding*, Su Yan, Weizhe Xiang, Yuanhang Cheng*, Hu Fu, Zhizhao Xu, Chuankun Jia*, Catholyte Engineering to Release the Capacity of Iodide for High-Energy-Density Iodine-based Redox Flow Batteries, SusMat., 2023, 3, 522."
+        ],
+        [
+          "19. Ziyao Yue, Hu Guo*, Yuanhang Cheng*, Toxicity of Perovskite Solar Cells, Energies, 2023, 16, 4007."
+        ],
+        [
+          "20. Hang Zhang, Yuanhang Cheng*, Dao Gen Lek, Tianyuan Liu, Fen Lin, Wei Luo, Shiqiang Huang, Mengqi Gao, Xun Wang, Yongfeng Zhi, Qing Wang*, Membrane-free redox flow cell based on thermally regenerative electrochemical cycle for concurrent electricity storage, cooling and waste heat harnessing of perovskite solar cells, J. Power Sources, 2022, 548, 232081."
+        ],
+        [
+          "21. Laxmi Nakka, Yuanhang Cheng*, Armin Gerhard Aberle, Fen Lin*, Analytical Review of Spiro-OMeTAD Hole Transport Materials: Paths Toward Stable and Efficient Perovskite Solar Cells, Adv. Energy Sustainability Res., 2022, 3, 2200045."
+        ],
+        [
+          "22. Yuanhang Cheng, Fen Lin, Semitransparent Perovskites for Solar Cells and Smart Windows, Perovskite Materials and Devices, 2022, 2, 349."
+        ],
+        [
+          "23. Yuanhang Cheng, Yong Peng, Alex K.-Y. Jen, Hin-Lap Yip*, Development and challenges of metal halide perovskite solar modules, Solar RRL, 2022, 6, 2100545."
+        ],
+        [
+          "24. Yuanhang Cheng*, Zixin Zeng, Tianyuan Liu, Ying Wang, Carlos D Rodríguez-Gallegos, Haohui Liu, Xixia Liu, Maung Thway, David Khup, Aung Myint Khaing, Kin Man Yu, Sai-Wing Tsang*, Fen Lin*，Amorphous CdO-In2O3 Electrode for Perovskite-Based Bifacial and Tandem Photovoltaic Technologies with High Energy Production, Solar RRL, 2022, 6, 2100809."
+        ],
+        [
+          "25. Xixia Liu*, Zhaofu Zhang, Fen Lin, Yuanhang Cheng*, Structural modulation and assembling of metal halide perovskites for solar cells and light-emitting diodes, InfoMat, 2021, 3, 1218."
+        ],
+        [
+          "26. Yuanhang Cheng, Liming Ding*, Perovskite/Si tandem solar cells: Fundamentals, advances, challenges, and novel applications, SusMat, 2021, 1, 324."
+        ],
+        [
+          "27. Yuanhang Cheng*, Liming Ding*, Pushing commercialization of perovskite solar cells by improving their intrinsic stability, Energy Environ. Sci. 2021, 14, 3233."
+        ],
+        [
+          "28. Yuanhang Cheng*, Xixia Liu, Zhiqiang Guan, Menglin Li, Zixin Zeng, Ho-Wa Li, Sai-Wing Tsang*, Armin Gerhard Aberle, Fen Lin*, Revealing the Degradation and Self-Healing Mechanisms in Perovskite Solar Cells by Sub-Bandgap External Quantum Efficiency Spectroscopy, Adv. Mater., 2021, 33, 2006170."
+        ],
+        [
+          "29. Yuhui Ma, Yuanhang Cheng*, Xiuwen Xu, Menglin Li, Chujun Zhang, Sin Hang Cheung, Zixin Zeng, Dong Shen, Yue-Min Xie, Ka Lok Chiu, Fen Lin, Shu Kong So, Chun-Sing Lee, Sai-Wing Tsang*, Suppressing Ion Migration across Perovskite Grain Boundaries by Polymer Additives, Adv. Funct. Mater., 2021, 31, 2006802."
+        ],
+        [
+          "30. Yuanhang Cheng, Qing-Dan Yang*, Liming Ding*, Encapsulation for perovskite solar cells, Sci. Bull., 2021, 66, 100."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "专著：Semitransparent Perovskites for Solar Cells and Smart Windows, 2022, Perovskite Materials and Devices, ISBN:9783527349241"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. Sai-Wing Tsang, Yuanhang Cheng et al., Zinc oxide nanoparticles with self-dissociated stabilizer to enhance nanoparticles air-stability."
+        ],
+        [
+          "2. Sai-Wing Tsang, Yuanhang Cheng et al., Fully air-processed perovskite solar cells with highly efficient power conversion efficiency."
+        ],
+        [
+          "3. 范新庄，程远航，刘建国，严川伟，一种锌空气电池用氧还原催化剂及其制备方法。专利号：CN103337642A （已授权）"
+        ],
+        [
+          "4. 范新庄，程远航，王利娟，严川伟，一种锌空气电池用氧还原催化剂载体材料及其制备方法。专利号：CN103560255B （已授权）"
+        ],
+        [
+          "5. 程远航，岳子尧，郭虎，一种能够抑制铅泄漏的钙钛矿太阳能电池及其制备方法。发明专利，202410745650.2（受理）"
+        ],
+        [
+          "6. 程远航，吴筱，郭虎，一种优化钙钛矿太阳能电池NiOx/SAM空穴传输层的方法。发明专利，202410710407.7（受理）"
+        ],
+        [
+          "7. 程远航，熊国庆，郭虎，钱丽婷，屈兆雨，一种基于太阳能光伏的电解水制氢系统。发明专利，202410696266.8（受理）"
+        ],
+        [
+          "8. 程远航，王奔，郭虎，一种光伏器件的封装方法。发明专利，202410712189.0（受理）"
+        ],
+        [
+          "9. 程远航，吴佳佳，刘入铭，林君豪，褚文斐，杨皓冉，一种抑制宽带隙混合卤化物钙钛矿太阳能电池相分离的方法。发明专利，202411460995X（受理）"
+        ],
+        [
+          "10. 程远航，吴筱，郭虎，熊国庆，杨皓冉，一种基于多通道原位PL 光谱监测钙钛矿薄膜均匀性的方法。发明专利，2025111249482（受理）"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年3月18日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCap4VBrADXhQLe6e4buTCHMR2!6iYqQSrstI36wYlex",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=48z2Vk8oH2HQL7WsGlyerg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc="
+}

@@ -1,0 +1,465 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "陆明",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陆明"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1963年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏海安"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "luming@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学化工学院353栋二楼"
+        },
+        {
+          "label": "单位电话",
+          "value": "13951804485"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081704|应用化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、绿色有机合成反应 (氧化反应、缩合反应、硝化反应等)与催化剂创制； 2、界面化学理论与表面活性剂应用技术； 3、全氮、高氮氧、氮杂环能源化合物创制。 联系方式：luming@njust.edu.cn，13951804485。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.多氮功能材料的创制、微结构和基础性能研究； 2.全氮材料的设计理论、稳定机制与合成探索研究； 3.新概念含能材料、有机功能材料的的创制及构效规律研究。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1984-1987年，研究生部年级主任，团委书记。"
+        ],
+        [
+          "1995年晋升副教授，2001年晋升教授，2003年评为博士生导师，2016年评为二级教授。"
+        ],
+        [
+          "在化学工程与技术、材料科学与工程，两个学科方向，招收硕、博士研究生。每年招收博士研究生2人，硕士研究生2-3人。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1980-1984年 华东工程学院，本科学习；"
+        ],
+        [
+          "1987-1989年 华东工学院，在职硕士研究生；"
+        ],
+        [
+          "1996-1999年 南京理工大学，在职博士研究生。"
+        ],
+        [
+          "1998-2005年，分别在美国、德国和澳大利亚进行短期学术交流。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1998年，江苏省高校优秀青年骨干教师；"
+        ],
+        [
+          "2001年，江苏省高校新世纪学术带头人培养人选；"
+        ],
+        [
+          "2007年，江苏省“333工程”中青年科学技术带头人。"
+        ],
+        [
+          "2022年，南京理工大学首届“十佳研究生导师团队”负责人。"
+        ],
+        [
+          "2025年，全国卓越工程师培养优秀校企导师组（全国共10家），高校主导师，排名1。"
+        ],
+        [
+          "1995年，国家发明三等奖，排名4；"
+        ],
+        [
+          "1997年，兵器工业部级特等奖，排名5；"
+        ],
+        [
+          "1998年，国家科技进步二等奖，排名5；"
+        ],
+        [
+          "1999年，湖北省科技进步三等奖，排名1；"
+        ],
+        [
+          "2003年，国防科技进步二等奖，排名3；"
+        ],
+        [
+          "2008年，中国爆破器材行业协会一等奖，排名3；"
+        ],
+        [
+          "2010年，教育部技术发明二等奖，排名3；"
+        ],
+        [
+          "2014年，江苏省科技进步三等奖，排名1；"
+        ],
+        [
+          "2017年，中国爆破器材行业协会二等奖，排名1；"
+        ],
+        [
+          "2017年，工信部科技创新团队奖，带头人3；"
+        ],
+        [
+          "2017年，江苏省科研团队奖，排名3。"
+        ],
+        [
+          "2025年，教育部自然科学二等奖，排名1；"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国家科技奖励通讯评审专家和会评专家（2017-2020）；"
+        ],
+        [
+          "国家自然科学基金项目通讯和会评专家 (2010- )；"
+        ],
+        [
+          "广东省、江苏省、浙江省和重庆市科技奖励和项目的通讯评审专家；"
+        ],
+        [
+          "江苏省科技成果转化项目、高新技术企业、对外技术国际合作项目会评专家；"
+        ],
+        [
+          "中国化工学会精细化工专业委员会委员（至2023年底）；"
+        ],
+        [
+          "兵工学报杂志编委；爆破器材杂志副主编；"
+        ],
+        [
+          "火炸药学报编委；Firephyschem副主编；"
+        ],
+        [
+          "含能材料杂志编委；EMF含能材料前沿编委；"
+        ],
+        [
+          "兵器装备工程学报编委（至2023年底）；"
+        ],
+        [
+          "中国兵工学会民用爆破器材专业委员会副主任、总干事（至2023年底）；"
+        ],
+        [
+          "原HZY技术专业组成员、 ***工程专项评审专家；"
+        ],
+        [
+          "中组部、科技部人才计划通讯/会评专家；"
+        ],
+        [
+          "江苏省安全生产委员会专家委员会专家（2016-2020）；"
+        ],
+        [
+          "中科院青岛生能所、航天科技42所兼职教授；"
+        ],
+        [
+          "航天化学能源全国重点实验室，特聘专家。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持承担国家自然科学基金项目（1项重点基金和6项面上基金）、GF重大和预研项目多项，科研经费比较充足。"
+        ],
+        [
+          "作为项目负责人，主持承担的国家自然科学基金项目有："
+        ],
+        [
+          "1.高氢高焓唑类含能化合物的分子设计与合成，国家自然基金面上项目， 22475102，2025-2028"
+        ],
+        [
+          "2.超高能全氮含能材料的分子创制与稳定化机制，国家自然基金重点项目，22135003，2022-2026"
+        ],
+        [
+          "3.离子型全氮化合物及氧化剂的设计与合成基础研究，国家自然基金面上项目，21975127，2020-2023"
+        ],
+        [
+          "4.五唑负离子（N5-）盐的理论设计与合成表征研究，国家自然基金面上项目，21771108，2018-2021"
+        ],
+        [
+          "5.氮杂多环高能炸药的合成及稳定化机理研究，国家自然基金联合基金项目，U1530101，2016-2018"
+        ],
+        [
+          "6.高能低感含氨基单质炸药的理论设计与合成研究，国家自然基金面上项目，51374131，2014-2017"
+        ],
+        [
+          "7.高能低感含吡啶环硝胺炸药理论设计与合成研究，国家自然基金面上项目，11076017，2011-2013"
+        ],
+        [
+          "（其中2011-2016年，在数理、工材部获得了3项面上基金的资助）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Wang P. C., Xu Y. G., Lin Q. H.,Lu M*. Recent advances in the synthesis and properties of polynitrogen pentaozle anion cyclo-N5- and its derivatives [J]. chemical Society Reviews, 2018，47,7522-7538.（顶级，IF 40.182）"
+        ],
+        [
+          "2.Yuangang Xu, Qian Wang, Cheng Shen, Qiuhan Lin, Pengcheng Wang*,Ming Lu*, A series of energetic metal pentazolate hydrates, Nature，2017，549，78-81.（顶级）"
+        ],
+        [
+          "3.Chong Zhang,......., Ming Lu*. Synthesis and characterization of the pentazolate anion cyclo-N5ˉin (N5)6(H3O)3(NH4)4Cl ，Science，2017，355, 374–376 .（顶级, 仅负责组织论文的氧化切断C-N键部分研究）"
+        ],
+        [
+          "4.Cheng Shen, Ming Lu* A series of high-energy coordination polymers with 3,6-bis(4-nitroamino-1,2,5-oxadiazol-3-yl)-1,4,2,5-dioxadiazine，J. Mater. Chem. A，2017，5, 18854–18861.（一区）"
+        ],
+        [
+          "5.Qi Sun, Qiuhan Lin * and Ming Lu*. Combination of four oxadiazole rings for the generation of energetic materials with high detonation performance, low sensitivity and excellent thermal stability. Journal of Materials Chemistry A, 2017,5,11063-11070.（一区）"
+        ],
+        [
+          "6.Xu yuangang, Wang Pengcheng*, Lu ming*. 1-Nitro-2-trinitromethyl substituted imidazoles: a new family of high performance energetic materials，J. Mater. Chem. A，2016，4，17791-17800.（一区）"
+        ],
+        [
+          "7.Xu yuangang, Wang Pengcheng and Ming Lu，A series of energetic cyclo-pentazolate salts: rapid synthesis, characterization, and promising performance， J. Mater. Chem. A ，2019,7,12468-12479.（一区）"
+        ],
+        [
+          "8.Qi Sun, Qiuhan Lin * and Ming Lu*， Dancing with 5-substituted monotetrazoles, oxygen-rich ions, and silver: towards primary explosives with positive oxygen balance and excellent energetic performance， J. Mater. Chem. A 2019, 7, 4611-4618 .（一区）"
+        ],
+        [
+          "9.Lang Q, Sun Q, Lin Q, Lu M.Embellishing bis-1,2,4-triazole with four nitroamino groups: advanced high energy density materials with remarkable performance and good stability. J. Mater. Chem. A, 2020, 8:11752~11760（一区）"
+        ],
+        [
+          "10. Xin Li, Qi Sun, Qiuhan and Ming Lu. [N-N=N-N]-linked Fused Triazoles with π-π Stacking and Hydrogen Bonds: Towards Thermally Stable, Insensitive, and Highly Energetic Materials. Chemical Engineering Journal， 2021,406，126817"
+        ],
+        [
+          "11. Yang F, Xu Y, Wang P, Lin Q, Lu M. Oxygen-Enriched Metal−Organic Frameworks Based on 1?(Trinitromethyl)?1H?1,2,4-Triazole-3-Carboxylic Acid and Their Thermal Decomposition and Effects on the Decomposition of Ammonium Perchlorate [J]. ACS Appl. Mater. Interfaces, 2021, 13: 21516"
+        ],
+        [
+          "12. Lujia Ding, Pengcheng Wang, Qiuhan Lin, Dongxue Li, Yuangang Xu, Ming Lu, Synthesis, characterization and properties of amphoteric heat-resistant explosive materials: Fused [1,2,5]oxadiazolo [3′,4′:5,6]pyrido[4,3-d][1,2,3]triazines, Chemical Engineering Journal, 2022，432：134293"
+        ],
+        [
+          "13. Shuaiqi Wang, Yuangang Xu*, Shuaijie Jiang, Feng Yang, Dongxue Li，Pengcheng Wang, Qiuhan Lin, Ming Lu. 4,4′-Bis(trinitromethyl)-3,3′-azo/azoxy-furazan: High-energy dense oxidizers，Chemical Engineering Journal，2023，454 ：140358"
+        ],
+        [
+          "14. Qing Lang, Xinyi Li, Jianxin Zhou, Yuangang Xu, Qiuhan Lin, Ming Lu. Two silver energetic coordination polymers based on a new N-amino-contained ligand: Towards good detonation performance and excellent laser-initiating ability，Chemical Engineering Journal， 2023，452：139473"
+        ],
+        [
+          "15. Feng Yang, Yaqi Qin, Shuaijie Jiang, Qiuhan Lin, Pengcheng Wang, Yuangang Xu and Ming Lu，Lithium-Promoted Formation of M-2AZTO-Li (M = N2H5+ or NH3OH+ and AZTO = Anion of 1-Hydroxytetrazole-5-hydrazide)-Type “Quaternary” Complexes with Nitrogen-Rich Characteristics: Construction of Novel Insensitive Energetic Materials，ACS Appl. Mater. Interfaces， 2023, DOI: 10.1021/acsami.2c18428"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "含能材料前沿科学技术丛书（共19分册），科学出版社，执行主编，2022-2025陆续出版（丛书主编为王泽山院士）；"
+        ],
+        [
+          "唑类高能材料化学，科学出版社，工业和信息化部“十四.五”规划著作，2023；"
+        ],
+        [
+          "“Nitrogen-Rich Energetic Materials”，Chapter 1，“Chemistry of Pentazole”，WILEY-VCH出版，英文专著 ，ISBN-13 No. 978-3527349296；"
+        ],
+        [
+          "The Recent Development of Organic Oxidation Reactions（英文专著），德国LAP Lambert Academic Publishing出版，出版号 978-3-659-79020-1，2015;"
+        ],
+        [
+          "表面活性剂及其应用技术，兵器工业出版社，2007"
+        ],
+        [
+          "工业含能材料配方设计，北京理工大学出版社，2003"
+        ],
+        [
+          "含能材料的分子与配方设计（普通高等教育“十.五”国家级规划教材），兵器工业出版社，2004."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "主要发展了含能材料绿色有机合成反应和界面化学技术；创制了全氮N5-基高能系列含能化合物材料；发明了HNS 等含能材料的绿色氧化安全制法；建立配方设计数理模型，创立了液混式绿色安全膨化硝铵炸药产品技术。作为主要获奖人，曾获得两项国家级和多项省、部级科技奖励，获得授权发明专利20余项。在Nature、Science、Chem. Soc. Rev、JMCA、CEJ、GC等期刊发表论文200多篇，SCI他引5800多次，H 36。获得第一发明人授权发明专利20项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "讲授 “界面化学” 研究生课程（至2023年）。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "2025年，全国卓越工程师培养优秀校企组（全国共10家），高校主导师，排名1。"
+        ],
+        [
+          "2022年，课题组获得南京理工大学首届“十佳研究生导师团队”的表彰。"
+        ],
+        [
+          "指导博、硕士研究生多次获得国家奖学金（2017年2人、2018年1人，2019年2人，2020年2人，2022年1人，2025年1人），许元刚博士获中国化学会2020年度京博优秀博士论文奖、2021年江苏省优秀博士论文。"
+        ],
+        [
+          "已毕业博士研究生30多人，分别在北京理工大学、南京农业大学、南京师范大学、江苏科技大学、常州大学、三峡大学、山西师范大学、贵州师范大学、兵器204所、航天科技42所、航天科工46所、江苏辉丰农化股份公司（技术总监）、江苏科思化学公司（技术负责人）、上海豪森医药、江苏省科技厅生产力促进中心等单位工作。"
+        ],
+        [
+          "已毕业硕士研究生100余人，主要在江苏、浙江、上海、北京、天津、合肥、济南、青岛等地工作。"
+        ],
+        [
+          "欢迎对有机合成化学、药物中间体制备工艺、含能材料化学和计算化学深感兴趣的、勤奋踏实的有志青年报考博士、硕博连读、硕士研究生。"
+        ],
+        [
+          "欢迎青年博士，前来进行博士后的合作研究，研究方向协商确定。"
+        ],
+        [
+          "根据研究生的科研成果情况（如论文、专利、承担项目，工程化实习情况等），将可以得到除国家、学校奖助学金和导师基本助研费等固定补贴以外的1500元-6000元/年不等的奖励补助。"
+        ],
+        [
+          "博士后，除享受学校的薪金待遇外，课题组资助5000-10000元/月。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本课题组为高能含能材料及有机功能材料基础研究团队，2022年获得学校“首届十佳研究生导师团队”荣誉。近来的研究方向主要包括："
+        ],
+        [
+          "(1) 有机绿色化学研究：主要研究绿色氧化反应、绿色硝化反应和缩合反应，以及与其匹配的绿色催化剂设计、合成、表征与应用。"
+        ],
+        [
+          "(2) 药物中间体合成研究：本课题组致力于使用简洁、高效、实用的合成路线和方法，对一些具有市场价值的药物中间体、助剂和有机功能材料进行设计、合成工艺和应用基础研究与开发。"
+        ],
+        [
+          "(3) 多氮化合物和全氮化合物设计合成研究：本课题组组侧重于研究具有潜在应用前景的多氮化合物、全氮化合物及前体合成方法，相应的物理化学性能表征，并研究这些化合物材料在军工、电池、医药、能源等领域的应用基础。"
+        ],
+        [
+          "团队具有高级职称的教师成员如下："
+        ],
+        [
+          "王鹏程，教授，博导，入选青拔人才计划；从事绿色有机合成方法、电化学辅助合成、含能化合物设计合成与工程化制备；"
+        ],
+        [
+          "林秋汉，教授，博导，入选青年长江学者，从事含能材料合成和应用基础研究；"
+        ],
+        [
+          "许元刚，教授，博导，科协青年托举；从事新型含能材料设计与制备；"
+        ],
+        [
+          "张晓鹏，副研究员，高级工程师，江苏省卓越博士后，从事含能材料工程化制备工艺；"
+        ],
+        [
+          "陆国平，教授，博导，课题组紧密型合作者，从事有机合成、含能材料制备工艺与性能评估；"
+        ],
+        [
+          "博士后岗位，欢迎毕业博士来校，从事有机功能材料、含能材料设计、制备与应用的合作研究；"
+        ],
+        [
+          "团队还有博士、硕士研究生40余人。"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年3月19日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkVlQgvdlzroDiHvMFa9SaTVWrM15iWS9k",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=-e2kd2P9oACRWrYjdFpdfg==&yxsh=qhqLLOOo0FI=&zydm=hqcUY5OLMGc="
+}

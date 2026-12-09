@@ -1,0 +1,319 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "周剑",
+  "yxsh": "107",
+  "college": "经济管理学院",
+  "discipline": "1201 管理科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周剑"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年9月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhoujian977913@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学经济管理学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://sem.njust.edu.cn/qmre/88/b8/c15838a297144/page.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "系统韧性评估与优化，综合能源系统拓展规划，级联失效建模与仿真，可靠性建模与预测，数据/模型混合驱动的故障诊断"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.05 - 2019.08 实习研究 美国橡树岭国家实验室 人工智能组 合作者：Dr. Dali Wang"
+        ],
+        [
+          "2013.09 - 2014.05 实习应用工程师 安捷伦公司北京开放实验室"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007.09 - 2011.06 本科 北京化工大学 信息科学与技术学院 自动化专业"
+        ],
+        [
+          "2011.09 - 2014.03 硕士 北京航空航天大学 可靠性与系统工程学院 工业工程专业 导师：黄宁教授"
+        ],
+        [
+          "2015.09 - 2020.08 博士 美国新泽西州立罗格斯大学 工业与系统工程系 工业与系统工程专业 导师：David W. Coit"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "[1] 南京理工大学2022届校级优秀毕业论文指导老师"
+        ],
+        [
+          "[2] 2021年南京理工大学外事工作先进个人"
+        ],
+        [
+          "[3] 2021年江苏省（世界名校类（创新））“双创博士”"
+        ],
+        [
+          "[4] 2019年在第65届可靠性与维修性年会（RAMS）获得美国可靠性工程师协会（SRE）颁发的HansReiche奖学金（每年最多颁发给两位学生）"
+        ],
+        [
+          "[5] 2012年获评“北京航空航天大学第九届研究生学术论坛一等优秀论文”"
+        ],
+        [
+          "[6] 2012年获北京航空航天大学60周年校庆积极奉献奖"
+        ],
+        [
+          "[7] 2010年获第五届“飞思卡尔”杯全国大学生智能车竞赛华北赛区三等奖"
+        ],
+        [
+          "[8] 2009年获北京化工大学第五届“萌芽”杯科技竞赛科技发明制作类二等奖"
+        ],
+        [
+          "[9] 2008年被评为北京奥运会残奥会优秀志愿者"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "[1] 中国指挥与控制学会可靠性系统科学与工程专委会委员"
+        ],
+        [
+          "[2] 中国统筹法优选法及经济数学学会工业工程分会理事"
+        ],
+        [
+          "[3] 中国运筹学会可靠性分会青年委员"
+        ],
+        [
+          "[4] 中国系统工程学会系统可靠性工程专业委员会青年委员"
+        ],
+        [
+          "[5] Institute of Industrial Systems Engineering (IISE) 国际工业与系统工程学会高级会员"
+        ],
+        [
+          "[6] Institute for Operations Research and Management Sciences (INFORMS) 运筹学与管理科学协会会员"
+        ],
+        [
+          "[7] Institute of Electricaland Electronics Engineers (IEEE) 电气与电子工程师协会会员"
+        ],
+        [
+          "[8] Society of ReliabilityEngineers (SRE) 可靠性工程师学会终身会员"
+        ],
+        [
+          "学术期刊审稿人："
+        ],
+        [
+          "《IEEE Transactions on Automation Science and Engineering》《Reliability Engineering & System Safety》《IEEE transactions on Reliability》《Applied Energy》《International Journal of Production Research》《Proceedings of the Institution of Mechanical Engineers, Part O: Journal of Risk and Reliability》《ISA Transactions》《International Journal of Electrical Power and Energy Systems》等多个期刊的匿名审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "（1） 期刊论文（部分）"
+        ],
+        [
+          "[1] J. Zhou, D. W. Coit*, F. A. Felder, D. Wang (2021), Resiliency-based restoration optimization for dependent network systems against cascading failures, Reliability Engineering System Safety. 207: 107383. (SCI检索, Q1)"
+        ],
+        [
+          "[2] J. Zhou, D. Wang*, J. Chen, Z. Feng, B. Carlson, A. Baselhuhn (2021). Autonomous Nondestructive Evaluation of Resistance Spot Welded Joints, Robotics and Computer-Integrated Manufacturing, 72: 102183. (SCI检索, Q1)"
+        ],
+        [
+          "[3] J. Zhou, S. Tsianikas, D. P. Birnie III, D. W. Coit* (2019). Economic and resilience benefit analysis of incorporating battery storage to photovoltaic array generation, Renewable Energy, vol. 135, pp. 652-62. (SCI检索, Q1)"
+        ],
+        [
+          "[4] J. Zhou, N. Huang, D. W. Coit*, F. A. Felder (2018). Combined effects of load dynamics and dependence clusters on cascading failures in network systems, Reliability Engineering System Safety, vol. 170, pp. 116-126. (SCI检索, Q1)"
+        ],
+        [
+          "[5] J. Zhou*, N. Huang, X. Sun, L. Xing, S. Zhang (2015). Network resource reallocation strategy based on an improved capacity-load model, Eksploatacja i Niezawodno?? – Maintenance and Reliability, vol. 17, no. 4, pp. 487-495. (SCI检索, Q2)"
+        ],
+        [
+          "[6] S. Tsianikas, J. Zhou（共同一作）, D. P. Birnie III, D. W. Coit* (2019). Economic trends and comparisons for optimizing grid-outage resilient photovoltaic and battery systems, Applied Energy, vol. 256, p.113892. (SCI检索, Q1)"
+        ],
+        [
+          "[7] S. Tsianikas, N. Yousefi, J. Zhou, M. Rodgers*, D. W. Coit (2021). A Storage Expansion Planning Framework using Reinforcement Learning and Simulation-Based Optimization, Applied Energy, 290:116778. (SCI检索, Q1)"
+        ],
+        [
+          "[8] X. Wang, R. Ning, X. Zhao*, J. Zhou (2022), Reliability evaluations for a multi-state k-out-of-n: F system with m subsystems supported by multiple protective devices, Computers & Industrial Engineering. 108409. (SCI检索, Q1)"
+        ],
+        [
+          "[9] X. Wang, R. Ning, X. Zhao*, J. Zhou (2022), Reliability analyses of k-out-of-n: F capability-balanced systems in a multi-source shock environment. Reliability Engineering & System Safety, p.108733. (SCI检索，Q1)"
+        ],
+        [
+          "（2）会议论文（部分）"
+        ],
+        [
+          "[1] K. Pang, J. Zhou, S. Tsianikas and Y. Ma*, Deep Reinforcement Learning Based Microgrid Expansion Planning with Battery Degradation and Resilience Enhancement, 2021 3rd International Conference on System Reliability and Safety Engineering (SRSE), 2021, pp. 251-257. (EI检索)"
+        ],
+        [
+          "[2] J. Zhou, N. Huang*, X. Sun, K. Wang, H. Yang. A new model of network cascading failures with dependent nodes”, In 2015 Annual Reliability and Maintainability Symposium (RAMS) pp. 1-6. IEEE, 2015. (EI检索)"
+        ],
+        [
+          "[3] J. Zhou, N. Huang*, X. Wang, F. Zhao. An improved model for cascading failures in complex networks”, In 2012 IEEE 2nd International Conference on Cloud Computing and Intelligence Systems, vol. 2, pp. 721-725. IEEE, 2012. (EI检索)"
+        ],
+        [
+          "[4] J. Zhou, S. Tsianikas, D. W. Coit, F. A. Felder, Resiliency optimization for western U.S. transmission grid against cascading failures, Proceedings of the 2019 IISE Annual conference."
+        ],
+        [
+          "[5] S. Tsianikas, J. Zhou, D. W. Coit. Techno-economic optimization of a PV+ battery system: A case study for a hospital in Orlando, FL, Proceedings of the 2019 IISE Annual conference."
+        ],
+        [
+          "[6] J. Zhou, D. W. Coit, F. A. Felder, Optimal restoration for resilience of dependency systems against cascading failures, Proceedings of the 2018 IISE Annual conference."
+        ],
+        [
+          "[7] X. Sun, N. Huang, J. Zhou, A novel performability assessment approach of mobile ad hoc network, In 2015 Annual Reliability and Maintainability Symposium (RAMS) pp. 1-5. IEEE, 2015. (EI检索)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "出版专著章节"
+        ],
+        [
+          "[1] J. Zhou and D. W. Coit. \"2. Modeling of mixed cascading failures and resilience-based restoration selection\". In: M Ram, L Xing (eds), Mathematics for Reliability Engineering: Modern Concepts and Applications. Berlin, Boston: De Gruyter, ISBN: 9783110725599, November 2021, pp. 21-46. https://doi.org/10.1515/9783110725599-002"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利"
+        ],
+        [
+          "[1] 周剑，黄宁，王坤龙，张朔，一种基于非线性容量负载模型的网络资源再分配方法，中华人民共和国国家知识产权局批准，专利号：ZL 2015 1 0044272.6, 授权公告日：2017年9月5日"
+        ],
+        [
+          "[2] 孙晓磊，黄宁，张越，周剑，一种新型的多因素战术互联网连通可靠性仿真方法，中华人民共和国国家知识产权局批准，专利号：ZL 2013 1 0741418.3, 授权公告日：2016年8月24日"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "[1] 参与了质量管理、质量工程以及可靠性工程课程群建设及教材建设。"
+        ],
+        [
+          "[2] 立项一项“本科教学改革与建设工程”项目。"
+        ],
+        [
+          "[3] 联合承担硕士生选修课程《质量工程学》的教学工作。"
+        ],
+        [
+          "[4] 承担本科生选修课程《统计分析软件及应用》的教学工作。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "[1] 担任经济管理学院2021级大一工商管理（1）班的班导师。"
+        ],
+        [
+          "[2] 指导了4名2022届大四本科毕业设计，其中一名获得南京理工大学校级优秀毕业论文。"
+        ],
+        [
+          "[3] 目前指导1名硕士研究生，协助指导2名博士研究生和1名硕士研究生。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在南京理工大学经济管理学院“质量管理与可靠性工程研究团队”，立足“质量强国”战略，依托南京理工大学经济管理学院管理科学与工程博士点、工信部重点新兴交叉学科——高端装备数字化设计制造研究与质量管理，以及江苏省高端装备质量提升工程研究中心。"
+        ],
+        [
+          "团队长期从事可靠性工程、质量管理与质量工程等方面的研究工作，科研氛围浓厚、成员关系融洽、富有活力，有机会锻炼沟通、协作以及表达能力。团队与欧美、新加坡等地的国外一流院校有着紧密的合作交流，可推荐出国深造。与比亚迪等国内一流企业有着良好的合作关系，有机会推荐实习、工作。"
+        ],
+        [
+          "作为年轻老师，我乐与学生共同成长，帮助学生实现对未来的期许！"
+        ],
+        [
+          "团队网站：https://sem.njust.edu.cn/qmre/"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2022年11月20日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC-J2b1DU1oelD6YXVW1pQ6mbcxVVBnD0wCvG9SVKh55",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=MbM-Vgp4Htw2tkLBigFS2w==&yxsh=gjNoFncFP1g=&zydm=KeRlTJb2UC8="
+}

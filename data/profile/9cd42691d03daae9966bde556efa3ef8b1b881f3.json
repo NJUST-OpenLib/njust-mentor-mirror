@@ -1,0 +1,249 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "魏代修",
+  "yxsh": "116",
+  "college": "材料科学与工程学院",
+  "discipline": "0805 材料科学与工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "魏代修"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年4月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "daixiu_wei@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫街道孝陵卫街200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "高性能金属材料设计与力学行为研究"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2016年05月-2023年02月 日本东北大学金属材料研究所 助理教授"
+        ],
+        [
+          "2018年07月-2018年12月 美国麻省理工学院 访问学者"
+        ],
+        [
+          "2023年03月- 至今 南京理工大学 教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012年09月-2016年03月 日本东北大学材料加工工程专业 获工学博士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 入选国家“海外高层次青年人才计划”"
+        ],
+        [
+          "2. 日本JIM/美国TMS联合评选的“国际青年领袖学者奖”"
+        ],
+        [
+          "3. 日本金属学会奖励赏"
+        ],
+        [
+          "4. 日本粉末冶金协会优秀研究奖"
+        ],
+        [
+          "5. 日本东北大学青年拔尖学者"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任International Journal of Extreme Manufacturing（IF: 14.7）、《特种铸造及有色合金》期刊青年编委，Metals、Frontier in Materials、Frontier in Bioengineering期刊Guest Editor。担任Nature Communications, Acta Materialia, International Journal of Plasticity, Journal of Materials Science & Technology, Materials Characterization等金属材料主流期刊的审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金优秀青年科学基金项目（海外），200万，2024-2026，主持"
+        ],
+        [
+          "2. 国家级“团队”项目，1400万，2023-2026，主持"
+        ],
+        [
+          "3. 国家重点研发计划项目课题，400万，2024-2027，主持"
+        ],
+        [
+          "4. 国家级科研项目，300万，2025-2027，主持"
+        ],
+        [
+          "5. 南京理工大学海外高层次引进人才项目配套经费，200万，2024-2026，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表SCI论文81篇，被SCI引用4400余次，单篇最高SCI引用318次。以第一作者或通讯作者发表51篇论文，3篇入选ESI高被引论文，1篇Materials Today、5篇Acta Materialia、5篇International Journal of Plasticity、3篇Journal of Materials Science & Technology、3篇Additive Manufacturing、2篇Materials Research Letters、3篇Scripta Materialia等。近期代表性论著如下："
+        ],
+        [
+          "1. Z. Li, S. Ma, S. Zhao, W. Zhang, F. Peng, Q. Li, T. Yang, C. Wu, D. Wei, Y. Chou, P.K. Liaw, Y. Gao, Z. Wu, Achieving superb strength in single-phase FCC alloys via maximizing volume misfit. Materials Today, 2023;63:108-119."
+        ],
+        [
+          "2. Z. Chen, Y. Chen, D. Wei, X. Liu, X. Luo, H. Xiang, W. Gong, S. Harjo, T. Kawasaki, R. Hou, J. Zhang, D. Zhu, J. Tang, L. Li, J. Xie, G. Zheng, Z. Qi, H. Sheng, G. Chen, Enhancing the strength and ductility of a medium entropy alloy through non-basal slip activation, Nature Communications, 2025;16:6480."
+        ],
+        [
+          "3. B. Guo, D. Cui, Q. Wu, Y. Ma, D. Wei, K.L.S. R, Y. Zhang, C. Xu, Z. Wang, J. Li, X. Lin, J. Wang, X. Wang, F. He，Segregation-dislocation self-organized structures ductilize a work-hardened medium entropy alloy，Nature Communications, 2025;16:1475."
+        ],
+        [
+          "4. D. Wei, L. Wang, Y. Zhang, et al., Metalloid substitution elevates simultaneously the strength and ductility of face-centered-cubic high-entropy alloys. Acta Materialia, 2022;225:117571."
+        ],
+        [
+          "5. D. Wei, X. Li, S. Schönecker, J. Jiang, W.-M. Choi, B.-J. Lee, H.S. Kim, A. Chiba, H. Kato. Development of strong and ductile metastable face-centered cubic single-phase high-entropy alloys. Acta Materialia, 2019;181:318-330."
+        ],
+        [
+          "6. D. Wei, Y. Koizumi, M. Nagasako, A. Chiba. Refinement of lamellar structures in Ti-Al alloy. Acta Materialia, 2017;125:81-97."
+        ],
+        [
+          "7. D. Wei, Y. Koizumi, A. Yamanaka, M. Yoshino, Y. Li, A. Chiba. Control of γ lamella precipitation in Ti-39 at.% Al single crystals by nanogroove-induced dislocation bands. Acta Materialia, 2015;96:352-365."
+        ],
+        [
+          "8. D. Wei, Y. Koizumi, H. Nishiyama, A. Yamanaka, M. Yoshino, S. Miyamoto, K. Yoshimi, A. Chiba. Nanoplastic deformation on Ti-39 at.% Al single crystals for manipulation of every single γ lamella. Acta Materialia, 2014;76:331-341."
+        ],
+        [
+          "9. D. Wei, W. Gong, T. Tsuru, et al., Si-addition contributes to overcoming the strength-ductility trade-off in high-entropy alloys. International Journal of Plasticity, 2022;159:103443."
+        ],
+        [
+          "10. D. Wei, W Gong, T Tsuru, T Kawasaki, S Harjo, B Cai, PK Liaw, H Kato. Mechanical behaviors of equiatomic and near-equiatomic face-centered-cubic phase high-entropy alloys probed using in situ neutron diffraction. International Journal of Plasticity, 2022;158:103417."
+        ],
+        [
+          "11. H. Li, Y. Liu, W. Zhao, B. Liu, A. Tominaga, T. Shobu, D. Wei. Deformation mechanism of a strong and ductile maraging steel investigated using in-situ X-ray synchrotron diffraction. International Journal of Plasticity, 2023;165:103612."
+        ],
+        [
+          "12. D. Wei, W. Gong, L. Wang, B. Tang, T. Kawasaki, S. Harjo, H. Kato. Strengthening of high-entropy alloys via modulation of cryo-pre-straining-induced defects. Journal of Materials Science & Technology, 2022;129:51-260."
+        ],
+        [
+          "13. D. Wei, Y. Koizumi, A. Chiba, K. Ueki, K. Ueda, T. Narushima, Y. Tsutsumi, T. Hanawa, Heterogeneous microstructures and corrosion resistance of biomedical Co-Cr-Mo alloy fabricated by electron beam melting (EBM), Additive Manufacturing, 2018;24:103-114."
+        ],
+        [
+          "14. D. Wei, A. Anniyaer, Y. Koizumi, K. Aoyagi, M. Nagasako, Hidemi Kato, Akihiko Chiba, On microstructural homogenization and mechanical properties optimization of biomedical Co-Cr-Mo alloy additively manufactured by using electron beam melting, Additive Manufacturing, 2019;28:215-227."
+        ],
+        [
+          "15. D. Wei, X. Li, J. Jiang, W. Heng, Y. Koizumi, W.M. Choi, B.J Lee, H.S. Kim, H. Kato, A. Chiba, Novel Co-rich high performance twinning-induced plasticity (TWIP) and transformation-induced plasticity (TRIP) high-entropy alloys, Scripta Materialia, 2019;165:39-43."
+        ],
+        [
+          "16. D. Wei, W. Gong, T. Kawasaki, S. Harjo, H. Kato. Regulation of strength and ductility of single-phase twinning-induced plasticity high-entropy alloys. Scripta Materialia, 2022;216:114738."
+        ],
+        [
+          "17. D. Wei, Y. Koizumi, T. Takashima, M. Nagasako, A. Chiba. Fatigue improvement of electron beam melting-fabricated biomedical Co-Cr-Mo alloy by accessible heat treatment. Materials Research Letters, 2018;6:93-99."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生教学:"
+        ],
+        [
+          "1. 本科生课程《材料强韧化与组织调控》，专业必修课，1.5学分，主讲"
+        ],
+        [
+          "2. 本科生课程《电子显微分析技术》，专业必修课，2学分，主讲"
+        ],
+        [
+          "3. 研究生课程《先进金属材料原理和方法》，专业选修课，2学分，主讲"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导博士后1名，博士生4名，硕士生7名，本科生3名"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年3月1日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJii9na-TD3nlNVt80aC6Q7d5kHS2oaYj30UlhZhB20m",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=y2aBen1v15jxuwO4QtHlrg==&yxsh=KuMKlhrvnHk=&zydm=hqcUY5OLMGc="
+}

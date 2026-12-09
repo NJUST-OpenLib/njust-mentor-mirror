@@ -1,0 +1,202 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "杨宇召",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨宇召"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南洛阳市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yangyuzhao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.自动武器瞬态发射技术 2.自动武器现代制造技术 3.武器装备作战效能评估"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024.06至今 硕士生导师"
+        ],
+        [
+          "2023.01至今 南京理工大学 机械工程学院 讲师"
+        ],
+        [
+          "2021.01-2023.01 南京理工大学 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015.09-2021.01 南京理工大学 兵器科学与技术 博士"
+        ],
+        [
+          "2011.09-2015.06 南京理工大学 机械工程及其自动化 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "2022.01-2024.12 国家自然科学基金青年科学基金项目 主持"
+        ],
+        [
+          "2024.06-2026.06 自主科研项目 主持"
+        ],
+        [
+          "2025.01-2026.12 国家重点实验室基金项目 主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1.Yang Y,Yang C,Xu C.Inhomogeneous deformation in the radial direction of the cold radial forged 30SiMn2MoVA steel tube[J].Materials Chemistry and Physics,2024,327,129899.（SCI)"
+        ],
+        [
+          "2.Yang Y, Xu C, Fan L. Evolution of inner wall wrinkle defects in the sinking zone of a thick-walled steel tube during radial forging[J] Advances in Manufacturing, 2024,12,396-408.（SCI）"
+        ],
+        [
+          "3.杨宇召, 杨晨, 徐诚, 樊黎霞.弹线膛一体径向精锻成形身管内膛轴向褶皱缺陷的形成机理[J]. 中国机械工程, 2023, 34(16): 1991. （EI）"
+        ],
+        [
+          "4.Yang Y, Xu C, Fan L. Inhomogeneous Deformation and Texture Evolution of 30SiMn2MoVA Steel Gun Barrel Processed by Radial Forging Based on Cross-scale Crystal Plasticity Finite Element Method[J]. Materials Research, 2022, 25: e20220115.（SCI）"
+        ],
+        [
+          "5.Yang Y, Xu C, Fan L. Formation criterion of fissure defects in the inner wall of the radial forged steel tube[J]. The International Journal of Advanced Manufacturing Technology, 2022, 123(9-10): 3647-3655.（SCI）"
+        ],
+        [
+          "6.Yang Y, Fan L, Xu C, Dong X. Experimental study of mechanical properties of 30SiMn2MoVA steel gun barrel processed by cold radial forging[J]. Journal of Pressure Vessel Technology-Transactions of the ASME, 2021, 143: 011501. （SCI）"
+        ],
+        [
+          "7.Yang Y, Fan L, Xu C. The microstructure, texture evolution and plasticity anisotropy of 30SiMn2MoVA high strength alloy steel tube processed by cold radial forging[J]. Materials Characterization, 2020, 169: 110641. (SCI)"
+        ],
+        [
+          "8.Yang Y, Zhang X, Xu C, Fan L. Dynamic stress analysis of anisotropic gun barrel under coupled thermo-mechanical loads via finite element method[J]. Latin American Journal of Solids and Structures, 2020, 17(1): e243. (SCI)"
+        ],
+        [
+          "9.Yang Y, Zhang X, Fan L, Xu C. Mechanical properties of steel gun barrel processed by cold radial forging with stepped mandrel under different forging ratios[C]. Journal of Physics: Conference Series, 2020, 1507: 042004. (EI)"
+        ],
+        [
+          "10.杨宇召, 徐诚, 樊黎霞. 高温引起的弹头壳铜被甲材料性能变化对弹头膛内运动影响[J]. 兵工学报, 2018, 39(6):1074-1081. (EI)"
+        ],
+        [
+          "11.杨宇召, 张晓云, 徐诚. 冷热枪状态下弹枪相互作用的热力耦合分析[J]. 振动与冲击, 2020, 39(10): 44-51. (EI)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利2项，软件著作权1项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科课程：《武器发射系统仿真技术》、《军工产品项目管理与成本控制》"
+        ],
+        [
+          "研究生课程：《自动武器现代设计理论与方法》"
+        ],
+        [
+          "2024年参与讲授的本科课程《自动武器结构设计》获得江苏省一流课程"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队现有教师9人，其中教授2人，副教授4人，讲师1人，博士后2人。博硕士研究生70余名，团队各类教学试验仪器齐全，科研办公场地充足。欢迎加入大家庭！"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2024年11月21日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOJOpuoXMneh2BwnSw5AcB-q3KZAnCMzKOFwdTPiVlod",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=rT25pmxqeDCHHvvD3WLs8Q==&yxsh=h0hmWxvmvA0=&zydm=ZIZsr0qYD8I="
+}

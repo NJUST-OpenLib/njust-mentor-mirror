@@ -1,0 +1,220 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "傅健",
+  "yxsh": "108",
+  "college": "能源与动力工程学院",
+  "discipline": "0826 兵器科学与技术",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "傅健"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏省泰州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "fujian@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学能源与动力工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84314923"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://nd.njust.edu.cn/18/5f/c1905a71775/page.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要从事高超声速飞行器控制理论与分析，制导弹箭飞行控制系统设计，滑模变结构控制理论以及受限控制方法等方面的研究"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2013年10月毕业于南京航空航天大学自动化学院“控制理论与控制工程”专业，同年至南京理工大学任教，2014年进入南京理工大学能源与动力工程学院“兵器科学与技术”博士后流动站进行科研工作。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007年9月-2013年10月 南京航空航天大学自动化学院“控制理论与控制工程”专业 硕博连读 博士学位"
+        ],
+        [
+          "2010年10月-2011年10月 英国拉夫堡大学 公派出国 联合培养博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "近年来主持和参与了多项国家级、省部级科研基金和项目，先后在国际、国内高水平期刊发表SCI,EI十余篇，参与编著了《现代非线性系统鲁棒控制基础》、《野战火箭飞行力学》，带队获得国家级竞赛二等奖一项。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省自动化学院 控制理论及应用专业委员会 会员"
+        ],
+        [
+          "江苏省能源研究会 会员"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Robust Attitude Control for Airbreathing Hypersonic Vehicle with Attitude Constraints and Propulsive Disturbance(SCI),Mathematical Problems in Engineering,2015"
+        ],
+        [
+          "Invariant set based sliding mode control for near-space vehicles with attitude constraints(SCI),Proceedings of Institution of Mechanical Engineerings Part G-Journal Aerospace Engineering,2016"
+        ],
+        [
+          "A Novel sliding mode control with unstable surfaces(EI),Proceedings of the 34th Chinese Control Conference, 2015"
+        ],
+        [
+          "A New Direction of the Chattering-free Sliding Mode Control Methods(EI),Proceedings of the 33th Chinese Control Conference, 2014"
+        ],
+        [
+          "A Robust Sliding Mode Control For Nonlinear System with Adjustable Chattering Phenomenon(EI),IEEE the 14th International Workshop on Variable structure System. 2016."
+        ],
+        [
+          "Chattering-free Condition for Sliding Mode Control with Unidirectional Auxiliary Surfaces, Transactions of the Institute of Measurement and Control(SCI). 2012."
+        ],
+        [
+          "Chattering-free SMC with Unidirectional Auxiliary Surfaces for Nonlinear System with State Constraints. International Journal of Innovative Computing(EI). International Journal of Innovative Computing, Information and Control,2012."
+        ],
+        [
+          "连续非线性系统的滑模鲁棒正不变集控制(EI),自动化学报, 2011"
+        ],
+        [
+          "带状态约束的非线性系统单向辅助面滑模控制(EI). 控制与决策,2011"
+        ],
+        [
+          "Chattering-free sliding mode control with unidirectional auxiliary surfaces for miniature helicopters(EI), International Journal Research of a One-Way Sliding Mode with Constraint state Condition”, in 2010 ASCE Conference, Earth and Space 2010. Honoluluof Intelligent Computing and Cybernetics. 2012"
+        ],
+        [
+          "Research of a One-Way Sliding Mode with Constraint state Condition, 2010 ASCE Conference, Earth and Space 2010. Honolulu"
+        ],
+        [
+          "Sliding Mode Control for a miniature helicopter, Proceedings of the 17th International Conference on Automation & Computing,2011"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "现代非线性系统鲁棒控制基础"
+        ],
+        [
+          "野战火箭飞行力学"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1 傅健;吴庆宪;姜长生;陈谋;王玉惠;都延丽;薛雅丽;文杰. 一种单旋翼无人飞行器的单向滑模控制方法.中国：201310079061.7，2013年3月13日(专利)"
+        ],
+        [
+          "2 程路;都延丽;姜长生;薛雅丽;蒲明;傅健;文杰. 近空间高超声速飞行器运动控制仿真方法.中国：CN102073755A, 2011年5月25日(专利)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲研究生专业选修课一门、本科生专业选修课一门、本科生创新创业课一门，完成了研究生教育优秀工程项目-全英文教学项目一项，在研创新创业教育课程建设项目一项"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "独立指导研究生4人，协助指导硕士研究生7人，指导本科毕业设计6人，指导本科科研训练7项，其中江苏省重点科研训练1项、校重点科研训练1项，带领学生参加多项竞赛，获得一等奖1项、二等奖1项、三等奖1项、优胜奖1项"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2019年12月22日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN3lKNxACN-ufgm9CLXSvZSMXxBZk501QB3Y3tMgpi4r",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=g-lg!V4oJe-axaJEkIB0gg==&yxsh=z0ZhFq3CtZw=&zydm=ZIZsr0qYD8I="
+}

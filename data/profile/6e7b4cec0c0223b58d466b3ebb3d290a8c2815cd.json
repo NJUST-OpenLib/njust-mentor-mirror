@@ -1,0 +1,138 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "潘晨",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0803 光学工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "潘晨"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年6月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chenpan@njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "基于低维材料的类脑智能信息传感与处理技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020年10月 — 2021年1月 南京大学 物理学院 特任副研究员"
+        ],
+        [
+          "2021年1月 至 今 南京理工大学 理学院 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009年9月 — 2013年6月 西北工业大学 应用物理学 理学学士"
+        ],
+        [
+          "2014年9月 — 2020年6月 南京大学 物理学 理学博士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "(1) 国家自然科学基金委员会，青年科学基金项目，62204119，基于二维材料WSe2的劈裂双栅可重构电子器件研究，2023-01-01 至 2025-12-31, 30万元，在研，主持"
+        ],
+        [
+          "(2) 江苏省科学技术厅, 基础研究计划（自然科学基金）--青年基金项目, BK20210337, 基于双极性场效应特性的多功能存算一体浮栅器件研究, 2021-07 至 2024-06, 20万元, 在研, 主持"
+        ],
+        [
+          "(3) 国家自然科学基金委员会, 重点项目, 62034004, 二维材料垂直结构低功耗与高增益电子器件研究, 2021-01-01 至 2025-12-31, 327万元, 在研, 参与"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. C. Pan, C. Wang, S. -J Liang*, Y. Wang, T. Cao, P. Wang, C. Wang, S. Wang, B. Cheng, A. Gao, E. Liu, K. Watanabe, T. Taniguchi, F. Miao*, “Reconfigurable logic and neuromorphic circuits based on electrically tuneable two-dimensional homojunctions”, Nature Electronics 3, 383–390 (2020)"
+        ],
+        [
+          "2. C. Pan#, Y. Fu#, J. Wang, J. Zeng, G. Su, M. Long, E. Liu, C. Wang, A. Gao, M. Wang, Y. Wang, Z. Wang, S. -J Liang*, R. Huang, F. Miao*, “Analog Circuit Applications based on Ambipolar Graphene/MoTe2 Vertical Transistors”, Advanced Electronic Materials 4 , 1700662 (2018)"
+        ],
+        [
+          "3. C. Wang#, C. Pan#, S. -J Liang, B. Cheng*, F. Miao*, \"Reconfigurable Vertical Field-Effect Transistor based on Graphene/MoTe2/Graphite Heterostructure\", Science China Information Sciences 63, 202402 (2020)."
+        ],
+        [
+          "4. M. Wang, S. Cai, C. Pan, C. Wang, X. Lian, Y. Zhuo, K. Xu, T. Cao, X. Pan, B. Wang, S. Liang, J. Yang*, P. Wang*, F. Miao*, ” Robust memristors based on layered two-dimensional materials”, Nature Electronics 1 , 130 (2018)"
+        ],
+        [
+          "5. C. Wang, S.-J Liang, C.-Y. Wang, Z. Yang, Y. Ge, C. Pan, X. Shen, W. Wei, Y. Zhao, Z. Zhang, B. Cheng, C. Zhang, F. Miao*, \"Scalable massively parallel computing using continuous-time data representation in nanoscale crossbar array\", Nature Nanotechnology 16, 1079–1085 (2021)."
+        ],
+        [
+          "6. S. Wang#, X. Pan, L. Lyu, C. Wang, P. Wang, C. Pan, Y. Yang, C. Wang, J. Shi, B. Cheng, W. Yu, S.-J Liang*, and F. Miao*, \"Nonvolatile van der Waals Heterostructure Phototransistor for Encrypted Optoelectronic Logic Circuit\", ACS Nano 16, 3, 4528–4535 (2022)."
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2023年9月21日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIbVK9oaYNa!5L07Cp6vXJw=",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=3QtKrePq8KAlfZShV5CKvA==&yxsh=NdvS6jFHEMk=&zydm=Teq9QL5fm90="
+}

@@ -1,0 +1,225 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "汪䶮",
+  "yxsh": "101",
+  "college": "机械工程学院",
+  "discipline": "0802 机械工程",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "汪䶮"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽池州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yanjack.wang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "211189"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "车辆智能底盘与电动运载装备的系统动力学与智能控制、多模态感知与风险评估以及具身智能机器人"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "先后在新加坡南洋理工大学与香港理工大学担任研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "博士毕业于东南大学"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2026年,江苏省高等学校优秀科技创新团队（排3）"
+        ],
+        [
+          "2025年,2026年连续入选美国斯坦福大学《全球前2%顶尖科学家》"
+        ],
+        [
+          "2025年,2026年连续获得Chinese Journal of Mechanical Engineering(JCR Q1)期刊突出贡献青年编委"
+        ],
+        [
+          "2024年CJME(JCR Q1 SCI)英文期刊杰出青年论文奖（排1）"
+        ],
+        [
+          "2024年IEEEICUS国际会议最佳论文奖（排1）"
+        ],
+        [
+          "2023年全国一级学会创新发展一等奖（排3）"
+        ],
+        [
+          "2023年江苏省优秀博士论文、东南大学优秀博士论文"
+        ],
+        [
+          "2019年《中国机械工程》优秀论文二等奖（排1）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "学会会议任职：世界交通运输大会车路云交通行为技术委员会委员，中国自动化学会智能车工作委员会委员,中国人工智能学会青年工作委员会委员"
+        ],
+        [
+          "SCI副主编/编委:Chinese Journal of Mechanical Engineering, Metrology and Measurement Systems,Measurement Science Review"
+        ],
+        [
+          "会议专题或分会场主席/共同主席：IEEE-CAA CVCI 2022,IEEE ICPS 2024，IEEEINDIN 2024，IEEE ICUS 2024，ACAIT 2024,IEEE ICUS 2025, IEEE ICUS 2026"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金优秀青年科学基金（海外）"
+        ],
+        [
+          "国家自然科学基金面上项目"
+        ],
+        [
+          "国家自然科学基金青年基金C类"
+        ],
+        [
+          "香港智慧交通基金项目"
+        ],
+        [
+          "国企自然科学前瞻研究项目"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] J. Han,W. Cao, D. Pi, H. Wang , G. Yin , Y. Wang*, Reinforcement Learning Based Model Predictive Path Integral Control for Automated Electric Vehicles Under Slippery Curved Road Conditions. Green Energy and Intelligent Transportation, 22:100451,2026. IF=21.5"
+        ],
+        [
+          "[2] Y. Wang, G. Yin, P. Hang, J. Zhao, Y. Lin and C. Huang, Fundamental Estimation for Tire Road Friction Coefficient: A Model-based Learning Framework, IEEE Transactions on Vehicular Technology,74(1):481-493,2025."
+        ],
+        [
+          "[3] M. Yan, Q Wang, F. Zhang, H, Wang, M. Zhu, Y. Wang*, W. Chen,Human-Machine Shared Framework of Intelligent Vehicles for Collision Avoidance Based on Hybrid System Theory, IEEE Transactions on Consumer Electronics, 2025."
+        ],
+        [
+          "[4] J. Han,C. Li, X. Hou, D. Pi , G. Yin ,J. Zhao , P. K. Wong, Y. Wang*, Signal Temporal Logic Constrained Motion Control of Electric Vehicles under Slippery Roads Using an MPPI Approach. IEEE Transactions on Transportation Electrification. 2026."
+        ],
+        [
+          "[5] Y. Wang, Feng Tian, e t a l. , A Bayesian Expectation Maximization Algorithm for State Estimation of Intelligent Vehicles Considering Data Loss and Noise Uncertainty.Science China Technological Sciences, 68, 1220801 2025."
+        ],
+        [
+          "[6] Y. Wang, Hao Chen, et al., Motion State Estimation of Preceding Vehicles with Packet Loss and Unknown Model Parameters. IEEE/ASME Transactions on Mechatronics, vol. 29, no. 5, pp. 3461-3472, 2024."
+        ],
+        [
+          "[7] Y. Wang, Y. Yan, et al. An event-triggered scheme for state estimation of preceding vehicles under connected vehicle environment. IEEE Transactions on Intelligent Vehicles, 8(1), pp. 583-593, Jan. 2023. ESI高被引论文"
+        ],
+        [
+          "[8] Y.Wang, K. Geng, et al. , Estimation of Sideslip Angle and Tire Cornering Stiffness Using Fuzzy Adaptive Robust Cubature Kalman Filter. IEEE Transactions on Systems, Man, and Cybernetics: Systems, pp. 1451-1462, 2022. ESI高被引论文"
+        ],
+        [
+          "[9] Y. Wang, C.Lv, et al, An Integrated Scheme for Coefficient Estimation of Tire Road Fricti- on with Mass Parameter Mismatch under Complex Driving Scenarios. IEEE Transactions on Industrial Electronics. 69(12), pp. 13337-13347, Dec. 2022."
+        ],
+        [
+          "[10] Y. Wang, L. Xu, et al. , An Adaptive Fault-Tolerant EKF for Vehicle State Estimation with Partial Missing Measurements . IEEE/ASME Transactions on Mechatronics. 26(3), pp. 1318-1327, 2021."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "Yan Wang, Guodong Yin, Chao Huang, “State Estimation of Multi-agent Vehicle-Road Interaction Systems.” IEEE press-Wiley, 2025, ISBN 9781394293"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月5日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAloAqBNe92uv2BsgCGEHUU7-Vc7jsYIFqgB92zBlfnR",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=gUs4-GcKj0tqu5ZaSCM7Dg==&yxsh=h0hmWxvmvA0=&zydm=O!jyXojykbE="
+}

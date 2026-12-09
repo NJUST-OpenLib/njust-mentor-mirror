@@ -1,0 +1,195 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "孙久雨",
+  "yxsh": "113",
+  "college": "物理学院",
+  "discipline": "0702 物理学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙久雨"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年9月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "sunjiuyu@njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.01-至今 南京理工大学物理学院 副教授"
+        ],
+        [
+          "2021.01-2022.06 德国马克斯-普朗克物质结构与动力学研究所 博士后，合作导师：Angel Rubio教授 （中科院外籍院士"
+        ],
+        [
+          "2018.11-2020.12 美国密苏里大学 博士后，合作导师：Carsten Ullrich教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012-2018 中国科学技术大学 微尺度物质科学国家实验室 博士研究生，导师：杨金龙 院士"
+        ],
+        [
+          "2008-2012 西北大学 物理学基地班 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任Phys. Rev. Lett.、Phys. Rev. B、Phys. Rev. Materials、Langmuir、Nanosacle等审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "研究方向：电子激发态第一性原理计算方法开发及其在光与量子材料相互作用中的应用。 具体内容:"
+        ],
+        [
+          "1. 基于含时密度泛函理论的实时激发态动力学理论模拟;"
+        ],
+        [
+          "2. 杂化密度泛函方法的发展，及其在磁性等量子材料光激发性质中的应用;"
+        ],
+        [
+          "3. 量子材料光激发性质的多体理论计算研究"
+        ],
+        [
+          "主持科研项目："
+        ],
+        [
+          "2027-2030 国家自然科学基金面上项目 负责人"
+        ],
+        [
+          "2023-2026 国家海外高层次人才引进计划青年项目 负责人"
+        ],
+        [
+          "2024-2026 国家自然科学基金青年项目 负责人"
+        ],
+        [
+          "2023-2026 江苏省自然科学基金青年基金项目 负责人"
+        ],
+        [
+          "2023-2026 南京理工大学校级自主创新项目（人才培育B类） 负责人"
+        ],
+        [
+          "参与科研项目："
+        ],
+        [
+          "2025-2030 国家重点研发计划“物态调控”重大专项"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "学术论文（第一或通讯作者）"
+        ],
+        [
+          "更多合作工作或预印版工作请访问：https://www.researchgate.net/profile/Jiuyu-Sun/research"
+        ],
+        [
+          "4. Jiuyu Sun, Jinzhe Han, Yongping Du* and Erjun Kan* Optically controllable spin-polarization in two dimensional altermagnets via robust spin-momentum locking excitons Physical Review B 112, 245 417 (2025)"
+        ],
+        [
+          "3. Jiuyu Sun, Yongping Du* and Erjun Kan* Symmetry-breaking magneto-optical effects in altermagnets Nano Letters, 25, 14960 (2025)"
+        ],
+        [
+          "2. Didarul Alam, Jiuyu Sun* and Carsten A. Ullrich Finite-momentum dielectric function and excitonic effects from time-dependent density-functional theory with dielectrically screened hybrid functionals Physical Review B, 111, 155202 (2025)"
+        ],
+        [
+          "1. Jinzhe Han, Yongping Du, Jiuyu Sun* and Erjun Kan* Magnetic order dependent excitonic effects in NiBr2 monlayer: A first-principles GW+BSE study Physical Review B,110, 115418 (2024)"
+        ],
+        [
+          "Before Working at NJUST"
+        ],
+        [
+          "1. Jiuyu Sun, Cheng-Wei Lee, Alina Kononov, Andre Schleife and Carsten A. Ullrich* Real-time Description of Excitons with Time-Dependent Density-Functional Theory Physical Review Letters, 127, 077401 (2021)"
+        ],
+        [
+          "2. Jiuyu Sun and Carsten A. Ullrich* Optical Properties of CsCu2X3 (X=Cl, Br and I): A Comparative Study Between Time-Dependent Density-Functional Theory and the Bethe-Salpeter Equation Physical Review Materials, 2, 095402 (2020)"
+        ],
+        [
+          "3. Jiuyu Sun, Xingxing Li, Carsten A. Ullrich and Jinlong Yang* Excitons in Bent Black Phosphorus Nanoribbons: Multiple Excitonic Funnels Materials Today Advances, 7, 10096 (2020)"
+        ],
+        [
+          "4. Jiuyu Sun, Jinlong Yang and Carsten A. Ullrich* Low-cost alternatives to the Bethe-Salpeter equation: Towards simple hybrid functionals for excitonic effects in solids. Physical Review Research, 2, 013091 (2020)"
+        ],
+        [
+          "5. Jiuyu Sun, Xingxing Li and Jinlong Yang* Significantly Enhanced Charge Separation in Rippled Monolayer Graphitic C3N4. ChemCatChem, 11, 6252 (2019)"
+        ],
+        [
+          "6. Jiuyu Sun, Xingxing Li and Jinlong Yang* The Roles of Buckled Geometry and Water Environment in Excitonic Properties of Graphitic C3N4. Nanoscale, 10, 3738 (2018)"
+        ],
+        [
+          "7. Jiuyu Sun, Xingxing Li and Jinlong Yang* A Many-Body GW+BSE Investigation of Electronic and Optical Properties of C2N. Appl. Phys. Lett. 109, 133108 (2016)"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年9月16日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=esrO2!YA5YFtrI0do3WUVw==&yxsh=NdvS6jFHEMk=&zydm=us2YWEyBrnc="
+}

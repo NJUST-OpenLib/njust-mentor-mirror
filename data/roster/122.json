@@ -1,0 +1,98 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "yxsh": "122",
+  "name": "体育部",
+  "disciplines": [
+    {
+      "department": "体育部",
+      "discipline": "0452 体育",
+      "supervisors": [
+        {
+          "name": "白胜超",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=zgcvMIdLe4vTSOWN6Eg0BA==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "c77259f4746785ccdbde3bd4f744354d16d32cd9"
+        },
+        {
+          "name": "丁轶建",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=huRA63p7ZL90zaB2I8KFIg==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "d5e77c9f86e388ba272d0f534d4cf1f16f1e6d02"
+        },
+        {
+          "name": "葛国政",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=VPlV!hmGUWvOVtq2Oq!JEw==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "2bf549ba7ac6660e14de77797148b515830041ce"
+        },
+        {
+          "name": "耿瑞楠",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bZ19xnkSrNDIktZgRyCPUA==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "51a8ada87ff8a84f339be727a9acb58490d9f2e7"
+        },
+        {
+          "name": "李冲",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=1Z05c0eH9DONlow!k78d4g==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "7d68aa305fe79aad88448cfb812e4ccdc089047d"
+        },
+        {
+          "name": "陆炎",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=IGhh7ZPKzWWefKk57SSsWA==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "e12d449acd9bda7a221e6eda2d603fbd5597950d"
+        },
+        {
+          "name": "潘志军",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=eUaOQ2vKiwCUOh1HQRiplA==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "c97533d4f4e209e96f05ae60a3f2e64e0195b871"
+        },
+        {
+          "name": "孙强",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=wJhG8IxaXlxQ52S3HJqenw==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "22d5080bfa39782d3c8075a7a9af1385b4055950"
+        },
+        {
+          "name": "童绍刚",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=Osp2z!hoxHVIp51T9xilIA==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "8b91251f5403fde717d1a6032ac45abbb240cfb6"
+        },
+        {
+          "name": "王慧",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=lJ4QVKaJbhg08ic436jS6w==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "3d0109b02c742fc883b2dc1a3ebedd5e12d0550f"
+        },
+        {
+          "name": "王锐",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=UbdR34QR-u-SP2AjWBw47Q==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "c009582557af5d13b8b302f4caed159fae211160"
+        },
+        {
+          "name": "姚辉波",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bCr6-TCwMCqjawIqUpX-rg==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "bf4b2c2f05228f012fa6dab2161858a2dc9958ab"
+        },
+        {
+          "name": "张怡",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=tny8jb5-n7yp8isuLOIyEQ==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "36d0ed02921adbcbe93fa9470ddc38bfbd521b26"
+        },
+        {
+          "name": "朱壮志",
+          "url": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=YlWHkCYB!-ld3SyciAJclQ==&yxsh=JcBrh80fVoY=&zydm=22J3kCB0Os8=",
+          "doctoral": false,
+          "key": "cf06385c9df4cf3284ee6bc18592625ff9df1c38"
+        }
+      ]
+    }
+  ],
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/DsDir_View.aspx?yxsh=122"
+}

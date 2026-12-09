@@ -1,0 +1,177 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "刘宁*",
+  "yxsh": "103",
+  "college": "化学与化工学院",
+  "discipline": "0703 化学",
+  "doctoral": true,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘宁*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1984年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "Email",
+          "value": "flackliu@sina.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "西安近代化学研究所"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0703|化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "含能材料设计合成；含能材料工艺研究；含能高分子材料合成及应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2013.07-至今，西安近代化学研究所"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2003.09-2007.06，中国科学技术大学，化学与材料科学学院，理学学士；"
+        ],
+        [
+          "2007.09-2012.06，中国科学技术大学，化学与材料科学学院，理学博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "入选中组部国家级青年人才"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《含能材料》期刊青年编委会副主任；《火炸药学报》期刊青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持装备发展部、国防科工局、国家自然科学基金项目5项"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "(1) B. Tan*, J. Su, J. Zhang, C. Tang, J. Dou, X. Yang, M. Xu, S. Zeng, W. Li, J. Luan, G. Zhang*, S. Song, Q. Zhang*, X. Lu, B. Wang, N. Liu*, A bistriazolotetrazine zwitterionic architecture: mitigating the pervasive energy-stability antagonism in bistable energetic matrices, J. Mater. Chem. A, https://doi.org/10.1039/d5ta04520g."
+        ],
+        [
+          "(2) B. Tan*, X. Yang, J. Dou, J. Su, J. Zhang, S. Song, C. Tang, M. Xu, S. Zeng, W. Li, J. Luan, G. Zhang, Q. Zhang, X. Lu, B. Wang, N. Liu*, Unprecedented energetic zwitterion integrating thermal stability, high energy density and low sensitivity: Overcoming performance trade-offs in conventional energetic materials, Def. Technol., https://doi.org/10.1016/j.dt.2025.05.024."
+        ],
+        [
+          "(3) Y. Wen, L. Wen, B. Tan, J. Dou, M. Xu, Y. Liu, B. Wang, N. Liu*, Bionic inspired multifunctional modular energetic materials: an exploration of new generation of application-oriented energetic materials, J. Mater. Chem. A, 2024, 12, 9427."
+        ],
+        [
+          "(4) Q. Zhang, J. Dou, M. Xu, B. Tan, H. Mo, X. Lu, J. Wang*, N. Liu*, Highly Flexible Polyether for Solid Propellants: Synthesis, Room Temperature Curing, Thermal Analysis, and Mechanical Properties, ACS Appl. Polym. Mater., 2024, 6, 10565."
+        ],
+        [
+          "(5) J. Dou, M. Xu, B. Tan, H. Mo, X. Lu, B. Wang, N. Liu*, Synthesis of Highly Stable and Reactive Nitrile N?Oxides and Their Application as Catalyst-Free Crosslinkers, Macromolecules, 2023, 56, 4715."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "以第一发明人授权国防、发明专利20余项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "开设西安近代化学研究所自培课程《含能材料工程》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士研究生7名，博士研究生3名"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2025年7月14日",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=bv3teTtJyKm3Hl6d37-vvA==&yxsh=qhqLLOOo0FI=&zydm=TpF6WzSY0HM="
+}

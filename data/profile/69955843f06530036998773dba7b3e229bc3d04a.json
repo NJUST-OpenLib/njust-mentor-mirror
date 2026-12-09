@@ -1,0 +1,430 @@
+{
+  "fetchedAt": "2026-12-09T17:45:33.121000",
+  "name": "李培帅",
+  "yxsh": "110",
+  "college": "自动化学院",
+  "discipline": "0808 电气工程",
+  "doctoral": false,
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李培帅"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "peishuai.li@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区南京理工大学"
+        },
+        {
+          "label": "个人主页",
+          "value": "/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主动配电网运行与控制；多利益主体交易博弈；人工智能在电力系统中的应用 每年招收硕士研究生4-5名。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.8-至今，南京理工大学自动化学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "时间",
+          "毕业院校",
+          "学位",
+          "导师"
+        ],
+        [
+          "2017.10-2018.10",
+          "新南威尔士大学",
+          "公派联合培养",
+          "董朝阳(IEEE Fellow)"
+        ],
+        [
+          "2015.03-2019.06",
+          "东南大学",
+          "工学博士",
+          "胡敏强、吴在军"
+        ],
+        [
+          "2011.09-2012.11",
+          "英国巴斯大学",
+          "工学硕士",
+          "Miles Redfern"
+        ],
+        [
+          "2010.09-2013.06",
+          "山东大学",
+          "工学硕士",
+          "栾兆文"
+        ],
+        [
+          "2006.09-2010.06",
+          "青岛大学",
+          "工学学士",
+          "于海生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "获奖时间",
+          "奖励名称/荣誉称号",
+          "奖励等级"
+        ],
+        [
+          "2020",
+          "江苏省“双创博士”",
+          "省级人才项目"
+        ],
+        [
+          "2024",
+          "江苏省“科级副总”",
+          "省级人才项目"
+        ],
+        [
+          "2021",
+          "江苏省科技进步一等奖",
+          "省级科技奖励"
+        ],
+        [
+          "2024",
+          "江西省科技进步二等奖",
+          "省级科技奖励"
+        ],
+        [
+          "2022",
+          "中国电工技术学会科技进步奖二等奖",
+          "国家一级学会科技奖励"
+        ],
+        [
+          "2024",
+          "中国发明协会发明创业奖创新奖二等奖",
+          "国家一级学会科技奖励"
+        ],
+        [
+          "2022",
+          "电力建设科学技术进步奖三等奖",
+          "全国性社会团体科技奖励"
+        ],
+        [
+          "2022",
+          "江苏省电力科学技术进步奖二等奖",
+          "省级一级学会科技奖励"
+        ],
+        [
+          "2023",
+          "江苏省电工科学技术奖三等奖",
+          "省级一级学会科技奖励"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. ESCI期刊《Energy Conversion and Economics》青年编委"
+        ],
+        [
+          "2. 中文核心期刊《供用电》、《电力建设》青年编委"
+        ],
+        [
+          "3. IEEE PES 中国区电力系统动态技术委员会电力系统恢复技术分委会常务理事"
+        ],
+        [
+          "4. IEEE PES 中国区智能电网与新技术委员会电工装备与新材料分委会理事"
+        ],
+        [
+          "5. IEEE TSG、IEEE TPS、Applied Energy等期刊审稿专家"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "以下为近五年负责或参与的部分科研项目："
+        ],
+        [
+          "1. 国家重点研发计划子课题：考虑集中式/分布式新能源、储能参与的受端电网安稳控制技术，2024.12-2027.11"
+        ],
+        [
+          "2. 国家自然科学基金面上项目：多微电网博弈协调下的分布式强化牵制协同控制研究，2021.01-2024.12"
+        ],
+        [
+          "3. 江苏省自然科学基金优秀青年项目：网络攻击环境下的分布式单调多簇博弈求解方法及应用，2022.07-2024.06"
+        ],
+        [
+          "4. 国家重点实验室开放基金：计及多元利益主体交互特性的主动配电网优化运行研究，2023.03-2024.12"
+        ],
+        [
+          "5. 国家电网有限公司总部科技项目：面向柔性互联配电网的边云协同智能优化决策技术研究及应用，2023.01-2024.12"
+        ],
+        [
+          "6. 国网江苏省电力有限公司科技项目：面向多主体调节能力提升的多类型灵活性资源聚合互动响应技术研究，2026.06-2027.10"
+        ],
+        [
+          "7. 国网江苏省电力有限公司科技项目：面向虚拟电厂的多类电力商品市场机制研究，2024.06-2025.10"
+        ],
+        [
+          "8. 国网江苏省电力有限公司科技项目：分布式资源集群接入的配电网分层分级平衡控制技术研究，2024.12-2026.06"
+        ],
+        [
+          "9. 国网江苏省电力有限公司科技项目：基于配网混合颗粒度紧急控制的第三道防线定值生成技术研究与主站管理系统开发，2023.07-2024.12"
+        ],
+        [
+          "10. 国网江西电力有限公司科技项目：云边协同下高比例分布式光伏电源接入的配电台区负荷预测系统封装与测试，2023.09-2023.12"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Peishuai Li, Cuo Zhang, Zaijun Wu*, Yan Xu, Minqiang Hu and Zhaoyang Dong. Distributed Adaptive Robust Voltage/VAR Control with Network Partition in Active Distribution Networks[J], IEEE Transactions on Smart Grid, 2020, 11(3): 2245-2256."
+        ],
+        [
+          "[2] Peishuai Li*, Zaijun Wu, Cuo Zhang, Yan Xu, Zhaoyang Dong and Minqiang Hu. Multi-timescale Affinely Adjustable Robust Reactive Power Dispatch of Distribution Networks Integrated with High Penetration of PV[J], Journal of Modern Power Systems and Clean Energy, 2023, 11(1): 324-334."
+        ],
+        [
+          "[3] Peishuai Li*, Jiawei Shen, Zaijun Wu, Minghui Yin, Yanhao Dong and Jing Han. Optimal Real-time Voltage/Var Control for Distribution Network: Droop-control Based Multi-agent Deep Reinforcement Learning[J], International Journal of Electrical Power & Energy Systems, 2023, 153:109370."
+        ],
+        [
+          "[4] Peishuai Li*, Yihan Wang, Tao Zheng, Yulong Jin, Weizhi Yuan and Wenwen Guo. Coordinated Optimization of P2P Energy Trading and Network Operation for Active Distribution Network with Multi-microgrids [J], Global Energy Interconnection, 2025, 8:474-485."
+        ],
+        [
+          "[5] Li Peishuai*, Wu Zaijun, Yin Minghui, Shen Jiawei and Qin Yingming. Distributed Data-driven Distributionally Robust Volt/Var Control for Distribution Network via An Accelerated Alternating Optimization Procedure[J], Energy Reports, 2023, 9:532-539."
+        ],
+        [
+          "[6] Li Peishuai*, Wu Zaijun, Meng Ke, Chen Guo and Dong Zhaoyang, Decentralized Optimal Reactive Power Dispatch of Optimally Partitioned Distribution Networks[J], IEEE Access, 2018, 6: 74051-74060."
+        ],
+        [
+          "[7] Peishuai Li, Zaijun Wu*, Yang Wang, Xiaobo Dou, Minqiang Hu and Jingyi Hu. Adaptive Robust Optimal Reactive Power Dispatch in Unbalanced Distribution Networks with High Penetration of Distributed Generation[J], IET Generation, Transmission & Distribution, 2018, 12(6): 1382-1389."
+        ],
+        [
+          "[8] 李培帅, 吴在军*, 张错, 胡敏强, 李淑锋, 王方胜. 主动配电网分布式混合时间尺度无功电压控制[J]. 电力系统自动化, 2021,45(16):160-168."
+        ],
+        [
+          "[9] 李培帅, 施烨, 吴在军*, 胡敏强, 王秀茹, 史文萍. 孤岛微电网潮流的类奔德斯分解算法[J]. 电力系统自动化, 2017, 41(14): 119-125."
+        ],
+        [
+          "[10] Peishuai Li*, Zaijun Wu, Minqiang Hu, Xiaobo Dou and Yang Wang. Adaptive Robust Optimal Reactive Power Dispatch in Distribution Networks[J], 2017 IEEE Power & Energy Society General Meeting, Chicago, USA, July 16-20, 2017 :1-5."
+        ],
+        [
+          "[11] Peishuai Li*, Jiawei Shen, Minghui Yin, Zaijun Wu and Yong Zhang. A Deep Reinforcement Learning Voltage Control Method for Distribution Network[C], 2022 IEEE 5th International Electrical and Energy Conference, Nanjing, CN, 2022, 2283-2288."
+        ],
+        [
+          "[12]Peishuai Li*, Zaijun Wu, Xiaobo Dou, Xiangmei Duan, Minqiang Hu and Guo Chen. Distributed Reactive Power Optimization in Distribution Systems Based on System Partitioning[C], 2018 IEEE 27th International Symposium on Industrial Electronics (ISIE), Cairns, Australia,2018,1132-1136."
+        ],
+        [
+          "[13] Ke Meng, Peishuai Li, Li Lai Lai, Software-defined Web-of-nest: A Data-driven Technique for Managing Power Distribution Networks [J], IEEE Smart Cities Newsletter, 2018."
+        ],
+        [
+          "[14] 吴在军, 胡靖宜, 李培帅, 王洋, 窦晓波, 胡敏强,三相不平衡配电网不确定性分布式电源运行域仿射求解算法[J], 电力系统自动化, 2018,42(10):67-74."
+        ],
+        [
+          "[15] 路小俊, 吴在军, 李培帅, 沈嘉伟, 胡敏强, 面向光伏集群的配电网模型-数据联合驱动无功/电压控制[J], 电力系统自动化, 2024,48(9):97-106."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 李培帅；王潇翔；郑涛；金玉龙；王艺涵；苑伟志；多利益主体能量共享下的配电网低碳优化运行方法，2025-12-12，中国，ZL202411061446.5，已授权；"
+        ],
+        [
+          "[2] 李培帅；王艺涵；郭雯雯；苑伟志；金玉龙；郑涛；一种多利益主体博弈下配电网分布式优化调度方法及系统，2025-10-3，中国，ZL202411085913.8，已授权；"
+        ],
+        [
+          "[3] 李培帅；董彦昊；王艺涵；苑伟志；赵豫康；郭雯雯；一种自适应拓扑变化的配电网无功/电压控制方法，2024-11-26，中国，ZL202410917739.2，已授权；"
+        ],
+        [
+          "[4] 李培帅；殷明慧；秦英明；韩静；沈嘉伟；陈敏强；一种配电网侧多利益主体随机动态交易博弈方法，2024-7-12，中国，ZL202210124444.0，已授权；"
+        ],
+        [
+          "[5] 李培帅；沈嘉伟；陈敏强；韩静；董彦昊；王艺涵；一种考虑下垂特性的虚拟电厂强化在线电压控制方法，2023-11-28，中国，ZL202310843169.2，已授权；"
+        ],
+        [
+          "[6] 韩静；李培帅；陈敏强；王艺涵；董彦昊；沈嘉伟；一种基于CNN-LSTM的海岛微电网故障定位方法，2026-3-10，中国，ZL202310389753.5，已授权；"
+        ],
+        [
+          "[7] 王艺涵；李培帅；董彦昊；郭雯雯；苑伟志；赵豫康；计及VPP提供多类辅助服务的新能源出力控制方法及系统，2025-12-30，中国，ZL202411128803.5，已授权；"
+        ],
+        [
+          "[8] 吴在军；李培帅；施烨；胡敏强；窦晓波；一种类奔德斯分解的下垂控制孤岛微电网潮流计算方法，2019-8-13，中国，ZL201710045568.9，已授权；"
+        ],
+        [
+          "[9] 吴在军；李培帅；胡敏强；胡静宜；窦晓波；大量可再生能源并网的主动配电网自适应鲁棒优化方法，2019-6-21，中国，ZL201710072474.0，已授权；"
+        ],
+        [
+          "[10]吴在军；李培帅；胡敏强；窦晓波；胡静宜；主动配电网自适应鲁棒无功优化方法，2019-6-18，中国，ZL201710041948.5，已授权。"
+        ],
+        [
+          "[11]吴在军；李培帅；胡敏强；胡静宜；窦晓波；主动配电网序贯-自适应鲁棒优化调度系统及调度方法，2019-4-30，中国，ZL201710072469.X，已授权；"
+        ],
+        [
+          "[12]吴在军；胡靖宜；李培帅；王洋；窦晓波；胡敏强；一种适用于辐射状配电网的非迭代区间潮流算法，2020-3-31，中国，ZL201710722706.2，已授权；"
+        ],
+        [
+          "[13]吴在军；徐俊俊；周力；李培帅；窦晓波；顾伟；考虑节点注入功率不确定性的主动配电网鲁棒重构方法，2020-7-31，中国，ZL201710864413.8，已授权；"
+        ],
+        [
+          "[14]祁晓婧；吴在军；窦晓波；李培帅；一种基于时间序列场景分析的主动配电网鲁棒有功无功协调优化方法，2020-6-16，中国，ZL201811323882.X，已授权。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲本科生专业课《电力系统继电保护》，研究生专业课《综合能源系统建模与优化》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "累计指导本科生毕业设计15人，其中1人获校级优秀毕业设计（论文）奖，指导本科生科研训练15人（含省级科研训练1项），协助指导硕士研究生12人，其中1人获国奖，1人获小米奖学金，指导学生竞赛获奖7项，国家A类竞赛获奖信息如下："
+        ],
+        [
+          "时间",
+          "竞赛名称",
+          "竞赛获奖",
+          "本人排序"
+        ],
+        [
+          "2025",
+          "中国国际大学生创新大赛",
+          "全国金奖",
+          "第1指导教师"
+        ],
+        [
+          "2025",
+          "中国国际大学生创新大赛",
+          "江苏省优秀指导教师奖"
+        ],
+        [
+          "2025",
+          "中国国际大学生创新大赛",
+          "江苏省一等奖",
+          "第1指导教师"
+        ],
+        [
+          "2024",
+          "中国国际大学生创新大赛",
+          "全国银奖",
+          "第1指导教师"
+        ],
+        [
+          "2024",
+          "中国国际大学生创新大赛",
+          "江苏省优秀指导教师奖"
+        ],
+        [
+          "2024",
+          "中国国际大学生创新大赛",
+          "江苏省一等奖",
+          "第1指导教师"
+        ],
+        [
+          "2023",
+          "中国国际“互联网+”大学生创新创业大赛",
+          "江苏省二等奖",
+          "第1指导教师"
+        ],
+        [
+          "2022",
+          "中国国际“互联网+”大学生创新创业大赛",
+          "江苏省二等奖",
+          "第1指导教师"
+        ]
+      ]
+    }
+  ],
+  "updatedAt": "2026年11月3日",
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEXUGbyqEulVqDAnvEQVBXEM1vf0Yb38Z64pRR!LaDtT",
+  "sourceUrl": "https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=70C86sYFo!wIsL3G5e3!wA==&yxsh=wx3VkFtexLA=&zydm=C0KH!bYnMa0="
+}
