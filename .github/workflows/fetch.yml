@@ -42,6 +42,17 @@ jobs:
       - name: 安装依赖
         run: npm install --ignore-scripts --no-audit --no-fund
 
+      # 校内站点从机房访问不稳定，每次先量一次连通性，便于区分网络问题与脚本问题。
+      - name: 网络自检
+        run: |
+          echo "出口地址: $(curl -sS --max-time 15 https://api.ipify.org || echo 取不到)"
+          for i in 1 2 3; do
+            curl -sS -o /dev/null -w "curl 第 $i 次: %{http_code} connect=%{time_connect}s total=%{time_total}s\n" \
+              --ipv4 --max-time 20 "https://gsmis.njust.edu.cn/open/DsDir_View.aspx?yxsh=101" \
+              || echo "curl 第 $i 次失败"
+          done
+          node -e "const https=require('https');const t=Date.now();https.get('https://gs.njust.edu.cn/dsjs/list.htm',(r)=>{console.log('node 状态',r.statusCode,'耗时',Date.now()-t);r.resume();}).on('error',(e)=>console.log('node 错误',e.code,Date.now()-t));"
+
       - name: 抓取
         env:
           YXSH: ${{ inputs.yxsh }}
