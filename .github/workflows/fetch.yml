@@ -1,12 +1,11 @@
 name: 抓取导师信息
 
-# 实测结论：GitHub 托管的 runner 连不上校内地址。
-# 2026-12-09 用 ubuntu-latest 试跑，抓学院目录即失败：
-#   connect ETIMEDOUT 202.119.80.178:443
-#   connect ENETUNREACH 2001:da8:100e:80::178:443
-# 这不是瑞数拦截，是 gs.njust.edu.cn 对境外机房不可达。所以本工作流
-# 只能在自托管 runner 上跑，机器需要能直接访问校内站点。
-# 定时触发因此先关掉，配好 runner 之后再打开 schedule 段。
+# 2026-12-09 实测：GitHub 托管 runner 可以访问校内站点。
+# 早先一次试跑报 ETIMEDOUT / ENETUNREACH，是瞬时故障与 IPv6 无路由叠加，
+# 探测工作流复测结果：
+#   ipv4 目录页 200，connect 0.34s，目录页 45 KB，22 条学院链接
+#   ipv6 直接连不上（runner 无 IPv6 路由），所以抓取固定走 IPv4
+# 托管 runner 的出口地址是 Azure 网段，能否长期可用需要在定时任务里观察。
 on:
   workflow_dispatch:
     inputs:
@@ -18,9 +17,9 @@ on:
         description: 档案数量上限，0 表示不限
         required: false
         default: '5'
-  # schedule:
-  #   # 每周日 18:00 UTC，即北京时间周一 02:00。
-  #   - cron: '0 18 * * 0'
+  schedule:
+    # 每周日 18:00 UTC，即北京时间周一 02:00。
+    - cron: '0 18 * * 0'
 
 concurrency:
   group: mentor-mirror-fetch
@@ -28,8 +27,7 @@ concurrency:
 
 jobs:
   fetch:
-    # 必须是能访问校内的自托管 runner，GitHub 托管 runner 会超时。
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
       - name: 检出仓库
@@ -48,6 +46,8 @@ jobs:
         env:
           YXSH: ${{ inputs.yxsh }}
           MAX_PROFILES: ${{ inputs.max_profiles }}
+          # runner 没有 IPv6 路由，让域名优先解析成 IPv4。
+          NODE_OPTIONS: --dns-result-order=ipv4first
         run: |
           args=()
           if [ -n "$YXSH" ]; then args+=(--yxsh "$YXSH"); fi
