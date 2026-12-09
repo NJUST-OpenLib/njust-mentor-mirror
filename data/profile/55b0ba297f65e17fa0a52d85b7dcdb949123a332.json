@@ -1,0 +1,180 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陈耀慧",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈耀慧"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "北海"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yhchen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "瞬态物理重点实验室"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "082602|兵器发射理论与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "毁伤评估软件；非致命电击装备；弹箭气动优化设计；流动控制技术"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2010年江苏省优秀博士论文，《Experimental Thermal and Fluid Science》，《过程工程学报》、《火箭推进》等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "***对航母的毁伤评估；***拦截毁伤及后效评估。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Zhao Penglong, Chen Yaohui*, Dong Gang, Liu Yixin, Lyu Xujian. Experimental study on the flow control of the turbulent boundary layer with micro-bubbles. Acta Mechanica Sinica, 2018, 34(5): 830-838 (SCI, WOS:000446821000003)."
+        ],
+        [
+          "[2] Zhao Penglong, Chen Yaohui*, Dong Gang, Liu Yixin, Lyu Xujian. Proper orthogonal decomposition analysis on longitudinal streaks in channel flow laden with micro-bubbles. Fluid Dynamics Research, 2019, 51(3): 035504 (SCI, WOS:000468645300001)."
+        ],
+        [
+          "[3] 赵朋龙, 陈耀慧*, 董刚, 刘怡昕. 基于POD的湍流边界层中条带变化机理实验研究. 南京理工大学学报, 2019, 43(6): 752-758."
+        ],
+        [
+          "[4] Zhao Penglong, Chen Yaohui*, Dong Gang. Experimental study on hydrodynamics characters of flow laden with micro-bubbles. 2nd International Seminar on Applied Physics, Optoelectronics and Photonics, APOP, 2017 (CPCI)."
+        ],
+        [
+          "[5] 陈耀慧*，栗保明，潘绪超，刘怡昕. 基于翼型绕流的电磁力控制效率研究. 力学学报，2015，47（3）：414-421"
+        ],
+        [
+          "[6]董祥瑞，陈耀慧*，董刚，刘怡昕. 高超声速激波/边界层干扰及MVG阵列流动控制研究. 工程力学，2016."
+        ],
+        [
+          "[7]董祥瑞，陈耀慧*，董刚，刘怡昕. 基于DES方法的高超声速激波/边界层的双微楔控制数值研究. 航空学报，2016."
+        ],
+        [
+          "[8]董祥瑞，陈耀慧*，董刚，刘怡昕.基于双微楔的高超声速激波/边界层干扰控制研究.兵工学报，2016."
+        ],
+        [
+          "[9]陈耀慧*, 栗保明. 翼型绕流的洛仑兹力控制机理. 物理学报 2014,63:034701"
+        ],
+        [
+          "[10]陈耀慧，范宝春，梅栋杰. 槽道壁湍流的展向震荡电磁力控制的PIV测试. 实验流体力学，2011, 25(2):72-76."
+        ],
+        [
+          "[11]陈耀慧，张辉，范宝春，李鸿志. Lorentz 力的大小和作用位置对翼型绕流及升力和阻力的影响. 空气动力学学报，2010,28(3):345-352."
+        ],
+        [
+          "[12] Chen, Y.,(陈耀慧)，Fan, B., Chen, Z., Li, H.. Flow pattern and lift evolution of hydrofoil with control of electro-magnetic forces. Science in china series G: Physics, Mechanics & Astronomy, 2009,52(9): 1364-1374."
+        ],
+        [
+          "[13] Chen, Y., (陈耀慧)，Fan, B., Chen, Z., Li, H.. Influences of Lorentz force on the hydrofoil lift. Acta Mechanica Sinica, 2009,25(9):589-595."
+        ],
+        [
+          "[14]陈耀慧，范宝春，陈志华，李鸿志. 电磁控制下的翼型绕流流场和升力. 中国科学, 2009,39(8):1141-1150."
+        ],
+        [
+          "[15] 陈耀慧，范宝春，周本谋，陈志华，张辉，李鸿志. 翼型绕流的电磁力控制. 力学学报, 2008,40(1): 121-127."
+        ],
+        [
+          "[16] 陈耀慧，范宝春，陈志华，周本谋. 翼型绕流电磁力控制的实验和数值研究. 物理学报, 2008,57(2): 648-653."
+        ],
+        [
+          "[17] 陈耀慧，范宝春，周本谋，张辉，李鸿志. 用电磁体积力的翼型绕流控制实验研究. 实验流体力学, 2007,21(1): 64-67."
+        ],
+        [
+          "[18] 陈耀慧，陈志华，范宝春，张辉，李鸿志. 低雷诺数翼型绕流的电磁力控制. 空气动力学学报, 2007,25: 91-95."
+        ],
+        [
+          "[19]薛大文，陈志华，孙晓晖，陈耀慧. 翼型绕流分离的微楔控制.工程力学，2014,31(8):217-222."
+        ],
+        [
+          "[20]薛大文，陈志华，孙晓晖，陈耀慧. 微型三角楔超声速绕流特性的研究. 工程力学. 2013,30(04):455-460."
+        ],
+        [
+          "[21] Dong X, Chen Y, Dong G & Liu Y. Study on wake structure characteristics of a slotted micro-ramp with large-eddy simulation. Fluid Dynamics Research, 49(3): 035507, 2017."
+        ],
+        [
+          "[22] 陈耀慧, 尹洪桥, 赵朋龙. 一种用于翼型绕流展向振荡电磁力减阻的自动控制装置的制作方法, 2019, (已授权)."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KImlmB!SRz5A1Mne5lSp!1RX!Jih0qlldUaACiVQY38W"
+}

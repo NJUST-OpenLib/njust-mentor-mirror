@@ -1,0 +1,283 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "钱建军",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "钱建军"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南南阳市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "csjqian@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "模式识别、计算机视觉、多模态感知与理解、以人为中心的视觉计算 热烈欢迎有志者报考本人的研究生！"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014年6月-至今 南京理工大学"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "入选国家级青年人才计划"
+        ],
+        [
+          "荣获2021年江苏省科学技术奖一等奖，排名第二"
+        ],
+        [
+          "荣获2017年江苏省科学技术奖一等奖，排名第四"
+        ],
+        [
+          "2021年获评江苏高校“青蓝工程”优秀青年骨干教师；"
+        ],
+        [
+          "2020年荣获校优秀研究生指导教师；"
+        ],
+        [
+          "2018年入选“香江学者计划”"
+        ],
+        [
+          "2016年荣获青年教师讲课竞赛二等奖；"
+        ],
+        [
+          "研究生竞赛获奖："
+        ],
+        [
+          "1）研究生李剑，2016年荣获“上海BOT大数据竞赛”亚军；"
+        ],
+        [
+          "2）研究生李剑，2017年1月荣获神州专车“无人驾驶深度学习挑战赛”冠军；"
+        ],
+        [
+          "3）研究生李剑，2017年9月荣获Udacity-DiDi无人驾驶全球挑战赛冠军；"
+        ],
+        [
+          "4）研究生陈佳鑫，在2017年11月国家自然基金委主办的“中国智能车未来挑战赛”复杂环境水平认知能力测试前方车距监测任务中获得第三名。"
+        ],
+        [
+          "5）研究生李剑的硕士学位论文《面向视觉感知的目标检测算法研究》被评为2020年度江苏省优秀专业学位硕士学位论文。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任IEEE TPAMI/TIP/TNNLS/TMM， Pattern Recognition，Neurocomputing，CVPR/ICCV/ECCV/AAAI 等多个会议及期刊的审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "先后主持国家自然科学基金项目3项，江苏省基础研究计划重点项目1项，参与国家自然科学基金重点项目等省部级课题多项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "selected papers （详见https://dblp.org/pid/03/3289.html）"
+        ],
+        [
+          "Journal papers："
+        ],
+        [
+          "1. Daoheng Li, Mengkai Yan, Jun Li, Jian Yang and Jianjun Qian.TDHF: Task-Driven Hierarchical Image Fusion Under Low-Light Conditions. IEEE Transactions on Circuits and Systems for Video Technology. 36(4): 4064-4077 (2026)"
+        ],
+        [
+          "2. Mengkai Yan, Jianjun Qian, Jindi Bao and Jian Yang. FeverMamba: Highlight Fever in Crowd via Mamba for Remote Fever Screening. IEEE Journal of Biomedical and Health Informatics. Volume: 30, Issue: 8, August, 2026"
+        ],
+        [
+          "3. Jindi Bao, Jianjun Qian, Mengkai Yan, Jian Yang. Context Effect Guided Multi-Source Awareness Framework for Dynamic Facial Expression Recognition. IEEE Trans. Affect. Comput. 17(3): 2893-2904 (2026)"
+        ],
+        [
+          "4. Mengkai Yan, Jianjun Qian, Hang Shao, Lei Luo and Jian Yang. Self-supervised Temperature Representation Learning for Fever Screening. IEEE Transactions on Cybernetics, 2025"
+        ],
+        [
+          "5. Jindi Bao, Jianjun Qian and Jian Yang, SVD-Guided Multimodal Feature Fusion for Emotion Recognition from Facial Videos, IEEE Transactions on Affective Computing, 2025"
+        ],
+        [
+          "6. Yimei Ma, Yangwei Dong, Jianjun Qian, Jian Yang. Cascading enhancement representation for face anti-spoofing. Pattern Recognit. Lett. 188: 53-59 (2025)"
+        ],
+        [
+          "7. Jiaxin Chen, Yuehui Han, Zhiqiang Yan, Jianjun Qian, Jun Li, Jian Yang. RagNet3D: Learning distinguishable representation for pooled grids in 3D object detection. Neurocomputing 635: 129841 (2025)"
+        ],
+        [
+          "8. Yan Huang, Jianjun Qian, Jun Li and Jian Yang. Robust Style Injection for Person Image Synthesis. CAAI Transactions on Intelligence Technology, 10(2): 402-414 (2025)"
+        ],
+        [
+          "9. Mengkai Yan, Jianjun Qian, Hang Shao, Lei Luo and Jian Yang. FeverNet: Enabling accurate and robust remote fever screening. Pattern Recognition, 156: 110755, 2024"
+        ],
+        [
+          "10. Yimei Ma, Jianjun Qian, Jun Li and Jian Yang. Dual Feature Disentanglement for Face Anti-Spoofing, Pattern Recognition, 155: 110656, 2024"
+        ],
+        [
+          "12. Chaoyu Zhao, Jianjun Qian, Shumin Zhu, Jin Xie and Jian Yang. Learning Robust Facial Representation from the view of Closeness and Diversity. International Journal of Computer Vision, 132(2): 410-427 (2024)"
+        ],
+        [
+          "13. Mengkai Yan, Jianjun Qian, Renke Wang, Shangbing Gao and Jian Yang*. Dynamic Group Difference Coding based on Thermal Infrared Face Image for Fever Screening. IEEE Transactions on Instrumentation & Measurement, 72: 1-13, 2023"
+        ],
+        [
+          "14. Jianjun Qian, Shumin Zhu, Chaoyu Zhao, Jian Yang and Wai Keung Wong. OTFace: Hard Samples Guided Optimal Transport Loss for Deep Face Representation. IEEE Transactions on Multimedia. 25: 1427-1438 (2023)"
+        ],
+        [
+          "Conference papers"
+        ],
+        [
+          "1.Hang Shao, Jianjun Qian, Jian Yang. PhysFVN: Illumination-Aware Visible-NIR Fusion for Remote Photoplethysmography via Vision-Language Model. ACMMM 2026（CCF A类会议）"
+        ],
+        [
+          "2.Daoheng Li, Jianjun Qian, Mengkai Yan, Jian Yang. Multi-View Structural Representations for Physically-Consistent TeX Generation. ACMMM 2026（CCF A类会议）"
+        ],
+        [
+          "3.Jinxia Xie, Jianjun Qian, Liangtao Shi, Lei Luo and Jian Yang. Gated KV-Cache-Based Progressive Fusion for RGB-T Tracking. ACMMM 2026（CCF A类会议）"
+        ],
+        [
+          "4.Jindi Bao, Jianjun Qian, Mengkai Yan, Jian Yang. Progressive Representation Learning for Multimodal Sentiment Analysis with Incomplete Modalities. ECCV 2026（CCF B类会议）"
+        ],
+        [
+          "6.Hang Yang, Le Hui, Jianjun Qian, Jin Xie, Jian Yang. GSRecon: Efficient Generalizable Gaussian Splatting for Surface Reconstruction from Sparse Views. IEEE/CVF International Conference on Computer Vision (ICCV). 2025: 25346-25356 （CCF A类会议）"
+        ],
+        [
+          "7.Yun Zhu, Le Hui, Hang Yang, Jianjun Qian, Jin Xie, Jian Yang. Learning Class Prototypes for Unified Sparse-Supervised 3D Object Detection. IEEE conference on Computer Vision and Pattern Recognition (CVPR). 2025: 9911-9920 （CCF A类会议）"
+        ],
+        [
+          "8.Hang Shao, Lei Luo, Jianjun Qian, Mengkai Yan, Shuo Chen, Jian Yang, Remote Photoplethysmography in Real-World and Extreme Lighting Scenarios, IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2025. （CCF A类会议）"
+        ],
+        [
+          "9.Yuzhen Li, Yuehui Han, Jianjun Qian and Jian Yang. Self-Supervised Vision Graph Neural Networks Based on Constrast Learning. ACM Multimedia 2025 （CCF A类会议）"
+        ],
+        [
+          "10.Junkai Fan, Jiangwei Weng, Kun Wang, Yijun Yang, Jianjun Qian, Jun Li, Jian Yang. Driving-Video Dehazing with Non-Aligned Regularization for Safety Assistance. CVPR 2024: 26109-26119 （CCF A类会议）"
+        ],
+        [
+          "11.Haijie Yang, Zhenyu Zhang, Hao Tang, Jianjun Qian, Jian Yang. ConsistentAvatar: Learning to Diffuse Fully Consistent Talking Head Avatar with Temporal Guidance. ACM Multimedia 2024: 3964-3973 （CCF A类会议）"
+        ],
+        [
+          "12.Yuehui Han, Can Xu, Rui Xu, Jianjun Qian, Jin Xie. Masked Motion Prediction with Semantic Contrast for Point Cloud Sequence Learning. ECCV (76) 2024: 414-431 （CCF B类会议）"
+        ],
+        [
+          "13.Fan Dai, Yun Zhu, Yaqi Shen, Jin Xie, Jianjun Qian. Dense Voxel Representation Network for Implicit Scene Completion. ICME 2024: 1-6 （CCF B类会议）"
+        ],
+        [
+          "14.Hang Shao, Lei Luo, Jianjun Qian, Wei Zhuo, Chuanfei Hu, Jian Yang. PCA Lab's Solution for RePSS 2024 by Vision-based Self-supervised Remote Heart Rate Sensing. RePSS@IJCAI 2024: 15-26 （CCF A类会议 竞赛）"
+        ],
+        [
+          "15.Wei Zhuo, Jianjun Qian, Hang Shao, Lei Luo, Jian Yang. Video-based Remote Blood Pressure Measurement Using Convolutional Networks and Random Forest. RePSS@IJCAI 2024: 40-50 （CCF A类会议 竞赛）"
+        ],
+        [
+          "16.Rui Xu, Le Hui, Yuehui Han, Jianjun Qian, Jin Xie. Transformer-based Point Cloud Generation Network. ACM Multimedia 2023. （CCF A类会议）"
+        ],
+        [
+          "17.Rui Xu, Le Hui, Yuehui Han, Jianjun Qian, Jin Xie. Scene Graph Masked Variational Autoencoders for 3D Scene Generation. ACM Multimedia 2023. （CCF A类会议）"
+        ],
+        [
+          "18.Jiayi Yuan, Haobo Jiang, Xiang Li, Jianjun Qian, Jun Li and Jian Yang. Recurrent Structure Attention Guidance for Depth Super-Resolution. AAAI, 2023. （CCF A类会议）"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "讲授课程"
+        ],
+        [
+          "本科生：《编译原理》、《模式识别技术》"
+        ],
+        [
+          "研究生： 《智能科学技术前沿》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前已指导（协助指导）研究生三十余名。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNylBmfb6I4F-XxCE8ufr!v8fpj3Idcdj0Io0xVtjS6c"
+}

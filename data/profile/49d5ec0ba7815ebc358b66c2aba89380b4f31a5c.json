@@ -1,0 +1,77 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "徐晨*",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "徐晨*"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年4月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国民主同盟盟员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "Email",
+          "value": "xuchenfd@fudan.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "复旦大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KHK4sgQmFrVoIE1zT!JkH-1cily2VNe1TOZhL3GCsQnO"
+}

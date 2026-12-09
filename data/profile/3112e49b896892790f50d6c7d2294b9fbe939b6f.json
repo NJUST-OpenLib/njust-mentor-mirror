@@ -1,0 +1,216 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "张莹",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张莹"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南南阳市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "ying.zhang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0807|动力工程及工程热物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "太阳能利用中的关键热物理问题和光谱学方法，主要应用包括： (1) 二氧化碳还原 (2) 甲烷干重整 (3) 分解水制氢、水处理"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.12 至今，南京理工大学能源与动力工程学院，副教授"
+        ],
+        [
+          "2019.07 ~ 2023.12，南京理工大学能源与动力工程学院，博士后，合作导师：李强教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015.02 ~ 2019.02，德国Friedrich Schiller University Jena，物理化学系，获自然科学博士学位"
+        ],
+        [
+          "2011.09 ~ 2014.07，中国人民大学，理学院，获理学硕士学位"
+        ],
+        [
+          "2007.09 ~ 2011.07，郑州大学，化学系，获理学学士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国工程热物理学会会员"
+        ],
+        [
+          "中国化学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[9] 国家自然科学基金重大科研仪器研制项目，2025.01-2029.12，参与，在研。"
+        ],
+        [
+          "[8] 国家自然科学基金面上项目，2025.01-2028.12，主持，在研。"
+        ],
+        [
+          "[7] 南京理工大学自主科研学科交叉培育专项（自然科学），2024.07-2026.07，主持，在研。"
+        ],
+        [
+          "[6] 南京理工大学能源与动力工程学院青年教师发展基金，2024.06-2026.06，主持，在研。"
+        ],
+        [
+          "[5] 国家重点研发计划，2021.12-2026.11，参与，在研。"
+        ],
+        [
+          "[4] 国家自然科学基金青年科学基金项目，2021.1-2023.12，主持，结题。"
+        ],
+        [
+          "[3] 中国博士后科学基金面上项目，2020.11-2022.07，主持，结题。"
+        ],
+        [
+          "[2] 江苏省自然科学基金青年基金项目，2020.07-2023.06，主持，结题。"
+        ],
+        [
+          "[1] 国家自然科学基金基础科学中心项目，2019.01-2023.12，参与，结题。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Cao M.†; Zhang Y.†*; Feng H; Liu M; Liu D.*; Li Q.*, Synergistic Plasmonic and Molecular Engineering of Carbon Nitride: Breaking Photocatalytic Trade-Offs for Efficient Noble-Metal-Free Solar CO2 Reduction, Adv. Funct. Mater. 2025, e19444."
+        ],
+        [
+          "Zhang Y.; Cao M.; Feng H.; Liu D.*; Li Q.*, Understanding and Tuning Charge Dynamics in Carbon Nitride/Cobalt(II) Complex Hybrids for Enhanced Photocatalytic CO 2 Reduction. ACS Catal 2023, 13 (17), 11376–11388."
+        ],
+        [
+          "Feng Q.†; Zhang Y.†; Feng H.; Liu D.*; Li Q.*, Photocatalytic Water Splitting in the Gap between Plasmonic Gold Nanoclusters. Physics of Fluids 2023, 35 (7), 073334."
+        ],
+        [
+          "Zhang Y.†; Ye C.†; Duan J.; Feng H.; Liu D.*; Li Q.*, Solar-Driven Carbon Dioxide Reduction: A Fair Evaluation of Photovoltaic-Biased Photoelectrocatalysis and Photovoltaic-Powered Electrocatalysis. Front Energy Res 2022, 10, 956444."
+        ],
+        [
+          "Feng Q.†; Zhang Y.†; Feng H.; Liu D.*; Li Q.*, Evidence of Direct Charge Transfer in Plasmon-Mediated Photocatalytic Water Splitting: A Time-Dependent Density Functional Theory Study. Physics of Fluids 2022, 34 (11), 113323."
+        ],
+        [
+          "Feng Q.; Liu D.; Zhang Y.*; Feng H.; Li Q*. Thermodynamic and First-Principles Assessments of Materials for Solar-Driven CO2 Splitting Using Two-Step Thermochemical Cycles. Journal of Inorganic Materials 2022, 37 (2), 223–229."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[3] 一种光热耦合与解耦可调的甲烷干重整多模反应系统，李强 王韵杰 刘东 张莹 冯浩，南京理工大学，CN202510859031.0。"
+        ],
+        [
+          "[2] 一种宽波段光催化反应的原位工况拉曼光谱测量系统及应用，张莹 冯清影 刘东 冯浩 李强，南京理工大学，CN202110544327.5。"
+        ],
+        [
+          "[1] 一种光催化原位拉曼光谱测量系统，张莹 陈鑫悦 刘东 冯浩 李强，南京理工大学，ZL202110544327.5。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程《储能技术概论》"
+        ],
+        [
+          "本研进阶课程《能源转换先进测量技术》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导及共同指导硕士生3名，协助指导博士生3名。"
+        ]
+      ]
+    }
+  ]
+}

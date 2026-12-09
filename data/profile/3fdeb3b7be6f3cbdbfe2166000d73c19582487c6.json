@@ -1,0 +1,284 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "孙中圣",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙中圣"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1978年8月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "billsun1978@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学机械工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080201|机械制造及其自动化"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "机电控制技术、气压传动技术、流体传动与控制等，主要包括 (1) 气动控制技术 (2 )机电一体化控制技术 (3) 软体机器人"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2007年09月—— 南京理工大学机械工程学院制造系；"
+        ],
+        [
+          "2013年12月——2014年12月 普渡大学 访问学者。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007年8月毕业于哈尔滨工业大学机械电子工程专业，获工学博士学位。"
+        ],
+        [
+          "2002年6月毕业于哈尔滨工业大学机械电子工程专业，获工学硕士学位。"
+        ],
+        [
+          "2000年6月毕业于哈尔滨工业大学机械制造及自动化专业，获学士学位。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1）江苏省六大人才高峰（B类），2011年"
+        ],
+        [
+          "2）南京理工大学“卓越计划”“紫金之星”，2010年"
+        ],
+        [
+          "3）江苏省高校“青蓝工程”优秀青年骨干教师计划，2010年"
+        ],
+        [
+          "4）南京理工大学科技工作先进个人，2014年"
+        ],
+        [
+          "5) 江苏省科技奖 二等奖(3) 三等奖(4)"
+        ],
+        [
+          "6) 2022年度江苏省普通高等学校优秀本专科毕业论文（设计）一等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1) 中国机械工程学会流体传动与控制分会第四届青年工作委员会委员;"
+        ],
+        [
+          "2）中国机械工程学会高级会员"
+        ],
+        [
+          "3) 国家自然科学基金同行评议专家;"
+        ],
+        [
+          "4)《东南大学学报》论文评审专家;"
+        ],
+        [
+          "5)《液压与气动》论文评审专家。"
+        ],
+        [
+          "6)《湖南大学学报》论文评审专家;"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主要从事气动及机电一体化控制技术的教学和科研工作，研究内容涉及机电液气控制技术、软体驱动器与康复技术、永磁涡流传动、气动伺服控制技术、气动力觉触觉再现技术等。 主持的项目有："
+        ],
+        [
+          "1.基于气溶胶理论的热膜气体流量传感器颗粒物沉积机理与实验研究(国家自然科学基金面上项目) (80万)"
+        ],
+        [
+          "2.气动伺服点焊焊枪控制技术及装置研究(江苏省六大人才高峰项目) (8万)"
+        ],
+        [
+          "3.基于生物力学的气动多触感动态再现技术研究（国家自然科学基金）(20万)"
+        ],
+        [
+          "4.双向力反馈数据手套的研究（博士点基金）；(3.6万)"
+        ],
+        [
+          "5.基于低摩擦气缸的柔性物体模拟(校自主科研计划)(3.5万)"
+        ],
+        [
+          "6.气动多触感再现技术研究（江苏省博士后基金）；(2万)"
+        ],
+        [
+          "7.低摩擦气缸的疲劳试验（国际合作课题）(20万)"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表科学研究论文20余篇，其中被SCI/EI收录8篇，"
+        ],
+        [
+          "ZhongshengSun, YangWang, ChangrongYuan. Influence of oil deposition on the measurement accuracy of a calorimetric flow sensor. Measurement, 2021,185: 110052 SCI"
+        ],
+        [
+          "袁昌荣,孙中圣,李小宁. 污染物对热膜式气体流量传感器精度的影响[J]. 中南大学学报（自然科学版）2020, 51(2):367-376"
+        ],
+        [
+          "Zhongsheng Sun, Yongxi Shen, Changrong Yuan, Xiaoning Li. Influence of contamination on measurement accuracy of the calorimetric air flow sensor. Measurement, 2019,145: 108-117 SCI"
+        ],
+        [
+          "Zhong-sheng Sun, Zhong-hua Guo, Wei Tang. Design of wearable hand rehabilitation glove with soft hoop-reinforced pneumatic actuator. Journal of Central South University, 2019, 26, (1):106–119 SCI"
+        ],
+        [
+          "Changrong Yuan, Zhongsheng Sun, Xiaoning Li. Mechanism and Modeling of Contaminant Accumulation on Hot-Film Air Flow Sensor. Mathematical Problems in Engineering, 2019, 2019: 1-15 SCI"
+        ],
+        [
+          "孙中圣，沈政，李小宁. 气力式油雾器雾化性能影响因素试验研究. 中南大学学报(自然科学版). 2018, 49(3):600-605"
+        ],
+        [
+          "Wei TANG, Zhongsheng SUN, Xiaoning LI, Zhonghua GUO, Yan TENG. Design of Wearable Pneumatic Hand Rehabilitation Device. The 10th JFPS International Symposium on Fluid Power, JFPS2017."
+        ],
+        [
+          "Yongxi Shen, Zhongsheng Sun, Changrong Yuan, Xiaoning Li. Simulation about contamination influence of calorimetric flow sensor on measurement accuracy. the 8th IEEE International Conference on Cybernetics and Intelligent Systems (CIS) and the 8th IEEE International Conference on Robotics, Automation and Mechatronics(RAM)，ningbo，2017.11.19-2017.11.21"
+        ],
+        [
+          "孙中圣;周丽萍;王向东;黄忠念.筒式永磁调速器的磁场分析与特性研究 中国机械工程2015 Vol. 26 (13): 1742-1747"
+        ],
+        [
+          "柏宗春,李小宁,孙中圣,常亮.内嵌阻尼器的摆动伺服气缸. 解放军理工大学学报. 2014, 15(4):361-367"
+        ],
+        [
+          "Zhongsheng Sun, Jin Dai. Study on control technology of pneumatic servo spot welding gun. Applied Mechanics and Materials. 2014, 529:564-568"
+        ],
+        [
+          "孙中圣，寇良朋，李小宁. 气动多点载荷下手指触觉动态感知机理研究. 南京理工大学学报，2014, 38(1): 94-99"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "作为申请发明专利5项,已获授权3项"
+        ],
+        [
+          "孙中圣;唐威;郭钟华. 一种可穿戴式加箍型气动充气弯曲柔性驱动器 ZL201710359281.3"
+        ],
+        [
+          "孙中圣；杨栋；郭钟华 一种双向运动气动柔性驱动器及其工作方法 ZL201910737865.9"
+        ],
+        [
+          "孙中圣, 王成龙. 一种针对永磁涡流调速器的不对中量调节方法 ZL202010138117.1"
+        ],
+        [
+          "李小宁;孙中圣;马杰;郭钟华. 粉料气力输送盖板阀卸料装置 ZL201611196277.1"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科教学：液压与气压传动 机械制造基础、毕业设计和毕业实习等"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士研究生，已毕业15人，在读6人。已毕业学生就业去向包括航天八院、熊猫电子、南京晨光、北方兵器、自然资源部第二海洋研究所等单位"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "科研团队为南京理工大学机械工程学院SMC南京技术中心，与研究和开发气动元件及系统的著名跨国公司、世界500强企业——日本SMC株式会社筑波技术中心建立了长期的技术合作关系，始终把握智能制造以及流体控制技术领域的技术发展前沿。该技术中心在新型气动节能技术、智能制造中的气动控制技术、软体机器人等方面进行了大量的科学研究工作。同时，承担过多项国家自然科学基金、江苏省自然科学基金、教育部博士点基金、国家部委预研重点项目、江苏省科技攻关项目、国际合作项目等研究课题多项，具有扎实的研究基础和丰富的技术积累。"
+        ],
+        [
+          "如果你动手能力强，认真负责、肯钻研，欢迎加入我们，有充分的实验条件提供。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEXUGbyqEulV8fMPHm3jGM8mCtScYX2DdnmKqpnG3pTx"
+}

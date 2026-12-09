@@ -1,0 +1,139 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "刘月君",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘月君"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1994年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南杞县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liuyuejun@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫200号；江苏省江阴市福星路8号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要研究方向：后量子密码学、密码工程、数据安全与隐私计算等。 欢迎对相关研究方向感兴趣的同学与我联系（e-mail: liuyuejun@njust.edu.cn），请提供个人简历。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024/04 – 至今 南京理工大学网络空间安全学院，副教授"
+        ],
+        [
+          "2021/07 – 2024/03 南京理工大学网络空间安全学院，紫金博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014/09 – 2021/06 中国科学院大学，网络空间安全专业，工学博士"
+        ],
+        [
+          "2010/09 – 2014/06 厦门大学，计算机科学与技术专业，工学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2022年入选江苏省卓越博士后计划"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Google Scholar: https://scholar.google.com/citations?view_op=list_works&hl=zh-CN&user=HhSx4J4AAAAJ"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "密码科技与数据安全创新团队 (CODE)"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOaNZc2Ps1USwOEQBcaJMXMrPPVJVSvaIPfgNe9bsv-5"
+}

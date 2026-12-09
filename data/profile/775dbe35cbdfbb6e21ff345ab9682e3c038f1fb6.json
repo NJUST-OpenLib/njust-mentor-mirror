@@ -1,0 +1,407 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "张静",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张静"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1980年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "内蒙古乌兰浩特市"
+        },
+        {
+          "label": "民 族",
+          "value": "蒙古族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国农工民主党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "院长"
+        },
+        {
+          "label": "Email",
+          "value": "jingzhang_dicp@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学新能源学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省无锡市江阴市临港经济开发区福星路8号"
+        },
+        {
+          "label": "单位电话",
+          "value": "0510-82182577"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "太阳能光/光电催化，环境催化，先进能源材料，光谱表征，工业废水/气处理"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0807|动力工程及工程热物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021-至今 南京理工大学 新能源学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2001.09-2007.03 中国科学院大连化学物理研究所 硕博连读 物理化学专业"
+        ],
+        [
+          "2010-2012 美国西北大学（Northwestern University） 催化研究中心 博士后"
+        ],
+        [
+          "2019 澳大利亚昆士兰大学（University of Queensland），访问学者"
+        ],
+        [
+          "2019 法国里尔大学（Lille University），访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2010年 辽宁省自然科学一等奖"
+        ],
+        [
+          "2011年 国家自然科学二等奖"
+        ],
+        [
+          "2012年 15届国际催化会议“青年科学家奖”（Young Scientist Award）"
+        ],
+        [
+          "2012年 中国催化新秀奖"
+        ],
+        [
+          "2014年 辽宁省科技进步三等奖"
+        ],
+        [
+          "2015年 辽宁特聘教授"
+        ],
+        [
+          "2017年 辽宁省科技进步二等奖"
+        ],
+        [
+          "2019年 国务院政府特殊津贴专家"
+        ],
+        [
+          "2020年 国家级高层次青年人才"
+        ],
+        [
+          "2021年 辽宁省专利二等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《催化学报》青年编委"
+        ],
+        [
+          "《Chemical Synthesis》青年编委"
+        ],
+        [
+          "辽宁省化工学会太阳能光催化专委会 主任委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金 面上项目"
+        ],
+        [
+          "2. 国家级青年人才计划项目"
+        ],
+        [
+          "3. 中央引导地方基金"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. 通讯作者，Operando NMR probing the direct role of vacancy-trapped hydroxyl species in CO2 electroreduction. Appl. Catal. B: Environ. 2026, 399:127303. (IF=19.7)"
+        ],
+        [
+          "2. 通讯作者，Stabilizing NiFe layered double hydroxide with Au nanoparticles enables durable alkaline oxygen evolution. J. Mater. Chem. A 2026, 14: 33409-33417. (IF=9.2)"
+        ],
+        [
+          "3. 通讯作者，Engineering Asymmetric Cu0/Cu+ Interfaces for Record-Efficiency Ammonia Electrosynthesis From Dilute Nitrate in Neutral Media. Small 2026, 74094.(IF=11.8)"
+        ],
+        [
+          "4. 通讯作者，Synergizing Surface Frustrated Lewis Pairs with Ru Nanoheaters for Sacrificial-Agent-Free Photocatalytic CO2 Reduction. ACS Catal. 2026, 16 (11): 10523-10532.(IF=13.6)"
+        ],
+        [
+          "5. 通讯作者，Lattice Expansion Triggers an N?End Adsorption Pathway for Electrocatalytic Nitrate Reduction to Ammonia. ACS Nano 2026, 20(5): 4419-4427.(IF=16.1)"
+        ],
+        [
+          "6. 通讯作者，Core Shell {001}-TiO2@APF Heterojunction Photocatalysts for Enhanced Water Treatment Performance. Chem. Eur. J. 2025, 0: e03212.(IF=3.7)"
+        ],
+        [
+          "7. 通讯作者，Heterophase Junction Effect on Photogenerated Charge Separation in Photocatalysis and Photoelectrocatalysis. Acc. Chem. Res. 2025, 58: 787-798.(IF=17.7)"
+        ],
+        [
+          "8. 通讯作者，H-incorporated PdRu Electrocatalyst for Water Splitting under Alkaline Condition. Chin. J. Catal. 2025, 79: 91-99.(IF=17.7)"
+        ],
+        [
+          "9. 通讯作者，Modulating Water of Crystallization on Tungsten Oxide Photocatalyst to Realize Hydrogen Production. Cell Rep. Phys. Sci. 2025, 6: 102804.(IF=6.9)"
+        ],
+        [
+          "10. 通讯作者，Surface Modification of Hollow Structure TiO2 Nanospheres for Enhanced Photocatalytic Hydrogen Evolution. Nanomaterials 2023, 13: 926.(IF=5.4)"
+        ],
+        [
+          "11. 通讯作者，Construction of Charge Transfer Chain in Bi12TiO20-Bi4Ti3O12/α-Bi2O3 Composites to Accelerate Photogenerated Charge Separation. Nano Res. 2023, 16 (3): 3730-3740.(IF=10.2)"
+        ],
+        [
+          "12. 通讯作者，Continuous Charge Transport in Carbon Nitride Modulated by Interfacial Chemical Bond and Homophase Junction to Boost Photocatalytic Hydrogen Production. Chem. Eur. J. 2022, 28 (66): e202202007.(IF=5.0)"
+        ],
+        [
+          "13. 通讯作者，Unraveling the lattice matching effect in surface phase junctions for interfacial charge separation. J. Phys. Chem. C 2021, 125(26): 14188-14194. (IF=4.126，内封面文章)"
+        ],
+        [
+          "14. 通讯作者，Internal field engineering of WO3 by ion channel migration with enhanced photocatalytic oxygen evolution ability. J. Mater. Chem. A 2021, 9(3): 1678-1691. (IF=12.732)"
+        ],
+        [
+          "15. 通讯作者，Constructing of triple sequential junction for efficient separation of photogenerated charges in photocatalysis. Chem. Commun. 2020, 56: 197-200. (IF=6.164，封面文章，被“RSC英国皇家化学会”报道)"
+        ],
+        [
+          "16. 通讯作者， Determining roles of in-situ measured surface potentials of phase controlled synthesized MnO2 nanostructures for superficial adsorption. Appl. Surf. Sci. 2020, 513: 145752-145759. (IF=6.707)"
+        ],
+        [
+          "17. 通讯作者，Self-templated constructing of heterophase junction into hierarchical porous structure of semiconductors for promoting photogenerated charge separation. ChemCatChem, 2020, 12: 1212-1219. (IF=5.686，被“Wiley Advanced Science News中国”报道)"
+        ],
+        [
+          "18. 通讯作者，Homophase junction for promoting spatial charge separation in photocatalytic water splitting. ACS Catal. 2019, 9: 3242-3252. (IF=13.084，热点论文，被“研之成理”报道)"
+        ],
+        [
+          "19. 通讯作者，Boosting photocatalytic water splitting by tuning built-in electric field at phase junction. J. Mater. Chem. A 2019, 7: 10264-10272. (IF=12.732，封底文章)"
+        ],
+        [
+          "20. 通讯作者，In-situ fabrication of atomic charge transferring path for constructing heterojunctionLi photocatalysts with hierarchical structure. Appl. Catal. B-Environ. 2019, 248: 459-465. (IF=19.503)"
+        ],
+        [
+          "21. 通讯作者，Graphene dispersed Bi2WO6 nanosheets with promoted interfacial charge separation for visible light photocatalysis. ChemCatChem 2019, 11: 5487-5494. (IF=5.686)"
+        ],
+        [
+          "22. 通讯作者，Formation of yolk-shell structured NiO nanospheres with enhanced lithium storage capacity. Mater. Chem. Front. 2019, 3: 1619-1625. (IF=6.482)"
+        ],
+        [
+          "23. 通讯作者，Boosting the photocatalytic oxidative desulfurization of dibenzothiophene by decoration of MWO4 (M=Cu, Zn, Ni) on WO3. J. Environ. Chem. Eng. 2019, 7: 102809-102818. (IF=5.909)"
+        ],
+        [
+          "24. 通讯作者， K2SO4-assisted hexagonal/monoclinic WO3 phase junction for efficient photocatalytic degradation of RhB. ACS Appl. Energy Mater. 2018, 1: 2067-2077. (IF=6.024)"
+        ],
+        [
+          "25. 通讯作者， Enhanced performance of direct Z-scheme CuS-WO3 system towards photocatalytic decomposition of organic pollutants under visible light. Appl. Surf. Sci. 2017, 425: 788-795. (IF=6.707)"
+        ],
+        [
+          "26. 第一作者， A combined experimental and computational study of the mechanism of fructose dehydration to 5-hydroxymethylfurfural in dimethylsulfoxide using Amberlyst 70, PO43-/niobic acid, or sulfuric acid catalysts. Appl. Catal. B-Environ. 2016, 181: 874-887. (IF=19.503)"
+        ],
+        [
+          "27. 通讯作者， Fabrication of a monoclinic/hexagonal junction in WO3 and its enhanced photocatalytic degradation of rhodamine B. Chinese J. Catal. 2016, 37: 349-358. (IF=8.271，封面文章)"
+        ],
+        [
+          "28. 通讯作者， Controllable synthesis of α-Bi2O3 and γ-Bi2O3 with high photocatalytic activity by α-Bi2O3→γ-Bi2O3→α-Bi2O3 transformation in a facile precipitation method. J. Alloy. Compd. 2016, 689: 787-799. (IF=5.316)"
+        ],
+        [
+          "29. 通讯作者， Photocatalytic degradation of rhodamine B on anatase, rutile, and brookite TiO2. Chinese J. Catal. 2011, 32: 983-991. (IF=8.271，高倍引文章)"
+        ],
+        [
+          "30. 第一作者， Importance of the relationship between surface phases and photocatalytic activityof TiO2. Angew. Chem. Int. Edit. 2008, 47: 1766-1769. (IF=15.336，高倍引文章，全球ESI化学领域中最优秀的1%，被“美国科技周刊”报道)"
+        ],
+        [
+          "31. 第一作者，UV Raman spectroscopic study on TiO2. I. phase transformation at the surface and in the bulk. J. Phys. Chem. B 2006, 110: 927-935. (IF=4.126，高倍引文章，全球ESI化学领域中最优秀的1%)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1. Jing Zhang, Qian Xu, Zhaochi Feng, Can Li*. Chapter 6 in book “Environmentally benign photocatalysts applications of titanium oxide-based materials”. Editors: Masakazu Anpo, Prashant V. Kamat, Springer, 2010."
+        ],
+        [
+          "2.太阳能转换与存储原理及应用，中国科学出版社，2025，978-7-0308-1085-4.(入选教育部战略新兴领域“十四五”高等教育教材体系建设 )"
+        ],
+        [
+          "3.碳中和背景下的工业烟气治理与资源化利用，北京理工大学出版社，2024，978-7-5763-4589-6."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权发明专利："
+        ],
+        [
+          "1.张静等，一种电解水产氢催化剂及其制备方法和应用。专利号：ZL202411578681.X"
+        ],
+        [
+          "2.张静等，一种光催化剂及其制备方法和应用。专利号：ZL202310896673.9"
+        ],
+        [
+          "3.张静等，一种光催化剂及其制备方法和应用。专利号：ZL202311463932.5"
+        ],
+        [
+          "4.张静等，一种具有复合结构cS-hS/h CdS光催化剂及其制备方法和应用。专利号：ZL202311264614.6"
+        ],
+        [
+          "5.张静等，一种具有光生电荷传递链的复合光催化剂及其制备方法和应用。专利号：ZL202210692067.0"
+        ],
+        [
+          "6.张静等，一种铋氧化物及其制备方法和应用。专利号：ZL202210131301.2"
+        ],
+        [
+          "7.张静等，一种空心球光催化剂及其制备方法和应用。专利号：ZL202010489670.X"
+        ],
+        [
+          "8.张静等，一种具有高效异相结的氧化钨光催化剂及其制备方法和应用。专利号：ZL202110353962.5"
+        ],
+        [
+          "9.张静等，一种具有电荷传递链的非金属光催化剂及其制备方法和应用。专利号：ZL202110353982.2"
+        ],
+        [
+          "10.张静等，一种氧化钨水合物异相结光催化剂及其制备方法和应用。专利号：ZL201910733985.1"
+        ],
+        [
+          "11.张静等，一种光催化剂及其制备方法和应用。专利号：ZL202010883983.3"
+        ],
+        [
+          "12.张静等，一种光催化剂及其制备方法和应用。专利号：ZL202010884530.2"
+        ],
+        [
+          "13.张静等，一种光催化剂及其制备方法和应用。专利号：ZL201910588295.1"
+        ],
+        [
+          "14.张静等，一种具有三元异质结结构的光催化剂及其制备方法和应用。专利号：ZL 201910089114.0"
+        ],
+        [
+          "15.张静等，一种同相结光催化剂及其制备方法和应用。专利号：ZL 201910136110.3"
+        ],
+        [
+          "16.张静等，一种钛酸铋/氧化铋光催化剂及其制备方法和应用。专利号：ZL 2018 1 0698372. 4"
+        ],
+        [
+          "17.张静等，一种调变单斜相/六方相异相结三氧化钨光催化剂中六方相含量的方法。专利号：ZL 2017 1 0680461. 1"
+        ],
+        [
+          "18.张静等，一种稳定g-Bi2O3光催化剂的制备方法。专利号：ZL 2017 1 0032457. 4"
+        ],
+        [
+          "19. 张静等，一种原位合成CuS/WO3异质结光催化剂的制备方法。专利号：ZL 2016 1 0365033. 5"
+        ],
+        [
+          "20.张静等，一种在高温下稳定Bi2O2CO3的方法。专利号： ZL 2016 1 0447269. 3"
+        ],
+        [
+          "21.张静等，一种g晶相氧化铋(g-Bi2O3)光催化剂的低温制备方法。 专利号：ZL 2015 1 0150931. 4"
+        ],
+        [
+          "22.张静等，硫化铜/氧化钛异质结光催化剂的低温制备方法。专利号：ZL 2014 1 0687424. X"
+        ],
+        [
+          "23.张静等，一种有效分解甲醛的纳米级涂料添加剂及其应用。专利号： ZL 2008 1 0230388. 9"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "讲授《物理化学》，《无机化学》，《太阳能光电技术》，《无机非金属材料科学基础》，《硅酸盐岩相学》，《专业英语》等课程。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士研究生共计50余人，获辽宁省优秀硕士学位论文，学业奖学金等30余人次。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAwBSRkfvZ9WeOCE3t3KIAUtL95WxIA!gXaKA-JTIu3I"
+}

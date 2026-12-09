@@ -1,0 +1,450 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "张文超",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张文超"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "书记"
+        },
+        {
+          "label": "Email",
+          "value": "zhangwenchao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84316631"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、先进火工品（半导体桥芯片、智能点火起爆系统等） 2、纳米材料制备及应用 3、3D打印技术及在换能器件的应用 4、石墨烯制备及应用"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、消防工程"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省第六期“333高层次人才培养工程”第二层次培养对象（2022）"
+        ],
+        [
+          "the 1st prize in the poster competition of Fraunhofer ICT（Karlsruhe, Germany, 2017），"
+        ],
+        [
+          "2015-16年度校优秀党支部书记（2017），"
+        ],
+        [
+          "江苏省青蓝工程优秀青年骨干教师（2016），"
+        ],
+        [
+          "校安全生产工作先进个人（2015），"
+        ],
+        [
+          "南京市自然科学优秀学术论文（2015），"
+        ],
+        [
+          "含能材料与钝感弹药技术研讨会优秀论文（2014）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省颗粒学会理事，南京民用爆炸物品安全管理协会会长，江苏省高校安全科学与工程类专业联盟理事会理事，《火工品》期刊第五届编辑委员会委员，《含能材料》期刊第九届编辑委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表文章60余篇，其中SCI收录40余篇，EI收录8篇。申请发明专利30余项，已授权10余项。"
+        ],
+        [
+          "部分一作或通讯论文如下："
+        ],
+        [
+          "序号",
+          "第一作者",
+          "排名",
+          "论文、论著名称",
+          "年份",
+          "发表刊物或出版社名称",
+          "收录情况",
+          "IF"
+        ],
+        [
+          "27",
+          "俞春培",
+          "2（通讯）",
+          "A safe and efficient liquid-solid synthesis for copper azide films with excellent electrostatic stability",
+          "2019",
+          "Nano energy",
+          "SCI",
+          "15.548"
+        ],
+        [
+          "26",
+          "俞春培",
+          "2（通讯）",
+          "The super-hydrophobic thermite film of the Co3O4/Al core/shell nanowires for an underwater ignition with a favorable aging-resistance",
+          "2018",
+          "Chemical Engineering Journal",
+          "SCI",
+          "6.216"
+        ],
+        [
+          "25",
+          "郑子龙",
+          "2（通讯）",
+          "Integration of the 3DOM Al/Co3O4 nanothermite film with a semiconductor bridge to realize a highoutput micro-energetic igniter",
+          "2018",
+          "RSC Advances",
+          "SCI",
+          "3.289"
+        ],
+        [
+          "24",
+          "俞春培",
+          "2（通讯）",
+          "Shape-controlled syntheses of Co3O4 nanowires arrays with excellent catalytic performances upon ammonium perchlorate decomposition",
+          "2018",
+          "Materials Research Bulletin",
+          "SCI",
+          "2.446"
+        ],
+        [
+          "23",
+          "刘威",
+          "俞春培",
+          "3（通讯）",
+          "Design and fabrication of energetic metal–organic framework [Cu(ntz)]n films with high energydensity and stability",
+          "2017",
+          "Dalton Transactions",
+          "SCI",
+          "4.029"
+        ],
+        [
+          "22",
+          "王嘉鑫",
+          "2（通讯）",
+          "Enhanced thermal decomposition properties of ammonium perchlorate through addition of 3DOM core-shell Fe2O3/Co3O4 composite",
+          "2017",
+          "Journal of Alloys and Compounds",
+          "SCI",
+          "3.133"
+        ],
+        [
+          "21",
+          "俞春培",
+          "2（通讯）",
+          "3D ordered macroporous NiO/Al nanothermite film with significantly improved higher heat output, lower ignition temperature and less gas production",
+          "2016",
+          "Materials and Design",
+          "SCI",
+          "3.997"
+        ],
+        [
+          "20",
+          "郑国强",
+          "2（通讯）",
+          "Three-dimensionally Ordered Macroporous Structure Enabled Nanothermite Membrane of Mn2O3/Al",
+          "2016",
+          "Scientific Reports",
+          "SCI",
+          "5.228"
+        ],
+        [
+          "19",
+          "史黎明",
+          "2（通讯）",
+          "A high energy output and low onset temperature nanothermite based on three-dimensional ordered macroporous nano-NiFe2O4",
+          "2016",
+          "RSC Advances",
+          "SCI",
+          "3.289"
+        ],
+        [
+          "18",
+          "王军",
+          "2（通讯）",
+          "Novel approach to preparation of organic energetic film for microelectromechanical systems and microactuator applications",
+          "2014",
+          "ACS Applied Materials & Interfaces",
+          "SCI",
+          "7.145"
+        ],
+        [
+          "17",
+          "张文超",
+          "1",
+          "Significantly Enhanced Energy Output from 3D Ordered Macroporous Structured Fe2O3/Al Nanothermite Film",
+          "2013",
+          "ACS Applied Materials & Interfaces",
+          "SCI",
+          "7.145"
+        ],
+        [
+          "16",
+          "张文超",
+          "1",
+          "Synthesis of nickel picrate energetic film in a 3D ordered silicon microchannel plate through an in-situ chemical reaction",
+          "2013",
+          "Journal of Materials Science",
+          "SCI",
+          "2.302"
+        ],
+        [
+          "15",
+          "张文超",
+          "1",
+          "An in situ chemical reaction approach to synthesize zinc picrate energetic thin film upon zinc oxide nanowires array",
+          "2012",
+          "Surface and Interface Analysis",
+          "SCI",
+          "1.018"
+        ],
+        [
+          "14",
+          "张文超",
+          "1",
+          "Research on Temperaure Variation of Bridgewire with Infrared Thermal Imaging",
+          "2012",
+          "Advanced Materials Research"
+        ],
+        [
+          "13",
+          "张文超",
+          "1",
+          "Measurement of the Electric Initiating Device Temperature Using Infrared Microscopic Thermographer",
+          "2012",
+          "Advanced Materials Research"
+        ],
+        [
+          "12",
+          "熊文慧",
+          "2（通讯）",
+          "多孔纳米CoFe2O4的制备及其对高氯酸铵的热分解催化性能",
+          "2016",
+          "物理化学学报",
+          "SCI",
+          "0.844"
+        ],
+        [
+          "11",
+          "郑国强",
+          "2（通讯）",
+          "模板法制备多孔核/壳结构的Fe2O3/Al纳米铝热薄膜",
+          "2015",
+          "无机材料学报",
+          "SCI、EI",
+          "0.551"
+        ],
+        [
+          "10",
+          "徐兴",
+          "2（通讯）",
+          "复合半导体桥的电爆特性",
+          "2015",
+          "含能材料",
+          "EI"
+        ],
+        [
+          "9",
+          "李静",
+          "2（通讯）",
+          "半导体桥芯片静电加固的研究",
+          "2015",
+          "火工品"
+        ],
+        [
+          "8",
+          "王军",
+          "2（通讯）",
+          "纳米铝热剂的研究进展",
+          "2014",
+          "火炸药学报（Chinese Journal of Explosive & Propellants）"
+        ],
+        [
+          "7",
+          "王述剑",
+          "3（通讯）",
+          "MEMS用含能薄膜研究现状及进展",
+          "2012",
+          "含能材料（Chinese Journal of Energetic Materials）",
+          "EI"
+        ],
+        [
+          "6",
+          "张文超",
+          "1",
+          "半导体桥生成等离子体温度的测量",
+          "2009",
+          "含能材料（Chinese Journal of Energetic Materials）",
+          "EI"
+        ],
+        [
+          "5",
+          "张文超",
+          "半导体桥的研究进展与发展趋势",
+          "2009",
+          "爆破器材（Explosive Materials）"
+        ],
+        [
+          "4",
+          "张文超",
+          "1",
+          "半导体桥电爆过程的能量转换测量与计算",
+          "2008",
+          "含能材料（Chinese Journal of Energetic Materials）",
+          "EI"
+        ],
+        [
+          "3",
+          "张文超",
+          "1",
+          "半导体桥等离子体温度的原子发射光谱法测量",
+          "2008",
+          "原子与分子物理学报（Journal of Atomic and Molecular Physics）"
+        ],
+        [
+          "2",
+          "张文超",
+          "1",
+          "热气溶胶灭火剂扑灭固体木垛火的实验研究",
+          "2005",
+          "火灾科学（Fire Safety Science）"
+        ],
+        [
+          "1",
+          "张文超",
+          "1",
+          "反应器对SQ灭火剂燃速的影响研究",
+          "2003",
+          "爆破器材（Explosive Mater ials）"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担了“含能材料安全技术”本科生、“复合材料学”研究生的课程，组织实施了含能材料前沿讲座、含能材料实验、火工烟火性能测试等多门本科、研究生的课程。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前在读博士研究生6名、硕士研究生6名（含1名外国留学生）。"
+        ],
+        [
+          "12年优秀毕业生（彭鸿铮）、13年校优秀论文（殷宝清）、14年国家奖学金（王军）、15年优秀毕业生（王军）、16年国家奖学金（熊文慧、俞春培）、17年国家奖学金（王嘉鑫）、18年国家奖学金（俞春培）、19年国家奖学金（胡斌）"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "叶家海，程鹤、俞春培"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMZicpINOp5tpyGFErswUcF1-tL5X45epPl17BgCrBor"
+}

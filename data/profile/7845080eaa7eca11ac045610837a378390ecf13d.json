@@ -1,0 +1,314 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "冯浩",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "冯浩"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "盐城"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "fenghao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号372栋能动学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0807|动力工程及工程热物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "能源转化与利用技术中的关键热物理问题，包括： 1. 太阳能光电化学利用与储存 2. 二氧化碳清洁转化与利用 3. 多相反应流传热传质 4. 微尺度传输与微反应器"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.06 ~ 至今，南京理工大学能源与动力工程学院，副教授"
+        ],
+        [
+          "2019.02 ~ 2023.06，南京理工大学能源与动力工程学院，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012.09 ~ 2018.06，重庆大学，动力工程及工程热物理，工学博士，导师：朱恂教授、陈蓉教授"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国工程热物理学会会员（2021~至今）"
+        ],
+        [
+          "中国可再生能源学会会员（2021~至今）"
+        ],
+        [
+          "江苏省工程热物理学会会员（2019年~至今）"
+        ],
+        [
+          "Micromachines, “Microreactor Chips: Design, Fabrication, and Cutting-Edge Applications”, Guest Editor"
+        ],
+        [
+          "Frontier in Fuels, “Advances in the Electrochemistry of Direct Liquid e-Fuel Cells”, Guest Editor"
+        ],
+        [
+          "1st International Conference on Mechanical System Dynamics 2022, “Modeling, computation, and software developments”, 分会场主席"
+        ],
+        [
+          "Chemical Engineering Journal, Journal of Power Sources, Journal of Cleaner Production等多个国内外学术期刊及学术会议审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "2022年"
+        ],
+        [
+          "12. Tong Shi, Dong Liu, Ning Liu, Ying Zhang, Hao Feng*, Qiang Li*. Triple-Phase Interface Engineered Hierarchical Porous Electrode for CO2 Electroreduction to Formate. Advanced Science, 2022, 9, 2204472. (IF=17.521, JCR一区TOP)"
+        ],
+        [
+          "11. Tong Shi, Hao Feng*, Dong Liu, Ying Zhang, Qiang Li*. High-performance microfluidic electrochemical reactor for efficient hydrogen evolution. Applied Energy, 2022, 325, 119887. (IF=11.446, JCR一区TOP)"
+        ],
+        [
+          "10. Lushan Ma, Ning Liu, Bingbao Mei, Kang Yang, Bingxin Liu, Kai Deng, Ying Zhang, Hao Feng, Dong Liu, Jingjing Duan*, Zheng Jiang, Hui Yang, Qiang Li*. In Situ-Activated Indium Nanoelectrocatalysts for Highly Active and Selective CO2 Electroreduction around the Thermodynamic Potential. ACS Catalysis, 2022, 12, 8601-8609. (IF=13.700, JCR一区TOP)"
+        ],
+        [
+          "9. Ying Zhang, Congling Ye, Jingjing Duan, Hao Feng, Dong Liu*, Qiang Li*. Solar-Driven Carbon Dioxide Reduction: A Fair Evaluation of Photovoltaic-Biased Photoelectrocatalysis and Photovoltaic-Powered Electrocatalysis. Frontiers in Energy Research, 2022, 10, 956444. (IF=3.858)"
+        ],
+        [
+          "8. Kai Deng, Ying Zhang(co-first), Hao Feng(co-first), Ning Liu, Lushan Ma, Jingjing Duan, Yongjie Wang, Dong Liu*, Qiang Li*. Efficient solar fuel production with a high-pressure CO2-captured liquid feed. Science Bulletin, 2022, 67(14), 1467-1476. (IF=20.577, JCR一区TOP)"
+        ],
+        [
+          "7. Hao Feng*, Jian Liu, Ying Zhang*, Dong Liu. Solar Energy Storage in an All-Vanadium Photoelectrochemical Cell: Structural Effect of Titania Nanocatalyst in Photoanode. Energies, 2022, 15(12), 4508. (IF=3.252)"
+        ],
+        [
+          "6. Hao Feng, Dong Liu, Ying Zhang, Xingyi Shi, Oladapo Christopher Esan, Qiang Li*, Rong Chen*, Liang An*. Advances and challenges in photoelectrochemical redox batteries for solar energy conversion and storage. Advanced Energy Materials, 2022, 12(24), 2200469. (封面论文, IF=29.698, JCR一区TOP)"
+        ],
+        [
+          "5. Hao Feng*, Rong Chen*. Residence time characteristics of Taylor reacting flow in a microchannel reactor during long-term operation. ACS Sustainable Chemistry & Engineering, 2022, 10, 4105-4113. (IF=9.224, JCR一区TOP)"
+        ],
+        [
+          "4. Ang Li*, Erjun Kan*, Shuangming Chen, Zhengwei Du, Xuan Liu, Tongyu Wang, Wenjin Zhu, Hailing Huo, Jingjing Ma, Dong Liu, Li Song*, Hao Feng, Markus Antonietti, Jinlong Gong*. Enabling high loading in single-atom catalysts on bare substrate with chemical scissors by saturating the anchoring sites. Small, 2022, 18(19), 202200073. (封面论文, IF=15.153, JCR一区TOP)"
+        ],
+        [
+          "3.Zikun Liang, Bo Ouyang, Tongyu Wang, Xuan Liu, Hailing Huo, Dong Liu, Hao Feng, Jingjing Ma, Kaiming Deng*, Ang Li*, Erjun Kan. Pt modified TiO2/NiO p-n junction with enhanced surface reaction and charge separation for efficient photocatalytic hydrogen evolution. International Journal of Hydrogen Energy, 2022, 47, 10868-10876. (IF=7.139, JCR二区TOP)"
+        ],
+        [
+          "2. Hao Feng*, Ying Zhang, Dong Liu*, Rong Chen. Residence time characteristic of Taylor reacting flow in a microchannel reactor. Chemical Engineering Science, 2022, 253, 117575. (IF=4.889, JCR二区TOP)"
+        ],
+        [
+          "1.Tong Shi, Dong Liu, Hao Feng*, Ying Zhang, Qiang Li*. Evolution of Triple-Phase interface for enhanced electrochemical CO2 reduction. Chemical Engineering Journal, 2022, 431, 134348. (IF=16.744, JCR一区TOP)"
+        ],
+        [
+          "2021年"
+        ],
+        [
+          "4. Tong Shi, Hao Feng*, Dong Liu, Ying Zhang, Qiang Li*. A microfluidic reactor for enhancing electrochemical water splitting. ICAE, Nov.29-Dec.5, 2021, Bangkok, Thailand."
+        ],
+        [
+          "3. Wenjing Xi, Hao Feng(co-first), Dong Liu*, Longfei Chen, Ying Zhang, Qiang Li*. Electrocatalytic generation and tuning of ultra-stable and ultra-dense nanometre bubbles: An in situ molecular dynamics study. Nanoscale, 2021, 13, 11242-11249. (IF=8.307, JCR二区TOP)"
+        ],
+        [
+          "2. Qingying Feng, Dong Liu, Ying Zhang*, Hao Feng, Qiang Li*. Thermodynamic and First-Principles Assessments of Materials for Solar-Driven CO2 Splitting Using Two-Step Thermochemical Cycles. Journal of Inorganic Materials, 2022, 37, 223-229. (IF=1.292)"
+        ],
+        [
+          "1. Kai Deng, Hao Feng(co-first), Dong Liu*, Longfei Chen, Ying Zhang, Qiang Li*. A high-pressure artificial photosynthetic device: pumping carbon dioxide as well as achieving selectivity. Journal of Materials Chemistry A, 2021, 9: 3961-3967. (封面论文, IF=14.511, JCR一区TOP)"
+        ],
+        [
+          "2020年"
+        ],
+        [
+          "4. Hailing Huo, Dong Liu, Hao Feng, Zhihong Tian, Xuan Liu, Ang Li*. Double-shelled Cu2O/MnOx mesoporous hollow structure for CO2 photoreduction with enhanced stability and activity. Nanoscale, 2020, 12: 13912-13917. (IF=8.307, JCR二区TOP)"
+        ],
+        [
+          "3. Yingying Lin, Hao Feng(co-first), Rong Chen*, Biao Zhang, Liang An*. One-dimensional TiO2 nanotube array photoanode for a microfluidic all-vanadium photoelectrochemical cell for solar energy storage. Catalysis Science & Technology, 2020, 10: 4352-4361. (IF=6.177, JCR二区)"
+        ],
+        [
+          "2. Hao Feng, Ming Chen, Rong Chen*, Xun Zhu, Qiang Liao, Dingding Ye, Biao Zhang, Liang An, Youxu Yu, Wei Zhang. Anion-Exchange Membrane Electrode Assembled Photoelectrochemical Cell with a Visible Light Responsive Photoanode for Simultaneously Treating Wastewater and Generating Electricity. Industrial & Engineering Chemistry Research, 2020, 59: 137-145. (IF=4.326)"
+        ],
+        [
+          "1. Gang Chen, Xun Zhu*, Rong Chen, Qiang Liao, Dingding Ye, Hao Feng, Jian Liu, Ming Liu. Structured Ni-B amorphous alloy catalysts on Ni foam for a gas-liquid-solid microreactor. Catalysis Science & Technology, 2020, 10: 1933-1940. (IF=6.177, JCR二区)"
+        ],
+        [
+          "2019年"
+        ],
+        [
+          "7. Yingying Lin, Hao Feng(co-first), Rong Chen*, Dingding Ye, Biao Zhang, Youxu Yu, Jinwang Li. A microfluidic all-vanadium photoelectrochemical cell with a full-spectrum-responsive Ti2O3 photoanode for efficient solar energy storage. Science China-Technological Science, 2019, 62(9): 1628-1635. (IF=3.903, JCR二区)"
+        ],
+        [
+          "6. Xun Zhu*, Hao Feng, Rong Chen*, Qiang Liao, et al. Core-shell structured Pd catalyst layer encapsulated by polydopamine for a gas-liquid-solid microreactor. Applied Surface Science, 2019, 487: 416-425. (IF=7.392, JCR一区TOP)"
+        ],
+        [
+          "5. Hao Feng, Xun Zhu*, Rong Chen*, Qiang Liao. Gas consumption characteristics determined by gas-liquid two-phase flow coupled with catalytic reaction in a gas-liquid-solid microreactor, International Journal of Heat and Mass Transfer, 2019, 135: 897-906. (IF=5.431, JCR二区TOP)"
+        ],
+        [
+          "4. Hao Feng, Xiaohong Jiao, Rong Chen*, Xun Zhu, Qiang Liao, Dingding Ye, Biao Zhang, Wei Zhang, A microfluidic all-vanadium photoelectrochemical cell with the N-doped TiO2 photoanode for enhancing the solar energy storage, Journal of Power Sources, 2019, 419: 162-170. (IF=9.794, JCR一区TOP)"
+        ],
+        [
+          "3. Hao Feng, Xun Zhu*, Rong Chen*, Qiang Liao, Dingding Ye, Biao Zhang, Jian Liu, Ming Liu, Gang Chen, Kun Wang, pH response of zwitterionic polydopamine layer to palladium deposition in the microchannel, Chemical Engineering Journal, 2019, 356: 282-291. (IF=16.744, JCR一区TOP)"
+        ],
+        [
+          "2. Hao Feng, Xun Zhu*, Biao Zhang*, Rong Chen, Qiang Liao, Dingding Ye, Jian Liu, Ming Liu, Gang Chen, Kun Wang, Visualization of two-phase reacting flow behavior in a gas-liquid-solid microreactor, Reaction Chemistry & Engineering, 2019, 4: 715-723. (IF=5.200)"
+        ],
+        [
+          "1. Long Jiao, Rong Chen*, Xun Zhu*, Qiang Liao*, Hong Wang, Liang An, Jie Zhu, Xuefeng He, Hao Feng. Highly flexible and ultraprecise manipulation of light-levitated femtoliter/picoliter droplets. Journal of Physical Chemistry Letters, 2019, 10: 1068-1077. (IF=6.888, JCR二区TOP)"
+        ],
+        [
+          "2019年以前"
+        ],
+        [
+          "9. Hao Feng, Xiaohong Jiao, Rong Chen*, Xun Zhu, Qiang Liao, Dingding Ye, Biao Zhang, A microfluidic all-vanadium photoelectrochemical cell with multi-nanostructured TiO2 photoanode, Journal of Power Sources, 2018, 404: 1-6. (IF=9.794, JCR一区TOP)"
+        ],
+        [
+          "8. Hao Feng, Biao Zhang*, Xun Zhu*, Rong Chen, Qiang Liao, Dingding Ye, Jian Liu, Ming Liu, Gang Chen, Kun Wang, Multilayered Pd nanocatalysts with nano-bulge structure in a microreactor for multiphase catalytic reaction, Chemical Engineering Research and Design, 2018, 138: 190-199. (IF=4.119)"
+        ],
+        [
+          "7. Rong Chen, Hao Feng, Xun Zhu*, Qiang Liao, Dingding Ye, Jian Liu, Ming Liu, Gang Chen, Kun Wang. Interaction of the Taylor flow behaviors and catalytic reaction inside a gas-liquid-solid microreactor under long-term operation, Chemical Engineering Science, 2018, 175: 175-184. (IF=4.889, JCR二区TOP)"
+        ],
+        [
+          "6. Jian Liu, Xun Zhu*, Qiang Liao, Rong Chen, Dingding Ye, Hao Feng, Ming Liu, Gang Chen. Layer-by-layer self-assembly of palladium nanocatalysts with polyelectrolytes grafted on the polydopamine functionalized gas-liquid-solid microreactor. Chemical Engineering Journal, 2018, 332: 174-182. (IF=16.744, JCR一区TOP)"
+        ],
+        [
+          "5. Xun Zhu*, Hao Feng, Rong Chen, Qiang Liao, Dingding Ye, Biao Zhang, Jian Liu, Ming Liu, Gang Chen. Experimental study on the durability of the polydopamine functionalized gas-liquid-solid microreactor for nitrobenzene hydrogenation, RSC Advances, 2018, 8(11): 5661-5669. (IF=4.036)"
+        ],
+        [
+          "4. Hao Feng, Xun Zhu*, Rong Chen, Qiang Liao, Jian Liu, Lin Li. High-performance gas-liquid-solid microreactor with polydopamine functionalized surface coated by Pd nanocatalyst for nitrobenzene hydrogenation. Chemical Engineering Journal, 2016, 306: 1017-1025. (ESI热点论文, IF=16.744, JCR一区TOP)"
+        ],
+        [
+          "3. Ming Liu, Xun Zhu*, Rong Chen, Qiang Liao, Hao Feng, Lin Li. Catalytic membrane microreactor with Pd/γ-Al2O3 coated PDMS film modified dopamine for hydrogenation of nitrobenzene. Chemical Engineering Journal, 2016, 301: 35-41. (IF=16.744, JCR一区TOP)"
+        ],
+        [
+          "2. Hao Feng, Jifeng Yan, Rong Chen, Xun Zhu*, Qiang Liao. Gas-Liquid Two Phase Flow and Performance Enhancement in Microreactor With Pin-fins Configuration. Journal of Engineering Thermophysics, 2016, 37(8): 1683-1689."
+        ],
+        [
+          "1. Hao Feng, Xun Zhu*, Rong Chen, Qiang Liao. Visualization study on two-phase flow behaviors in the gas-liquid-solid microreactor for hydrogenation of nitrobenzene. Proceedings of the ASME Fluids Engineering Division Summer Meeting, 2016, VOL 1B."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权专利"
+        ],
+        [
+          "8. 冯浩, 焦小红. 发明专利: 一种基于光热转化的集热-储热式输油管道加热系统. 专利号: ZL202110327445.0"
+        ],
+        [
+          "7. 冯浩, 冯清影, 刘东, 张莹, 李强. 发明专利: 一种用于氢氧燃料电池的阳极组件及氢氧燃料电池. 专利号: ZL202110373112.1"
+        ],
+        [
+          "6. 冯浩, 施桐, 刘东, 张莹, 李强. 发明专利: 一种基于微流控技术的微型电化学反应器. 专利号: ZL202110223816.0"
+        ],
+        [
+          "5. 冯浩, 刘丙鑫, 刘东, 张莹, 李强. 发明专利: 一种内置扰流结构催化膜式反应器. 专利号: ZL202110287184.4"
+        ],
+        [
+          "4. 冯浩, 奚文静, 刘东, 张莹, 李强. 实用新型专利: 一种基于光电-光热联用的液流电池储能系统. 专利号: ZL202120507259.0"
+        ],
+        [
+          "3. 刘东, 邓楷, 冯浩, 张莹, 李强. 发明专利: 一种高压光电催化还原二氧化碳实验装置. 专利号: ZL202011472600.X"
+        ],
+        [
+          "2. 陈蓉, 冯浩, 朱恂, 叶丁丁, 廖强, 王宏, 夏奡, 李俊. 发明专利: 微通道反应器内高稳定性催化层及其制备方法. 专利号: ZL201710301581.6"
+        ],
+        [
+          "1. 朱恂, 冯浩, 陈蓉, 黄云, 付乾, 张亮, 丁玉栋, 廖强, 王宏, 李俊, 叶丁丁. 发明专利: 微通道反应器内催化剂层的制备方法. 专利号: ZL201610023332.0"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程："
+        ],
+        [
+          "《计算传热学》、《认识实习》、《毕业实习》等"
+        ],
+        [
+          "研究生课程："
+        ],
+        [
+          "《计算传热学》、《热物理量测试技术》等"
+        ]
+      ]
+    }
+  ]
+}

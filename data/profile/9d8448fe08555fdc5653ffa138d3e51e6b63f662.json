@@ -1,0 +1,251 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "冯曰海",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "冯曰海"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东武城县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "fyh@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315776"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 焊接过程自动化检测与控制 2.先进焊接工艺与方法 3.机器人智能化焊接 4.电弧增材制造"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2006.3--至今 南京理工大学 材料科学与工程学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1995.9--1999.7 华东船舶工业学院 焊接工艺与设备 工学学士"
+        ],
+        [
+          "1999.9--2002.3 华东船舶工业学院 材料加工工程 工学硕士"
+        ],
+        [
+          "2002.3--2006.3 北京工业大学 机械电子工程专业 工学博士"
+        ],
+        [
+          "2014.6--2015.6 英国克兰菲尔德大学 访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国机械工程学会 高级会员"
+        ],
+        [
+          "中国机械工程学会 焊接协会青年工作委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "军委科技委“前沿创新”重大项目子课题“复杂结构XXX基础单元增材成形技术”；"
+        ],
+        [
+          "军品开发项目“XXX油箱智能化柔性焊接技术开发”"
+        ],
+        [
+          "工业信息化部:“厚大构件低耗高效自动焊接技术”"
+        ],
+        [
+          "工业信息化部:“国家科技重大专项--高效数控机床与基础制造装备项目”；"
+        ],
+        [
+          "工业信息化部:“国家科技重大专项--高效汽车换挡器关重件准柔性制造撑到装备”;"
+        ],
+        [
+          "江苏省科技厅工业支撑项目：“双面双弧智能化焊接机器人系统设计与制造技术”;"
+        ],
+        [
+          "江苏省科技厅工业支撑项目：\"船舶高效智能化机器人激光电弧复合焊接技术与装备\";"
+        ],
+        [
+          "江苏省科技厅成果转化项目：低应力无变形大型双丝智能化焊接装备研发与产业化"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "大厚度高氮钢多层多道等离子弧增材构件的组织与性能分析，材料导报，2020"
+        ],
+        [
+          "高强AL-Mg合金钨极氩弧双丝增材制造工艺与组织性能，焊接学报，2019"
+        ],
+        [
+          "碳钢双丝与单丝等离子弧增材制造成形及组织特征分析，焊接学报，2019"
+        ],
+        [
+          "The double-wire feed and plasma arc additive manufacturing process for deposition in Cr-Ni stainless steel，Journal of Materials Processing Tech. 2018"
+        ],
+        [
+          "The e Effects of Low Frequency on the Microstructure and Mechanical Properties of High-Strength Al-Mg Aluminum Alloys by Wire and Double-Pulsed Arc Additive Manufacturing 2018"
+        ],
+        [
+          "中厚板铝合金双面双TIG弧机器人自动焊接系统研究, 机械自动化，2017"
+        ],
+        [
+          "Molten Pool Behavior and Mechanical Properties of Pulsed Current Double-Sided Synchronization GTA Welded Fe-18Cr-17Mn-Ni-N,Journal of Materials Engineering and Performance, 2016"
+        ],
+        [
+          "Microstructure and mechanical properties of aluminium alloy 7A52 thickplates welded by robotic double-sided coaxial GTAW process, Materials Science & Engineering A,2016"
+        ],
+        [
+          "基于蓝夜4.0的数字化焊机同步PC监控系统，电焊机， 2015"
+        ],
+        [
+          "基于无线互联网的p-GMAW焊接参数采集与测试系统开发， 上海交通大学学报，2014"
+        ],
+        [
+          "基于蓝牙通信的焊接电源数字化控制系统， 电焊机，2014"
+        ],
+        [
+          "防锈铝/镀锌钢板异种金属冷金属过渡熔钎焊接头的组织与抗拉强度， 机械工程学报， 2013"
+        ],
+        [
+          "基于USB总线的单丝和双丝GMAW采集测试系统开发， 机械工程学报， 2012"
+        ],
+        [
+          "新型低飞溅高能量短路过渡波形控制技术， 焊接学报，2009"
+        ],
+        [
+          "高强合金钢中厚板双丝焊焊接接头组织性能， 焊接学报，2009"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "一种机器人等离子弧双冷填丝自动增材制造方法及装置，ZL201610994357.5"
+        ],
+        [
+          "一种利用丝材电弧熔化制备高强高硬不锈钢的方法，ZL2017 1 0998649.0"
+        ],
+        [
+          "用于丝材等离子弧增材制造的激光测距装置及测控方法，ZL201710022695.7"
+        ],
+        [
+          "一种碳钢结构件自压缩电弧增材制造方法，ZL201610399787.2"
+        ],
+        [
+          "一种双面双弧立焊熔深控制装置及其焊接方法，ZL201710022690.4"
+        ],
+        [
+          "一种钛-钢复合板全焊透焊接方法，CN201410020223.4"
+        ],
+        [
+          "冷填丝自动压缩电弧***精密全自动焊接装置，ZL200810077939.2"
+        ],
+        [
+          "预制***固定套与***对接环缝浅熔深微变形控制焊接工艺，ZL200810077938.8"
+        ],
+        [
+          "预制***弧形部异种材料低熔敷量焊接方法，ZL200810077937"
+        ],
+        [
+          "中大直径弹箭体超声C扫探头自适应装置，2013，ZL200910425553.9"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLIQdEw4wIC5lGw5MYKlyw1NCBv3aOOTUWvgFmTjf6fp"
+}

@@ -1,0 +1,322 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "季振东",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "季振东"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhendong_ji@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫大街200号自动化学院7036"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "长期从事大功率模块化电力电子变换技术在电力系统中的应用研究，包括电力电子变压器、新能源并网、电能质量监测与治理、柔性微电网。尤其聚焦于具有自主知识产权的中高压电力电子装备，在深入开展相关理论研究的同时，积极推进装备的开发与应用。目前，研制的10kV系列装备（电力电子变压器、混合配电变压器、静止无功发生器、高压变频器）已产品化或投入示范应用。每年招收3-5名硕士研究生，欢迎致力于以上方向的同学报考。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.07-至今， 南京理工大学，副研究员"
+        ],
+        [
+          "2019.06-2020.02，香港理工大学，访问学者"
+        ],
+        [
+          "2015.11-2021.06，南京理工大学，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2003.09-2007.07，东南大学，电气工程，本科"
+        ],
+        [
+          "2007.09-2015.01，东南大学，电气工程，硕博连读，导师：赵剑锋"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 江苏省科技进步三等奖，海工船舶/车辆再电气化高效能量转换、功率管理及其工业互联,2020年"
+        ],
+        [
+          "2. 南京市科技进步二等奖，模块化高压大容量电力电子高可靠协调控制关键技术及系列应用,2016年"
+        ],
+        [
+          "3. 全国电工电子基础课程实验教学案例设计竞赛二等奖，无刷直流电机控制电路设计,2017年"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省电机工程学会中低压直流专业委员会委员，参与多项IEC、国家标准的制定，担任中国电机工程学报、电力自动化设备、IEEE Transaction on Industrial Electronics、IET Power Electronics等国内外知名学术期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持项目三十余项，合作方包括：中国电力科学研究院、江苏省电力科学研究院、国网江苏省电力公司、南瑞继保、上海空间电源研究所、上海卫星工程研究所等。部分主持项目如下："
+        ],
+        [
+          "1. 多端口模块化直流固态变压器集成优化及功率协调控制研究，国家自然科学基金青年项目，主持"
+        ],
+        [
+          "2. 基于模块化多电平原理的多端口直流固态变压器及控制研究，江苏省自然科学基金青年项目，主持"
+        ],
+        [
+          "3. 基于模块化多电平的多端直流固态变压器关键技术研究，省重点实验室项目，主持"
+        ],
+        [
+          "4. 面向柔性直流配电网的模块化直流固态变压器控制研究，江苏省配电网智能技术与装备协同创新中心，主持"
+        ],
+        [
+          "5. 随机性电源建模仿真及异构互联环境下即插即用接入技术及耦合机理研究，民品横向科研项目，主持"
+        ],
+        [
+          "6. PL17充电机技术开发，民品横向科研项目，主持"
+        ],
+        [
+          "7. 同步调相机响应特性仿真模型开发，民品横向科研项目，主持"
+        ],
+        [
+          "8. 基于大规模绿电接入的港口混合供能系统优化运行研究，民品横向科研项目，主持"
+        ],
+        [
+          "9. 考虑规模化大功率电动汽车充放电接入的配电网多时间尺度智能运行调控技术研究，民品横向科研项目，主持"
+        ],
+        [
+          "10. 含ChaoJi充电的内河港区柔性资源聚合与优化运行研究及应用，民品横向科研项目，主持"
+        ],
+        [
+          "11. 高比例分布式新能源电网动态自适应低频减载技术 ，民品横向科研项目，主持"
+        ],
+        [
+          "12. 多元储能电站参与多场景应用的控制特征及效果评价功能完善服务 ，民品横向科研项目，主持"
+        ],
+        [
+          "13. 5MW离网制氢电源装置技术开发，民品横向科研项目，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表SCI/EI检索学术期刊论文50余篇，部分期刊论文："
+        ],
+        [
+          "(1) 季振东,刘俊彪,林今,等. 无储能型直流耦合光伏制氢系统容量优化及控制策略 [J/OL]. 电力系统自动化, 1-13[2025-11-04]. (EI);"
+        ],
+        [
+          "(2) Junbiao Liu, Zhendong Ji#, Ruomei Qi, Jin Lin, Jianhua Wang, Jianfeng Zhao, Cost-effective architecture and coordinated control strategy for off-grid photovoltaic hydrogen production system,Journal of Power Sources, 2025, 654. (SCIE);"
+        ],
+        [
+          "(3) 朱述超,季振东#,孙毅超,等. 宽电压增益和全功率范围的MMDCT子模块电容均压方法 [J]. 电力系统保护与控制, 2025, 53 (17): 134-144. (EI);"
+        ],
+        [
+          "(4) 季振东,荣亿君,刘卫龙,等. 星型级联H桥STATCOM在不平衡电网下的适应性提升研究 [J]. 电网技术, 2025, 49 (10): 4147-4155. (EI);"
+        ],
+        [
+          "(5) Zhendong Ji, Kangli Liu, Wei Liu, Yichao Sun, Dongye Li, Jianhua Wang, Xiaodan Wu, Jianfeng Zhao, Hybrid-Frequency Power Loop to Eliminate Negative-Sequence Current for Star-Connected Cascaded H-Bridge STATCOM, IET Power Electronics, 18(1). (SCIE);"
+        ],
+        [
+          "(6) 季振东,朱述超,孙毅超,等. 模块化多电平直流变压器电流振荡机理及抑制方法研究 [J]. 电网技术, 2025, 49 (09): 3798-3806. (EI);"
+        ],
+        [
+          "(7) 季振东,朱述超,许光强,等. 基于PRBS的中压直流系统宽频阻抗测量装置及其控制 [J]. 电力系统自动化, 2025, 49 (09): 199-207.(EI);"
+        ],
+        [
+          "(8) 季振东,王亚祥,李东野,等. 电力电子变压器参与配电网调压调频的应用研究 [J]. 太阳能学报, 2024, 45 (06): 182-190. (EI);"
+        ],
+        [
+          "(9) Zhendong Ji, Lei Hua, Jia Yao, Xiangfeng Sun, Research on control strategy of cascaded power electronic transformer based on capacitance minimization, Energy Reports, 2022, 8(S12) (SCIE);"
+        ],
+        [
+          "(10) Zhendong Ji, Jintao Zhang, Dongye Li, Yichao Sun, Jianhua Wang, Jianfeng Zhao, A pre-charging strategy based on composite frequency control for a modular multilevel DC transformer, Energy Reports, 2022, 8(S5) (SCIE);"
+        ],
+        [
+          "(11) Zhendong Ji, Rui Rao, Qiantong Wang, Dongye Li, Yichao Sun, Jianhua Wang, Jianfeng Zhao, Soft-starting scheme for a DC solid-state transformer based on a modular multilevel converter, Energy Reports, 2021, 7(S6) (SCIE);"
+        ],
+        [
+          "(12) Zhendong Ji, Qiantong Wang, Dongye Li, Yichao Sun, Fast DC-Bias Current Control of Dual Active Bridge Converters With Feedforward Compensation, IEEE Transactions on Circuits and Systems II: Express Briefs, 2020,67(11):2587-2591(SCIE)"
+        ],
+        [
+          "(13) Zhendong Ji, Wei Liu. Open-circuit fault detection for three-phase inverter based on backpropagation neural network, Neural Computing and Applications, 2019, 31(9): 4665–4674 (SCIE);"
+        ],
+        [
+          "(14) Zhendong Ji, Jianfeng Zhao, Yichao Sun, Xiaojun Yao, Ze’an Zhu, Fault-Tolerant control of cascaded H-Bridge converters using double zero-sequence voltage injection and DC voltage optimization, Journal of Power Electronics, 2014, 14(05):1-10 (SCIE);"
+        ],
+        [
+          "(15) Cheng Jin, Zhendong Ji, Kangli Liu, Wenzhe Chen, Jianfeng Zhao, A Region-Folding Electromagnetic Transient Simulation Approach for Large-Scale Power Electronics System, IEEE Transactions on Power Electronics, 2023,38(8):9755-9766(SCIE)"
+        ],
+        [
+          "(16) Cheng Jin, Kangli Liu, Jianfeng Zhao, Zhendong Ji, Wenzhe Chen, Multiarea Hybrid Equivalent for Power Electronics System,IEEE Transactions on Power Electronics, 2023,38(10):12331-12336(SCIE)"
+        ],
+        [
+          "(17) Dongye Li, Zhendong Ji, Jianfeng Zhao, Yichao Sun, Shuzheng Wang, Xijun Ni, Hierarchical voltage balancing method for MMC based on DCSM, IET Power Electronics, 2022, 15(14) (SCIE);"
+        ],
+        [
+          "(18) Dongye Li, Yichao Sun, Jianfeng Zhao, Zhendong Ji, Shengqi Zhang, Multi-module capacitor voltage measuring technique of modular multilevel converters based on sampling instant classification, Measurement, 2021, 186. (SCIE);"
+        ],
+        [
+          "(19) D. Lyu, Y. Sun, C. A. Teixeira, Z. Ji, J. Zhao, Q. Wang, A Modular Multilevel Dual Buck Inverter With Adjustable Discontinuous Modulation, IEEE Access, 2020,8: 31693-31709(SCIE)"
+        ],
+        [
+          "(20) Dongye Li, Zhendong Ji, Yichao Sun, Jianfeng Zhao, Chi Zhang, Four-port solid-state transformer based on hybrid MMC with enhanced dual half-bridge submodules, IET Power Electronics, 2020,13(12) (SCIE);"
+        ],
+        [
+          "(21) Dongye Li, Zhendong Ji, Yichao Sun, Jianfeng Zhao, Jiaxing Lei, Yue Yue, Improved hybrid modular multilevel converter with enhanced fault ride-through capability and fast pre-charging strategies, IET Power Electronics, 2019, 12(6) (SCIE);"
+        ],
+        [
+          "(22) Jianhua Wang, Shang Gao, Yichao Sun, Zhendong Ji,Lexiang Cheng, Lingyu Li, Wei Gu, Jianfeng Zhao, Single Phase Bidirectional H6 Rectifier/Inverter,IEEE Transactions on Power Electronics, 2019, 34(11): 10710-10719(SCIE)"
+        ],
+        [
+          "(23) Dongye Li, Yichao Sun, Shengqi Zhang, Zhendong Ji, Yue Yue, Jianfeng Zhao,Jun You,Master–slave structure-based capacitor voltage measuring technique for hybrid modular multilevel converters,2018, 11(14) (SCIE);"
+        ],
+        [
+          "(24) Jianhua Wang, Fangfang Luo, Zhendong Ji, Yichao Sun, Baojian Ji, Wei Gu, Jianfeng Zhao, An Improved Hybrid Modulation Method for the Single-Phase H6 Inverter With Reactive Power Compensation, IEEE Transactions on Power Electronics, 2018, 33(9): 7674-7683(SCIE);"
+        ],
+        [
+          "(25) Jianhua Wang, Fangfang Luo, Qing Duan, Zhendong Ji, Binshi Gu, Jun You, Wei Gu, Jianfeng Zhao, Power electronic transformer with adaptive PLL technique for voltage-disturbance ride through, Journal of Modern Power Systems and Clean Energy, 2018, 6(5)(SCIE);"
+        ],
+        [
+          "(26) 刘威,季振东,孙毅超,等. 基于双频功率回路的星形级联H桥STATCOM不平衡补偿研究 [J]. 中国电机工程学报, 2023, 43 (09): 3527-3538. (EI);"
+        ],
+        [
+          "(27) 季振东, 孙毅超, 金成, 王建华, 赵剑锋. 三角形级联固态变压器的多直流电压平衡控制, 电力自动化设备，2018, 38(9): 54-61(EI);"
+        ],
+        [
+          "(28) 孙毅超,季振东,李东野,等. 集中式多电平调制策略的状态机型脉冲分配器设计与实现 [J]. 中国电机工程学报, 2017, 37 (16): 4758-4768+4901. (EI);"
+        ],
+        [
+          "(29) 季振东，李东野，孙毅超，赵剑锋，黄云凯，一种三相级联型电力电子变压器及其控制策略研究，电机与控制学报，2016,(08):32-39+47 (EI);"
+        ],
+        [
+          "(30) 季振东，孙毅超，李东野，赵剑锋，黄允凯，星形和三角形连接的链式H桥STATCOM的不平衡补偿分析，高电压技术，2015，41(7):2435 ~ 2444 (EI);"
+        ],
+        [
+          "(31) 季振东，赵剑锋，孙毅超，姚晓君，朱泽安，零序和负序电压注入的级联型并网逆变器直流侧电压平衡控制，中国电机工程学报，2013，33(21)：9 ~ 17 (EI);"
+        ],
+        [
+          "(32) 季振东，赵剑锋，孙毅超，姚晓君，朱泽安，刘巍，三角形连接的链式H桥并网逆变器相间直流侧电压平衡控制，电工技术学报，2013，28(12)：191 ~ 198 (EI);"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "获得授权中国发明专利60余项、美国发明专利2项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：电气设备制造工艺"
+        ],
+        [
+          "研究生课程：电力电子技术在电力系统中的应用"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "截止2024年，已指导硕士研究生20名，毕业去向包括：上海卫星工程研究所、国网江苏公司、国网安徽公司、许继、华为、阳光电源等。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCvpYOS0JUBpIIv3gMm8Xedeqmw7gbb2svNkQh7Y2hSy"
+}

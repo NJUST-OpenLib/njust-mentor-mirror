@@ -1,0 +1,281 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "杨森",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨森"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1967年8月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yangsen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "材料学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080503|材料加工工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1）材料的晶界工程；2）材料的激光加工，包括先进涂层的制备和增材制造； 3)硬植入材料表面生物活性涂层的制备及其界面强化研究；4）铸造技术和凝固理论。"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1）1986.09-1990.07 华中理工大学（华中科技大学），铸造专业，本科生"
+        ],
+        [
+          "2）1990.09-1993.04 哈尔滨工业大学，铸造专业， 硕士研究生"
+        ],
+        [
+          "3）1996.09-2000.04 西北工业大学，材料加工工程专业，博士研究生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1）2002年日本学术振兴会外国人研究员（JSPS Fellow）"
+        ],
+        [
+          "2）2005年教育部“新世纪优秀人才支持计划”入选者"
+        ],
+        [
+          "3）2009年江苏省“333工程”第二批中青年科学技术带头人"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1）江苏省金属学会特种冶金及金属成形专委会副主任"
+        ],
+        [
+          "2）中国金属学会特板数智委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Multi-objective optimization and energy absorption mechanisms of bio-inspired lightweight sandwich structures based on Pareto representative solutions. Composite Structures. 2026, 394：120674"
+        ],
+        [
+          "Effect of Cr content on microstructure and mechanical properties of Fe-30Mn-10Al-2Ni-1.5C-0.5Ti-xCr low-density steels. Journal of Materials Science. 2026, 61:9332-9350"
+        ],
+        [
+          "The process optimization and wear resistance of dual-phase high-entropy alloy coating by laser cladding based on machine learning. Tribology International. 2025, 211:110907"
+        ],
+        [
+          "Effect of laser remelting on the microstructures and properties of NiCoCrAlY-based coatings prepared by high-speed air fuel supersonic flame (HVAF). Surface and Coatings Technology. 2024, 494:131511"
+        ],
+        [
+          "New insights into oxidation and creep characteristics of T91 heat-resistant steel in martensite and ferrite states. Corrosion Science. 2024, 240: 112487"
+        ],
+        [
+          "Enhancing mechanical property and corrosion resistance of Al0.3CoCrFeNi1.5 high entropy alloy via grain boundary engineering. Materials Characterization. 2024, 217: 114420"
+        ],
+        [
+          "Investigation on the correlation between grain boundary character distribution and precipitate behavior in T91 ferritic/martensitic steel. Materials Characterization. 2024, 212: 113960"
+        ],
+        [
+          "Experimental study and numerical simulation of the balling effect and melt flow dynamics during the process of laser cutting of bristles. Optics & Laser Technology. 2024, 179: 111391"
+        ],
+        [
+          "Special interlayer pause strategy for controlling grain morphology and tensile property anisotropy of TC11 alloys fabricated by laser melting deposition technology. Mater Sci and Eng. A. 2024, 896:146273"
+        ],
+        [
+          "Effect of alloy elements on corrosion resistance and soft magnetic property of the designed ferritic stainless steel. Applied Physics A. 2023, 129:612"
+        ],
+        [
+          "Microstructure and Properties of Mo-Si-B-Y2O3 Composite Coating on Nickel-based alloy by Laser Cladding. Optics & Laser Technology. 2023,164: 109473"
+        ],
+        [
+          "Ultralow lattice thermal conductivity and improved thermoelectric performance in Hf-free half-Heusler compound modulated by entropy engineering. Journal of Materials Chemistry A, 2023,11:8150-8161"
+        ],
+        [
+          "Effect of thermomechanical processing on microstructure characteristics of γ-TiAl-based alloy. Material Science and Technology. 2022, 38 (13): 977-986"
+        ],
+        [
+          "Significant enhancement in thermoelectric properties of half-Heusler compound TiNiSn by grain boundary engineering. Journal of Alloys and Compounds. 2022, 901, 163686"
+        ],
+        [
+          "Characterization of laser-powder interaction and particle transport phenomena during laser direct deposition of W-Cu composite. Additive Manufacturing. 2021, 37: 101722"
+        ],
+        [
+          "Effect of equal channel angular pressing as the pretreatment on microstructure and corrosion behavior of micro-arc oxidation (MAO) composite coating on biodegradable Mg-Zn-Ca alloy. Surface and Coatings Technology. 2020,395,125923"
+        ],
+        [
+          "The effect of rotation accelerated shot peening on mechanical property and antimicrobial activity of pure copper. Surface and Coatings Technology. 2020, 384, 125319"
+        ],
+        [
+          "Survey of grain boundary migration and thermal behavior in Ni at low homologous temperatures. Acta Mater. 2019,177:151-159"
+        ],
+        [
+          "High temperature wear resistance and thermal fatigue behavior of Stellite-6/WC coatings produced by laser cladding with Co-coated WC powder. International Journal of Refractory Metals & Hard Materials. 2019, 81: 63-70"
+        ],
+        [
+          "Microstructural evolution of the amorphous layers on Mg-Zn-Ca alloy during laser remelting process. Surface & Coatings Technology. 2019, 363:87-94"
+        ],
+        [
+          "Influence of current mode on microstructure and corrosion behavior of micro-arc oxidation (MAO) biodegradable Mg-Zn-Ca alloy in Hank's solution. Surface & Coatings Technology. 2019,358: 331-339"
+        ],
+        [
+          "Numerical study of the dynamics of the hole formation during drilling with combined ms and ns laser pulses. Optics and Laser Technology. 2019, 112:8–19"
+        ],
+        [
+          "Microstructure and properties of Cu/TiB2 wear resistance composite coating on H13 steel prepared by in-situ laser cladding. Optics and Laser Technology. 2018, 108: 480–486"
+        ],
+        [
+          "Effects of Deformation Mode and Strain Level on Grain Boundary Character Distribution of 304 Austenitic Stainless Steel. Metall and Mat Trans A. 2018, 49:2257-2268"
+        ],
+        [
+          "激光熔覆制备W-40wt.%Cu复合材料的组织形貌与工艺参数的相关性研究. 中国激光, 2018,45(04):0402005."
+        ],
+        [
+          "网状衬垫热障涂层的激光快速成型及抗热震性. 激光与光电子学进展, 2018,55(02):021412."
+        ],
+        [
+          "Effect of thermomechanical processing on grain boundary character distribution of Hastelloy X alloy. Materials Science and Engineering: A. 2016, 669, 95-102"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《金属材料高性能化原理和方法》，北京：科学出版社，2024.9 (第7章)"
+        ],
+        [
+          "《材料科学中的试验设计于分析》，北京：机械工业出版社，2012.1（第6章）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "一种轻量化汽车电池托盘及其短流程制造方法. 2022.3.10, 中国, ZL2022102409296"
+        ],
+        [
+          "基于扩展有限元的RPV管点蚀坑上裂纹扩展数值模拟方法. 2021.5.28, 中国, ZL202110589250.3"
+        ],
+        [
+          "一种激光立体成形惰性气氛保护箱. 2020.5.18, 中国, ZL202010420021.4"
+        ],
+        [
+          "一种提高工业纯铜耐腐蚀性能的方法. 2019.3.8, ZL201910174518.X"
+        ],
+        [
+          "一种光纤激光水下切割装置. 2017.8.31, 中国, ZL201721101062.7"
+        ],
+        [
+          "一种铜药型罩及其制备方法. 2015.7.16, 中国, ZL201510420640.2"
+        ],
+        [
+          "一种室温塑性优异的钛铝基合金制备方法. 2015.12.7, 中国, ZL201510891326.2"
+        ],
+        [
+          "一种激光水下切割喷嘴. 2017.8.31, 中国, ZL201721101061.2"
+        ],
+        [
+          "一种W?Cu药型罩的制备方法. 2015.7.16, 中国, ZL201510419955.5"
+        ],
+        [
+          "一种具有网状结构粘结层的热障涂层及其制备方法. 2014.8.18, 中国, ZL201410405273.4"
+        ],
+        [
+          "一种高强度叠层复合板制备方法. 2013.5.30, 中国, ZL201310210152.X"
+        ],
+        [
+          "一种快速原位改善材料表层耐腐蚀性能的方法. 2013.5.3, 中国, ZL201310164016.1"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "研究生课程：《材料表面改性技术》"
+        ],
+        [
+          "本科生课程：《教授授课式研讨课》《新生研讨课--神奇的激光》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "在读博士生5人，硕士生6人；已毕业博士生17人，硕士生71人。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-kSwKjGgFolSuc1tfZEA2vGJRi1nws59rtJG6BBr9A"
+}

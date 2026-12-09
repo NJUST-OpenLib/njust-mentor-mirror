@@ -1,0 +1,509 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陆星宇",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陆星宇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "靖江"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "ee_luxingyu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "单位电话",
+          "value": "+8615050526285"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "电子系统硬件与软件设计、SAR遥感成像/图像处理、雷达信号处理、雷达干扰与抗干扰"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2026-至今：南京理工大学电子工程系副主任"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国电子学会青年托举人才"
+        ],
+        [
+          "2026年度“星航计划\"优秀青年学者"
+        ],
+        [
+          "江苏省对外科技促进会智库人才"
+        ],
+        [
+          "2024/2026年度雷达学报“未来之星”报告人"
+        ],
+        [
+          "2022 WILEY TOP CITED PAPER AWARD"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《现代雷达》优秀青年编委"
+        ],
+        [
+          "《数据采集与处理》青年编委"
+        ],
+        [
+          "《南京理工大学学报》青年编委"
+        ],
+        [
+          "《Symmetry》期刊客座编辑"
+        ],
+        [
+          "国际电气与电子工程师协会（IEEE）会员，"
+        ],
+        [
+          "IEEE地球科学与遥感分会（GRSS）会员，"
+        ],
+        [
+          "中国电子学会会员"
+        ],
+        [
+          "国际顶刊 IEEE Transations on Signal Processing、IEEE Transations on Geoscience and Remote Sensing、IEEE Transations on Aerospace and Electronic Systems、IEEE Geoscience and Remote Sensing Letters、Electronics Letters 等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持：国家自然科学基金1项、中国博士后面上项目1项、纵向国家任务3项、中国航天科工集团高校联合基金1项、中电14所、陕西烽火集团企业项目2项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在雷达信号处理、遥感领域顶刊IEEE Transations on signal processing、IEEE Transactions on Geoscience and Remote Sensing、IEEE Trans. on AES. 等期刊上发表论文40余篇，按时间顺序列举如下："
+        ],
+        [
+          "2026年（截止至2026年6月）："
+        ],
+        [
+          "Zhou S, Lu X*, Hu G, Zhang Z, Yang J, Yang H, Tan K, Su W, Gu H. Single-Pass Localization of Periodic Pulse Interferers via Phase Evolution and Unambiguous Processing in SAR Satellite Systems [J]. IEEE Transactions on Geoscience and Remote Sensing, 2026."
+        ],
+        [
+          "Zhang Z, Lu X*, Yang J, Zhang H, Zhou S, Duan L, Yang H, Gu H. Harmonic-assisted TDOA localization method for saturation interference sources in SAR satellite systems [J]. IEEE Transactions on Geoscience and Remote Sensing, 2026, 64: 5203816."
+        ],
+        [
+          "Duan L, Lu X*, et al. Image-adaptive point spread response extraction and guided reconstruction for RFI suppression in SAR imagery. IEEE Transactions on Instrumentation and Measurement, 2026;"
+        ],
+        [
+          "Duan L, Lu X*, et.al, SFID: An Azimuthal Structure-Guided Robust and Adaptive Interference Detector for SAR Imagery [J]. IEEE Transactions on Geoscience and Remote Sensing, 2026;"
+        ],
+        [
+          "Zhang S, Lu X*, et al. Joint Design of Bandwidth-Constrained Waveform and Mismatched Filter for Integrated Detection and Jamming System. IEEE Transations on Aerospace and Electronic Systems, 2026.‌"
+        ],
+        [
+          "Du W, Bao X, Xu X, Lu X, Zhang R. Superpixel-based Visual Feature Enhancement for Compositional Zero-Shot Learning [J]. Information Processing & Management, 2026, 63(2 Part A): 104414."
+        ],
+        [
+          "段伦豪, 陆星宇, 谭珂, 刘宇双, 杨建超, 余静, 顾红. 精确饱和模型引导的SAR饱和干扰抑制方法[J]. 电子与信息学报, 2026."
+        ],
+        [
+          "Ge W, Tan K, Mao X, Lu X, Gu H. Multiframe super-resolution imaging of forward-looking radar based on sub-pixel displacement estimation [J]. Journal of Applied Remote Sensing, 2026, 20(1): 016507."
+        ],
+        [
+          "2025年："
+        ],
+        [
+          "S. Zhou, X. Lu, J. Yang, H. Yang et al., \"Localization of Ground-Based Periodic Pulse Interferers Using Time Difference of Arrival Estimation in SAR Satellite Systems,\" IEEE Transactions on Geoscience and Remote Sensing, 2025."
+        ],
+        [
+          "L.Duan, X. Lu, et.al, Saturated Interference in SAR: Theoretical Analysis and Suppression Solutions. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 2025"
+        ],
+        [
+          "Yang H , Lang P , He Y , X. Lu, et al.Lambda-1 Detector: Adaptive Interference Detection in Synthetic Aperture Radar Images[J]. IEEE Transactions on Geoscience and Remote Sensing, 2025"
+        ],
+        [
+          "张世源, 陆星宇, 严华斌, 杨建超, 谭珂, 顾红. 脉内与脉间多相调制的雷达干扰一体化波形设计[J]. 电子与信息学报, 2025, 47(11): 4331-4339."
+        ],
+        [
+          "Cao Z, Yang J, Sun W, Lu X, Tan K, Dai Z, Yu W, Gu H. Online Clutter Measurement Modeling for Surveillance Radar Tracking via Normalizing Flows [J]. IEEE Transactions on Instrumentation and Measurement, 2025, 74: 8514518."
+        ],
+        [
+          "Mao X, Tan K, Zhu W, Cao X, Lu X, Yang J, Dai Z, Yu W. Improved Harris Motion Estimation and Multi-Frame Super-Resolution Imaging Method for Forward-Looking Scanning Radar [C]. 2025 IEEE International Geoscience and Remote Sensing Symposium (IGARSS), 2025: 6861-6865."
+        ],
+        [
+          "Wang Z, Cao X, Lu X*, Yang J, Duan L, Mo P, Zhou S, Tan K, Dai Z. Parameter estimation of ground phase-coded radar interference sources based on SAR images [C]. 2025 IEEE International Geoscience and Remote Sensing Symposium (IGARSS), 2025: 8607-8611."
+        ],
+        [
+          "Zhang Y, Cao X, Tan K, Yang J, Lu X, Dai Z, Yu W. Swarm Targets Range Super-Resolution Based on an Improved Sparse Regularization Method [C]. 2025 IEEE International Geoscience and Remote Sensing Symposium (IGARSS), 2025: 8475-8479."
+        ],
+        [
+          "Tong G, Lu X*, Duan L, Yang J, Tan K, Gu H, Su W. Time-Frequency Feature-Based Notch Filtering for Suppressing Noise-Frequency Modulated Saturation Interference in SAR [C]. 2025 2nd International Conference on Electronic Engineering and Information Systems (EEISS), 2025: 1-6."
+        ],
+        [
+          "Tian Y, Zhang Q, Liu S, Wang Z, Gong Y, Duan L, Yang J, Lu X*. Design and Implementation of Digital Array Radar Signal Generation, Acquisition, and Processing Based on RFSoC [C]. 2025 2nd International Conference on Electronic Engineering and Information Systems (EEISS), 2025: 1-6."
+        ],
+        [
+          "2024年："
+        ],
+        [
+          "H. Yang, P. Lang, X. Lu, S. Chen, F. Xi, Z. Liu, and J. Yang, ‘Robust block subspace filtering for efficient removal of radio interference in synthetic aperture radar images’, IEEE Transactions on Geoscience and Remote Sensing, 2024."
+        ],
+        [
+          "R. Li, J. Yang, Z. Dai, X. Lu, K. Tan, and W. Su, 'High-Resolution and Robust One-Bit Direct-of-Arrival Estimation via Reweighted Atomic Norm Estimation', Sensors, vol. 24, no. 18, pp. 5936, 2024."
+        ],
+        [
+          "Z. Cao, B. Liu, J. Yang, K. Tan, Z. Dai, X. Lu, and H. Gu, 'Contrastive Transformer Network for Track Segment Association with Two-Stage Online Method', Remote Sensing, vol. 16, no. 18, pp. 3380, 2024."
+        ],
+        [
+          "H. Yan, S. Zhang, X. Lu, J. Yang, L. Duan, K. Tan, and H. Gu, ‘A Waveform Design for Integrated Radar and Jamming Based on Smart Modulation and Complementary Coding’, Remote Sensing, vol. 16, no. 15, pp. 2725, 2024."
+        ],
+        [
+          "S. Zhou, G. Hu, J. Wang, Q. Chen, J. Du, X. Lu, … and W. Su, ‘RFI Source Localization for SAR: Method and Experiment based on GaoFen-3’, In IGARSS 2024-2024 IEEE International Geoscience and Remote Sensing Symposium (pp. 7943-7947), July 2024."
+        ],
+        [
+          "L. Duan, X. Lu*, S. Zhou, J. Yang, K. Tan, Z. Dai, … and H. Gu, ‘A New Method of Noise Frequency Modulated Interference Suppression for SAR’, In IGARSS 2024-2024 IEEE International Geoscience and Remote Sensing Symposium, pp. 9152-9155, July 2024."
+        ],
+        [
+          "K. Tan, S. Zhou, X. Lu, J. Yang, H. Gu, and W. Su, ‘A Multi-Frame Super-Resolution Imaging Method for Forward-Looking Scanning Radar’, In IGARSS 2024-2024 IEEE International Geoscience and Remote Sensing Symposium, pp. 10554-10557, July 2024."
+        ],
+        [
+          "S. Zhang, X. Lu, K. Tan, H. Yan, J. Yang, Z. Dai, and H. Gu, ‘Co-Frequency Interference Suppression of Integrated Detection and Jamming System Based on 2D Sparse Recovery’, Remote Sensing, vol. 16, no. 13, pp. 2325, 2024."
+        ],
+        [
+          "G. Tong, X. Lu, J. Yang, W. Yu, H. Gu, and W. Su, ‘A Sparse Recovery Algorithm for Suppressing Multiple Linear Frequency Modulation Interference in the Synthetic Aperture Radar Image Domain’, Sensors, vol. 24, no. 10, pp. 3095, 2024."
+        ],
+        [
+          "B. Xu, X. Lu, H. Gu, and W. Su, ‘Tensor structure-based ground clutter suppression approaches for pulse doppler radar’, Remote Sensing Letters, vol. 15, no. 5, pp. 457–465, 2024."
+        ],
+        [
+          "2023年："
+        ],
+        [
+          "张世源, 陆星宇, 虞文超, 吴元江, 严华斌, 吴名, 顾红. 基于去斜滤波与稀疏恢复的探干一体化系统直达波抑制技术[J]. 信号处理, 2023, 39(2): 221-234."
+        ],
+        [
+          "K. Tan, S. Zhou, X. Lu, J. Yang, W. Su, and H. Gu, ‘Real Aperture Radar Super-Resolution Imaging for Sea Surface Monitoring Based on a Hybrid Model’, Sensors, vol. 23, no. 23, pp. 9609, 2023."
+        ],
+        [
+          "W. Yu, X. Lu, W. Su, H. Gu, and J. Yang, ‘Efficient Long-Time Coherent Integration and Detection Algorithm for Radar High-Speed Target Based on the Azimuth Resampling Technology’, IEEE Transactions on Aerospace and Electronic Systems, 2023."
+        ],
+        [
+          "S. Zhang, X. Lu, J. Yu, Z. Dai, W. Su, and H. Gu, ‘Clutter Suppression for Radar via Deep Joint Sparse Recovery Network’, IEEE Geoscience and Remote Sensing Letters, 2023."
+        ],
+        [
+          "K. Tan, S. Zhou, X. Lu, J. Yang, W. Su, and H. Gu, ‘Scanning Radar Super-Resolution Imaging for Sea Surface Target Based on a Novel Observation Model’, 2023 3rd International Conference on Electronic Information Engineering and Computer Science (EIECS), Changchun, China, 2023, pp. 1092-1095."
+        ],
+        [
+          "G. Tong, X. Lu, R. Li, Y. Wang, H. Gu, and W. Su, ‘Range-ambiguity suppression for SAR using joint sparse recovery’, Remote Sensing Letters, vol. 14, no. 9, pp. 914–924, 2023."
+        ],
+        [
+          "W. Yu, W. Su, H. Gu, J. Yang, and X. Lu, ‘Maneuvering target detection method based on Keystone transform and Radon local mapping sparse-modified Lv’s Distribution’, Signal, Image and Video Processing, vol. 17, no. 6, pp. 2771–2778, 2023."
+        ],
+        [
+          "X. Xu, X. Bao, X. Lu, R. Zhang, X. Chen, and G. Lu, ‘An end-to-end deep generative approach with meta-learning optimization for zero-shot object classification’, Information Processing & Management, vol. 60, issue 2, 2023."
+        ],
+        [
+          "2022年："
+        ],
+        [
+          "W. Li, X. Lu, A. Lu, H. Gu, and W. Su, ‘Poisson multi-Bernoulli mixture filters with coloured measurement noise’, IET Radar, Sonar & Navigation, vol. 16, no. 9, pp. 1554-1568, 2022."
+        ],
+        [
+          "X. Lu, C. Wang, X. Xu, H. Yang, S. Zhang, K. Tan, X. Bao, W. Su, and H. Gu, ‘Automatic RFI Identification for Sentinel-1 Based on Siamese-Type Deep CNN Using Repeat-Pass Images’, IEEE Transactions on Geoscience and Remote Sensing, vol. 60, pp. 1-16, 2022."
+        ],
+        [
+          "X. Lu, J. Yang, K. Tan, W. Su, and H. Gu, ‘Range-Doppler image reconstruction for collocated MIMO noise radar by sparse recovery’, Remote Sensing Letters, vol. 13, no. 3, pp. 279–289, 2022."
+        ],
+        [
+          "B. Xu, X. Lu, H. Gu, and W. Su, ‘A joint clutter suppression method based on robust principal component analysis and total variation denoising’, Electronics Letters, vol. 58, no. 5, pp. 213-215, 2022."
+        ],
+        [
+          "W. Yu, W. Su, H. Gu, J. Yang, and X. Lu, ‘Accurate modeling and coherent integration method for weak maneuvering target with oblique movement’, Journal of Applied Remote Sensing, vol. 16, no. 1, pp. 016510, 2022."
+        ],
+        [
+          "2021年："
+        ],
+        [
+          "X. Lu, J. Yang, W. Yu, W. Su, H. Gu, and T. S. Yeo, ‘Enhanced LRR-Based RFI Suppression for SAR Imaging Using the Common Sparsity of Range Profiles for Accurate Signal Recovery’, IEEE Transactions on Geoscience and Remote Sensing. 2021."
+        ],
+        [
+          "X. Lu, B. Xu, T. S. Yeo, W. Su, and H. Gu, ‘Co-Located MIMO Radar Target Detection in Cluttered and Noisy Environment Based on 2D Block Sparse Recovery’, IEEE Transactions on Signal Processing, 2021."
+        ],
+        [
+          "X. Hu, C. Ma, X. Lu, and T. S. Yeo, ‘Compressive Sensing SAR Imaging Algorithm for LFMCW Systems’, IEEE Transactions on Geoscience and Remote Sensing, 2021"
+        ],
+        [
+          "X. Lu, W. Yu, M. Xia, W. Su, and H. Gu, ‘Range-ambiguity suppression for noise radar in cluttered environment via sparse recovery’, Electronics Letters, 2021."
+        ],
+        [
+          "X. Lu, H. Gu, and W. Su, ‘Noise radar range doppler imaging via 2D generalized smoothed-l0’, Electronics Letters, 2021."
+        ],
+        [
+          "W. Yu, X. Lu, W. Su, H. Gu, and J. Yang, ‘Coherent integration and detection algorithm for hypersonic target based on modified pulse compression and Keystone transform’, Electronics Letters, vol. 57, no. 25, pp. 989–991, 2021."
+        ],
+        [
+          "J. Yang, X. Lu, Z. Dai, K. Tan, and W. Yu, ‘Autofocus Method for Sparse Aperture ISAR Based on L0 Norm and NLTV Regularization’, in 2021 IEEE International Geoscience and Remote Sensing Symposium IGARSS, 2021, pp. 5103–5106"
+        ],
+        [
+          "B. Xu, X. Lu, H. Gu, and W. Su, ‘A joint clutter suppression method based on robust principal component analysis and total variation denoising’, Electronics Letters, 2021."
+        ],
+        [
+          "K. Tan, J. Yang, X. Lu, W. Su, and H. Gu, ‘A Super-Resolution Imaging Method for Real-Aperture Scanning Radar Based on MRF Prior Model’, in 2021 IEEE International Geoscience and Remote Sensing Symposium IGARSS, 2021, pp. 5079–5082"
+        ],
+        [
+          "K. Tan, X. Lu, J. Yang, W. Su, and H. Gu, ‘A Novel Bayesian Super-Resolution Method for Radar Forward-Looking Imaging Based on Markov Random Field Model’, Remote Sensing, vol. 13, no. 20, p. 4115, 2021."
+        ],
+        [
+          "2020年："
+        ],
+        [
+          "Y. Zhao, M. Ritchie, X. Lu, W. Su, and H. Gu, ‘Non-continuous piecewise nonlinear frequency modulation pulse with variable sub-pulse duration in a MIMO SAR radar system’, Remote Sensing Letters, vol. 11, no. 3, pp. 283–292, 2020."
+        ],
+        [
+          "Y. Zhao, X. Lu, M. Ritchie, W. Su, and H. Gu, ‘Suppression of sidelobes in MIMO radar with distinctive piecewise non-linear frequency modulation sub-carrier’, International Journal of Remote Sensing, vol. 41, no. 1, pp. 353–372, 2020."
+        ],
+        [
+          "T. Zhang, K. Tan, X. Lu, W. Su, H. Gu, and C. Wang, ‘Clutter suppression and moving target indication using Deramp-STAP with Radon transform for multichannel HRWS SAR system’, in 2020 IEEE Radar Conference (RadarConf20), 2020, pp. 1–6."
+        ],
+        [
+          "W. Yu, W. Su, H. Gu, J. Yang, and X. Lu, ‘Weak maneuvering target detection in random pulse repetition interval radar’, Signal Processing, vol. 171, p. 107520, 2020."
+        ],
+        [
+          "W. Yu, W. Su, H. Gu, J. Yang, and X. Lu, ‘Coherent integration algorithm for random pulse repetition interval radar based on iterative adaptive approach’, Electronics Letters, vol. 56, no. 22, pp. 1208–1210, 2020."
+        ],
+        [
+          "J. Yang, X. Lu, W. Su, and H. Gu, ‘Multistatic inverse synthetic aperture radar imaging based on parametric block-sparse reconstruction’, Journal of Applied Remote Sensing, vol. 14, no. 2, p. 026501, 2020."
+        ],
+        [
+          "2019年："
+        ],
+        [
+          "Y. Zhao, X. Lu, J. Yang, H. Gu, and W. Su, ‘Waveform diversity design for an MIMO SAR system based on an OFDM chirp’, The Journal of Engineering, vol. 2019, no. 19, pp. 5626–5628, 2019."
+        ],
+        [
+          "W. Yu, W. Su, H. Gu, J. Yang, and X. Lu, ‘Fast implementation of ground maneuvering target focusing’, Digital Signal Processing, vol. 89, pp. 155–169, 2019."
+        ],
+        [
+          "W. Yu, W. Su, H. Gu, J. Yang, and X. Lu, ‘A fast non-searching algorithm for radar maneuvering target detection’, SN Applied Sciences, vol. 1, no. 10, pp. 1–9, 2019."
+        ],
+        [
+          "X. Lu, Y. Zhao, J. Yang, W. Su, H. Gu, and T. S. Yeo, ‘An efficient method for single-channel SAR target reconstruction under severe deceptive jamming’, IEEE Geoscience and Remote Sensing Letters, vol. 17, no. 2, pp. 237–241, 2019."
+        ],
+        [
+          "2018年："
+        ],
+        [
+          "Y. Zhao, X. Lu, J. Yang, W. Su, and H. Gu, ‘OFDM wavefroms designed with piecewise nonlinear frequency modulation pulse for MIMO radar’, International Journal of Remote Sensing, vol. 39, no. 23, pp. 8746–8765, 2018."
+        ],
+        [
+          "X. Lu, J. Yang, C. Ma, H. Gu, and W. Su, ‘Wide-band interference mitigation algorithm for SAR based on time-varying filtering and sparse recovery’, Electronics Letters, vol. 54, no. 3, pp. 165–167, 2018."
+        ],
+        [
+          "X. Lu et al., ‘Radio frequency interference suppression for SAR via block sparse Bayesian learning’, IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, vol. 11, no. 12, pp. 4835–4847, 2018."
+        ],
+        [
+          "2017年:"
+        ],
+        [
+          "X. Lu, W. Su, J. Yang, and H. Gu, ‘Efficient narrowband interference suppression method for synthetic aperture radar-based on variational mode decomposition’, Journal of Applied Remote Sensing, vol. 11, no. 4, p. 045011, 2017."
+        ],
+        [
+          "X. Lu, W. Su, J. Yang, Y. Zhao, C. Ma, and H. Gu, ‘A novel imaging method for random stepped frequency SAR with low SNR’, Remote Sensing Letters, vol. 8, no. 12, pp. 1190–1199, 2017."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《可编程逻辑器件与Verilog HDL语言》"
+        ],
+        [
+          "《数字信号处理系统设计》"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "2021~2026部分授权专利："
+        ],
+        [
+          "一种基于RFSOC的探干一体化信号产生、采集装置及方法"
+        ],
+        [
+          "基于时频特性的SAR噪声调频饱和干扰抑制方法"
+        ],
+        [
+          "基于脉间参数捷变的脉内步进LFM信号设计及抗间歇采样转发干扰处理方法"
+        ],
+        [
+          "基于FPGA和PCIe的光纤数据采集存储系统及方法"
+        ],
+        [
+          "一种基于集中式MIMO雷达的二维灵巧噪声干扰方法"
+        ],
+        [
+          "基于多核CPU的相控阵雷达软件化信号处理系统及方法"
+        ],
+        [
+          "基于时频滤波的探测干扰一体化直达波干扰抑制方法"
+        ],
+        [
+          "基于MRF的实孔径扫描雷达超分辨成像方法"
+        ],
+        [
+          "针对大型平面天线阵列系统的幅度和相位自动校准方法"
+        ],
+        [
+          "基于二维块稀疏恢复的虚拟孔径MIMO雷达目标探测方法"
+        ],
+        [
+          "一种高机动性目标的雷达检测与多维参数估计方法及系统"
+        ],
+        [
+          "一种线性与噪声复合调频雷达去斜回波的匹配滤波方法"
+        ],
+        [
+          "基于稀疏重构的雷达高速高机动目标检测方法及系统"
+        ],
+        [
+          "一种十字阵弹道测量雷达的波束调度及任务分配方法"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《FPGA系统设计与应用》本科课程任课教师"
+        ],
+        [
+          "《科技英语写作》本科课程任课教师"
+        ],
+        [
+          "《雷达通信对抗一体化》研究生课程任课教师"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导博士生获“优秀博士培养对象”"
+        ],
+        [
+          "指导多名硕士、博士生获国家奖学金；"
+        ],
+        [
+          "指导学生获全国研究生电子设计大赛三等奖；"
+        ],
+        [
+          "指导硕士生以1作身份在SCI 2区期刊Remote Sensing、遥感领域国际顶会IGARSS等高水平杂志、会议上发表论文；"
+        ],
+        [
+          "所指导的硕士生毕业后拿到华为、VIVO、微软、Intel、复旦微电子、寒武纪、小米、航天8院、中电38所、中电28所等企业OFFER。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "1、依托于噪声雷达科研团队，招收雷达信号处理、SAR图像处理、电子系统软硬件设计方向学生。"
+        ],
+        [
+          "2、课题组软硬件培养体系全面，项目经费充裕。学生可获得重点锻炼方向包括："
+        ],
+        [
+          "（1）算法设计：SAR遥感图像处理、雷达干扰与抗干扰等"
+        ],
+        [
+          "（2）软件编程：Python语言、C/C++语言、GPU并行编程、多核CPU并行编程、DSP设计、ARM设计"
+        ],
+        [
+          "（3）硬件设计：高速电路版原理图设计、PCB设计、FPGA/RFSOC设计"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN3lKNxACN-uiZFJdKEqwmo5VQOU24rzA4icxovRpwR1"
+}

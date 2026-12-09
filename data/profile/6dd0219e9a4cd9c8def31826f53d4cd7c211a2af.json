@@ -1,0 +1,265 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陈利平",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈利平"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "clp319@mail.njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315526-8004"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0837|安全科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "安全科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "（1）化学品热稳定性 （2）化学反应热失控"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2009.6至今 讲师、副教授、研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "（1）中国安全生产协会安全科技进步奖（排第一），一等奖，2023年。"
+        ],
+        [
+          "（2）中国职业安全健康协会科学技术奖（排第二），三等奖，2023年。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "（1）中国职业安全健康协会工业防毒专业委员会 委员"
+        ],
+        [
+          "（2）中国化学品安全协会 专家"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "从事危险物质热稳定性及化学反应热安全性方面的研究工作，承担国家自然科学基金委、国防等各类国家级和省部级纵向项目和企业横向项目。近五年到校经费1000万以上。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "题目",
+          "刊物名称/",
+          "出版单位",
+          "发表（出版）时间",
+          "备注（收录情况等）"
+        ],
+        [
+          "Effect of ethylbenzene proportion on thermal behavior in styrene polymerization: kinetics and the glass transition temperature",
+          "Journal of Thermal Analysis and Calorimetry",
+          "ISSN：1388-6150",
+          "2024年",
+          "SCIE(001195765600002)"
+        ],
+        [
+          "Effect of sample mass on the thermal decomposition of 2,4?DNT under sealed condition",
+          "Journal of Thermal Analysis and Calorimetry",
+          "ISSN：1388-6150",
+          "2024年",
+          "SCIE(001365165400001)"
+        ],
+        [
+          "Model identification and classification of autocatalytic decomposition kinetics",
+          "Journal of Thermal Analysis and Calorimetry",
+          "ISSN：1388-6150",
+          "2023年",
+          "SCI",
+          "（000964279800003）"
+        ],
+        [
+          "Thermal decomposition characteristics and runaway boundary conditions of HATO at adiabatic and high pressure situations",
+          "Process Safety and Environmental Protection",
+          "ISSN：0957-5820",
+          "2022年",
+          "SCI",
+          "(000869741900001)"
+        ],
+        [
+          "Adiabatic kinetics calculations considering pressure data",
+          "Process Safety and Environmental Protection",
+          "ISSN：0957-5820",
+          "2022年",
+          "SCI",
+          "(000740945800003)"
+        ],
+        [
+          "Effect of reaction type on TMRad, TD24 and other data obtained by adiabatic calorimetry",
+          "Journal of Thermal Analysis and Calorimetry",
+          "ISSN：1388-6150",
+          "2022年",
+          "SCI (000666845300001)"
+        ],
+        [
+          "Experimental research on multistep decomposition kinetics of ammonium perchlorate in the space?confined environment",
+          "Journal of Thermal Analysis and Calorimetry",
+          "ISSN：1388-6150",
+          "2022年",
+          "SCI (000790084800001)"
+        ],
+        [
+          "Thermal hazards of benzaldehyde oxime: Based on decomposition products and kinetics analysis by adiabatic calorimeter",
+          "Process Safety and Environmental Protection",
+          "ISSN：0957-5820",
+          "2021年",
+          "SCI (000691169300006)"
+        ],
+        [
+          "Kinetic Modeling of Liquid Phase RDX Thermal Decomposition Process and its Application in the Slow Cook-Off Test Prediction",
+          "Propellants, Explosives, Pyrotechnics",
+          "ISSN：0721-3115",
+          "2021年",
+          "SCI (000629390900001)"
+        ],
+        [
+          "Thermal risk analysis of benzoyl peroxide in the presence of phenol: Based on the experimental and simulation approach",
+          "Thermochimica Acta",
+          "ISSN：0040-6031",
+          "2019年",
+          "SCI (000493217700002)"
+        ],
+        [
+          "Thermal Behaviors and Their Correlations of Mg(BH4)2- Contained Explosives",
+          "Journal of Energetic Materials",
+          "ISSN： 0737-0652",
+          "2018年",
+          "SCI (000428817500008)"
+        ],
+        [
+          "Thermal behavior of benzoyl peroxide mixed with NaOH solution",
+          "Thermochimica Acta",
+          "ISSN：0040-6031",
+          "2018年",
+          "SCI (000452945500003)"
+        ],
+        [
+          "Evaluation of isothermal kinetics of the thermal decomposition of guanidine nitrate in constant volume",
+          "Journal of Energetic Materials",
+          "ISSN：1545-8822",
+          "2018年",
+          "SCI (000448065300005)"
+        ],
+        [
+          "Kinetics-based simulation approach to evaluate thermal hazards of benzaldehyde oxime by DSC tests",
+          "Thermochimica Acta",
+          "ISSN：0040-6031",
+          "2017年",
+          "SCI (000411780900038)"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "弗朗西斯 施特塞尔著. 陈网桦，何旭斌，陈利平，肖秋平，郭子超译. 化工工艺的热安全−风险评估与工艺设计 第2版. 北京：科学出版社. 2024"
+        ],
+        [
+          "陈网桦，陈利平，郭子超等编著。 化工过程热风险. 北京：化学工业出版社，2020"
+        ],
+        [
+          "弗朗西斯 施特塞尔著. 陈网桦，彭金华，陈利平译. 化工工艺的热安全−风险评估与工艺设计. 北京：科学出版社. 2009"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程《物质安全与化工过程安全》，研究生课程《热分析动力学及应用》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "平均每年指导两位硕士生，就业方向多为外企、大型国企、药企的安全分析、安全管理岗位。"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "江民",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "江民"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽怀宁"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jm_anhui@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "智能减振系统设计及其控制；智能悬架系统"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "起止时间",
+          "工作单位",
+          "职务"
+        ],
+        [
+          "2022/01-2024/01",
+          "南京理工大学",
+          "博士后"
+        ],
+        [
+          "2024/02-至今",
+          "南京理工大学",
+          "副研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "学历",
+          "起止时间",
+          "毕业学校",
+          "专业"
+        ],
+        [
+          "博士",
+          "2018/04-2022/01",
+          "南京理工大学",
+          "力学"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省333工程高层次人才（第三层次）"
+        ],
+        [
+          "江苏省青年科技人才托举工程"
+        ],
+        [
+          "2022年度江苏省卓越博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一作者共发表10篇论文；其中SCI收录7篇，国际会议2篇。代表性论文如下："
+        ],
+        [
+          "1.“Design and dynamic performance research of MR hydro-pneumatic spring based on multi-physics coupling model”, Nonlinear Dynamics, 2023, 111(9), 8191-8215, Jiang Min, Rui Xiaoting, Yang Fufeng, Zhu Wei, Zhu Hongtao, Han Wenjiao, IF=5.6, Citations=4."
+        ],
+        [
+          "2.“Control and experimental study of 6-DOF vibration isolation platform based on magnetorheological damper”, Mechatronics, 2022, 81, 102706, Jiang Min, Rui Xiaoting, Zhu Wei, Yang Fufeng, Gu Junjie, IF=3.3, Citations=6."
+        ],
+        [
+          "3.“Multi-objective optimization design for a magnetorheological damper”, Journal of Intelligent Material Systems and Structures, 2022, 33(1), 33-45, Jiang Min, Rui Xiaoting, Zhu Wei, Yang Fufeng, Zhang Yanni, IF=2.7, Citations=20."
+        ],
+        [
+          "4.“Design and control of helicopter main reducer vibration isolation platform with magnetorheological dampers”, International Journal of Mechanics and Materials in Design, 2021, 17(2), 345-366, Jiang Min, Rui Xiaoting, Zhu Wei, Yang Fufeng, Zhang Yanni, IF=3.7, Citations=15."
+        ],
+        [
+          "5.“Optimal design of 6-DOF vibration isolation platform based on transfer matrix method for multibody systems”, Acta Mechanica Sinica, 2020, 37(1), 127-137, Jiang Min, Rui Xiaoting, Zhu Wei, Yang Fufeng, Zhang Yanni, IF=3.5, Citations=22."
+        ],
+        [
+          "6.“Parameter sensitivity analysis and optimum model of the magnetorheological damper’s Bouc–Wen mode”, Journal of Vibration and Control, 2020, 27(19-20), 2291-2302, Jiang Min, Rui Xiaoting, Zhu Wei, Yang Fufeng, Zhu Hongtao, Jiang Rilang, IF=2.8, Citations=16."
+        ],
+        [
+          "7.“Modeling and control of magnetorheological 6-DOF stewart platform based on multibody systems transfer matrix method”, Smart Materials and Structures, 2020, 29(3), 035029, Jiang Min, Rui Xiaoting, Zhu Wei, Yang Fufeng, Zhang Jianshu, IF=4.1, Citations=24."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 一种******油气悬挂装置(发明专利), 申请号: 202218110344.3"
+        ],
+        [
+          "2. 一种**系统******系统(发明专利).专利号: ZL202018000750.5"
+        ],
+        [
+          "3. 一种***磁流变阻尼器(发明专利).专利号: ZL 201918000517.4"
+        ],
+        [
+          "4. 一种磁流变******座椅(发明专利).申请号: 201818006756.6"
+        ],
+        [
+          "5. 电流变阻尼器(发明专利,).专利号: 201610748306.4"
+        ],
+        [
+          "6. 适于电流变阻尼器的阻尼调节装置(发明专利).专利号: 201610742854.6"
+        ],
+        [
+          "7. 汽车悬架系统(实用新型专利).专利号: 201620968410.X"
+        ],
+        [
+          "8. 一种汽车再生制动系统(实用新型专利).专利号: 201520464572.5"
+        ],
+        [
+          "9. 一种电磁制动系统(实用新型专利).专利号: 201520560069.X"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "协助指导硕士研究生6名（毕业4名），博士研究生3名（在读）。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本人所在团队为南京理工大学发射动力学研究所，复杂多体系统动力学全国重点实验室。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLJc0W7cPogwHmS7zKGJOayiBoLqIglfJPERPbBV3!ly"
+}

@@ -1,0 +1,251 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "徐磊",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "徐磊"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽天长市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "leixu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://leixu-crypto.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0701|数学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "代数学与数据智能及应用（信息安全与应用密码学）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "南京理工大学 数学与统计学院 副教授 2022.01 - 至今"
+        ],
+        [
+          "南京理工大学 理学院 副教授 2020.9 - 2021.12"
+        ],
+        [
+          "香港城市大学 计算机系 博士后 2019.4 - 2020.9"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "• TPC Member: EAI Qshine 2020 - 16th EAI International Conference on Heterogeneous Networking for"
+        ],
+        [
+          "Quality, Reliability, Security and Robustness, Chengdu."
+        ],
+        [
+          "• TPC Member: 第二届国际区块链和移动应用学术会议(BlockApp 2020), 地点: 新加坡."
+        ],
+        [
+          "• 审稿人: IEEE TDSC,IEEE TIFS,IEEE TSC, ICAIS, IEEE Internet of Things Journal, Journal of Network and"
+        ],
+        [
+          "Computer, TrustCom20, 计算机学报审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 国家自然科学基金面上项目：***可搜索加密***研究，50万元，2026.01-2029.12，在研，主持；"
+        ],
+        [
+          "[2] 国家自然科学基金青年项目：***可搜索加密***研究，30万元，2023.01-2025.12，在研，主持；"
+        ],
+        [
+          "[3] 江苏省自然科学基金青年基金: ***安全理论的研究，20万元，2021.01-2024.06，已结题，主持；"
+        ],
+        [
+          "[4] 国家保密通信重点实验室基金：基于格基约化***研究，15万元，2023.10-2024.10，已结题，主持；"
+        ],
+        [
+          "[5] 南京理工大学自主科研基金：**隐私保护技术研究，10万元，2023.08-2025.08，已结题，主持；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊论文"
+        ],
+        [
+          "[TDSC'26] Xiaojun Zhang, Lei Xu*, Xingliang Yuan, Yifeng Zheng, Lin Mei, Chungen Xu. Forward and Backward Private Disjunctive Dynamic Searchable Symmetric Encryption with Leakage Suppression. IEEE Transactions on Dependable and Secure Computing, 2026 [CCF A 类期刊, SCI 2 区, IF 6.86] (Accepted)"
+        ],
+        [
+          "[TSC'26] Jinhui Li, Lei Xu, Xiaoning Liu, Xun Yi, Ibrahim Khalil. SENTRY: ACompliance-Check Service for Dynamic Searchable Encryption with Sanitized Authorization Query. IEEE Transactions on Service Computing. 2026. [CCF A类期刊，SCI 2区, IF 8.21](Accepted)"
+        ],
+        [
+          "[TIFS'26] Lei Xu, Yixuan He, Xingliang Yuan, Chungen Xu, Cong Wang. Sensitivity-aware Auditing Service for Differentially Private Databases. IEEE Transactions on Information Forensics and Security (TIFS), vol. 21, pp. 2017 - 2030, 2026. [CCF A 类，SCI 1 区, IF 7.17]"
+        ],
+        [
+          "[TDSC'26] Jianghua Liu, Jian Yang, Xiaoyu Xia, Cong Zuo, Lei Xu, Youyang Qu, Xinyi Huang. EA2-FL: An Efficient and Authentication-Aware Privacy-Preserving Protocol for Federated Learning With Client Dropout Tolerance. IEEE Transactions on Dependable and Secure Computing, 2026 (online). [CCF A 类期刊, SCI 2 区, IF 6.86]"
+        ],
+        [
+          "[TON'26] Peipei Jiang, Yihao Wu, Jianhao Cheng, Lei Xu, Shenglong Yao, Qian Wang, Cong WANG, Kui Ren. Scaling Metadata-private Messaging under Hardware Trust. IEEE Transactions on Networking (TON), vol. 34, pp. 1495 - 1510, 2026. [CCF A 类，IF 3.60]"
+        ],
+        [
+          "[TIFS'25] Pan Zhang, Lei Xu*, Chungen Xu, Lin Mei, Yiting Liu. RDCBA-FEL: Robust Defense Against Colluded Backdoor Attacks in Federated Edge Learning. IEEE Transactions on Information Forensics and Security (TIFS), vol. 20, pp. 12707 - 12722, 2025. [CCF A 类，SCI 1 区, IF 7.17]"
+        ],
+        [
+          "[TIFS'25] Wentao Dong, Lei Xu, Leqian Zheng, Huayi Duan, Cong Wang, Qian Wang. Do Not Skip over the Offline: Verifiable Silent Preprocessing from Small Security Hardware, IEEE Transactions on Information Forensics and Security (TIFS), 2025. [CCF A 类，SCI 1 区, IF 7.17]"
+        ],
+        [
+          "[TIFS'25] Hanyong Liu, Lei Xu*, Xiaoning Liu, Lin Mei, Chungen Xu*, Query Correlation Attack Against Searchable Symmetric Encryption With Supporting for Conjunctive Queries, IEEE Transactions on Information Forensics and Security (TIFS), 20: 1924 - 1936, 2025. [CCF A 类，SCI 1 区, IF 7.17]"
+        ],
+        [
+          "[TC'25] Pan Zhang, Lei Xu*, Lin Mei, Chungen Xu*, Sketch-based Adaptive Communication Optimization in Federated Learning, IEEE Transactions on Computers (TC), 2025. [CCF A 类，SCI 1 区, IF 7.17]"
+        ],
+        [
+          "[TIFS'24] Xiaojie Zhu, Peisong Shen, Yueyue Dai, Lei Xu, Jiankun Hu, Privacy-preserving and Trusted Keyword Search for Multi-tenancy Cloud, IEEE Transactions on Information Forensics and Security (TIFS), 19:4316-4330, 2024. [CCF A 类，SCI 1 区, IF 7.17]"
+        ],
+        [
+          "[TSC'24] Jianghua Liu, Jian Yang, Xingyi Huang, Lei Xu* and Yang Xiang, Privacy Enhanced Authentication for Online Learning Healthcare Systems, IEEE Transactions on Services Computing (TSC), 2024. [CCF A类期刊，SCI 2区, IF 8.21]"
+        ],
+        [
+          "[TDSC'24] Lei Xu, Anxin Zhou, Huayi Duan, Cong Wang, Qian Wang, Xiaohua Jia, Toward Full Accounting for Leakage Exploitation and Mitigation in Dynamic Encrypted Databases, IEEE Transactions on Dependable and Secure Computing (TDSC), 2024. [CCF A 类期刊, SCI 2 区, IF 6.86]"
+        ],
+        [
+          "[TSC'23] Lei Xu*, Xingliang Yuan, Zhengxiang Zhou, Cong Wang and Chungen Xu, Towards Efficient Cryptographic Data Validation Service in Edge Computing, IEEE Transactions on Services Computing (TSC)，16(1): 656-669, 2023. [CCF A类，SCI 2区, IF 8.21]"
+        ],
+        [
+          "[TDSC'24] Lin Mei, Chungen Xu, Lei Xu, Xingliang Yuan, Joseph K. Liu, Practical Multi-Source Multi-Client Searchable Encryption With Forward Privacy: Refined Security Notion and New Constructions, IEEE Transactions on Dependable and Secure Computing (TDSC), 2023. [CCF A 类期刊, SCI 2 区, IF 6.86, In Press]"
+        ],
+        [
+          "[MNET'24] Lei Xu, Jiaqing Chen, Shan Chang, Cong Wang, Bo Li, Toward Quality-aware Data Valuation in Learning Algorithms: Practices, Challenges, and Beyond, IEEE Network, 2023. [SCI 2区期刊, IF 9.8, In Press]"
+        ],
+        [
+          "[TDSC'23] Yuefeng Du, Huayi Duan, Lei Xu, Helei Cui,Cong Wang, Qian Wang PEBA: Enhancing User Privacy and Coverage of Safe Browsing Services, IEEE Transactions on Dependable and Secure Computing (TDSC)，2022. [CCF A 类期刊，SCI 2 区, IF 6.86]"
+        ],
+        [
+          "[WINE'22] Lei Xu*, Chengzhi Xu, Jianghua Liu, Xiaocan Jin, Enabling Privacy-preserving Data Validation from Multi-writer Encryption with Aggregated Keywords Search, Wireless Networks (WINE), 2022. [CCF C 类期刊]"
+        ],
+        [
+          "[TDSC'22] Cong Zuo, Shifeng Sun, Joseph K. Liu, Jun Shao, Josef Pieprzyk, Lei Xu, Forward and Backward Private DSSE for Range Queries, IEEE Transactions on Dependable and Secure Computing (TDSC), vol.19, no.1, pp. 328-338, 2022. [CCF A 类期刊，SCI 2 区, IF 6.86]"
+        ],
+        [
+          "[TIFS'21] Lei Xu, Huayi Duan, Anxin Zhou, Xingliang Yuan, Cong Wang, Interpreting and Mitigating Leakage-abuse Attacks in Searchable Symmetric Encryption, IEEE Transactions on Information Forensics and Security(TIFS), vol.16, pp.5310 - 5325, 2021. [CCF A 类期刊，SCI 1 区, IF 7.17]"
+        ],
+        [
+          "[TDSC'21] Chengjun Cai, Lei Xu, Anxin Zhou, and Cong Wang, Toward a Secure, Rich, and Fair Query Service for Light Clients on Public Blockchains, IEEE Transactions on Dependable and Secure Computing(TDSC)，2021. [CCF A 类期刊，SCI 2 区, IF 6.86]"
+        ],
+        [
+          "[TETC'21] Lei Xu, Shifeng Sun, Xingliang Yuan, Joseph Liu, Cong Zuo and Chungen Xu, Enabling Authorized Encrypted Search for Multi-Authority Medical Databases, IEEE Transactions on Emerging Topics in Computing (TETC), vol.9, no.1, pp.534 - 546, 2021.[SCI 2 区, IF 6.04][IS'20] Lei Xu, Chungen Xu, Joseph Liu, Cong Zuo and Peng Zhang, Building a Dynamic Searchable Encrypted Medical Database for Multi-client, Information Sciences (IS), vol. 527, pp. 394-405, 2020. [CCF B 类期刊, SCI 1 区, IF 6.79]"
+        ],
+        [
+          "会议论文"
+        ],
+        [
+          "[NDSS'27] Jinhui Li, Lei Xu, Xiaoning Liu, Xun Yi, Ibrahim Khalil, Kwok-Yan Lam. RASE: Regulation-Aware Multi-User Searchable Encryption for Cross-Domain Data Sharing. In the Network and Distributed System Security Symposium (NDSS'27), 2027. [CCF A 类会议, 信息安全四大] [To Appear]"
+        ],
+        [
+          "[USENIX SEC'25] Longxing Wang, Lei Xu, Yufei Chen, Ying Zou, Cong Wang, ALERT: Machine Learning-Enhanced Risk Estimation for Databases Supporting Encrypted Queries, In Proc. of the 34th USENIX Security Symposium (USENIX SEC’25), 2025. [CCF A 类会议, 信息安全四大]."
+        ],
+        [
+          "[VLDB'24] Leqian Zheng, Lei Xu, Cong Wang, Sheng Wang, Yuke Hu, Zhan Qin, Feifei Li, Kui Ren, SWAT: A System-Wide Approach to Tunable Leakage Mitigation in Encryted Data Stores, in the 50th International Conference on Very Large Databases (VLDB), 2024. [CCF A类会议]"
+        ],
+        [
+          "[CCS'23] Lei Xu, Leqian Zheng, Chengzhi Xu, Xingliang Yuan, Cong Wang, Leakage-Abuse Attacks Against Forward and Backward Private Searchable Symmetric Encryption, in the 30th ACM Conference on Computer and Communications Security (CCS'23), 3003-3017, 2023 [CCF A 类会议, 信息安全四大]."
+        ],
+        [
+          "[NSDI'23] Peipei Jiang, Qian Wang, Jianhao Cheng, Cong Wang, Lei Xu, Xinyu Wang, Yihao Wu, Xiaoyuan Li, Kui Ren, Boomerang: Metadata-Private Messaging under Hardware Trust, in the 20th USENIX Symposium on Networked Systems Design and Implementation (NSDI’23), 2023. [CCF A 类会议]"
+        ],
+        [
+          "[INFOCOM'22] Yi Liu, Lei Xu, Xingliang Yuan, Cong Wang, Bo Li, The Right to be Forgotten in Federated Learning: An Efficient Realization with Rapid Retraining, in the 41th International Conference on Computer Communication (INFOCOM’22), 2022. [CCF A 类会议]"
+        ],
+        [
+          "[INFOCOM'20] Chengjun Cai, Lei Xu, Anxin Zhou, Ruochen Wang, Cong Wang, Qian Wang, EncELC: Hardening and Enriching Ethereum Light Clients with Trusted Enclaves, in the 39th International Conference on Computer Communication (INFOCOM’20), 2020. [CCF A 类会议]"
+        ],
+        [
+          "[INFOCOM'19] Lei Xu, Xingliang Yuan, Cong Wang, Qian Wang, Chungen Xu, Hardening Database Padding for Searchable Encryption, in the 38th International Conference on Computer Communication (INFOCOM’19), 2019. [CCF A 类会议]"
+        ],
+        [
+          "[ASIACCS'19] Lei Xu, Xingliang Yuan, Ron Steinfeld, Cong Wang, Chungen Xu, “Multi-Writer Searchable Encryption: An LWE-based Realization and Implementation”, in the 14th ACM ASIA Conference on Computer and Communications Security (AsiaCCS’19). Auckland, New zealand, 2019. [CCF C 类会议]"
+        ],
+        [
+          "[ICICS'17] Lei Xu, Chungen Xu, Joseph Liu, et al., “A Multi-client Dynamic Searchable Symmetric Encryption System with Physical Deletion”, in the 20th International Conference on Information and Communications Security (ICICS’17). Beijing, China, 2017. [CCF C 类会议, EI]"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPBoUPvycFyFLiOt-LkqMVwboiLuRuMA5!W7TaIDMd37"
+}

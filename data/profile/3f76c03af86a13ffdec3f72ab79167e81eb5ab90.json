@@ -1,0 +1,196 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李勇",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李勇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南潢川县"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yong.li@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学计算机科学与工程学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://mysee1989.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "人工智能、多模态感知与理解、情感计算 每年招收硕士2~3名，欢迎报考！ 我们自然地形成团队，齐心合力地完成一己之力无法完成的事业。我们拥有共同的价值观，努力营造自由的学术环境，让同学的品质得到提升，能力得以提升。"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2016.09 – 2020.07 中国科学院计算技术研究所-智能信息处理重点实验室 博士"
+        ],
+        [
+          "2013.09 – 2014.12 中国科学院计算技术研究所-网络技术研究中心 客座研究生"
+        ],
+        [
+          "2012.09 – 2015.07 郑州大学 研究生(免试)"
+        ],
+        [
+          "2008.09 – 2012.07 郑州大学 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2022年 入选香江学者"
+        ],
+        [
+          "2022年 ChinaMM最佳海报奖（通讯作者，论文题目：Context-dependent emotion recognition）"
+        ],
+        [
+          "2021年 中国图象图形学学会优博（论文题目：开放场景中面部表情分析方法研究）"
+        ],
+        [
+          "2020年 中国科学院朱李月华优秀博士毕业生"
+        ],
+        [
+          "2017年 ACM Multimedia亲子关系识别比赛冠军（全部七个子项均排名第一）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国人工智能学会情感计算专委会委员"
+        ],
+        [
+          "担任CVPR，ECCV，AAAI等会议，以及T-IP，T-MM，T-NNLS，T-AC等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "欠标注条件下开放场景面部表情自监督分析方法研究，国家自然科学基金青年项目， 2022-2024，主持"
+        ],
+        [
+          "基于深度自监督学习的自然场景表情分析方法研究，江苏省自然科学基金青年项目， 2021-2024，主持"
+        ],
+        [
+          "公平性人脸识别技术研发，腾讯优图高校合作项目，2020.12-2021.12，负责（已结项）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "部分代表性论文："
+        ],
+        [
+          "Yong Li, Jiabei Zeng, Shiguang Shan. Learning Representations for Facial Actions from Unlabeled Videos, IEEE Transactions on Pattern Analysis and Machine Intelligence (T-PAMI), 2022(长文，SCI一区TOP，IF：17.73，CCF A)"
+        ],
+        [
+          "Yong Li, Lingjie Lao, Zhen Cui, Shiguang Shan, Jian Yang. Graph Jigsaw Learning for Cartoon Face Recognition, IEEE Transactions on Image Processing(T-IP) 2022 (长文，SCI一区TOP，IF：10.856，CCF A)"
+        ],
+        [
+          "Yong Li, Shiguang Shan. Meta auxiliary learning for facial action unit detection, IEEE Transaction on Affective Computing (TAC), 2021 (长文，SCI一区TOP，IF：8.21，CCF B)"
+        ],
+        [
+          "Yong Li, Jiabei Zeng, Shiguang Shan, Xilin Chen. Self-supervised representation learning from videos for facial action unit detection. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2019 (计算机视觉国际会议，CCF-A，口头报告论文)"
+        ],
+        [
+          "Yong Li, Jiabei Zeng, Shiguang Shan, Xilin Chen. Occlusion aware facial expression recognition using CNN with attention mechanism, IEEE Transactions on Image Processing(T-IP) 2019 (长文，SCI一区TOP，IF：10.856，CCF A)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导（包含协助指导）研究生若干。"
+        ],
+        [
+          "已经毕业:\n孙宇飞（2022年毕业），T-PAMI 2023录用，去向：南京小视科技有限公司，special offer\n劳灵杰（2023年毕业），T-IP 2022发表，去向：北京旷世科技"
+        ],
+        [
+          "在读:×"
+        ],
+        [
+          "任懿"
+        ],
+        [
+          "夏立凡"
+        ],
+        [
+          "刘梦林， TIP 小修"
+        ],
+        [
+          "王元植（博三）, 发表：CVPR 2023； ICCV 2023， NIPS 2024, TOMM 2024"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDmsD3zux!CS1U8xhrFxJ4oL64PgyEaVW7lqgJcbEmrB"
+}

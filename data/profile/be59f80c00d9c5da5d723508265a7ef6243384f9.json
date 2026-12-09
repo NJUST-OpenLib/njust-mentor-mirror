@@ -1,0 +1,174 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "朱炜",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "朱炜"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1984年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "泰和县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhuwei@cqu.edu.cn"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315901"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "振动与噪声控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "起止时间",
+          "工作单位",
+          "职务"
+        ],
+        [
+          "2012/07-2012/12",
+          "南京理工大学",
+          "博士后"
+        ],
+        [
+          "2013/01-2015/12",
+          "南京理工大学",
+          "讲师"
+        ],
+        [
+          "2016/01–2020/06",
+          "南京理工大学",
+          "副研究员"
+        ],
+        [
+          "2020/07–至今",
+          "南京理工大学",
+          "教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "学历",
+          "起止时间",
+          "毕业学校",
+          "专业"
+        ],
+        [
+          "本科",
+          "2002/09-2006/07",
+          "重庆大学",
+          "自动化"
+        ],
+        [
+          "硕士",
+          "2006/09-2009/06",
+          "重庆大学",
+          "仪器科学与技术"
+        ],
+        [
+          "博士",
+          "2009/09-2012/06",
+          "重庆大学",
+          "仪器科学与技术"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Modeling of a three degrees of freedom piezo-actuated mechanism, Smart Materials and Structures, 26(1), 015006 (13pp), 2017, Wei Zhu and Xiaoting Rui"
+        ],
+        [
+          "Angle hybrid control for a two-axis piezo-positioning system and its application, Smart Materials and Structures, 25(9), 095002 (9pp), 2016, Wei Zhu, Qinbo Zhou and Xiaoting Rui."
+        ],
+        [
+          "Hysteresis modeling and displacement control of piezoelectric actuators with the frequency-dependent behavior using a generalized Bouc-Wen model, Precision Engineering, 43, 299-307, 2016, Wei Zhu and Xiaoting Rui."
+        ],
+        [
+          "Online Parameter Identification of the asymmetrical Bouc-Wen Model for Piezoelectric Actuators, Precision Engineering, 38(4), 921-927, 2014, Wei Zhu, Leixiang Bian, and Xiaoting Rui,"
+        ],
+        [
+          "Modeling of piezoelectric stack actuators considering bonding layers, Journal of Intelligent Material Systems and Structures, 26(17), 2418-2427, 2015, Wei Zhu, Gangli Chen, and Xiaoting Rui."
+        ],
+        [
+          "Non-linear compensation and displacement control of the bias-rate-dependent hysteresis of a magnetostrictive actuator, Precision Engineering, 50, 107-113, 2017, Wei Zhu, Leixiang Bian, Lei Cheng, and Xiaoting Rui."
+        ],
+        [
+          "Semiactive Vibration Control Using a Magnetorheological Damper and a Magnetorheological Elastomer Based on the Bouc-Wen Model. Shock and Vibration, 405421, 2014, Wei Zhu, Xiaoting Ru."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMReFM6s3a5K0P4EDPXP7qHDWwPgZA3vg82j34ZsixhO"
+}

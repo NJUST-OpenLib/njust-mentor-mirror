@@ -1,0 +1,244 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "谭珂",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "谭珂"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年7月"
+        },
+        {
+          "label": "籍贯",
+          "value": "四川蓬溪县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "tank@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "雷达信号处理、雷达成像、无人机雷达探测，雷达对抗"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024-至今 南京理工大学 副教授"
+        ],
+        [
+          "2018-2024 南京理工大学 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012-2018 电子科技大学 信号与信息处理专业 博士学位"
+        ],
+        [
+          "2010-2012 电子科技大学 信号与信息处理专业 保送攻读博士研究生"
+        ],
+        [
+          "2006-2010 电子科技大学 光电工程与光通信专业 学士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金青年项目，基于自适应先验模型的前视雷达多帧超分辨成像研究；"
+        ],
+        [
+          "2.江苏省博士后资助计划， 基于图像先验信息的前视雷达多帧超分辨融合成像研究；"
+        ],
+        [
+          "3. 双创博士基金；"
+        ],
+        [
+          "4. 预研项目，复杂环境下XX目标智能检测与跟踪技术研究；"
+        ],
+        [
+          "5. 预研项目，MIMOXXX；"
+        ],
+        [
+          "6. 横向合作项目，多目标测量雷达任务保障；"
+        ],
+        [
+          "7. 横向合作项目，信号处理分系统；"
+        ],
+        [
+          "8. 横向合作项目，数据处理软件开发；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Tan Ke, Zhou, hengqi., Lu, Xingyu, Yang, Jjianchao, Su, Weimin and Gu, Hong. Real Aperture Radar Super-Resolution Imaging for Sea Surface Monitoring Based on a Hybrid Model. Sensors, 2023, 23(23), 9609."
+        ],
+        [
+          "2. Tan Ke, Lu Xingyu, Yang Jianchao, Su Weimin and Gu Hong. A novel Bayesian super-resolution method for radar forward-looking imaging based on Markov random field model. Remote Sensing, 2021, 13(20), 4115."
+        ],
+        [
+          "3. Tan Ke, Zhou, Sengqi, Lu Xingyu, Yang Jianchao, Su Weimin, and Gu Hong. Scanning Radar Super-Resolution Imaging for Sea Surface Target Based on a Novel Observation Model. IEEE International Conference on Electronic Information Engineering and Computer Science (EIECS), 2023 ."
+        ],
+        [
+          "4. Tan Ke, Yang Jianchao, Lu Xingyu, Su Weimin and Gu Hong. A super-resolution imaging method for real-aperture scanning radar based on mrf prior model. IEEE International Geoscience and Remote Sensing Symposium (IGARSS), 2021."
+        ],
+        [
+          "5. Zhang Tingting, Tan Ke, Lu Xingyu, Su Weimin, Gu Hong and Wang Chenchen. Clutter suppression and moving target indication using Deramp-STAP with Radon transform for multichannel HRWS SAR system. IEEE Radar Conference (RadarConf20), 2020."
+        ],
+        [
+          "6. Lu Xingyu, Tan Ke, Su Weimin, Gu Hong, Zhang Hailong and Bo Chao. IEEE International Conference on Advances in Computer Technology, Information Science and Communication (CTISC), 2021."
+        ],
+        [
+          "7. Lu Xingyu, Yang Jianchao, Tan Ke, Su Weimin, and Gu Hong. Range-Doppler image reconstruction for collocated MIMO noise radar by sparse recovery. Remote Sensing Letters, 2022, 13(3), 279-289."
+        ],
+        [
+          "8. Zhang Tingting, Gu Hong, Su Weimin and Tan Ke. Ground moving target indication and parameter estimation algorithm using deramp space-time adaptive processing. Journal of Applied Remote Sensing, 2021, 15(2), 024509-024509."
+        ],
+        [
+          "9. Lu Xingyu, Wang Chenchen, Xu Xiaofeng, Yang Huizhang, Zhang Shiyuan, Tan Ke and Gu Hong. Automatic RFI identification for Sentinel-1 based on Siamese-type deep CNN using repeat-pass images. IEEE Transactions on Geoscience and Remote Sensing, 2022, 60, 1-16."
+        ],
+        [
+          "10.杨建超, 陆星宇,谭珂,顾红.基于小波变换与NLTV的稀疏孔径ISAR成像[J]. 华中科技大学学报(自然科学版),2022,50(05):78-83."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "ZL 202110765492.3 基于MRF的实孔径扫描雷达超分辨成像方法 发明创造 南京理工大学 谭珂;杨建超;陆星宇;张婷婷;苏卫民;顾红;戴峥;虞文超"
+        ],
+        [
+          "ZL202011004094.1 基于Radon变换的Deramp-STAP动目标检测方法 发明创造 南京理工大学 谭珂;张婷婷;苏卫民;顾红;陆星宇;杨建超;戴峥;虞文超"
+        ],
+        [
+          "ZL202311706434.9 一种针对海面目标扫描雷达的超分辨率成像方法 发明创造 南京理工大学 谭珂;周圣麒;陆星宇;杨建超;戴峥;虞文超;顾红；苏卫民"
+        ],
+        [
+          "ZL201910495262.2 强杂波环境下相控阵雷达的GM-PHD目标跟踪方法 发明创造 南京理工大学 南京恒河科翼电子科技有限公司 杨建超;顾红;苏卫民;张利强;孙望;谭珂;陆星宇;徐杰虞文超"
+        ],
+        [
+          "CN202110952312.2 针对大型平面天线阵列系统的幅度和相位自动校准方法 发明创造 南京理工大学 戴峥;沈施豪;杨建超;谭珂;陆星宇;虞文超;顾红;苏卫民"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《雷达原理》本科课程任课教师"
+        ],
+        [
+          "《雷达成像》研究生课程任课教师"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队经过多年的发展，形成以顾红、苏卫民两位教授牵头，多名副教授与青年教师递进的成长性团队。长期从事雷达信号处理、地面雷达、雷达成像，无人机探测等方向研究。随机噪声雷达在国内具有一定影响力，地面/低空监视雷达已形成成熟产品，具有一定的社会经济效益。团队主要研究方向包括："
+        ],
+        [
+          "1.地面/低空相控阵雷达；"
+        ],
+        [
+          "2.雷达信号处理与数据处理；"
+        ],
+        [
+          "3.探测干扰通信一体化；"
+        ],
+        [
+          "4.噪声雷达；"
+        ],
+        [
+          "团队项目饱满、经费充足、实验室配套条件完善，研究生的主要科研锻炼方向包括："
+        ],
+        [
+          "1.信号处理/数据处理算法、"
+        ],
+        [
+          "2. 硬件系统（FPGA、DSP等）、"
+        ],
+        [
+          "3. 软件系统（CPU、GPU编程等）"
+        ],
+        [
+          "欢迎各位同学加入我们的团队，与团队共同成长进步！"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCZv-9Mwx2C4H6G8OxUesFMeBVw3RARVNLK5muvruj5T"
+}

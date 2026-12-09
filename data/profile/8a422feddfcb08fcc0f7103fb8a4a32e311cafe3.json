@@ -1,0 +1,352 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "张仁李",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张仁李"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年9月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhangrenli_nust@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "单位电话",
+          "value": "02584303265"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "雷达信号处理与系统实现、阵列信号处理与系统实现、雷达抗干扰、汽车防撞雷达系统设计与应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024.5-至今 南京理工大学 电光学院 研究员"
+        ],
+        [
+          "2016.5-2024.5 南京理工大学 电光学院 副教授"
+        ],
+        [
+          "2013.7-2016.5 南京理工大学 电光学院 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008.9-2013.7 南京理工大学 通信与信息系统 博士（指导教师：盛卫星教授）"
+        ],
+        [
+          "2004.9-2008.6 南京理工大学 电子信息工程 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE会员，中国兵工学会会员，入选第四届中国科协青年人才托举工程，《海军航空大学学报》青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "南京理工大学研究员，博士生导师，主要从事雷达信号处理与抗干扰、阵列体制雷达系统设计与实现、汽车防撞雷达系统设计与应用、导航抗干扰、目标恒虚警检测与跟踪等方面的研究。作为项目负责人主持国家自然科学基金和江苏省自然科学基金，横向课题多项，为主参与国家自然科学基金3项，重大横向合作项目1项，以第一作者或通信作者在Elsevier Signal Processing, Digital Signal Processing等国内外核心期刊上发表论文10余篇。"
+        ],
+        [
+          "（1）国家自然科学基金面上项目：基于认知的弹载雷达导引头干扰与杂波抑制方法研究，No. 61971224，2020.1-2023.12，项目负责人，70万"
+        ],
+        [
+          "（2）国家自然科学基金青年基金项目：复杂地面杂波环境中LFMCW体制雷达慢速弱目标探测技术研究，No.61401207，2015.1-2017.12，项目负责人，25万"
+        ],
+        [
+          "（3）江苏省自然科学基金青年基金：LFMCW 地面监视雷达慢速弱目标探测技术研究，2014.7-2017.6，项目负责人，20万"
+        ],
+        [
+          "（4）JDMK-539相控阵天线基带模块设计开发，2023.3-2024.12，项目负责人，100万"
+        ],
+        [
+          "（5）基于二维相控阵天线单脉冲测角的自跟踪演示模块设计，2018.8-2019.9，项目负责人，48万"
+        ],
+        [
+          "（6）信号处理组件及目标回波模拟器研制合同，2017.12-2019.6，项目负责人，100万"
+        ],
+        [
+          "（7）毫米波汽车防撞雷达开发横向课题，2016.7-2017.12，项目负责人"
+        ],
+        [
+          "（8）导航抗干扰横向课题，2015.6-2016.10，项目负责人，42万"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表的一作或通信作者论文"
+        ],
+        [
+          "[1] 吕天成, 张仁李*, 盛卫星, 马晓峰. Retrodirective Cross-Eye Jammer Parameter Estimation based on Complex Monopulse Ratio. IEEE Transactions on Aerospace and Electronic Systems. Early Acess. doi: 10.1109/TAES.2024.3438751"
+        ],
+        [
+          "[2] 张仁李, 尹丽媛, 张书瑞, 盛卫星. Adaptive monopulse beamforming with jamming suppression dimension selection for planar array. Signal Processing,Vol. 226, 109636, 2025."
+        ],
+        [
+          "[3] 张仁李, 段元芝, 张进东, 盛卫星. An Adaptive Multiview SAR Automatic Target Recognition Network Based on Image Attention. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing. Vol. 17, pp. 13634-13645, 2024."
+        ],
+        [
+          "[4] 张仁李, 陈雨, 顾敏慧, 盛卫星. Synthesis of Directional Modulation LFM Radar Waveform for Sidelobe Jamming Suppression. IEEE Sensors Journal. 23(22). pp.28055-28066. 2023."
+        ],
+        [
+          "[5] 张仁李，朱蕾，邱爽，盛卫星. 单脉冲测角的二维分级主旁瓣干扰联合抑制方法. 电子与信息学报. 1(46), pp.213-221. 2024."
+        ],
+        [
+          "[6] 张仁李，陈诺，邱爽, 盛卫星. Periodic template compensation phase feeding method for phased array antenna. IET Microwaves, Antennas & Propagation. Vol. 17, No. 1, pp. 26-42, 2023."
+        ],
+        [
+          "[7] 张仁李，徐楠. A Coherent Integration and Parameter Estimation Method for Constant Radial Acceleration Weak Target via SOKT-IAR-LVD. Remote Sensing. 15(17), 4227. pp.1-17. 2023."
+        ],
+        [
+          "[8] 张仁李, 沈雨薇, 邱爽, 盛卫星. Polyphase waveform design for ISRJ suppression based on L-BFGS method. Digital Signal Processing. Vol. 2023, pp. 1-14, 2023."
+        ],
+        [
+          "[9] 张仁李，张稚梨，张昕, 汤玥, 盛卫星. Phase compensation transform for human detection with LFMCW radar. Signal Processing, Vol.172. pp.1-12. 2020.7."
+        ],
+        [
+          "[10] 汤玥, 张仁李*, 邬逸昕, 李伟业, 盛卫星. 正负斜率LFM对消法抗间歇采样转发式干扰. 现代雷达. 43(8), pp.41-47.2021."
+        ],
+        [
+          "[11]张昕，张仁李*，盛卫星, 等. Intelligent CFAR Detector for Non-homogeneous Weibull Clutter Environment based on Skewness. 2018 IEEE Radar Conference. pp.322-326. 2018.9."
+        ],
+        [
+          "[12]张仁李，盛卫星，马晓峰等. Orthogonal waveform set design based on time-stagger coding and hyperbolic coding. Digital Signal Processing. Vol. 58, pp.40-49, 2016"
+        ],
+        [
+          "[13] 蒋兵兵，盛卫星，张仁李*等. Range tracking method based on adaptive “current” statistical model. Signal Processing, Vol. 131, pp. 261-270, 2017"
+        ],
+        [
+          "[14] 蒋兵兵，盛卫星，张仁李*等. Adaptive angle tracking loop design based on digital phase-locked loop. Signal Processing, Vol. 125, pp. 221-236, 2016"
+        ],
+        [
+          "[15] 张仁李，胡丽红，盛卫星等. 金属结的三次谐波特性分析. 电波科学学报. Vol. 31, No. 2, pp. 284-290, 2016"
+        ],
+        [
+          "[16] 张仁李，李静，盛卫星等. HPRF-PD 导引头拖曳式诱饵干扰的检测和识别算法研究. 火控雷达技术. Vol. 45, No. 1, pp. 74-80, 2016"
+        ],
+        [
+          "[17] 胡丽红，张仁李*，盛卫星等. 金属-氧化物结点三次谐波特性分析与实验研究. 微波学报. Vol.32, No. 2, pp. 41-45, 2016"
+        ],
+        [
+          "[18] 张仁李，盛卫星，马晓峰等. Clutter map CFAR detector based on maximal resolution cell. Signal Image and Video Processing, Vol. 9, No. 5, pp. 1151-1162, 2015"
+        ],
+        [
+          "[19] 张仁李，盛卫星，马晓峰等. Constant false alarm rate detector based on the maximal reference cell. Digital Signal Processing. Vol.23, No.6, pp.1974-1988, 2013"
+        ],
+        [
+          "[20] 张仁李，盛卫星，马晓峰等. Impoved switching CFAR detector for non-homogeneous environments. Signal Processing, Vol. 93, No.1, pp.35-48, 2013"
+        ],
+        [
+          "[21] 张仁李，盛卫星，马晓峰， 基于最大似然差的智能恒虚警检测器, 系统工程与电子技术. Vol. 33, No. 12, pp. 2631-2637，2011"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1、《数字波束形成与智能天线技术 》, 盛卫星，马晓峰，张仁李，张书瑞，邱爽. 电子工业出版社."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "已授权的第一发明人专利："
+        ],
+        [
+          "[1] 一种车载辅助驾驶雷达的目标检测方法，发明专利，中国，ZL201610802302.X，第一发明人：张仁李"
+        ],
+        [
+          "[2] 一种基于雷达体制的多车道测速方法. 发明专利，中国. ZL201811372939.5，第一发明人：张仁李"
+        ],
+        [
+          "[3] 基于人体模型的LFMCW雷达探测运动人体目标的方法，发明专利，中国，ZL201610642463.7，第一发明人：张仁李"
+        ],
+        [
+          "[4] 基于干涉仪测向的LFMCW雷达多目标检测方法. 发明专利. 201911105424.3. 第一发明人：张仁李"
+        ],
+        [
+          "[5] 一种采用谱减法提升LFMCW雷达信噪比的方法，发明专利，中国，ZL201610513953.7，第一发明人：张仁李"
+        ],
+        [
+          "[6] 提高平面相控阵天线波束指向精度的迭代馈相计算方法. 发明专利. 201811084409.0，第一发明人：张仁李"
+        ],
+        [
+          "[7] 基于FPGA的K位数字移相器高精度顺序馈相方法. 发明专利. 2021100842601，第一发明人：张仁李"
+        ],
+        [
+          "[8] 基于P/D波段雷达信号融合处理的高速目标检测方法. 发明专利. 201911089281.1，第一发明人：张仁李"
+        ],
+        [
+          "[9] 一种基于三次初相和FRFT的DRFM干扰检测和对抗方法，发明专利，2019.1.4，中国，ZL201610415594.1，第一发明人：张仁李"
+        ],
+        [
+          "[10] 基于动目标检测的LFM脉冲雷达抗DRFM干扰方法，发明专利，中国，ZL201610113768.9，第一发明人：张仁李"
+        ],
+        [
+          "[11] 栅瓣抑制的宽带多阶频率步进线性调频信号设计方法. 发明专利. 2018115356799，第一发明人：张仁李"
+        ],
+        [
+          "[12] 基于光纤接口的全数字阵列雷达波束形成器设计方法. 发明专利. 2018115774107，第一发明人：张仁李"
+        ],
+        [
+          "[13] 一种基于多核DSP的动目标及恒虚警检测系统，发明专利，中国，ZL201410401783.4，第一发明人：张仁李"
+        ],
+        [
+          "[14] 韦布尔杂波环境下基于偏斜度和均值比的恒虚警检测方法. 发明专利，中国, ZL201710387640.6，第一发明人：张仁李"
+        ],
+        [
+          "[15] 韦布尔杂波环境下基于偏斜度的恒虚警检测方法. 发明专利,中国. ZL201611140540.5，第一发明人：张仁李"
+        ],
+        [
+          "[16] 线性调频脉冲半主动雷达导引头信号处理方法. 发明专利. ZL201711396651.7，第一发明人：张仁李"
+        ],
+        [
+          "[17] 一种高重频脉冲多普勒雷达体制下减小遮挡效应的方法，中国，ZL201510553151.4，第一发明人：张仁李"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲本科生《通信原理》、研究生《雷达系统设计》课程"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "[1] 2022年指导研究生获得第十七届中国研究生电子设计竞赛华东赛区二等奖"
+        ],
+        [
+          "[2] 2022年指导研究生获得全国大学生嵌入式芯片与系统设计竞赛——FPGA创新设计竞赛全国二等奖"
+        ],
+        [
+          "[3] 2021年指导研究生获得第十六届中国研究生电子设计竞赛华东赛区一等奖"
+        ],
+        [
+          "[4] 2021年指导研究生获得第36届南京地区研究生通信年会学术论文二等奖"
+        ],
+        [
+          "[5] 2020年指导研究生获得第十五届中国研究生电子设计竞赛全国总决赛团队二等奖"
+        ],
+        [
+          "[6] 2020年指导本科生获得第六届中国国际“互联网+”大学生创新创业大赛国际赛道铜奖"
+        ],
+        [
+          "[7] 2019年指导本科生获得全国大学生电子设计竞赛全国二等奖"
+        ],
+        [
+          "[8] 2016年指导研究生获得“华为杯”第十一届全国研究生电子设计竞赛一等奖"
+        ],
+        [
+          "[9] 2015年指导本科生获得江苏省普通高等学校本专科优秀毕业设计（论文）评选二等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "阵列天线与阵列信号处理实验室"
+        ],
+        [
+          "南京理工大学阵列天线与阵列信号处理实验室长期从事阵列天线、自适应数字波束形成和波束赋形技术、大规模有源相控阵/数字阵列雷达/通信系统、目标特性建模和识别方面的教学与科研工作，近五年在IEEE Transactions on Aerospace and Electronic Systems、IEEE Transactions on Signal Processing、IEEE Transactions on Antenna and Propagation、Signal Processing 和电子信息学报等国内外核心期刊录用和发表相关学术论文100余篇，申请或授权发明专利50余项。"
+        ],
+        [
+          "阵列天线与阵列信号处理实验室在“十二五”期间， 承担1011重大专项1项、国家自然科学基金4项、总装预研项目3项、总装预研基金1项、重大横向合作项目1项、与科研院所横向合作项目数十项。近五年科研经费超过2000万。"
+        ],
+        [
+          "目前实验室共有团队成员100余名，其中专职教师8名，博士生15名，实验室负责人为盛卫星教授。实验室充分利用学校和学院的建设平台，结合自身的优势条件，广泛开展与国内外知名高校、科研院所的科研合作与交流，实验室研究生赴香港中文大学、新加坡国立大学、加州大学圣地亚哥分校 、McMaster大学、莱德大学、维拉纽瓦大学等开展访学多次，为研究生的培养提供了高端平台和畅通的渠道。"
+        ],
+        [
+          "实验室结合高校研究生培养模式，为研究生提供深度参与科研项目的机会，致力于阵列天线与阵列信号处理前沿技术研究及高层次人才的培养，欢迎本专业或者相近专业优秀学生的加入！"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAM--FQFXje9iyr7dCFjN!ja1IfdTyp!JtChq7vF02Br"
+}

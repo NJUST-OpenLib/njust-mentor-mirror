@@ -1,0 +1,389 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "杨飞",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨飞"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山西应县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系副主任"
+        },
+        {
+          "label": "Email",
+          "value": "yangfei@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区 孝陵卫200号 自动化学院 5027"
+        },
+        {
+          "label": "单位电话",
+          "value": "13951658614"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://jszy.njust.edu.cn/zdh/yf/list.psp?_p=YXA9MiZmPTEyOTQwJm09UCY_"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "课题组主要研究方向：风力发电与友好并网关键技术；电火花加工机理及等离子体专用脉冲电源关键技术；DC-DC变换器高频软开关技术；AC-DC变换器功率因数校正技术；电力电子变换器电磁兼容。 欢迎有电路实际调试能力、软件调试能力、嵌入式设计能力、机械加工和特种加工知识背景的青年才俊加盟4S Group，助力“绿色能源”和“中国智造”。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014.02～2015.10 比利时天主教鲁汶大学(KU Leuven)，机械工程系，博士后；"
+        ],
+        [
+          "2015.10～2019.04 南京理工大学，自动化学院电气工程系，讲师;"
+        ],
+        [
+          "2019.05～ 至今 南京理工大学，自动化学院电气工程系，副教授。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2002.09～2006.07 南京航空航天大学 电气工程与自动化专业(本科)，获得工学学士学位；"
+        ],
+        [
+          "2006.09～2008.04 南京航空航天大学 电力电子与电力传动(硕士)，提前攻读博士学位；"
+        ],
+        [
+          "2008.04～2013.12 南京航空航天大学 电力电子与电力传动(博士)，获得工学博士学位；"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE Trans. Industrial Electronics审稿人"
+        ],
+        [
+          "IEEE Trans. Power Electronics审稿人"
+        ],
+        [
+          "IEEE member"
+        ],
+        [
+          "IEEE Power Electronics Society Member"
+        ],
+        [
+          "IEEE Industrial Electronics Society Member"
+        ],
+        [
+          "中国电源学会高级会员"
+        ],
+        [
+          "中国机械工程学会高级会员"
+        ],
+        [
+          "中国机械工程学会特种加工分会理事会委员"
+        ],
+        [
+          "江苏省特种加工学会理事会理事"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "(1) 国家自然科学基金重点科学基金项目，No. 51707095，全域非谐振式PWM软开关变换理论与关键技术研究，2023/01-2027/12，269万元，参与（排名4/6），在研;"
+        ],
+        [
+          "(2) 江苏省自然科学基金面上科学基金项目，BK20221489，电火花线切割放电电流主动调控机理与方法，2022/07-2025/06，10万，主持，在研;"
+        ],
+        [
+          "(3) 国网江苏电科院，2024-2025年面向电网主动支撑的海上直流风电系统控制技术研究，177.5万，主持，在研；"
+        ],
+        [
+          "(4) 国家自然科学基金青年科学基金项目，No. 51707095，新型微细电火花脉冲电源拓扑及其控制关键问题研究，2018/01-2020/12，26万元，主持;"
+        ],
+        [
+          "(5) 江苏省自然科学基金青年科学基金项目，BK20160837，新型高频微细电火花脉冲电源拓扑、控制建模与电磁干扰预测关键问题研究，2016/07-2019/06，20万，主持;"
+        ],
+        [
+          "(6) 中央高校基本科研业务费专项资金，No.30917011333，电感耦合的交错并联Boost变换器关键问题研究，2017/01-2018/12，10万，主持（南京理工大学自主科研，自由探索类）;"
+        ],
+        [
+          "(7) 节能式低损耗放电加工脉冲电源技术开发，苏州迈科全机电有限公司，2018.6.18~2019.6.18，20万，主持。"
+        ],
+        [
+          "(8) 新型电火花加工脉冲电源技术开发，苏州迈科全机电有限公司，2018.9.1~2019.8.31，20万，主持。"
+        ],
+        [
+          "(9) 中走丝线切割加工节能式低损耗脉冲电源技术研发，苏州市宝玛数控设备有限公司，2020.6.18~2021.6.18，20万，主持。"
+        ],
+        [
+          "(10) 电火花打孔智能控制脉冲电源技术研发，苏州市宝玛数控设备有限公司，2020.6.18~2021.12.18，20万，主持。"
+        ],
+        [
+          "(11) 节能式低损耗放电加工脉冲电源柜，上海交通大学，2020.11.13~2021.11.13，15万，主持。"
+        ],
+        [
+          "(12) 节能式放电加工脉冲电源柜，南京木木西里科技有限公司，2021.7.30~2022.7.29，15万，主持。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊论文"
+        ],
+        [
+          "Fei Yang, Jianchao Zhang, Yayun Liu, and Kai Yao, “Predictive Current Control and Current Balance Method for Interleaved Buck EDM Pulse Generator,” IEEE Trans. Industrial Electron., vol. 71, no. 12, pp. 15587–15598, Decmber 2024."
+        ],
+        [
+          "Fei Yang, Yayun Liu, Weihan Liu, and Kai Yao, “One-Cycle Control for Pulse Power Generator in Electrical-Discharge-Machining,” IEEE Trans. Industrial Electron., vol. 69, no. 11, pp. 11012–11022, January 2022."
+        ],
+        [
+          "Fei Yang, Chunhui Li, Yong Cao, and Kai Yao, “Two-phase Interleaved Boost PFC Converter with Coupled Inductor under Single-phase Operation,” IEEE Trans. Power Electron., vol. 35, no. 1, pp. 169–184, January 2020."
+        ],
+        [
+          "Fei Yang, Jiao Yang, Kai Yao and Han Hua, “Adaptive Voltage Position Control for Pulse Power Supply in Electrical-Discharge-Machining,” IEEE Trans. Industrial Electron., vol. 66, no. 8, pp. 5895–5906, August 2019."
+        ],
+        [
+          "Fei Yang, Jun Qian, Jun Wang and Dominiek Reynaerts, “Simulation and experimental analysis of alternating-current phenomenon in micro-EDM with a RC-type generator,” Journal of Materials Processing Tech., 255 (2018): 865–875."
+        ],
+        [
+          "Fei Yang, Mattia Bellotti, Han Hua, Jiao Yang, Jun Qian and Dominiek Reynaerts, “Experimental analysis of normal spark discharge voltage and current with a RC-type generator in micro-EDM,” The International Journal of Advanced Manufacturing Technology, Volume 96, Issue 5–8, pp 2963–2972, May 2018. (SCI: 000430539100118)"
+        ],
+        [
+          "Fei Yang, Xinbo Ruan, Gang Wu and Zhihong Ye, “Discontinuous Current Mode Operation of Two-Phase Interleaved Boost Dc-dc Converter with Coupled-inductor,” IEEE Trans. Power Electron., vol. 33, no. 1, pp. 188–198, Jan. 2018."
+        ],
+        [
+          "杨飞，杨蛟，华晗，方斌. 放电能量实时控制的双极性电火花加工脉冲电源. 电加工与模具, 2017, 6: 1–5."
+        ],
+        [
+          "裴景玉，杨飞，傅宇蕾，夏蔚文，刘宏达，张瑞雪，赵万生. 第19届国际电加工会议论文综述. 电加工与模具, 2018, 4: 1–17."
+        ],
+        [
+          "曹勇，杨飞，李春晖，王一娉，彭富明. 不同耦合系数下的交错并联CCM Boost PFC变换器的传导EMI研究. 电工技术学报, 2019, 34(10):2176–2186."
+        ],
+        [
+          "Jun Wang, Fei Yang, Jun Qian, and Dominiek Reynaerts. “Study of alternating current flow in micro-EDM through real-time pulse counting,” Journal of Materials Processing Technology, 231, pp. 179–188, 2015. (SCI: 000372382900019)"
+        ],
+        [
+          "Jun Qian, Fei Yang, Jun Wang, Lauwers Bert, and Dominiek Reynaerts, “Material Removal Mechanism in Low-energy Micro-EDM Process,” CIRP Annals - Manufacturing Technology, vol. 64, no. 1, pp. 225–228, June 2015."
+        ],
+        [
+          "Fei Yang, Xinbo Ruan, Qing Ji and Zhihong Ye, “Input Differential-Mode EMI of CRM Boost PFC Converter,” IEEE Trans. Power Electron., vol. 28, no. 3, pp. 1177–1188, Mar. 2013."
+        ],
+        [
+          "Fei Yang, Xinbo Ruan, Yang Yang and Zhihong Ye, “Interleaved Critical Current Mode Boost PFC Converter with Coupled Inductor,” IEEE Trans. Power Electron., vol. 26, no. 9, pp. 2404–2413, Sep. 2011."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "杨飞，华晗，杨蛟，李春晖，曹勇，彭富明，“微细电火花脉冲电源及基于该电源的分段控制方法”，中国发明专利，授权号：ZL201710387666.0."
+        ],
+        [
+          "杨飞，杨蛟，华晗，曹勇，李春晖，方斌，“一种微细电火花脉冲电源的恒频等能量控制方法”，中国发明专利，授权号：ZL201710387648.2."
+        ],
+        [
+          "杨飞，曹勇，杨蛟，华晗，李春晖，彭富明，“一种电火花线切割脉冲电源及其控制方法”，中国发明专利，授权号：ZL201810088239.7."
+        ],
+        [
+          "杨飞，李宏良，覃德凡，“一种电火花线切割脉冲电源的电子负载及工作过程”，中国发明专利，授权号：ZL201810703092.8."
+        ],
+        [
+          "杨飞，覃德凡，杨蛟，“全桥交错并联的双极性电火花线切割脉冲电源及加工方法”，中国发明专利，授权号：ZL201810704080.7."
+        ],
+        [
+          "杨飞，覃德凡，汪志鹏，史顺飞，吴鹏程，邵佳钰，李宏良，李磊，“微细脉冲高频分组电源”，中国发明专利，授权号：ZL202010066380.4."
+        ],
+        [
+          "杨飞，史顺飞，覃德凡，吴鹏程，邵佳钰，汪志鹏，王一娉，徐大波，“中走丝线切割光洁加工用脉冲电源及其加工方法”，中国发明专利，授权号：ZL201911416890.3."
+        ],
+        [
+          "杨飞，史顺飞，覃德凡，汪志鹏，邵佳钰，吴鹏程，李宏良，徐大波，“针对腰鼓问题加工用中走丝线切割脉冲电源及其加工方法”，中国发明专利，授权号：ZL201911423327.9."
+        ],
+        [
+          "杨飞，吴鹏程，覃德凡，邵佳钰，汪志鹏，史顺飞，王一娉，李宏良，李磊，“基于线性非线性控制的交错并联磁集成电火花脉冲电源”，中国发明专利，授权号：ZL201911419828.X."
+        ],
+        [
+          "杨飞，邵佳钰，吴鹏程，史顺飞，汪志鹏，方斌，“一种基于三路电容交错放电的可调型RC微细脉冲电源”，中国发明专利，授权号：ZL201911388730.2."
+        ],
+        [
+          "杨飞，刘亚运，王韬，陈希岩，杨俊，刘伟涵，“一种电火花脉冲电源的新型单周期控制方法”，中国发明专利，授权号：ZL202011366187.9."
+        ],
+        [
+          "杨飞，刘伟涵，刘亚运，陈希岩，杨俊，史顺飞，李磊，“一种往复走丝电火花线切割加工中脉冲电源能量传输回路”，中国发明专利，授权号：ZL202011366338.0."
+        ],
+        [
+          "杨飞，陈希岩，邵佳钰，杨俊，刘伟涵，刘亚运，王韬，“一种用于电火花线切割加工的反激式脉冲电源”，中国发明专利，授权号：ZL202011482579.1."
+        ],
+        [
+          "杨飞，杨俊，刘亚运，陈希岩，刘伟涵，史顺飞，孙金生，“用于高速往复走丝电火花线切割加工的微能脉冲电源”，中国发明专利，授权号：ZL202010804729.X."
+        ],
+        [
+          "杨飞，张开翔，陈希岩，张建超，李玉坤，王新鹏，李磊，“分组式微细电火花加工脉冲电源”，中国发明专利，授权号：ZL202111143815.1"
+        ],
+        [
+          "杨飞，张建超，刘亚运，张开翔，李玉坤，王新鹏，李磊，“一种电火花脉冲电源单周期控制的动态调节策略”，中国发明专利，授权号：ZL202111146165.6"
+        ],
+        [
+          "杨飞，王新鹏，刘亚运，李玉坤，张建超，张开翔，蔡卫峰，“一种中走丝脉冲电源的新型脉宽补偿均流控制方法”，中国发明专利，授权号：ZL202111143817.0"
+        ],
+        [
+          "杨飞，李玉坤，刘亚运，王新鹏，张建超，张开翔，“一种中走丝脉冲电源的放电周期内均流控制方法”，中国发明专利，授权号：ZL202111146160.3."
+        ],
+        [
+          "杨飞，陈玉源，王新鹏，严景烁，郭文宇，唐善鹏，陈风吉，舒益民，“一种用于电火花加工的三电平BUCK脉冲电源”，中国发明专利，授权号：ZL202210618174.9"
+        ],
+        [
+          "杨飞，严景烁，王新鹏，陈玉源，舒益民，陈风吉，唐善鹏，郭文宇，“一种应用于电火花加工脉冲电源的新型峰值电流控制方法”，中国发明专利，授权号：ZL202210618173.4"
+        ],
+        [
+          "杨飞，郭文宇，张建超，舒益民，陈风吉，严景烁，陈玉源，唐善鹏，“一种电火花加工脉冲电源及其电流谷值控制方法”，中国发明专利，授权号：ZL202210848692.X"
+        ],
+        [
+          "杨飞，郑栋炼，张开翔，郭文宇，舒益民，阮新波，“基于ZVS四开关Buck-Boost电路的线性-非线性峰值电流控制策略”，中国发明专利，授权号：ZL202310624050.6"
+        ],
+        [
+          "杨飞，赵越，杨先越，郑栋炼，刘晋宁，方伟，“一种用于电火花加工的开关电容式脉冲电源”，中国发明专利，授权号：ZL202310497784.2"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程："
+        ],
+        [
+          "电力电子技术"
+        ],
+        [
+          "电力系统电磁兼容"
+        ],
+        [
+          "研究生课程："
+        ],
+        [
+          "高频功率元件设计理论"
+        ],
+        [
+          "变换器功率元件设计与应用"
+        ],
+        [
+          "电气工程电磁兼容"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已指导硕士毕业生25人，主要工作单位："
+        ],
+        [
+          "华为研究所（南京、上海）\n华为数能（上海）\n中兴通讯（南京）\n台达（南京、上海）\n汇川技术（苏州、深圳）\n维谛技术（深圳）\n矽力杰半导体（南京）\nMPS（杭州）"
+        ],
+        [
+          "南京博兰德（南京）"
+        ],
+        [
+          "南瑞继保（南京）"
+        ],
+        [
+          "湖南电网"
+        ],
+        [
+          "湖北电网"
+        ],
+        [
+          "浙江电网\n河北电网\n福建电网\n航天513所（烟台）\n中电13所（石家庄）\n北方自动控制技术研究所（太原）\n中电52所（杭州）"
+        ],
+        [
+          "南京机电职业技术学院（南京）"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIvSs5qihJw3AWr7NJIruNtvA7A1!QTaKDcso5WOWGo4"
+}

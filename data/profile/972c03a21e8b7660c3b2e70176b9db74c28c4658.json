@@ -1,0 +1,183 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "古晓宇",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "古晓宇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年1月"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系总支书记"
+        },
+        {
+          "label": "Email",
+          "value": "x.gu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "经济管理学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "物流与供应链管理，闭环供应链，绿色供应链，运筹与优化，可持续发展等。 （欢迎乐观、积极、热爱生活且勇于探索的同学报考）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2015~2018，英国格林尼治大学（University of Greenwich），助教 (Tutor)"
+        ],
+        [
+          "2018~2022，南京理工大学，讲师"
+        ],
+        [
+          "2022~至今，南京理工大学，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012~2014，英国布里斯托尔大学（University of Bristol），网络通信与信号处理，理学硕士"
+        ],
+        [
+          "2015~2018，英国格林尼治大学（University of Greenwich），系统管理与战略，哲学博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "“国家优秀自费留学生奖学金”获得者，2018"
+        ],
+        [
+          "英国格林尼治大学（University of Greenwich）校长奖学金获得者，2014"
+        ],
+        [
+          "英国Santander银行奖学金获得者,2015,2016"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "期刊审稿人"
+        ],
+        [
+          "International Journal of Production Economics"
+        ],
+        [
+          "Transportation Research part E: Logistics and Transporation Review"
+        ],
+        [
+          "Journal of Cleaner Production"
+        ],
+        [
+          "Computers & Industrial Engineering，等等"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金青年科学基金项目：新能源汽车动力电池梯级利用的运营模式与策略研究，2019-2022"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1.Gu, X., Zhou, L., Huang, H., Shi, X., & Ieromonachou, P. (2021). Electric vehicle battery secondary use under government subsidy: A closed-loop supply chain perspective. International Journal of Production Economics, 234, 108035. （SCI）"
+        ],
+        [
+          "2.Gu, X., Ieromonachou, P., & Zhou, L. (2019). Subsidising an electric vehicle supply chain with imperfect information. International Journal of Production Economics, 211, 82-97.（SCI）"
+        ],
+        [
+          "3.Gu, X., Ieromonachou, P., Zhou, L., & Tseng, M. L. (2018). Optimising quantity of manufacturing and remanufacturing in an electric vehicle battery closed-loop supply chain. Industrial Management & Data Systems.（SCI）"
+        ],
+        [
+          "4.Gu, X., Ieromonachou, P., Zhou, L., & Tseng, M. L. (2018). Developing pricing strategy to optimise total profits in an electric vehicle battery closed loop supply chain. Journal of cleaner production, 203, 376-385.（SCI）"
+        ],
+        [
+          "5.Gu, X., Ieromonachou, P., & Zhou, L. (2016, July). A game theory approach in subsidizing electric vehicle supply chain. In 2016 International Conference on Logistics, Informatics and Service Sciences (LISS) (pp. 1-7). IEEE.（EI）"
+        ],
+        [
+          "6.Zhou, L., Xie, J., Gu, X., Lin, Y., Ieromonachou, P., & Zhang, X. (2016). Forecasting return of used products for remanufacturing using Graphical Evaluation and Review Technique (GERT). International Journal of Production Economics, 181, 315-324.（SCI）"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "Gu X., Zhang Z. (2021) IoT Security and New Trends of Solutions. In: García Márquez F.P., Lev B. (eds) Introduction to Internet of Things in Management Science and Operations Research. International Series in Operations Research & Management Science, vol 311. Springer, Cham."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPk1GHOO56bR1dSJJuAkuRs6cyhmUq!uu2G"
+}

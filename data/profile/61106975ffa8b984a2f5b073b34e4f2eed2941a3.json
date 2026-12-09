@@ -1,0 +1,294 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "肖行志",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "肖行志"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江西彭泽"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xingzhi.xiao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "致知楼"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "三维结构电路一体化增材制造技术与装备 1. 轻质高强承载结构高温熔融沉积成形技术 2. 电导通/信息感知/电磁探测等复杂电功能结构喷射与固结成形技术 3. 导电/介电异质材料界面高强度结合技术 4. 三维结构电路一体化增材制造装备研发 招收 机械工程 学硕、专硕和博士研究生"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.12-至今 南京理工大学 机械工程学院 研究员"
+        ],
+        [
+          "2023.07-2025.12 南京理工大学 机械工程学院 副教授"
+        ],
+        [
+          "2018.11-2023.06 南京理工大学 机械工程学院 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012.09-2018.09 南京理工大学 机械工程 博士"
+        ],
+        [
+          "（其中，2014.11-2015.04、2016.02-2018.02 比利时荷语鲁汶大学 微细与精密工程 联合培养博士）"
+        ],
+        [
+          "2008.09-2012.06 南京理工大学 机械工程及自动化 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家级青年人才"
+        ],
+        [
+          "中国科协青年人才托举工程入选者"
+        ],
+        [
+          "江苏省科技进步一等奖"
+        ],
+        [
+          "江苏省科学技术一等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国机械工程学会高级会员、中国兵工学会会员；"
+        ],
+        [
+          "Journal of Manufacturing Processes、Materials & Design、Virtual and Physical Prototyping、Journal of Materials Science & Technology等国际期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持/参与省部、国家级科研项目20余项，其中主持的项目包括："
+        ],
+        [
+          "1. 国家级重点项目课题，三维结构电路共生成形技术，2025-2028，413万元，在研，主持。"
+        ],
+        [
+          "2. 国家自然科学基金面上项目，高粘度银浆电路“热+力+化学”复合固结机理与电/力学性能，2025-2028，48万元，在研，主持。"
+        ],
+        [
+          "3. 国家级重点基金，梯度结构设计制造，2023-2025,170万元，已结题，主持。"
+        ],
+        [
+          "4. 国家级重点项目课题，一体化制造工艺与形性调控，2023-2025，291万，已结题，主持。"
+        ],
+        [
+          "5. 国家级项目，4D打印成形方法，2021-2023，230万，已结题，主持。"
+        ],
+        [
+          "6. 国家自然科学基金青年基金项目，高粘度银浆三维导电线路喷-固一体成形机理，2021-2023，30万，已结题，主持。"
+        ],
+        [
+          "7. 国家级重点项目子课题，一体化制造应用验证，2019-2023，100万，已结题，主持。"
+        ],
+        [
+          "8. 江苏省自然科学基金青年基金项目，基于高粘度纳米银浆喷射打印的三维立体电路成形工艺机理研究，2019-2022，20万，已结题（优秀），主持。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一/通讯作者发表论文近30篇，部分代表性论文如下："
+        ],
+        [
+          "[1] Shun Weng, Xingzhi Xiao, Tingting Liu, Kuan Lu, Gang Li, and Mingfei Gu. Laser sintering of droplets in-flight for inkjet printing of conductive traces on PEEK substrates[J]. Journal of Manufacturing Processes, 2026 169: 13-24."
+        ],
+        [
+          "[2] Mingfei Gu, Xingzhi Xiao, Tingting Liu, Gang Li, Wenhe Liao. In-situ alleviation of surface modifier passivation effects in silver nanoparticle laser sintering process [J]. Journal of Manufacturing Processes, 2025, 139: 239-249."
+        ],
+        [
+          "[3] Gang Li, Xingzhi Xiao, Tingting Liu, Mingfei Gu, Rong Dai, Wenhe Liao, Three-dimensional morphology and contour quality of conductive lines printed by high-viscosity paste jetting [J], Langmuir, 2023, 39(38): 13599-13610."
+        ],
+        [
+          "[4] Haozhen Li, Xingzhi Xiao, Wenhe Liao, Tingting Liu, Gang Li, Numerical simulation and experimental study regarding the cross-sectional morphology of peek monofilament deposition during FDM-based 3D printing [J], Langmuir, 2023, 39(37): 13287-13295."
+        ],
+        [
+          "[5] Xingzhi Xiao, Gang Li, Tingting Liu, Mingfei Gu, Experimental study of the jetting behavior of high-viscosity nano-silver inks in inkjet-based 3D printing [J], Nanomaterials, 2022, 12: 3076."
+        ],
+        [
+          "[6] Linghui Shi, Xingzhi Xiao, Tingting Liu, Wenhe Liao, Linghui Kong, Design and performance of a flexible broadband metamaterial absorbing structure fabricated based on the direct ink writing 3D printing [J], Journal of Physics D-Applied Physics, 2022, 55(45): 455001."
+        ],
+        [
+          "[7] Gang Li, Tingting Liu, Xingzhi Xiao, Mingfei Gu, and Wenhe Liao, Numerical simulations of droplet forming, breaking and depositing behaviors in high-viscosity paste jetting [J], Journal of Manufacturing Processes, 2022, 78: 172-182."
+        ],
+        [
+          "[8] Mingfei Gu, Tingting Liu, Xingzhi Xiao, Gang Li, and Wenhe Liao, Simulation and experimental study of the multisized silver nanoparticles sintering process based on molecular dynamics [J], Nanomaterials, 2022, 12(6): 1030."
+        ],
+        [
+          "[9] Xingzhi Xiao, Kan Zheng, Wenhe Liao, Heng Meng, Study on Cutting Force Model in Ultrasonic Vibration Assisted Side Grinding of Zirconia Ceramics[J], International Journal of Machine Tools & Manufacture, 2016, 104: 58-67."
+        ],
+        [
+          "[10] 陈卓, 肖行志, 王石林, 廖文和, 刘婷婷, 李刚. 导电银浆线路“热气流+激光”复合烧结电性能研究[J], 中国激光, 2025, 52(4): 0402415."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请/授权国家发明专利30余项，部分代表性专利如下："
+        ],
+        [
+          "1. 肖行志, 齐习猛, 刘婷婷, 廖文和, 俎文凯. 一种曲面导电图案一体化成型设备及方法, CN2026171517300"
+        ],
+        [
+          "2. 肖行志, 刘婷婷, 张凯超, 郭程, 邵亮, 廖文和, 俎文凯. 一种同轴压力超声冲击辅助的3D 打印装置及方法, CN2025120095835"
+        ],
+        [
+          "3. 刘婷婷, 孙阳, 肖行志, 廖文和, 俎文凯. 一种基于分子动力学的聚合物界面力学性能模拟方法, ZL202510289539.1"
+        ],
+        [
+          "4. 刘婷婷, 戴嵘, 肖行志, 廖文和, 俎文凯, 李刚. 基于激光烧结提升浆料电路与聚合物基体结合性能的方法, ZL202311808374.1"
+        ],
+        [
+          "5. 刘婷婷, 郑哲, 肖行志, 廖文和, 杜宇雷, 李刚, 顾明飞, 李大伟, 陆正亮. 一种基于3D打印的同轴屏蔽线缆及其制造方法, ZL202210176599.9"
+        ],
+        [
+          "6. 肖行志, 刘婷婷, 顾明飞, 廖文和, 李刚, 张长东, 俎文凯. 一种导电银浆主动控温固结方法. ZL202110847487.7"
+        ],
+        [
+          "7. 刘婷婷, 肖行志, 顾明飞, 廖文和, 俎文凯, 张长东, 李昊真. 一种导电银浆组分设计及性能预测方法, ZL202110847562.X"
+        ],
+        [
+          "8. 廖文和, 肖行志, 李昊真, 刘婷婷, 俎文凯, 张长东, 顾明飞. 一种材料挤出成形3D打印成形质量提升方法, ZL202110844886.8"
+        ],
+        [
+          "9. 肖行志, 廖文和, 李昊真, 俎文凯, 顾明飞, 张长东, 刘婷婷. 一种激光环绕跟随3D打印装置. ZL202010147854.8"
+        ],
+        [
+          "10. 刘婷婷, 肖行志, 顾明飞, 廖文和, 俎文凯, 李昊真, 张长东. 一种导电银浆复合烧结方法及装置. ZL202010147385.X"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：《机械制造基础》（中、英文课程）"
+        ],
+        [
+          "研究生课程：《增材制造技术》、《先进材料智能增减等材制造技术》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导/协助指导硕士研究生6名、博士研究生6名。"
+        ],
+        [
+          "每年招收硕士研究生2~4名、博士研究生1名"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在团队：微纳卫星设计与整体制造团队、“数控成形技术与装备”国家地方联合工程实验室"
+        ],
+        [
+          "在国家级领军人才廖文和教授、刘婷婷教授带领下，现有专职教师21人，其中教授/研究员10人，副教授11人，硕博士研究生150名左右。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KL!vfkHV1r6NLxECrJ!h8kaARHZJYV5lD-pH9768vff1"
+}

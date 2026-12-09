@@ -1,0 +1,298 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "程国枭",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "程国枭"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽合肥市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chengguoxiao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "国防重点学科实验室"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号鼎新楼A923"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "长期专注于微波毫米波集成电路与射频探测微系统研究，主要涉及以下几个方向： 1、 微波毫米波集成电路。基于射频探测微系统专用芯片在“功率”与“集成”两维度的内在需求特性，研究硅基、III/V族功率放大器（PA）等单片集成电路；研究硅基收发前端（TRX）和锁相环（PLL）频率源等微波毫米波片上系统（SoC）。 2、 新体制近程探测微系统与芯片。基于时间、频率、极化、波束等多维度分集技术，研究硅基射频有源/无源单边带时间调制芯片（STM）与天线阵列一体化设计技术，实现低成本高精度的近程目标新体制探测微系统。 3、 射频近程目标探测集成系统。开展集传感、执行、能源多功能于一体的微系统研究，研究多物理场模拟仿真手段、可靠性先进集成封装技术。 本人所在项目组隶属“近程射频感知芯片与微系统教育部重点实验室”，项目组研究方向涉及天线、射频系统、射频/数字芯片、信号处理等，方便开展交叉课题研究、联合课题指导。 课题组具有格罗方德（GF）、台积电（TSMC）、中芯国际（SMIC）、华虹（HHGrace）等多家稳定的芯片流片渠道、集成电路专用设计平台，实验室建有射频测试专用平台，测试仪器包括安捷伦矢量网络分析仪、信号源、频谱分析仪等。 硕士研究生需完成至少一次完整的芯片流片与测试。同时鼓励优秀本科学生参与科研训练、本科毕设以及课题组的科研项目实践，资助优秀学生参与国内外会议开展学术交流。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.05 ~ 至今 南京理工大学，电子工程与光电技术学院，副研究员；"
+        ],
+        [
+          "2019.06 ~ 2025.05 南京理工大学，电子工程与光电技术学院，讲师。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013.09 ~ 2019.06 东南大学，电路与系统，射频集成电路与系统方向，工学博士"
+        ],
+        [
+          "2009.09 ~ 2013.06 南京理工大学，通信工程专业，工学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2023年，中国电子教育学会研究生教育分会全国信息与电子学科研究生教育征文一等奖；"
+        ],
+        [
+          "2023年，江苏省高校微课教学比赛三等奖；"
+        ],
+        [
+          "2020年，江苏省“双创博士”；"
+        ],
+        [
+          "2019年，Microelectronics Journal 2019 Best Paper 。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省集成电路学会模拟集成电路专委会秘书长"
+        ],
+        [
+          "《微波学报》青年编委"
+        ],
+        [
+          "中国电子学会会员、IEEE会员"
+        ],
+        [
+          "IEEE Transactions on Circuits and Systems, IEEE Transactions on Very Large Scale Integration Systems 等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "2024-2025年，XX重点实验室稳定支持项目，主持；"
+        ],
+        [
+          "2022-2024年，国家自然科学基金青年基金，主持；"
+        ],
+        [
+          "2021-2022年，XX重点实验室基金，主持；"
+        ],
+        [
+          "2021-2023年，企业横向课题，主持。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在国际期刊和国际会议上发表论文40余篇，授权发明专利6项。近三年的代表性论文如下："
+        ],
+        [
+          "1、M. Zhou, Z. Li, G. Cheng*, C. Zhou, W. Kang and W. Wu, \"24–30-/36–45-GHz Frequency Multiplier With ×4, ×6, and Concurrent Modes for 5G Applications,\" in IEEE Microwave and Wireless Technology Letters, 2025."
+        ],
+        [
+          "2、Z. Chen, C. Zhou, G. Cheng, W. Kang, W. Wu, et al., \"A W-Band Active Quasi-Circulator With Low Loss, Low NF, and Low Power,\" in IEEE Microwave and Wireless Technology Letters, 2025."
+        ],
+        [
+          "3、Y. Jiang, G. Yang, Y. Xie, G. Cheng* and W. Kang, \"Fully Integrated Low-Power X-Band Radar Transceiver Using 130-nm CMOS,\" 2025 International Conference on Microwave and Millimeter Wave Technology (ICMMT), Xian, China, 2025, pp. 1-3 (本科生科研训练成果）"
+        ],
+        [
+          "4、Q. Ma, A. Sun, B. Wu, G. Cheng* and W. Kang, \"An 84-110 GHz Wideband Power Amplifier in 130 nm SiGe BiCMOS Technology,\" 2025 International Conference on Microwave and Millimeter Wave Technology (ICMMT), Xian, China, 2025, pp. 1-3"
+        ],
+        [
+          "5、J. Shi, Z. Li, M. Zhou, G. Cheng* and W. Kang, \"A Low-Phase-Noise 6.0~7.5 GHz Class-D VCO Using a CM-Resonance-Extension Inductor,\" 2024 IEEE MTT-S International Microwave Workshop Series on Advanced Materials and Processes for RF and THz Applications (IMWS-AMP), Nanjing, China, 2024, pp. 1-3"
+        ],
+        [
+          "6、Y. Feng, L. Wang, G. Cheng* and W. Kang, \"A 10.7~16.5 GHz N-path True-Time-Delay Using Variable Shared-Inductor and Negative- R,\" 2024 IEEE MTT-S International Microwave Workshop Series on Advanced Materials and Processes for RF and THz Applications (IMWS-AMP), Nanjing, China, 2024, pp. 1-3"
+        ],
+        [
+          "7、Y. Ye, P. Yang, J. Yuan, G. Cheng* and W. Wu, \"DC-20 GHz High Isolation SP3T Switch in 0.13-μm CMOS using Deep-N-Well Transistors,\" 2024 International Conference on Microwave and Millimeter Wave Technology (ICMMT), Bejing, China, 2024, pp. 1-3 (本科生科研训练成果）"
+        ],
+        [
+          "8、L. Jiang, Z. Wang, Z. Li and G. Cheng*, \"A Single-Sideband Time Modulator with Extremely High Modulation Frequency in 130-nm CMOS,\" 2024 International Applied Computational Electromagnetics Society Symposium (ACES-China), Xi'an, China, 2024, pp. 1-3"
+        ],
+        [
+          "9、T. Wang, L. Wang, Q. Ma and G. Cheng*, \"A Compact CMOS Broadband Single-Sideband Time Modulator Based on 4-bit Vector-Sum Phase Shifter,\" 2024 International Applied Computational Electromagnetics Society Symposium (ACES-China), Xi'an, China, 2024, pp. 1-3"
+        ],
+        [
+          "10、M. Zhou, G. Cheng*, Yiming Chen and Wen Wu. A 42 GHz low phase noise Colpitts VCO in 180-nm SiGe BiCMOS. 2023 6th International Conference on Circuits, Systems and Simulation (ICCSS 2023) 19/05/2023 - 21/05/2023 Suzhou, China (本科生科研训练成果）"
+        ],
+        [
+          "11、G. Cheng, J. -D. Zhang, Q. Chen and W. Wu. Analysis and Design of Wideband Active Single-Sideband Time Modulator in 0.13-μm CMOS[J]. IEEE Transactions on Circuits and Systems I: Regular Papers, 2025, 72(1): 85-98"
+        ],
+        [
+          "12、G. Cheng, T. Wang, Z. Li, J. -D. Zhang, Q. Chen and W. Wu. A 0.22 mm2 0.5 ∼ 4 GHz Active Single-Sideband Time Modulator With a Single Digital-Sequence Control[J]. IEEE Microwave and Wireless Technology Letters, 2024, 34(12): 1375-1378"
+        ],
+        [
+          "13、G. Cheng, W. Wu, J.-D. Zhang, Q. Chen. Analysis and design of a Ku-band bidirectional time-varying vector-sum phase shifter in 0.13-μm CMOS technology[J]. IEEE Transactions on Circuits and Systems II: Express Briefs, 2023, 70(3): 929-933"
+        ],
+        [
+          "14、G. Cheng, J.-D. Zhang, Q. Chen, B. Sima, W. Wu. CMOS variable-gain phase shifter based on time-varying vector-sum method and its application to Ku-band phased array[J]. Microelectronics Journal, 2023, 131: 105672"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "担任《模拟电子线路》课程任课教师（本科春季学期-专业基础课，3.5学分）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1）硕士研究生："
+        ],
+        [
+          "王**（19级，东大读博）"
+        ],
+        [
+          "黄**（20级，Verisilicon ）、曹*（20级，55）、朱**（20级，Vanchip）"
+        ],
+        [
+          "陈**（21级，55）、陈*（21级，55）、黄*（21级）"
+        ],
+        [
+          "王*（22级，55）、姜*（22级，CMCC）、史**（22级，Hisilicon）"
+        ],
+        [
+          "王*（23级）、马*（23级）、王**（23级）、李**（23级）、冯*（23级）"
+        ],
+        [
+          "周**（24级）、周**（24级）、孙*（24级）、吴**（24级）、魏**（24级）"
+        ],
+        [
+          "2）本科生："
+        ],
+        [
+          "谷**、冯**、王**（18级校重点科研训练，优）"
+        ],
+        [
+          "王**、陈**、陈**（19级省级科研训练，优）"
+        ],
+        [
+          "周**、王**、张**（20级省级科研训练，优）"
+        ],
+        [
+          "叶**、杨**、袁*（21级校重点科研训练，优）"
+        ],
+        [
+          "江**、杨*、谢**（22级省级科研训练）；杨*、郑*、聂**（22级校普通科研训练）"
+        ],
+        [
+          "张*、魏**、刘**（23级省级科研训练）；吴**、刘**、唐**（23级校普通科研训练）；陶**、孙**（23级校普通科研训练）"
+        ],
+        [
+          "冯**（18级毕设）；李**（18级毕设）"
+        ],
+        [
+          "王**（19级毕设，优）、陈**（19级毕设）、王**（19级毕设）、陈**（19级毕设）"
+        ],
+        [
+          "周**（20级毕设，优）、周**（20级毕设）、马**（20级毕设）"
+        ],
+        [
+          "杨**（21级毕设，优、推省）、叶**（21级毕设）、袁*（21级毕设）、孙**（21级毕设）"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本人所在的“近程射频感知芯片与微系统教育部重点实验室”是一个优秀的科研团队。教育部重点实验室主任为吴文教授，目前有核心科研骨干30余人，形成了从天线、射频芯片到射频微系统，再到后端信号处理的完整研发团队。多年来，团队紧紧围绕武器系统的智能化发展需求，重点开展近程射频感知微系统及相关天线、射频芯片、电磁防护和信号信息处理等技术研究。"
+        ],
+        [
+          "“近程射频感知芯片与微系统教育部重点实验室”的硬件资源方面拥有微波毫米波系统实验室、微波暗室与常规芯片测试系统，配有激光蚀刻机、键合机、封焊机等微波电路加工设备，配有探针台及射频探针、毫米波矢量网络分析仪、毫米波功率计、毫米波和微波波段的近场测试仪器和设备等，同时还具有稳定的国内外芯片流片渠道和PCB加工渠道；软件资源方面拥有性能优良的计算机工作站、大数据存储服务器和项目研究所需的EDA仿真软件，在电路设计、电磁建模与模型仿真优化等方面可以顺利地展开工作。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KG1d6b5SrbrAsOfsnIfcWDnTqln4tfV5A4U7yb5dJjht"
+}

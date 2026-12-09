@@ -1,0 +1,180 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "崔美姬",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "崔美姬"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏东台"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "cui_mj@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "智能科学与技术学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.researchgate.net/profile/Meiji-Cui?ev=hdr_xprf"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "人工智能算法及应用、智能优化算法及应用、机器学习、数据孪生建模与优化等。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.07-至今 南京理工大学智能科学与技术学院 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2016.09-2022.06 同济大学 控制科学与工程 博士"
+        ],
+        [
+          "2020.01-2021.01 美国新泽西理工学院 电子与计算机系 联合培养博士"
+        ],
+        [
+          "2019.08-2019.11 釜山国立大学 工业工程系 访问交流"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省自动化学会智能优化与调度专委会委员、IEEE会员、CCF会员。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "江苏省自然科学基金青年基金，2023.09-2026.09，20万，主持，在研。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Meiji Cui, Li Li*, Mengchu Zhou*, and Abdullah Abusorrah. Surrogate-assisted autoencoder-embedded evolutionary optimization algorithm to solve high-dimensional expensive problems[J]. IEEE Transactions on Evolutionary Computation, 2022, 26(4): 676-689. (中科院一区Top, IF:11.7, ESI高被引)"
+        ],
+        [
+          "[2] Meiji Cui, Li Li*, Mengchu Zhou*, Jiankai Li, Abdullah Abusorrah, and Khaled Sedraoui. A bi-population cooperative optimization algorithm assisted by an autoencoder for medium-scale expensive problems[J]. IEEE/CAA Journal of Automatica Sinica, 2022, 9(11): 1952-1966.(南理工A类, 中科院一区Top, IF:19.2)"
+        ],
+        [
+          "[3] Meiji Cui, Wenping Wang, Shuwei Zhu*, Wei Fang, Mengchu Tian. A novel reference solution selection strategy based on auxiliary space for large-scale multi-objective optimization[J]. Information Sciences, 2026, 735: 123101. (南理工B类)"
+        ],
+        [
+          "[4] 崔美姬, 曾流生, 田梦楚, 方伟, 朱书伟. 面向不规则超多目标优化问题的自适应增强泛化Pareto支配的进化算法[J]. 控制与决策, 2025, 40(11): 3424-3436. (南理工B类)"
+        ],
+        [
+          "[5] Mengchu Zhou*, Meiji Cui*, Dian Xu, Shuwei Zhu, Ziyan Zhao, and Abdullah Abusorrah. Evolutionary optimization methods for high-dimensional expensive problems: A survey[J]. IEEE/CAA Journal of Automatica Sinica, 2024, 11(5): 1092-1105. (南理工A类,中科院一区Top, IF:19.2, ESI高被引)"
+        ],
+        [
+          "[6] Shuwei Zhu, Yimo Zhang, Wei Fang, Meiji Cui*, Kalyanmoy Deb. Regression and Relation-Assisted Evolutionary Algorithm for High-dimensional Expensive Multi-objective Optimization[J]. Swarm and Evolutionary Computation, 2025, 97: 101978. (南理工B类,中科院小类一区, IF:8.5)"
+        ],
+        [
+          "[7] Mengchu Tian, Meiji Cui*, Zhimin Chen, et al. MFR-YOLOv10: Object detection in UAV-taken images based on multilayer feature reconstruction network[J]. Chinese Journal of Aeronautics, 2025: 103456. (南理工A类,中科院一区Top, IF:5.7)"
+        ],
+        [
+          "[8] Shuwei Zhu, Wenping Wang, Wei Fang, Meiji Cui*. Critical vector based evolutionary algorithm for large-scale multi-objective optimization[J]. Cluster Computing, 2025, 28(3): 190. (中科院三区, IF:4.1)"
+        ],
+        [
+          "[9] Mengchu Tian, Meiji Cui*, Shaohua Yu, et al. SCDF-YOLOv11: Selection and compensation detailed feature integration network for UAV detection[J]. Chinese Journal of Aeronautics, 2025: 103998. (南理工A类,中科院一区Top, IF:5.7)"
+        ],
+        [
+          "*为通讯作者"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "智能优化算法"
+        ],
+        [
+          "生产系统建模与仿真"
+        ],
+        [
+          "工业网络与信息系统综合实践"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCvpYOS0JUBpsVkuXgv9MY3Ee8IWzSx6Mp4PmrOkjnRN"
+}

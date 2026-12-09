@@ -1,0 +1,230 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陈传庆",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈传庆"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东临朐县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chuanqingchen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学机械学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.researchgate.net/profile/Chuanqing-Chen"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.接触/碰撞力学 2.冲击动力学 3.力学超材料"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2026/01至今，南京理工大学，机械工程学院，副教授"
+        ],
+        [
+          "2023/03-2025/12, 南京大学, 现代工程与应用科学学院, 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2021/12 – 2022/11, 米兰理工大学, 访问学者"
+        ],
+        [
+          "2016/09 – 2022/11, 南京理工大学, 固体力学专业, 博士"
+        ],
+        [
+          "2012/09 – 2016/06,南京理工大学, 工程力学系, 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省“卓越博士后”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Theoretical and Applied mechanics Letters 客座编辑，Engineering Structures，Composites Part B: Engineering，Defence Technology，Structures，Thin-Walled Structures，Theoretical and Applied mechanics Letters等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金青年基金C类，中国博士后面上基金，博士后国资计划C档。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Chen C, Lu W, Sun J, He Y, Chen L, Li C, et al. Blast resistance of hexachiral matrix local resonance hybrid metamaterial beams. Int J Mech Sci 2026;310:111081. https://doi.org/10.1016/j.ijmecsci.2025.111081."
+        ],
+        [
+          "[2] Chen C, He Y, Xu R, Gao C, Li X, Lu M. Dynamic behaviors of sandwich panels with 3D-printed gradient auxetic cores subjected to blast load. Int J Impact Eng 2024;188:104943. https://doi.org/10.1016/j.ijimpeng.2024.104943."
+        ],
+        [
+          "[3] Chen C, Airoldi A, Caporale AM, Sala G, Yin X. Impact response of composite energy absorbers based on foam-filled metallic and polymeric auxetic frames. Compos Struct 2024;331:117916. https://doi.org/10.1016/j.compstruct.2024.117916."
+        ],
+        [
+          "[4] Wang Z, Sun F, Xu X, Li X, Chen C, Lu M. Topological edge states in reconfigurable multi-stable mechanical metamaterials. Thin-Walled Struct 2024;202:112111. https://doi.org/10.1016/j.tws.2024.112111.（通讯）"
+        ],
+        [
+          "[5] Li Y, Ju Z, Cao B, Lin Y, Mai Z, Deng Q, et al. Experimental and theoretical investigations on the temperature-dependent quasi-static mechanical properties of polymer-based hexachiral auxetic metamaterials. Thin-Walled Struct 2026;218:114164. https://doi.org/10.1016/j.tws.2025.114164.（通讯）"
+        ],
+        [
+          "[6] Chen C, He Y, Chen Y, Lu G, Lu M-H, Li X. Impact dynamics of mechanical metamaterials: A short review and perspective. Forces Mech 2025;21:100335. https://doi.org/10.1016/j.finmec.2025.100335."
+        ],
+        [
+          "[7] Chen C, Lu M-H, Li X. Applications of mechanical metamaterials in aerospace engineering. Chin J Aeronaut 2026:104361. https://doi.org/10.1016/j.cja.2026.104361."
+        ],
+        [
+          "[8] Chen C, Lu H, Wang J, Gao G, Li X, Wang M. A theoretical model to predict the elastic response of simply supported cylindrical shell under inner blast. Acta Mech Sin 2026;42:425071. https://doi.org/10.1007/s10409-025-25071-x."
+        ],
+        [
+          "[9] Chen C, Jiang L, Wang H, Huang W, Li X, Lu M, et al. Quasi-static and dynamic responses of gradient hexachiral auxetics: Experimental and numerical analysis. Mater Today Commun 2024;41:110670. https://doi.org/10.1016/j.mtcomm.2024.110670."
+        ],
+        [
+          "[10] Chen C, Yin X, Wang H, Jin T, Zhang L, Xie W, et al. Unloading behavior of low velocity impact between elastic and elastic–plastic bodies. Tribol Int 2020;151:106485. https://doi.org/10.1016/j.triboint.2020.106485."
+        ],
+        [
+          "[11] Chen C, Wang Q, Wang H, Ding H, Hu W, Xie W, et al. Contact Unloading Behaviors of Elastic-Power-Law Strain Hardening Material Considering Indenter Elasticity Effect. J Tribol 2022;144:121501. https://doi.org/10.1115/1.4055028."
+        ],
+        [
+          "[12] Chen C, Abdel Wahab M, Wang Q, Yin X. Unloading of Low Velocity Impact Between Elastic and Elastic-Plastic Bodies. In: Abdel Wahab M, editor. Proc. 9th Int. Conf. Fract. Fatigue Wear, Singapore: Springer; 2022, p. 47–66. https://doi.org/10.1007/978-981-16-8810-2_5."
+        ],
+        [
+          "[13] Wang H, Wang Y, Yu A, Gu M, Li J, Jia D, et al. Dynamic response and blast-wave mitigation of EVA foam matrix local resonant elastic metamaterial composite beams. Int J Impact Eng 2026;214:105717. https://doi.org/10.1016/j.ijimpeng.2026.105717."
+        ],
+        [
+          "[14] Li X, Chen C. DEFORMATION MODES OF GRADIENT HEXACHIRAL AUXETICS UNDER IMPACT LOADINGS, Edinburgh, UK: 2025, p. 199–211. https://doi.org/10.2495/SUSI250181."
+        ],
+        [
+          "[15] He Y, Sun J, Chen C, Li X, Lu M-H, Chen Y-F. A review of energy dissipation mechanisms and deformation behaviors of typical mechanical metamaterials. Chin Sci Bull 2026;71:2803–21. https://doi.org/10.1360/CSB-2025-5681."
+        ],
+        [
+          "[16] Li Y, Yu Y, Chen C, Xu R, He Y, Li X, et al. Programmable Elastic Wave Control Via Mechanical‐Acoustic Interaction in Bistable Metamaterials. Adv Sci 2026:e76005. https://doi.org/10.1002/advs.76005."
+        ],
+        [
+          "[17] Xu R, He Y, Chen C, Sun J, Li X, Lu M, et al. Rotation‐Based Snap‐Fit Mechanical Metamaterials. Adv Sci 2025;12:2501749. https://doi.org/10.1002/advs.202501749."
+        ],
+        [
+          "[18] Xu R, Chen C, Sun J, He Y, Li X, Lu M-H, et al. The design, manufacture and application of multistable mechanical metamaterials-a state-of-the-art review. Int J Extreme Manuf 2023;5:042013. https://doi.org/10.1088/2631-7990/acf96a."
+        ],
+        [
+          "[19] He Y, Chen C, Sun J, Lu M-H, Chen Y-F, Li X. Deformation and failure of 3D-Printed origami-inspired sandwich beam under blast loading. Int J Impact Eng 2025;206:105471. https://doi.org/10.1016/j.ijimpeng.2025.105471."
+        ],
+        [
+          "[20] Gao C, Yin X, Guo Y, Jiang L, Wang C, Chen C, et al. A strain rate-dependent hybrid model for transient response prediction of elastoplastic plates subjected to sphere impact. Int J Solids Struct 2026;339:114167. https://doi.org/10.1016/j.ijsolstr.2026.114167."
+        ],
+        [
+          "[21] Guo Y, Yin X, Yu B, Hao Q, Xiao X, Jiang L, et al. Experimental analysis of dynamic behavior of elastic visco-plastic beam under repeated mass impacts. Int J Impact Eng 2023;171:104371. https://doi.org/10.1016/j.ijimpeng.2022.104371."
+        ],
+        [
+          "[22] Dong X, Yin X, Deng Q, Yu B, Wang H, Weng P, et al. Local contact behavior between elastic and elastic–plastic bodies. Int J Solids Struct 2018;150:22–39. https://doi.org/10.1016/j.ijsolstr.2018.05.020."
+        ],
+        [
+          "[23] Weng P, Yin X, Hu W, Yuan H, Chen C, Ding H, et al. Piecewise linear deformation characteristics and a contact model for elastic-plastic indentation considering indenter elasticity. Tribol Int 2021;162:107114. https://doi.org/10.1016/j.triboint.2021.107114."
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队负责人为李鑫教授。"
+        ],
+        [
+          "李鑫，南京理工大学机械工程学院教授、博士生导师，国家自然科学基金优秀青年科学基金获得者。主要从事爆炸与冲击动力学、轻质防护结构及多功能力学超材料研究，重点关注极端载荷下材料与结构的动态响应与失效机制，以及新型超材料的冲击吸能、应力波调控和多功能协同设计。先后主持国家自然科学基金优秀青年科学基金、面上项目和青年科学基金等科研项目，在复合材料冲击响应、夹层结构抗爆及力学超材料领域发表学术论文100余篇。现任 International Journal of Impact Engineering、Theoretical and Applied Mechanics Letters、Acta Mechanica Solida Sinica 等期刊编委。曾获“爆炸力学优秀青年学者”“超材料优秀青年学者”和“ICCES Outstanding Young Researcher Award”等荣誉。"
+        ],
+        [
+          "团队重视学生的个性化培养和科研能力提升，鼓励成员独立思考、自由探索并开展交叉合作。团队学术氛围活跃，师生关系融洽，成员之间团结协作、交流充分，既秉持严谨务实的科研态度，也保持开放、轻松、充满活力的团队氛围。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEXUGbyqEulVSUfSGbwiYcBro8a1Ieyom51cQXHWEweP"
+}

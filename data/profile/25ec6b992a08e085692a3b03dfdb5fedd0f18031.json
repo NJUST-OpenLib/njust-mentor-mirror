@@ -1,0 +1,371 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "吴烨",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "吴烨"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "福建永安市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wuye@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "计算机学院#4048"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://nimgroup.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "课题组招生说明（课题组风格请见：https://nimgroup.github.io/about/） 本课题组聚焦医疗健康领域人工智能技术，研究方向涵盖神经导航、脑机接口、生物医学信息分析、脑科学与类脑智能等，核心围绕机器学习与 AI 在智慧医疗的应用、人脑数字孪生基础研究及 AI for health 科学研究 招生计划 博士研究生 1-2 名 / 年、硕士研究生 3-4 名 / 年，以及科研助理（A 类/B类）、博士后、助理研究员 欢迎各年级本科生参与前沿研究 其他说明 为每位学生提供个性化培养方式，适配读博、就业、出国深造、考公等不同发展方向，旨在培养 “个性化独当一面” 的能力 可直接联系课题组成员了解课题组情况：https://nimgroup.github.io/members/，也可直接与我沟通报名～"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "南京理工大学 教授"
+        ],
+        [
+          "北卡罗莱纳州大学教堂山分校（美国） 博士后研究员"
+        ],
+        [
+          "北卡罗莱纳州大学教堂山分校（美国） 联合培养博士研究生"
+        ],
+        [
+          "哈佛大学（美国） 联合培养博士研究生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2026年 入选 闽江学者讲座教授\n2026年 荣获 Future X 海外科技创业（金奖）\n2024年 荣获 中国发明协会 “发明创业创新”(一等奖)\n2023年 入选 国家（海外）高层次青年人才计划\n2022年 入选 江苏特聘教授\n2021年 荣获 国际医学磁共振协会(ISMRM) (卓越论文奖)\n2021年 荣获 国际人脑图谱协会(OHBM) (杰出论文奖)\n2020年 荣获 国际医学图像计算和计算机辅助干预协会 (MICCAI) (NIH奖)\n2020年 荣获 Medical Image Analysis (最佳论文奖，亚军)\n2020年 荣获 国际“互联网+”创新创业大赛 主赛道（全国金奖）\n2020年 荣获 浙江省“互联网+”创新创业大赛 主赛道（总冠军、特等奖）\n2018年 荣获 国际医学图像计算和计算机辅助干预协会(MICCAI) (学生旅行奖)\n2016年 荣获 浙江省“互联网+”创新创业大赛（特等奖）\n2015年 荣获 首批国家级“小平”科技创新团队奖（主持）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "- Editorial Board"
+        ],
+        [
+          "The Innovation、Brain-X、Frontiers in Neuroscience、Frontiers in Radiology、Radiation Medicine and Protection、Alpha Psychiatry、数据采集与处理、Scientific Reports、EngMedicine、Discover Psychology、BMC Medical Imaging"
+        ],
+        [
+          "- Journal Reviewer"
+        ],
+        [
+          "IEEE Transaction on Medical Imaging、IEEE Journal of Biomedical and Health Informatics、Medical Image Analysis、Neuroimage、Pattern Recognition、Human Brain Mapping、Plos One、Behavioural Brain Research、Frontiers in Neuroscience、Frontiers in Aging Neuroscience、Frontiers in Big Data、Frontiers of Information Technology and Electronic Engineering、etc"
+        ],
+        [
+          "- Program Committee Member"
+        ],
+        [
+          "MICCAI、CDMRI、ISBI、OHBM 、ISMRM"
+        ],
+        [
+          "- Area Chair"
+        ],
+        [
+          "MICCAI"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "目前承担国家级、省部级等项目十余项："
+        ],
+        [
+          "- 国家（海外）高层次青年人才项目，主持"
+        ],
+        [
+          "- GF杰出人才培育基金，主持"
+        ],
+        [
+          "- 江苏省重大人才工程项目，主持"
+        ],
+        [
+          "- 国家自然科学基金（青年），主持"
+        ],
+        [
+          "- 南京理工大学青年拔尖人才计划科研基金，主持"
+        ],
+        [
+          "- 国家重点研发计划，子课题 主持"
+        ],
+        [
+          "- 科技部政府间重点专项，子课题 主持"
+        ],
+        [
+          "- 江苏省基础研究计划重点项目，课题 主持"
+        ],
+        [
+          "- 中国高等教育科学研究规划课题，主持"
+        ],
+        [
+          "- 南京市科技创新计划，主持"
+        ],
+        [
+          "- 研究生培养创新工程，主持"
+        ],
+        [
+          "- 本科教学工程项目，主持"
+        ],
+        [
+          "- 多项高校、企业、研究院等联合项目，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Cao, S. (硕士生) et al., 2026. SF-DIFF: JOINT SPATIAL-FREQUENCY DIFFUSION MODEL FOR PROBING HUMAN BRAIN TISSUE MICROARCHITECTURE. IEEE International Conference on Image Processing. [NJUST-A]"
+        ],
+        [
+          "You, Q. (硕士生) et al., 2026. PRIOR-GUIDED FLEXIBLE FINE-SCALE BRAIN PARCELLATION ON DIFFUSION MRI IN EXTREMELY LABEL-SCARCE SCENARIOS. IEEE International Conference on Image Processing. [NJUST-A]"
+        ],
+        [
+          "He, Y. (硕士生) et al., 2026. A high-resolution functional network-organized atlas of human superficial white matter from ultra-high-field diffusion MRI. iScience. [Q1, Cell Press]"
+        ],
+        [
+          "Wan, Z. (博士生) et al., 2026. Unveiling Brain-Body Axis Interactions in Psychiatric-Endocrine Disorder with Deep Graph Causal Neural Network. International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI). [NJUST-A]"
+        ],
+        [
+          "Wang, T. (硕士生) et al., 2026. Deep Learning Empowered Microstructure Codebook: New Paradigm for Multi-Parameter Tissue Characterization Estimation. Human Brain Mapping. [NJUST-B, Q1, TOP]"
+        ],
+        [
+          "Wan, Z. (博士生) et al., 2026. Constructing fine‐grained subcortical atlases with connectional consensus graph representation learning. Physics in Medicine and Biology. [NJUST-B]"
+        ],
+        [
+          "Wan, Z. (博士生) et al., 2026. White Matter Neural Circuit in the Human Brain: A Cluster-Level Identification via Ensemble Tractography. International Society for Magnetic Resonance in Medicine (ISMRM). [Oral, Top 4%]"
+        ],
+        [
+          "He, Y. (硕士生) et al., 2026. Decoding the Influence of Superficial White Matter on Brain Structure–Function Coupling via Explainable Graph Convolutional Networks. International Society for Magnetic Resonance in Medicine (ISMRM)."
+        ],
+        [
+          "Yip, H. (本科生) et al., 2026. Detailed Connectomic Cluster Resource for White Matter Mapping From Ultra-High-Field Diffusion MRI. NeuroImage. [NJUST-B, Q1, TOP]"
+        ],
+        [
+          "Zhang, C. (博士生) et al., AUTOATQ: AUTOMATING ALONG-TRACT QUANTIFICATION WITHOUT TRACTOGRAPHY. In 2026 IEEE International Symposium on Biomedical Imaging (ISBI). [NJUST-B]"
+        ],
+        [
+          "Ming, Z. (硕士生) et al., JACOBIAN DETERMINANT QUANTIFIES WHITE MATTER PLASTICITY ASSOCIATED WITH SSRI RESPONSE IN DEPRESSION. In 2026 IEEE International Symposium on Biomedical Imaging (ISBI). [NJUST-B]"
+        ],
+        [
+          "Wang, T. (硕士生) et al., SYNTHESIZED ULTRA-HIGH B-VALUE DIFFUSION IMAGES FOR CHARACTERIZATION OF NEURITE AND SOMA ORGANIZATION. In 2026 IEEE International Symposium on Biomedical Imaging (ISBI). [NJUST-B]"
+        ],
+        [
+          "Yu, J. (硕士生) et al., ARTIFACT CORRECTION AND QUALITY ASSESSMENT VIA PERCEPTUAL CONTRASTIVE LEARNING ON DIFFUSION MRI. In 2026 IEEE International Symposium on Biomedical Imaging (ISBI). [NJUST-B]"
+        ],
+        [
+          "Cao, S. (硕士生) et al., MICROSTRUCTURE INFORMED MAMBA VISION MASKED AUTOENCODER FOR PERSONALIZED BRAIN INJURY DETECTION FROM DIFFUSION MRI. In 2026 IEEE International Symposium on Biomedical Imaging (ISBI). [NJUST-B]"
+        ],
+        [
+          "Zhuang, S.P. (硕士生) et al., 2026. Superficial white matter microstructural impairments correlate with functional alterations and disease severity in early-stage amyotrophic lateral sclerosis. La radiologia medica. [Q1, TOP]"
+        ],
+        [
+          "Yip, H. (本科生) et al., Heterogeneity in brain morphology and psychological, cognitive, and contextual factors of gender identity. Brain-X. [Q1]"
+        ],
+        [
+          "Wang, T. (硕士生) et al. Revitalizing Quantitative Imaging with a High-Quality Microstructural Codebook on Diffusion MRI. In 2025 IEEE International Conference on Bioinformatics and Biomedicine (BIBM). [Student Travel Award, CCF-B, NJUST-B]"
+        ],
+        [
+          "Wan, Z. (博士生) et al., Consensus Graph Representation Learning for Subcortical Parcellation on Diffusion MRI. In 2025 IEEE International Conference on Bioinformatics and Biomedicine (BIBM). [Oral, Top 4%, Student Travel Award, CCF-B, NJUST-B]"
+        ],
+        [
+          "Zhai, Y. (硕士生) et al., Cross-Species Cortical Parcellation via Homology Consensus Graph Representation Learning from Diffusion MRI Tractography. In 2025 IEEE International Conference on Bioinformatics and Biomedicine (BIBM). [Student Travel Award, CCF-B, NJUST-B]"
+        ],
+        [
+          "Zhai, Y. (硕士生) et al., 2025. Exploring Consistency of Connectome Across Species Using Inter-bundle Topological Graph Network (ibTGN). International Society for Magnetic Resonance in Medicine (ISMRM). [Oral, Top 4%]"
+        ],
+        [
+          "He, Y. (硕士生) et al., 2025. Multifaceted Atlas of Superficial White Matter Pathway Using Ultra‐High‐Field Diffusion MRI. International Society for Magnetic Resonance in Medicine (ISMRM). [Oral, Top 4%]"
+        ],
+        [
+          "Liu, Y. (硕士生) et al., 2025. Dual-Branch Deep Unfolding Network for Compressed Sensing MRI Reconstruction. IEEE Journal of Biomedical and Health Informatics. [Q1, TOP]"
+        ],
+        [
+          "Yip, H. (本科生) et al., 2025. Heterogeneity in brain morphology and psychological, cognitive, and contextual factors of gender identity. Brain‐X."
+        ],
+        [
+          "Lee, J. (本科生) et al., 2025. Toward diffusion MRI in the diagnosis and treatment of pancreatic cancer. Medical Oncology. [Q2]"
+        ],
+        [
+          "Yu, J. (硕士生) et al., 2025, April. Unsupervised Normative Learning for Quality Assessment on Diffusion MRI. In 2025 IEEE 22nd International Symposium on Biomedical Imaging (ISBI). [NJUST-B]"
+        ],
+        [
+          "Zhai, Y. (硕士生) et al., 2025, April. Exploring Consistency of Connectome Across Species Using Inter-Bundle Topological Graph Network (ibTGN). In 2025 IEEE 22nd International Symposium on Biomedical Imaging (ISBI). [NJUST-B]"
+        ],
+        [
+          "Zeng, J.Y. (硕士生) et al., 2025. Soma and neurite density imaging detects brain microstructural impairments in amyotrophic lateral sclerosis. European Journal of Radiology. [Q1]"
+        ],
+        [
+          "Wang, T. (硕士生) et al., 2024, December. Joint Estimation of Microstructure Maps Across Acquisition Protocols. In 2024 IEEE International Conference on Bioinformatics and Biomedicine (BIBM). [Oral, Top 4%, Student Travel Award]"
+        ],
+        [
+          "He, Y. (硕士生) et al., 2024. Spherical-deconvolution informed filtering of tractograms changes laterality of structural connectome. NeuroImage. [NJUST-B, Q1, TOP]"
+        ],
+        [
+          "Ding, Y. (硕士生) et al., 2024. Cross-contrast mutual fusion network for joint MRI reconstruction and super-resolution. Pattern Recognition. [NJUST-A, Q1, TOP]"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《Neuroscience for Neurosurgeons》, ISBN: 9781108917339, Cambridge University Press, 2024"
+        ],
+        [
+          "《Neuroimaging - From Research to Clinical Practice》，ISBN：978-1-83634-748-4, IntechOpen, 2025"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《人工智能导论》 必修课，面向大学一年级"
+        ],
+        [
+          "《人与 AI 协同创新》 通识选修课，面向大学一年级"
+        ],
+        [
+          "《漫谈脑科学与类脑智能》 新生研讨课，面向大学一年级"
+        ],
+        [
+          "《“医工+“数字孪生的魅力》学科前沿领航课，面向大学一年级"
+        ],
+        [
+          "《信息技术前沿与综合素养》本科生课程，面向大学三年级"
+        ],
+        [
+          "《数字孪生技术与应用》研究生课程"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前指导博士研究生9名、硕士研究生8名、已毕业研究生 3 名、本科科研训练（国家级 2项、省级1项）"
+        ],
+        [
+          "学生实习：上海银行、南瑞、矩量无限、科大讯飞、联影、浙大中控、之江实验室 等"
+        ],
+        [
+          "学生就业：上海银行、科大讯飞、联影、浪潮 等"
+        ],
+        [
+          "学生升学：本校、清华大学、中科院信工所、西安交通大学、北京邮电大学 等"
+        ],
+        [
+          "出国深造：布里斯托大学（英国）、悉尼大学（澳洲）、乌特勒支大学（荷兰）等"
+        ],
+        [
+          "2024 江苏省优秀毕业设计（论文） 何翌菲"
+        ],
+        [
+          "2025 南京理工大学 校级优秀毕业设计（论文） 顾苗苗"
+        ],
+        [
+          "2026 南京理工大学 校级优秀毕业设计（论文） 李俊浩"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "科研信念： 创新的研究视角，极简的解决方案"
+        ],
+        [
+          "详情请见：https://nimgroup.github.io"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPu9gkl3jDGcxCX-9Rd!bG8kCTgbwTto!NZDiPenxTnG"
+}

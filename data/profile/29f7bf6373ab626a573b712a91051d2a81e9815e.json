@@ -1,0 +1,163 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "邵灿",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "邵灿"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东菏泽市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党预备党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "X"
+        },
+        {
+          "label": "工作单位",
+          "value": "物理学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "凝聚态理论中的强关联电子体系"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020. 10 - 至今 南京理工大学 物理学院 副教授"
+        ],
+        [
+          "2018. 08 - 2020. 09 中国工程物理研究院 北京计算科学研究中心 博士后"
+        ],
+        [
+          "2017. 07 - 2018. 07 青岛理工大学 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012. 09 - 2017. 06 兰州大学 理论物理专业 硕博"
+        ],
+        [
+          "2008. 09 - 2012. 06 兰州大学 物理学基地班 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Ren-He Xu, Hantao Lu, Takami Tohyama, Can Shao*. The single-particle spectral function of the extended Peierls-Hubbard model at half-filling and quarter-filling, arXiv:2407.13136 (2024)."
+        ],
+        [
+          "Can Shao*, Takami Tohyama†, and Hantao Lu‡. Photoinduced phase switching from Mott insulator to metallic state in the quarter-filled Peierls-Hubbard model, Phys. Rev. B 110, 245121 (2024)."
+        ],
+        [
+          "Bao-Qing Wang, Can Shao* , Takami Tohyama, Hong-Gang Luo, and Hantao Lu†. Topological phase in the extended Haldane-Hubbard model with sublattice-dependent repulsion, Phys. Rev. B 110, 035107 (2024)."
+        ],
+        [
+          "Can Shao*, and Hong-Gang Luo†. Phase diagram of the interacting Haldane model with spin-dependent sublattice potentials, Phys. Rev. B 109, 235101 (2024)."
+        ],
+        [
+          "Yong-Guang Su, Ruifeng Lu, Hantao Lu, and Can Shao*. Time-resolved single-particle spectrum of the one-dimensional extended Hubbard model after interaction quenches. J. Phys. B: At. Mol. Opt. Phys. 56, 085101 (2023)."
+        ],
+        [
+          "Hao Yuan, Yangbin Guo, Ruifeng Lu, Hantao Lu, and Can Shao*. Phase transitions in the Haldane-Hubbard model with ionic potentials. Phys. Rev. B 107, 075150 (2023)."
+        ],
+        [
+          "Can Shao, Hantao Lu, Xiao Zhang, Chao Yu, Takami Tohyama, and Ruifeng Lu*. High-harmonic generation approaching the quantum critical point of strongly correlated systems. Phys. Rev. Lett. 128, 047401 (2022)."
+        ],
+        [
+          "Can Shao*, Hao Yuan, and Ruifeng Lu†. Using optical conductivity to detect the underlying metallic edge state in the interacting Haldane model. Phys. Rev. B 104, 115146 (2021)."
+        ],
+        [
+          "Can Shao*, P. D. Sacramento, and Rubem Mondaini†. Photoinduced anomalous Hall effect in the interacting Haldane model: Targeting topological states with pump pulses. Phys. Rev. B 104, 125129 (2021)."
+        ],
+        [
+          "Can Shao, Eduardo V. Castro, Shijie Hu, and Rubem Mondaini*. Interplay of local order and topology in the extended Haldane-Hubbard model. Phys. Rev. B 103, 035125 (2021)."
+        ],
+        [
+          "Can Shao*, Takami Tohyama, Hong-Gang Luo, and Hantao Lu†. Analysis of the time-resolved single-particle spectrum on the one-dimensional extended Hubbard model. Phys. Rev. B 101, 045128 (2020)."
+        ],
+        [
+          "Can Shao*, Hantao Lu†, Hong-Gang Luo, and Rubem Mondaini‡. Photoinduced enhancement of bond order in the one-dimensional extended Hubbard model. Phys. Rev. B 100, 041114(R) (2019)."
+        ],
+        [
+          "Can Shao, Takami Tohyama*, Hong-Gang Luo, and Hantao Lu†. Photoinduced charge carrier dynamics in Hubbard two-leg ladders and chains. Phys. Rev. B 99, 035121 (2019)."
+        ],
+        [
+          "Yin Zhong*, Lan Zhang, Can Shao, and Hong-Gang Luo†. Superfluid response in heavy fermion superconductors. Front. Phys. 12, 127101 (2017)."
+        ],
+        [
+          "Can Shao, Takami Tohyama, Hong-Gang Luo, and Hantao Lu*. Numerical method to compute optical conductivity based on pump-probe simulations. Phys. Rev. B 93, 195144 (2016)."
+        ],
+        [
+          "Hantao Lu*, Can Shao, Janez Bonca, Dirk Manske, and Takami Tohyama†. Photoinduced in-gap excitations in the one-dimensional extended Hubbard model. Phys. Rev. B 91, 245117 (2015)."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOpsmml6Ha1BvCuktQsT9GeQ1LMkNZ9Y85J4EQcOEFzd"
+}

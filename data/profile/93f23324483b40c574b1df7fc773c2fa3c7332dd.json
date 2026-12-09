@@ -1,0 +1,279 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "黄振贵",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "黄振贵"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "玉林"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hzgkeylab@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "重点实验室"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/stwl/hzg/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、高速出、入水流固耦合特性研究：利用流固耦合方法研究跨介质武器高速出入、水过程，分析流场、受力、弹道与结构变形的耦合机理，揭示弹体损伤演化机理，解决弹体失效强度预报，为跨介质武器结构强度设计提供理论方法和技术手段。 2、高速破冰出、入水特性研究：主要研究跨介质武器在冰环境下的出、入水特性，拓展跨介质武器应用场景。 3、多相流体动力学：主要开展跨介质武器高速出、入水过程的多相流体动力学基础理论研究，为研制跨介质武器提供手段。 4、基于人工智能的高速出入水流场、弹道预测方法研究：基于人工智能实现高速出入水流场、弹道的快速预测，加快跨介质武器的迭代设计。 5、跨介质航行器降载增稳设计：研究跨介质航行器高速出入水降载技术，降低跨介质航行器出入水冲击载荷和弹体结构安全风险，并提高弹道稳定性。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.11-至今 南京理工大学瞬态物理重点实验室副研究员"
+        ],
+        [
+          "2015.11-2019.10南京理工大学瞬态物理重点实验室讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010.09-2015.11于南京理工大学瞬态物理重点实验室（硕博连读）力学专业获得博士学位，导师：陈志华"
+        ],
+        [
+          "2006.09-2010.06于南京理工大学理学院信息与计算科学获得学士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国防科技进步奖一等奖，"
+        ],
+        [
+          "入选中国知网高被引学者TOP5%，"
+        ],
+        [
+          "论文入选ESI高被引和2024年度领跑者5000论文-“中国精品科技期刊顶尖学术论文”、高被引论文和封面论文，"
+        ],
+        [
+          "南京理工大学优秀硕士论文指导教师。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《装备环境工程》青年编委。"
+        ],
+        [
+          "《南京理工大学学报》青年编委。"
+        ],
+        [
+          "担任Journal of Fluid mechanics、Aerospace Science and Technology、International Journal of Mechanical Sciences、Ocean Engineering、Physics of Fluids、AIAA Journal等国际高水平期刊的审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、“一种新型的弹射高速入水弹道快速计算方法”专利转化，经费60万"
+        ],
+        [
+          "2、重点项目课题，XX碎冰出水XX研究，2022.8~2026.8，经费150万"
+        ],
+        [
+          "3、重大基础研究项目课题，2022.12~2025.12，XX高速入水XX结构响应特性研究，课题负责人，经费：626万"
+        ],
+        [
+          "4、国家自然科学基金青年基金，空心射弹高速入水空泡时空演化与弹道稳定机理研究，12002165，2021.1~2023.12，项目负责人，经费：30万"
+        ],
+        [
+          "5、项目，跨介质XX弯曲弹道XX，2019.1~2020.12，项目负责人，经费：35万"
+        ],
+        [
+          "6、项目，XX入水稳定性XX，2019.1~2020.12，项目负责人，经费：35万"
+        ],
+        [
+          "7、重点项目，XX水中弹道稳定性XX，2018.1~2022.12，主要参与人，经费：1900万"
+        ],
+        [
+          "8、重点项目，2020.3~2023.3，智能XX飞行稳定性XX，主要参与人，经费：700万"
+        ],
+        [
+          "9、南京理工大学自主科研专项计划，空心运动体入水空泡演变规律及弹道特性研究，309190112A2，2019.9~2021.8，项目负责人，经费：10万"
+        ],
+        [
+          "10、航天一院高校联合创新基金，新型跨介质航行器出入水过程数值研究，2020.8~2020.7，项目负责人，经费：10万"
+        ],
+        [
+          "11、航天一院一部军品横向，自由液面流场结构演化特征高精度捕捉数值模拟方法研究，2019.12~2020.12，项目负责人，经费：38万"
+        ],
+        [
+          "12、航天八院，高超声速飞行器气动特性，2017.11~2018.11，项目负责人，经费：15万"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一/通讯作者身份，在国内外期刊上发表论文50余篇，其中被SCI收录15篇，EI收录10余篇。代表性论文如下："
+        ],
+        [
+          "[1]（中科院1区TOP期刊）Xiangyan Liu, Zhengui Huang*, Yu Hou, Xiaowei Cai, Hao Wang, Zhihua Chen, Wenjun Yi. Cavity, ballistic, and deformation characteristics of high-speed projectile during oblique water-entry at sideslip angles. Chinese Journal of Aeronautics[J], 2026."
+        ],
+        [
+          "[2]Zhe Yang, Hao Wang, Zhengui Huang*, Weipeng Jiao, Bao Zhao, Xiangyan Liu, Xiaodong Na. Hydrodynamic characteristics of a cylinder with angular velocity during low-speed water entry[J]. Ocean Engineering, 2026, 355: 125126."
+        ],
+        [
+          "[3]（中科院1区TOP期刊）Hao Wang, Xiaowei Cai, Zhihua Chen, Yihang Wang, Yuan Liu, Wenjun Yi, Zhengui Huang*. CFD–FEM analysis of ice-impact effect on the water-exit cavity and hydrodynamic characteristics of a ventilated vehicle[J].Defence Technology, 2025."
+        ],
+        [
+          "[4]（中科院1区TOP期刊，ESI高被引论文）Xiangyan Liu, Xiaowei Cai, Zhengui Huang*, Yu Hou, Jian Qin, Zhihua Chen. Comparative study on the oblique water-entry of high-speed projectile based on rigid-body and elastic-plastic body model[J].Defence Technology, 2025, 46: 133-155."
+        ],
+        [
+          "[5]（入选2023年领跑者5000—中国精品科技期刊顶尖学术论文、中国知网高PCSI论文与高被引论文）侯宇,黄振贵*,郭则庆,陈志华,刘如石,罗驭川.超空泡射弹小入水角高速斜入水试验研究[J].兵工学报,2020,41(02):332-341."
+        ],
+        [
+          "[6]（封面论文）黄振贵*, 王浩, 蔡晓伟, 刘想炎, 陈志华, 秦健, 郝戌龙.速度对射弹垂直破冰入水空泡流动特性的影响[J].兵工学报, 2024,45(10):3371-3384."
+        ],
+        [
+          "[7]Zhengui Huang (黄振贵), Yu Hou (侯宇), Xiaowei Cai (蔡晓伟), Zhihua Chen (陈志华), Yiming Xu (徐一鸣), Jian Qin (秦健). Effects of entry angle on the water-entry cavity and motion hydrodynamics of a hollow cylinder[J]. Physics of Fluids, 2024, 36,082107."
+        ],
+        [
+          "[8]黄振贵,范浩伟,那晓冬,等.空心弹高速斜入水弹道稳定性研究[J].力学学报,2024,56(9):2579-2595."
+        ],
+        [
+          "[9]（中国知网高被引论文）刘想炎,于楠,黄振贵*等.不同入水攻角下高速射弹的流固耦合特性[J].兵工学报, 2024, 45(10): 3415-3429."
+        ],
+        [
+          "[10]Hao Wang, Zhengui Huang*, Xiaowei Cai, et al. Analysis of the water-exit cavity evolution and motion characteristics of an underwater vehicle under the effect of floating ice[J]. Ocean Engineering, 2024, 300:117374."
+        ],
+        [
+          "[11]黄振贵*, 范浩伟, 陈志华, 周可, 刘想炎, 王浩. 空心弹高速入水机理及特性数值模拟研究[J].爆炸与冲击, 2024, 44(01): 013301-1~013301-15."
+        ],
+        [
+          "[12] Fan Haowei, Huang zhengui*, Wang Hao, Chen Zhihua, Liu Xiangyan. Numerical Study of High-Speed Vertical Water Entry of Hollow Projectiles with Different Aperture Sizes and Velocities[J]. Journal of Applied Fluid Mechanics, 2023, 16(11):2219-2234."
+        ],
+        [
+          "[13]Guo, Yujie; Huang, Zhengui*, Zheng, Chun;Chen, Zhihua.The effects of pulsed blowing jets on power gain of vortex-induced vibrations of a circular cylinder[J].PHYSICS OF FLUIDS. 2023, 35, 0456134."
+        ],
+        [
+          "[14]Yu Hou, Zhengui Huang*, Zhihua Chen, Zeqing Guo, Yiming Xu.Experimental investigations on the oblique water entry of hollow cylinders[J]. Ocean Engineering, 2022, 266: 112800."
+        ],
+        [
+          "[15]Hao Wang, Zhengui Huang*, Ding Huang, Yu Hou, Zhihua Chen, Zeqing Guo, Shuai Sun, Renyuxin Xue. Influences of floating ice on the vertical water entry process of a trans-media projectile at high speeds[J]. Ocean Engineering, 2022, 265: 112548."
+        ],
+        [
+          "[16] Wang Hao, Luo Yuchuan, Chen Zhihua, Guo Zeqing, HUANG Zhen-gui*. Influences of ice-water mixture on the vertical water-entry of a cylinder at a low velocity[J]. Ocean Engineering, 2022, 256: 111464."
+        ],
+        [
+          "[17]Hou Yu, Huang Zhengui*, Chen Zhihua, Guo Zeqing, Han Lei.Different closure patterns of the hollow cylinder cavities with various water-entry velocities[J]. Ocean Engineering, 2021, 221: 108526."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请专利、软件著作权20多项，授权10项，其中完成成果转化2项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "研究生课程：《计算爆炸力学》、《计算流体动力学》"
+        ],
+        [
+          "本科生课程：《高速水中兵器》、《高速水中弹道学》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导学生9人，已毕业5人，其中获国奖2人。"
+        ],
+        [
+          "学生就业单位为航天5院，航天8院，航天4院，南通大学以及国内智能设备头部企业等单位。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "水中弹道团队"
+        ],
+        [
+          "水中弹道团队主要依托于南京理工大学瞬态物理国家重点实验室，团队成员十余名，其中院士1名，正高级职称4名，副高级职称8名，中级职称3名，博士后1名，在读博、硕士研究生三十余名。团队研究方向属于双一流建设学科——兵器科学与技术，目前承担国家级重大、重点项目及省部级项目多项，科研经费充足，与行业相关单位建立了紧密的合作关系。本研究方向建有国内规模最大、水平一流的水中弹道试验与测试平台，包含建筑面积1000平米的水中弹道机理研究实验室、占地1500余平米的水中弹道试验靶道以及占地800亩的水下科学实验中心。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KHL76OwHMKpWH4wA6SyUAGZQ1MWk4gw84qKb0qALPUts"
+}

@@ -1,0 +1,283 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "周琦",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周琦"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1967年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖南"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "教研室主任"
+        },
+        {
+          "label": "Email",
+          "value": "cheezhou@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学材料学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210095"
+        },
+        {
+          "label": "通讯地址",
+          "value": "玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315776"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1）高能束流及其复合热源加工机理、方法和工艺研究； 2）电子束和电弧增材制造机理、方法和工艺研究； 3）摩擦焊及复合热源加工机理、方法和工艺研究； 4）异种金属焊接机理和方法研究; 5）仿生结构材料设计，材料-结构-功能-制造一体化设计和成形机理、方法研究。"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "199007：哈尔滨工业大学，焊接专业学士学位；"
+        ],
+        [
+          "199906：西南交通大学，力学专业硕士学位；"
+        ],
+        [
+          "200507：北京航空航天大学，材料加工博士学位。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1）中国机械工程学会高级会员；"
+        ],
+        [
+          "2）《真空科学与技术学报》常务理事；"
+        ],
+        [
+          "3）Materials Science and Engineering: A, Journal of Materials Research and Technology, Journal of Alloys and Compounds,Materials & Design, Vacuum, Materials Letters等期刊评审。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. LI C J, GUO S , WAN J,C , LI, H, PENG Y, ZHENG Z,J, ZHOU Q*, Bending response and impact resistance of reinforced re-entrant honeycomb sandwich beams based on additive manufacturing.\" International Journal of Solids and Structures (2026): 113959."
+        ],
+        [
+          "2. Li C J , Guo S , Wan J , LI H ,PENG Y,ZHOU Q*,WANG K H.Dynamic response and microstructure evolution of wire-arc additive manufactured maraging steel under projectile penetration[J].Materials Science and Engineering: A, 2025, 948(c):149360.DOI:10.1016/j.msea.2025.149360."
+        ],
+        [
+          "3. Yang, Z W, XU J Q, ZHOU Q*,LI C, KONG J,WANG K H. The solution treatment temperature and duration regulate the SIMT mechanism in laser powder bed fusion Ti-10V-2Fe-3Al alloys.\" Materials Characterization 223 (2025): 114948."
+        ],
+        [
+          "4. Wang Z , Chen W , Chen Z W, LIU C Y,SHI J F,XU J Q,ZHOU Q*. Enhanced mechanical properties of TiAl alloy through Nb alloying by Triple-wire arc directed energy deposition[J].Journal of Materials Processing Tech."
+        ],
+        [
+          "5. Chen W, Wang Z , Xuan Y , GUO S,ZHOU Q*,PENG Y,WANG K Hl. Investigation on deformation behavior of high strength laminated heterostructured materials of ER120S-G high strength steel and 316L stainless steel fabricated by Wire-arc DED[J]. Materials Science & Engineering A, 2025, 923."
+        ],
+        [
+          "6. Xu J Q, Zhou Q , Peng Y ,KONG J,LIANG N N PAN M C,WANG K H.Tuning the microstructures and mechanical properties of heterostructured steel fabricated via arc-based directed energy deposition and hot rolling[J].Journal of Materials Processing Technology；, 2025, 343(000):18."
+        ],
+        [
+          "7. Li H, Zhang X, Wang L, LI C J, WAN J C, CHEN W, PENG Y, ZHENG Z J, ZHOU Q*, WANG K H. Effect of solution temperature on microstructure and mechanical properties of wire arc additive manufactured maraging steel[J]. Materials Characterization . 2025, 227(000):18"
+        ],
+        [
+          "8. CHEN W, GUO S , XUAN Y , XU J Q,LI S Y,FANG W P,ZHOU Q*, WANG K H. Influence of different deposition strategies on the microstructure and mechanical properties of the laminated heterostructured material with ER130S-G HSS and 316 L SS fabricated by WAAM[J].Materials Characterization, 2024, 210(000)."
+        ],
+        [
+          "9. XU J Q, Peng Y, Pan M C, LIANG N N, YANG Z W, KONG J,ZHOU Q* ,WANG K H.Novel orientation relationships and mechanical properties of in situ synthesized Ti5Si3-reinforced TiAl composite via electron beam-directed energy deposition[J].Journal of Materials Science & Technology, 2025, 224(000):125-141."
+        ],
+        [
+          "10. YANG Z W, XU J Q, ZHOU Q*, LI C KONG J . Effect of strain rate on the deformation mechanism of laser powder bed fusion (LPBF) Ti–10V–2Fe–3Al alloy before and after solution treatment[J].Journal of Materials Research and Technology, 2025, 36:4955-4967."
+        ],
+        [
+          "11. MA Z L, OU Y L, XU J Q, ZHU Q L, LIU R C, ZHANG X T, WANG Z, ZHOU Q*, PENG Y, WANG K H.Effect of aging treatment on the microstructural evolution and mechanical properties of Co-free maraging steel manufactured by wire arc directed energy deposition[J].Journal of Materials Research and Technology, 2025, 37(000):3478-3491."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "一种钛-钢异种金属烧结/焊接的连接方法ZL201310462967.7"
+        ],
+        [
+          "一种钛-钢复合板全透焊接方法ZL201410020223.4"
+        ],
+        [
+          "一种钢螺柱与厚铝板摩擦螺柱焊方法ZL201410021943.2"
+        ],
+        [
+          "一种应用电阻与电弧复合热源的螺柱焊接方法及装置ZL201310717148.2"
+        ],
+        [
+          "两端中心带预留口封闭筒体的搅拌摩擦焊内支撑装置ZL201410025569.3"
+        ],
+        [
+          "一种适用于钛-钢异种金属连接的梯度接头ZL201310462467.3"
+        ],
+        [
+          "一种摩擦清理均化下的电弧金属螺柱焊接方法及装置ZL201310718986.1"
+        ],
+        [
+          "一种测量电弧电流密度分布的方法ZL201210165134.X"
+        ],
+        [
+          "一种测量电弧电流密度分布的装置ZL201210165135.4"
+        ],
+        [
+          "一种电弧电流密度的差分测量方法及装置ZL201210165151.3"
+        ],
+        [
+          "高能束流焊接熔深倍增方法ZL200910031271.2"
+        ],
+        [
+          "一种复合摩擦热源的金属螺柱焊接系统ZL201010597904.9"
+        ],
+        [
+          "一种用于电子束加工束流品质测试的法拉第筒传感装置ZL201110181575.4"
+        ],
+        [
+          "电子束流品质测试的高速偏摆扫描控制装置ZL201010263824.X"
+        ],
+        [
+          "大功率电子束流能量吸收方法及其系统ZL200810076712.6"
+        ],
+        [
+          "一种风电主轴的锻焊制造方法ZL200910264082.X"
+        ],
+        [
+          "一种大型锻件的组焊剪切刀具的制造方法ZL200910264081.5"
+        ],
+        [
+          "一种送丝机焊丝去除氧化膜装置ZL201010622702.5"
+        ],
+        [
+          "异种金属半固态熔敷压力焊接装置ZL201010622700.6"
+        ],
+        [
+          "电子束流功率密度分布的微分测试方法ZL201110254559.3"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "近五年："
+        ],
+        [
+          "2021-2026年 增材成型艺术 20-25级 研究生"
+        ],
+        [
+          "2021-2026年 材料构件现代检测 20-25级研究生"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "近五年："
+        ],
+        [
+          "协助指导博士研究生 毕业人数 5 在读人数 6"
+        ],
+        [
+          "指导硕士研究生 毕业人数17 在读人数 6"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "王克鸿 教授 博士研究生 加工过程智能控制；柔性集成智能焊接；新型与异种材料焊接机理；电弧增材机理"
+        ],
+        [
+          "张德库 副教授 博士研究生 新型与异种材料焊接机理"
+        ],
+        [
+          "冯曰海 副教授 博士研究生 材料加工过程智能控制"
+        ],
+        [
+          "黄 俊 讲 师 博士研究生 主要从事焊接工艺、数值模拟、焊接数据库、模糊神经网络在焊接领域应用等"
+        ],
+        [
+          "彭 勇 讲 师 博士研究生 主要从事高能束流焊接、增材方法及工艺等"
+        ],
+        [
+          "薛 鹏 讲 师 博士研究生 主要从事焊接材料、钎焊扩散焊和微连接等"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDzFjGfmbt6JSTmWzKTcZIfTwW1CGiDr1oJe3XrI!UqP"
+}

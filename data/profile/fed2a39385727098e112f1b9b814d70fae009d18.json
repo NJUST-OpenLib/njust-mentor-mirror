@@ -1,0 +1,284 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陈琦",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈琦"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "连云港市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "qichen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫街200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 飞行器轨迹优化、制导与控制； 2. 制导弹箭动力学与飞行控制； 3. 目标跟踪滤波与拦截制导； 4. 弹箭不确定性分析与优化；"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017.01至2021.06：南京理工大学能源与动力工程学院，讲师；"
+        ],
+        [
+          "2019.12至2021.12：南京理工大学能源与动力工程学院，博士后（控制科学与工程）；"
+        ],
+        [
+          "2021.07至今：南京理工大学能源与动力工程学院，副研究员。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007.09至2011.06：南京理工大学武器发射工程专业，工学学士；"
+        ],
+        [
+          "2015.10至2016.03：英国肯特大学机械与控制工程专业，访问学者；"
+        ],
+        [
+          "2011.09至2016.12：南京理工大学兵器发射理论与技术专业，工学博士。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 中国电科第二十八研究所合作课题，“XXX仿真软件开发”，98万，2025，负责人"
+        ],
+        [
+          "2. XX技术领域基金，“XXX控制方法”，95万，2023，负责人"
+        ],
+        [
+          "3. 国家自然科学基金青年基金，“弱机动能力自旋制导炮弹鲁棒弹道优化与非线性解耦控制方法研究”，30万，2022，负责人"
+        ],
+        [
+          "4. 江苏省自然科学基金青年基金，“考虑不确定性及跟踪制导的飞行器鲁棒轨迹优化方法研究”，20万，2020，负责人"
+        ],
+        [
+          "5. 南京理工大学能动学院青年教师发展基金，5万，2020，负责人"
+        ],
+        [
+          "6. 淮海工业集团合作课题，“XXX适应性分析”，50万，2020，负责人"
+        ],
+        [
+          "7. 92942部队合作课题，“XXX一致性分析”，15万，2018，负责人"
+        ],
+        [
+          "8. “XXX滑翔XX”，主任设计师"
+        ],
+        [
+          "9. 西北机电工程研究所合作课题，“XXX测量系统”，180万，主要研究人员"
+        ],
+        [
+          "10. 南京信息工程大学合作课题，“XXX修正理论”，40万，主要研究人员"
+        ],
+        [
+          "11. 中国电科第二十七研究所合作课题，“XXX分析与软件开发”，20万，主要研究人员"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] 王庆海, 陈琦, 王中原, 尹秋霖. 考虑云团衰减作用的激光制导炮弹弹道规划[J]. 兵工学报, 2023: 1-14. Online"
+        ],
+        [
+          "[2] 尹秋霖, 陈琦, 王中原, 王庆海. 面向突防的滑翔制导炮弹弹道规划方法[J]. 北京航空航天大学学报: 2023: 1-18. Online"
+        ],
+        [
+          "[3] 尹秋霖, 陈琦, 王中原, 王庆海. 考虑时空协同的滑翔制导炮弹单炮多发快速弹道规划[J]. 兵工学报, 2023: 1-12. Online"
+        ],
+        [
+          "[4] 王庆海, 陈琦, 王中原, 尹秋霖. 考虑导引头多约束的滑翔制导炮弹弹道规划[J].哈尔滨工业大学学报, 2023, 55(12): 18-27."
+        ],
+        [
+          "[5] Qi Chen, Peng Gao, Zhongyuan Wang, Sijiang Chang. Receding horizon trajectory-tracking guidance for a long-range guided projectile[C]// 33rd International Symposium on Ballistics, Bruges, Belgium, 2023."
+        ],
+        [
+          "[6] Qi Chen, Jinguang Shi, Zhongyuan Wang. Computational optimal impact angle control guidance laws weighted by arbitrary functions [J]. International Journal of Aerospace Engineering, 2023, Article ID 8747790."
+        ],
+        [
+          "[7] 王庆海, 陈琦, 王中原, 尹秋霖. 基于伪谱凸优化和L1罚函数的弹道规划方法研究[J].弹道学报, 2022, 34(01): 22-30."
+        ],
+        [
+          "[8] Qiulin Yin, Qi Chen, Zhongyuan Wang. Energy-optimal waypoint-following guidance for gliding-guided projectiles[C]//2021 21st International Conference on Control, Automation and Systems (ICCAS), Jeju, Republic of Korea, 2021, pp. 1477-1482."
+        ],
+        [
+          "[9] Qinghai Wang, Qi Chen, Zhongyuan Wang. Gliding trajectory programming of guided projectile based on improved L1 penalty successive convex programming algorithm[C]//2021 21st International Conference on Control, Automation and Systems (ICCAS), Jeju, Republic of Korea, 2021, pp. 1025-1030."
+        ],
+        [
+          "[10] Qi Chen, Xugang Wang, Jing Yang, Zhongyuan Wang. Acceleration tracking control for a spinning glide guided projectile with multiple disturbances [J]. Chinese Journal of Aeronautics, 2020, 33(12): 3405-3422."
+        ],
+        [
+          "[11] 陈琦, 杨靖, 王中原, 常思江. 带有双曲正切加权函数的落角约束最优制导律[J]. 哈尔滨工业大学学报, 2020, 52(4): 92-100."
+        ],
+        [
+          "[12] 陈琦, 王旭刚. 非奇异快速终端滑模及动态面控制的轨迹跟踪制导律[J]. 国防科技大学学报, 2020, 42(1): 91-100."
+        ],
+        [
+          "[13] Qi Chen, Xugang Wang, Jing Yang, Zhongyuan Wang. Trajectory-following guidance based on a virtual target and an angle con straint [J]. Aerospace Science and Technology, 2019, 87: 448-458."
+        ],
+        [
+          "[14] Qi Chen, Zhongyuan Wang, Jing Yang, Xugang Wang, Sijiang Chang. Virtual-target-based trajectory following using a light-of-sight angle constraint for long-range guided projectiles [J]. Optik - International Journal for Light and Electron Optics, 2019, 180: 318-329."
+        ],
+        [
+          "[15] Qi Chen, Xugang Wang, Jing Yang. Optimal path-following guidance with generalized weighting functions based on indirect Gauss pseudospectral method [J]. Mathematical Problems in Engineering, 2018, Article ID 3104397."
+        ],
+        [
+          "[16] Qi Chen, Zhongyuan Wang, Sijiang Chang, Jian Fu. Multiphase trajectory optimization for gun-launched glide guided projectiles [J]. Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering, 2016, 230(6): 995-1010."
+        ],
+        [
+          "[17] 陈琦, 王中原, 常思江. 带有落角约束的间接 Gauss 伪谱最优制导律[J]. 兵工学报, 2015, 36(7): 1203-1212."
+        ],
+        [
+          "[18] 陈琦, 王中原, 常思江, 舒敬荣. 求解非光滑最优控制问题的自适应网格优化[J]. 系统工程与电子技术, 2015, 37(6): 1377-1383."
+        ],
+        [
+          "[19] 陈琦, 王中原, 常思江, 舒敬荣. 不确定飞行环境下的滑翔制导炮弹方案弹道优化[J]. 航空学报, 2014, 35(9): 2593-2604."
+        ],
+        [
+          "[20] 陈琦, 王中原, 常思江. 基于 Gauss 伪谱法的滑翔弹道快速优化[J]. 弹道学报, 2014, 26(2): 17-21."
+        ],
+        [
+          "[21] 陈琦, 王中原, 常思江, 舒敬荣. 基于改进遗传算法的滑翔增程弹控制参数优化设计[J]. 电光与控制, 2014, 21(10): 20-23."
+        ],
+        [
+          "[22] Qi Chen, Zhongyuan Wang, Xing-gang Yan and Jianqiu Mu. Variable structure attitude control for a rolling aerial vehicle via extended state observer[C]//14th International Workshop on Variable Structure Systems. IEEE, 2016: 379-384."
+        ],
+        [
+          "[23] Qi Chen, Zhongyuan Wang. Optimal trajectory for time-on-target of a guided projectile using direct collocation method[C]//2013 International Conference on Mechatronic Sciences, Electric Engineering and Computer. IEEE, 2013: 2803-2806."
+        ],
+        [
+          "[24] Qi Chen, Zhongyuan Wang, Sijiang Chang. Trajectory optimization design under uncertainty for a gliding projectile[C]//28th International Symposium on Ballistics. DEStech Publications Inc, 2014."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《现代火箭外弹道学》,北京理工大学出版社, 2025."
+        ],
+        [
+          "《现代外弹道学》, 科学出版社, 2023."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "?授权国防发明专利6项，获批软件著作权4项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1. 《火箭外弹道学》，本科生课程，32学时；"
+        ],
+        [
+          "2. 《天空之旅：飞行的奥秘》，本科生课程，32学时；"
+        ],
+        [
+          "3. 《外弹道气象学》，本科生课程，32学时；"
+        ],
+        [
+          "4. 《外弹道设计理论与方法》，研究生课程，32学时。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士研究生8人，联合指导博士研究生2人。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOh1n24Cc6T0yxBghq!RSODh7mkaab-rkhu5YpM1Lc6h"
+}

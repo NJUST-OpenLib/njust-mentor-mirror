@@ -1,0 +1,332 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "刘洋",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘洋"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽霍邱县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "管理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系主任"
+        },
+        {
+          "label": "Email",
+          "value": "liuy@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://ahhqliuyang.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "1202|工商管理"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "企业危机管理、组织战略与风险管理、公司治理、企业伦理行为"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.10至今 南京理工大学，经济管理学院，副教授；"
+        ],
+        [
+          "2017/12-2019.10，中国科学技术大学，管理学院，博士后研究员；"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012/09-2017/11，中国科学技术大学，管理学院，管理科学与工程（学科评估A），博士。"
+        ],
+        [
+          "2007/09-2011/06，合肥工业大学，管理学院，信息管理与信息系统（学科评估A+），学士。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2020年江苏省“双创博士”"
+        ],
+        [
+          "2023年江苏省高校微课教学比赛三等奖获得者"
+        ],
+        [
+          "2023年南京理工大学第三十二届“创新杯”大学生课外学术科技作品竞赛优秀指导教师"
+        ],
+        [
+          "2023年江苏省研究生工商管理案例大赛优秀指导教师"
+        ],
+        [
+          "2024年南京理工大学第三十二届“创新杯”大学生课外学术科技作品竞赛优秀指导教师"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国管理研究国际学会(IACMR)会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 国家自然科学基金青年项目“汽车召回信息的扩散模式与沟通策略研究”（#72002102），2021—2023，主持人。"
+        ],
+        [
+          "[2] 教育部人文社科青年项目“信息流视角下新产品市场进入时机的策略选择研究” （#18YJC630106），2018.6—2021.6，主持人。"
+        ],
+        [
+          "[3] 第64批中国博士后科学基金面上二等资助项目“信息沟通视角下缺陷产品召回的监管策略研究”（#2018M642546），2018.11—2019.11，主持人。"
+        ],
+        [
+          "[4] 中央高校基本科研业务费应急管理专项资金资助“突发公共卫生事件中公众疫情风险感知的动态演化与调控策略研究”（#30920010017），2020.3—2020.10，主持人。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "相关研究成果（*代表通讯作者）："
+        ],
+        [
+          "[1] Liu, Y., Zhang, F., * Wei, J., Peng, Z., & Cheng, P. (2025). Integrating expertise and authority: The role of CEO's IT imprinting and power in shaping corporate AI patenting. Technovation, 147, 103308. doi.org/10.1016/j.technovation.2025.103308"
+        ],
+        [
+          "[2] Shao, Q., Li, Y.,* Liu, Y., Li, Z., Tian, J., & Wei, J. (2025). Temporal buffering: Exploring how temporal distance affects consumers’ reactions to product recalls. Journal of Retailing and Consumer Services. doi.org/10.1016/j.jretconser.2025.104252"
+        ],
+        [
+          "[3] Liu, Y., Peng, Z., Cheng, P.,* & Chen, J. (2025). Whose call to recall: Institutional pressure, technological capability and product-harm crisis response strategy. Technological Forecasting and Social Change. doi.org/10.1016/j.techfore.2025.124032"
+        ],
+        [
+          "[4] Liu, Y., Jiang, Y., Li, T., & Shao, Q.* (2024). Proactive versus passive product recall: Does a CEO’s early-life disaster experience matter? Asia Pacific Journal of Management, 1-30. doi.org/10.1007/s10490-024-09981-1"
+        ],
+        [
+          "[5] Ouyang, Z., Wang, X., & Liu, Y.* (2024). The use of corporate social responsibility in response to product‐harm crisis: How do stock market reactions matter? Corporate Social Responsibility and Environmental Management. doi.org/10.1002/csr.2739"
+        ],
+        [
+          "[6] Cheng, P., Wei, J., & Liu, Y.* (2024). Give a plum in return for a peach: The effect of entrepreneurial informal financing on environmental corporate social responsibility. Journal of Business Research. doi.org/10.1016/j.jbusres.2024.114534"
+        ],
+        [
+          "[7] Liu, Y., Zhang, F.*, & Zhang, H. (2024). CEO foreign experience and corporate environmental, social, and governance (ESG) performance. Business Strategy and the Environment.doi.org/10.1002/bse.3647"
+        ],
+        [
+          "[8] Liu, Y., Zhang, H.*, & Zhang, F. (2023). The power of CEO growing up in poverty: Enabling better corporate environmental, social, and governance (ESG) performance. Corporate Social Responsibility and Environmental Management.doi.org/10.1002/csr.2652"
+        ],
+        [
+          "[9] Hu, L., Li, Y., Li, Z.*, & Liu, Y. (2023). Dual-channel structure design for sales of blind box products considering probability discrimination. IEEE Transactions on Engineering Management.doi.org/10.1109/TEM.2023.3324696"
+        ],
+        [
+          "[10] Liu, Y., Zhang, H.*, & Zhang, F. (2023). CEO's poverty imprints and corporate financial fraud: Evidence from China. Pacific-Basin Finance Journal, 81, 102128.doi.org/10.1016/j.pacfin.2023.102128"
+        ],
+        [
+          "[11] Ouyang, Z., Sun, Q., & Liu, Y. * (2023). The impact of investor reaction to crisis events on corporate philanthropy: evidence from Chinese firms. Asian Business & Management, 1-25.doi.org/10.1057/s41291-023-00232-7"
+        ],
+        [
+          "[12] Ouyang, Z., Lv, R., & Liu, Y.* (2023). Can corporate social responsibility protect firm value during corporate environmental violation events? Corporate Social Responsibility and Environmental Management.doi.org/10.1002/csr.2465"
+        ],
+        [
+          "[13] Hu, L., Ma, H. L., Wang, L.*, & Liu, Y. (2023). Hiding or disclosing? Information discrimination in member-only discounts. Transportation Research Part E: Logistics and Transportation Review, 171, 103026."
+        ],
+        [
+          "[14] Liu, Y., Ouyang, Z*., & He, M. (2022). Why and when firms respond accommodatively to the product-harm crisis: An institutional perspective. Journal of Retailing and Consumer Services, 68, 103043."
+        ],
+        [
+          "[15] Wei, J., Shao, Q. W., Liu, Y.* & Dora, M. (2022). Climate change and homicide: global analysis of the moderating role of information and communication technology. Weather, Climate, and Society, doi.org/10.1175/WCAS-D-22-0001.1"
+        ],
+        [
+          "[16] Liu, Y., Cheng, P. *, & Hu, L. (2022). How do justice and top management beliefs matter in industrial symbiosis collaboration: An exploratory study from China. Journal of Industrial Ecology.doi.org/10.1111/jiec.13235"
+        ],
+        [
+          "[17] Liu, Y., Cheng, P., & Ouyang, Z.* (2021). How trust mediate the effects of perceived justice on loyalty: A study in the context of automotive recall in China. Journal of Retailing and Consumer Services, 58, 102322."
+        ],
+        [
+          "[18] Ouyang, Z., Cheng, P., & Liu, Y.* (2021). How does firm and board chairman celebrity influence IPO underpricing? Empirical evidence from China. Emerging Markets Finance and Trade. 57(1), 285-295."
+        ],
+        [
+          "[19] Ouyang, Z., Cheng, P., Liu, Y.,* & Yang, R. (2020). Institutional drivers for corporate philanthropic activities in China: Mediating roles of top management participation. Corporate Social Responsibility and Environmental Management, 27(1): 244-255."
+        ],
+        [
+          "[20] Liu, Y., Cheng, P., Ouyang, Z.*, & Wang, A. (2020). Information asymmetry and investor valuations of initial public offerings: Two dimensions of organizational reputation as stock market signals. Management and Organization Review, 16(4), 945-964."
+        ],
+        [
+          "[21] Cheng, P., Ouyang Z., & Liu, Y.* (2020). The Effect of Information Overload on the Intention of Consumers to Adopt Electric Vehicles. Transportation, 47: 2067–2086."
+        ],
+        [
+          "[22] Ouyang, Z., Cheng, P., & Liu, Y.* (2020). The role of product line breadth, product pre-entry experience, and market uncertainty in explaining followers' speed of feature entry. Review of Managerial Science, 14(6): 1221-1249."
+        ],
+        [
+          "[23] Liu, Y., Cheng, P., Ouyang, Z.,* (2019). Disaster risk, risk management, and tourism competitiveness: A cross-nation analysis. International Journal of Tourism Research, 21(8): 855-867."
+        ],
+        [
+          "[24] Liu, Y., Ouyang, Z., Cheng, P.,* & Wei, J. (2019). Consumer adoption of electric vehicles when considering city smog: An application of the protective action decision model. Journal of Environmental Psychology, 64: 30-38."
+        ],
+        [
+          "[25] Cheng, P., Ouyang, Z., & Liu, Y.* (2019). Understanding bike sharing use over time by employing extended technology continuance theory. Transportation Research Part A: Policy and Practice,124: 433-443."
+        ],
+        [
+          "[26] Liu, Y.,* Cheng, P., & Zhao, D. (2018). New Product Launch Actions and Firm Performance: The Effects of Breadth, Complexity and Heterogeneity. Chinese Management Studies, 12(1), 79-105."
+        ],
+        [
+          "[27] Liu, Y.,* Wei, J., Xu, J., & Ouyang, Z. (2018). Evaluation of the Moderate Earthquake Resilience of Counties in China Based on a Three-Stage DEA Model. Natural Hazards, 91(2), 587-609."
+        ],
+        [
+          "[28] Wei, J., & Liu, Y.* (2015). Government support and firm innovation performance. Chinese Management Studies, 9(1), 38."
+        ],
+        [
+          "[29] Ouyang, Z., Xu, J., Wei, J.*, & Liu, Y. (2017). Information asymmetry and investor reaction to corporate crisis: Media reputation as a stock market signal. Journal of Media Economics, 30(2), 82-95."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科公共基础课：创新与创业基础"
+        ],
+        [
+          "本科专业基础课：市场营销"
+        ],
+        [
+          "本科辅修营销学：商业模式创新"
+        ],
+        [
+          "研究生选修课：营销管理"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前正在指导学术型硕士研究生2名，专业学位硕士研究生15名。其中2名硕士生获得国家奖学金，多名硕士生获得一等奖学金。"
+        ],
+        [
+          "在读硕士研究生："
+        ],
+        [
+          "·2024级硕士研究生：张絮瑞, 研究兴趣：民族主义与CSR"
+        ],
+        [
+          "·2023级硕士研究生：彭祖英, 研究兴趣：企业AI创新，已在Technological Forecasting and Social Change，Technovation期刊发表英文学术论文2篇"
+        ],
+        [
+          "已毕业硕士研究生："
+        ],
+        [
+          "·2022级硕士研究生：张富康, 研究兴趣：企业可持续发展、AI创新，已在Technovation，Business Strategy and the Environment，Corporate Social Responsibility and Environmental Management，Pacific-Basin Finance Journal期刊发表英文学术论文多篇，荣获2024年国家奖学金，2025年校优秀毕业生，已于2025年4月顺利毕业，现在中山大学商学院攻读博士学位"
+        ],
+        [
+          "·2022级硕士研究生：蒋一洲, 研究兴趣：缺陷产品召回、企业家政治关联，已在Asia Pacific Journal of Management期刊发表论文1篇"
+        ],
+        [
+          "·2021级硕士研究生：裴成玉, 研究兴趣：缺陷产品召回与创新，现就职于南京某国企"
+        ],
+        [
+          "·2021级硕士研究生：张晗, 研究兴趣：企业财务欺诈、CEO早年经历，已在Pacific-Basin Finance Journal，Business Strategy and the Environment，Corporate Social Responsibility and Environmental Management期刊发表英文学术论文3篇，荣获2023年国家奖学金，2024年校优秀毕业生，已于2024年4月顺利毕业，现在上海交通大学安泰经济管理学院攻读博士学位"
+        ],
+        [
+          "·2020级硕士研究生（联合指导）：李天琼（已于2023年4月顺利毕业，2023年校优秀毕业生，现就职于某军工企业）, 研究兴趣：CEO早年经历与缺陷产品召回，已在Asia Pacific Journal of Management期刊发表论文1篇"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNces2USQ9Jza3Az1kx1wmS-2KRcKNfdyf156J2A4Fny"
+}

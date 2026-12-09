@@ -1,0 +1,222 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "柏连发",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "柏连发"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1965年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东临沂"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "院长"
+        },
+        {
+          "label": "Email",
+          "value": "mrblf@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学 电子工程与光电技术学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315896"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 光电探测与成像技术 2. 光电信息处理技术 3．信息融合与显示技术"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "080901|物理电子学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 物理电子器件与系统 2．物理电子信息检测、处理与传输 3. 红外物理与红外技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2016年9月-今，南京理工大学，电子工程与光电技术学院，职务：院长；职称：教授，博士生导师"
+        ],
+        [
+          "2013年10月-2016年9月，南京理工大学，研究生院，职务：常务副院长；职称：教授，博士生导师"
+        ],
+        [
+          "2002年4月-2013年10月，南京理工大学，科技处，职务：副处长、处长；职称：教授，博士生导师"
+        ],
+        [
+          "1998年4月-2002年4月，南京理工大学，电子工程与光电技术学院，职称：副教授，“光电技术与系统”教研室主任，光电技术系副主任"
+        ],
+        [
+          "1994年7月-1998年4月，南京理工大学，电子工程与光电技术学院，职称：讲师，“光电技术与系统”实验室主任"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1989年-1995年，南京理工大学，电子工程与光电技术学院，硕博连读，博士学位，导师：张保民"
+        ],
+        [
+          "1984年-1988年，南京理工大学，电子工程与光电技术学院，学士学位，导师：张保民"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "国际电气电子工程师学会（IEEE）会员、美国光学学会（OSA）会员、中国图象图形学学会常务理事、中央军委装备发展专业组专家、武警装备应用专业组专家、中国光学工程学会理事、中国学位与研究生教育学会理事、江苏省研究生教育指导委员会委员、中国宇航学会光电技术专业委员会常务委员以及《红外与激光工程》副主编、国际OSA、IEEE、Elsevier期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表学术论文被SCI、EI收录200余篇，获国家发明专利授权40余件，出版中、英文学术专著3部。"
+        ],
+        [
+          "近三年代表作："
+        ],
+        [
+          "1. Xiaoyu. Chen, Xiaotian. Lou, Lianfa. Bai*, Jing. Han*. Residual pyramid learning for single-shot semantic ×segmentation[J]. IEEE Transactions on Intelligent Transportation Systems, 2020, 21(7): 2990-3000.\n2. Guo E, Zhu S, Sun Y, Lianfa Bai*, Jing Han*. Learning-based method to reconstruct complex targets through scattering medium beyond the memory effect[J]. Optics Express, 2020, 28(2): 2433-2446.\n3. Rongwei Yu, Jing Han, Zhuang Zhao*, Lianfa Bai*. Real-time Prediction of Welding Penetration Mode and Depth Based on Visual Characteristics of Weld Pool in GMAW Process[J], IEEE Access, 2020, 8: 81564-81573.\n4. Linli Xu, Jing Han, Tian Wang, Lianfa Bai*. An efficient CNN to Realize Speckle Correlation Imaging Based on Cloud-Edge for Cyber-Physical-Social-System[J], IEEE Access, 2020, 8: 54154-54163.\n5. Rongwei Yu, Lianfa Bai*. CMT penetration status prediction based on temperature field distribution of weld pool[J], Optik, 2020, 206, 164301.\n6. Lingli Xu，Jing Han，Tian Wang，Lianfa Bai*. Global Image Dehazing via Frequency Perception Filtering[J]. Journal of Circuits, Systems and Computers, 2019, 28(9): 1950142.\n7. Jun Lu, Zhuang Zhao, Jing Han, Lianfa Bai*. Hump weld bead monitoring based on transient temperature field of molten pool[J]. Optik, 2019\n8. Zhuang Zhao, Lianfa Bai*, Yi Zhang, Jing Han. Probabilistic semi-supervised random subspace sparse representation for classification[J]. Multimedia Tools and Applications, 2018, 77(18): 23245-23271.\n9. 柏连发, 王旭, 韩静,赵壮*. 新型光谱测量技术发展综述[J]. 红外与激光工程, 2019, 48(6): 1603001-1~1603001-11.\n10. Jinzhou Ge, Xiaowen Wang, Xiaotian Lou,Jing Han, Lianfa Bai*. Multispectral three-dimensional vein imaging system.The 11th International Conference on Information Optics and Photonics (CIOP 2019)."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "【1】柏连发，韩静，赵壮，熔焊增材成形熔池多物理场在线测量技术，科学出版社，ISBN: 978-7-03-067117-2，57万字，2020；\n【2】Lianfa Bai, Jing Han, Jiang Yue, Night vision processing and understanding, Springer Press, ISBN: 978-981-13-1668-5, 2019；\n【3】柏连发，韩静，张毅，多源夜视图像认知计算理论与技术，科学出版社，ISBN: 978-7-03-054127-7，62.5万字，2017。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "代表性专利："
+        ],
+        [
+          "[1] 发明专利：基于反卷积的双光路光谱测量装置，柏连发;张毅;陈钱;顾国华;岳江;韩静，授权号：ZL201310076767.8\n[2] 发明专利：基于反向双光路的光谱重建方法，柏连发;张毅;岳江;韩静;汤茂飞;陈钱;顾国华;吉莉，授权号：ZL201310583197.1\n[3] 发明专利：一种红外双目相机自适应极线校正方法，张毅;柏连发;吴磊;韩静;岳江;王博;赵壮;祁伟，授权号：201410284944\n[4] 发明专利：一种基于区域生长的遮挡检测和视差校正的方法，张毅;柏连发;庞星;韩静;岳江;赵壮，授权号：201410166476\n[5] 发明专利：一种光轴非平行双目测距方法，张毅;柏连发;吴磊;万一龙;韩静;岳江;陈钱;顾国华，授权号：201410186771.4\n[6] 发明专利：基于反向双光路的光谱重建方法，柏连发;张毅;岳江;韩静;汤茂飞;陈钱;顾国华;吉莉，授权号：201310583197.1\n[7] 发明专利：一种Retinex图像增强方法及系统，柏连发;张毅;何玮;陈璐;韩静，授权号：201410173177.1\n[8] 发明专利：一种邻域高斯结构和视频特征融合的动作识别方法，柏连发;张毅;韩静;崔议尹，授权号：201610651712.9\n[9] 发明专利：基于空间-光谱结构约束的多尺度分层目标检测方法，柏连发;张毅;韩静;马翼，授权号：201610717153.7\n[10] 发明专利：一种高信噪比CMT+P熔池图像的获取方法，柏连发;韩静;张毅;王克鸿;杨盼;赵壮;彭冲冲，授权号：201810722340.3"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "开设《成像系统分析导论》研究生课程、《视觉与光电成像》本科生课程。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "共指导博士后7名、指导博士生16名、指导硕士研究生70余名。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "参与领导创新团队，团队中正高级职称8名、副高级职称9名、中级职称2名、博士后3名、博士生30余名、研究生80余名。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPk-XIeu4I64dMCGC4DW-t8UteYucQ-Qxzy"
+}

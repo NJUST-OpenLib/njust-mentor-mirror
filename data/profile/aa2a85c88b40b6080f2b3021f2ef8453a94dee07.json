@@ -1,0 +1,232 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "孙泽人",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙泽人"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏常州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zerens@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫街道200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://www.milab-nust.com/web/currentmembershow.html?id=19"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算机视觉、多媒体技术、深度学习"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024.02 - 至今： 南京理工大学，副教授"
+        ],
+        [
+          "2021.12 - 2024.01： 南京理工大学，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 入选江苏省333工程第三层次，2024"
+        ],
+        [
+          "2. 江苏省卓越博士后计划，2022"
+        ],
+        [
+          "3. 军委装备发展部，第一届“智算杯”智能计算基础平台挑战赛，三等奖，2020"
+        ],
+        [
+          "4. 航天系统装备部，第三届“天智杯”人工智能挑战赛：亚米级可见光图像飞机目标细粒度智能识别赛道，优秀奖，2023"
+        ],
+        [
+          "5. 粤港澳大湾区国际算法算例大赛，“数据选择与标记校正算法设计”，三等奖，2022"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "PC Members For Conferences: CVPR, ICCV, ECCV, NeurIPS, ACM MM, AAAI, IJCAI"
+        ],
+        [
+          "Reviewers for Journals: TPAMI, TMM, TNNLS, TKDE, TCSVT"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "在研中："
+        ],
+        [
+          "1. 国防科技工业局，技术基础重点项目课题，2025.01-2027.12，130万，主持"
+        ],
+        [
+          "2. 国家自然科学基金，青年基金，\"真实标签噪声场景下的鲁棒图像识别方法研究\"，2023.01-2025.12，30万，主持"
+        ],
+        [
+          "3. 江苏省自然科学基金，青年基金，“开放场景下基于有限可靠标签的鲁棒图像识别研究”，2022.07-2025.06，20万，主持"
+        ],
+        [
+          "已结题："
+        ],
+        [
+          "1. 中国博士后科学基金，面上基金，“真实开放场景下基于不可靠图像标签的鲁棒图像识别方法研究”，已结题，8万，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "（*表示通讯作者，#表示共同一作）"
+        ],
+        [
+          "18.Mengmeng Sheng, Zeren Sun*, Tianfei Zhou, Xiangbo Shu, Jinshan Pan, Yazhou Yao*, \"CA2C: A Prior-Knowledge-Free Approach for Robust Label Noise Learning via Asymmetric Co-learning and Co-training\", IEEE International Conference on Computer Vision (ICCV), 2025."
+        ],
+        [
+          "17.Mengmeng Sheng, Zeren Sun*, Gensheng Pei, Tao Chen, Haonan Luo, Yazhou Yao*, \"Enhancing Robustness in Learning with Noisy Labels: An Asymmetric Co-Training Approach\", ACM International Conference on Multimedia (ACM MM), 2024."
+        ],
+        [
+          "16.Mengmeng Sheng, Zeren Sun*, Tao Chen, Shuchao Pang, Yucheng Wang, Yazhou Yao*, \"Foster Adaptivity and Balance in Learning with Noisy Labels\", European Conference on Computer Vision (ECCV), 2024."
+        ],
+        [
+          "15.Tao Chen, XiRuo Jiang, Gensheng Pei, Zeren Sun, Yucheng Wang, Yazhou Yao, \"Knowledge Transfer with Simulated Inter-Image Erasing for Weakly Supervised Semantic Segmentation\", European Conference on Computer Vision (ECCV), 2024."
+        ],
+        [
+          "14.Gensheng Pei, Tao Chen, Xiruo Jiang, Huafeng Liu, Zeren Sun*, Yazhou Yao*, \"VideoMAC: Video Masked Autoencoders Meet ConvNets\", IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2024."
+        ],
+        [
+          "13.Xinhao Cai, Qiuxia LAI, Yuwei Wang, Wenguan Wang, Zeren Sun, Yazhou Yao*, \"Poly Kernel Inception Network for Remote Sensing Detection\", IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2024."
+        ],
+        [
+          "12.Huafeng Liu, Mengmeng Sheng, Zeren Sun*, Yazhou Yao*, Xian-Sheng Hua, and Heng-Tao Shen, \"Learning with Imbalanced Noisy Data by Preventing Bias in Sample Selection\", IEEE Transactions on Multimedia (TMM), 2024."
+        ],
+        [
+          "11.Mengmeng Sheng, Zeren Sun*, Zhenhuang Cai, Tao Chen, Yichao Zhou, Yazhou Yao*, \"Adaptive Integration of Partial Label Learning and Negative Learning for Enhanced Noisy Label Learning\", AAAI Conference on Artificial Intelligence (AAAI), 2024."
+        ],
+        [
+          "10.Junzhu Mao, Yazhou Yao, Zeren Sun, Xingguo Huang, Fumin Shen, and Heng-Tao Shen. \"Attention Map Guided Transformer Pruning for Occluded Person Re-Identification on Edge Device\", IEEE Transactions on Multimedia (TMM), 2023."
+        ],
+        [
+          "9.Zeren Sun, Fumin Shen, Dan Huang, Qiong Wang, Xiangbo Shu, Yazhou Yao, and Jinhui Tang. \"PNP: Robust Learning from Noisy Labels by Probabilistic Noise Prediction\", IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2022. (Oral)"
+        ],
+        [
+          "8.Zeren Sun, Yazhou Yao, Xiu-Shen Wei, Fumin Shen, Huafeng Liu, and Xian-Sheng Hua. \"Boosting Robust Learning via Leveraging Reusable Samples in Noisy Web Data\", IEEE Transactions on Multimedia (TMM), 2022."
+        ],
+        [
+          "7.Zeren Sun, Huafeng Liu, Qiong Wang, Tianfei Zhou, Qi Wu, and Zhenmin Tang. \"Co-LDL: A Co-training-based Label Distribution Learning Method for Tackling Label Noise\", IEEE Transactions on Multimedia (TMM), 2022."
+        ],
+        [
+          "6.Zeren Sun, Yazhou Yao, Xiu-Shen Wei, Yongshun Zhang, Fumin Shen, Jianxin Wu, Jian Zhang, and Heng Tao Shen. \"Webly Supervised Fine-Grained Recognition: Benchmark Datasets and An Approach\", IEEE International Conference on Computer Vision (ICCV), 2021."
+        ],
+        [
+          "5.Yazhou Yao#, Zeren Sun#*, Chuanyi Zhang, Fumin Shen, Qi Wu, Jian Zhang, Zhenmin Tang. \"Jo-SRC: A Contrastive Approach for Combating Noisy Labels\", IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2021."
+        ],
+        [
+          "4.Zeren Sun, Yazhou Yao, Jimin Xiao, Lei Zhang, Jian Zhang, Zhenmin Tang. \"Exploiting Textual Queries for Dynamically Visual Disambiguation\", Pattern Recognition (PR), 2021."
+        ],
+        [
+          "3.Zeren Sun, Xian-Sheng Hua, Yazhou Yao, Xiu-Shen Wei, Guosheng Hu, Jian Zhang. \"CRSSC: Salvage Reusable Samples from Noisy Data for Robust Learning\", ACM International Conference on Multimedia (ACMMM), 2020. (Oral)"
+        ],
+        [
+          "2.Yazhou Yao, Xian-Sheng Hua, Guanyu Gao, Zeren Sun, Zhibin Li, Jian Zhang. \"Bridging the Web Data and Fine-Grained Visual Recognition via Alleviating Label Noise and Domain Mismatch\", ACM International Conference on Multimedia (ACMMM), 2020."
+        ],
+        [
+          "1.Yazhou Yao, Zeren Sun, Fumin Shen, Li Liu, Limin Wang, Fan Zhu, Lizhong Ding, Gangshan Wu, Ling Shao. \"Dynamically Visual Disambiguation of Keyword-based Image Search\", International Joint Conference on Artificial Intelligence (IJCAI), 2019."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已协助课题组指导多名硕士、博士"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPWn08!4a8lcJVa27h!MMevMwuaKrNpcoJlCXOV0eSr0"
+}

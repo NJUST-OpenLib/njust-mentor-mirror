@@ -1,0 +1,131 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "张琦",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张琦"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年8月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhangqi24@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "物理学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://physics.njust.edu.cn/6a/e9/c19748a355049/page.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "超快光物理与动力学"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金委员会, 青年科学基金项目（C类）, 探究MXene界面效应对载流子运输作用，2024-01-01 至 2026-12-31, 30万元, 在研, 主持"
+        ],
+        [
+          "南京理工大学，青年人才培育专项（自然科学B类），界面调控低维材料热扩散动力学，2025-06-01 至 2027-12-31， 20万元，在研，主持。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Jie Zhao, Qi Zhang（ 通讯作者）, Meng Geng, Pan Xiong, Kun Zhao, Ruifeng Lu, Kaijun Yuan, and Xueming Yang. Ultrafast energy transfer across Pd/MXene interface via hot phonon-electron interactions. Science Advances 12 (34), eaee2017 (2026)."
+        ],
+        [
+          "Mengya Zhang, Tongcheng Yu, Hao Liu, Chao Lin, Yaping Yang, Bowen Lv, Qi Zhang（通讯作者）, Ming Chen, Tianshuai Wang, Weihong Hua, and Kai Han, Nature Communications 17 , 4047 (2026)."
+        ],
+        [
+          "Jie Zhao, Qi Zhang（ 通讯作者）, Pan Xiong, Chunli Wang, Liangzhu Zhang, Jiebo Li, Kun Zhao, Ruifeng Lu, Kaijun Yuan, and Xueming Yang. Time-resolved tracking of hot carrier relaxation in two types of MBenes. Chemical Science 17, 9703 (2026)."
+        ],
+        [
+          "Qi Zhang, Jiebo Li, Jiao Wen, Wei Li , Xin Chen , Yifan Zhang, Jingyong Sun , Xin Yan, Mingjun Hu, Guorong Wu ,Kaijun Yuan , Hongbo Guo , Xueming Yang, Simultaneous Capturing Phonon and Electron Dynamics in MXenes. Nature Communications 13, 7900 (2022)."
+        ],
+        [
+          "Qi Zhang, Wei Li, Ruixuan Zhao, Peizhe Tang, Jie Zhao, Guorong Wu, Xin Chen, Mingjun Hu, Kaijun Yuan, Jiebo Li,Xueming Yang. Real-time observation of two distinctive non-thermalized hot electron dynamics at MXene/molecule interfaces. Nature Communications 15, 4406 (2024)."
+        ],
+        [
+          "Jie Zhao, Qi Zhang（ 通讯作者） , Laizhi Sui, Guangming Niu, Yutong Zhang, Guorong Wu, Shengrui Yu*, Kaijun Yuan*, Xueming Yang. Evidence of Surface-Mediated Carrier-Phonon Scattering in Mxene. ACS Nano 2023, 17 , 23714-23722."
+        ],
+        [
+          "Jie Zhao; Yanyi Zhong; Liyang Zhang; Laizhi Sui; Guorong Wu; Jiangbin Zhang; Kai Han; Qi Zhang（ 通讯作者）; Kaijun Yuan; Xueming Yang; Relaxation Channels of Two Types of Hot Carriers in Gold Nanostructures, Nano letters, 2024, 24，15340-15347"
+        ],
+        [
+          "Qi Zhang, Yu Chen, Yifan Zhang, Jingyong Sun, Mingjun Hu, Xin Yan, Kaijun Yuan, Xueming Yang, Jiebo Li, Surface Oxidation Modulates the Interfacial and Lateral Thermal Migration of MXene (Ti3C2Tx) Flakes. The Journal of Physical Chemistry Letters 2020, 11 (22), 9521-9527."
+        ],
+        [
+          "Georgoulis I, Zheng W, Zhang Q, Yu M, Wang H. Ultrafast light-induced charge and thermal transport effects in layered MXene materials. The Innovation Materials 3, 100168 (2025)."
+        ]
+      ]
+    }
+  ]
+}

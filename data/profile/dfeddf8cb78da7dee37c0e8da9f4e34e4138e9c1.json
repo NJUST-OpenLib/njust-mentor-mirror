@@ -1,0 +1,247 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "杜晓宇",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杜晓宇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "duxy@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://bio.duxy.cc"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "信息检索及推荐、多模态可控生成、机器学习、人工智能"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.12 - 2020.12 新加坡国立大学(NUS)，Research Fellow"
+        ],
+        [
+          "2017.07 - 2019.12 新加坡国立大学(NUS)，Visiting Scholar"
+        ],
+        [
+          "2011.09 - 2012.05 中国气象局，访问学者"
+        ],
+        [
+          "2011.07 - 2019.06 成都信息工程大学，ACM竞赛教练"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "ICMR '26 Best Paper Award: Frozen LVLMs for Micro-Video Recommendation: A Systematic Study of Feature Extraction and Fusion, By Huatuan Sun, Yunshan Ma, Changguang Wu, Yanxin Zhang, Pengfei Wang, Xiaoyu Du"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "- 中国计算机学会多媒体专委会执行委员"
+        ],
+        [
+          "- 中国中文信息学会开源情报专委会委员"
+        ],
+        [
+          "- 南京欧美同学会数智科技与产业专委会秘书长"
+        ],
+        [
+          "- 江苏省数字经济学会智库专家"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "时间",
+          "项目来源",
+          "项目名称",
+          "承担角色"
+        ],
+        [
+          "2027.01-2030.12",
+          "国家自然科学基金面上项目",
+          "基于差异建模的认知增强生成方法研究，62676194",
+          "主持"
+        ],
+        [
+          "2022.01-2025.12",
+          "国家自然科学基金面上项目",
+          "基于知识发现与推理的社交多媒体推荐方法研究，6217070660",
+          "主持"
+        ],
+        [
+          "2016.01-2019.12",
+          "国家自然科学基金面上项目",
+          "协同视觉语义理解和社会媒体分析的关键技术研究，61572108",
+          "参与"
+        ],
+        [
+          "2016.01-2018.12",
+          "国家自然科学基金青年科学基金项目",
+          "基于弱监督学习的细粒度中医临床医学实体识别方法研究，61501063",
+          "参与"
+        ],
+        [
+          "2014.07-2015.07",
+          "中国气象科学研究院灾害天气国家重点实验室",
+          "气象数据在线再分析平台，2014LASW-B12",
+          "主持"
+        ],
+        [
+          "2013.01-2014.12",
+          "四川省科技支撑计划",
+          "农村信息化软件核心构件技术研究及应用，2013NZ0005",
+          "参与"
+        ],
+        [
+          "2013.01-2014.12",
+          "四川省应用基础研究",
+          "基于SOA的信息化平台关键技术研究及应用，2012JY0112",
+          "参与"
+        ],
+        [
+          "2012.10-2013.05",
+          "成都市科技局",
+          "科技大平台",
+          "专家"
+        ],
+        [
+          "2012.07-2013.05",
+          "国家气象信息中心",
+          "国家科技基础条件平台运行服务-主系统功能完善",
+          "主研"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Google Scholar地址"
+        ],
+        [
+          "Shunliang Fu, Yanxin Zhang, Yixin Xiang, Xiaoyu Du, Jinhui Tang. DMAP: Human-Aligned Structural Document Map for Multimodal Document Understanding. WWW, 2026, pp. 2037–2048. [PDF] [DOI] [Code]"
+        ],
+        [
+          "Yixin Xiang, Yunshan Ma, Xiaoyu Du, Yibing Chen, Yanxin Zhang, Jinhui Tang. MAB-DQA: Addressing Query Aspect Importance in Document Question Answering with Multi-Armed Bandits. ACL, 2026. [PDF] [DOI] [Code]"
+        ],
+        [
+          "Xiaoyu Du, Shuangqing Li, Yanxin Zhang, Boying Li, Tailai Zhou, Yibing Chen, Lizi Liao, Jinhui Tang. From Uncertainty to Decision: Enhancing Goal-Oriented Dialogue Planning Under Hesitation. IEEE Transactions on Audio, Speech and Language Processing, 34: 1648–1658, 2026. [DOI] [Code]"
+        ],
+        [
+          "Jian Yu, Fei Shen, Cong Wang, Yanpeng Sun, Hao Tang, Qin Guo, Xiaoyu Du. IMAGGarment+: Efficient Attribute-Wise Diffusion for Garment Generation. AAAI, 40(14): 12135–12143, 2026. [PDF]"
+        ],
+        [
+          "Shu Jiang, Dong Zhang, Rui Yan, Xiangbo Shu, Pingcheng Dong, Long Chen, Xiaoyu Du. Eliminating Semantic Ambiguity in Human Pose Estimation via Stable Feature Upsampling. IEEE Transactions on Circuits and Systems for Video Technology, 2025. [DOI]"
+        ],
+        [
+          "Zhaohui Wei, Lizi Liao, Xinguang Xiang, Xiaoyu Du. Enriching Responses with Crowd-Sourced Knowledge for Task-Oriented Conversational Agents. ACM Transactions on Intelligent Systems and Technology, 16(2): 1–24, 2025. [DOI]"
+        ],
+        [
+          "Fei Shen, Xiaoyu Du, Liyan Zhang, Xiangbo Shu, Jinhui Tang. Triplet Contrastive Representation Learning for Unsupervised Vehicle Re-Identification. ACM Transactions on Multimedia Computing, Communications and Applications, 21(11): 1–23, 2025. [PDF] [DOI]"
+        ],
+        [
+          "Xiaoyu Du, Kun Qian, Yunshan Ma, Xinguang Xiang. Enhancing Item-Level Bundle Representation for Bundle Recommendation. ACM Transactions on Recommender Systems, 3(3): 1–21, 2025. [DOI]"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "- 教育部产学合作协同育人项目-华为 《实战鸿蒙-移动应用开发课程建设研究》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "- 程序设计竞赛中，指导学生获国际大学生程序设计竞赛亚洲区金奖，获评西部地区程序设计竞赛优秀指导教师"
+        ],
+        [
+          "- 科研竞赛中，指导学生获十余项国内外算法竞赛奖项，获挑战杯江苏赛区一等奖等"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLipdTbx!QVgJFisZUBs-PmGg96uCzAX2Ezr6Gfp6DKr"
+}

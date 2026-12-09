@@ -1,0 +1,173 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "宋著",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "宋著"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年9月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "songzhu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "安全科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0837|安全科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "安全科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要面向沿海、高原两个关键场景，开展了锈蚀作用下海工结构抗强冲击性能及高陡边坡关键基础设施防护等研究工作。近年来开展了机器人在复杂岩土环境中探测、规划和运动性能的研究，2026年招收2名硕士研究生，研究智能机器人在复杂岩土体中运动、导航、规划策略，软硬件齐全，欢迎报考！"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2016.04-2023.07 南京工业大学交通运输工程学院 讲师，副教授"
+        ],
+        [
+          "2019.02-2020.03 悉尼大学 访问学者"
+        ],
+        [
+          "2023.08-2023.12 南京理工大学 机械工程学院工程防护所 副教授"
+        ],
+        [
+          "2024.01-至今 南京理工大学 安全科学与工程学院(应急管理学院) 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "本科 2005.09-2009.06 郑州大学 土木工程"
+        ],
+        [
+          "博士 2009.09-2015.01 同济大学 岩土工程"
+        ],
+        [
+          "联培博士 2012.10-2013.10 普渡大学 岩土工程"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主要面向沿海、高原两个关键环境，开展了锈蚀作用下海工结构抗强冲击性能及高陡边坡关键基础设施防护等研究工作。近年来开展了机器人在复杂岩土环境中探测、规划和运动性能的研究，欢迎同学报考。"
+        ],
+        [
+          "1. 近海锈损混凝土桩抗震性能演化规律及复材加固. 国家自然科学基金委面上项目（52278357），2023/01-2026/12，负责人；"
+        ],
+        [
+          "2. 软土地铁隧道沿线既有桩筏基础长期性状演化规律与安全评估.国家自然科学基金委青年项目（51708291），2018/01-2020/12，负责人；"
+        ],
+        [
+          "3. 软土地铁隧道沿线桩筏基础长期性状演化规律研究. 江苏省高校自然科学研究面上项目(16KJB560006)，2016/09-2018/08，负责人；"
+        ],
+        [
+          "4. 考虑土体微观结构的饱和土三维Biot固结理论与实验研究. 同济大学岩土及地下工程教育部重点实验室开放基金，2016/12-2018/12，负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Song Zhu, Xu Hao, Deng Shuxin, Yu Bingbing, Song Xianzhao. Frictional contact based on signed distance functions for simulating landslide-induced tsunamis by two-phase double-point material point method. Computers and Geotechnics, 2027, 201, 108553."
+        ],
+        [
+          "[2] Wu Yawen, Yan Jingsong, Zhang Yaguo, Kong Yuxia, Song Zhu*. Combination of digital image processing and random generation in modeling soil-rock mixture slopes for post-failure analyses by material point method. Computers and Geotechnics, 2024, 165, 105886."
+        ],
+        [
+          "[3] Yan Jingsong, Wu Yawen, Gao Qirui, Kong Yuxia, Deng Shuxin, Song Zhu*. Tunable discrete fracture network for dynamic analyses of rock landslides by material point method. Computers and Geotechnics, 2025, 182, 107154."
+        ],
+        [
+          "[4] Xu Linyu, Chen Weiyun, Cai Fei, Song Zhu, Pan Jingmin, Chen Guoxing. Response of soil–pile–superstructure–quay wall system to lateral displacement under horizontal and vertical earthquake excitations, Bulletin of Earthquake Engineering, 2023, 21, 1173-1202."
+        ],
+        [
+          "[5] Qian Rong, Deng Shuxin, Lin Jin, He Yong, Song Zhu, Song Xianzhao, Qiu Yanyu, Yue Songlin, Gao Fei, Wang Mingyang. Numerical simulation study on dynamic response of caisson wharf subjected to internal blast loading, Structures, 2024, 70, 107751."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1. 指导本科生团队获中美青年创客大赛（2021）南京赛区第一名并进入全国总决赛，获优秀指导教师"
+        ],
+        [
+          "2. 指导学生获江苏省互联网+大赛产业赛道三等奖（2022）"
+        ],
+        [
+          "3. 指导本科生获校优秀毕业论文（2021）并获江苏省本科优秀毕业论文三等奖"
+        ],
+        [
+          "4. 指导研究生获江苏省三好学生、国家奖学金一项、江苏省实践创新计划一项、中国电信奖学金一项，三名硕士生以学生一作发表SCI一区论文三篇，毕业后分别前往澳大利亚纽卡斯尔大学、成都理工大学、北京科技大学读博深造。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KHWEEbJWPVnsvjt5tdUndyKnEwwvLHsdkQk6tPvG8evB"
+}

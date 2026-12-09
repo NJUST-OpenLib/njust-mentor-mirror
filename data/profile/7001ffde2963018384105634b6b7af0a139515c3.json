@@ -1,0 +1,291 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李俊",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李俊"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "junli@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://sites.google.com/view/junlineu/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要方向：计算机视觉、创新模式学习、AI4Sci 目前聚焦在深度感知(补全/估计/超分)、创新模式学习(文本-图像视觉生成、风格迁移)、真实移动场景下图像修复(去雾/增强)、深度聚类、AI4Science等。 招收博士1~2名/年，学术/专业硕士生3~4名/年，欢迎报考！ 长期招聘博士后(计算机视觉、创新模式学习、AI4Sci方向)，待遇从优！"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.11-------至今: 南京理工大学 教授"
+        ],
+        [
+          "2018.11---2019.10: 美国麻省理工学院 博士后"
+        ],
+        [
+          "2015.12---2018.10: 美国东北大学 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024 入选江苏双创团队-核心成员"
+        ],
+        [
+          "2021 入选国家高层次青年人才计划"
+        ],
+        [
+          "2021 入选江苏省高层次人才计划"
+        ],
+        [
+          "2016 Microsoft-MSR Image Recognition Challenge@ACM Multimedia 竞赛冠军"
+        ],
+        [
+          "2011 四川省优秀硕士论文"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Area Chiar/Senior Program Committee Member(领域主席/高级程序委员成员):"
+        ],
+        [
+          "NeurIPS、ACM MM、AAAI"
+        ],
+        [
+          "Program Committee Member/Reviewer (程序委员成员/审稿人):"
+        ],
+        [
+          "NeurIPS、ICML、ICLR、CVPR、ICCV、ECCV、AAAI、ACM MM、IJCAI、AISTATS、ICME、FG"
+        ],
+        [
+          "Journal Reviewer (国际学术期刊审稿人):"
+        ],
+        [
+          "IEEE Transactions on Neural Networks and Learning Systems\nIEEE Transactions on Image Processing\nIEEE Transactions on Knowledge and Data Engineering\nIEEE Transactions on Circuits and Systems for Video Technology\nIEEE Transactions on Cybernetics\nIEEE Transactions on Multimedia\nIEEE Transactions on Geoscience and Remote Sensing\nNeurocomputing\nNeural Processing Letters\nPattern Recognition Letters"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家级人才项目，2022-2024，在研，主持"
+        ],
+        [
+          "江苏省人才项目，2021-2023，在研，主持"
+        ],
+        [
+          "国家自然基金面上项目：全参数化学习的子空间聚类方法及应用研究，62072242，2021-2024， 在研，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在计算机领域主流期刊和会议上发表/录用学术论文100多篇，其中包括国际权威期刊IEEE汇刊(IEEE TPAMI/TIP/TNNLS/TCYB/TMM/TCSVT/TIM/IJCV等)和中国计算机学会(CCF) A类会议(CVPR/ICCV/NeurIPS/ICML/AAAI/IJCAI等)论文80多篇。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请发明专利："
+        ],
+        [
+          "一种图文融合的新物体AI生成方法，专利号：ZL202411265710.7"
+        ],
+        [
+          "一种真实移动场景下的视频去雾和深度估计方法，专利号：ZL202411322635.3"
+        ],
+        [
+          "一种单视角图像的三维风格迁移方法，专利号：ZL202211649506.6"
+        ],
+        [
+          "一种视觉产品外观的AI生成方法，申请号：202210114844.3"
+        ],
+        [
+          "一种真实场景的AI去烟雾方法（一种基于物理先验的非对齐监督框架），申请号：202210565008.7"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导原则：理论↔技术↔应用"
+        ],
+        [
+          "Ph.D. Candidates 博士生"
+        ],
+        [
+          "Mr. Zedong Zhang (张泽栋) ：1 ECCV24, 1 SIGGRAPH ASIA25"
+        ],
+        [
+          "Mr. Jiangwei Weng (翁江玮)：1 NeurIPS24, 1 IEEE TITS25"
+        ],
+        [
+          "Mr. Zeren Xiong (熊泽仁)：1 NeurIPS24, 1 ACMMM25, 1 ICLR26"
+        ],
+        [
+          "Ms. Wanlu Zhu (朱婉璐)：1 AAAI2025, 1 IJCV25"
+        ],
+        [
+          "Mr. Wenxuan Fang (方文宣)：1 AAAI25, 1 TCSVT26"
+        ],
+        [
+          "Mr. Sizhou Jin (金嗣卓)：1 AAAI2025"
+        ],
+        [
+          "Research Assistants 研究助理"
+        ],
+        [
+          "M.S. Candidates 硕士生"
+        ],
+        [
+          "Mr. Houji Wen (文厚基)：1 CVPR26"
+        ],
+        [
+          "Undergraduate Students 本科生"
+        ],
+        [
+          "Alumni 毕业生"
+        ],
+        [
+          "Mr. Kun Wang (王琨) [co-supervision]: 1 ICCV21, 1AAAI24, 1NeurIPS24, Singapore University of Technology and Design (博士后）"
+        ],
+        [
+          "Mr. JunKai Fan (樊俊凯) [co-supervision]：1CVPR24, 1 AAAI25, 2 TCSVT 25, 南京晓庄学院"
+        ],
+        [
+          "Ms. Yuqin Dai (戴语琴) [co-supervision]: 2 ICASSP24, 1 AAAI 25, I ICML25, 1 IJCV25, now at Ph.D. student, Tsinghua University (博士生-清华大学)."
+        ],
+        [
+          "Mr. Zhiqiang Yan (严志强) [co-supervision]：2 ECCV22, 1 TNNLS22, 1 AAAI23, 1 ICML23,1CVPR24, 1CVPR25, ICCV25, 1IJCV25, TPAMI25, now at National University of Singapore (博士后)"
+        ],
+        [
+          "Mr. Yesong Xu (徐叶松) [Ph.D., co-supervision]: 1 AAAI22, 1 PR22, PR21, 1 IEEE TCYB20, now at Anhui Polytechnic University (安徽工程大学)."
+        ],
+        [
+          "Mr. Shimin Li (李世民) 1KBS 科大讯飞"
+        ],
+        [
+          "Mr. Shuai Wei (魏帅)：1KBS 华为"
+        ],
+        [
+          "Mr. Zikun Chen (陈梓坤)：1 AAAI26, 滴滴"
+        ],
+        [
+          "Mr. Qiyue Wu (吴启越), 1 PR (小修)，浙江大学"
+        ],
+        [
+          "Mr. Xinxin Zou (邹信信)：now at Ph.D. student, Nanjing University of Science and Technology (直博-南京理工大学)."
+        ],
+        [
+          "Mr. Guimin Que (阙贵敏): 1 ICCV23(共一作), now at Xiaohongshu (小红书)."
+        ],
+        [
+          "Mr. Jinchao Yang (杨金潮): 1 CVPR22(共一作), now at Soochow (苏州)."
+        ],
+        [
+          "Ms. Jiayi Yuan (袁嘉仪) : 2 AAAI23, now at Ph.D student, Singapore University of Technology and Design (博士生-新加坡科技与设计大学)"
+        ],
+        [
+          "Mr. Sicheng Zhu (朱思成): now at MS. student, University of Electronic Science and Technology of China (保研-电子科技大学)."
+        ],
+        [
+          "Ms. Ying Wei (韦颖)：now at MS. student, Nanjing University of Science and Technology (保研-南京理工大学)"
+        ],
+        [
+          "Mr. Xu Zhao (赵煦)：now at Ph.D. student, Nanjing University of Science and Technology (直博-南京理工大学)"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队主页建设中"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCCMZf-CO2mhJD9VeTXP6U7Pun94iskS8DxhhXwGtSLc"
+}

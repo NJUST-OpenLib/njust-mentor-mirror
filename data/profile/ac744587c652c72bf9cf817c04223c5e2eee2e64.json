@@ -1,0 +1,318 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "周慧",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周慧"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1982年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏镇江市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhouhui@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "脑-机接口，人-机交互，康复机器人，机器学习与深度学习，多源传感器信息融合"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024 意大利圣安娜大学访问教授"
+        ],
+        [
+          "2018-至今，南京理工大学，自动化学院，副研究员"
+        ],
+        [
+          "2016-2017，中国科学院深圳先进技术研究院，生物医学与健康工程研究所，副研究员"
+        ],
+        [
+          "2012-2016，中国科学院深圳先进技术研究院，生物医学与健康工程研究所，助理研究员。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008 - 2012，华中科技大学，控制科学与工程系，博士"
+        ],
+        [
+          "2006 - 2008，华中科技大学，控制科学与工程系，硕士"
+        ],
+        [
+          "2001 - 2005，华中科技大学，控制科学与工程系，自动化，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "获深圳市高层次专业人才，深圳市南山区领航人才"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省智能助老装备研究会理事"
+        ],
+        [
+          "华中科技大学南京校友会人工智能与自动化俱乐部副理事长"
+        ],
+        [
+          "IEEE会员"
+        ],
+        [
+          "Associate Editor of \"Frontiers in neurorobotics\""
+        ],
+        [
+          "Guest Associate Editor of \"Frontiers in neuroscience\" (IF 4.677)"
+        ],
+        [
+          "担任Nature Reviews Electrical Engineering, IEEE Transaction on Neural system and Rehabilitation Engineering, IEEE Joural of Biomedical and Health Informatics,IEEE Transactions on Instrumentation and Measurement等杂志的评审。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金青年项目1项，作为子课题负责人承担国家自然基金委联合基金重点支持项目1项，参与多项项目。"
+        ],
+        [
+          "部分项目列表"
+        ],
+        [
+          "教育部重点实验室项目 康复机器人多模态人机交互识别技术"
+        ],
+        [
+          "国家自然科学基金联合基金项目 脑损伤康复机器人系统"
+        ],
+        [
+          "江苏省农业厅项目 可穿戴外骨骼在藤架葡萄采摘应用上的关键技术研究"
+        ],
+        [
+          "校自主科研项目 基于脑机接口的无人系统科教平台建设"
+        ],
+        [
+          "校海外学术伙伴项目 南京理工大学-意大利圣安娜大学 基于人-信息物理系统的人机协同控制研究计划"
+        ],
+        [
+          "企业横向课题 睡眠脑电分析"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表SCI/EI收录论文40余篇"
+        ],
+        [
+          "https://www.researchgate.net/profile/Hui-Zhou/research"
+        ],
+        [
+          "Google Scholar"
+        ],
+        [
+          "https://scholar.google.com/citations?user=0Xmku40AAAAJ&hl=zh-CN"
+        ],
+        [
+          "[1]Rahman S M A, Khalil M I, *Zhou H, et al. Advancement in Graph Neural Networks for EEG Signal Analysis and Application: A Review[J]. IEEE Access, 2025."
+        ],
+        [
+          "[2]Na Q, *Zhou H, Yuan H, et al. Improving Walking Path Generation through Biped Constraint in Indoor Navigation System for Visually Impaired Individuals[J]. IEEE Transactions on Neural Systems and Rehabilitation Engineering, 2024."
+        ],
+        [
+          "[3]Zhou H, Xu Q, He J, et al. A fully implanted programmable stimulator based on wireless communication for epidural spinal cord stimulation in rats[J]. Journal of Neuroscience Methods, 2012, 204(2): 341-348."
+        ],
+        [
+          "[4]Zhou H, Lu Y, Chen W, et al. Stimulating the Comfort of Textile Electrodes in Wearable Neuromuscular Electrical Stimulation[J]. Sensors, 2015, 15(7): 17241-17257."
+        ],
+        [
+          "[5]Zhou H, Zhang Q, Zhang M, et al. Toward hand pattern recognition in assistive and rehabilitation robotics using EMG and kinematics[J]. Frontiers in Neurorobotics, 2021, 15: 659876."
+        ],
+        [
+          "[6]Zeng L, Lin M, Xiao K, *Zhou H. Like/dislike prediction for sport shoes with electroencephalography: An application of neuromarketing[J]. Frontiers in human neuroscience, 2022, 15: 793952."
+        ],
+        [
+          "[7]Lin H, Jian C, Cao Y, Zhou H. MDD-TSVM: A novel semisupervised-based method for major depressive disorder detection using electroencephalogram signals[J]. Computers in biology and medicine, 2022, 140: 105039."
+        ],
+        [
+          "[8]Anjum Z, Zhou H, Guo Y. Self-tuning fuzzy nonsingular proportional-integral-derivative type fast terminal sliding mode control for robotic manipulator in the presence of backlash hysteresis[J]. Transactions of the Institute of Measurement and Control, 2022, 44(4): 809-819."
+        ],
+        [
+          "[9]Zhou H, Ji N, Samuel O W, et al. Towards real-time detection of gait events on different terrains using time-frequency analysis and peak heuristics algorithm[J]. Sensors, 2016, 16(10): 1634."
+        ],
+        [
+          "[10]Xu Q, Kong L, Zhou H, et al. Epidural Stimulation of Rat Spinal Cord at Lumbosacral Segment Using a Surface Electrode: A Computer Simulation Study[J]. IEEE Transactions on Neural Systems and Rehabilitation Engineering, 2017, 25(10): 1763-1772."
+        ],
+        [
+          "[11]Anjum Z, Zhou H, Ahmed S, et al. Fixed time sliding mode control for disturbed robotic manipulator[J]. Journal of Vibration and Control, 2024, 30(7-8): 1580-1593."
+        ],
+        [
+          "[12]Gu X, Zhou H, Hong M, et al. Adaptive hierarchical sliding mode controller for tower cranes based on finite time disturbance observer[J]. International Journal of Adaptive Control and Signal Processing, 2022, 36(9): 2319-2340."
+        ],
+        [
+          "[13]Gui M, *Zhou H, Na Q, et al. A Brain-Controlled Mobile Robot System Integrating Deep Neural Networks and Model Predictive Control[C]//2024 IEEE International Conference on Robotics and Biomimetics (ROBIO). IEEE, 2024: 1293-1298."
+        ],
+        [
+          "[14]Yuan H, Na Q, *Zhou H, et al. An Omnidirectional Guidance Robot System for Visually Impaired Individuals with Nonlinear MPC[C]//2024 IEEE International Conference on Robotics and Biomimetics (ROBIO). IEEE, 2024: 1060-1065."
+        ],
+        [
+          "[15]Teng H, Zhang G, *Zhou H, et al. Estimation of Elbow Joint Angle from EMG and IMU measurements based on Graph Convolution Neural Network[C]//2024 30th International Conference on Mechatronics and Machine Vision in Practice (M2VIP). IEEE, 2024: 1-6."
+        ],
+        [
+          "[16]张应祥,位少聪,张茜茜,*周慧. 基于迁移学习的表面肌电信号手势识别[J]. 南京理工大学学报（自然科学版）,2023,47(3):304-310. DOI:10.14177/j.cnki.32-1397n.2023.47.03.003."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请发明专利10多项"
+        ],
+        [
+          "部分发明专利："
+        ],
+        [
+          "一种上肢痉挛测量装置，周慧 蒋晨 韩子阳 等，申请日2020年8月19日 ，专利号ZL 2020 1 0838924.4"
+        ],
+        [
+          "一种基于肌肉功能网络的康复评估方法，周慧 位少聪 等， 专利号 CN202210579392.6"
+        ],
+        [
+          "一种二十四式太极拳自动打分方法及装置，张茜茜 周慧等，申请号 CN202310240974.6"
+        ],
+        [
+          "基于环境感知和人体运动学的行人导航系统及路径规划方法，周慧 滕洪璟 那清权等，申请号CN202311123710.9"
+        ],
+        [
+          "用于跑步姿势监测的下肢运动学参数测量方法与装置，周慧 张根宁等，申请号 CN202410079427.9"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "讲授课程："
+        ],
+        [
+          "《传感器与检测技术》本科生课程"
+        ],
+        [
+          "《康复机器人导论》硕士生课程"
+        ],
+        [
+          "《脑-机接口技术基础》工程博士课程"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导学生获2024年全球大学生创新挑战赛最佳展示奖(智能导盲项目)。"
+        ],
+        [
+          "指导学生获第八届全国生物医学工程创新设计竞赛一等奖1项，三等奖1项"
+        ],
+        [
+          "指导学生获2021年“挑战杯”全国大学生课外学术科技作品江苏省三等奖"
+        ],
+        [
+          "指导学生获第六届全国大学生生物医学工程创新设计竞赛三等奖"
+        ],
+        [
+          "指导学生获第七届中国国际“互联网+”大学生创新创业大赛铜奖"
+        ],
+        [
+          "每年招收硕士研究生3名，欢迎对机器学习与深度学习、传感器与信号处理、SLAM与导航、机器人方向感兴趣的学生报名！实验室与意大利圣安娜大学机器人研究所建立了海外学术伙伴，瞄准人工智能与医疗机器人等领域前沿的研究方向，着重培养学生在算法编程、硬件设计等方面的动手能力与创新能力，实验室毕业学生受到IT企业的广泛欢迎。"
+        ],
+        [
+          "已毕业硕士研究生22名，主要工作单位有华为南京研究所、华为上海研究所、航天八院、OPPO、中国交通银行、中国移动、航天晨光、中电科研究所、船舶715研究所等。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIA8aeBsWC1GxygKbM5B9fGyP8EHj-xAbk!EOa-cfhnA"
+}

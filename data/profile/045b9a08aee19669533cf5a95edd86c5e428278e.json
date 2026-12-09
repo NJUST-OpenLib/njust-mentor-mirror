@@ -1,0 +1,314 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "佟明昊",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "佟明昊"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "秦皇岛市"
+        },
+        {
+          "label": "民 族",
+          "value": "满族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "mtong@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院火炮工程系"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210096"
+        },
+        {
+          "label": "通讯地址",
+          "value": "兵器学科楼620室"
+        },
+        {
+          "label": "个人主页",
+          "value": "8.159.131.0"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "先进永磁电机系统和现代电力电子技术在火炮武器系统中的应用 应用方向主要包括：大口径火炮随动系统、大口径火炮弹药自动输送与装填系统、武器系统电源管理等。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020.12 ～ 2025.6 南京理工大学火炮工程系 讲师"
+        ],
+        [
+          "2025.6 至今 南京理工大学火炮工程系 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008.9 ~ 2012.6 东南大学电气工程学院 电气工程及其自动化专业 本科，获工学学士学位"
+        ],
+        [
+          "2012.9 ~ 2015.6 东南大学电气工程学院 电气工程专业 硕士研究生，获工程硕士学位，导师：程明教授"
+        ],
+        [
+          "2015.9 ~ 2020.12 东南大学电气工程学院 电气工程专业 博士研究生，获工学博士学位，导师：程明教授"
+        ],
+        [
+          "2018.1 ~ 2019.1 美国威斯康辛大学麦迪逊分校 联合培养博士研究生，合作导师：Prof. R.D. Lorenz"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024年 中国电工技术学会科技进步奖一等奖（7/15）"
+        ],
+        [
+          "2021年 江苏省“双创博士”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任IEEE Trans. Ind. Electron.、IEEE Trans. Energy Convers.、IEEE Trans. Transp. Electrif. 等行业顶级期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "项目类型",
+          "内容",
+          "承担任务",
+          "状态",
+          "备注"
+        ],
+        [
+          "军委科技委",
+          "某重点项目课题",
+          "某控制策略研究",
+          "主持",
+          "在研",
+          "火炮随动相关"
+        ],
+        [
+          "国家自然科学基金",
+          "青年项目",
+          "基于混合励磁电机的",
+          "分布式驱动车辆“电驱+充电”一体化系统研究",
+          "主持",
+          "在研",
+          "电机及电力电子相关"
+        ],
+        [
+          "江苏省自然科学基金",
+          "青年项目",
+          "四轮独立驱动车辆用",
+          "集成式电机驱动-车载充电系统研究",
+          "主持",
+          "结题",
+          "电机及电力电子相关"
+        ],
+        [
+          "中国科学院电工研究所",
+          "委托研制项目",
+          "专用载荷供给装备采购项目",
+          "主持",
+          "结题",
+          "电磁发射相关"
+        ],
+        [
+          "中国科学院电工研究所",
+          "委托研制项目",
+          "专用供给传输装置研制",
+          "主持",
+          "结题",
+          "电磁发射相关"
+        ],
+        [
+          "中国科学院电工研究所",
+          "委托研制项目",
+          "块料输送装置设计",
+          "主持",
+          "结题",
+          "电磁发射相关"
+        ],
+        [
+          "国家自然科学基金",
+          "面上项目",
+          "火炮装填用伺服电机系统",
+          "多源运动状态辨识与控制研究",
+          "参与",
+          "在研",
+          "火炮装填相关"
+        ],
+        [
+          "军委",
+          "某重点预研项目",
+          "某系统研制",
+          "参与",
+          "结题",
+          "火炮装填相关"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "第一作者论文："
+        ],
+        [
+          "[1] Tong M, Chen Y, Sun L. An Approach to Motor Winding Optimization for HEFS Machine-Based Integrated On-Board Charging Systems[J]. World Electric Vehicle Journal, 2024, 15(11): 502."
+        ],
+        [
+          "[2] Tong M, Ding Y, Sun L. Active cogging torque construction by the weld slot design in a positioning servo system[J]. IET Electric Power Applications, 2024, 18(11): 1491-1506."
+        ],
+        [
+          "[3] Tong M, Liu X, Chen Y, et al. A Multi-Functional Integrated Onboard Charger for Dual-Motor Driving EVs[J]. Energies, 2024, 17(21): 5276."
+        ],
+        [
+          "[4] Tong M, Liu X, Sun L. Thermal analysis and temperature evaluation on a magnetic‐geared dual‐rotor machine[J]. IET Electric Power Applications, 2024, 18(5): 594-607."
+        ],
+        [
+          "[5] 佟明昊,程明,许芷源,文宏辉,花为,朱孝勇.电动汽车用车载集成式充电系统若干关键技术问题及解决方案[J].电工技术学报,2021,36(24):5125-5142."
+        ],
+        [
+          "[6] Tong M, Cheng M, Wang S, et al. An on-board two-stage integrated fast battery charger for EVs based on a five-phase hybrid-excitation flux-switching machine[J]. IEEE Transactions on Industrial Electronics, 2020, 68(2): 1780-1790."
+        ],
+        [
+          "[7] Tong M, Cheng M, Hua W, et al. A single-phase on-board two-stage integrated battery charger for EVs based on a five-phase hybrid-excitation flux-switching machine[J]. IEEE Transactions on Vehicular Technology, 2020, 69(4): 3793-3804."
+        ],
+        [
+          "通讯作者论文："
+        ],
+        [
+          "[1] Liu, X., Tong, M., & Sun, L. (2023). An Integrated Motor-Driving and Battery-Charging System for EVs Based on a Dual-Motor System. Lecture Notes in Electrical Engineering, 1014 LNEE, 712–720."
+        ],
+        [
+          "[2] Wang, Z., Tong, M., Zhu, J., Chen, L., Xu, Z., & Huangfu, B. (2024). Optimization design of a dual 5-phase flux-switching permanent-magnet machine for a direct-drive manipulator in artillery automatic loading applications. Journal of Physics: Conference Series, 2891(10)."
+        ],
+        [
+          "[3] Zhu, J., Tong, M., Wang, Z., Chen, L., & Xu, Z. (2024). Investigation of a vector-controlled dual 5-phase motor driving system in artillery automatic loading applications. Journal of Physics: Conference Series, 2891(10)."
+        ],
+        [
+          "[4] Chen, Y., Tong, M., Sun, L., Liu, X., & Xu, Z. (2024). A Multi-functional Integrated Motor-Driving and Onboard-Charging System Based on Three-Motor-Drive Electric Vehicles. 2024 IEEE Transportation Electrification Conference and Expo, Asia-Pacific, ITEC Asia-Pacific 2024, 559–565."
+        ],
+        [
+          "其他："
+        ],
+        [
+          "[1] 邹权,佟明昊,魏凯.基于新型固定时间稳定方法的一类二阶非线性系统镇定控制[J].控制理论与应用,2023,40(11):1981-1989."
+        ],
+        [
+          "[2] Qian, L., Chen, G., Tong, M., & Tang, J. (2022). General design principle of artillery for firing accuracy. Defence Technology, 18(12), 2125–2140."
+        ],
+        [
+          "[3] 钱林方,孙乐,陈光宋,佟明昊,邹权.无位置传感器电机控制在火炮装填应用的关键技术研究[J].兵工学报,2022,43(10):2417-2428."
+        ],
+        [
+          "[4] Qian, L., Sun, L., Wang, K., & Tong, M. (2023). Fusion of Position Estimation Techniques for a Swing Servo by a Permanent-Magnet Synchronous Machine. IEEE Transactions on Industrial Electronics, 70(7), 6551–6562."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 佟明昊;邓杰;张龙;孙乐;杨青;邹权;陈光宋. 一种转子磁轭分离式轴向磁场永磁同步电机，ZL202410023053.9，中国发明专利."
+        ],
+        [
+          "[2] 佟明昊;刘肖强;孙乐;陈雨栋. 具有集成充电功能的电动汽车三电机驱动系统及其工作方法，ZL202411380560.4，中国发明专利."
+        ],
+        [
+          "[3] 孙乐;孔天翔;佟明昊;邹权. 电机旋变一体式转子位置检测方法，ZL202211580282.8，中国发明专利."
+        ],
+        [
+          "[4] 钱林方;孙乐;佟明昊;邹权. 基于抗扰卡尔曼数据融合的无位置传感器摇臂伺服控制方法，ZL202210055757.5，中国发明专利."
+        ],
+        [
+          "[5] 钱林方;孙乐;佟明昊;邹权. 一种基于卡尔曼滤波器的摇臂伺服控制方法，ZL202210131189.2，中国发明专利."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲本科生课程《单片机原理及应用》"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMwRHt!cBrSreZ!7szz6CASFPs7!kPlJxSawBprJO!Tj"
+}

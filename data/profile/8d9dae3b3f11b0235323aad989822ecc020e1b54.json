@@ -1,0 +1,164 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "樊继豪",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "樊继豪"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏溧阳市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jihao.fan@outlook.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "量子信息处理与编码理论，量子网络，经典/量子神经网络"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012.09-2016.12，东南大学，博士"
+        ],
+        [
+          "2015.03-2016.03，澳大利亚悉尼大学，国家公派联合培养博士研究生"
+        ],
+        [
+          "2009.12-2012.06，东南大学，硕士"
+        ],
+        [
+          "2005.09-2009.06，兰州大学，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2018年度东南大学优秀博士学位论文奖"
+        ],
+        [
+          "2018年度江苏省教育科学研究成果奖三等奖（排名第3）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE Transactions on Information Theory, IEEE Transactions on Communications, IEEE Slected Areas in Communications, Quantum Information and Computation, Quantum Information Processing， IEEE International Symposium on Information Theory等国际期刊与会议审稿人， IEEE会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利 樊继豪，李骏，王诚，钱玉文，梅镇. 一种基于非对称量子循环突发错误码的错误捕获电路及译码方法，2022-1-13, 中国，202210036668.6"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "2020-2021-1，《信息处理与机器学习》（研究生），32学时"
+        ],
+        [
+          "2021-2022-1，《电子信息工程综合实验》（本科生），40学时"
+        ],
+        [
+          "2021-2022-2，《Python语言与安全程序设计》（本科生），40学时"
+        ],
+        [
+          "2021-2022-2，《网络攻防技术与实践》（研究生），32学时"
+        ],
+        [
+          "2022-2023-1，《网络攻防对抗实训》（本科生），80学时"
+        ],
+        [
+          "2022-2023-1，《无线与物联网安全》（本科生），32学时"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "欢迎热爱科研，数学功底与编程能力好的学生报考我的硕士与博士研究生。另本团队招聘量子信息与量子计算方向博士后、讲师、副教授，欢迎相关方向国内外研究者联系我！"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOh1n24Cc6T01-dUb3-HBOwF5MmyUz6lTIBB2UvDtM4I"
+}

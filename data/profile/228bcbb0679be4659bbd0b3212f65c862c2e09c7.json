@@ -1,0 +1,178 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "肖传云",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "肖传云"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1963年6月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "cxiao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学理学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080501|材料物理与化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "采用第一性原理计算方法，研究复合纳米结构的气体吸附与分离机理、掺杂改性机理、单原子催化机理、纳米限域催化机理、电催化机理。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "070205|凝聚态物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "采用第一性原理计算方法，研究复合纳米结构的气体吸附与分离机理、掺杂改性机理、单原子催化机理、纳米限域催化机理、电催化机理。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2008.12 - 至今 南京理工大学应用物理系，教授，博导"
+        ],
+        [
+          "2003.10 - 2008.6 美国，纽约大学化学系，博士后"
+        ],
+        [
+          "1999.3 - 2003.9 美国，杰克逊州立大学物理系，博士后"
+        ],
+        [
+          "1998.1 - 1998.12 德国，慕尼黑工业大学化学系，洪堡学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1988 - 1992 中国科技大学基础物理中心，凝聚态物理专业，博士生"
+        ],
+        [
+          "1979 - 1986 武汉大学物理系，理论物理专业，本科及硕士生"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "在研项目： 新型金属-载体复合纳米结构单原子催化和纳米限域催化机理的理论研究。"
+        ],
+        [
+          "已结题项目： 固体氧化物燃料电池纳米级三明治和多层膜结构电解质室温氧离子电导率的密度泛函研究 (国家自然科学基金面上项目)。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Cai Ning, Yadong Zhang, Zhaoshun Meng, Chuanyun Xiao, Ruifeng Lu, Computational screening of single non-noble transition-metal atoms confined inside boron nitride nanotubes for CO oxidation. J. Phys.Chem.C 124, 2030-2038 (2020)."
+        ],
+        [
+          "[2] Cai Ning, Chuanyun Xiao, Ruifeng Lu, Panwang Zhou，Whether the excited state intramolecular proton transfer of 1-hydroxy-2-acetonaphthone will happen? Whether the excited state intramolecular proton transfer of 1-hydroxy-2-acetonaphthone will happen? J. Luminescence 217, 116825 (2020)."
+        ],
+        [
+          "[3] Min Lu, Qiushi Yao, Chuanyun Xiao, Chengxi Huang, and Erjun Kan, Mechanical, Electronic, and Magnetic Properties of NiX2 (X = Cl, Br, I) Layers. ACS Omega 4, 5714−5721 (2019)."
+        ],
+        [
+          "[4] Genjian Xu , Zhaoshun Meng, Xiaojian Guo, Hongwei Zhu, Kaiming Deng, Chuanyun Xiao, Yuzhen Liu, Molecular simulations on CO2 adsorption and adsorptive separation in fullerene impregnated MOF-177, MOF-180 and MOF-200. Computational Materials Science 168, 58-64 (2019)."
+        ],
+        [
+          "[5] Genjian Xu, Zhaoshun Meng, Yuzhen Liu, Xiaojia Guo, Chuanyun Xiao, Kaiming Deng, Theoretical study of heterofullerene-linked metal organic framework with lithium doping for CO2 capture and separation from CO2/CH4 and CO2/H2 mixtures. Microporous and Mesoporous Materials 284, 385-392 (2019)."
+        ],
+        [
+          "[6] Yadong Zhang, Yuzhen Liu, Zhaoshun Meng, Cai Ning, Chuanyun Xiao, Kaiming Deng, Purusottam Jena and Ruifeng Lu, Confinement boosts CO oxidation on an Ni atom embedded inside boron nitride nanotubes. Phys. Chem. Chem. Phys. 20, 17599-17605 (2018)."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "[1] Scientific Writing Skills (科技论文写作技巧)"
+        ],
+        [
+          "[2] 现代电子结构理论 (拟停开)"
+        ]
+      ]
+    }
+  ]
+}

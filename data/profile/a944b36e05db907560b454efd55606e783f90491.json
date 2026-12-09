@@ -1,0 +1,261 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陈春红",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈春红"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1978年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chunhong_chen@qq.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "近程探测系统；射频电路；天线"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2004.04-2007.10 南京理工大学，助教"
+        ],
+        [
+          "2007.10-2013.05 南京理工大学，讲师"
+        ],
+        [
+          "2013.05-2023.06 南京理工大学，副研究员"
+        ],
+        [
+          "2023.06-至今 南京理工大学，研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1997.09-2001.06 南京理工大学 电子工程 本科"
+        ],
+        [
+          "2001.09-2004.03 南京理工大学 电磁场与微波技术 硕士研究生"
+        ],
+        [
+          "2008.03-2012.10 南京理工大学 信息与通信工程 博士研究生"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "长期从事电磁场与微波技术的研究，承担和参与了多项国家和省部级项目的研制，总经费超4500万元，近五年个人完成经费750万元。以应用需求为牵引，探索天线、射频电路的高性能高效设计实现，发表论文同时，将理论、电路的研究成果应用于解决工程系统的技术难题。在型号产品和预研项目基础上，不断开发新体制探测器，拓展应用范围，相关产品得到使用单位的一致好评。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Chunhong Chen, Xiaodong Deng, Yihu Li, Wen Wu & Yong-Zhong Xiong, D-Band Transmitter / Receiver Chipset with End-Fire On-chip Antennas Using 0.13-μm SiGe BiCMOS Technology. Journal of Infrared, Millimeter, and Terahertz Waves, MAR 2020, volume 41, pages: 322–339. (SCI:000508727100001)"
+        ],
+        [
+          "Chun-Hong Chen , Pei-Yang Wang , Jun Chen , and Ting Xu，Design of RCS Reduction Applied to W-Band Circularly Polarized Antenna Array，International Journal of Antennas and Propagation，20 September 2021. (SCI: 000703304800001)"
+        ],
+        [
+          "Wenwei Wang, Chunhong Chen*, Shiyan Wang, Wen Wu. A wideband omnidirectional filtering patch antenna with high Selectivity. Int J RF Microw Comput Aided Eng. 2019;29. (SCI:000459820500030)"
+        ],
+        [
+          "Wenwei Wang, Chunhong Chen*, Shiyan Wang, Wen Wu. Compact Dual-band Circularly Polarized Filtering Patch Antenna using Dispersive Delay Line, Microwave and Optical Technology Letters, 2021,61(1),217-225. (SCI: 000560598900001)"
+        ],
+        [
+          "Wenwei Wang, Chunhong Chen*, Shiyan Wang, Wen Wu. Circularly Polarized Patch Antenna with Filtering Performance Using Polarization Isolation and Dispersive Delay Line, IEEE Antennas and Wireless Propagation Letters, 2020,19(8),1457-1461. (SCI: 000557357800037)"
+        ],
+        [
+          "Wenwei Wang, Chunhong Chen*, Wen Wu. Dual-band Omnidirectional Filtering Antenna with High Selectivity, IEEE MTT-S International Microwave Biomedical Conference (IMBioC), 2019，vol.1 pp3. (EI: 20193307309804)"
+        ],
+        [
+          "Wenwei Wang, Chunhong Chen*, Shiyan Wang, Wen Wu. Switchable Dual-band Dual-sense Circularly Polarized Patch Antenna Implemented by Dual-band Phase Shifter of +/-90°, IEEE Transactions on Antennas and Propagation, 2021, 10 (69): 6912-6917. (SCI: 000704118400076)"
+        ],
+        [
+          "Wenwei Wang, Chunhong Chen*, Wen Wu. Low-profile Dual-band Dual Circularly Polarized Patch Antenna with Small Frequency Ratio, International Journal of RF and Microwave Computer-Aided Engineering, 2021,31(10), e22806. (SCI: 000671796800001)"
+        ],
+        [
+          "Yu-Hao Ji，Chun-Hong Chen*，Wen Wu. Miniaturized Ku/Ka Dual-Band Rat-Race Coupler With Dual Transmission Lines, UK-Europe-China Workshop on Millimetre Waves and Terahertz Technologies, 2023:1-3. (EI: 20235015217542)"
+        ],
+        [
+          "陈春红，顾村锋，胡俊，杨建超，吴文. 空中目标分布式ISAR成像仿真技术研究, 空天防御, 2022, 5(1): 12-19."
+        ],
+        [
+          "Xuanli Fu, Chunhong Chen*, Chengqiang Li, and Wenwei Wang，Wideband Probe-fed Rectangular Patch with Defected Ground Structure for Cross Polarization Suppression，Progress In Electromagnetics Research Letters, Vol. 84, 31–38, 2019. (EI: 20193207284812)"
+        ],
+        [
+          "陈俊，陈春红，王培阳，徐婷，吴文. 基于脊间隙波导的魔T设计. 微波学报，2021, 第37卷 7月: 77-80"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "《自适应雷达信号处理》(译)，中国宇航出版社（ISBN 978-7-5159-1756-6），2020.4"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "张新鹏，陈春红，吴文，汪敏，缪晨，廖明. 一种变极化平衡雷达射频前端装置. 申请号: 201510465447.0，授权日期: 2019.05"
+        ],
+        [
+          "陈春红;吴文;张新鹏;缪晨;汪敏;马伟男;廖明. XX主被动XX. 申请号: 201518011408.4，授权日期: 2019.10"
+        ],
+        [
+          "陈春红；邾志民；吴文；单卿；李涛；陈云姣；张新鹏；戴善江. 高隔离圆极化平衡雷达射频前端结构. 专利号: 201610204549.1，授权日期: 2020.12"
+        ],
+        [
+          "陈春红，陈云姣，吴文，戴善江，薛光. 自适应天线干扰检测系统及方法. 专利号: 201710163604.1, 授权日期: 2020.04"
+        ],
+        [
+          "陈春红，解明，吴文，朱文聪，付璇莉，兰航，林玉兰，陈佳豪。一种带无线充电的有源RFID系统。专利号：201910309652.6，授权日期：2022.05"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担的主要课程名称及学时数： 《太赫兹理论与技术》（32 学时）、《毫米波工程基础》（32 学时）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "（1）作为指导教师指导 3 位学生参加 21 年度第十六届研究生电子设计竞赛，获得华东赛区二等奖。"
+        ],
+        [
+          "（2）作为指导教师指导 4 位学生参加 19 年度第十四届研究生电子设计竞赛，获得华东赛区三等奖。"
+        ],
+        [
+          "（3）作为指导教师指导 5 位学生参加 18 年度第十三届研究生电子设计竞赛，获得华东赛区三等奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "姓 名",
+          "职 称",
+          "学 历",
+          "主要研究领域"
+        ],
+        [
+          "吴 文",
+          "研究员",
+          "博士",
+          "微波毫米波近程探测技术、微波毫米波电路、天线理论与技术"
+        ],
+        [
+          "方大纲",
+          "教授",
+          "硕士",
+          "电磁场数值计算、微波毫米波电路、天线理论与技术"
+        ],
+        [
+          "陈 彬",
+          "教授",
+          "博士",
+          "电磁场数值计算、电磁防护技术"
+        ],
+        [
+          "钱祖平",
+          "教授",
+          "博士",
+          "天线理论与技术、军用通信技术"
+        ],
+        [
+          "王建朋",
+          "教授",
+          "博士",
+          "微波毫米波天线、滤波器等无源器件设计"
+        ],
+        [
+          "张金栋",
+          "副研究员",
+          "博士",
+          "天线理论与技术、微波毫米波近程探测技术"
+        ]
+      ]
+    }
+  ]
+}

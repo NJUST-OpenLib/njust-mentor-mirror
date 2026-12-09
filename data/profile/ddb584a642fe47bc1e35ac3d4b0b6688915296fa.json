@@ -1,0 +1,193 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "戴建华",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "戴建华"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1969年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏无锡"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "djh705@163.com"
+        },
+        {
+          "label": "单位电话",
+          "value": "84304903,843159"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "120502|情报学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "管理决策、用户行为分析"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007年毕业于南京理工大学经济管理学院，博士"
+        ],
+        [
+          "1994年毕业于南京理工大学自动化学院，硕士"
+        ],
+        [
+          "1991年毕业于南京理工大学自动化学院，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "曾获江苏省教学成果二等奖、南京理工大学教学成果一等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "教育部人文社会科学规划基金项目：残缺与分歧意见的集结方法研究"
+        ],
+        [
+          "总装备部基础研究项目：动态联盟构建及运行过程的理论与方法研究"
+        ],
+        [
+          "***数据采集系统设计与大数据分析"
+        ],
+        [
+          "***监控软件设计"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性论文摘选："
+        ],
+        [
+          "[1] 基于郎之万方程的网络舆情共振研究[J].情报科学, 2018,36(6): 68-72.（CSSCI）"
+        ],
+        [
+          "[2] Decision making of Online Consumers while Facing \"Full Cut Coupons\" Bsed on Prospect Theory[J].Geomatics and Information Science of Wuhan University,2016, 41(10):22-27.（EI）"
+        ],
+        [
+          "[3] Model Construction and Simulation Study on Public Opinion Resonance[J]. Geomatics and Information Science of Wuhan University,2016，41(10):157-162.（EI）"
+        ],
+        [
+          "[4] 网络舆情衍生链的定量分析方法研究[J]. 情报科学，2016，34（7）：59-63.（CSSCI）"
+        ],
+        [
+          "[5] 基于时间记忆的网络舆情意见交互模型研究[J]. 现代情报，2016，36（2）：8-11,42."
+        ],
+        [
+          "[6] 残缺判断矩阵排序的不补全策略[J].统计与决策，2015（1）：45-48. （CSSCI）"
+        ],
+        [
+          "[7] A Ranking Method of Incomplete Matrix Based on Prospect Theory [C]. 2013 International Conference on Management Science and Engineering, 2013(1):379-384（EI收录）"
+        ],
+        [
+          "[8] A New Method of Defining Divergent Opinions in Group Decision-making [C]. 2013 International Conference on Management Science and Engineering, 2013(1):447-451（EI收录）"
+        ],
+        [
+          "[9] 基于模糊规则的元胞自动机网络舆论传播模型研究，情报杂志，2012，31（7）：16-20."
+        ],
+        [
+          "[10] 国内网络舆论的群体极化现象研究述评，情报科学，2011，29（11）：1747-1750."
+        ],
+        [
+          "[11] 基于卓越阶段理论的图书情报机构知识服务体系构建研究[J]，情报理论与实践，2009（12）：14-19."
+        ],
+        [
+          "[12] JUDGMENT AND IMPROVING OF CONSISTENCY FOR LINGUISTIC JUDGMENT MATRIX[C]，Proceedings of the 4TH international conference on innovation & management，2007.12（EI收录）"
+        ],
+        [
+          "[13] 模糊判断矩阵的满意一致性检验[J]，系统工程与电子技术（EI收录），2006，28（8）：1174-1177,1243."
+        ],
+        [
+          "[14] 基于模糊判断矩阵满意一致性的方案排序研究[J]，运筹与管理，2006，15（6）：18-24."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担《情报数据处理方法》、《VFP程序设计》、《操作系统原理》、《大数据分析》等课程教学"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "在读硕士生2名"
+        ],
+        [
+          "在读本科科研训练学生2名"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-RwJY-gyGa3DhdBXS9pbCllNLMNke-2iJQrV4C!h73"
+}

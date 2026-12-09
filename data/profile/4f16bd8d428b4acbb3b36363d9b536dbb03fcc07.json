@@ -1,0 +1,266 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "徐妲",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "徐妲"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏无锡市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xuda@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫200号南京理工大学自动化学院9002"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 新型电机设计、分析与优化 2. 新型电机驱动及容错控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.06 - 至 今 南京理工大学 自动化学院 副教授"
+        ],
+        [
+          "2017.09 - 2023.05 南京理工大学 自动化学院 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007.08 - 2011.06 东南大学 电气工程及其自动化 本科"
+        ],
+        [
+          "2011.08 - 2017.06 东南大学 电气工程 博士（本科直博）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. IEEE Member；"
+        ],
+        [
+          "2. IET Power Electronics、CES Transactions On Electrical Machines And Systems等期刊审稿人；"
+        ],
+        [
+          "3. REEE会议技术委员会委员；"
+        ],
+        [
+          "4. Processes期刊TAP成员。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 双定子错位型混合励磁轴向磁场磁通切换电机及其控制技术研究，国家自然科学基金青年科学基金项目，主持；"
+        ],
+        [
+          "2. 电动车用混合轴向磁通切换电机及控制技术研究，中央高校基本科研业务费专项资金，主持；"
+        ],
+        [
+          "3. 双定子错位混合励磁型轴向磁通切换电机的容错控制方法，横向项目，主持；"
+        ],
+        [
+          "4. 轴流风机用高速无刷直流电机开发，横向项目，主持；"
+        ],
+        [
+          "5. 小型风力发电机用高效无铁芯盘式电机研发，横向项目，主持。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表期刊论文："
+        ],
+        [
+          "[1] Da Xu, Nian Li, Qiang Li, Yong Kong, Mingyao Lin. Investigation on the field regulation capacity in a hybrid excited axial field flux-switching permanent magnet machine for EV application. Energy Reports, 2022, 8(s15):696-703."
+        ],
+        [
+          "[2] 徐妲, 梁亦文, 李强, 李念, 蒋雪峰, 定子错位型混合励磁轴向磁通切换电机容错控制策略研究, 中国电机工程学报, 2021, 41(6): 1960-1970."
+        ],
+        [
+          "[3] Xu Da, Jiang Xuefeng, Tu Yixiang, Li Nian, Li Qiang, Investigation of cogging torque reduction for a 6/10 hybrid axial field flux-switching permanent magnet machine by harmonic field current injection, IET Electric Power Applications, 2020, 14(12): 2499-2506."
+        ],
+        [
+          "[4] 徐妲, 林明耀, 付兴贺, 郝立, 赵纪龙. 混合励磁轴向磁场磁通切换型永磁电机特性分析与试验研究, 电机与控制应用, 2017, 44(11): 100-105."
+        ],
+        [
+          "[5] 徐妲, 赵旭鸣, 林明耀, 付兴贺, 郝立, 李欣哲. 基于等效磁路法的轴向磁场磁通切换型永磁电机静态特性分析, 电机与控制应用, 2017, 44(11): 79-84."
+        ],
+        [
+          "[6] Da Xu, Mingyao Lin, Xinghe Fu, Li Hao, Wei Zhang, Nian Li. Cogging torque reduction of a hybrid axial field flux-switching permanent-magnet machine with three methods [J]. IEEE Transactions on Applied Superconductivity, 2016, 26(4): 1-5."
+        ],
+        [
+          "[7] 徐妲, 林明耀, 付兴贺, 郝立, 张蔚, 赵纪龙. 混合励磁轴向磁场磁通切换型永磁电机静态特性[J]. 电工技术学报, 2015, 30 (2): 58-63."
+        ],
+        [
+          "[8] Jiang Xuefeng, Xu Da, Gu Ling, Li Qiang, Xu Bo, Li Yunzhi, Short-circuit fault-tolerant operation of dual-winding permanent-magnet motor under the four-quadrant condition, IEEE Transactions on Industrial Electronics, 2019, 66(9): 6789-6798."
+        ],
+        [
+          "[9] Xinghe Fu, Da Xu, Mingyao Lin, Xiangjun Li. Calculation and analysis of rotor eddy current loss of permanent magnet-inductor hybrid excited synchronous generator [J]. IEEE Transactions on Magnetics, 2013, 49(5): 2389-2392."
+        ],
+        [
+          "[10] Li Hao, Mingyao Lin, Da Xu, Nian Li, Wei Zhang. Analysis of cogging torque reduction techniques in axial-field flux-switching permanent-magnet machine [J]. IEEE Transactions on Applied Superconductivity, 2016, 26(4): 1-5."
+        ],
+        [
+          "[11] Jilong Zhao, Mingyao Lin, Da Xu. Minimum-copper-loss control of hybrid excited axial field flux- switching machine [J]. IET Electric Power Applications, 2016, 10(2): 82-90."
+        ],
+        [
+          "发表会议论文："
+        ],
+        [
+          "[1] Zhu Lianli, Xu Da*, Li Qiang, Sun Wei, Hu Yaqian, Analysis and optimization of equivalent magnetic circuit model for a hybrid axial field flux-switching permanent magnet machine, 2018 21st International Conference on Electrical Machines and Systems (ICEMS), 2018.10, 407-412."
+        ],
+        [
+          "[2] Tu Yixiang, Xu Da*, Li Qiang, Thermal network modeling of a novel hybrid axial field flux-switching permanent magnet machine, 2019 22nd International Conference on Electrical Machines and Systems (ICEMS), 2019.8, 8922495."
+        ],
+        [
+          "[3] Da Xu, Mingyao Lin, Xinghe Fu, Li Hao, Wei Zhang. Influence of rotor design parameters on static characteristics of a novel hybrid axial field flux-switching permanent magnet machine [C]. 17th International Conference on Electrical Machines and Systems (ICEMS), Hangzhou, China, 2014: 1096-1101."
+        ],
+        [
+          "[4] Da Xu, Mingyao Lin, Xinghe Fu, Li Hao, Wei Zhang, Jilong Zhao. Design and analysis of a hybrid axial field flux-switching permanent magnet machine [C]. IEEE International Conference on Applied Superconductivity and Electromagnetic Devices (ASEMD), Shanghai, China, 2015: 314-315."
+        ],
+        [
+          "[5] Da Xu, Mingyao Lin, Xinghe Fu, Xuming Zhao. Electromagnetic Performance Analysis of Axial Field Flux-Switching Permanent Magnet Machine Using Equivalent Magnetic Circuit Method [C]. COMPUMAG 2013, Hungry, Budapest, 2013:1-2."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 徐妲, 朱莲莉, 李强. 错位双定子混合励磁型轴向磁场磁通切换电机, 中国发明专利, ZL201810261132.8. (已授权)"
+        ],
+        [
+          "[2] 徐妲, 朱莲莉, 李强, 王飞. 不对称双定子混合励磁型轴向磁场磁通切换电机, 中国发明专利, ZL201810495349.5. (已授权)"
+        ],
+        [
+          "[3] 徐妲, 梁亦文, 屠逸翔, 张晨丹, 荆凡胜. 双定子错位混合励磁型轴向磁通切换电机的容错控制方法, 中国发明专利, ZL202010155373.1. (已授权)"
+        ],
+        [
+          "[4] 徐妲, 朱莲莉, 李强, 蒋雪峰, 胡雅倩. 一种混合励磁轴向磁通切换电机等效磁路的建模方法, 中国发明专利, 201811532046.2."
+        ],
+        [
+          "[5] 徐妲, 张晨丹, 李强, 李念, 梁亦文. 一种双定子混合励磁型轴向磁场磁通切换电机, 中国发明专利, 202011120997.6. (已授权)"
+        ],
+        [
+          "[6] 徐妲, 杜永喜, 方堃, 李祺祥. 一种注入励磁谐波电流的混合励磁电机转矩脉动优化方法, 中国发明专利, 202110971062.7."
+        ],
+        [
+          "[7] 徐妲, 方堃, 杜永喜, 毛圣杰, 韩晨. 一种双定子混合励磁型轴向磁通切换电机高效容错方法, 中国发明专利, 202111039385.9."
+        ],
+        [
+          "[8] 徐妲, 屠逸翔, 王绍帅. 混合励磁轴向磁场磁通切换电机的等效热网络建模方法, 中国发明专利, 201910605284.X. (已授权)"
+        ],
+        [
+          "[9] 屠逸翔, 徐妲, 王绍帅. 一种单相干式高频变压器, 中国发明专利, 201910605270.8."
+        ],
+        [
+          "[10] 刘金和, 查启和, 张小龙, 徐妲. 一种E型铁芯混合励磁磁通切换电机的设计方法, 中国发明专利, 202111238083.4."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲本科生课程《电机设计技术》、研究生课程《微特电机技术》。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士研究生10名，已毕业7名，毕业去向为美的上海研究中心、读博深造、中航科工南京晨光、嘉兴供电公司、河南电网、上海鸣志电器。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-RwJY-gyGaMCLhD8W5xGxhWzlarV20g!o5Ca-LgiVa"
+}

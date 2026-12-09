@@ -1,0 +1,205 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "田巳睿",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "田巳睿"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江西南昌市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "tiansirui@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "合成孔径雷达遥感与目标识别、声信号处理与识别、智能图像处理"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2008.7-2011.09，中国电子科技集团公司第十四研究所信号处理部信号处理一室，高级工程师"
+        ],
+        [
+          "2011.10-2013.12，中国电子科技集团公司第十四研究所信号处理部信号处理一室，副主任，高级工程师"
+        ],
+        [
+          "2013.12-至今， 南京理工大学电子电子工程与光电技术学院电子工程系，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1999.09-2003.07， 南京大学地学院城市资源与城乡规划管理系基地班自然地理专业，学士"
+        ],
+        [
+          "2003.07-2008.07，中国科学院遥感应用研究所地图学与地理信息系统专业，硕博连读"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "2018.125-至今，江苏省地理信息与遥感学会理事"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "2015-2018，高分辨率单极化SAR图像慢动船只散射特性稳健高层表征研究，国家自然科学基金青年基金，主持。"
+        ],
+        [
+          "2019.-2024，地球观测与信息提取的新理论、技术和方法，国家自然科学基金重点项目子课题，主持。"
+        ],
+        [
+          "2024-2026，地对空远距ISAR成像方法及目标环境辐射耦合效果评估方法研究，稳定支持项目，主持。"
+        ],
+        [
+          "2024-2026，基于软件定义架构的视觉处理探测系统，科工局项目，主要参研。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Z. Xu; X. Feng; S. Tian*; X. -J. Shen; H. Zhang; C. Wang. Edge Preserved Low-Rank SAR Image Despeckling via Hierarchical Prior Knowledge Regulation. IEEE Trans. Geosci. Remote Sens. 2023, 61, 1–17. https://doi.org/10.1109/TGRS.2023.3261502."
+        ],
+        [
+          "Feng, X.; Tian, S.*; Abhadiomhen, S. E.; Xu, Z.; Shen, X.; Wang, J.; Zhang, X.; Gao, W.; Zhang, H.; Wang, C. Edge-Preserved Low-Rank Representation via Multi-Level Knowledge Incorporation for Remote Sensing Image Denoising. Remote Sens. 2023, 15 (9), 2318. https://doi.org/10.3390/rs15092318."
+        ],
+        [
+          "Wang, J.; Tian, S.*; Feng, X.; Zhang, B.; Wu, F.; Zhang, H.; Wang, C. Locality Preserving Property Constrained Contrastive Learning for Object Classification in SAR Imagery. Remote Sens. 2023, 15 (14), 3697. https://doi.org/10.3390/rs15143697."
+        ],
+        [
+          "Tian, S.*; Lin, Y.; Gao, W.; Zhang, H.; Wang, C. A Multi-Scale U-Shaped Convolution Auto-Encoder Based on Pyramid Pooling Module for Object Recognition in Synthetic Aperture Radar Images. Sensors 2020, 20, 1533. https://doi.org/10.3390/s20051533"
+        ],
+        [
+          "C. Chen, Tian, S.* and Z. Xu, \"An Efficient Sparse Aperture ISAR Imaging Framework for Maneuvering Targets\", IEEE Transactions on Antenna and Propagation, 2024, 72(2), 1873 - 1886. https://doi.org/10.1109/TAP.2023.3344877"
+        ],
+        [
+          "Chen, C.; Tian, S.; Xu, Z. ISAR Imaging for Maneuvering Targets via Fast Rotation Parameter Estimation. IEEE Geosci. Remote Sens. Lett. 2023, 20, 1–5. https://doi.org/10.1109/lgrs.2023.3282591. (SCI三区，第一标注)"
+        ],
+        [
+          "Xu, Z.; Tian, S.; Abhadiomhen, S. E.; Shen, X.-J. Robust Multiview Spectral Clustering via Cooperative Manifold and Low Rank Representation Induced. Multimedia Tools Appl. 2023, 82 (16), 24445–24464. https://doi.org/10.1007/s11042-023-14557-0."
+        ],
+        [
+          "Cai, L.; Qian, H.; Xing, L.; Zou, Y.; Qiu, L.; Liu, Z.; Tian, S.; Li, H. A Software-Defined Radar for Low-Altitude Slow-Moving Small Targets Detection Using Transmit Beam Control. Remote Sens. 2023, 15 (13), 3371. https://doi.org/10.3390/rs15133371."
+        ],
+        [
+          "Li, H.; Ding, Z.; Tian, S.; Jin, S. Robust Adaptive Transmit Beamforming under the Constraint of Low Peak-to-Average Ratio. Sensors. 2022, 22 (19), 7278. https://doi.org/10.3390/s22197278."
+        ],
+        [
+          "Li, H.; Ding, Z.; Tian, S.; Jin, S. Transmit Beam Control in Low-Altitude Slow-Moving Small Targets Detection Based on Peak to Average Power Ratio Constraint. Electronics. 2022, 11 (21), 3456. https://doi.org/10.3390/electronics11213456."
+        ],
+        [
+          "Cai, M.; Shen, X.; Abhadiomhen S. E.; Cai, Y.;Tian, S. Robust Dimensionality Reduction via Low-rank Laplacian Graph Learning. ACM Transactions on Intelligent Systems and Technology. 2023, 14(3), 1-24. https://doi.org/10.1145/3582698."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1. 中国国际大学生创新大赛（2023）银奖"
+        ],
+        [
+          "2. 第九届江苏省大学生创新创业大赛高教主题赛道一等奖"
+        ],
+        [
+          "3. 第十九届“挑战杯”全国大学生课外学术科技作品竞赛江苏省选拔赛一等奖"
+        ],
+        [
+          "4. “兆易创新杯” 第十九届中国研究生电子设计赛全国总决赛团队一等奖"
+        ],
+        [
+          "5. 第二十一届中国研究生电子设计竞赛全国总决赛团队三等奖"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KF5LFQ6uqssRUaO04GFsApPI0gb0sEEJQ15VT7PFKmIJ"
+}

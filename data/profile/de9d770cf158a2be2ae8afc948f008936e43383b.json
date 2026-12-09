@@ -1,0 +1,206 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "杨晨",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨晨"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏武进"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yangchen@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080201|机械制造及其自动化"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 复合材料力学研究和数值模拟分析 2. 超精密光学器件玻璃模压工艺研究和数值模拟分析 3. 智能化医疗器械研究 4.智能化制造和机电一体化 5.塑性成形工艺和塑性力学研究"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2012 - 现在，南京理工大学，机械工程学院/副教授；"
+        ],
+        [
+          "2014.8 - 2015.8, 由省委组织部派到苏州太仓挂职；"
+        ],
+        [
+          "2003.4-2006.10， 中国电子科技集团第十四研究所，工程师；"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015.11-2016.10, 美国西北大学（North Western University）, 机械工程系/访问学者；"
+        ],
+        [
+          "2008.1-2011.10，美国北卡州立大学（North Carolina State University），机械工程系/ 获得博士学位；"
+        ],
+        [
+          "2006.11-2007.10，美国北卡州立大学（North Carolina State University），机械工程系/访问学者；"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "2013年，被聘为南京理工大学教育实验学院教学工作委员会委员；"
+        ],
+        [
+          "2013年，第六届管材内高压成形国际会议，主持“Tube Forming”分会场。"
+        ],
+        [
+          "2014年，第五届机械工程与力学国际会议组委会副秘书长。"
+        ],
+        [
+          "2012年至今，下列国际期刊的审稿专家，"
+        ],
+        [
+          "International Journal of Mechanical Sciences"
+        ],
+        [
+          "Journal of Manufacturing Processes"
+        ],
+        [
+          "Proc.IMechE Part B：Journal of Engineering Manufacture。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 江苏省自然基金面上项目，10万，2013-2016；"
+        ],
+        [
+          "2. 人社部留学回国人员科技活动择优资助项目，3万，2013-2016；"
+        ],
+        [
+          "3. 教育部博士点新教师基金项目，4万，2013-2017"
+        ],
+        [
+          "4. 中央高校基本科研业务费专项资金资助项目，7万，2015-2017；"
+        ],
+        [
+          "5. 军委装备发展部, 装备技术基础项目, 50万元, 2016- 2019；"
+        ],
+        [
+          "6.中央军委科技委, 国防基础科研项目,180万元，2017-2020；"
+        ],
+        [
+          "7. 军委装备发展部, 装备技术基础项目, 130万元, 2019- 2021；"
+        ],
+        [
+          "8. 中央军委科技委, 173基础加强计划重点项目子课题, 220万元, 2023-2027,"
+        ],
+        [
+          "9. 企业横向项目五项，2018-2023；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "已经在国际和国内期刊方面发表论文四十多篇，多数被 SCI或EI收录，拥有发明专利12项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "教授过以下课程："
+        ],
+        [
+          "1）英文课程：有限元基础和运用，Applications and Fundamental of Finite Element Method"
+        ],
+        [
+          "2）英文课程：现代制造工艺和理论，Theory and Technology of Modern Manufacturing"
+        ],
+        [
+          "3）中文课程：加工力学"
+        ],
+        [
+          "4）中文课程：互换性与测量技术"
+        ],
+        [
+          "5）英文课程：计算机辅助工程，Applciations of Computer Aided Engineering"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPWn08!4a8lciGJxXMJms9wKQNLPtEQx-g!3xWFUtwVd"
+}

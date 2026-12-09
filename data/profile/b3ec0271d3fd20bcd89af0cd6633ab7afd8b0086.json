@@ -1,0 +1,252 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "王亚东",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王亚东"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "管理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wang_yd@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学经济管理学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1201|管理科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "交通运输管理、海事物流系统优化、交通网络分析、物流系统优化与管理"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014.03 ~ 2017.08 新加坡国立大学 研究助理"
+        ],
+        [
+          "2017.08 ~ 2019.08 新加坡国立大学 研究员"
+        ],
+        [
+          "2019.09 ~ 至今 南京理工大学 教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007.09 ~ 2011.06 华中科技大学 本科"
+        ],
+        [
+          "2011.09 ~ 2014.03 华中科技大学 硕士"
+        ],
+        [
+          "2014.08 ~ 2017.08 新加坡国立大学 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "• INFORMS TSL Freight Transportation SIG Best Paper Award. 2020.11."
+        ],
+        [
+          "• OCDI Takeuchi Yoshio Logistics Award in the Sixth International Conference on Transportation and Logistics (T-LOG 2016). 2016.09."
+        ],
+        [
+          "• The First Prize of Student Paper Competition Award in the 2015 International Conference on Logistics and Maritime Systems (LOGMS 2015). 2015.09"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "期刊审稿人"
+        ],
+        [
+          "Transportation Research Part B (Outstanding reviewer award)"
+        ],
+        [
+          "Transportation Research Part E (Outstanding reviewer award)"
+        ],
+        [
+          "Flexible Services and Manufacturing Journal"
+        ],
+        [
+          "Journal of Transportation Engineering Part A"
+        ],
+        [
+          "Maritime Policy & Management"
+        ],
+        [
+          "Computers & Operations Research"
+        ],
+        [
+          "IEEE Transactions on Intelligent Transportation Systems"
+        ],
+        [
+          "Omega-The International Journal of Management Science"
+        ],
+        [
+          "邀请报告"
+        ],
+        [
+          "Semiliner Shipping Service Design. 2020.01.05. Harbin Institute of Technology."
+        ],
+        [
+          "Intercontinental Liner Ship Routing Optimization. 2019.05. Nanjing University."
+        ],
+        [
+          "Optimal Design for Intercontinental Liner Container Shipping Service Design. 2018.09. School of Civil and Environmental Engineering. Nanyang Technological University."
+        ],
+        [
+          "Liner Shipping Bunkering Problem with Bunker Price Uncertainty. 2016.09.01. Centre for Maritime Studies (CMS). National University of Singapore"
+        ],
+        [
+          "Integrated bunker price predicting and bunker procurement planning model for container liner shipping companies. 2015.03.03. Centre for Maritime Studies (CMS), National University of Singapore"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金青年科学基金项目：数据驱动的集装箱订舱与运输动态优化研究，2021.01 ~ 2023.12"
+        ],
+        [
+          "江苏省自然科学基金青年项目：内河液化天然气加注码头集成调度优化研究，2020.07 ~ 2023.06"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Wang, Y., & Meng, Q., (2021) Optimizing freight rate of spot market containers with uncertainties in shipping demand and available ship capacity. Transportation Research Part B: Methodological, 146, 314-332."
+        ],
+        [
+          "[2] Liu, B., Li, Z. C., Sheng, D., & Wang, Y. (2021) Integrated planning of berth allocation and vessel sequencing in a seaport with one-way navigation channel. Transportation Research Part B: Methodological, 143, 23-47."
+        ],
+        [
+          "[3] Wang, Y., & Meng, Q., (2020) Semi-liner shipping service design. Transportation Science. 54(5), 1288–1306."
+        ],
+        [
+          "[4] Wang, T., Tian, X., & Wang, Y. (2020). Container slot allocation and dynamic pricing of time-sensitive cargoes considering port congestion and uncertain demand. Transportation Research Part E: Logistics and Transportation Review, 144, 102149."
+        ],
+        [
+          "[5] Zhao, H., Meng, Q., & Wang, Y. (2020). Probability estimation model for the cancellation of container slot booking in long-haul transports of intercontinental liner shipping services. Transportation Research Part C: Emerging Technologies, 119, 102731."
+        ],
+        [
+          "[6] Wang, Y., & Meng, Q., Jia, P. (2019) Optimal port call adjustment for liner container shipping routes. Transportation Research Part B: Methodological, 128, 107-128,"
+        ],
+        [
+          "[7] Wang, Y., & Meng, Q., (2019) Integrated method for forecasting container slot booking in intercontinental liner shipping service. Flexible Services and Manufacturing Journal. 31(3), 653-674."
+        ],
+        [
+          "[8] Zhao, H., Meng, Q., & Wang, Y., (2019) Exploratory data analysis for the cancellation of container slot booking in container liner shipping: a case study of Asia-North America service. Transportation Research Part C. Accepted."
+        ],
+        [
+          "[9] Meng, Q., Zhao H., Wang, Y., (2019). Revenue management for container liner shipping services: Critical review and future research directions. Transportation Research Part E: Logistics and Transportation Review 128, 280-292."
+        ],
+        [
+          "[10] Wang, Y., Meng, Q., & Kuang, H., (2019). Intercontinental liner shipping service design. Transportation Science. 53(2). 344-364."
+        ],
+        [
+          "[11] Tan, Z., Wang, Y., Meng, Q., & Liu Z., (2018) Joint ship arrival schedule design and sailing speed determination for an inland shipping route with uncertain dam transit time. Transportation Science. 52(6). 1570-1588."
+        ],
+        [
+          "[12] Wang, Y., Meng, Q., & Kuang, H., (2018). Jointly optimizing ship sailing speed and bunker purchase in liner shipping with distribution-free stochastic bunker prices. Transportation Research Part C, 89, 35-52."
+        ],
+        [
+          "[13] Wang, Y., Meng, Q., & Tan, Z., (2018). Short-term liner shipping bunker procurement problem with swap contracts. Maritime Policy & Management, 42(2), 211-238."
+        ],
+        [
+          "[14] Li, Z. C., Wang, Y. (2018). Analysis of multimodal two-dimensional urban system equilibrium for cordon toll pricing and bus service design. Transportation Research Part B: Methodological, 111, 244-265."
+        ],
+        [
+          "[15] Zhao, K., Jin, J. G., Wang, Y., & Lee, D. H. (2018). Optimizing the link directions of personal rapid transit network. IEEE Transactions on Intelligent Transportation Systems, 19(10), 3414-3419."
+        ],
+        [
+          "[16] Meng, Q., Du, Y., & Wang, Y. (2016). Shipping log data based container ship fuel efficiency modeling. Transportation Research Part B: Methodological, 83, 207-229."
+        ],
+        [
+          "[17] Wang, Y., Meng, Q., & Du, Y. (2015). Liner container seasonal shipping revenue management. Transportation Research Part B: Methodological, 82, 141-161."
+        ],
+        [
+          "[18] Meng, Q., Wang, Y., & Du, Y. (2015). Bunker Procurement Planning for Container Liner Shipping Companies: Multistage Stochastic Programming Approach. Transportation Research Record: Journal of the Transportation Research Board, (2479), 60-68."
+        ],
+        [
+          "[19] Du, Y., Meng, Q., & Wang, Y. (2015). Budgeting fuel consumption of container ship over round-trip voyage through robust optimization. Transportation Research Record: Journal of the Transportation Research Board, (2477), 68-75."
+        ],
+        [
+          "[20] Li, Z. C., Wang, Y. D., Lam, W. H., Sumalee, A., & Choi, K. (2014). Design of sustainable cordon toll pricing schemes in a monocentric city. Networks and Spatial Economics, 14(2), 133-158."
+        ],
+        [
+          "[21] Li, Z. C., Chen, Y. J., Wang, Y. D., Lam, W. H., & Wong, S. C. (2013). Optimal density of radial major roads in a two-dimensional monocentric city with endogenous residential distribution and housing prices. Regional Science and Urban Economics, 43(6), 927-937."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPam7r6EEsAmy5EAVt8rwMJTCYtNh2dcXCdbBF65iwGO"
+}

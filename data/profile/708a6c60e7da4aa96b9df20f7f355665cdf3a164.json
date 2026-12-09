@@ -1,0 +1,301 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "范瑶",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "范瑶"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年5月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "fanyao_njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算光学成像；无标记显微成像；定量相位成；相位复原；计算光学显微镜研制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2026.01至今，南京理工大学副教授"
+        ],
+        [
+          "2023.01-2025.12，南京理工大学紫金博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015.09-2022.11，南京理工大学电子工程与光电技术学院，光学工程，博士"
+        ],
+        [
+          "2011.09-2015.06，南京理工大学电子工程与光电技术学院，电子科学与技术，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 2026年 斯坦福大学全球前2%顶尖科学家榜年度影响力榜单；"
+        ],
+        [
+          "2. 2025年 中国仪器仪表学会2025年度科研仪器案例库；"
+        ],
+        [
+          "3. 2025年 斯坦福大学全球前2%顶尖科学家榜年度影响力榜单；"
+        ],
+        [
+          "4. 2024年 斯坦福大学全球前2%顶尖科学家榜年度影响力榜单；"
+        ],
+        [
+          "5. 2024年 江苏省优秀博士论文；"
+        ],
+        [
+          "6. 2024年 中国光学工程学会创新论文奖提名奖；"
+        ],
+        [
+          "7. 2024年 中国仪器仪表学会测量控制与仪器仪表领域全国优秀博士论文提名奖；"
+        ],
+        [
+          "8. 2023年 江苏省挑战杯大学生课外学术科技作品竞赛特等奖指导老师；"
+        ],
+        [
+          "9. 2022年 金燧奖中国光电仪器品牌榜金奖；"
+        ],
+        [
+          "10. 2022年 国际光学工程学会（ SPIE） Teddi Laurin奖 冠名奖学金；"
+        ],
+        [
+          "11. 2022年 日内瓦国际发明展“特别嘉许金奖” 特别嘉许金奖；"
+        ],
+        [
+          "12. 2021年 中国光学学会王大珩光学奖（高校学生类）；"
+        ],
+        [
+          "13. 2021年 Light全国光学与光学工程专业博士生学术联赛年度优秀奖、全国优胜奖；"
+        ],
+        [
+          "14. 2020年 中国仪器仪表学会科学技术奖二等奖 ；"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 2026年至今，PhotoniX Life青年编委"
+        ],
+        [
+          "2. 2025年至今，《红外与激光工程》青年编委；"
+        ],
+        [
+          "3. 2025年至今，中国图像图形学会三维成像与显示专业委员会委员；"
+        ],
+        [
+          "4. 2023-2026年，Light 学术联赛（鲁苏皖赛区）秘书；"
+        ],
+        [
+          "5. Laser Photonics Rev.、ACS Photonics、Appl. Phys. Lett.等期刊审稿人；"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金面上项目，2027.01-2030.12，主持，在研"
+        ],
+        [
+          "2. 国家自然科学基金青年基金项目，2024.01-2026.12，主持，在研"
+        ],
+        [
+          "3. 中国博士后科学基金特别资助项目，2023.07-2025.06，主持，结题"
+        ],
+        [
+          "4. 中国博士后科学基金面上项目，2023.08-2025.07，主持，结题"
+        ],
+        [
+          "5. 南京理工大学自主科研项目，2023.07-2025.06，主持，结题"
+        ],
+        [
+          "6. 江苏省卓越博士后计划，2023.06-2025.06，主持，结题"
+        ],
+        [
+          "7. 国家自然科学基金（重大仪器项目），2023.01-2027.12，参与，在研"
+        ],
+        [
+          "8.国家自然科学基金（国际(地区)合作与交流项目），2024.01-2026.12，参与，在研"
+        ],
+        [
+          "9.国家重点研发计划子课题，2024.01-2029.12，参与，在研"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "长期从事计算显微成像与定量相位显微技术的研究工作，研究成果在国际光学核心期刊上发表SCI收录论文 29篇，其中以第一作者/通讯作者在 PhotoniX、Laser & Photonics Rev.、Opto-Electron.Sci.、Photonics Res.等期刊发表论文13篇。Google Scholar引用 1900余次，2024-2025连续两年入选“全球前2%顶尖科学家”榜单。研究成果 5次入选封面论文，并被 PhotoniX、Wiley官方平台及中国激光杂志社等作为科研亮点报道。"
+        ],
+        [
+          "代表性论文："
+        ],
+        [
+          "1. S Zhou, X Huang, L Lu, H Ullah, K Du, M Trusiak, M Kujawinska, Y Zhang, Y Fan*, Q Chen*, Q Zhang*, and C Zuo*. Physics-informed neural fields enable blind aberration correction for partially coherent quantitative phase imaging. Opto-Electronic Science, 2026, 5(8), pp.260019-1."
+        ],
+        [
+          "2. T Xiong, Y Shu, R Ye, M Trusiak, M Kujawinska, J Sun*, Y Fan*, and C Zuo*. Single-shot quantitative differential phase contrast microscopy based on support-domain constraint. APL Photonics, 2026, 11: 046107."
+        ],
+        [
+          "3. 范瑶, 符庆杨, 束业峰, 熊立翔, 卢桂锋, 张泽众, 孙佳嵩, 叶燃, 张晓磊, 沈德同, 陈钱, 左超. 非干涉定量相位显微成像的传递函数调控：理论、方法与应用（特邀）. 红外与激光工程, 2026, 55(2): 20250610."
+        ],
+        [
+          "4. Y Fan, C Zheng, Y Shu, Q Fu, L Xiong, G Lu, J Sun*, C Zuo*, and Q Chen*. Aberration-corrected differential phase contrast microscopy with annular illuminations. Opto-Electronic Science, 2025, 4: 240037. (Cover)"
+        ],
+        [
+          "5. Q Fu, J Sun, Y Zhang, T C Poon, Y Fan*, and C Zuo*. Compressive motionless optical scanning holography. Optics Letters, 2025, 50(7): 2445-2448."
+        ],
+        [
+          "6. Y Fan, J Li, L Lu, J Sun, Y Hu, J Zhang, Z Li, Q Shen, B Wang, R Zhang, Q Chen*, and C Zuo*. Smart computational light microscopes (SCLMs) of smart computational imaging laboratory (SCILab). PhotoniX, 2021, 2(1): 1-64."
+        ],
+        [
+          "7. Y Fan, J Sun, Y Shu, Z Zhang, G Zheng, W Chen, J Zhang, K Gui, K Wang, Q Chen*, and C Zuo*. Efficient synthetic"
+        ],
+        [
+          "aperture for phaseless Fourier ptychographic microscopy with hybrid coherent and incoherent illumination, Laser & Photonics Reviews, 2023, 17(3): 2200201. (Cover)"
+        ],
+        [
+          "8. Y Fan, J Sun, Y Shu, Z Zhang, Q Chen*, and C Zuo*; Accurate quantitative phase imaging by differential phase contrast with partially coherent illumination: beyond weak object approximation, Photonics Research, 2023, 11(3), 442-455. (Cover)"
+        ],
+        [
+          "9. Y Fan, J Sun, Q Chen*, X Pan, L Tian, and C Zuo*. Optimal illumination scheme for isotropic quantitative differential phase contrast microscopy. Photonics Research, 2019,7(8): 890-904."
+        ],
+        [
+          "10. Y Fan, J Sun, Q Chen*, X Pan, M Trusiak, and C Zuo*. Single-shot isotropic quantitative phase microscopy based on color-multiplexed differential phase contrast. APL Photonics, 2019, 4(12): 141301."
+        ],
+        [
+          "11. Y Fan, J Sun, Q Chen*, J Zhang, and C Zuo*. Wide-field anti-aliased quantitative differential phase contrast microscopy. Optics Express, 2018, 26(19): 25129-25146."
+        ],
+        [
+          "12. Y Fan, J Sun, Q Chen*, M Wang, and C Zuo*. Adaptive denoising method for Fourier ptychographic microscopy. Optics Communications, 2017, 404: 23-31."
+        ],
+        [
+          "13. 范瑶, 陈 钱, 孙佳嵩, 张祖鑫, 卢林芃, 左超. 差分相衬显微成像技术发展综述. 红外与激光工程, 2019, 48(6): 0603014."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 一种基于彩色复用照明的单帧差分相衬定量相位成像方法，美国专利"
+        ],
+        [
+          "2. 一种小型化、低成本、多衬度无标记显微成像系统，美国专利"
+        ],
+        [
+          "3. 差分相衬显微成像中背景非均匀性的校正与补偿方法，中国发明专利"
+        ],
+        [
+          "4. 一种小型化、低成本、多衬度无标记显微成像系统，中国发明专利"
+        ],
+        [
+          "5. 基于彩色复用照明的单帧差分相衬定量相位成像方法，中国发明专利"
+        ],
+        [
+          "6. 一种基于最优照明模式设计下的差分相衬定量相位显微成像方法，中国发明专利"
+        ],
+        [
+          "7. 一种针对大相位物体的定量相位显微成像方法，中国发明专利"
+        ],
+        [
+          "8. 基于霍夫变换图像分析的显微镜载物台位移误差校准方法，中国发明专利"
+        ],
+        [
+          "9. 基于光强传输方程的相衬与微分干涉相衬的显微成像方法，中国发明专利"
+        ],
+        [
+          "10. 基于数字全息显微成像的划区复合相位解包裹方法，中国发明专利"
+        ],
+        [
+          "11. 一种大视场高分辨三维衍射层析显微成像方法，中国发明专利"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "申请人所在的南京理工大学智能计算成像实验室是南京理工大学“光谱成像与信息处理”科研团队的一个分支方向。团队依托于江苏省视觉传感与智能感知重点实验室、教育部高维信息智能感知与系统重点实验室、近程高速目标探测技术国防重点实验室，科技部“图像测量技术研究”国际科技合作基地，教育部“长江学者创新团队”，教育部“全国高校黄大年式教师团队”等八个高层次研究平台。实验室承担国家重点研发计划课题、国家自然科学基金重点项目等二十余项国家及省部级科研任务。实验室已先后已投入4000万元建设先进的硬件实验平台建设先进实验平台，配备共聚焦显微镜、全息层析显微镜、活细胞工作站、超高速摄像机、科研级EMCCD/SCMOS及空间光调制器等仪器设备，为原始创新、工程开发、人才培养和国际合作提供有力支撑。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEXGNwg9eKwkvApehrKXuslxM-gao5m7JJ89d7oZa06y"
+}

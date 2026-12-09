@@ -1,0 +1,221 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "郝松",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "郝松"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东淄博"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "物理学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学，光学前沿交叉研究中心"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "低维材料基电子/光电器件与新原理信息器件"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0702|物理学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "晶圆级二维半导体外延生长机制与物性调控"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024年4月——至今，南京理工大学，物理学院，副教授"
+        ],
+        [
+          "2021年1月——2024年3月，大连理工大学，光电工程与仪器科学学院，副教授"
+        ],
+        [
+          "2019年5月——2020年12月，新加坡科技设计大学，Research Fellow"
+        ],
+        [
+          "2017年3月——2019年3月，南京大学，物理学院，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013年9月——2016年12月，中南大学，获博士学位"
+        ],
+        [
+          "2010年9月——2013年7月，湘潭大学，获硕士学位"
+        ],
+        [
+          "2006年9月——2010年7月，东北林业大学，获学士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Brain-X, Microstructures等期刊编委"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] S. Hao*, J. H. Wu, M. R. Zhou, et. al., Reaction-Kinetics-Driven Epitaxy of Wafer-Scale WS2 by Molten Precursor Engineering. Nano Lett., 2026, 26, 7304-7311"
+        ],
+        [
+          "[2] S. Hao, J. W. Zeng, T. Xu, X. Cong, C. Y. Wang, C. Wu, Y. J. Wang, X. W. Liu, T. J. Cao, G. X. Su, L. X. Jia, Z. T. Wu, Q. Lin, L. L. Zhang, S. N. Yan, M. F. Guo, Z. L. Wang, P. H. Tan, L. T. Sun, Z. H. Ni, S. J. Liang, X. Y. Cui and F. Miao. Low-Temperature Eutectic Synthesis of PtTe2 with Weak Antilocalization and Controlled Layer Thinning. Adv. Funct. Mater., 2018, 1803746."
+        ],
+        [
+          "[3] S. Hao, X. L. Ji, S. Zhong, K. Y. Pang, K. G. Lim, T. C. Chong, and R. Zhao. A Monolayer Leaky Integrate-and-Fire Neuron for 2D Memristive Neuromorphic Networks. Adv. Electron. Mater., 2020, 1901335."
+        ],
+        [
+          "[4] S. Hao,, S. N. Yan, Y. Wang, T. Xu, H. Zhang, X. Cong, L. F. Li, X. W. Liu, T. Cao, A. Gao, L. Zhang, L. Jia, M. Long, W. D. Hu, X. M. Wang, P. H. Tan, L. T. Sun, X. Y. Cui, S. J. Liang, and F. Miao. Edge-Epitaxial Growth of InSe Nanowires Toward High-Performance Photodetectors. Small, 2019, 1905902."
+        ],
+        [
+          "[5] S. Hao, S. Zhong, X. L. Ji, K. Y. Pang, N. Wang, H. M. Li, Y. Jiang, K. G. Lim, T. C. Chong, R. Zhao, and D. K. Loke. Activating Silent Synapse in Sulfurized Indium Selenide for Neuromorphic Computing. ACS Appl. Mater. Inter., 2021, 13, 60209."
+        ],
+        [
+          "[6] S. Hao, W. J. Xu, X. Y. Xing, M. R. Zhou, J. H. Wu, C. H. Ji, B. W. Wang, T. Xu, B. Cheng, and S. J. Liang. Eutectic-vapor-driven low-temperature growth of high crystallinity two-dimensional TMDCs. Appl. Phys. Lett., 2026, 128, 053101."
+        ],
+        [
+          "[7] S. Hao, Z. W. Li, X. Y. Xing, M. R. Zhou, M. Sheng, J. H. Wu, B. W. Wang, T. Xu, B. Cheng, and S. J. Liang. Kinetically controlled structural evolution in vapor-phase synthesis of two-dimensional GaSe microflakes. Appl. Phys. Lett., 2025, 127, 073105."
+        ],
+        [
+          "[8] S. Hao, B. C. Yang, and Y. Gao. Orientation-Specific Transgranular Fracture Behavior of CVD-Grown Monolayer MoS2 Single Crystal. Appl. Phys. Lett., 2017, 53105."
+        ],
+        [
+          "[9] S. Hao, S. C. Han, J. C. Zhang, J. J. Li, N. Wang, X. G. Li. Thermally Activated Analog and Tunable Memristive Behaviors in Sulfurized In2Se3 Nanoflakes for Bio-Realistic Neuromorphic Applications. ACS Appl. Nano Mater., 2023, 6, 12393."
+        ],
+        [
+          "[10] S. Hao, S. C. Han, J. C. Zhang, J. J. Li, N. Wang, X. G. Li. Improving Contacts and Electrical Performances of Nanofilms of MoS2 Transistors Through Ultra-Strong vdW Integration with Dirac Semimetal PtTe2. ACS Appl. Nano Mater., 2023, 6, 2285."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 郝松; 吴家豪; 谢啸天; 程斌; 一种二维半导体 TMDCs 晶圆及其制备方法, 2025-09-05, 中国, 2025112650460"
+        ],
+        [
+          "[2] 郝松; 李子文; 吴家豪; 程斌; 一种二维半导体 TMDCs 单晶及其制备方法, 2025-06-26, 中国, 2025108664437"
+        ],
+        [
+          "[3] 郝松; 李子文; 程斌; 一种大面积二维GaSe单晶及其制备方法, 2025-03-28, 中国, 202510380649.9"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1. 大学物理实验"
+        ],
+        [
+          "2. 物理学通识及前沿概论"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "每年招收硕士生2-3名，欢迎具有材料学、电子学、化学或物理学等专业背景的同学报考，以及对功能材料与电子信息器件感兴趣的同学报考。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKY9X4AgtY5XJe9a9p6P51cEFuvTuHgtWFem!Vm3fprc"
+}

@@ -1,0 +1,254 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陈霄宇",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈霄宇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "宿迁市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "115104000466@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号南京理工大学"
+        },
+        {
+          "label": "单位电话",
+          "value": "18251900823"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1 南京理工大学 博士后 2021.01~2024.06"
+        ],
+        [
+          "2 南京理工大学 副研究员 2024.06~至今"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1 2011.9~2015.6 南京工业大学 本科"
+        ],
+        [
+          "2 2015.9~2021.1 南京理工大学 博士研究生/博士"
+        ],
+        [
+          "3 2019.12~2020.6 南洋理工大学 联合培养"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1 国家万人计划青年拔尖人才 中组部 2026.10"
+        ],
+        [
+          "2 JS技术发明奖二等奖（排名2/6） JKW 2025.1"
+        ],
+        [
+          "3 中国光学工程学会科技创新奖”科技进步一等奖（排名5/11） 中国光学工程学会 2022.12"
+        ],
+        [
+          "4 第2届全国博士后创新创业大赛银奖（排名1/3） 人力资源与社会保障部 2023.10"
+        ],
+        [
+          "5 江苏省技术能手 江苏省人力资源和社会保障厅 2024.1"
+        ],
+        [
+          "6 2020年江苏省科学技术一等奖（排名9/11） 江苏省科技厅 2021.1"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1 中国图象图形学会 多媒体专业委员会委员 2021.12-至今"
+        ],
+        [
+          "2 江苏省信息技术应用学会 具身智能专委会委员 2024.04-至今"
+        ],
+        [
+          "3 中国指挥与控制学会 反恐特种技术专委会委员 2026.07-至今"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主要项目："
+        ],
+        [
+          "1 XXX数据生成算法 XXX专项 290万元 主持"
+        ],
+        [
+          "2 XXX特性建模方法 TS实验室 60万元 主持"
+        ],
+        [
+          "3 XXX识别技术研究 基础加强 180万元 主持"
+        ],
+        [
+          "4 XXX建模技术研究 基础加强 90万元 主持"
+        ],
+        [
+          "5 多光电产品观测系统 航天科工25所条保项目 352万元 主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表作："
+        ],
+        [
+          "1 Residual pyramid learning for single-shot semantic segmentation ，Xiaoyu Chen, Xiaotian Lou, Lianfa Bai, Jing Han*，IEEE Transactions on Intelligent Transportation Systems(IF: 8.4, 二区)，2020.7，2020, 21(7):2990-3000"
+        ],
+        [
+          "2 Self-BSR: Self-supervised Image Denoising and Destriping Based on Blind-Spot Regularization，Chao Qu, Zewei Chen, Jingyuan Zhang, Xiaoyu Chen, and Jing Han，IEEE Transactions on Circuits and Systems for Video Technology (IF: 10.8, 一区) ,2025.9 35(9), 8666-8678"
+        ],
+        [
+          "3 Single image relighting based on illumination field reconstruction，Jingyuan Zhang, Xiaoyu Chen, Weining Tang, Haotian Yu, Lianfa Bai, Jing Han, Optics Express(IF: 3.3, 二区) 2023.8 31 (18): 29676"
+        ],
+        [
+          "4 Efficient implicit reconstruction of hidden object in two-bounce non-line-of-sight imaging, Xiaoyu Chen, Peiling Teng, Jingyuan Zhang, Lianfa Bai, Jing Han, Optics Express(IF: 3.3, 二区), 2025.9, 33(19) 41244-41260"
+        ],
+        [
+          "5 High-precision point cloud registration system of multi-view industrial self-similar workpiece based on super-point space guidance, Xingguo Wang, Xiaoyu Chen, Zhuang Zhao, Yi Zhang, Dongliang Zheng, Jing Han, Journal of Intelligent Manufacturing, (IF: 7.4, 二区), 2023.5, (2023) 1-15"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1 《多源夜视图像认知计算理论与方法（第二版）——认知计算与挖掘学习》 十四五国家规划教材 2025"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "代表专利："
+        ],
+        [
+          "1 基于神经辐射场监督的大视场变光场景的单次重定位方法 CN120833379B 发明专利 2025.11.21"
+        ],
+        [
+          "2 基于重要光线筛选的快速双反射非视域成像方法 CN120635335B 发明专利 2025.10.24"
+        ],
+        [
+          "3 基于红外特征挖掘及跨模态融合的深度补全方法 CN119205583B 发明专利 2025.05.09"
+        ],
+        [
+          "4 基于隐式表征的绕视场景三维重建方法 CN118864734B 发明专利 2025.02.14"
+        ],
+        [
+          "5 基于多层次表征融合的零样本红外图像着色方法及系统 CN118823175B 发明专利 2024.11.19"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1 2025中国国际大学生创新大赛 全国金奖 优秀导师"
+        ],
+        [
+          "2 2022年 全国研究生电子设计大赛 全国总决赛一等奖、二等奖各一项，商业计划书全国总决赛一等奖一项 全国总决赛优秀指导教师称号"
+        ],
+        [
+          "3 2022年 第三届海洋目标智能感知国际挑战赛 遥感SAR图像舰船目标检测组一等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队所属柏连发教授大组，大组主要负责人韩静教授，团队还有博后2名，博士生4名，硕士生十余名。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAM--FQFXje9vpvtdy1eHfWlvFlwzmpbhNcHbtlt5xAS"
+}

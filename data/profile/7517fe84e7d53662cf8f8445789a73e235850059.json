@@ -1,0 +1,187 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "包华广",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "包华广"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hgbao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "集成电路学院（微电子学院）"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 半导体器件建模 2. 射频集成电路设计与EDA 3. 先进封装与芯粒集成 4. 集成电路多物理场可靠性评估"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019/09至今, 南京理工大学，微电子学院（集成电路学院）/电子工程与光电技术学院，教授/副教授"
+        ],
+        [
+          "2017/09-2019/08, 宾夕法尼亚州立大学，电子工程系，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家级青年人才（2024）"
+        ],
+        [
+          "江苏省科学技术奖一等奖（2024）"
+        ],
+        [
+          "2024年度江苏省行业领域十大科技进展（2025）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 芯粒集成多物理场协同建模与快速仿真方法研究，国家自然科学基金重大研究计划，2024-2026，80万元，项目负责人"
+        ],
+        [
+          "2. 自适应非共形网格和电磁计算方法融合研究，国家自然科学基金重点项目，2023-2027, 288万元，项目骨干"
+        ],
+        [
+          "3. 宽带射频功率放大器，国家级重点项目，2022-2025，1000万元，项目骨干"
+        ],
+        [
+          "4. 多芯粒集成下的跨维度多标准一体化供电机制研究，省部级重大项目课题，2023-2025，380万元，项目负责人"
+        ],
+        [
+          "5. 商用卫星高可靠第三代半导体微波器件协同设计及制造技术研发，省部级重点项目，2022-2026, 2450万元，项目骨干"
+        ],
+        [
+          "6. 微波半导体器件时空混合多尺度高效宽带电磁分析技术，国家自然科学基金青年科学基金，2021-2023, 24万元，项目负责人"
+        ],
+        [
+          "......"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "H. G. Bao#, T. Zhang, D. Ding, R. Chen, and D. H. Werner, “Generalized Periodic Boundary Conditions for DGTD Analysis of Arbitrary Skewed Periodic Structures,” IEEE Transactions on Microwave Theory and Techniques, vol.70, no. 6, pp. 2989-2998, Jun. 2022."
+        ],
+        [
+          "L. Wang, H. G. Bao*, D. Z. Ding, and R. S. Chen, “Numerical simulation of streamer discharge modeled by drift-diffusion equations based on SETD method,” IEEE Transactions on Plasma Science, vol. 50, no. 2, pp. 525-533, Feb. 2022.（通讯作者）"
+        ],
+        [
+          "T. C. Zhang, H. G. Bao*, P. F. Gu, D. Z. Ding, D. H. Werner, and R. S. Chen, “An arbitrary high-order DGTD method with local time-stepping for nonlinear field-circuit cosimulation,” IEEE Transactions on Antennas and Propagation, vol. 70, no. 1, pp. 526-535, Jan. 2022.（通讯作者）"
+        ],
+        [
+          "T. C. Zhang, H. G. Bao*, D. Z. Ding, and R. S. Chen, “Interior penalty DGTD method for solving wave equation in dispersive media described with GDM model,” IEEE Transactions on Antennas and Propagation, vol. 69, no. 9, pp. 6105-6110, Sep. 2021.（通讯作者）"
+        ],
+        [
+          "L. Wang, H. G. Bao*, D. Z. Ding, and R. S. Chen, “Numerical simulation of multi-carrier microwave breakdown in air-SF6 mixtures,” Physics of Plasmas, vol. 28, no. 9, pp. 093521, Sep. 2021.（通讯作者）"
+        ],
+        [
+          "T. C. Zhang, H. G. Bao*, D. Z. Ding, and R. S. Chen, “Simulation of high-power microwaves gas breakdown with a modified multi-physical model,” Physics of Plasmas, vol. 28, no. 8, pp. 083504, Aug. 2021.（通讯作者）"
+        ],
+        [
+          "L. Wang, H. G. Bao*, D. Z. Ding, and R. S. Chen, “Transient analysis of light brightness emitted from high power microwave nitrogen breakdown under external dc magnetic field,” Physics of Plasmas, vol. 27, no. 12, pp. 123510, Dec. 2020.（通讯作者）"
+        ],
+        [
+          "H. G. Bao#, L Kang, S. D. Campbell, and D. H. Werner, “PML implementation in a non-conforming mixed-element DGTD method for periodic structure analysis,” IEEE Transactions on Antennas and Propagation, vol.67, no. 11, pp. 6979-6988, Nov. 2019."
+        ],
+        [
+          "H. G. Bao#, L Kang, S. D. Campbell, and D. H. Werner, “Discontinuous Galerkin time domain analysis of electromagnetic scattering from dispersive periodic nanostructures at oblique incidence,” Optics Express, vol.27, no. 9, pp. 13116-13128, Apr. 2019."
+        ],
+        [
+          "L. Kang#, H. G. Bao#, and D. H. Werner, “Interference-enhanced optical magnetism in surface high-index resonators: a pathway toward high-performance ultracompact linear and nonlinear meta-optics,”Photonics Research, vol.7, no.11, pp. 1296-13.5, Nov. 2019.(Cover Paper)"
+        ],
+        [
+          "Q. Ren#, H. G. Bao#, S. D. Campbell, L. J. Prokopeva, A. V. Kildishev, and D. H. Werner, “Continuous-discontinuous Galerkin time domain (CDGTD) method with generalized dispersive material (GDM) model for computational photonics,” Optics Express, vol.26, no. 22, pp. 29005-29016, Oct. 2018."
+        ],
+        [
+          "H. G. Bao# and R. S. Chen, “An efficient domain decomposition parallel scheme for Leapfrog ADI-FDTD method,” IEEE Transactions on Antennas and Propagation, vol.65, no. 3, pp. 1490-1494, Mar. 2017."
+        ],
+        [
+          "H. G. Bao#, D. Z. Ding, and R. S. Chen, “A hybrid spectral-element finite-difference time-domain method for electromagnetic simulation,” IEEE Antennas and Wireless Propagation Letters, vol. 16, pp. 2244-2248, 2017."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1. T. C. Zhang, H. G. Bao, D. Z. Ding and R. S. Chen, “Local Time-Stepping Scheme for Arbitrary High-Order DGTD Method”, 2021 International Applied Computational Electromagnetics Society Symposium in China (ACES-China 2021), Jul. 2021, Chengdu, China. （会议论文奖）"
+        ],
+        [
+          "2. L. M. Zhang, T. C. Zhang, L. Wang, H. G. Bao, and D. Z. Ding, “Research on Parameter Extraction of GaN HEMT Equivalent Circuit Model Based on Genetic Algorithm,” 中国电磁兼容及电磁环境效应奇数产业创新大会，Jul. 2022，Tianjin，China. ( 十佳优秀论文奖)"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KH778ZbB2hGY2yeAfSfgisN2kYkOudcqV7f-mMf!gOdY"
+}

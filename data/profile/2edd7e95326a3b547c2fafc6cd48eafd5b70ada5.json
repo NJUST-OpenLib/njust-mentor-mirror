@@ -1,0 +1,200 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "尹卓异",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "尹卓异"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1997年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "聊城"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yinzhuoyi@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "物理学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "实验力学（光测方向）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025-今 南京理工大学 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2016-2020 南京理工大学 工程力学(学士)"
+        ],
+        [
+          "2024-2025 南洋理工大学(联合培养)"
+        ],
+        [
+          "2020-2025 东南大学 力学(硕博贯通)"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1.中国力学学会会员"
+        ],
+        [
+          "2.江苏省力学学会会员"
+        ],
+        [
+          "3.Scientific Reports 编委"
+        ],
+        [
+          "4.Journal of Measurement Science and Instrumentation《测试科学与仪器（英文）》 青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.电子制造与封装集成湖北省重点实验室开放课题,先进封装芯片热翘曲在线无损测量关键技术研究，EMPI2025010(主持)"
+        ],
+        [
+          "2.国家自然科学基金重大科研仪器研制项目，大型结构高精度三维动态变形测量分析系统研制，11827801（参研）；"
+        ],
+        [
+          "3.军委后勤保障部技术产品研究项目,“道桥隧”快速检测评估技术研究，BLJ19C013（参研）；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "交叉学科，欢迎力学、光学、计算机以及土木工程专业学生报考！！"
+        ],
+        [
+          "也欢迎优秀的学生来带带我（笑"
+        ],
+        [
+          "2026年："
+        ],
+        [
+          "[1] 尹卓异,员方,崔翰文,等.半导体制造及封装中的翘曲测量方法与应用进展[J/OL].电子测量与仪器学报,1-22[2026-01-22].https://link.cnki.net/urlid/11.2488.TN.20260109.0915.004.(综述论文，B类)"
+        ],
+        [
+          "[2] 尹卓异, 佘佩芸, 员方, 等. 剪切散斑干涉在力学实验教学中的设计及应用[J]. 力学与实践, 2026.(教学论文)"
+        ],
+        [
+          "[3] Wang D, Bai Z, Guo H, et al. Three-dimensional coordinate subset correlation method based on tangent-plane constrained gradients for high-precision deformation measurement[J]. Optics express."
+        ],
+        [
+          "[4] Liu C, Chen Y, Wang D, et al. Three-dimensional coordinates correlation method of combined fringe projection and speckle imaging system[J]. Experimental Mechanics, 2026: 1-11."
+        ],
+        [
+          "2025年："
+        ],
+        [
+          "[1] Yin, Z., Chen, Y., She, P., Liu, C., He, X., & Lv, S. (2025). Modeling the measurement precision of a multi-camera system. Optics Letters, 50(21), 6489-6492. (A类)"
+        ],
+        [
+          "[2] Yin, Z., She, P., Yuan, F., He, X., & Lv, S. (2025). Eccentricity compensation for multi-view circle positioning based on geometric constraints. Optics & Laser Technology, 192, 113978. (B类)"
+        ],
+        [
+          "[3] Gao Y, Yin Z, Wan X, et al. Least-squares phase unwrapping based on hermite interpolation of the southwell regional wavefront method[J]. Physica Scripta, 2025, 100(10): 105538."
+        ],
+        [
+          "[4] Yuan, F., Xia, Z., Tang, B., Yin, Z., Shao, X., & He, X. (2025). Calibration accuracy evaluation method for multi-camera measurement systems. Measurement, 242, 116311."
+        ],
+        [
+          "前期工作："
+        ],
+        [
+          "[1] Yin Z, Du Y, She P, et al. Generalized 2-step phase-shifting algorithm for fringe projection[J]. Optics express, 2021, 29(9): 13141-13152. (A类)"
+        ],
+        [
+          "[2] Kang X, Yin Z, Dong S, et al. Evaluating binary defocusing quantitatively in real-time for fringe projection profilometry[J]. Optical Engineering, 2021, 60(6): 064110-064110."
+        ],
+        [
+          "[3] Yin Z, Ren X, Du Y, et al. Binocular camera calibration based on timing correction[J]. Applied optics, 2022, 61(6): 1475-1481."
+        ],
+        [
+          "[4] Kang X, Yin Z, Dong S, et al. Determination of optimal binary defocusing based on digital correlation for fringe projection profilometry[J]. Optik, 2023, 272: 170263."
+        ],
+        [
+          "[5] Yin Z, Ren X, Li C, et al. Coded speckle target: design, analysis and applications[J]. Optics and Lasers in Engineering, 2024, 181: 108434. (B类)"
+        ],
+        [
+          "[6] Yin Z, Yuan F, Tong Z, et al. Stereo digital image correlation using binocular super-resolution[J]. Measurement Science and Technology, 2024, 36(1): 015042."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KL5ymfrGXvKkpy6YnBLpg0HDYGSzEDNH0gkPW0r4lV7J"
+}

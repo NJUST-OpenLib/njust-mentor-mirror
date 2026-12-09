@@ -1,0 +1,382 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "顾玲",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "顾玲"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏宜兴市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "guling@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院电气工程系"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫200号南京理工大学自动化学院9002"
+        },
+        {
+          "label": "单位电话",
+          "value": "15850660311"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 风力发电与友好并网关键技术 2. 应用于储能系统的宽电压增益双向直流变换器拓扑及控制 3. 应用于微网系统的三相双向AC/DC变流器拓扑及控制 4. 高频高功率密度软开关谐振变换器拓扑及优化设计方法 5. 医疗电外科发生器电源拓扑及控制 课题组专注硬件与软件相结合的电源方向复合型人才培养，每年招收多名电力电子与电力传动、电力系统及其自动化学硕、电气工程专硕研究生、电气专业方向博士研究生，欢迎各位保研、考研的同学加入！"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017.07~2022.06，南京理工大学，自动化学院电气工程系，讲师"
+        ],
+        [
+          "2022.07~至今，南京理工大学，自动化学院电气工程系，副教授"
+        ],
+        [
+          "2019.06~2023.06，南京理工大学，控制科学与技术流动站，在职博士后"
+        ],
+        [
+          "2019.11~2020.11，新加坡南洋理工大学，电气与电子工程系，国家留学基金委公派访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007.09~2011.06，南京航空航天大学，电气工程与自动化，工学学士"
+        ],
+        [
+          "2011.07~2017.06，南京航空航天大学，电力电子与电力传动专业，工学博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国电源学会女科学家工作委员会委员"
+        ],
+        [
+          "江苏省电源学会青年工作委员会委员"
+        ],
+        [
+          "江苏省电源学会磁性元件与电容器专委会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 多通道交错并联可重构电外科高频电压逆变拓扑及功率控制研究，国家自然科学基金青年科学基金项目，主持；"
+        ],
+        [
+          "2. 高动态特性电外科发生器电源拓扑与控制策略研究，江苏省自然科学基金青年项目，主持；"
+        ],
+        [
+          "3. 高频宽电压增益电外科逆变拓扑与快速负载响应控制研究，中国博士后科学基金面上资助项目，主持；"
+        ],
+        [
+          "4. 高功率密度单级隔离型双向AC-DC变流器拓扑及控制策略研究，中央高校基本科研业务费专项资金，主持；"
+        ],
+        [
+          "5. 全域非谐振式PWM软开关变换理论与关键技术研究，国家自然科学基金重点项目，参与；"
+        ],
+        [
+          "6. 基于XX的高惯量支撑能力海上风电低频并网系统主动支撑技术，电网项目，主持。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表期刊论文："
+        ],
+        [
+          "[1] 杨鸿庭, 顾玲, 杨飞, 赵大伟. 基于双向直流谐振变换器的混合储能系统及其控制策略[J]. 电力工程技术, 2026, 45(1): 51-61."
+        ],
+        [
+          "[2] Ling Gu, Lei Huang. An improved flyback resonant DC-DC Converter and its multiobjective parameter optimization method[J]. IEEE Transactions on Industrial Electronics, 2025, 72(6): 6004-6014."
+        ],
+        [
+          "[3] Ling Gu, Zhiyu Jin, Yongbo Li, Shengchao Gong. High dynamic power control combining duty cycle predictive feedforward and power feedback for electrosurgical inverter[J]. IEEE Transactions on Industrial Electronics, 2025, 72(7): 6932-6942."
+        ],
+        [
+          "[4] 顾玲, 杨旭, 陈美玉, 等. 基于三相双有源桥AC/DC变换器混合调制策略的多目标参数优化方法[J]. 中国电机工程学报, 2025, 45(24): 9715-9724."
+        ],
+        [
+          "[5] Ling Gu, Song Chang, Yongbo Li, et al. A single-stage fault-tolerant nine-bridge isolated three-phase bidirectional AC/DC converter and its SVPWM algorithm[J]. IEEE Transactions on Industrial Electronics, 2024, 71(12): 15804-15814."
+        ],
+        [
+          "[6] Ling Gu, Yuanzhi Xiang. An improved high-frequency resonant converter with design considerations of voltage-driven Class-E resonant rectifier [J]. IEEE Transactions on Industrial Electronics, vol. 70, no. 9, pp. 8947-8958, Sept. 2023."
+        ],
+        [
+          "[7] 顾玲, 樊赫, 李磊. 高频谐振变换器多目标优化参数设计方法研究[J]. 中国电机工程学报, 2022: 9022-9031."
+        ],
+        [
+          "[8] Ling Gu, Xin Zhang, Pengfei Li, “Hybrid-PWM-controlled current-fed bidirectional series resonant converter with low current ripple and wide voltage gain,” IEEE Transactions on Industrial Electronics, vol. 68, no. 8, pp. 7125-7136, Aug. 2021."
+        ],
+        [
+          "[9] Ling Gu, Wei Zhu, “A family of zero-voltage-switched resonant converters: derivation, operation, and design,” IEEE Journal of Emerging and Selected Topics in Power Electronics, vol. 9, no. 2, pp. 2098-2108, Apr. 2021."
+        ],
+        [
+          "[10] 顾玲. 单级高频隔离型三相双向AC/DC变换器研究综述[J]. 中国电机工程学报, 2021, 41(21): 7434-7449."
+        ],
+        [
+          "[11] Ling Gu, Kai Peng, “A single-stage fault-tolerant three-phase bidirectional AC/DC converter with symmetric high-frequency Y-Δ connected transformers,” IEEE Transactions on Power Electronics, vol. 35, no. 9, pp. 9226-9237, Sept. 2020."
+        ],
+        [
+          "[12] Ling Gu, Wei Zhu, “Single-stage high-frequency-isolated three-phase four-leg buck-boost inverter with unbalanced load,” IET Power Electronics, vol. 13, no. 1, pp. 23-31. Jan. 2020."
+        ],
+        [
+          "[13] Ke Jin, Ling Gu, Jingjing Wang, “A 10-MHz resonant converter with a synchronous rectifier for low-voltage applications,” IEEE Transactions on Power Electronics, vol.34, no.4, pp. 3339-3347, Apr. 2019."
+        ],
+        [
+          "[14] Ling Gu, Ke Jin, “MHz zero-voltage-switched isolated resonant converter for wide-output-voltage application,” IET Power Electronics, vol.10, no.15, pp. 2170-2179, Dec. 2017."
+        ],
+        [
+          "[15] Ling Gu, Ke Jin, “A three-phase bidirectional AC/DC converter with Y-Δ connected transformers,” IEEE Transactions on Power Electronics, vol. 31, no. 12, pp. 8115-8125, Dec. 2016."
+        ],
+        [
+          "[16] Ling Gu, Ke Jin, “A three-phase isolated bidirectional AC/DC converter and its modified SVPWM algorithm,” IEEE Transactions on Power Electronics, vol. 30, no. 10, pp. 5458-5468, Oct. 2015."
+        ],
+        [
+          "[17] Ling Gu, Ke Jin, Chang Liu, “Current-tripler-rectifier pulse width modulation ZVS three-phase full-bridge DC/DC converter with Y-Δ connected transformer,” IET Power Electronics, vol.8, no.7, pp. 1111-1118, July 2015."
+        ],
+        [
+          "[18] 顾玲, 金科, 周慧龙. 单级式隔离型三相双向AC/DC变换器及其SVPWM调制策略[J]. 中国电机工程学报, 2015, 35(15): 3886-3894."
+        ],
+        [
+          "[19] Ling Gu, Ke Jin, Xinbo Ruan, Ming Xu, Fred C Lee, “A family of switching capacitor regulators,” IEEE Transactions on Power Electronics, vol. 29, no. 2, pp. 740-749, Feb. 2014."
+        ],
+        [
+          "[20] Ke Jin, Ling Gu, Wenjing Cao, Xinbo Ruan, Ming Xu, “Nonisolated flyback switching capacitor voltage regulator,” IEEE Transactions on Power Electronics, vol. 28, no. 8, pp. 3714-3722, Aug. 2013."
+        ],
+        [
+          "[21] 顾玲, 金科, 曹文静, 阮新波. 一族开关电容调节器[J]. 电工技术学报, 2012, 27(12): 154-161."
+        ],
+        [
+          "[22] Ke Jin, Ling Gu, Yi Sun, Ming Xu, “A current-sensing method for integrated transformer,” IEEE Transactions on Power Electronics, vol. 27, no. 3, pp. 1061-1065, Mar. 2012."
+        ],
+        [
+          "本人或学生参会的国际会议："
+        ],
+        [
+          "[1] Yongbo Li, Ling Gu. Multi-objective optimization design of interleaved reconfigurable electrosurgical inverter with trapezoidal voltage waveform. The 49th Annual conference of the IEEE Industrial Electronics Society (IECON), 2023."
+        ],
+        [
+          "[2] Zhiyu Jin, Ling Gu. Combined feedforward duty cycle predictive and feedback power control for electrosurgical generator. 2023 IEEE Energy Conversion Congress and Exposition (ECCE), 2023."
+        ],
+        [
+          "[3] Ling Gu, He Fan, Zhiyu Jin, Da Xu, “Multi-objective-optimized parameter design method for high-frequency resonant converter,” 2022 IEEE Energy Conversion Congress and Exposition (ECCE), 2022."
+        ],
+        [
+          "[4] Liu Liu, Yongbo Li, Ling Gu, “Multiphase interleaved reconfigurable high-Frequency-Voltage Inverter for electrosurgical generator,” 2022 IEEE Energy Conversion Congress and Exposition (ECCE), 2022."
+        ],
+        [
+          "[5] Ling Gu, Lingchen Wang, “Two-stage wide-output high-frequency-voltage inverter for electrosurgical generator,” IECON 2021 The 47th Annual conference of the IEEE Industrial Electronics Society (IECON), pp. 1-6, 2021."
+        ],
+        [
+          "[6] Lei Huang, Ling Gu, “A 10MHz forward-flyback resonant DC/DC converter,” IECON 2021 The 47th Annual conference of the IEEE Industrial Electronics Society (IECON), pp. 1-5, 2021."
+        ],
+        [
+          "[7] Ling Gu, Song Chang, “A nine-bridge single-stage isolated three-phase bidirectional AC/DC converter,” IECON 2020 The 46th Annual conference of the IEEE Industrial Electronics Society (IECON), pp. 4147-4151, 2020."
+        ],
+        [
+          "[8] Ling Gu, Pengfei Li, “Hybrid PWM control of bidirectional DC/DC resonant converter for low-current-ripple and wide-voltage-gain application,” 2020 IEEE Applied Power Electronics Conference and Exposition (APEC), pp. 2158-2162, 2020."
+        ],
+        [
+          "[9] Ling Gu, Kai Peng, “A single-stage three-phase bidirectional AC/DC converter for high power applications,” 2019 IEEE Energy Conversion Congress and Exposition (ECCE), pp. 2850-2854, 2019."
+        ],
+        [
+          "[10] Ling Gu and Kai Peng, “A zero-voltage-switched isolated resonant converter with reduced voltage stress,” 2018 IEEE Energy Conversion Congress and Exposition (ECCE), pp. 5617-5621, 2018."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "共申请发明专利30余项，其中已授权发明专利20余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲本科生课程《电力电子系统建模与控制》、研究生课程《先进功率变换器拓扑及其控制》。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "彭* 2017级硕士研究生 毕业去向：国电南瑞科技股份有限公司"
+        ],
+        [
+          "李* 2017级硕士研究生 毕业去向：国网河南省电力公司许昌供电公司"
+        ],
+        [
+          "向* 2018级硕士研究生 毕业去向：国网重庆市电力公司"
+        ],
+        [
+          "樊* 2019级硕士研究生 毕业去向：上海华为技术有限公司"
+        ],
+        [
+          "常* 2019级硕士研究生 毕业去向：上海华为技术有限公司"
+        ],
+        [
+          "王* 2019级硕士研究生 毕业去向：台达电子企业管理（上海）有限公司"
+        ],
+        [
+          "刘* 2020级硕士研究生 毕业去向：苏州汇川技术有限公司"
+        ],
+        [
+          "黄* 2020级硕士研究生 毕业去向：上海华为技术有限公司"
+        ],
+        [
+          "杨* 2020级硕士研究生 毕业去向：台达电子企业管理（上海）有限公司"
+        ],
+        [
+          "李* 2021级硕士研究生 毕业去向：南京南瑞继保电气有限公司"
+        ],
+        [
+          "王* 2021级硕士研究生 毕业去向：苏州汇川技术有限公司"
+        ],
+        [
+          "金* 2021级硕士研究生 毕业去向：阳光电源（南京）有限公司"
+        ],
+        [
+          "熊* 2022级硕士研究生 毕业去向：南京南瑞继保电气有限公司"
+        ],
+        [
+          "高* 2022级硕士研究生 毕业去向：中国电子科技集团公司第三十八研究所"
+        ],
+        [
+          "储* 2022级硕士研究生 毕业去向：台达电子企业管理（上海）有限公司"
+        ],
+        [
+          "吴* 2022级硕士研究生 毕业去向：台达电子企业管理（上海）有限公司"
+        ],
+        [
+          "马* 2023级硕士研究生 毕业去向：南京南瑞继保电气有限公司"
+        ],
+        [
+          "许* 2023级硕士研究生 毕业去向：麦田能源（无锡）有限公司"
+        ],
+        [
+          "龚* 2023级硕士研究生 毕业去向：杰华特微电子（杭州）有限公司"
+        ],
+        [
+          "陈* 2023级硕士研究生 毕业去向：科华数据（厦门）有限公司"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "顾玲老师课题组照片"
+        ],
+        [
+          "https://docs.qq.com/doc/DWFp5TkVMVnJNS25N#"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-RwJY-gyGajbM4EoQX8-D4FtFkhcRo3pt4F-pVb9Gl"
+}

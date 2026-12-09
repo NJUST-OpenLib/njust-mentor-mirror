@@ -1,0 +1,435 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "应盼",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "应盼"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "金华市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "副所长"
+        },
+        {
+          "label": "Email",
+          "value": "yingpan@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "材料学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 涂层的制备工艺及性能研究 2. 陶瓷材料的结构设计和强韧化 3. 第一性原理计算"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020-07至2023-07, 燕山大学, 理学院, 博士后"
+        ],
+        [
+          "2023-08至2025-12, 南京理工大学, 材料科学与工程学院, 副教授"
+        ],
+        [
+          "2025-13至现在, 南京理工大学, 材料科学与工程学院, 教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015-09至2020-06, 燕山大学, 材料科学与工程学院, 材料学, 博士"
+        ],
+        [
+          "2012-09至2015-01, 燕山大学, 材料科学与工程学院, 材料工程, 硕士"
+        ],
+        [
+          "2008-09至2012-06, 中南大学, 材料科学与工程学院, 材料加工, 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "英国皇家化学会, 2024年度道尔顿地平线奖"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "(1) 国家自然科学基金委员会, 青年科学基金项目, 主持"
+        ],
+        [
+          "(2) 工信部, 中央高校基本科研业务费专项资金重点青年人才培养专项类, 主持"
+        ],
+        [
+          "(3) 河北省教育厅, 河北省高层次人才资助项目, 主持"
+        ],
+        [
+          "(4) 高温轻合金及应用技术全国重点实验室, 开放课题, 主持"
+        ],
+        [
+          "(5) 亚稳材料制备技术与科学国家重点实验室, 开放课题, 主持"
+        ],
+        [
+          "(6) 国家自然科学基金委员会, 重大项目, 参与"
+        ],
+        [
+          "(7) 国家自然科学基金委员会, 面上项目, 参与"
+        ],
+        [
+          "(8) 国家自然科学基金委员会, 面上项目, 参与"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Yun Shen, Pan Ying*, Tianfang Sun, Rui Hou, Dijuan Han, Yaran Niu, Yang Chen*, Xuebin Zheng, Guang Chen, Pre-oxidation regulated oxide scale and internal phase evolution trigger superb hot corrosion resistance of AIP Ti-Al-Cr-Nb-Y coating. Corrosion Science 265, 113789 (2026)."
+        ],
+        [
+          "2. Hua Zhong, Lian-jie Liu, Yang Yu, Mingmei Tang, Ming-zhen Ma, Yong Xu, Kun-hong Hu, En-zhu Hu, Muhammad Faisal Iqbal, Pan Ying, Composition–parameter co-design steers discharge behavior to architect wear-resistant PEO coatings on TiZrAlV alloys. Surface and Coatings Technology 528, 133429 (2026)."
+        ],
+        [
+          "3. Tianfang Sun#, Yang Chen#, Pan Ying#, Xin Zhong, Yaran Niu*, Zhixiang Qi, Xuebin Zheng*, Guang Chen*, Tailoring interdiffusion and enabling self-healing for superior oxidation resistance in TiAlCrNbY coatings. Journal of Materials Science & Technology 271, 157-166 (2026)."
+        ],
+        [
+          "4. Anhui Xiong#, Xianghui Wang#, Pan Ying#, Chen Chang, Ze Li, Dong Zheng, Shuang Shi, Yang Chen*, Epitaxial Growth in Additive Manufacturing of High-γ’ Nickel-based Superalloys: Solidification Dynamics, Defect Mitigation, and Hybrid Synergy. Journal of Advanced Materials Research 2, 55-85 (2026)."
+        ],
+        [
+          "5. Mingmei Tang, Zhiwei Wang, Hua Zhong*, Yang Yu, Zihe Li*, Shuai Chen, Pan Ying*, CMMM-C36: a low-enthalpy sp2-sp3 hybrid carbon allotrope with one-dimensional metallicity and shear-induced self-healing. Journal of Materials Science 61, 6744-6753 (2026)"
+        ],
+        [
+          "6. Pan Ying#, Baozhong Li#, Mengdong Ma#, Yufei Gao, Rongxin Sun, Zihe Li, Shuai Chen, Bin Zhang, Hefei Li, Bing Liu, Lei Sun, Song Zhao, Ke Tong*, Wentao Hu, Yilong Pan*, Guodong Tang*, Dongli Yu, Zhisheng Zhao*, Bo Xu*, Yongjun Tian, Enhancing the hardness of diamond through twin refinement and interlocked twins. Nature Synthesis 4, 391-398 (2025)."
+        ],
+        [
+          "7. Pan Ying#, Qingyang Jian#, Yaru Gong, Tong Song, Yuxuan Yang, Yang Geng, Junquan Huang, Rongxin Sun, Chen Chen, Tao Shen, Yanan Li, Wei Dou, Congmin Liang, Yuqi Liu, Deshang Xiang, Tao Feng, Yongsheng Zhang, Kun Song, Xiaoyu Fei, Yang Zhang, Haijun Wu*, Guodong Tang*. Matrix Plainification Leads to High Thermoelectric Performance in Plastic Cu2Se/SnSe Composites. Nature Communications 16, 3305 (2025)."
+        ],
+        [
+          "8. Bin Zhang#, Rongxin Sun#, Pan Ying*, Song Zhao, Yitong Zou, Lei Sun, Zihe Li, Yufei Gao, Mengdong Ma, Lingyu Liu, Chao Liu*, Bo Xu*, Microstructure and Mechanical Properties of High-pressure Sintered B6O-SiC Nanocomposites. Journal of Materials Science & Technology 204, 238-244 (2025)."
+        ],
+        [
+          "9. Yanan Li#, Qingtang Zhang#, Zhuoyang Ti, Yang Geng, He Zhu, Penghui Li, Wei Ouyang, Chen Chen, Yaru Gong, Chaohua Zhang, Meiyu Wang, Fan Xue, Hairun Sun, Xiaobing Liu, Yongsheng Zhang*, Pan Ying*, Guang Chen*, Guodong Tang*, Modular nanostructures advance highly effective GeTe thermoelectrics. Acta Materialia 288, 120883 (2025)."
+        ],
+        [
+          "10. Deshang Xiang, Yaru Gong*, Chen Chen, Rongxin Sun, Song Zhao, Yuqi Liu, Qingyang Jian, Yanan Li, Wei Dou, Di Li, Pan Ying*, Guodong Tang*, Orbital Splitting and Interstitial Doping Lead to High Thermoelectric Performance in n-type PbSe. Small 21, 2412833 (2025)."
+        ],
+        [
+          "11. Qingyang Jian, Yaru Gong, Chen Chen, Rongxin Sun, Song Zhao, Tao Shen, Qingtang Zhang, Yang Geng, Yanan Li, Wei Dou, Congmin Liang, Yuqi Liu, Deshang Xiang, Pan Ying*, Guodong Tang*, Composite Engineering Facilitates High-Performance Cu2Se-GeTe Thermoelectrics. ACS Applied Materials & Interfaces 17, 15527-15534 (2025)."
+        ],
+        [
+          "12. Bin Zhang, Pan Ying*, Rongxin Sun, Chen Chen, Yufei Gao, Mengdong Ma*, Bo Xu*, In-Situ reaction-assisted high-pressure sintering of B6O/B4C composites with enhanced mechanical properties. Journal of Alloys and Compounds 1027, 180619 (2025)."
+        ],
+        [
+          "13. Chen Chen, Binhao Wang, Pan Ying*, Aihua Song, Dan Wang, Tao Shen, Peng Zhao, Haidong Zhao, Bo Xu*, Yongjun Tian, Microstructure engineered Bi2Te3-based materials with outstanding mechanical and thermoelectric properties. Journal of Alloys and Compounds 1020, 179543 (2025)."
+        ],
+        [
+          "14. Lifen Shi#, Keyuan Ma#, Jingyu Hou#, Pan Ying#, Ningning Wang, Xiaojun Xiang, Pengtao Yang, Xiaohui Yu, Huiyang Gou, Jianping Sun, Yoshiya Uwatoko, Fabian O von Rohr*, Xiang-Feng Zhou*, Bosen Wang*, Jinguang Cheng*, Synergetic enhancement of hardness and toughness in new superconductors Ti2Co and Ti4Co2O. Chinese Physics Letters 42(6), 067302 (2025)."
+        ],
+        [
+          "15. Hengyi Lu, Huanxiao Li, Chuyang Liu*, Jiayi Shao, Fangqi Guo, Xiang Tian, Xiaopeng Li*, Pan Ying*, Yujing Zhang, Guangbin Ji, Multi-phase engineering and microstructural modulation in Fe-C-N multiphase composite for efficient microwave absorption. Journal of Alloys and Compounds 1044, 184441 (2025)."
+        ],
+        [
+          "16. Yaru Gong#, Pan Ying#, Qingtang Zhang, Yuqi Liu, Xinqi Huang, Wei Dou, Yujing Zhang, Di Li, Dewei Zhang, Tao Feng, Meiyu Wang*, Guang Chen*, Guodong Tang*, Realizing the high thermoelectric performance of highly preferentially oriented SnSe based nanorods via band alignment. Energy & Environmental Science 17, 1612-1623 (2024)."
+        ],
+        [
+          "17. Qingtang Zhang#, Pan Ying#, Aftab Farrukh, Yaru Gong, Jizi Liu, Xinqi Huang, Di Li, Meiyu Wang*, Guang Chen*, Guodong Tang*, High Wide-Temperature-Range Thermoelectric Performance in GeTe Through Hetero-Nanostructuring. Acta Materialia 276, 120132 (2024)."
+        ],
+        [
+          "18. Wei Dou, Yaru Gong, Xinqi Huang, Yanan Li, Qingtang Zhang, Yuqi Liu, QinXuan Xia, Qingyang Jian, Deshang Xiang, Di Li, Dewei Zhang, Shihua Zhang, Pan Ying*, Guodong Tang*, CdSe Quantum Dots Enable High Thermoelectric Performance in Solution-Processed Polycrystalline SnSe. Small 20, 2311153 (2024)."
+        ],
+        [
+          "19. Qinxuan Xia#, Qingtang Zhang#, Yaru Gong, Xinqi Huang, Muhammad Faisal Iqbal, Deshang Xiang, Yuqi Liu, Song Li, Pan Ying*, Guodong Tang*, High wide-temperature-range thermoelectric performance in n-PbSe integrated with quantum dots. Journal of Materials Chemistry A 12, 8583-8591 (2024)."
+        ],
+        [
+          "20. Xinqi Huang, Yaru Gong, Yuqi Liu, Wei Dou, Song Li, Qinxuan Xia, Deshang Xiang, Di Li*, Pan Ying*, Guodong Tang*, Achieving High Isotropic Figure of Merit in Cd and in Codoped Polycrystalline SnSe. ACS Applied Materials & Interfaces 16, 20400-20408 (2024)."
+        ],
+        [
+          "21. Chen Chen, Pan Ying*, Binhao Wang, Penghui Li, Tao Shen, Jun Xu, Dan Wang, Aihua Song, Bo Xu*, Yongjun Tian, Rapid Synthesis of Sb2Si2Te6 under High Pressure with a Modulated Microstructure. ACS Applied Materials & Interfaces 16, 54233-54240 (2024)."
+        ],
+        [
+          "22. Pan Ying, Yufei Gao*, Zihe Li, Mengdong Ma, Chao Liu*, Guodong Tang*, Bottom-up design of carbon allotropes with tunable properties. Physical Chemistry Chemical Physics 26, 7458-7467 (2024)."
+        ],
+        [
+          "23. Ying Ma, Pan Ying*, Kun Luo, Yingju Wu, Baozhong Li, Julong He*, Theoretical Insights into the Structural, Mechanical, and Electronic Properties of bcc-C40 Carbon. Physical Chemistry Chemical Physics 26, 10932-10939 (2024)."
+        ],
+        [
+          "24. Shuai Chen, Xiaogang Guo, Hefei Li, Dongli Yu, Julong He, Pan Ying*, Yufei Gao*, Yongjun Tian, First-principles calculation of Si-C-N structures with metallicity and high hardness. Computational Materials Science 233, 112683 (2024)."
+        ],
+        [
+          "25. Pan Ying#, Zihe Li#, Shuai Chen, Hefei Li, Yufei Gao*, Julong He, Chao Liu*, First-principles study on stability, electronic and mechanical properties of 4^3T175 carbon allotrope. Computational Materials Science 219, 111956 (2023)."
+        ],
+        [
+          "26. Pan Ying#, Hefei Li#, Xiaogang Guo, Shuai Chen, Lingyu Liu, Yufei Gao*, Chao Liu*, Prediction of a three-dimensional carbon allotrope moC12 with one-dimensional metallicity, superconductivity and mechanical anisotropy. Journal of Materials Science 58, 12664-12672 (2023)."
+        ],
+        [
+          "27. Bin Zhang#, Rongxin Sun#, Pan Ying*, Penghui Li, Zihe Li, Yufei Gao, Mengdong Ma*, Chao Liu*, High-pressure sintering of full-dense B6O ceramic with excellent hardness and fracture toughness. International Journal of Refractory Metals and Hard Materials 117, 106405 (2023)."
+        ],
+        [
+          "28. Ying Ma, Pan Ying*, Kun Luo, Yingju Wu, Baozhong Li, Qiaoyi Han, Julong He*, Novel carbon allotropes in all-sp2 bonding networks: Self-assembling design and first-principles calculations. Physical Chemistry Chemical Physics 25, 21573-21578 (2023)."
+        ],
+        [
+          "29. Chao Liu, Rongxin Sun, Penghui Li, Baozhong Li, Yufei Gao, Julong He, Pan Ying*, Ultrafine-grained B6O-diamond composites with superb mechanical properties. Journal of the American Ceramic Society, 106, 2196-2203 (2023)."
+        ],
+        [
+          "30. Mingwei Chen, Pan Ying*, Chao Liu*, Research progress of high hardness B-C-O compounds. International Journal of Refractory Metals and Hard Materials 111, 106086 (2023)."
+        ],
+        [
+          "31. Baozhong Li#, Pan Ying#, Yufei Gao, Wentao Hu, Lianjun Wang, Yang Zhang, Zhisheng Zhao*, Dongli Yu, Julong He, Junyun Chen, Bo Xu*, Yongjun Tian, Heterogeneous diamond-cBN composites with superb toughness and hardness. Nano Letters 22, 4979-4984 (2022)."
+        ],
+        [
+          "32. Yilong Pan#, Pan Ying#, Yufei Gao#, Peng Liu#, Ke Tong*, Dongli Yu, Kaili Jiang, Wentao Hu, Baozhong Li, Bing Liu, Zhisheng Zhao*, Julong He, Bo Xu*, Zhongyuan Liu, Yongjun Tian, Extreme mechanical anisotropy in diamond with preferentially oriented nanotwin bundles. Proceedings of the National Academy of Sciences 118, e2108340118 (2021)."
+        ],
+        [
+          "33. Junyun Chen, Pan Ying*, Yufei Gao, Xudong Wei, Baozhong Li, Quan Huan, Kun Luo*, Orthorhombic C36: a sp2–sp3 carbon with pressure-induced metallization and superconductivity. Journal of Materials Science 56, 17665-17673 (2021)."
+        ],
+        [
+          "34. Chao Liu, Pan Ying*, Mechanism of pressure and carbon content regulating physical properties of BCxO compounds. Chinese Journal of High Pressure Physics 35, 061101 (2021)."
+        ],
+        [
+          "35. Pan Ying, Yufei Gao, Bin Zhang, Yingju Wu, Zihe Li, Guoying Gao, Bo Xu*, Dongli Yu, Wentao Hu, Zhisheng Zhao*, Julong He, Yongjun Tian, Synthesis of twin-structured nanodiamond particles. AIP Advances 10, 015240 (2020)."
+        ],
+        [
+          "36. Pan Ying#, Yufei Gao#, Bin Zhang, Yingju Wu, Guoying Gao, Penghui Li, Zihe Li, Bo Xu, Wentao Hu, Zhisheng Zhao*, Julong He, Dongli Yu*, Yongjun Tian, High-Pressure Synthesis of cBN Nanoparticles with High-Density Nanotwin Substructures. ACS Omega 5, 650-654 (2020)."
+        ],
+        [
+          "37. Yilin Zhang, Yujing Zhang*, Liang Yan, Pan Ying, Xiaopeng Li, Chuyang Liu, Sheng Zhou*, Feng Xu*, Synergy of resonance tailorable BaM and porous RGO aerogel for efficient microwave-infrared compatible stealth. Chemical Engineering Journal, 523, 168716 (2025)."
+        ],
+        [
+          "38. Lingyu Liu, Yan Zhuang, Mengdong Ma, Li Zhu*, Pan Ying, Meng Hu, Yueqing Li, Julong He, Qinyong Zhang, Pc-C10: An innovative carbon allotrope with concurrent metallic conductivity and exceptional mechanical property. Journal of Materials Research and Technology 38, 143-149 (2025)."
+        ],
+        [
+          "39. Muhammad Faisal Iqbal, Tanveer Hussain, Song Li, Manzar Mushaf Yaqoob, Jawad Lateef, Pan Ying, Yaru Gong*, Yang Cao*, Guang Chen*, Guodong Tang*, Y. Cao, G. Chen, G. Tang, Realizing High Wide-Temperature-Range Thermoelectric Performance in Ga, I, and S co-doped AgSbTe2. Small 2506235, (2025)."
+        ],
+        [
+          "40. Pubao Peng, Yaru Gong,* Wei Dou, Jiajun Nan, Yanan Li, Song Li, Yang Geng, Congmin Liang, Jiaqi Fan, Di Li, Dewei Zhang, Pan Ying, Yang Cao*, Guodong Tang*, High thermoelectric performance of Pb and Er co-doped polycrystalline SnSe via endogenous hetero-/homo-nanostructures and band alignment. Journal of Materials Chemistry A (2025)."
+        ],
+        [
+          "41. Liang Yan, Yujing Zhang*, Yilin Zhang, Pan Ying, Chuyang Liu*, Jie Jiang, Xiaopeng Li, Dong-Hyun Kim, Zhi Zhang, Feng Xu*, Zhihui Zeng*, Utilizing distinctive crystalline/amorphous nano-domains to facilitate multi-polarization behavior for broadband electromagnetic wave absorption. Acta Materialia 294, 121154, (2025)."
+        ],
+        [
+          "42. Yujing Zhang, Yilin Zhang, Liang Yan, Chuyang Liu*, Pan Ying, Xiaopeng Li*, Feng Xu*, Dong-Hyun Kim, Guangbin Ji*, Simultaneous Enhancement of Low-Frequency Microwave Absorption and Corrosion Resistance in FeSi Alloys via Magnetic-Structural Heterojunction Engineering. Advanced Functional Materials 2508832 (2025)."
+        ],
+        [
+          "43. Yaru Gong, Wei Dou, Yanan Li, Pan Ying, Guodong Tang*, A Review of Polycrystalline SnSe Thermoelectric Materials: Progress and Prospects. Acta Metall. Sin. (Engl. Lett.) 38, 733-753 (2025)."
+        ],
+        [
+          "44. Lingyu Liu, Juncheng Ding, Yan Zhuang, Mengdong Ma, Pan Ying, Meng Hu, Yueqing Li*, Julong He*, Qinyong Zhang, Pa-C10: A novel carbon allotrope with distinct two-dimensional conductivity and outstanding stretchability. Vacuum 238, 114326 (2025)."
+        ],
+        [
+          "45. Yang Geng#, Yaru Gong#, Wei Dou, Pubao Peng, Pan Ying, Guodong Tang*, Polycrystalline SnSe Thermoelectrics: New Opportunity and Challenge. Materials Lab 4, 240013 (2025)."
+        ],
+        [
+          "46. Yang Su, Yimeng Liu, Ying Shen, Pan Ying, Bing Wang, Jiahao Shi, Bingbing Yang, Jianchao Guo, Shuiqing Liu*, Zhisheng Zhao, Bo Yang*, Effects of twin spacing and scratching direction on material removal behavior of nanotwinned diamond. Applied Surface Science 690, 162559 (2025)."
+        ],
+        [
+          "47. Rongxin Sun, Xiang Zhang, Xiaokuan Hao, Wentao Hu, Xudong Wei, Xiaoxu Song, Zhenbang Zhang, Pan Ying, Song Zhao, Yuefeng Wang, Yufei Gao, Dongli Yu, Bo Xu*, Guoying Gao*, Yongjun Tian, Simultaneously enhanced toughness and hardness of nanocrystalline SiC sintered under high pressure. Journal of the European Ceramic Society 45, 116829 (2025)."
+        ],
+        [
+          "48. Guodong Tang#*, Yuqi Liu#, Xiaoyu Yang#, Yongsheng Zhang, Pengfei Nan, Pan Ying, Yaru Gong, Xuemei Zhang*, Binghui Ge, Nan Lin, Xuefei Miao, Kun Song, Carl-Friedrich Schön, Matteo Cagnoni, Dasol Kim, Yuan Yu*, Matthias Wuttig*, Interplay between metavalent bonds and dopant orbitals enables the design of SnTe thermoelectrics. Nature Communications 15, 9133 (2024)."
+        ],
+        [
+          "49. Yaru Gong#, Wei Dou#, Bochen Lu#, Xuemei Zhang, He Zhu, Pan Ying, Qingtang Zhang, Yuqi Liu, Yanan Li, Xinqi Huang, Muhammad Faisal Iqbal, Shihua Zhang, Di Li, Yongsheng Zhang*, Haijun Wu*, Guodong Tang*, Divacancy and resonance level enables high thermoelectric performance in n-type SnSe polycrystals. Nature Communications 15, 4231 (2024)."
+        ],
+        [
+          "50. Xiaogang Guo, An Liu, Lingjuan Hao, Hang Zhou, Shuai Chen, Pan Ying, Bing Liu, Baozhong Li, Yufei Gao, Zhisheng Zhao, Ling Kong, Mengdong Ma, Xinyu Yang, Dongli Yu, Ultrafine-grained LaB6-ZrB2 composite ceramics with superior mechanical and thermionic emission properties prepared by high-pressure sintering. Journal of Advanced Ceramics 13, 2021-2029 (2024)."
+        ],
+        [
+          "51. Lingyu Liu, Linyan Wang, Pan Ying, Meng Hu, Yueqing Li*, Fanggong Cai, Qinyong Zhang, A superhard incompressible carbon allotrope with deformation-induced transformation to diamond. iScience 27, 110842, (2024)."
+        ],
+        [
+          "52. Qian Zhang, Qipeng Liu, Yufei Gao, Mei Xiong, Pan Ying, Xiaozhe Cheng, Qisong Li, Ziqi Wang, Yunchao Mu, Zhixin Wang, Quan Huang*, First-principle calculation of a novel semiconductor carbon allotrope: oc-C24 and its distinct strain response. Results in Physics 62, 107800 (2024)."
+        ],
+        [
+          "53. Shahzada Zulkifal, Suniya Siddique, Zhichao Wang, Xuemei Zhang, Xinqi Huang, Qinxuan Xia, Qingtang Zhang, Song Li, Peng Wang, Di Li, Pan Ying, Yongsheng Zhang*, Guodong Tang*, All-Scale Hierarchical Structuring, Optimized Carrier Concentration, and Band Manipulation Lead to Ultra-High Thermoelectric Performance in Eco-Friendly MnTe. Small 20, 2310123 (2024)."
+        ],
+        [
+          "54. Mengdong Ma, Li Zhu, Mei Xiong*, Baozhong Li, Yingju Wu, Pan Ying, Zhisheng Zhao, Julong He*, Zhenhui Kang*, Design of three-dimensional B-C-N structures via tailoring GNRs and BNNRs. Diamond and Related Materials 141, 110736 (2024)."
+        ],
+        [
+          "55. Zihe Li#, Yujia Wang#, Mengdong Ma#, Huachun Ma#, Wentao Hu#, Xiang Zhang, Zewen Zhuge, Shuang Zhang, Kun Luo, Yufei Gao, Lei Sun, Alexander Soldatov, Yingju Wu, Bing Liu, Baozhong Li, Pan Ying, Yang Zhang, Bo Xu, Julong He, Dongli Yu, Zhongyuan Liu, Zhisheng Zhao*, Xiaoyan Li*, Yuanzheng Yue*, Yongjun Tian*, Ultrastrong conductive in-situ composite composed of nanodiamond incoherently embedded in disordered multi-layer graphene. Nature Materials 22, 42-49 (2023)."
+        ],
+        [
+          "56. Yanfeng Ge, Kun Luo, Yong Liu, Guochun Yang*, Pan Ying, Yingju Wu, Ke Tong, Bing Liu, Baozhong Li, Guoying Gao, Xiang-Feng Zhou, Zhisheng Zhao*, Bo Xu*, Yongjun Tian, Graphite–hexagonal diamond hybrid with diverse properties. Applied Physics Reviews 10, 021418 (2023)."
+        ],
+        [
+          "57. Shuai Chen, Xiaogang Guo, Hefei Li, Pan Ying, Rongxin Sun, Mengdong Ma, Yingju Wu, Lingjuan Hao, Dongli Yu, Julong He*, Yufei Gao*, Yongjun Tian, Hardness and electronic properties of Si-C-N structures. Physical Chemistry Chemical Physics 25, 27373-27379 (2023)."
+        ],
+        [
+          "58. Mengdong Ma*, Rongxin Sun, Lei Sun, Yingju Wu, Pan Ying, Yanhui Chu, Zhisheng Zhao, Zhenhui Kang*, Julong He*, Enhanced Mechanical Properties of Nanocrystalline B4C-SiC Composites by in-situ High Pressure Reactive Sintering. Journal of Materials Research and Technology 27, 2790-2796 (2023)."
+        ],
+        [
+          "59. Li Zhu#, Mengdong Ma#,*, Mei Xiong, Qi Gao, Yingju Wu, Pan Ying, Xudong Wei, Zhisheng Zhao, Shengwei Xin*, Julong He*, Yongjun Tian, First-principles study of novel icosahedral-based B12CN and B13CN structures. SCIENCE CHINA Materials 66, 4480-4488 (2023)."
+        ],
+        [
+          "60. Rongxin Sun, Xudong Wei, Wentao Hu, Pan Ying, Yingju Wu, Linyan Wang, Shuai Chen, Xiang Zhang, Mengdong Ma, Dongli Yu, Lin Wang, Guoying Gao*, Bo Xu*, Yongjun Tian, Nanocrystalline cubic silicon carbide: A route to superhardness. Small 18, 2201212 (2022)."
+        ],
+        [
+          "61. Chao Liu*, Lingyu Liu, Pan Ying, Stability, deformation, physical properties of novel hard B2CO phases. Journal of Materials Science 57, 9231-9245 (2022)."
+        ],
+        [
+          "62. Chao Liu*, Pan Ying, Theoretical study of novel B-C-O compounds with non-diamond isoelectronic. Chinese Physics B 31, 026201 (2022)."
+        ],
+        [
+          "63. Wei Ouyang, Xiang Zhang, Zitai Liang, Bing Liu, Yingju Wu*, Baozhong Li, Lei Sun, Pan Ying, Zhisheng Zhao*, High-strength amorphous carbon composed of onion-like structure elements. Journal of the Chinese Ceramic Society 50, 1776-1782 (2022)."
+        ],
+        [
+          "64. Shuangshuang Zhang#, Yingju Wu#, Kun Luo#, Bing Liu#, Yu Shu, Yang Zhang, Lei Sun, Yufei Gao, Mengdong Ma, Zihe Li, Baozhong Li, Pan Ying, Zhisheng Zhao*, Wentao Hu, Vicente Benavides, Olga P. Chernogorova, Alexander V. Soldatov*, Julong He, Dongli Yu, Bo Xu, Yongjun Tian*, Narrow-gap semiconducting superhard amorphous carbon with superior toughness. Cell Reports Physical Science 2, 100575 (2021)."
+        ],
+        [
+          "65. Zihe Li, Kun Luo*, Bing Liu, Lei Sun, Pan Ying, Chao Liu, Wentao Hu, Julong He*, Superhard carbon-rich C–N compounds hidden in compression of the mixture of carbon black and tetracyanoethylene. Carbon 184, 846-854 (2021)."
+        ],
+        [
+          "66. Lei Sun, Penghui Li, Mengdong Ma*, Kun Luo, Bing Liu, Baozhong Li, Yingju Wu, Pan Ying, Yang Zhang, Zihe Li, Julong He, Zhisheng Zhao*, Hard and tough ultrafine-grained B4C-cBN composites prepared by high-pressure sintering. Journal of the European Ceramic Society 42, 2015-2020 (2021)."
+        ],
+        [
+          "67. Peng Zhao, Fengrong Yu, Binhao Wang, Haidong Zhao, Chen Chen, Dan Wang, Pan Ying, Yingju Wu, Penghui Li, Bin Zhang, Bing Liu, Zhisheng Zhao, Wentao Hu, Dongli Yu, Julong He, Zhongyuan Liu, Bo Xu*, Yongjun Tian, Porous bismuth antimony telluride alloys with excellent thermoelectric and mechanical properties. Journal of Materials Chemistry A 9, 4990-4999 (2021)."
+        ],
+        [
+          "68. Qiaoyi Han, Kun Luo*, Lei Sun, Quan Huang, Bing Liu, Qi Gao, Zihe Li, Pan Ying, Zhisheng Zhao, Bo Xu, Julong He*, Structural diversity, large interlayer spacing and switchable electronic properties of graphitic systems. Journal of Materials Science 56, 5509-5519 (2021)."
+        ],
+        [
+          "69. Yonghai Yue#, Yufei Gao#, Wentao Hu#, Bo Xu#, Jing Wang, Xuejiao Zhang, Qi Zhang, Yanbin Wang, Binghui Ge, Zhenyu Yang, Zihe Li, Pan Ying, Xiaoxiao Liu, Dongli Yu, Bin Wei, Zhongchang Wang, Xiang-Feng Zhou*, Lin Guo*, Yongjun Tian*, Hierarchically structured diamond composite with exceptional toughness. Nature 582, 370-374 (2020)."
+        ],
+        [
+          "70. Yufei Gao, Pan Ying, Yingju Wu, Shuai Chen, Mengdong Ma, Linyan Wang, Zhisheng Zhao, Dongli Yu*, First-principles studies of superhard BC8N structures. Journal of Applied Physics 125, 175108 (2019)."
+        ],
+        [
+          "71. Chengguang Yue, Pan Ying, Bo Xu*, Yongjun Tian, Evaporation-induced self-assembly of C60 on SrTiO3 (110) reconstructed surfaces. Nanotechnology 30, 415605 (2019)."
+        ],
+        [
+          "72. Chengguang Yue, Pan Ying, Bo Xu*, Yongjun Tian, Surface reconstructions of SrTiO3 (110) calibrated with STM and LEED. Physica Status Solidi (b) 256, 1900277 (2019)."
+        ],
+        [
+          "73. Lingyu Liu, Meng Hu, Chao Liu, Xiaowei Liang, Yilong Pan, Pan Ying, Zhisheng Zhao*, Guoying Gao, Julong He*, Yongjun Tian, Novel carbon polymorphs with cumulative double bonds in three-dimensional sp-sp2 hybrid framework. Physical Chemistry Chemical Physics 20, 15022-15029 (2018)."
+        ],
+        [
+          "74. Chao Liu, Mengdong Ma, Xiaohong Yuan, Hao Sun, Pan Ying, Bo Xu, Zhisheng Zhao, Julong He*, Metastable phases, phase transformation and properties of AlAs based on first-principle study. Computational Materials Science 128, 337-342 (2017)."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "中国新材料研究前沿报告2022, 化学工业出版社, 2022"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "(1) 刘超; 应盼; 一种兼具断裂韧性和硬度的B6O-金刚石复合材料及其制备方法, 2023-08-22, 中国, ZL202210843743.X"
+        ],
+        [
+          "(2) 徐波; 李宝忠; 赵智胜; 应盼; 高宇飞; 胡文涛; 孙磊; 刘兵; 陈俊云; 于栋利; 何巨龙; 田永君; 异质结构金刚石/立方氮化硼复合块材及其制备方法, 2023-7-21, 中国, ZL202210581528.7"
+        ],
+        [
+          "(3) 田永君; 徐波; 周向锋; 胡文涛; 高宇飞; 李子鹤; 应盼; 刘笑笑; 于栋利; 何巨龙; 柳忠元; 聂安民; 王霖; 高国英; 陈俊云; 赵智胜; 金刚石复相材料及其制备方法, 2022-10-14, 中国, ZL202010261332.0"
+        ],
+        [
+          "(4) 田永君; 徐波; 周向锋; 胡文涛; 高宇飞; 李子鹤; 应盼; 刘笑笑; 于栋利; 何巨龙; 柳忠元; 聂安民; 王霖; 高国英; 陈俊云; 赵智胜; 金刚石复相材料及其制备方法, 2021-4-2, WIPO, PCT/CN2021/085261"
+        ],
+        [
+          "(5) 赵智胜; 孙磊; 马梦冬; 李鹏辉; 罗坤; 刘兵; 李宝忠; 武英举; 应盼; 张洋; 李子鹤; 何巨龙; cBN-B4C复合材料及其制备方法, 2021-12-17, 中国, CN202111555136.5"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1. 科技论文写作（大一）"
+        ],
+        [
+          "2. 演讲写作技巧和数据管理（大三）"
+        ],
+        [
+          "3. 专业科技写作（大三）"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "见课题组网页：amim.njust.edu.cn"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KORhN20BHLr3bv0QWMh9s1KY1UWrrA0KInOObnYeQh!u"
+}

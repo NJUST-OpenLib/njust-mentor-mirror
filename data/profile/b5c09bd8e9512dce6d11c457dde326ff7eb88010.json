@@ -1,0 +1,320 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "闫伟杰",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "闫伟杰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东栖霞市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "weijieyan@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0807|动力工程及工程热物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "燃烧诊断、燃烧测试技术、机器视觉"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014.07-2022.12，中国矿业大学，低碳能源与动力工程学院，讲师/副教授，博/硕导"
+        ],
+        [
+          "2018.12-2019.12，美国东北大学工程学院，国家公派访问学者；"
+        ],
+        [
+          "2023.01-至今，南京理工大学，能源与动力工程学院，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.09-2014.06，华中科技大学，热能工程专业，获工学博士学位；"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 中国工程热物理学会燃烧学学术年会（天津），“优秀科普作品奖”，2019"
+        ],
+        [
+          "2. 中国工程热物理学会燃烧学学术年会（厦门），“优秀论文奖”，2020"
+        ],
+        [
+          "3. 江苏省锅炉学会青年科技奖励，（1/1），2023"
+        ],
+        [
+          "4. 江苏省锅炉学会科技创新奖励，二等奖，燃煤电站锅炉炉膛三维温度场快速诊断测量技术，（4/8），2023"
+        ],
+        [
+          "5. 江苏省锅炉学会科技创新奖励，二等奖，锅炉多场景SCR脱催化剂开发与脱销系统智慧管控关键技术及应用，（4/8），2024"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国多相流测试学会青年委员"
+        ],
+        [
+          "国家自然科学基金函评专家"
+        ],
+        [
+          "中国能源学会专家委员会电力专家组委员"
+        ],
+        [
+          "《能源研究与利用》期刊编委"
+        ],
+        [
+          "江苏省锅炉学会理事"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金面上项目，52176144，基于燃烧速率原位测量的近似炉膛环境下单颗粒煤焦表观动力学研究，2022/01-2025/12"
+        ],
+        [
+          "2. 国家自然科学基金青年基金, 51706239, 基于气相 Na 浓度高光谱可视化的准东煤燃烧结渣机理研究, 2018/01-2020/12"
+        ],
+        [
+          "3. 中国博士后科学基金面上项目, 2019M661982, 生物质燃烧火焰的温度和K、Na浓度高光谱同时检测研究, 2019/11-2020"
+        ],
+        [
+          "4. 国家重大科研仪器研制项目，51827808，燃烧火焰自由基、颗粒物、主要气态产物光谱/成像检测系统，2018/01-2023/12"
+        ],
+        [
+          "5. 中央高校国防科技预研基金, 2019GF15, 基于高光谱分析的火焰温度场在线测量及诊断, 2019/01-2022/01"
+        ],
+        [
+          "6. 中央高校基本科研业务费, 2018QNA11, 生物质火焰中 K、Na 浓度的高光谱在线检测及其释放特性研究, 2018/01-2021/01"
+        ],
+        [
+          "7. 中央高校基本科研业务费, 2015QNA14, 炉膛内煤粉燃烬过程在线检测及优化控制研究, 2015/01-2018/01"
+        ],
+        [
+          "8. 自主科研专项，30924010924，磁控火焰碳烟颗粒物生成诊断研究，2024/07-2026/06"
+        ],
+        [
+          "9. 科技成果转化项目，用于测量锅炉二维气相Na浓度场和温度场的装置和方法，2022/02"
+        ],
+        [
+          "10. 科研成果转化项目，炉膛火焰燃烧状态预测系统，2024/11"
+        ],
+        [
+          "11. 企业委托项目，深度调峰机组安全监控、寿命影响及多目标综合评估研究与应用项目基于多源信息的锅炉低负荷稳燃监控系统，2023/10-2025/12"
+        ],
+        [
+          "12. 企业委托项目，兰铝自备电厂3?300MW火力发电机组“三改联动”改造项目宽煤质适应性改造项目燃烧稳定性监测系统，2024/11-2025/12"
+        ],
+        [
+          "13. 企业委托项目，贵州大方发电优先公司W火焰锅炉全负荷段燃烧稳定性在线监测科技项目燃烧稳定性在线监测系统，2025/07-202607"
+        ],
+        [
+          "14. 企业委托项目，水冷壁和高温对流受热面积灰结渣与爆管可视化监测技术理论研究、实验室试验采购合同，2020/10-2021/04"
+        ],
+        [
+          "15. 企业委托项目，炉内气相Na浓度场检测系统开发，2021/09-2022/09"
+        ],
+        [
+          "16. 企业委托项目，燃气轮机点火火焰监测系统设计，2021/04-2021/07"
+        ],
+        [
+          "17. 企业委托项目，20T/h水煤浆锅炉废油改造技术开发，2016/3-2017/3"
+        ],
+        [
+          "18. 企业委托项目，智能炉膛火焰电视技术开发，2015/01-2018/11"
+        ],
+        [
+          "19. 企业委托项目，垃圾焚烧关键工艺及装备研发项目城市固体废弃物垃圾的燃烧特性测试及分析，2020/07-2021/07"
+        ],
+        [
+          "20. 企业委托项目，双探头便携式火焰图像处理系统开发，2015/3-2016/3"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "第一作者/通讯作者发表的十篇代表作："
+        ],
+        [
+          "1. Weijie Yan; Shu Zheng; Huaichun Zhou*. Experiments investigation on 2D distribution of soot temperature and volume fraction by image processing of visible radiation, Applied Thermal Engineering, 2017, 124, 1014-1022. IF: 6.47, JCR Q1区."
+        ],
+        [
+          "2. Weijie Yan*; Aidin Panahi; Yiannis A. Levendis*. Spectral emissivity and temperature of heated surfaces based on spectrometry and digital thermal imaging - Validation with thermocouple temperature measurements, Experimental Thermal and Fluid Science, 2020 (112), 110017. IF: 3.37, JCR Q1区."
+        ],
+        [
+          "3. Weijie Yan, Tianjiao Li, Xiaoyu Xing , Xuebin Wang, Dong Liu. Experimental study on surface temperature and emissivity of rotating turbine blades of a micro turbojet engine. Applied Thermal Engineering, 259 (2025) 124811, JCR Q1区"
+        ],
+        [
+          "4. Tianjiao Li, Zhichao Hu, Weijie Yan*, Chun Lou, Dong Liu, Li Sun, Huaichun Zhou, In situ measurement of cross-section temperature field of pulverized coal boiler based on solving radiative transfer equation using a single image sensor. Proceedings of the Combustion Institute, 2024(40), IF: 5.3, JCR Q1区"
+        ],
+        [
+          "5. Kuangyu Li; Weijie Yan*; Huang Xianliang; Lingbo Yu; Yumin Chen; Chun Lou*. In-situ measurement of temperature and potassium concentration during the combustion of biomass pellets based on the emission spectrum, Fuel, 2020, 289, 119863. IF: 8.04, JCR Q1区."
+        ],
+        [
+          "6. Chao Zhang; Weijie Yan*; Yusi Che; Jilin He; Xuebin Wang, Experimental and numerical studies on heat transfer enhancement in the silicothermic reduction process, Energy Reports, 2022, 8, 6999-7009. IF: 4.94, JCR Q1区."
+        ],
+        [
+          "7. Kuangyu Li; Weijie Yan*; Xianliang Huang; Lingbo Yu; Huaichun Zhou, In-situ Measurement of Combustion Characteristics and Potassium Release Concentration during Torrefied Biomass Burning Based on Spontaneous Emission Spectroscopy, Fuel, 2022, 15, 125249. IF: 8.04, JCR Q1区."
+        ],
+        [
+          "8. Weijie Yan*; Kuangyu Li; Xianliang Huang; Lingbo Yu; Aidin Panahi; Yiannis A. Levendis*. Determination of Flame Temperatures and Soot Volume Fractions during Combustion of Biomass Pellets, Energy & Fuels, 2021, 35 (3), 2313-2325. IF: 4.65, JCR Q2区."
+        ],
+        [
+          "9. Kuangyu Li; Weijie Yan *; Lingbo Yu; Xianliang Huang; Yumin Chen; Huaichun Zhou; Shu Zheng; Chun Lou. Simultaneous Determination of Na Concentration and Temperature during Zhundong Coal Combustion using the Radiation Spectrum, Energy & Fuels, 2021, 35 (4), 3348-3359. IF: 4.65, JCR Q2区."
+        ],
+        [
+          "10. Weijie Yan*; Kuangyu Li; Xianliang Huang; Lingbo Yu; Chun Lou; Yumin Chen. Online Measurement of the Flame Temperature and Emissivity during Biomass Volatile Combustion Using Spectral Thermometry and Image Thermometry, Energy & Fuels, 2020, 34(1), 907-919. IF: 4.65, JCR Q2区."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "专著：基于光谱分析和图像处理的火焰温度及辐射特性检测，ISBN：9787564637583，中国矿业大学出版社，2017.11.01，闫伟杰著"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利："
+        ],
+        [
+          "1. 闫伟杰，黄显良，于凌波，李框宇，陈玉民，郭飞强，一种生物质气化气与煤粉共燃低氮燃烧器，发明专利，专利号：ZL201910486318.8"
+        ],
+        [
+          "2. 闫伟杰，娄春，周怀春，用于测量锅炉二维气相Na浓度场和温度场的装置和方法，发明专利，专利号：ZL201810551426.4"
+        ],
+        [
+          "3. 闫伟杰，李框宇，钱建丰，于凌波，黄显良，陈玉民，一种高图像分辨率的检测单颗粒燃烧过程的装置及方法，发明专利，专利号：ZL202010255274.0"
+        ],
+        [
+          "4. 闫伟杰，邢小玉，李框宇，弓慧芳，胡智超，周怀春，一种高温单颗粒煤焦热辐射波段的光谱发射率分布模型的建立方法，发明专利，专利号：ZL202110639203.5"
+        ],
+        [
+          "5. 闫伟杰，弓慧芳，李框宇，胡智超，邢小玉，周怀春，基于光谱分析在线检测煤粉锅炉燃尽度的装置及检测方法，发明专利，专利号：ZL202110616089.4"
+        ],
+        [
+          "6. 闫伟杰，孙健超，周怀春，李框宇，一种基于手机摄像头的高温测量装置和方法，发明专利，专利号：ZL202210241906.7"
+        ],
+        [
+          "7. 闫伟杰，张越，赵宇琪，杨杰明，一种实验用风、粉可调的小型煤粉给粉器，发明专利，专利号：ZL202510004615.X"
+        ],
+        [
+          "软著："
+        ],
+        [
+          "1. 炉膛火焰燃烧状态预测系统 V1.0，闫伟杰，W20241080068"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担本科生及研究生教学工作"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "科研经费充足，支持感兴趣的研究方向；待遇较高，欢迎报考！"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "招生计划："
+        ],
+        [
+          "每年招硕士研究生2-3名"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KHK4sgQmFrVoosFFk0f5HzS4p8QZX6aA1pkDzSkKiTfh"
+}

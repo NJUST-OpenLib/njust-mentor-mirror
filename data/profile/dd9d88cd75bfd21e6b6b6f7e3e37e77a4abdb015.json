@@ -1,0 +1,232 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "王谙词",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王谙词"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1994年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "陕西安康市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "acwang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学能动学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://jszy.njust.edu.cn/nydl/wac/list.psp"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0807|动力工程及工程热物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "跨临界CO2制冷技术、相变储热技术、电子器件散热技术等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.08-至今，南京理工大学，副教授"
+        ],
+        [
+          "2023.07-2025.07，南京理工大学，紫金博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2017.09-2023.06，西安交通大学，博士研究生"
+        ],
+        [
+          "2021.11-2022.11，瑞典隆德大学，联合培养博士"
+        ],
+        [
+          "2013.09-2017.06，西安交通大学，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 高能高功率脉冲电源全国重点实验室基金，2025-11，项目负责人，在研"
+        ],
+        [
+          "[2] 中国博士后科学基金（博士后业绩评估三档），2025年11月，项目负责人"
+        ],
+        [
+          "[3] 国家自然科学基金（青年项目），2025-01，项目负责人，在研"
+        ],
+        [
+          "[4] 江苏省自然科学基金（青年项目）,2024-09，项目负责人，在研"
+        ],
+        [
+          "[5] 中国博士后科学基金（第17批特别资助），2024-07，项目负责人，结题"
+        ],
+        [
+          "[6] 中国博士后科学基金（国家资助博士后研究人员计划C档），2023-12，项目负责人，结题"
+        ],
+        [
+          "[7] 中国博士后科学基金（第74批面上资助）, 2023-11，项目负责人，结题"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Wang A, Qiu H, Li Q, et al., Dynamic energy supply–demand matching of an integrated thermal management system for high-power pulsed lasers. Energy Conversion and Management, 2026. 369: p. 122088."
+        ],
+        [
+          "[2] Jia F, Yin X, Wang A, et al. Dynamic trade-off balancing and energy savings in battery-cabin coupled CO2 EVTMS via semi-series refrigerant direct cooling architecture[J]. Energy Conversion and Management, 2026, 351: 120977."
+        ],
+        [
+          "[3] Wang A, Zhou J, Li Q, et al. Performance evaluation of steady-state and dynamic response for innovative configurations of EV cabin and battery coupled thermal management based on transcritical CO2 cycle[J]. Energy, 2025, 335: 137984."
+        ],
+        [
+          "[4] Wang A, Li Q, Hu D, et al. Comprehensive performance analysis of electric vehicle advanced cabin moisture-thermal coupling management control strategies based on transcritical CO2 cycle[J]. eTransportation, 2025, 25: 100423."
+        ],
+        [
+          "[5] Wang A, Li Q, Cao F, et al. Driving range evaluation of electric vehicle with transcritical CO2 thermal management system under different battery temperature controls[J]. Journal of Cleaner Production, 2023: 140208."
+        ],
+        [
+          "[6] Wang A, Yin X, Xin Z, et al. Performance optimization of electric vehicle battery thermal management based on the transcritical CO2 system[J]. Energy, 2023, 266: 126455."
+        ],
+        [
+          "[7] Wang A, Yin X, Jia F, et al. Principle and performance optimization analysis of a frost-free control for electric vehicle heat pumps[J]. Applied Thermal Engineering, 2023: 120267."
+        ],
+        [
+          "[8] Wang A, Yin X, Xin Z, et al. Performance optimization of electric vehicle battery thermal management based on the transcritical CO2 system[J]. Energy, 2023, 266: 126455."
+        ],
+        [
+          "[9] Wang A, Yin X, Jia F, et al. Driving range evaluation based on different cabin thermal management goals of CO2 heat pumps for electric vehicles[J]. Journal of Cleaner Production, 2022: 135201."
+        ],
+        [
+          "[10] Wang A, Yin X, Fang J, et al. A novel frost-free control strategy and its energy evaluation of the CO2 heat pump system[J]. Applied Thermal Engineering, 2022, 201: 117745."
+        ],
+        [
+          "[11] Wang A, Cao F, Yin X, et al. Pseudo-optimal discharge pressure analysis of transcritical CO2 electric vehicle heat pumps due to temperature glide[J]. Applied Thermal Engineering, 2022: 118856."
+        ],
+        [
+          "[12] Wang A, Cao F, Jia F, et al. Development of the effective defrosting criterion for electric vehicles transcritical CO2 heat pumps under constant heating capacity operation[J]. International Journal of Refrigeration, 2022."
+        ],
+        [
+          "[13] Wang A, Cao F, Fang J, et al. Research on efficient defrosting control logic for transcritical CO2 electric vehicle heat pump air-conditioning system[J]. International Journal of Refrigeration, 2022, 138: 13-22."
+        ],
+        [
+          "[14] Wang A, Yin X, Fang J, et al. Refrigerant distributions and dynamic migration characteristics of the transcritical CO2 air conditioning system[J]. International Journal of Refrigeration, 2021, 130: 233-241."
+        ],
+        [
+          "[15] Wang A, Fang J, Yin X, et al. Coupling effect of air flow rate and operating conditions on the performance of electric vehicle R744 air conditioning system[J]. Applied Sciences, 2021, 11 (11): 4855."
+        ],
+        [
+          "[16] Yin X, Wang A, Fang J, et al. Investigations on the dynamic characteristic and its influence factors of a transcritical CO2 automobile heat pump[J]. Science And Technology for the Built Environment, 2021, 27 (5): 533-543"
+        ],
+        [
+          "[17] Yin X, Wang A, Fang J, et al. Coupled effect of operation conditions and refrigerant charge on the performance of a transcritical CO2 automotive air conditioning system[J]. International Journal of Refrigeration, 2021, 123: 72-80."
+        ],
+        [
+          "[18] Fang J, Yin X, Wang A, et al. Cooling performance enhancement for the automobile transcritical CO2 air conditioning system with various internal heat exchanger effectiveness[J]. Applied Thermal Engineering, 2021, 196: 117274."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "长期致力于能源高效利用与先进热管理技术研究，包括：跨临界CO2制冷技术，相变储热技术以及电子设备高效热管理技术。"
+        ],
+        [
+          "授权专利："
+        ],
+        [
+          "[1]曹锋,王谙词,杨旭等.一种汽车悬挂系统空气压缩机吸气阀片的结构优化方法: 2026-06-11."
+        ],
+        [
+          "[2]曹锋,王谙词,殷翔等.汽车悬挂系统空气压缩机吸气阀片的加速寿命试验方法：202310530422.9, 2026-01-06."
+        ],
+        [
+          "[3]曹锋,王谙词,杨旭等.一种补气汽车悬挂系统空气活塞压缩机的吸气孔设计方法：202310678146.0，2025-11-04."
+        ],
+        [
+          "[4]曹锋, 王谙词, 殷翔等.跨临界二氧化碳新能源车辆热管理系统的控制系统及方法：202211575242.4, 2025-03-14."
+        ],
+        [
+          "[5]曹锋，王谙词，贾凡等. 跨临界二氧化碳电动汽车热管理系统及其无霜控制方法： 202110865519.6，2023-05-02."
+        ],
+        [
+          "[6]曹锋，王谙词，殷翔等.一种跨临界二氧化碳新能源汽车热管理系统及其控制方法：202110046984.7, 2023-05-02."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNsKSV4wNx5U1gZERB-beVUU8TKozuA1veTeB1PlK7sA"
+}

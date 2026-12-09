@@ -1,0 +1,1153 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李骏",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李骏"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1980年1月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jun.li@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学电光学院无线所"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "电光大楼A365"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "面向通信、计算和控制融合的分布式人工智能，围绕分布式随机优化、多智能体强化学习、分布式机器学习、具身智能集群的相关基础理论，及其在未来工业互联网中的应用开展研究，包括： 1. 5G+移动边缘/雾计算及存储架构的设计与优化； 2. 无线联邦学习和分布式机器学习； 3. 无线强化学习与决策大模型； 4. 多智能体AI架构与设计； 5. 具身智能协同的多模态感知、通信与决策； 6. 工业垂类大模型； 7. 分布式具身智能体协同。 工程领域应用包括工业互联网平台、工业联邦学习（牵头发布工信部行业标准、牵头立项IEEE国际标准）、云物融合具身智能体（四足机器人巡检、人型机器人辅助制造等）"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "可信人工智能： 1. 工业边缘智能技术与安全； 2. 联邦学习隐私保护、安全防护与应用； 3. 多智能体决策系统的隐私与安全架构及应用； 4. 基于区块链技术的分布式机器学习。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1. 2009.02-2009.06 上海贝尔-阿尔卡特朗讯有限公司 研究科学家"
+        ],
+        [
+          "2. 2009.06-2012.04 澳大利亚新南威尔士大学 Post-Doctoral Fellow"
+        ],
+        [
+          "3. 2012.04-2015.06 澳大利亚悉尼大学 Research Fellow"
+        ],
+        [
+          "4. 2015.06-至今 南京理工大学 教授"
+        ],
+        [
+          "5. 2018.11-2019.11 美国普林斯顿大学 Visiting Professor"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. IEEE Fellow 2025"
+        ],
+        [
+          "2. 中国通信学会会士 2025"
+        ],
+        [
+          "3. 中组部国家特聘青年专家 2016"
+        ],
+        [
+          "4. 江苏省双创团队 2019"
+        ],
+        [
+          "5. 江苏省双创个人 2018"
+        ],
+        [
+          "6. 江苏特聘教授 2015"
+        ],
+        [
+          "7. 中国电子学会优秀科技工作者 2022"
+        ],
+        [
+          "8. IEEE信号处理学会最佳论文 2022"
+        ],
+        [
+          "9. 中国电子学会信息论分会最佳报告奖 2014"
+        ],
+        [
+          "10. 中国电子学会信息论分会最佳论文奖 2013"
+        ],
+        [
+          "11. 5GWN最佳论文奖 2017"
+        ],
+        [
+          "12. IEEE Transactions on Communications模范审稿人 2018"
+        ],
+        [
+          "13. IEEE ICCT最佳报告奖 2020"
+        ],
+        [
+          "14. IEEE CPSCom最佳论文奖 2021"
+        ],
+        [
+          "15. 全国大学生“互联网+”产业赛道省二等奖（指导老师） 2022"
+        ],
+        [
+          "16. 中国电子学会3S物联网大赛全国一等奖（指导老师） 2022"
+        ],
+        [
+          "17. 5G绽放杯创新应用大赛典型案例 2022"
+        ],
+        [
+          "18. 自然基金委全国工业互联网创新大赛二等奖 2023"
+        ],
+        [
+          "19. 中国电子学会自然科学奖一等奖 2023"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. IEEE Transactions on Wireless Communications 副编辑"
+        ],
+        [
+          "2. IEEE Communications Letters 副编辑"
+        ],
+        [
+          "3. Wireless Communications and Mobile Computing 特刊客座编辑"
+        ],
+        [
+          "4. IEEE Journal on Selected Areas in Signal Processing 特刊客座编辑"
+        ],
+        [
+          "6. 中国计算机学会(CCF) 杰出会员"
+        ],
+        [
+          "7. 中国电子学会(CIE) 高级会员"
+        ],
+        [
+          "8. 澳大利亚研究委员会项目审稿人(ARC Assessor)"
+        ],
+        [
+          "7. 澳大利亚通信协会(ACoRN)会员"
+        ],
+        [
+          "9. 国际会议International Conference on Internet of Vehicles (IOV) 2014宣传主席(Publicity Co-Chair)"
+        ],
+        [
+          "10. 担任以下国际会议技术委员会成员(TPC Member)"
+        ],
+        [
+          "1) IEEE GlobeCom"
+        ],
+        [
+          "2) IEEE International Conference on Communications (ICC)"
+        ],
+        [
+          "3) IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)"
+        ],
+        [
+          "4) IEEE Vehicular Technology Conference (VTC)"
+        ],
+        [
+          "5) Asia Pacific Conference on Communications (APCC)"
+        ],
+        [
+          "11. 长期担任以下期刊杂志审稿人"
+        ],
+        [
+          "1) IEEE Transactions on Information Theory"
+        ],
+        [
+          "2) IEEE Journal on Selected Areas in Communications"
+        ],
+        [
+          "3) IEEE Transactions on Communications"
+        ],
+        [
+          "4) IEEE Transactions on Wireless Communications"
+        ],
+        [
+          "5) IEEE Transactions on Vehicular Technology"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 工信部国家科技重大专项，面向6G 网络的AI 推理服务关键技术研究，2026-2028、100万、在研、课题负责"
+        ],
+        [
+          "2. 江苏省科技厅产业前瞻，6G智能无线通信关键技术研发、2023-2027、300万、在研、课题负责"
+        ],
+        [
+          "3. 江苏省教育厅未来网络重点项目，工业互联网网络创新应用研究、2021-2023、30万、在研、主持"
+        ],
+        [
+          "4. 工信部创新发展工程，面向典型行业的工业互联网“5G+边缘计算”服务平台、2020-2023、17500万、在研、主持"
+        ],
+        [
+          "5. 自然基金委面上项目，下一代异构蜂窝网络中面向移动边缘计算架构的计算迁移技术研究、2019-2022、75万、在研、主持"
+        ],
+        [
+          "6. 科技部重点研发计划“云计算与大数据”重点专项，人机物融合的云计算架构与平台、2018-2021、108万、结题、课题负责"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "IEEE系列期刊论文："
+        ],
+        [
+          "1. Zeyu Chen, Wen Chen, Jun Li, Qingqing Wu, Ming Ding, Xuefeng Han, Xiumei Deng, and Liwei Wang, “Hierarchical Federated Learning for Social Network with Mobility,” Accepted by IEEE Transactions on Cognitive Communications and Networking, 2025."
+        ],
+        [
+          "2. Weihao Zhu, Long Shi, Kang Wei, Zhen Mei, Zhe Wang, Jiaheng Wang, and Jun Li, “When MoE Meets Blockchain: A Trustworthy Distributed Framework of Large Models,” Accepted by IEEE Network, 2025."
+        ],
+        [
+          "3. Tingting Liu, Kai Lu, Lingyun Jiang, Jia Xu, Jun Li, Feng Shu, and Zhu Han, “User Selection and Antenna Optimization in Intelligent Flexible Position Antenna-assisted Privacy-preserved Vehicular Federated Networks,” Accepted IEEE Transactions on Network Science and Engineering, 2025."
+        ],
+        [
+          "4. Xuefeng Han, Wen Chen, Jun Li, Ming Ding, Qingqing Wu, Kang Wei, Xiumei Deng, Yumeng Shao, and Qiong Wu, “Analysis and Optimization of Wireless Multimodal Federated Learning on Modal Heterogeneity,” Accepted by IEEE Transactions on Machine Learning in Communications and Networking, 2025."
+        ],
+        [
+          "5. Xiumei Deng, Jun Li, Kang Wei, Long Shi, Zehui Xiong, Ming Ding, Wen Chen, Shi Jin, and H. Vincent Poor, “Towards Communication-Efficient Federated Learning via Sparse and Aligned Adaptive Optimization,” Accepted by IEEE Transactions on Signal Processing, 2025."
+        ],
+        [
+          "6. Yan Lin, Mengqi Chen, Yijin Zhang, Jun Li, Feng Shu, and Jiangzhou Wang, “Lightweight Edge Caching in Blockchain-Empowered Vehicular Networks: Architecture, Solutions, and Challenges,” Accepted by IEEE Network, 2025."
+        ],
+        [
+          "7. Ziwei Liu, Wen Chen, Qingqing Wu, Zhendong Li, Qiong Wu, Nan Cheng, and Jun Li, “Beamforming Design and Multi-User Scheduling in Transmissive RIS Enabled Distributed Cooperative ISAC Networks with RSMA,” Accepted by IEEE Transactions on Communications, 2025."
+        ],
+        [
+          "8. Chenhao Xu, Youyang Qu, Ming Ding, Wei Ni, Longxiang Gao, Jun Li, and H. Vincent Poor, “What is the Value of Heuristic Model Selection and Aggregation in Federated Learning?” Accepted by IEEE Network, 2025."
+        ],
+        [
+          "9. Ting Ma, Bo Qian, Jiacheng Chen, Yunting Xu, Haibo Zhou, and Jun Li, “Leveraging Decoupling Multi-Connectivity for Direct Satellite-to-Device Communications in 6G: Architecture, Technologies, and Opportunities,” Accepted by IEEE Communications Magazine, 2025."
+        ],
+        [
+          "10. Weihao Zhu, Long Shi, Kang Wei, Yipeng Zhou, Zhe Wang, Zehui Xiong, and Jun Li, “Randomized DP-DFL: Towards Differentially Private Decentralized Federated Learning via Randomized Model Interaction,” Accepted by IEEE Transactions on Mobile Computing, 2025."
+        ],
+        [
+          "11. Kecheng Fan, Wen Chen, Jun Li, Qingqing Wu, Ming Ding, Xuefeng Han, Kang Wei, and Xiumei Deng, “Mobility in Hierarchical Federated Learning: Resource Allocation and Convergence Analysis,” Accepted by IEEE Transactions on Cognitive Communications and Networking, 2025."
+        ],
+        [
+          "12. Yumeng Shao, Jun Li, Kang Wei, Ming Ding, Feng Shu, and Wen Chen, “Enhancing Antiplagiarism Measures in Blockchain-based Decentralized Federated Learning for Cross-Enterprise Modeling,” Accepted by IEEE Transactions on Industrial Informatics, 2025."
+        ],
+        [
+          "13. Shunfeng Chu, Jun Li, Jianxin Wang, Yiyang Ni, Kang Wei, Wen Chen, and Shi Jin, “Resource Efficient Asynchronous Federated Learning for Digital Twin Empowered IoT Network,” Accepted by IEEE Transactions on Green Communications and Networking, 2025."
+        ],
+        [
+          "14. Shiying Zhang, Jun Li, Long Shi, Ming Ding, Dinh C. Nguyen, Wen Chen, and Zhu Han, “Industrial Metaverse: Enabling Technologies, Open Problems, and Future Trends,” Accepted by IEEE Communications Surveys & Tutorials, 2025."
+        ],
+        [
+          "15. Yafan Yang, Long Shi, Zhe Wang, Jun Li, Taotao Wang, Jiaheng Wang, and Baofeng Ji, “SpectrumBC: A Blockchain-aided Cooperative Spectrum Sensing Framework,” Accepted by IEEE Transactions on Cognitive Communications and Networking, 2025."
+        ],
+        [
+          "16. Yajiao Dai, Jun Li, Zhen Mei, Yiyang Ni, Shi Jin, Zengxiang Li, Sheng Guo, and Wei Xiang, “Semi-Supervised Federated Learning via Dual Contrastive Learning and Soft Labeling for Intelligent Fault Diagnosis,” IEEE Internet of Things Journal, vol. 12, no. 18, pp. 38352-38365, 2025."
+        ],
+        [
+          "17. Chang Ma, Jun Li, Yipeng Zhou, Ming Ding, Yiyang Ni, and Shi Jin, “Differential Privacy for Multi-Modal Federated Learning with Modality Selection,” IEEE Transactions on Information Forensics and Security, vol. 20, pp. 8788-8801, 2025."
+        ],
+        [
+          "18. Jixuan Cui, Jun Li, Zhen Mei, Yiyang Ni, Wen Chen, and Zengxiang Li, “Adversarial Federated Consensus Learning for Surface Defect Classification Under Data Heterogeneity in IIoT,” IEEE Transactions on Instrumentation and Measurement, vol. 74, 2025."
+        ],
+        [
+          "19. Shunfeng Chu, Yiyang Ni, Jun Li, Kang Wei, and Jianxin Wang, “Online Device Scheduling and Model Partition in Hybrid Asynchronous Split Federated Learning,” IEEE Communications Letters, vol. 29, no. 8, pp. 1869-1873, 2025."
+        ],
+        [
+          "20. Chi Lu, Yiyang Ni, Zhe Wang, Xiaoli Shi, Jun Li, and Shi Jin, “Attention-Enhanced Prompt Decision Transformers for UAV-Assisted Communications with AoI,” IEEE Wireless Communications Letters, vol. 14, no. 8, pp. 2576-2580, 2025."
+        ],
+        [
+          "21. Xuefeng Han, Wen Chen, Jun Li, Ming Ding, Qingqing Wu, Kang Wei, Xiumei Deng, and Zhen Mei, “Energy-Efficient Wireless Federated Learning via Doubly Adaptive Quantization,” IEEE Transactions on Cognitive Communications and Networking, vol. 11, no. 4, pp. 2216-2231, 2025."
+        ],
+        [
+          "22. Fei Song, Zhe Wang, Jun Li, Long Shi, Wen Chen, and Shi Jin, “Dynamic Trajectory and Power Control in Ultra-Dense AAV Networks: A Mean-Field Reinforcement Learning Approach,” IEEE Transactions on Wireless Communications, vol. 24, no. 7, pp. 5620-5634, 2025."
+        ],
+        [
+          "23. Yan Lin, Liqin Xiao, Yiyu Tao, Yijin Zhang, Feng Shu, and Jun Li, “Multi-Agent Computing-Energy-Efficiency Optimization in Vehicular Edge Computing: Non-Cooperative Versus Cooperative Solutions,” IEEE Transactions on Wireless Communications, vol. 24, no. 7, pp. 5461-5476, 2025."
+        ],
+        [
+          "24. Yajiao Dai, Jun Li, Zhen Mei, Yiyang Ni, Sheng Guo, and Zengxiang Li, “Self-Supervised Learning for Multimodal Fault Diagnosis with Shapley-Value Weighted Transformers,” IEEE Transactions on Instrumentation and Measurement, vol. 74, 2025."
+        ],
+        [
+          "25. Changxu Ni, Zhe Wang, Yiyang Ni, Jun Li, Long Shi, and Shi Jin, “Fast Adaptive Optimization for AAV-Assisted MEC: A Constrained Decision Transformer Approach,” IEEE Wireless Communications Letters, vol. 14, no. 4, pp. 1084-1088, 2025."
+        ],
+        [
+          "26. Guangji Chen, Jun Li, Qingqing Wu, Meng Hua, Kaitao Meng, and Zhonghao Lyu, “Intelligent Reflecting Surface Aided AirComp: Multi-Timescale Design and Performance Analysis,” IEEE Transactions on Vehicular Technology, vol. 74, no. 4, pp. 6644-6649, 2025."
+        ],
+        [
+          "27. Zhendong Li, Wen Chen, Haoran Qin, Qingqing Wu, Xusheng Zhu, Ziheng Zhang, and Jun Li, “Towards TMA-Based Transmissive RIS Transceiver Enabled Downlink Communication Networks: A Consensus-ADMM Approach,” IEEE Transactions on Communications, vol. 73, no. 4, pp. 2832-2846, 2025."
+        ],
+        [
+          "28. Yuwen Qian, Tianyang Qiu, Chuan Ma, Yiyang Ni, Long Yuan, Xiangwei Zhou, and Jun Li, “On Traffic Prediction with Knowledge-Driven Spatial-Temporal Graph Convolutional Network aided by Selected Attention Mechanism,” IEEE Transactions on Machine Learning in Communications and Networking, vol. 3, pp. 369-380, 2025."
+        ],
+        [
+          "29. Jie Zhang, Jun Li, Zhe Wang, Long Shi, Shi Jin, Wen Chen, and H. Vincent Poor, “Decision Transformers for Wireless Communications: A New Paradigm of Resource Management,” IEEE Wireless Communications Magazine, vol. 32, no. 2, pp. 180-186, 2025."
+        ],
+        [
+          "30. Zhendong Li, Wen Chen, Xusheng Zhu, Qingqing Wu, Gang Ni, Shanshan Zhang, and Jun Li, “Transmissive RIS Transceiver Enabled Multi-Stream Communication Systems: Design, Optimization, and Analysis,” IEEE Internet of Things Journal, vol. 12, no. 5, pp. 5985-6000, 2025."
+        ],
+        [
+          "31. Jinjin Shen, Yan Lin, Yijin Zhang, Weibin Zhang, Feng Shu, and Jun Li, “Content Caching-Assisted Vehicular Edge Computing Using Multi-Agent Graph Attention Reinforcement Learning,” IEEE Transactions on Vehicular Technology, vol. 74, no. 2, pp. 3509-3514, 2025."
+        ],
+        [
+          "32. Weihao Zhu, Long Shi, Jun Li, Bin Cao, Kang Wei, Zhe Wang, and Tao Huang, “Trustworthy Blockchain-Assisted Federated Learning: Decentralized Reputation Management and Performance Optimization,” IEEE Internet of Things Journal, vol. 12, no. 3, pp. 2890-2905, 2025."
+        ],
+        [
+          "33. Zhangjun Ren, Long Shi, Zhe Wang, Jun Li, and Zehui Xiong, “Blockchain Sharding over Wireless Channels: Dynamic Resource Allocation with Sparse Reward,” IEEE Wireless Communications Letters, vol. 14, no. 1, pp. 63-67, 2025."
+        ],
+        [
+          "34. Cheng Wang, Zhen Mei, Jun Li, Kui Cai, and Lingjun Kong, “Piecewise Student’s t-distribution Mixture Model-based Estimation for NAND Flash Memory Channels,” IEEE Signal Processing Letters, vol. 32, pp. 451-455, 2025."
+        ],
+        [
+          "35. Zhendong Li, Wen Chen, Qingqing Wu, Ziwei Liu, Chong He, Xudong Bai, and Jun Li, “Transmissive Reconfigurable Intelligent Surface-Enabled Transceiver Systems: Architecture, Design Issues and Opportunities,” IEEE Vehicular Technology Magazine, vol. 19, no. 4, pp. 44-53, 2024."
+        ],
+        [
+          "36. Guangji Chen, Qingqing Wu, Wen Chen, Yanzhao Hou, Mengnan Jian, Shunqing Zhang, Jun Li, and Lajos Hanzo, “Intelligent Reflecting Surface Aided MIMO Networks: Distributed or Centralized Architecture?” IEEE Transactions on Wireless Communications, vol. 23, no. 12, pp. 18969-18986, 2024."
+        ],
+        [
+          "37. Pengcheng Xia, Jun Li, Long Shi, Bin Cao, Wuzheng Tan, Jian Weng, Yang Liu, and Zhu Han, “A Reputation-aided Lightweight Consensus Service Framework for Multi-chain Metaverse,” IEEE Network, vol. 38, no. 6, pp. 201-210, 2024."
+        ],
+        [
+          "38. Ziyan Yin, Jun Li, Zhe Wang, Yuwen Qian, Yan Lin, Feng Shu, and Wen Chen, “UAV Communication against Intelligent Jamming: A Stackelberg Game Approach with Federated Reinforcement Learning,” IEEE Transactions on Green Communications and Networking, vol. 8, no. 4, pp. 1796-1808, 2024."
+        ],
+        [
+          "39. Xusheng Zhu, Wen Chen, Qingqing Wu, Wen Fang, Chaoying Huang, and Jun Li, “Robust Analysis of Full-Duplex Two-Way Space Shift Keying with RIS Systems,” IEEE Transactions on Communications, vol. 72, no. 11, pp. 7233-7249, 2024."
+        ],
+        [
+          "40. Liwei Wang, Jun Li, Wen Chen, Qingqing Wu, and Ming Ding, “Communication-Efficient Model Aggregation with Layer Divergence Feedback in Federated Learning,” IEEE Communications Letters, vol. 28, no. 10, pp. 2293-2297, 2024."
+        ],
+        [
+          "41. Jun Li, Weiwei Zhang, Kang Wei, Guangji Chen, Long Shi, and Wen Chen, “Deploying Graph Neural Networks in Wireless Networks: A Link Stability Viewpoint,” IEEE Wireless Communications Letters, vol. 13, no. 10, pp. 2757-2761, 2024."
+        ],
+        [
+          "42. Jun Li, Weiwei Zhang, Kang Wei, Guangji Chen, Feng Shu, Wen Chen, and Shi Jin, “Blockchain-Aided Wireless Federated Learning: Resource Allocation and Client Scheduling,” IEEE Internet of Things Journal, vol. 11, no. 21, pp. 34349-34363, 2024."
+        ],
+        [
+          "43. Shanshan Zhang, Wen Chen, Qingqing Wu, Ziwei Liu, Shunqing Zhang, Jun Li, “Fairness Optimization for Intelligent Reflecting Surface Aided Uplink Rate-Splitting Multiple Access,” IEEE Transactions on Communications, vol. 72, no. 10, pp. 6474-6489, 2024."
+        ],
+        [
+          "44. Daniel Mawunyo Doe, Jing Li, Dusit Niyato, Yuqing Hu, Jun Li, Zhen Gao, Xiaoping Zhang, and Zhu Han, “Harnessing Tullock Contests and Signaling Games: A Novel Weight Assignment Strategy for Ethereum 2.0,” IEEE Open Journal of the Communications Society, vol. 5, pp. 5782-5798, 2024."
+        ],
+        [
+          "45. Wen Fang, Wen Chen, Qingqing Wu, Kunlun Wang, Shunqing Zhang, Qingwen Liu, and Jun Li, “Reconfigurable Intelligent Surface Assisted Free Space Optical Information and Power Transfer,” IEEE Internet of Things Journal, vol. 11, no. 18, pp. 30260-30277, 2024."
+        ],
+        [
+          "46. Long Shi, Taotao Wang, Zehui Xiong, Zhe Wang, Yang Liu, and Jun Li, “Blockchain-aided Decentralized Trust Management of Edge Computing: Towards Reliable Off-chain and On-chain Trust,” IEEE Network, vol. 38, no. 5, pp. 182-188, 2024."
+        ],
+        [
+          "47. Ziwei Liu, Wen Chen, Qingqing Wu, Jinhong Yuan, Shanshan Zhang, Zhendong Li, and Jun Li, “Rate-Splitting Multiple Access for Transmissive Reconfigurable Intelligent Surface Transceiver Empowered ISAC Systems,” IEEE Internet of Things Journal, vol. 11, no. 16, pp. 27245-27259, 2024."
+        ],
+        [
+          "48. Yifan Shi, Kang Wei, Li Shen, Jun Li, Xueqian Wang, Bo Yuan, and Song Guo, “Efficient Federated Learning with Enhanced Privacy via Lottery Ticket Pruning in Edge Computing,” IEEE Transactions on Mobile Computing, vol. 23, no. 10, pp. 9946-9958, 2024."
+        ],
+        [
+          "49. Yumeng Shao, Jun Li, Ming Ding, Kang Wei, Chuan Ma, Long Shi, Wen Chen, and Shi Jin, “Design of Anti-Plagiarism Mechanisms in Decentralized Federated Learning,” IEEE Transactions on Services Computing, vol. 17, no. 4, pp. 1465-1479, 2024."
+        ],
+        [
+          "50. Feng Shu, Hangjia He, Rongen Dong, Yeqing Lin, Long Shi, Qiankun Cheng, Jun Li, and Jiangzhou Wang, “Beamforming and Phase Shift Design for HR-IRS-aided Directional Modulation Network with a Malicious Attacker,” IEEE Transactions on Wireless Communications, vol. 23, no. 8, pp. 9016-9032, 2024."
+        ],
+        [
+          "51. Jie Zhang, Zhe Wang, Jun Li, Qingqing Wu, Wen Chen, Feng Shu, Shi Jin, “How Often Channel Estimation is Required for Adaptive IRS Beamforming: A Bilevel Deep Reinforcement Learning Approach,” IEEE Transactions on Wireless Communications, vol. 23, no. 8, pp. 8744-8759, 2024."
+        ],
+        [
+          "52. Xuefeng Han, Jun Li, Wen Chen, Zhen Mei, Kang Wei, Ming Ding, and H. Vincent Poor, “Analysis and Optimization of Wireless Federated Learning with Data Heterogeneity,” IEEE Transactions on Wireless Communications, vol. 23, no. 7, pp. 7728-7744, 2024."
+        ],
+        [
+          "53. Zhen Mei, Kui Cai, Long Shi, Jun Li, Li Chen, and Kees A. Schouhamer Immink, “Deep Transfer Learning-based Detection for Flash Memory Channels,” IEEE Transactions on Communications, vol. 72, no. 6, pp. 3425-3438, 2024."
+        ],
+        [
+          "54. Xusheng Zhu, Wen Chen, Qingqing Wu, Jun Li, Nan Cheng, Fangjiong Chen, and Changle Li, “Performance Analysis of RIS-Aided Double Spatial Scattering Modulation for mmWave MIMO Systems,” IEEE Transactions on Wireless Communications, vol. 23, no. 6, pp. 6139-6155, 2024."
+        ],
+        [
+          "55. Kang Wei, Jun Li, Ming Ding, Chuan Ma, Yo-Seb Jeon, and H. Vincent Poor, “Covert Model Poisoning Against Federated Learning: Algorithm Design and Optimization,” IEEE Transactions on Dependable and Secure Computing, vol. 21, no. 3, pp. 1196-1209, 2024."
+        ],
+        [
+          "56. Shiying Zhang, Jun Li, Long Shi, Ming Ding, Dinh C. Nguyen, Wuzheng Tan, Jian Weng, and Zhu Han, “Federated Learning in Intelligent Transportation Systems: Recent Applications and Open Problems,” IEEE Transactions on Intelligent Transportation Systems, vol. 25, no. 5, pp. 3259-3285, 2024."
+        ],
+        [
+          "57. Yajiao Dai, Zhen Mei, Jun Li, Zengxiang Li, Kang Wei, Ming Ding, Sheng Guo, and Wen Chen, “Clustering-based Contrastive Learning for Fault Diagnosis with Few Labelled Samples,” IEEE Transactions on Instrumentation and Measurement, vol. 73, 2024."
+        ],
+        [
+          "58. Yifan Liu, Bin Duo, Qingqing Wu, Xiaojun Yuan, Jun Li, and Yonghui Li, “Elevation Angle-Dependent 3D Trajectory Design for Aerial RIS-aided Communication,” IEEE Transactions on Intelligent Transportation Systems, vol. 25, no. 3, pp. 2696-2702, 2024."
+        ],
+        [
+          "59. Xusheng Zhu, Wen Chen, Qingqing Wu, Zhendong Li, Jun Li, Shunqing Zhang, and Ming Ding, “Reconfigurable Intelligent Surface Aided Space Shift Keying with Imperfect CSI,” IEEE Internet of Things Journal, vol. 11, no. 7, pp. 11480-11495, 2024."
+        ],
+        [
+          "60. Jixuan Cui, Jun Li, Zhen Mei, Kang Wei, Sha Wei, Ming Ding, Wen Chen, and Song Guo, “Federated Meta-Learning for Few-Shot Fault Diagnosis with Representation Encoding,” IEEE Transactions on Instrumentation and Measurement, vol. 72, 2024."
+        ],
+        [
+          "61. Zhendong Li, Wen Chen, Qingqing Wu, Xusheng Zhu, Haoran Qin, Kunlun Wang, and Jun Li, “Toward Transmissive RIS Transceiver Enabled Uplink Communication Systems: Design and Optimization,” IEEE Internet of Things Journal, vol. 11, no. 4, pp. 6788-6801, 2024."
+        ],
+        [
+          "62. Xusheng Zhu, Wen Chen, Qingqing Wu, Ziwei Liu, Jun Li, “Performance of RIS-Assisted Full-Duplex Space Shift Keying with Imperfect Self-Interference Cancellation,” IEEE Wireless Communications Letters, vol. 13, no. 1, pp. 128-132, 2024."
+        ],
+        [
+          "63. Xusheng Zhu, Wen Chen, Zhendong Li, Qingqing Wu, Ziheng Zhang, Kunlun Wang, and Jun Li, “RIS-Aided Spatial Scattering Modulation for mmWave MIMO Transmissions,” IEEE Transactions on Communications, vol. 71, no. 12, pp. 7378-7392, 2023."
+        ],
+        [
+          "64. Yuchao Chang, Wen Chen, Jun Li, Jianpo Liu, Haoran Wei, Zhendong Wang, and Naofal AlDhahir, “Collaborative Multi-BS Power Management for Dense Radio Access Network using Deep Reinforcement Learning,” IEEE Transactions on Green Communications and Networking, vol. 7, no. 4, pp. 2104-2116, 2023."
+        ],
+        [
+          "65. Yijin Zhang, Aoyu Gong, Lei Deng, Yuan-Hsun Lo, Yan Lin, and Jun Li, “Achieving Maximum Urgency-Dependent Throughput in Random Access,” IEEE Transactions on Communications, vol. 71, no. 11, pp. 6435-6450, 2023."
+        ],
+        [
+          "66. Fengyu Zhao, Wen Chen, Ziwei Liu, Jun Li, and Qingqing Wu, “Deep Reinforcement Learning-Based Intelligent Reflecting Surface Optimization for TDD Multi-User MIMO Systems,” IEEE Wireless Communications Letters, vol. 12, no. 11, pp. 1951-1955, 2023."
+        ],
+        [
+          "67. Yuwen Qian, Chenguang Yang, Zhen Mei, Xiangwei Zhou, Long Shi, and Jun Li, “On Joint Optimization of Trajectory and Phase Shift for IRS-UAV Assisted Covert Communication Systems,” IEEE Transactions on Vehicular Technology, vol. 72, no. 10, pp. 12873-12883, 2023."
+        ],
+        [
+          "68. Chuan Ma, Jun Li, Ming Ding, Bo Liu, Kang Wei, Jian Weng, and H. Vincent Poor, “RDP-GAN: A Rényi-Differential Privacy based Generative Adversarial Network,” IEEE Transactions on Dependable and Secure Computing, vol. 20, no. 6, pp. 4838-4852, 2023."
+        ],
+        [
+          "69. Yu Du, Jun Li, Long Shi, Zhe Wang, Taotao Wang, and Zhu Han, “A Novel Oracle-aided Industrial IoT Blockchain: Architecture, Challenges, and Potential Solutions,” IEEE Network, vol. 37, no. 3, pp. 8-15, 2023."
+        ],
+        [
+          "70. Chuan Ma, Jun Li, Kang Wei, Bo Liu, Ming Ding, Long Yuan, Zhu Han, and H. Vincent Poor, “Trusted AI in Multi-agent Systems: An Overview of Privacy and Security for Distributed Learning,” Proceedings of the IEEE, vol. 111, no. 9, pp. 1097-1131, 2023."
+        ],
+        [
+          "71. Long Shi, Taotao Wang, Jun Li, Shengli Zhang, and Song Guo, “Pooling is not Favorable: Decentralize Mining Power of PoW Blockchain Using Age-of-Work,” IEEE Transactions on Cloud Computing, vol. 11, no. 3, pp. 2756-2769, 2023."
+        ],
+        [
+          "72. Kang Wei, Jun Li, Chuan Ma, Ming Ding, Wen Chen, Jun Wu, Meixia Tao, and H. Vincent Poor, “Personalized Federated Learning with Differential Privacy and Convergence Guarantee,” IEEE Transactions on Information Forensics and Security, vol. 18, pp. 4488-4503, 2023."
+        ],
+        [
+          "73. Tae-Kyoung Kim, Yo-Seb Jeon, Jun Li, Nima Tavangaran, and H. Vincent Poor, “Semi-Data-Aided Channel Estimation for MIMO Systems via Reinforcement Learning,” IEEE Transactions on Wireless Communications, vol. 22, no. 7, pp. 4565-4579, 2023."
+        ],
+        [
+          "74. Aoyu Gong, Yijin Zhang, Lei Deng, Fang Liu, Jun Li and Feng Shu, “Dynamic Optimization of Random Access in Deadline-Constrained Broadcasting,” IEEE Transactions on Network Science and Engineering, vol. 10, no. 4, pp. 2059-2073, 2023."
+        ],
+        [
+          "75. Daniel Mawunyo Doe, Jing Li, Niyato Dusit, Zheng Gao, Jun Li, and Zhu Han, “Promoting the Sustainability of Blockchain in Web 3.0 and the Metaverse through Diversified Incentive Mechanism Design,” IEEE Open Journal of the Computer Society, vol. 4, pp. 171-184, 2023."
+        ],
+        [
+          "76. Yan Lin, Jinming Bao, Yijin Zhang, Jun Li, Feng Shu, and Lajos Hanzo, “Privacy-Preserving Joint Edge Association and Power Optimization for the Internet of Vehicles via Federated Multi-Agent Reinforcement Learning,” IEEE Transactions on Vehicular Technology, vol. 72, no. 6, pp. 8256-8261, 2023."
+        ],
+        [
+          "77. Yu Du, Zhe Wang, Jun Li, Long Shi, Dushantha Nalin K. Jayakody, Quan Chen, Wen Chen, and Zhu Han, “Blockchain-Aided Edge Computing Market: Smart Contract and Consensus Mechanisms,” IEEE Transactions on Mobile Computing, vol. 22, no. 6, pp. 3193-3208, 2023."
+        ],
+        [
+          "78. Xusheng Zhu, Wen Chen, Zhendong Li, Qingqing Wu, and Jun Li, “Quadrature Spatial Scattering Modulation for mmWave Transmission,” IEEE Communications Letters, vol. 27, no. 5, pp. 1462-1466, 2023."
+        ],
+        [
+          "79. Xiumei Deng, Jun Li, Chuan Ma, Kang Wei, Long Shi, Ming Ding, Wen Chen, and H. Vincent Poor, “Blockchain Assisted Federated Learning over Wireless Channels: Dynamic Resource Allocation and Client Scheduling,” IEEE Transactions on Wireless Communications, vol. 22, no. 5, pp. 3537-3553, 2023."
+        ],
+        [
+          "80. Zhendong Li, Wen Chen, Ziheng Zhang, Qingqing Wu, Huanqing Cao, and Jun Li, “Robust Sum-Rate Maximization in Transmissive RMS Transceiver-Enabled SWIPT Networks,” IEEE Internet of Things Journal, vol. 10, no. 8, pp. 7259-7271, 2023."
+        ],
+        [
+          "81. Xin Yuan, Wei Ni, Ming Ding, Kang Wei, Jun Li, and H. Vincent Poor, “Amplitude-Varying Perturbation for Balancing Privacy and Utility in Federated Learning,” IEEE Transactions on Information Forensics and Security, vol. 18, pp. 1884-1897, 2023."
+        ],
+        [
+          "82. Chuan Ma, Long Yuan, Li Han, Ming Ding, Raghav Bhaskar, and Jun Li, “Data Level Privacy Preserving: A Stochastic Perturbation Approach based on Differential Privacy,” IEEE Transactions on Knowledge and Data Engineering, vol. 35, no. 4, pp. 3619-3631, 2023."
+        ],
+        [
+          "83. Dinh C. Nguyen, Ming Ding, Pubudu N. Pathirana, Aruna Seneviratne, Jun Li, and H. Vincent Poor, “Cooperative Task Offloading and Block Mining in Blockchain-based Edge Computing with Multi-agent Deep Reinforcement Learning,” IEEE Transactions on Mobile Computing, vol. 22, no. 4, pp. 2021-2037, 2023. (ESI Highly Cited Paper)"
+        ],
+        [
+          "84. Mingjin Gao, Rujing Shen, Long Shi, Wen Qi, Jun Li, and Yonghui Li, “Task Partitioning and Offloading in DNN-Task Enabled Mobile Edge Computing Networks,” IEEE Transactions on Mobile Computing, vol. 22, no. 4, pp. 2435-2445, 2023. (ESI Highly Cited Paper)"
+        ],
+        [
+          "85. Zhen Mei, Long Shi, Jun Li, “Quantization Design for Resistive Memories with Multiple Reads,” IEEE Communications Letters, vol. 27, no. 3, pp. 822-826, 2023."
+        ],
+        [
+          "86. Ziyan Yin, Zhe Wang, Jun Li, Ming Ding, Wen Chen, and Shi Jin, “Decentralized Federated Reinforcement Learning for User-Centric Dynamic TFDD Control,” IEEE Journal of Selected Topics in Signal Processing, vol. 17, no. 1, pp. 40-53, 2023."
+        ],
+        [
+          "87. Xiumei Deng, Jun Li, Chuan Ma, Kang Wei, Long Shi, Ming Ding, and Wen Chen, “Low-Latency Federated Learning with DNN Partition in Distributed Industrial IoT Networks,” IEEE Journal on Selected Areas in Communications, vol. 41, no. 3, pp. 755-775, 2023."
+        ],
+        [
+          "88. Tingting Liu, Haibo Zhou, Jun Li, Feng Shu, and Zhu Han, “Uplink and Downlink Decoupled 5G/B5G Vehicular Networks: A Federated Learning Assisted Client Selection Method,” IEEE Transactions on Vehicular Technology, vol. 72, no. 2, 2023."
+        ],
+        [
+          "89. Long Shi, Taotao Wang, Zhen Mei, Jun Li, Xiang-Gen Xia, “Revisiting Non-coherent Detection of Differential PSK: A Factor Graph Perspective,” IEEE Communications Letters, vol. 27, no. 2, pp. 701-705, 2023."
+        ],
+        [
+          "90. Weibin Zhang, Liangliang Fang, Xiaofeng Li, Chen Yan, Yao-Jan Wu, and Jun Li, “Distributed Signal Control of Arterial Corridors Using Multi-Agent Deep Reinforcement Learning,” IEEE Transactions on Intelligent Transportation Systems, vol. 24, no. 1, pp. 178-190, 2023."
+        ],
+        [
+          "91. Yuwen Qian, Wei Li, Yan Lin, Long Shi, Xiangwei Zhou, Jun Li, and Feng Shu, “Antenna Coding and Rate Optimization for Covert Wireless Communications,” IEEE Internet of Things Journal, vol. 10, no. 3, pp. 2459-2472, 2023."
+        ],
+        [
+          "92. Kaitao Meng, Qingqing Wu, Shaodan Ma, Wen Chen, Kunlun Wang, and Jun Li, “Throughput Maximization for UAV-enabled Integrated Periodic Sensing and Communication,” IEEE Transactions on Wireless Communications, vol. 22, no. 1, pp. 671-687, 2023. (ESI Highly Cited Paper)"
+        ],
+        [
+          "93. Jihao Fan, Jun Li, Ya Wang, Yonghui Li, Min-Hsiu Hsieh, and Jiangfeng Du, “Partially Concatenated Calderbank-Shor-Steane Codes Achieving the Quantum Gilbert-Varshamov Bound Asymptotically,” IEEE Transactions on Information Theory, vol. 69, no. 1, pp. 262-272, 2023."
+        ],
+        [
+          "94. Sige Liu, Peng Cheng, Zhuo Chen, Kan Yu, Wei Xiang, Jun Li, Branka Vucetic, and Yonghui Li, “A Learning-Based Context-Aware Quality Test System in B5G-Aided Advanced Manufacturing,” IEEE Transactions on Industrial Informatics, vol. 19, no. 2, pp. 1548-1558, 2023."
+        ],
+        [
+          "95. Xin Cheng, Tingting Liu, Feng Shu, Chuan Ma, Jun Li, Jiangzhou Wang, “Providing Location Information at Edge Networks: A Federated Learning-Based Approach,” IEEE Network, vol. 36, no. 5, pp. 114-120, 2022."
+        ],
+        [
+          "96. Zhendong Li, Wen Chen, Huanqing Cao, Hongying Tang, Kunlun Wang, and Jun Li, “Joint Communication and Trajectory Design for Intelligent Reflecting Surface Empowered UAV SWIPT Networks,” IEEE Transactions on Vehicular Technology, vol. 71, no. 12, pp. 12840-12855, 2022."
+        ],
+        [
+          "97. Shunfeng Chu, Jun Li, Jianxin Wang, Zhe Wang, Ming Ding, Yijin Zhang, Yuwen Qian, and Wen Chen, “Federated Learning Over Wireless Channels: Dynamic Resource Allocation and Task Scheduling,” IEEE Transactions on Cognitive Communications and Networking, vol. 8, no. 4, pp. 1910-1924, 2022."
+        ],
+        [
+          "98. Asim Ihsan, Wen Chen, Muhammad Asif, Wali Ullah Khan, and Jun Li, “Energy-Efficient IRS-Aided NOMA Beamforming for 6G Wireless Communications,” IEEE Transactions on Green Communications and Networking, vol. 6, no. 4, pp. 1945-1956, 2022."
+        ],
+        [
+          "99. Ziyan Yin, Yan Lin, Yijin Zhang, Yuwen Qian, Feng Shu, and Jun Li, “Collaborative Multi-Agent Reinforcement Learning Aided Resource Allocation for UAV Anti-Jamming Communication,” IEEE Internet of Things Journal, vol. 9, no. 23, pp. 23995-24008, 2022."
+        ],
+        [
+          "100. Nuoheng Peng, Yan Lin, Yijin Zhang, and Jun Li, “AoI-Aware Joint Spectrum and Power Allocation for Internet of Vehicles: A Trust Region Policy Optimization based Approach,” IEEE Internet of Things Journal, vol. 9, no. 20, pp. 19916-19927, 2022."
+        ],
+        [
+          "101. Feiran You, Wei Ni, Jun Li, Abbas Jamalipour, “New Three-Tier Game-theoretic Approach for Computation Offloading in Multi-Access Edge Computing,” IEEE Transactions on Vehicular Technology, vol. 71, no. 9, pp. 9817-9829, 2022."
+        ],
+        [
+          "102. Jing Li, Tingting Liu, Dusit Niyato, Jun Li, and Zhu Han, “On Sidechain-Assisted Transaction Service Management for Internet of Things: A Random Contract Approach,” IEEE Transactions on Network Science and Engineering, vol. 9, no. 5, pp. 3437-3453, 2022."
+        ],
+        [
+          "103. Chuan Ma, Jun Li, Ming Ding, Long Shi, Taotao Wang, Zhu Han, and H. Vincent Poor, “When Federated Learning Meets Blockchain: A New Distributed Learning Paradigm,” IEEE Computational Intelligence Magazine, vol. 17, no. 3, pp. 26-33, 2022."
+        ],
+        [
+          "104. Kang Wei, Jun Li, Ming Ding, Chuan Ma, Hang Su, Bo Zhang, and H. Vincent Poor, “User-Level Privacy-Preserving Federated Learning: Analysis and Performance Optimization,” IEEE Transactions on Mobile Computing, vol. 21, no. 9, pp. 3388-3401, 2022. (ESI Highly Cited Paper)"
+        ],
+        [
+          "105. Qingqing Wu, Xiaobo Zhou, Wen Chen, Jun Li, and Xiuyin Zhang, “IRS-Aided WPCNs: A New Optimization Framework for Dynamic IRS Beamforming,” IEEE Transactions on Wireless Communications, vol. 21, no. 7, pp. 4725-4739, 2022."
+        ],
+        [
+          "106. Xin Cheng, Chuang Ma, Jun Li, Haiwei Song, Feng Shu, and Jiangzhou Wang, “Federated Learning-Based Localization with Heterogeneous Fingerprint Database,” IEEE Wireless Communications Letters, vol. 11, no. 7, pp. 1364-1368, 2022."
+        ],
+        [
+          "107. Yuwen Qian, Kexin Sheng, Chuan Ma, Jun Li, Ming Ding, and Mahbub Hassan, “Path Planning for the Dynamic UAV-Aided Wireless Systems using Monte Carlo Tree Search,” IEEE Transactions on Vehicular Technology, vol. 71, no. 6, pp. 6716-6721, 2022."
+        ],
+        [
+          "108. Mingjin Gao, Rujing Shen, Jun Li, Shihao Yan, Yonghui Li, Jinglin Shi, Zhu Han, and Li Zhuo, “Computation Offloading with Instantaneous Load Billing for Mobile Edge Computing,” IEEE Transactions on Services Computing, vol. 15, no. 3, pp. 1473-1485, 2022."
+        ],
+        [
+          "109. Zhendong Li, Wen Chen, Qingqing Wu, Kunlun Wang, and Jun Li, “Joint Beamforming Design and Power Splitting Optimization in IRS-Assisted SWIPT NOMA Networks,” IEEE Transactions on Wireless Communications, vol. 21, no. 3, pp. 2019-2033, 2022. (ESI Highly Cited Paper)"
+        ],
+        [
+          "110. Ping Yang, Octavia A. Dobre, Ming Xiao, Marco Di Renzo, Jun Li, Tony Q. S. Quek, and Zhu Han, “Introduction to the Issue on Distributed Machine Learning for Wireless Communication,” IEEE Journal of Selected Topics in Signal Processing, vol. 16, no. 3, pp. 320-325, 2022."
+        ],
+        [
+          "111. Liangxin Qian, Ping Yang, Ming Xiao, Octavia A. Dobre, Marco Di Renzo, Jun Li, Zhu Han, Qin Yi, and Jiarong Zhao, “Distributed Learning for Wireless Communications: Methods, Applications and Challenges,” IEEE Journal of Selected Topics in Signal Processing, vol. 16, no. 3, pp. 326-342, 2022."
+        ],
+        [
+          "112. Jie Zhang, Jun Li, Yijin Zhang, Qingqing Wu, Xiongwei Wu, Feng Shu, Shi Jin, and Wen Chen, “Collaborative Intelligent Reflecting Surface Networks with Multi-Agent Reinforcement Learning,” IEEE Journal of Selected Topics in Signal Processing, vol. 16, no. 3, pp. 532-545, 2022."
+        ],
+        [
+          "113. Xiumei Deng, Jun Li, Long Shi, Zhiqiang Wei, Xiaobo Zhou, and Jinhong Yuan, “Wireless Powered Mobile Edge Computing: Dynamic Resource Allocation and Throughput Maximization,” IEEE Transactions on Mobile Computing, vol. 21, no. 6, pp. 2271-2288, 2022."
+        ],
+        [
+          "114. Zhendong Li, Wen Chen, Qingqing Wu, Huanqing Cao, Kunlun Wang, and Jun Li, “Robust Beamforming Design and Time Allocation for IRS-assisted Wireless Powered Communication Networks,” IEEE Transactions on Communications, vol. 70, no. 4, pp. 2838-2852, 2022."
+        ],
+        [
+          "115. Yan Lin, Yijin Zhang, Jun Li, Feng Shu, and Chunguo Li, “Popularity-Aware Online Task Offloading for Heterogeneous Vehicular Edge Computing Using Contextual Clustering of Bandits,” IEEE Internet of Things Journal, vol. 9, no. 7, pp. 5422-5433, 2022."
+        ],
+        [
+          "116. Long Shi, Kui Cai, Wentu Song, Zhe Wang, and Jun Li, “Asymmetric Decentralized Caching with Coded Prefetching Under Nonuniform Requests,” IEEE Systems Journal, vol. 16, no. 1, pp. 197-208, 2022."
+        ],
+        [
+          "117. Jun Li, Yumeng Shao, Kang Wei, Ming Ding, Chuan Ma, Long Shi, Zhu Han, and H. Vincent Poor, “Blockchain Assisted Decentralized Federated Learning (BLADE-FL): Performance Analysis and Resource Allocation,” IEEE Transactions on Parallel and Distributed Systems, vol. 33, no. 10, pp. 2401-2415, 2022. (ESI Highly Cited Paper)"
+        ],
+        [
+          "118. Kunlun Wang, Wen Chen, Jun Li, Yang Yang, and Lajos Hanzo, “Joint Task Offloading and Caching for Massive MIMO-Aided Multi-Tier Computing Networks,” IEEE Transactions on Communications, vol. 70, no. 3, pp.1820-1833, 2022."
+        ],
+        [
+          "119. Xuehui Wang, Feng Shu, Weiping Shi, Xiaopeng Liang, Rongen Dong, Jun Li, and Jiangzhou Wang, “Beamforming Design for IRS-aided Decode-and-Forward Relay Wireless Network,” IEEE Transactions on Green Communications and Networking, vol. 6, no. 1, pp.198-207, 2022."
+        ],
+        [
+          "120. Yu Du, Jun Li, Long Shi, Tingting Liu, Feng Shu, and Zhu Han, “Two-Tier Matching Game in Small Cell Networks for Mobile Edge Computing,” IEEE Transactions on Services Computing, vol. 15, no. 1, pp. 254-265, 2022."
+        ],
+        [
+          "121. Kang Wei, Jun Li, Chuan Ma, Ming Ding, Cailian Chen, Shi Jin, Zhu Han, and H. Vincent Poor, “Low-Latency Federated Learning over Wireless Channels with Differential Privacy,” IEEE Journal on Selected Areas in Communications, vol. 40, no. 1, pp. 290-307, 2022."
+        ],
+        [
+          "122. Dinh C. Nguyen, Ming Ding, Pubudu N. Pathirana, Aruna Seneviratne, Jun Li, Dusit Niyato, and H. Vincent Poor, “Federated Learning for Industrial Internet of Things in Future Industries,” IEEE Wireless Communications Magazine, vol. 28, no. 6, pp. 192-199, 2021."
+        ],
+        [
+          "123. Dinh C. Nguyen, Ming Ding, Pubudu N. Pathirana, Aruna Seneviratne, Jun Li, Dusit Niyato, Octavia Dobre, and H. Vincent Poor, “6G Internet of Things: A Comprehensive Survey,” IEEE Internet of Things Journal, vol. 9, no. 1, pp. 359-383, 2021. (ESI Highly Cited Paper)"
+        ],
+        [
+          "124. Feng Shu, Jiayu Li, Yin Teng, Mengxing Huang, Weiping Shi, Jun Li, Yongpeng Wu, and Jiangzhou Wang, “Enhanced Secrecy Rate Maximization for Directional Modulation Networks via IRS,” IEEE Transactions on Communications, vol. 69, no. 12, pp. 8388-8401, 2021."
+        ],
+        [
+          "125. Mingjin Gao, Rujing Shen, Shihao Yan, Jun Li, Haibing Guan, Yonghui Li, Jinglin Shi, and Zhu Han, “Heterogeneous Computational Resource Allocation for C-RAN: A Contract-Theoretic Approach,” IEEE Transactions on Services Computing, vol. 14, no. 6, pp. 2026-2040, 2021."
+        ],
+        [
+          "126. Chuan Ma, Jun Li, Ming Ding, Kang Wei, Wen Chen, and H. Vincent Poor, “Federated Learning with Unreliable Clients: Performance Analysis and Mechanism Design,” IEEE Internet of Things Journal, vol. 8, no. 24, pp. 17308-17319, 2021."
+        ],
+        [
+          "127. Deyou Zhang, Ang Li, Chandan Pradhan, Jun Li, Branka Vucetic, and Yonghui Li, “Training Beam Sequence Design for Multiuser Millimeter Wave Tracking Systems,” IEEE Transactions on Communications, vol. 69, no. 10, pp. 6939-6955, 2021."
+        ],
+        [
+          "128. Xiaobo Zhou, Shihao Yan, Feng Shu, Riqing Chen, and Jun Li, “UAV-Enabled Covert Wireless Data Collection,” IEEE Journal on Selected Areas in Communications, vol. 39, no. 11, pp. 3348-3362, 2021."
+        ],
+        [
+          "129. Tingting Liu, Jun Li, Feng Shu, Haibing Guan, Yongpeng Wu, and Zhu Han, “Incentive Mechanism Design for Two-Layer Wireless Edge Caching Networks Using Contract Theory,” IEEE Transactions on Services Computing, vol. 14, no. 5, pp. 1426-1438, 2021."
+        ],
+        [
+          "130. Xiongwei Wu, Xiuhua Li, Jun Li, P. C. Ching, Victor C. M. Leung, and H. Vincent Poor, “Caching Transient Content for IoT Sensing: Multi-Agent Soft Actor-Critic,” IEEE Transactions on Communications, vol. 69, no. 9, pp. 5886-5901, 2021."
+        ],
+        [
+          "131. Sina Shaham, Ming Ding, Bo Liu, Shuping Dang, Zihuai Lin, and Jun Li, “Privacy Preservation in Location-Based Services: A Novel Metric and Attack Model,” IEEE Transactions on Mobile Computing, vol. 20, no. 10, pp. 3006-3019, 2021."
+        ],
+        [
+          "132. Dinh C. Nguyen, Ming Ding, Pubudu N. Pathirana, Aruna Seneviratne, Jun Li, and H. Vincent Poor, “Federated Learning for Internet of Things: A Comprehensive Survey,” IEEE Communications Surveys & Tutorials, vol. 23, no. 3, pp. 1622-1658, 2021. (ESI Highly Cited Paper)"
+        ],
+        [
+          "133. Deyou Zhang, Jun Zhao, Ang Li, Jun Li, Branka Vucetic, and Yonghui Li, “Mobile User Trajectory Tracking for IRS Enabled Wireless Networks,” IEEE Transactions on Vehicular Technology, vol. 70, no. 8, pp. 8331-8336, 2021."
+        ],
+        [
+          "134. Xiongwei Wu, Jun Li, Ming Xiao, Pak-Chung Ching, and H. Vincent Poor, “Multi-Agent Reinforcement Learning for Cooperative Coded Caching via Homotopy Optimization,” IEEE Transactions on Wireless Communications, vol. 20, no. 8, pp. 5258-5272, 2021."
+        ],
+        [
+          "135. Tharindu Dilshan P. Perera, Stefan Panic, Dushantha Nalin K. Jayakody, Muthu Chidambaranathan, and Jun Li, “A WPT-enabled UAV-assisted Condition Monitoring Scheme for Wireless Sensor Networks,” IEEE Transactions on Intelligent Transportation Systems, vol. 22, no. 8, pp. 5112-5126, 2021."
+        ],
+        [
+          "136. Dinh C. Nguyen, Ming Ding, Quoc-Viet Pham, Pubudu N. Pathirana, Long Bao Le, Aruna Seneviratne, Jun Li, Dusit Niyato, and H. Vincent Poor, “Federated Learning Meets Blockchain in Edge Computing: Opportunities and Challenges,” IEEE Internet of Things Journal, vol. 8, no. 16, pp. 12806-12825, 2021. (ESI Highly Cited Paper)"
+        ],
+        [
+          "137. Sina Shaham, Ming Ding, Bo Liu, Shuping Dang, Zihuai Lin, and Jun Li, “Privacy Preserving Location Data Publishing: A Machine Learning Approach,” IEEE Transactions on Knowledge and Data Engineering, vol. 33, no. 9, pp. 3270-3283, 2021."
+        ],
+        [
+          "138. Jihao Fan, Jun Li, Jianxin Wang, Zhihui Wei, and Min-Hsiu Hsieh, “Asymmetric Quantum Concatenated and Tensor Product Codes with Large Z-Distances,” IEEE Transactions on Communications, vol. 69, no. 6, pp. 3871-3983, 2021."
+        ],
+        [
+          "139. Jing Li, Tingting Liu, Dusit Niyato, Ping Wang, Jun Li, and Zhu Han, “Contract-Theoretic Pricing for Security Deposits in Sharded Blockchain with Internet of Things (IoT),” IEEE Internet of Things Journal, vol. 8, no. 12, pp. 10052-10070, 2021."
+        ],
+        [
+          "140. Maryam Cheraghy, Wen Chen, Hongying Tang, Qingqing Wu, and Jun Li, “Joint Rate and Fairness Improvement Based on Adaptive Weighted Graph Matrix for Uplink SCMA with Randomly Distributed Users,” IEEE Transactions on Communications, vol. 69, no. 5, pp. 3106-3118, 2021."
+        ],
+        [
+          "141. Kunlun Wang, Yong Zhou, Jun Li, Long Shi, Wen Chen, and Lajos Hanzo, “Energy-Efficient Task Offloading in Massive MIMO-Aided Multi-Pair Fog-Computing,” IEEE Transactions on Communications, vol. 69, no. 4, pp. 2123-2137, 2021."
+        ],
+        [
+          "142. Yo-Seb Jeon, Mohammad Mohammadi Amiri, Jun Li, and H. Vincent Poor, “A Compressive Sensing Approach for Federated Learning over Massive MIMO Communication Systems,” IEEE Transactions on Wireless Communications, vol. 20, no. 3, pp. 1990-2004, 2021."
+        ],
+        [
+          "143. Dinh C. Nguyen, Peng Cheng, Ming Ding, David Lopez-Perez, Pubudu N. Pathirana, Jun Li, Aruna Seneviratne, Yonghui Li, H. Vincent Poor, “Enabling AI in Future Wireless Networks: A Data Life Cycle Perspective,” IEEE Communications Surveys & Tutorials, vol. 3, no. 1, pp. 593-595, 2021."
+        ],
+        [
+          "144. Long Shi, Kui Cai, Tao Yang, Taotao Wang, and Jun Li, “Linear Network Coded Wireless Caching in Cloud Radio Access Network,” IEEE Transactions on Communications, vol 69, no. 2, pp. 701-715, 2021."
+        ],
+        [
+          "145. Teng Liang, Yan Lin, Long Shi, Jun Li, Yijin Zhang, Yuwen Qian, “Distributed Vehicle Tracking in Wireless Sensor Network: A Fully Decentralized Multi-Agent Reinforcement Learning Approach,” IEEE Sensors Letters, vol. 15, no. 1, pp. 1-4, 2021."
+        ],
+        [
+          "146. Yan Lin, Zhengming Zhang, Yongming Huang, Jun Li, Feng Shu, and Lajos Hanzo, “Heterogeneous User-Centric Cluster Migration Design for Vehicular Networks: The Connectivity versus Handover Rate Trade-Off,” IEEE Transactions on Vehicular Technology, vol. 69, no. 12, pp. 16027-16043, 2020."
+        ],
+        [
+          "147. Chandan Pradhan, Ang Li, Lingyang Song, Jun Li, Branka Vucetic, and Yonghui Li, “Reconfigurable Intelligent Surface (RIS)-Enhanced Two-Way OFDM Communications,” IEEE Transactions on Vehicular Technology, vol. 69, no. 12, pp. 16270-16275, 2020."
+        ],
+        [
+          "148. Yuwen Qian, Long Shi, Jun Li, Zhe Wang, Haibing Guan, Feng Shu, and H. Vincent Poor, “A Workflow-Aided Internet of Things Paradigm with Intelligent Edge Computing,” IEEE Network, vol. 34, no. 6, pp. 92-99, 2020."
+        ],
+        [
+          "149. Kunlun Wang, Jun Li, Yang Yang, Wen Chen, and Lajos Hanzo, “Content-Centric Heterogeneous Fog Networks Relying on Energy Efficiency Optimization,” IEEE Transactions on Vehicular Technology, vol. 69, no. 11, pp. 13579-13592, 2020."
+        ],
+        [
+          "150. Kang Wei, Jun Li, Ming Ding, Chuan Ma, Howard H. Yang, Farokhi Farhad, Shi Jin, Tony Q. S. Quek, and H. Vincent Poor, “Federated Learning with Differential Privacy: Algorithms and Performance Analysis,” IEEE Transactions on Information Forensics and Security, vol. 15, pp. 3454-3469, 2020. (ESI Highly Cited Paper，IEEE信号处理学会最佳论文)"
+        ],
+        [
+          "151. Fei Song, Jun Li, Chuan Ma, Yijin Zhang, Long Shi, and Dushantha Nalin K. Jayakody, “Dynamic Virtual Resource Allocation for 5G and Beyond Network Slicing,” IEEE Open Journal of Vehicular Technology, vol. 1, no. 1, pp. 215-226, 2020. (Invited Paper)"
+        ],
+        [
+          "152. Yuwen Qian, Liuqiang Shi, Long Shi, Kui Cai, Jun Li, and Feng Shu, “Cache-Enabled Power Line Communication Networks in Smart Grid: Caching Node Selection and Backhaul Energy Optimization,” IEEE Transactions on Green Communications and Networking, vol. 4, no. 2, pp. 606-615, 2020."
+        ],
+        [
+          "153. Jun Li, Zhichao Xing, Weibin Zhang, Yan Lin, and Feng Shu, “Vehicle Tracking in Wireless Sensor Networks via Deep Reinforcement Learning,” IEEE Sensor Letters, vol. 4, no. 3, pp. 1-4, 2020."
+        ],
+        [
+          "154. Linqing Gui, Yang Zhou, Feng Shu, Haibo Zhou, Xiaobo Zhou, Jun Li, Jiangzhou Wang, “Robust Directional Modulation Design for Secrecy Rate Maximization in Multi-User Networks,” IEEE Systems Journal, vol. 14, no. 3, pp. 3150-3160, 2020."
+        ],
+        [
+          "155. Chuan Ma, Jun Li, Ming Ding, Howard H. Yang, Feng Shu, Tony Q. S. Quek, and H. Vincent Poor, “On Safeguarding Privacy and Security in the Framework of Federated Learning,” IEEE Network, vol. 34, no. 4, pp. 242-248, 2020."
+        ],
+        [
+          "156. Bing Lin, Yinhao Huang, Jianshan Zhang, Junqin Hu, Xing Chen, and Jun Li, “Cost-Driven Offloading for DNN-based Applications over Cloud, Edge and End Devices,” IEEE Transactions on Industrial Informatics, vol. 16, no. 8, pp. 5456-5466, 2020."
+        ],
+        [
+          "157. Qian Liu, Long Shi, Linlin Sun, Jun Li, Ming Ding, and Feng Shu, “Path Planning for UAV-Mounted Mobile Edge Computing with Deep Reinforcement Learning,” IEEE Transactions on Vehicular Technology, vol. 69, no. 5, pp. 5723-5728, 2020."
+        ],
+        [
+          "158. Tingting Liu, Jun Li, Feng Shu, Zhu Han, “Optimal Task Allocation in Vehicular Fog Networks Requiring URLLC: An Energy-Aware Perspective,” IEEE Transactions on Network Science and Engineering, vol. 7, no. 3, pp. 1879-1890, 2020."
+        ],
+        [
+          "159. Cheng Wang, Jun Li, Lingjun Kong, Feng Shu, and Francis C. M. Lau, “Adaptive 2D Scheduling based Nonbinary Majority-logic Decoding for NAND Flash Memory,” IEEE Transactions on Circuits and Systems, vol. 67, no. 7, pp. 1349-1353, 2020."
+        ],
+        [
+          "160. Yuwen Qian, Long Shi, Jun Li, Xiangwei Zhou, Feng Shu, and Jiangzhou Wang, “An Edge-Computing Paradigm for Internet of Things over Power Line Communication Networks,” IEEE Network, vol. 34, no. 2, pp. 262-269, 2020."
+        ],
+        [
+          "161. Yuwen Qian, Shi Li, Long Shi, Jun Li, Feng Shu, Dushantha Nalin K. Jayakody, and Jinhong Yuan, “Cache-Enabled MIMO Power Line Communications with Precoding Design in Smart Grid,” IEEE Transactions on Green Communications and Networking, vol. 4, no. 1, pp. 315-325, 2020."
+        ],
+        [
+          "162. Jinsong Hu, Shihao Yan, Xiangyun Zhou, Feng Shu, and Jun Li, “Covert Wireless Communications with Channel Inversion Power Control in Rayleigh Fading,” IEEE Transactions on Vehicular Technology, vol. 68, no. 12, pp. 12135-12149, 2019."
+        ],
+        [
+          "163. Linqing Gui, Feifei Bao, Xiaobo Zhou, Chunhua Yu, Feng Shu, and Jun Li, “Energy-Efficient Wireless Powered Secure Transmission with Cooperative Jamming for Public Transportation,” IEEE Transactions on Green Communications and Networking, vol. 3, no. 4, pp. 876-885, 2019."
+        ],
+        [
+          "164. Yijin Zhang, Aoyu Gong, Yuan-Hsun Lo, Jun Li, Feng Shu, and Wing Shing Wong, “Generalized p-Persistent CSMA for Asynchronous Multiple-Packet Reception,” IEEE Transactions on Communications, vol. 67, no. 10, pp. 6966-6979, 2019."
+        ],
+        [
+          "165. Pingyang Wu, Jun Li, Long Shi, Ming Ding, Kui Cai, and Fuli Yang, “Dynamic Content Update for Wireless Edge Caching via Deep Reinforcement Learning,” IEEE Communications Letters, vol. 23, no. 10, pp. 1773-1777, 2019."
+        ],
+        [
+          "166. Akash Gupta, Nikhil Sharma, Parul Garg, Dushantha Nalin K. Jayakody, Chursin Yury Aleksandrovich, and Jun Li, “Asymmetric Satellite-Underwater Visible Light Communication System for Oceanic Monitoring,” IEEE Access, vol. 7, no. 1, pp. 133342-133350, 2019."
+        ],
+        [
+          "167. Xiaobo Zhou, Shihao Yan, Jinsong Hu, Jiande Sun, Jun Li, and Feng Shu, “Joint Optimization of a UAV's Trajectory and Transmit Power for Covert Communications,” IEEE Transactions on Signal Processing, vol. 67, no. 16, pp. 4276-4290, 2019."
+        ],
+        [
+          "168. Fei Song, Jun Li, Ming Ding, Long Shi, Feng Shu, Meixia Tao, Wen Chen, Vincent Poor, “Probabilistic Caching for Small-Cell Networks with Terrestrial and Aerial Users,” IEEE Transactions on Vehicular Technology, vol. 68, no. 9, pp. 9162-9177, 2019."
+        ],
+        [
+          "169. Linqiong Jia, Feng Shu, Ming Chen, Weibin Zhang, Jun Li, Jiangzhou Wang, “Joint Constellation-Labeling Optimization for VLC-CSK Systems,” IEEE Wireless Communications Letters, vol. 8, no. 4, pp. 1280-1284, 2019."
+        ],
+        [
+          "170. Yuwen Qian, Feifei Wang, Jun Li, Long Shi, Kui Cai, and Feng Shu, “User Association and Path Planning for UAV-Aided Mobile Edge Computing with Energy Restriction,” IEEE Wireless Communications Letters, vol. 8, no. 5, pp. 1312-1315, 2019."
+        ],
+        [
+          "171. Yijin Zhang, Yuan-Hsun Lo, Feng Shu, and Jun Li, “Achieving Maximum Reliability in Deadline-Constrained Random Access with Multiple-Packet Reception,” IEEE Transactions on Vehicular Technology, vol. 68, no. 6, pp. 5997-6008, 2019."
+        ],
+        [
+          "172. Jin Wang, Hai Yu, Feng Shu, Jinhui Lu, Riqing Chen, Jun Li, and Dushantha Nalin K. Jayakody, “Sum-MSE Gain of DFT-Based Channel Estimator over Frequency-Domain LS One in Full-Duplex OFDM Systems,” IEEE Systems Journal, vol. 13, no. 2, pp. 1231-1240, 2019."
+        ],
+        [
+          "173. Feng Shu, Xiaoyu Liu, Guiyang Xia, Tingzhen Xu, Jun Li, and Jiangzhou Wang, “High-Performance Power Allocation Strategies for Secure Spatial Modulation,” IEEE Transactions on Vehicular Technology, vol. 68, no. 5, pp. 5164-5168, 2019."
+        ],
+        [
+          "174. Xiaobo Zhou, Qingqing Wu, Shihao Yan, Feng Shu, and Jun Li, “UAV-Enabled Secure Communications: Joint Trajectory and Transmit Power Optimization,” IEEE Transactions on Vehicular Technology, vol. 68, no. 4, pp. 4069-4073, 2019. (ESI Highly Cited Paper)"
+        ],
+        [
+          "175. Yijin Zhang, Fengyu Guan, Yuan-Hsun Lo, Feng Shu, and Jun Li, “Optimal Multichannel Slotted ALOHA for Deadline-Constrained Unicast Systems,” IEEE Systems Journal, vol. 13, no. 2, 2019."
+        ],
+        [
+          "176. Kang Wei, Jun Li, Lingjun Kong, Feng Shu, and Francis C.M. Lau, “Page-Based Dynamic Partitioning Scheduling for LDPC Decoding in MLC NAND Flash Memory,” IEEE Transactions on Circuits and Systems, vol. 66, no. 12, pp. 2082-2086, 2019."
+        ],
+        [
+          "177. Yajun Wang, Renjie Zhang, Jun Li, and Feng Shu, “PAPR Reduction Based on Parallel Tabu Search for Tone Reservation in OFDM Systems,” IEEE Wireless Communications Letters, vol. 8, no. 2, pp. 576-579, 2019."
+        ],
+        [
+          "178. Jun Li, Shunfeng Chu, Feng Shu, Jun Wu, and Dushantha Nalin K. Jayakody, “Contract-Based Small-Cell Caching for Data Disseminations in Ultra-Dense Cellular Networks,” IEEE Transactions on Mobile Computing, vol. 18, no. 5, pp. 1042-1053, 2019."
+        ],
+        [
+          "179. Xiaobo Zhou, Jun Li, Feng Shu, Qingqing Wu, Yongpeng Wu, Wen Chen, Lajos Hanzo, “Secure SWIPT for Directional Modulation-Aided AF Relaying Networks,” IEEE Journal on Selected Areas in Communications, vol. 37, no. 2, pp. 253-268, 2019."
+        ],
+        [
+          "180. Yuwen Qian, Jiahui Yan, Haibing Guan, Jun Li, Xiangwei Zhou, Shengjie Guo, and Dushantha Nalin K. Jayakody, “Design of Hybrid Wireless and Power Line Sensor Networks with Dual-Interface Relay in IoT,” IEEE Internet of Things Journal, vol. 6, no. 1, pp. 239-249, 2019."
+        ],
+        [
+          "181. Jun Li, Miao Liu, Jinhui Lu, Feng Shu, Yijin Zhang, Siavash Bayat, and Dushantha Nalin K. Jayakody, “On Social-Aware Content Caching for D2D-Enabled Cellular Networks with Matching Theory,” IEEE Internet of Things Journal, vol. 6, no. 1, pp. 297-310, 2019."
+        ],
+        [
+          "182. Yuwen Qian, Xiangwei Zhou, Jun Li, Feng Shu, and Dushantha Nalin K. Jayakody, “A Novel Precoding and Impulsive Noise Mitigation Scheme for MIMO Power Line Communication Systems,” IEEE Systems Journal, vol. 13, no. 1, pp. 6-17, 2019."
+        ],
+        [
+          "183. Yuwen Qian, Xiangwei Zhou, Jun Li, Feixiang Zhang, Long Shi, and Feng Shu, “Design and Performance Analysis of Power Line Communication Networks under Impulsive Noise in Smart Home,” IEEE Access, vol. 6, no. 1, pp. 71368-71377, 2018."
+        ],
+        [
+          "184. Khurram Shahzad, Xiangyun Zhou, Shihao Yan, Jinsong Hu, Feng Shu, and Jun Li, “Achieving Covert Wireless Communications Using a Full-Duplex Receiver,” IEEE Transactions on Wireless Communications, vol. 17, no. 12, pp. 8517-8530, 2018."
+        ],
+        [
+          "185. Fan Wei, Wen Chen, Yongpeng Wu, Jun Li, and Yuan Luo, “Toward 5G Wireless Interface Technology: Enabling Nonorthogonal Multiple Access in the Sparse Code Domain,” IEEE Vehicular Technology Magazine, vol. 13, no. 4, pp. 18-27, 2018."
+        ],
+        [
+          "186. Jinsong Hu, Shihao Yan, Xiangyun Zhou, Feng Shu, Jun Li, and Jiangzhou Wang, “Covert Communication Achieved by a Greedy Relay in Wireless Networks,” IEEE Transactions on Wireless Communications, vol. 17, no. 7, pp. 4766-4779, 2018."
+        ],
+        [
+          "187. Feng Shu, Wei Zhu, Xiangwei Zhou, Jun Li, and Jinhui Lu, “Robust Secure Transmission of Using Main-Lobe-Integration-Based Leakage Beamforming in Directional Modulation MU-MIMO Systems,” IEEE Systems Journal, vol. 12, no. 4, pp.3775-3785, 2018."
+        ],
+        [
+          "188. Chuan Ma, Ming Ding, David López-Pérez, Zihuai Lin, Jun Li, and Guoqiang Mao, “Performance Analysis of the Idle Mode Capability in a Dense Heterogeneous Cellular Network,” IEEE Transactions on Communications, vol. 66, no. 9, pp. 3959-3973, 2018."
+        ],
+        [
+          "189. Feng Shu, Shuping Yang, Jinhui Lu, and Jun Li, “On Impact of Earth Constraint on TDOA-Based Localization Performance in Passive Multisatellite Localization Systems,” IEEE Systems Journal, vol. 12, no. 4, pp. 3861-3864, 2018."
+        ],
+        [
+          "190. Yuwen Qian, Jun Li, Yijin Zhang, Feng Shu, and Dushantha Nalin K. Jayakody, “Performance Analysis of an Opportunistic Relaying Power Line Communication Systems,” IEEE Systems Journal, vol. 12, no. 4, pp. 3865-3868, 2018."
+        ],
+        [
+          "191. Simin Wan, Feng Shu, Jinhui Lu, Guan Gui, Jun Wang, Guiyang Xia, Yijin Zhang, Jun Li, Jiangzhou Wang, “Power Allocation Strategy of Maximizing Secrecy Rate for Secure Directional Modulation Networks,” IEEE Access, vol. 5, no. 1, pp. 38794-38801, 2018."
+        ],
+        [
+          "192. Navuday Sharma, Maurizio Magarini, Dushantha Nalin K. Jayakody, Vishal Sharma, and Jun Li, “On-Demand Ultra-Dense Cloud Drone Networks: Opportunities, Challenges and Benefits,” IEEE Communications Magazine, vol. 56, no. 8, pp. 85-91, 2018."
+        ],
+        [
+          "193. Feng Shu, Xiaomin Wu, Jinsong Hu, Jun Li, Riqing Chen, and Jiangzhou Wang, “Secure and Precise Wireless Transmission for Random-Subcarrier-Selection-based Directional Modulation Transmit Antenna Array,” IEEE Journal on Selected Areas in Communications, vol. 36, no. 4, pp. 890-904, 2018."
+        ],
+        [
+          "194. Mingjin Gao, Jun Li, Dushantha Nalin K. Jayakody, He Chen, Yonghui Li, and Jinglin Shi, “A Super Base Station Architecture for Future Ultra-Dense Cellular Networks: Toward Low Latency and High Energy Efficiency,” IEEE Communications Magazine, vol. 56, no. 6, pp. 35-41, 2018."
+        ],
+        [
+          "195. Feng Shu, Yaolu Qin, Tingting Liu, Linqing Gui, Yijin Zhang, Jun Li, and Zhu Han, “Low-Complexity and High-Resolution DOA Estimation for Hybrid Analog and Digital Massive MIMO Receive Array,” IEEE Transactions on Communications, vol. 66, no. 6, pp. 2487-2501, 2018. (ESI Highly Cited Paper)"
+        ],
+        [
+          "196. Tingting Liu, Jun Li, Feng Shu, Haibing Guan, Shihao Yan, and Dushantha Nalin K. Jayakody, “On the Incentive Mechanisms for Commercial Edge Caching in 5G Wireless Networks,” IEEE Wireless Communications, vol. 25, no. 3, pp. 72-78, 2018."
+        ],
+        [
+          "197. Vishal Sharma, Ilsun You, Francesco Palmieri, Dushantha Nalin K. Jayakody, and Jun Li, “Secure and Energy-Efficient Handover in Fog Networks Using Blockchain-based DMM,” IEEE Communications Magazine, vol. 56, no. 5, pp. 22-31, 2018."
+        ],
+        [
+          "198. Tharindu D. Ponnimbaduge Perera, Dushantha Nalin K. Jayakody, Shree K. Sharma, Symeon Chatzinotas, and Jun Li, “Simultaneous Wireless Information and Power Transfer (SWIPT): Recent Advances and Future Challenges,” IEEE Communications Surveys & Tutorials, vol. 20, no. 1, pp. 264-302, 2018. (ESI Highly Cited Paper)"
+        ],
+        [
+          "199. Vishal Sharma, Dushantha Nalin K. Jayakody, Ilsun You, Ravinder Kumar, and Jun Li, “Secure and Efficient Context-Aware Localization of Drones in Urban Scenarios,” IEEE Communications Magazine, vol. 56, no. 4, pp. 120-128, 2018."
+        ],
+        [
+          "200. Linqing Gui, Mengxia Yang, Hai Yu, Jun Li, Feng Shu, Fu Xiao, “A Cramer-Rao Lower Bound of CSI-based Indoor Localization,” IEEE Transactions on Vehicular Technology, vol. 67, no. 3, pp. 2814-2818, 2017."
+        ],
+        [
+          "201. Jin Wang, Hai Yu, Yongpeng Wu, Feng Shu, Jiangzhou Wang, Riqing Chen, and Jun Li, “Pilot Optimization and Power Allocation for OFDM-based Full-Duplex Relay Networks with IQ-Imbalances,” IEEE Access, vol. 5, no. 1, pp. 24344 - 24352 2017."
+        ],
+        [
+          "202. Youjia Chen, Ming Ding, David López-Pérez, Jun Li, Zihuai Lin, and Branka Vucetic, “Dynamic Reuse of Unlicensed Spectrum: An Inter-Working of LTE and WiFi,” IEEE Wireless Communications, vol. 24, no. 5, pp. 52-59, 2017."
+        ],
+        [
+          "203. Dang Khoa Nguyen, Dushantha Nalin K. Jayakody, Symeon Chatzinotas, John Thompson, and Jun Li, “Wireless Energy Harvesting Assisted Two-Way Cognitive Relay Networks: Protocol Design and Performance Analysis,” IEEE Access, vol. 5, pp. 21447-21460, 2017."
+        ],
+        [
+          "204. Tingting Liu, Jun Li, Feng Shu, Meixia Tao, Wen Chen, and Zhu Han, “Design of Contract-Based Trading Mechanism for A Small-Cell Caching System,” IEEE Transactions on Wireless Communications, vol. 16, no. 10, pp. 6602-6617, 2017."
+        ],
+        [
+          "205. Feiran You, Jun Li, Jinhui Lu, and Feng Shu, “On the Auction-Based Resource Trading for a Small-Cell Caching System,” IEEE Communications Letters, vol. 21, no. 7, pp. 1473-1476, 2017."
+        ],
+        [
+          "206. Jun Li, Youjia Chen, Ming Ding, Feng Shu, Branka Vucetic, and Xiaohu You, “A Small-Cell Caching System in Mobile Cellular Networks with LoS and NLoS Channels,” IEEE Access, vol. 5, pp. 1296-1305, 2017."
+        ],
+        [
+          "207. Jinsong Hu, Shihao Yan, Feng Shu, Jiangzhou Wang, Jun Li, and Yijin Zhang, “Artificial-Noise-Aided Secure Transmission with Directional Modulation based on Random Frequency Diverse Arrays,” IEEE Access, vol. 5, pp. 1658-1667, 2017. (ESI Highly Cited Paper)"
+        ],
+        [
+          "208. Yijin Zhang, Yuanda Zhou, Le Gao, Yuwen Qian, Jun Li, and Feng Shu, “A Blind Adaptive Tuning Algorithm for Reliable and Energy-Efficient Communication in IEEE 802.15.4 Networks,” IEEE Transactions on Vehicular Technology, vol. 66, no. 9, pp. 8605-8609, 2017."
+        ],
+        [
+          "209. Yijin Zhang, Ming Zhang, Changhong Fu, Jun Li, and Feng Shu, “Design and Analysis of an Energy-Efficient CSMA Protocol for Asynchronous Multiple-Packet Reception,” IEEE Access, vol. 5, pp. 6483-6491, 2017."
+        ],
+        [
+          "210. Feng Shu, Jin Wang, Jun Li, Riqing Chen, and Wen Chen, “Pilot Optimization, Channel Estimation, and Optimal Detection for Full-Duplex OFDM Systems with IQ Imbalances,” IEEE Transactions on Vehicular Technology, vol. 66, no. 8, pp. 6993-7009, 2017."
+        ],
+        [
+          "211. Xuan Liu, Jun Li, Zhaoyang Dong, and Fei Xiong, “Joint Design of Energy-Efficient Clustering and Data Recovery for Wireless Sensor Networks,” IEEE Access, vol. 5, pp. 3646-3656, 2017."
+        ],
+        [
+          "212. Youjia Chen, Ming Ding, Jun Li, Zihuai Lin, Guoqiang Mao, and Lajos Hanzo, “Probabilistic Small-Cell Caching: Performance Analysis and Optimization,” IEEE Transactions on Vehicular Technology, vol. 66, no. 5, pp. 4341-4354, 2017."
+        ],
+        [
+          "213. Feng Shu, Shuping Yang, Yaolu Qin, and Jun Li, “Approximate Analytic Quadratic-Optimization Solution for TDOA-based Passive Multi-Satellite Localization with Earth Constraint,” IEEE Access, vol. 4, pp. 9283-9292, 2016."
+        ],
+        [
+          "214. Jun Li, He Chen, Youjia Chen, Zihuai Lin, Branka Vucetic, and Lajos Hanzo, “Pricing and Resource Allocation via Game Theory for a Small-Cell Video Caching System,” IEEE Journal on Selected Areas in Communications, vol. 34, no. 8, pp. 2115-2129, 2016."
+        ],
+        [
+          "215. Feng Shu, Xiaomin Wu, Jun Li, Riqing Chen, and Branka Vucetic, “Robust Synthesis Scheme for Secure Multi-Beam Directional Modulation in Broadcasting Systems,” IEEE Access, vol. 4, pp. 6614-6623, 2016."
+        ],
+        [
+          "216. Youjia Chen, Jun Li, Zihuai Lin, Guoqiang Mao, and Branka Vucetic, “User Association with Unequal User Priorities in Heterogeneous Cellular Networks,” IEEE Transactions on Vehicular Technology, vol. 65, no. 9, pp. 7374-7388, 2016."
+        ],
+        [
+          "217. Qingqing Wu, Wen Chen, Kwan Ng., Jun Li, and Robert Schober, “User-Centric Energy Efficiency Maximization for Wireless Powered Communications,” IEEE Transactions on Wireless Communications, vol. 15, no. 10, pp. 6898-6912, 2016."
+        ],
+        [
+          "218. Jun Li, Jinshan Sun, Yuwen Qian, Feng Shu, Ming Xiao, and Wei Xiang, “A Commercial Video-Caching System for Small-Cell Cellular Networks using Game Theory,” IEEE Access, vol. 4, pp. 7519-7531, 2016."
+        ],
+        [
+          "219. Dushantha Jayakody, Jun Li, and Mark F. Flanagan, “A Soft-Network-Coded Multilevel Forwarding Scheme for Multiple-Access Relay Systems,” IEEE Transactions on Vehicular Technology, vol. 65, no. 5, pp. 3430-3439, 2016."
+        ],
+        [
+          "220. Jun Li, Wen Chen, Ming Xiao, Feng Shu, and Xuan Liu, “Efficient Video Pricing and Caching in Heterogeneous Networks,” IEEE Transactions on Vehicular Technology, vol. 65, no. 10, pp. 8744-8751, 2016."
+        ],
+        [
+          "221. Majid Gerami, Ming Xiao, Jun Li, Carlo Fischione and Zihuai Lin, “Repair for Distributed Storage Systems with Packet Erasure Channels and Dedicated Nodes for Repair,” IEEE Transactions on Communications, vol. 64, no. 4, pp. 1367-1383, 2016."
+        ],
+        [
+          "222. Jinsong Hu, Feng Shu, and Jun Li, “Robust Synthesis Method for Secure Directional Modulation with Imperfect Direction Angle,” IEEE Communications Letters, vol. 20, no. 6, pp. 1084-1087, 2016."
+        ],
+        [
+          "223. Kunlun Wang, Wen Chen, Jun Li, and Branka Vucetic, “Green MU-MIMO/SIMO Switching for Heterogeneous Delay-aware Services with Constellation Optimization,” IEEE Transactions on Communications, vol. 64, no. 5, pp. 1984-1995, May 2016."
+        ],
+        [
+          "224. Hongying Tang, Wen Chen, and Jun Li, “Achieving Optimality in Robust Joint Optimization of Linear Transceiver Design,” IEEE Transactions on Vehicular Technology, vol. 65, no. 3, pp. 1814-1819, Mar. 2016."
+        ],
+        [
+          "225. Youjia Chen, Jun Li, Wen Chen, Zihuai Lin, and Branka Vucetic, “Joint User Association and Resource Allocation in the Downlink of Heterogeneous Networks,” IEEE Transactions on Vehicular Technology, vol. 65, no. 7, pp. 5701-5706, 2016."
+        ],
+        [
+          "226. Qingqing Wu, Wen Chen, and Jun Li, “Wireless Powered Communications with Initial Energy: QoS Guaranteed Energy-Efficient Resource Allocation,” IEEE Communications Letters, vol. 19, no. 12, pp. 2278-2281, Dec. 2015."
+        ],
+        [
+          "227. Jun Li, Youjia Chen, Zihuai Lin, Wen Chen, Branka Vucetic, and Lajos Hanzo, “Distributed Caching for Data Dissemination in the Downlink of Heterogeneous Networks,” IEEE Transactions on Communications, vol. 63, no. 10, pp. 3553-3568, Oct. 2015."
+        ],
+        [
+          "228. Hongying Tang, Wen Chen, and Jun Li, “Robust Joint Source-Relay-Destination Design under Per-Antenna Power Constraints,” IEEE Transactions on Signal Processing, vol. 63, no. 10, pp. 2639-2649, May 2015."
+        ],
+        [
+          "229. Qingqing Wu, Wen Chen, Meixia Tao, Jun Li, Hongying Tang, and Jinsong Wu, “Resource Allocation for Joint Transmitter and Receiver Energy Efficiency Maximization in Downlink OFDMA Systems,” IEEE Transactions on Communications, vol. 63, no. 2, pp. 416-430, Feb. 2015."
+        ],
+        [
+          "230. Sha Wei, Jun Li, Wen Chen, Lizhong Zheng, and Hang Su, “Design of Generalized Analog Network Coding for a Multiple-Access Relay Channel,” IEEE Transactions on Communications, vol. 63, no. 1, pp. 170-185, Jan. 2015."
+        ],
+        [
+          "231. Yiwen Li, Jun Li, Zihuai Lin, Yonghui Li, and Branka Vucetic, “Compressive Soft Forwarding in Network-Coded Multiple-Access Relay Channels,” IEEE Transactions on Vehicular Technology, vol. 64, no. 5, pp. 2138-2144, May, 2015."
+        ],
+        [
+          "232. Hongying Tang, Wen Chen, Jun Li, and Haibin Wan, “Achieving Global Optimality for Joint Source and Relay Beamforming Design in Two-Hop Relay Channels,” IEEE Transactions on Vehicular Technology, vol. 63, no. 9, Nov. 2014."
+        ],
+        [
+          "233. Yang Yu, Wen Chen, Jun Li, Xiao Ma, and Baoming Bai, “Generalized Binary Representation for the Nonbinary LDPC Code with Decoder Design,” IEEE Transactions on Communications, vol. 62, no. 9, pp. 3070-3083, 2014."
+        ],
+        [
+          "234. Jun Li, Zihuai Lin, Branka Vucetic, Jin Xu, Ming Xiao, and Wen Chen, “Threshold-Based One-Bit Soft Forwarding for a Network Coded Multi-Source Single-Relay System,” IEEE Transactions on Communications, vol. 62, no. 5, pp. 1604-1620, May 2014."
+        ],
+        [
+          "235. Qiong Zhao, Zhengdong Zhou, Jun Li, and Branka Vucetic, “Joint Semi-Blind Channel Estimation and Synchronization in Two-Way Relay Networks,” IEEE Transactions on Vehicular Technology, vol. 63, no. 7, pp. 3276-3293, 2014."
+        ],
+        [
+          "236. Sha Wei, Jun Li, Wen Chen, Hang Su, Zihuai Lin, and Branka Vucetic, “Power Adaptive Network Coding for a Non-Orthogonal Multiple-Access Relay Channel,” IEEE Transactions on Communications, vol. 62, no. 3, pp. 872-887, Mar. 2014."
+        ],
+        [
+          "237. Marwan Azmi, Jun Li, Jinhong Yuan, and Robert Malaney, “LDPC Codes for Soft Decode-and-Forward in Half-Duplex Relay Channels,” IEEE Journal on Selected Areas in Communications, vol. 31, no. 8, pp. 1402-1413, Aug. 2013."
+        ],
+        [
+          "238. Md. Anisul Karim, Jinhong Yuan, Zhuo Chen, and Jun Li, “Distributed Space-Time Code with Mutual Information Based Soft Information Relaying,” IEEE Communications Letters, vol. 17, no. 12, pp. 2276-2279, 2013."
+        ],
+        [
+          "239. Jun Li, Md Anisul Karim, Jinhong Yuan, Zhuo Chen, Zihuai Lin, and Branka Vucetic, “Novel Soft Information Forwarding Protocols in Two-Way Relay Channels,” IEEE Transactions on Vehicular Technology, vol. 62, no.5, pp. 2374-2381, 2013."
+        ],
+        [
+          "240. Jun Li, Wen Chen, Zihuai Lin, and Branka Vucetic, “Design of Physical Layer Network Coded LDPC Code for a Multiple-Access Relaying System,” IEEE Communications Letters, vol. 17, no. 4, pp. 749-752, 2013."
+        ],
+        [
+          "241. Jun Li, Wen Chen, Aria Nosratinia, and Jinhong Yuan, “On the Throughput-Reliability Tradeoff for Amplify-and-Forward Cooperative Systems,” IEEE Transactions on Communications, vol. 61, no. 4, pp. 1290-1303, Apr. 2013."
+        ],
+        [
+          "242. Zijian Wang, Wen Chen, and Jun Li, “Efficient Beamforming for MIMO Relaying Broadcast Channel with Imperfect Channel Estimation,” IEEE Transactions on Vehicular Technology, vol. 61, no. 1, pp. 419-426, Jan. 2012."
+        ],
+        [
+          "243. Jun Li, Jinhong Yuan, Robert Malaney, Ming Xiao, and Wen Chen, “Full-Diversity Binary Frame-Wise Network Coding for Multiple-Source Multiple-Relay Networks over Slow-Fading Channels,” IEEE Transactions on Vehicular Technology, vol. 61, no. 3, pp. 1346-1360, Mar. 2012."
+        ],
+        [
+          "244. Md. Anisul Karim, Jinhong Yuan, Zhuo Chen, and Jun Li, “Soft Information Relaying in Fading Channels,” IEEE Wireless Communications Letters, vol. 1, no. 3, pp. 233-236, Jun. 2012."
+        ],
+        [
+          "245. Zijian Wang, Wen Chen, Feifei Gao, and Jun Li, “Capacity Performance of Relay Beamformings for MIMO Multirelay Networks with Imperfect R-D CSI at Relays,” IEEE Transactions on Vehicular Technology, vol. 60, no. 6, pp. 2608-2619, Jul. 2011."
+        ],
+        [
+          "246. Jun Li, Jinhong Yuan, Marwan Azmi, Robert Malaney, and Ming Xiao, “Network Coded LDPC Code Design for a Multi-Source Relaying System,” IEEE Transactions on Wireless Communications, vol. 10, no. 5, pp. 1538-1551, May 2011."
+        ],
+        [
+          "247. Jun Li and Wen Chen, “Power Allocation in the High SNR Regime for a Multicast Cell with Regenerative Network Coding,” IEEE Communications Letters, vol. 13, no. 4, pp. 271-273, 2009."
+        ],
+        [
+          "248. Jun Li and Wen Chen, “Joint Power Allocation and Precoding for Network Coding-based Cooperative Multicast Systems,” IEEE Signal Processing Letters, vol. 15, pp. 817-820, 2008."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1. 张德干，李涛，李骏，物联网动态重构与协作通信技术，科学出版社，2017."
+        ],
+        [
+          "2. Kang Wei, Jun Li, Chuan Ma, Ming Ding, and H. Vincent Poor, “Differentially Private Federated Learning: Algorithm, Analysis and Optimization,” Federated Learning Systems, Springer, 2021."
+        ],
+        [
+          "3. Zhiqiang Wei, Yuanxin Cai, Jun Li, Derrick Wing Kwan Ng, and Jinhong Yuan, “Energy-efficient resource allocation design for NOMA systems,” Green Communications for Energy-Efficient Wireless Systems and Networks, IET, 2020."
+        ],
+        [
+          "4. Tingting Liu, Jun Li, Feng Shu and Zhu Han, “Contract-Theory Based Approach for Caching”, Edge Caching for Mobile Networks, IET, 2021."
+        ],
+        [
+          "5. 李骏，朱洪波，黄罡，管海兵，5G工业互联网体系：核心技术、平台架构与行业应用，华中科大出版社，2023."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "Patents"
+        ],
+        [
+          "1. Jun Li and Mingli You, “Method and Device in RSs of Jointly Processing and a Method and Device in BSs of Corresponding Processing,” Patent filed by Alcatel-Lucent, Shanghai Bell, 2009, currently authorized by U. S. A, China, Korea, and Japan. (美国、中国、日本、韩国授权)"
+        ],
+        [
+          "2. 李骏，陈文，韦莎，陆旭，“基于再生网络编码组播网络中发射节点功率分配方法”，中国专利，专利号：ZL200910045009.3，授权日期：2011.11.03."
+        ],
+        [
+          "3. 李骏，陈文，韦莎，陆旭，“基于网络编码的组播网络中联合预编码及功率分配方法”，中国专利，专利号：ZL200910045006.X，授权日期：2011.04.13."
+        ],
+        [
+          "4. 桂林卿，丛海波，杨梦霞，施云，鲍菲菲，束锋，李骏，陆锦辉，“基于多参数估计的单基站移动用户定位方法”， 中国专利，专利号：ZL201710036764.X，授权日期：2020.03.24."
+        ],
+        [
+          "5. 孔令军，李骏，薛文，“MLC闪存中基于双层LDPC码的编、译码方法”，中国专利，专利号：ZL201710367263.X，授权日期：2020.08.11."
+        ],
+        [
+          "6. 张杰，李骏，邢志超，邵雨蒙，梁腾，“基于马尔科夫决策过程模型的车辆位置跟踪方法”， 中国专利，专利号：ZL201910458141.0，授权日期：2021.02.12."
+        ],
+        [
+          "7. 孙文煜，王霏霏，钱玉文，李骏，“基于边缘计算动态任务到达的多无人机路径规划方法”， 中国专利，专利号：ZL202010357106.2，授权日期：2022.06.28."
+        ],
+        [
+          "8. 李骏，张杰，王天誉，梁腾，“基于演员-评论家算法的分布式交通信号灯联合控制方法”，中国专利，专利号：ZL202010555263.4， 授权日期：2022.07.05."
+        ],
+        [
+          "9. 俞汉清，张一晋，林艳，李骏，邹骏，“一种无人机多目标救援决策方法”，中国专利，专利号：ZL202110606886.4， 授权日期：2022.08.26."
+        ],
+        [
+          "10. 林艳，康雅洁，张一晋，李骏，彭诺蘅，陶奕宇，“一种基于贝叶斯Q学习的无人机集群网络智能跳频方法”， 中国专利，专利号：ZL202110596287.9，授权日期：2022.08.30."
+        ],
+        [
+          "11. 李骏，林艳，张一晋，傅凝宁，“一种基于多智能体强化学习的软件定义网络路由方法”，中国专利，专利号：ZL202110663351.0， 授权日期：2022.10.14."
+        ],
+        [
+          "12. 李骏，张杰，梁腾，王天誉，“一种基于深度强化学习更新卡尔曼滤波器的目标追踪方法”，中国专利，专利号：ZL202010554226.1， 授权日期：2022.10.21."
+        ],
+        [
+          "13. 赵熙维，吴平阳，刘倩，王诚，李骏，桂林卿，韦康，“基于卷积神经网络降低信道译码误码率的方法”，中国专利，专利号：ZL201910736687.8，授权日期：2022.11.01."
+        ],
+        [
+          "14. 李骏，韦康，马川，周程安，梁腾，“一种针对联合学习中噪声攻击的防御方法”，中国专利，专利号：ZL202011081206.3， 授权日期：2022.12.06."
+        ],
+        [
+          "15. 李骏，杜禹，丁冉，刘倩，邢志超，吴平阳，赵熙唯，桂林卿，“一种移动边缘计算网络中的边缘计算节点选择方法”，中国专利，专利号：ZL201911285230.6， 授权日期：2023.02.28."
+        ],
+        [
+          "16. 李骏，邢志超，吴平阳，梁腾，赵熙唯，刘倩，丁冉，桂林卿，“基于深度强化学习的车辆数据采集频率动态调节方法”，中国专利，专利号：ZL201910439512.0，授权日期：2023.05.02."
+        ],
+        [
+          "17. 李骏，梁腾，邢志超，桂林卿，“一种分布式传感器网络中用于追踪的广播节点选择方法”，中国专利，专利号：ZL201910723536.9，授权日期：2023.05.02."
+        ],
+        [
+          "18. 林艳，彭诺蘅，张一晋，李骏，“一种基于多智能体强化学习的无人机网络协同快跳频方法”， 中国专利，专利号：ZL202110680187.4，授权日期：2023.07.07."
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "工业互联网实验室和以下本领域知名学者建立有长期合作关系："
+        ],
+        [
+          "1. Prof. Vincent Poor (IEEE Fellow) Topic: Wireless Federated Learning and Privacy"
+        ],
+        [
+          "Department of Electrical Engineering, Princeton University, U. S."
+        ],
+        [
+          "2. Prof. Branka Vucetic (IEEE Fellow) Topic: Inudstrial IoT"
+        ],
+        [
+          "School of Electrical and Information Engineering, University of Sydney, Australia"
+        ],
+        [
+          "3. Prof. Lajos Hanzo (IEEE Fellow) Topic: Heterogeneous Networks"
+        ],
+        [
+          "School of Electronics and Computer Science, University of Southampton, U. K."
+        ],
+        [
+          "4. Prof. Zhu Han (IEEE Fellow) Topic: Block Chain for Wireless Networks"
+        ],
+        [
+          "Department of Electrical and Computer Engineering, University of Huston, U. S."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNces2USQ9JzeyoIPxblhrhh3f462hSGwjHopI7Q9q2F"
+}

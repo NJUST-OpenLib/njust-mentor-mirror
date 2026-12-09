@@ -1,0 +1,324 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李旻先",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李旻先"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "minxianli@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "欢迎有兴趣报考的同学给我发Email"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://liminxian.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "图像视频理解，空间智能，机器人"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0835|软件工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "图像视频理解，空间智能，机器人"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019/08 至今 南京理工大学 计算科学与工程学院，副教授"
+        ],
+        [
+          "2018/09~2019/09 伦敦玛丽王后大学 (Queen Mary University of London, QMUL), 电子工程与计算机科学学院，博士后研究员"
+        ],
+        [
+          "2017/08~2018/08 伦敦玛丽王后大学 (Queen Mary University of London, QMUL), 电子工程与计算机科学学院，访问学者"
+        ],
+        [
+          "2013/07~2019/08 南京理工大学 计算科学与工程学院，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007/09-2013/06 南京理工大学 计算科学与工程学院，博士(硕博连读)"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 全国人工智能应用场景创新挑战赛专题晋级赛（国家级），二等奖，指导教师，2023."
+        ],
+        [
+          "2. ECV跨摄像头行人跟踪竞赛（国家级），优胜奖，指导教师，2023."
+        ],
+        [
+          "3. 江苏省科学技术进步一等奖，高效视觉内容表示与识别，2020."
+        ],
+        [
+          "4. 教育部中国研究生智慧城市技术与创意设计大赛视频分析挑战赛一等奖（国家级），优秀指导教师，2017."
+        ],
+        [
+          "5. 教育部中国研究生智慧城市技术与创意设计大赛视频分析挑战赛三等奖（国家级），指导教师，2015."
+        ],
+        [
+          "6. IEEE International Conference on Multimedia Big Data视频分析挑战赛第3名，2015."
+        ],
+        [
+          "7. 南京理工大学，青年教师讲课竞赛，二等奖，2015."
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国计算机学会会员、江苏省人工智能学会会员，担任IEEE TMM, TIFS, TITS, JVCI等国际著名SCI期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 校企技术研发项目，三维视觉感知模型跨车型泛化方法研究，2025-06至2026-12，50万，结题，主持。"
+        ],
+        [
+          "2. 江苏省科技厅，江苏省重点研发计划（产业前瞻与关键核心技术）重点项目课题，无人挖掘机复杂作业场景和对象的感知与理解技术研发，2023-7至2027-6，300万，在研，主持。"
+        ],
+        [
+          "3. 校企技术研发项目，面向泊车场景的鱼眼相机环视轻量级视觉三维感知模型研究，2024-06至2024-12，80万，结题，主持。"
+        ],
+        [
+          "4. 校企技术研发项目，基于环视BEV Transformer的3D目标检测和地图分割方法研究，2023-09至2024-05，85万，结题，主持。"
+        ],
+        [
+          "5. 校企技术研发项目，前视交通标志检测，2022-10至2023-04，50万，结题，主持。"
+        ],
+        [
+          "6. 国家前沿科技创新重点专项子课题，复杂管道环境下的智能识别技术研究，2022-02至2024-02， 47万，结题，主要参与。"
+        ],
+        [
+          "7. 江苏省自然科学基金委员会，面上项目（BK20211194），基于多源信息融合的无监督行人再识别方法研究，2021-07至2024-06，10万，结题，主持。"
+        ],
+        [
+          "8. 国家自然科学基金委员会，面上项目（62076132），基于辅助信息学习的无标签行人再识别方法研究，2021-01至2024-12，59万，结题，主持。"
+        ],
+        [
+          "9. 江苏省科技厅和英国创新署，中国（江苏）－英国产业挑战合作计划项目，面向公共安全的智能视频分析解决方案开发和产业化，2018-01至2020-01，结题，主要参与。"
+        ],
+        [
+          "10. 国家自然科学基金委员会，青年项目，61401212，基于时空显著特性的行人再识别方法研究，2015-01至2017-12，24万，结题，主持。"
+        ],
+        [
+          "11. 江苏省科技厅，江苏省重点研发计划产业前瞻与共性关键技术，BE2015162，城市交管多源信息大数据获取与分析关键技术研发，2015-06至2018-06，120万，结题，参加。"
+        ],
+        [
+          "12. 江苏省科技厅，江苏省科技支撑计划，BE2014714，面向治安防控的监控视频目标检索关键技术研究，2014-06至2017-06，35万，结题，参加。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性论文："
+        ],
+        [
+          "[1] Shuhua Dong (硕士生), Minxian Li*, Haofeng Zhang. PDLNet: Learning Point Cloud Distortion for Unsupervised Cross-domain Point Cloud Segmentation in Adverse Weather. International Conference on Robotics and Automation (CCF-B类会议，CAAI-A类会议), 2026."
+        ],
+        [
+          "[2] Junhong Pan, Chenyi Jiang, Minxian Li, Haofeng Zhang. Language-guided Attribute Alignment and Semantic Consistency for Zero-shot Domain Adaptation. International Conference on Robotics and Automation (CCF-B类会议，CAAI-A类会议), 2026."
+        ],
+        [
+          "[3] Sifeng Shang (硕士生), Jiayi Zhou, Chenyu Lin, Minxian Li, Kaiyang Zhou. Fine-tuning Quantized Neural Networks with Zeroth-order Optimization. International Conference on Learning Representations (CAAI-A类会议), 2026."
+        ],
+        [
+          "[4] Kaixuan Zhang(博士生), Zhipeng Xiong(硕士生), Minxian Li*, Mingwu Ren, Jiankang Deng, Xiatian Zhu. Dynamic Novel View Synthesis in High Dynamic Range. International Conference on Learning Representations (CAAI-A类会议), 2026."
+        ],
+        [
+          "[5] Kaixuan Zhang(博士生), Hu Wang, Minxian Li*, Mingwu Ren, Mao Ye, Xiatian Zhu. High Dynamic Range Novel View Synthesis with Single Exposure. In Proceedings of International Conference on Machine Learning (CCF-A类会议), 2025."
+        ],
+        [
+          "[6] Yuanwu Xu, Minxian Li, Qiaolin Ye, Shidong Wang, Lunbo Li, Haofeng Zhang. CREAM: Few-Shot Object Counting with Cross Refinement and Adaptive density Map. Image and Vision Computing (CCF-C类期刊), 2025."
+        ],
+        [
+          "[7] Dexin Ren, Minxian Li, Shidong Wang, Mingwu Ren, Haofeng Zhang. SAFENet: Semantic-Aware Feature Enhancement Network for unsupervised cross-domain road scene segmentation. Image and Vision Computing (CCF-C类期刊), 2024."
+        ],
+        [
+          "[8] Ya Sun(博士生), Jianfeng Lu, Minxian Li, Gang Ren, Jingfeng Ma. Vehicle Re-identification with a Pose-Aware Discriminative Part Learning Model. Chinese Conference on Pattern Recognition and Computer Vision (CCF-C类会议), 2024."
+        ],
+        [
+          "[9] Rui Hang(硕士生), and Minxian Li*. Spatial-Temporal Adaptive Graph Convolutional Network for Skeleton-based Action Recognition. In Proceedings of Asian Conference on Computer Vision (CCF-C类会议), pp. 1265-1281, 2022."
+        ],
+        [
+          "[10] Minxian Li, Xiatian Zhu, Shaogang Gong. Unsupervised Tracklet Person Re-Identification. IEEE Transactions on Pattern Analysis and Machine Intelligence (CCF-A类期刊), 2020."
+        ],
+        [
+          "[11] Minxian Li, Xiatian Zhu, Shaogang Gong. Unsupervised Person Re-Identification by Deep Learning Tracklet Association. European Conference on Computer Vision (CCF-B类会议), 2018. (Oral)"
+        ],
+        [
+          "[12] Ya Sun(博士生), Minxian Li, Jianfeng Lu. Part-based Multi-stream Model for Vehicle Searching. International Conference on Pattern Recognition (CCF-C类会议), 2018: 1372-1377."
+        ],
+        [
+          "[13] Minxian Li, Fumin Shen, Jingya Wang, Chao Guan, Jinhui Tang. Person Re-identification with Activity Prediction based on Hierarchical Spatial-temporal Model. Neurocomputing (CCF-C类期刊), 2018, 275: 1200-1207."
+        ],
+        [
+          "[14] Qingwei Shao (硕士生), Minxian Li*, Chunxia Zhao. Long-term Tracking with Adaptive Correlation Filters for Object Invisibility. Proceedings of the 9th International Conference on Signal Processing Systems, 2017: 188-193."
+        ],
+        [
+          "[15] Guan Chao (硕士生), Minxian Li*, Chunxia Zhao. Person Re-Identification by Saliency-Weighted Descriptor and Ranking Aggregation. Asian Conference on Pattern Recognition, 2017: 364-369."
+        ],
+        [
+          "[16] Jinhui Tang，Minxian Li*，ZeChao Li，and Chunxia Zhao. Tag Ranking based on Salient-region Graph Propagation. Multimedia Systems, 2015, Vol. 21, Issue 3, pp. 267-275."
+        ],
+        [
+          "[17] Minxian Li, Zhihao Jiang, Jinhui Tang, Chunxia Zhao. Activity Prediction based on Spatiotemporal Model in a Multiple Cameras Network. Proceedings of IEEE International Conference on Multimedia Big Data, 2015: 272-277."
+        ],
+        [
+          "[18] Minxian Li, Chunxia Zhao, Jinhui Tang. Hybrid Image Summarization by Hypergraph Partition. Neurocomputing (CCF-C类期刊), 2013, 119: 41-48."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "国家授权专利："
+        ],
+        [
+          "[1]唐金辉，李旻先.一种基于超图的图像混合摘要生成方法，中国，授权专利号： ZL201210464502.0."
+        ],
+        [
+          "[2]赵春霞，张浩峰，李旻先，王超. 基于切道行为检测的车辆驾驶状态评价方法，2013.06，中国，授权专利号：ZL200910031026.1."
+        ],
+        [
+          "[3]赵春霞，任明武，张浩峰，王超，李旻先等. 一种基于图像的车辆防撞预警方法，中国，授权专利号：ZL201110039667.9."
+        ],
+        [
+          "[4]唐振民，赵春霞，任明武，王欢，王超，李旻先等.一种基于后视图像认知的车载盲区预警系统及方法，中国，授权专利号：ZL201110038255.3."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《机器学习》、《图像处理与分析》《认知科学基础》、《C++程序设计》、《操作系统》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "学生就业去向：中电科集团，华为，阿里，小米，美团，VIVO，拼多多，海康威视，招商银行等。\n学生深造去向：香港浸会大学（Hong Kong Baptist University）博士生，英国萨里大学（Surrey University）联合培养博士生。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkuAwfWGC16I00uNFChfH8arWBdEQquh2T"
+}

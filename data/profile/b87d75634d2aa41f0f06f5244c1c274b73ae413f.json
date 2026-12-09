@@ -1,0 +1,265 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "丛振华",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "丛振华"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年9月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhcong@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "材料科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080502|材料学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向主要涉及材料微观组织结构及性能的多尺度计算模拟，包括结构材料微观尺度相场模拟、纳米结构材料力学性能即微观组织演化的分子动力学模拟以及新型二维材料的pso结构预测等。实验主要涉及高性能导电弹性体系开发与制备及其在柔性储能及可穿戴电子器件领域的应用等。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2016.2至2018.8 香港理工大学 机械工程系 访问学者"
+        ],
+        [
+          "2013.3至今 南京理工大学 材料科学与工程学院 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008.10-2012.9 名古屋大学 材料学专业 博士研究生"
+        ],
+        [
+          "2006-9-2008.7 东北大学 材料科学专业 硕士研究生"
+        ],
+        [
+          "2002.9-2006.7 东北大学 材料科学与工程 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省微课大赛二等奖；"
+        ],
+        [
+          "南京理工大学青年教师讲课竞赛一等奖；"
+        ],
+        [
+          "南京理工大学板书大赛一等奖；"
+        ],
+        [
+          "南京理工大学教学创新大赛二等奖；"
+        ],
+        [
+          "南京理工大学大学生科技创新优秀指导教师。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "一、承担科研项目情况"
+        ],
+        [
+          "1. 主持国家自然科学基金青年基金一项"
+        ],
+        [
+          "项目名称及编号：板条马氏体中弹性应变能塑性调节的弹塑性相场研究（5140010382）"
+        ],
+        [
+          "经费来源：国家基金委"
+        ],
+        [
+          "起止年月：2015.1.1-2017.12.30"
+        ],
+        [
+          "2. 主持留学人员科技活动项目择优资助一项"
+        ],
+        [
+          "项目名称：单晶镍基合金高温蠕变下微观组织的相场模拟"
+        ],
+        [
+          "起止年月：2015.1-2015.12"
+        ],
+        [
+          "3. 主持2015年度“江苏省博士后科研资助计划”A类资助一项"
+        ],
+        [
+          "项目名称：位错机制下板条马氏体微观组织演化的弹塑性相场研究"
+        ],
+        [
+          "起止年月：2015.1-2016.12"
+        ],
+        [
+          "4. 主持2015年度“中国博士后科研资助计划“面上项目一项"
+        ],
+        [
+          "项目名称：马氏体相变及其逆转变的三维相场研究"
+        ],
+        [
+          "起止年月：2015.7-2017.6"
+        ],
+        [
+          "5. 主持2016年度中央高校基本科研业务费专项一项"
+        ],
+        [
+          "项目名称：双模态及层状结构纳米金属变形机理的多晶相场模拟"
+        ],
+        [
+          "起止年月：2016.1-2017.12"
+        ],
+        [
+          "6.主持2018年度中央高校基本科研业务费国际专项一项"
+        ],
+        [
+          "项目名称：大面积二维纳米材料的制备及其输运性质研究的第一性原理计算."
+        ],
+        [
+          "起止年月：2018.1-2019.12"
+        ],
+        [
+          "7、主持横向项目：高熵合金微结构测试表征 （30万） 2020.12-2022.12"
+        ],
+        [
+          "8. 主持横向项目：新型纳米异构纯钛开发及其成形工艺仿真研究（28万）2021.11-2023.10."
+        ],
+        [
+          "9、主持江苏省自然科学基金面上基金一项"
+        ],
+        [
+          "项目名称及编号：基于分子间弱相互作用构筑高强韧导电弹性体及其动态分级调控机制研究（SBK20250201312）"
+        ],
+        [
+          "经费来源：江苏省科技厅"
+        ],
+        [
+          "起止年月：2025.10.1-2027.9.30"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Xiaosheng Huo, Junlong Wang, Zhenhua Cong,* Chen Liu, Chunjing Cai, Yaxuan Wang,Xiangqian Zhang, Chengning Li, Si Lan,* and Jian Niu*，“Strong and Tough Eutectogels with Broad-Range Tunable Mechanical Properties via the Hydrogen Bond Network-Specific Effect”， Adv. Funct. Mater. 2025, 2422464.\nJunlong Wang , Xiaosheng Huo , Wenjun Huanga, Junbin Xu , Pengcheng Yu , Xiangqian Zhang , Zhenhua Cong*, Jian Niu* ，“Skin-inspired laminated liquid metal doped hydrogel with mechanical toughness and high electrical conductivity”, J. Mater. Chem. C, 2024,12, 19412.\nZhenhua Cong,* Zeyu Cui, Chen Liu, Junlong Wang, Xiaosheng Huo, Junbin Xu, and Jian Niu*, “High Strength and Tough Ionogels with Bicontinuous Phase Network Structure Induced by Electrostatic Adsorption Triggered Microphase Separation\", Adv. Funct. Mater. 2024, 2410588 .\nZeyu Cui, Chen Liu, Shiqiang Fang, Junbin Xu, Zhi Zhao, Jiaquan Fang, Zehao Shen, Zhenhua Cong,* and Jian Niu*，“Bio-Inspired Conductive Hydrogels with High Toughnessand Ultra-Stability as Wearable Human-Machine Interfaces for all Climates”, Macromol. Rapid Commun. 2023, 2300324.\nChen Liu, Fang Li, Guanjun Li, Ankang Hu, Zeyu Cui, Zhenhua Cong*and Jian Niu*,“Zwitterionic hydrogel electrolyte with tunable mechanical and electrochemical properties for a wearable motion and thermal sensor”, ACS Appl. Mater. Interfaces, 2022, 14, 9608−9617.\nAnkang Hu, Chen Liu, Zeyu Cui, Zhenhua Cong* and Jian Niu*,“Wearable sensors adapted to extreme environments based on the robust ionogel electrolytes with dual hydrogen networks ”, ACS Appl. Mater. Interfaces, 2022, 14, 12713−12721.\nAnkang Hu, Chen Liu, Zeyu Cui, Zhenhua Cong*, Jian Niu*, “Dual crosslinked ionogels with high stretchability and self-healing ability for wearable motion and thermal sensors”, International Journal of Polymeric Materials and Polymeric Biomaterials, 2023, 72(11), 817–824.\nZhenhua Cong, BW, Lin, WQ, Li, J. Niu, and F. Yan, “Tunable morphology of SrTiO3 nanomaterials controlled by surfactant concentration”, Journal of Nanoscience and Nanotechnology, 2018,18(11),7917-7922.\nZhenhua Cong, BW, Lin, WQ, Li, J. Niu, and F. Yan, “Lamellar Liquid-Crystalline System with Tunable Iridescent Color by Ionic Surfactants”, LANGMUIR, 2017, 33, 7147-7151.\nZhenhua Cong, et al “Controllable Synthesis of Ultrathin Gold Nanomembranes”， RSC Adv., 2016, 6, 45031-45035.\nZhenhua Cong, Y. Murata, Y. Tsukada, T. Koyama, “Elasto-Plastic Phase-Field Simulation of Martensitic Transformation in Lath Martensite Steels”, Philosophical Magazine, 2013, 93(14): 1739-1747.\nZhenhua Cong,*, Y. Murata, Y. Tsukada, T. Koyama, “Prediction of the Maximum Dislocation Density in Lath Martensitic steel by Elasto-plastic Phase-field Method”, Materials Transactions, 2012, 53(9): 1598-1603.\nZhenhua Cong,*, Y. Murata, Y. Tsukada, T. Koyama, “Phase-field Simulation of the Sub-block Microstructure in Lath Martensitic Steels”, Materials Transactions, 2012, 53(10): 1822-1825.\nZhenhua Cong, Y. Murata, “Dislocation Density of Lath Martensite in 10Cr–5W Heat-Resistant Steels”, Materials Transactions, 2011, 52(12): 2151-2154., N Jia, X Sun, Y Ren, J Almer, YD Wang, “Stress and strain partitioning of ferrite and martensite during deformation”, Metallurgical and Materials Transactions A , 2009, 40 (6), 1383-1387.\nZhenhua Cong, Y. Murata, “Dislocation Density of Lath Martensite in 10Cr–5W Heat-Resistant Steels”, Materials Transactions, 2011, 52(12): 2151-2154., Y. Murata, “Dislocation Density of Lath Martensite in 10Cr–5W Heat-Resistant Steels”, Materials Transactions, 2011, 52(12): 2151-2154.\nJia, N, Zhenhua Cong, X. Sun, S. Cheng, Z.H. Nie, Y. Ren, P.K. Liaw, Y. D. Wang, “An in Situ High-energy X-ray Diffraction Study of Micromechanical Behavior of Multiple Phases in Advanced High-strength Steels”, Acta Materialia, 2009, 57(3): 3965-3977."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权专利：1、超分子离子液凝胶电解质及其制备方法与应用 专利号：ZL 2021 1 0302385.7"
+        ],
+        [
+          "2、物理交联的水凝胶电解质薄膜及其制备方法和应用 专利号：ZL 2019 1 0510372.1"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "讲授本科生专业基础课中文《材料物理化学》和留学生《英文版材料物理化学》"
+        ],
+        [
+          "纳米专业《材料科学基础实验》"
+        ],
+        [
+          "获得2017年南京理工大学青年教师讲课竞赛一等奖；2018年英文讲课竞赛一等奖"
+        ],
+        [
+          "2019年江苏省微课大赛二等奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "独立指导研究生10余人，在读5人，指导研究生获南京理工大学创新杯一等奖；江苏省节能减排大赛二等奖。独立指导的2017级本科生崔泽宇毕业论文获南京理工大学优秀毕业论文，独立指导的2019级硕士研究生胡安康获得南理工优秀毕业生称号，南京理工大学优秀毕业论文，2022级硕士研究生王俊龙获得“江苏省研究生科研实践创新”项目，1.5万元。指导的国家级科研训练项目“多功能耦合超拉伸离子凝胶制备及其在柔性电子领域的应用”成功入围 “第十七届全国大学生创新创业年会”。指导研究生多次获得国家一等、二等奖学金，并有多名毕业生赴西班牙、新加坡等国家继续深造。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "隶属于纳米异构材料中心团队，中心主任朱运田教授，执行主任赵永好教授。所在中心团队教师7名，配备良好的实验仪器及模拟计算平台。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKCmyxLCsuPfvXe7-SFYuRNo3gDyXIX27JKx6jvdI9Pj"
+}

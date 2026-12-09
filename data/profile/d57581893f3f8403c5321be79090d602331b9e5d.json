@@ -1,0 +1,297 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "熊雪露",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "熊雪露"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党预备党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xiong_xuelu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "湍流尾流/射流自相似，风电场集群尾流协同优化控制，湍流传热传质，无网格快速计算"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025年6月——至今：南京理工大学 能源与动力工程学院 副教授"
+        ],
+        [
+          "2023年3月——2025年6月：南京理工大学 能源与动力工程学院 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2017年09月——2022年12月：哈尔滨工业大学 土木工程学院 博士 （导师：李惠院士）"
+        ],
+        [
+          "2021年04月——2022年04月：法国国家科学研究中心 里尔流体力学实验室（CNRS-LMFL）CSC联合培养博士（联培导师：J. C. Vassilicos）"
+        ],
+        [
+          "2015年09月——2017年07月：哈尔滨工业大学 土木工程学院 硕士（导师：李惠院士）"
+        ],
+        [
+          "2011年09月——2015年07月：四川大学 建筑与环境学院 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省青年科技人才托举工程"
+        ],
+        [
+          "获江苏省低碳技术学会技术进步二等奖（3/7）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国灾害防御协会风与风灾分会理事"
+        ],
+        [
+          "江苏省力学学会青年工作委员会副主任委员"
+        ],
+        [
+          "中国振动工程学会会员"
+        ],
+        [
+          "中国可再生能源学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 全国重点实验室开放课题：2025年-2027年，主持"
+        ],
+        [
+          "[2] 国家自然科学基金青年基金：2024年-2026年，主持"
+        ],
+        [
+          "[3] 中央高校基本科研业务费专项资金：2024年-2026年，主持"
+        ],
+        [
+          "[4] 能动学院青年教师发展基金：2023年-2025年，主持"
+        ],
+        [
+          "[5] 科技部国家重点研发计划2024 年度重点专项：2025年-2027年，项目骨干"
+        ],
+        [
+          "[6] 江苏省碳达峰碳中和科技创新专项资金项目：2024年-2027年，项目骨干"
+        ],
+        [
+          "[7] 国家外专局“高端外专引进计划”项目：2023年-2024年，主要参与"
+        ],
+        [
+          "[8] 国家自然科学基金-山东联合基金重点项目：2022年-2025年，主要参与"
+        ],
+        [
+          "[9] 国家自然科学基金青年基金：2019年-2021年，参与"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Xiong X L, Zhou Y, Pei Y. Similarities and Dissimilarities in a Spatially Evolving Turbulent Reactive Planar Jet[J]. International Journal of Heat and Mass Transfer, 2025, 55, 127800."
+        ],
+        [
+          "Xiong X L, Laima S, Li H, Zhou Y. Similarities in the meandering of yawed rotor wakes[J]. Physics of Fluids, 2024, 36(10)."
+        ],
+        [
+          "Xiong X L, Laima S, Li H, Zhou Y. Self-similarity in single-point turbulent statistics across different quadrants in turbulent wakes[J], Physical Review Fluids. 2024, 9, 054608"
+        ],
+        [
+          "Xiong X L, Laima S, Li H. Experiment study of the wake of multi-rotor wind turbine[J]. Ocean Engineering, 2023, 269: 113594."
+        ],
+        [
+          "Xiong X L, Laima S, Li H. Asymmetries and similarities of yawed rotor wakes[J]. Physics of Fluids, 2022, 34(10)."
+        ],
+        [
+          "Xiong X L, Laima S, Li H. Novel scaling laws in the nonequilibrium turbulent wake of a rotor and a fractal plate[J]. Physics of Fluids, 2022, 34(6): 065130."
+        ],
+        [
+          "Xiong X L, Lyu P, Chen W L, Li H. Self-similarity in the wake of a semi-submersible offshore wind turbine considering the interaction with the wake of supporting platform[J]. Renewable Energy, 2020, 156: 328-341."
+        ],
+        [
+          "裴依凡，谢远亮，周毅，熊雪露*，可逆基元反应影响下平面射流中反应性标量场输运特性，化工学报，（收录）"
+        ],
+        [
+          "熊雪露*, 徐琛苑. 涡量反演尾流场特性研究[J]. 可再生能源,2024,42(11):1504-1510."
+        ],
+        [
+          "Zhao G, Xiong X L, Qiu Y, Zhou Y. Physics-informed analytical wake model capturing asymmetry in yawed wind turbines[J]. IET Conference Proceedings, 2025, 2025, 132-140."
+        ],
+        [
+          "Tian L, Xie Y, Wu K, Xiong X L, Zhou Y. Dimensional Mapping and Self-Similar Distribution Statistics of the Turbulent/Non-Turbulent Interface in a Turbulent Jet[J]. Physics of Fluids, 2026, 38, 075142."
+        ],
+        [
+          "Xie Y, Wu K, Xiong X L, Nagata K, Watanabe T, Zhou Y. Finite-Reynolds-number effects on the structure functions in turbulent flow with external intermittency[J]. Journal of Fluid Mechanics, 2026, 1037, A46."
+        ],
+        [
+          "Hu R, Huang Z, Zhao G, Xiong X L, Liu F, Fang J, Zhou Y. Analysis of instantaneous skin friction in a supersonic turbulent boundary layer[J]. Physical Review E, 2026, 113, 045102."
+        ],
+        [
+          "Liu Y, Qiu Y, Feng Y, Zhou H, Xiong X L. Spatiotemporal physics-guided graph neural network for wind farm power prediction[J]. Engineering Applications of Artificial Intelligence, 2026, 171, 114301."
+        ],
+        [
+          "Tao S, Shi X, Xiong X L, et al. Control of Hypersonic Shock-Wave/Laminar-Boundary-Layer Interaction Using Deep Reinforcement Learning[J]. AIAA Journal, 2025, 63(10): 4308-4322."
+        ],
+        [
+          "任凡，霍津锋，陶善聪， 熊雪露，周毅*，边条翼布局导弹增升效果及动态特性研究，南理工学报（收录）"
+        ],
+        [
+          "Xie Y, Xiong X L, Zheng Y, et al. Scaling law of the Kolmogorov constants in turbulent flow with external intermittency[J]. Journal of Fluid Mechanics, 2025, 1019: A30."
+        ],
+        [
+          "Huang, Z., Su, H., Guo, Q., Yuan, X., Xiong, X. L., & Zhou, Y. A refined strong Reynolds analogy: perspectives from the transport of velocity and temperature fluctuations. Journal of Fluid Mechanics, 2025， 1019, A13."
+        ],
+        [
+          "Hu R, Xie Y, Xiong X L, et al. Turbulent/nonturbulent interface in a spatially evolving compressible turbulent boundary layer[J]. Physics of Fluids, 2025, 37(3)."
+        ],
+        [
+          "Xie Y, Zhang X, Xiong X L, et al. Temporal evolution of the turbulence interface of a turbulent plane jet[J]. Journal of Fluid Mechanics, 2024, 1001: A39."
+        ],
+        [
+          "Pei Y, Chen W, Xiong X L, et al. Direct numerical simulation of turbulent flow and heat transfer in a particle-laden turbulent channel flow[J]. International Journal of Heat and Fluid Flow, 2024, 110: 109617."
+        ],
+        [
+          "Ren H, Xiong X L, Yang J, et al. A novel formulation of wind velocity spectrum incorporating rainfall influence[J]. Journal of Wind Engineering and Industrial Aerodynamics, 2024, 252: 105816."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "南京理工大学. 一种风力机尾流蜿蜒预测方法:CN202411249997.4[P]. 2024-12-31."
+        ],
+        [
+          "南京理工大学. 一种基于物理的偏航风力机非对称尾流速度亏损剖面预测方法:CN202410508533.4[P]. 2024-07-30."
+        ],
+        [
+          "哈尔滨工业大学. 一种偏航风力机尾流速度亏损剖面预测方法:CN202210979066.4[P]. 2023-04-18."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程:《基于解释性语言的高效科学计算》、《数值风洞导论》"
+        ],
+        [
+          "研究生课程：《流体力学现代计算方法》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "硕士研究生："
+        ],
+        [
+          "2022年：裴依凡（协助指导，校优秀硕士学术学位论文）"
+        ],
+        [
+          "2023年：赵耕（转博）、王能鑫"
+        ],
+        [
+          "2024年：王宇琼"
+        ],
+        [
+          "2025年：李文静，叶键鑫"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "能源与动力工程学院空气动力学教研室湍流过程及控制课题组"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNCkkKJGy!OmB9P1YHi0rPgke4B7TX29cSupkWHfy8qo"
+}

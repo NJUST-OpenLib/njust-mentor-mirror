@@ -1,0 +1,455 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "高广谓",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "高广谓"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "泰州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "九三学社社员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "gwgao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学计算机学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://guangweigao.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要方向：面向智能无人系统的端侧视觉感知与理解 目前聚焦在 低复杂度图像/视频复原、高效跨模态理解与生成、高效图像/视频分析与理解 等。 已获得或有望获得推免资格的本科生，有良好的科研基础或学术竞赛获奖经历，已发表CCF A、B类会议或期刊, 如愿直接攻读博士学位（或有直博倾向），欢迎随时与我联系！ 2027年拟招收3名硕士生（有读博深造意愿的优先）+1名博士生，欢迎联系！！！ 如果你有兴趣成为实验室其中一名学生(包括硕士/博士研究生或者访问学生)，请按以下流程要求提交申请： (1) 阅读报告：在满足以上具备 能力要求的基础上，了解目前课题组的任意一个研究方向，阅读至少一篇课题组近五年来发表的论文，写一份不超过一 页的阅读报告，阐述自己的理 解和想法。 (2) 个人简历：将上述报告，连同个人简历、成绩单一起发到我的电子邮箱 gwgao@njust.edu.cn 。 简历不一定特别漂亮，但请排版工整, 内容清晰明了。邮件标题为【申请读研/博-学生姓名-学校名称】或【申请访问--学生姓名-学校名称】。 (3) 远程面试： 对于我认为合适的学生，会在三天内回复，并约定时间，发出远程面试邀请 。对于未按照规定命名邮件标题和未认真阅读本材料的邮件 ，概不回复。 每年名额有限 ，若感兴趣 ，请早做准备提前联系！期待我们一起在科研道路上共同奋战！ I am not currently able to accept international students, so please do not email me regarding potential positions！"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2026.02 - 至今, 南京理工大学, 计算机科学与工程学院, 教授."
+        ],
+        [
+          "2014.07- 2026.01, 南京邮电大学, 先进技术研究院, 讲师、副研究员、教授."
+        ],
+        [
+          "2019.04- 2021.03, 日本国立信息学研究所, 客座研究员."
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.09 - 2014.06, 博士, 模式识别与智能系统, 南京理工大学. (导师：杨健教授)"
+        ],
+        [
+          "2005.09 - 2009.07, 学士, 信息与计算科学, 南京师范大学."
+        ],
+        [
+          "海外交流经历"
+        ],
+        [
+          "2013.02 - 2013.08, 联合培养博士研究生, 香港理工大学计算科学系. (导师：张磊教授)"
+        ],
+        [
+          "2011.03 - 2011.09, 联合培养博士研究生, 香港理工大学计算科学系. (导师：张磊教授)"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "荣誉称号"
+        ],
+        [
+          "1. 2019年江苏省“六大人才高峰”高层次人才；"
+        ],
+        [
+          "2. 2019年度获江苏省自然科学基金优秀青年基金项目资助。"
+        ],
+        [
+          "获奖情况"
+        ],
+        [
+          "1.2021年度江苏省科学技术（基础类）一等奖，项目名称：“图像复原与稳健表示的理论与方法”，7/11；"
+        ],
+        [
+          "2.2024年度江苏省优秀专业学位硕士学位论文奖，指导老师；"
+        ],
+        [
+          "3.2024年度IEEE图像处理国际大会（IEEE ICIP）最具影响力论文奖（唯一获得该奖项的学术论文），5/7"
+        ],
+        [
+          "4.2025/2026年度全球前2%顶尖科学家年度榜单(斯坦福大学发布)。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "学会任职:"
+        ],
+        [
+          "中国计算机学会计算机视觉专委会执行委员;"
+        ],
+        [
+          "中国人工智能学会模式识别专委会委员;"
+        ],
+        [
+          "中国自动化学会模式识别与机器智能专委会委员;"
+        ],
+        [
+          "中国图象图形学学会机器视觉专委会委员;"
+        ],
+        [
+          "江苏省人工智能学会模式识别专委会常务委员;"
+        ],
+        [
+          "中国图象图形学学会青工委委员;"
+        ],
+        [
+          "视觉与学习青年学者研讨会（VALSE）资深AC;"
+        ],
+        [
+          "IEEE/CCF/CSIG/CAAI/CAA高级会员。"
+        ],
+        [
+          "期刊编委:"
+        ],
+        [
+          "Pattern Recognition (PR, CCF-B);"
+        ],
+        [
+          "IEEE Transactions on Multimedia (TMM, CCF-A);"
+        ],
+        [
+          "IEEE Transactions on Image Processing (TIP, CCF-A);"
+        ],
+        [
+          "Cognitive Robotics."
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 主持在研中央高校基本科研业务费专项资金项目1项，10万，2026.6-2028.6"
+        ],
+        [
+          "2. 主持在研空天地一体化综合业务网全国重点实验室开放课题1项，6万，2026.4-2028.4"
+        ],
+        [
+          "3. 主持结题国家自然科学基金面上项目1项，60万，2020.1-2023.12"
+        ],
+        [
+          "4. 主持结题江苏省自然科学基金优秀青年基金项目1项，50万，2019.7-2022.6"
+        ],
+        [
+          "5. 主持结题国防科技重点实验室开放基金课题1项，20万，2019.1-2020.12"
+        ],
+        [
+          "6. 主持结题江苏省“六大人才高峰”高层次人才C类项目1项，4万，2019.7-2022.6"
+        ],
+        [
+          "7. 参与国家自然科学基金面上项目1项(第二参与人)，50万，2025.01-2028.12"
+        ],
+        [
+          "8. 参与结题国家自然科学基金重点项目1项(骨干)，285万，2019.01-2023.12"
+        ],
+        [
+          "9. 参与结题科技创新2030“新一代人工智能”重大项目1项(骨干)，906万，2019.12-2023.12"
+        ],
+        [
+          "10. 主持结题国家自然科学基金青年项目1项，21万，2016.1-2018.12"
+        ],
+        [
+          "11. 主持结题江苏省自然科学基金青年项目1项，20万，2015.7-2017.6"
+        ],
+        [
+          "12. 主持结题江苏省高校自然科学研究面上项目1项，3万，2015.7-2017.6"
+        ],
+        [
+          "13. 主持结题中国博士后科学基金面上项目1项，5万，2015.7-2017.6"
+        ],
+        [
+          "14. 主持结题人工智能教育部重点实验室开放课题1项，2.5万，2014.1-2025.12"
+        ],
+        [
+          "15. 主持结题高维信息智能感知与系统教育部重点实验室开放课题1项，1万，2017.1-2018.12"
+        ],
+        [
+          "16. 主持结题福建省信息处理与智能控制重点实验室开放基金课题1项，2万，2017.1-2018.12"
+        ],
+        [
+          "17. 主持结题江苏省计算机信息处理技术重点实验室开放基金课题1项，5万，2019.4-2021.3"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近年来在 IEEE TPAMI/TIP/TMM/TCSVT/TITS/TIFS、IJCV、Pattern Recognition、AAAI/CVPR/ECCV/ICLR/NeurIPS/ACMMM 等国际权威期刊和会议录用/发表论文100余篇，其中以第一作者/通讯作者发表CCF-A/B类期刊和CCF-A类会议论文45篇（包含IEEE/ACM Trans 论文25篇，IJCV论文1篇，ESI高被引论文6篇）。"
+        ],
+        [
+          "更多论文参见：https://guangweigao.github.io?"
+        ],
+        [
+          "近期代表性论文：(*Corresponding author(s))"
+        ],
+        [
+          "27. Zelin Du, Wenjie Li, Zhengxue Wang, Juncheng Li, Cailing Wang, Guangwei Gao*, WaveFreqAnchor: Wave-Structural Anchoring and Frequency Correction Diffusion for Training-Free Face Restoration, 41st AAAI Conference on Artificial Intelligence (AAAI), Accepted, 2027. ( CCF-A)"
+        ],
+        [
+          "26. Yanchao Li, Ziteng Xie, Bolei Zhang, Guangwei Gao*, Chia-Wen Lin, Refining Active Domain Adaptation with Dirichlet Uncertainty and Local Contrastive Structures, IEEE Transactions on Image Processing (TIP), DOI: 10.1109/TIP.2026.3758237, 2026. ( CCF-A)"
+        ],
+        [
+          "25. Liwen Pan, Longguang Wang, Guangwei Gao*, Jun Wang, Jun Shi, Juncheng Li*, Traffic Image Restoration under Adverse Weather via Frequency-Aware Mamba, IEEE Transactions on Intelligent Transportation Systems (TITS), DOI: 10.1109/TITS.2026.3746748, 2026. ( CCF-B)"
+        ],
+        [
+          "24. Yanchao Li, Yongjie Lai, Guangwei Gao*, Chia-Wen Lin, Bridging the Gap between Active Learning and Pseudo-label Learning for Vision-Language Models, IEEE Transactions on Neural Networks and Learning Systems (TNNLS), DOI: 10.1109/TNNLS.2026.3738447, 2026. ( CCF-B)"
+        ],
+        [
+          "23. Siyu Xu (硕士生), Wenjie Li, Guangwei Gao*, Jian Yang, Guo-Jun Qi, Chia-Wen Lin, FADPNet: Frequency-Aware Dual-Path Network for Face Super-Resolution, IEEE Transactions on Multimedia (TMM), DOI: 10.1109/TMM.2026.3733015, 2026. ( CCF-A)"
+        ],
+        [
+          "22. Guoan Xu (联培博士生), Zhengxue Wang, Yang Xiao, Ligeng Chen, Guangwei Gao*, Dongchen Zhu, URNet: A Unified Reparameterized Network for Efficient RGB-D Semantic Segmentation, 34th ACM International Conference on Multimedia (ACM MM), Accepted, 2026. ( CCF-A)"
+        ],
+        [
+          "21. Yilin Ni (硕士生), Wenjie Li, Zhengxue Wang, Juncheng Li, Guangwei Gao*, Jian Yang, PASDiff: Physics-Aware Semantic Guidance for Joint Real-World Low-Light Face Enhancement and Restoration, The 19th European Conference on Computer Vision (ECCV), vol. 17004, 2026, pp. 115-133. ( CCF-B)"
+        ],
+        [
+          "20. Sichen Guo (本科生), Wenjie Li, Yuanyang Liu, Guangwei Gao*, Jian Yang, Chia-Wen Lin, Transformer-Progressive Mamba Network for Lightweight Image Super-Resolution, IEEE Transactions on Image Processing (TIP), 35:8748-8761, 2026. (CCF-A)"
+        ],
+        [
+          "19. Guoan Xu (联培博士生), Jiaming Chen, Wenfeng Huang, Wenjing Jia*, Guangwei Gao* Guo-Jun Qi, SCASeg: Strip Cross-Attention for Efficient Semantic Segmentation, IEEE Transactions on Image Processing (TIP), 35:4847-4860, 2026. (CCF-A)"
+        ],
+        [
+          "18. Zhengxue Wang (联培博士生), Zhiqiang Yan, Ming-Hsuan Yang, Jinshan Pan, Guangwei Gao*, Ying Tai, Jian Yang*, Scene Prior Filtering for Depth Super-Resolution, International Journal on Computer Vision (IJCV), 134(5):251, 2026. (CCF-A)"
+        ],
+        [
+          "17. Guoan Xu (联培博士生), Wenfeng Huang, Wenjing Jia*, Jiamao Li, Guangwei Gao*, Guo-Jun Qi, S2AFormer: Strip Self-Attention for Efficient Vision Transformer, IEEE Transactions on Image Processing (TIP), 34: 8243-8256, 2025. (CCF-A)"
+        ],
+        [
+          "16. Xujie Wan (硕士生), Wenjie Li, Guangwei Gao*, Huimin Lu, Jian Yang, Chia-Wen Lin, Attention-Guided Multi-scale Interaction Network for Face Super-Resolution, IEEE Transactions on Systems, Man and Cybernetics: Systems (TSMC), 55(11): 8638-8650, 2025. (CCF-B)"
+        ],
+        [
+          "15. Wenfeng Huang (联培博士生), Guoan Xu, Wenjing Jia*, Stuart Perry, Guangwei Gao*, ReviveDiff: A Universal Diffusion Model for Restoring Images in Adverse Weather Conditions, IEEE Transactions on Image Processing (TIP), 34: 4706-4720, 2025. (CCF-A)"
+        ],
+        [
+          "14. Wenjie Li (联培博士生), Juncheng Li, Guangwei Gao*, Weihong Deng, Jian Yang, Guo-Jun Qi, Chia-Wen Lin, Efficient Image Super-Resolution with Feature Interaction Weighted Hybrid Network, IEEE Transactions on Multimedia (TMM), 27: 2256-2267, 2025. (CCF-A)"
+        ],
+        [
+          "13. Guoan Xu (联培博士生), Wenjing Jia*, Tao Wu, Ligeng Chen, Guangwei Gao*, HAFormer: Unleashing the Power of Hierarchy-Aware Features for Lightweight Semantic Segmentation, IEEE Transactions on Image Processing (TIP), 33:4202-4214, 2024. (CCF-A)"
+        ],
+        [
+          "12. Guangwei Gao, Zixiang Xu (硕士生), Juncheng Li, Jian Yang, Tieyong Zeng, Guo-Jun Qi, CTCNet: A CNN-Transformer Cooperation Network for Face Image Super-Resolution, IEEE Transactions on Image Processing (TIP), 32:1978-1991, 2023. (CCF-A, ESI高被引)"
+        ],
+        [
+          "11. Quan Zhou*, Linjie Wang, Guangwei Gao*, Huimin Lu, Weihua Ou, Boundary-guided Lightweight Semantic Segmentation with Multi-scale Semantic Context, IEEE Transactions on Multimedia (TMM), 26: 7887-7900, 2024. (CCF-A, ESI高被引)"
+        ],
+        [
+          "10. Wenjie Li (硕士生), Juncheng Li, Guangwei Gao*, Jiantao Zhou, Jian Yang, Guo-Jun Qi, Cross-receptive Focused Inference Network for Lightweight Image Super-Resolution, IEEE Transactions on Multimedia (TMM), 26:864-877, 2024. (CCF-A, ESI高被引)"
+        ],
+        [
+          "9. Guoan Xu (硕士生), Juncheng Li, Guangwei Gao*, Huimin Lu, Jian Yang, Dong Yue, Lightweight Real-time Semantic Segmentation Network with Efficient Transformer and CNN, IEEE Transactions on Intelligent Transportation Systems (TITS), 24(12):15897-15906, 2023. (CCF-B, ESI高被引)"
+        ],
+        [
+          "8. Guangwei Gao, Lei Tang (硕士生), Fei Wu, Huimin Lu, Jian Yang, JDSR-GAN: Constructing An Efficient Joint Learning Network for Masked Face Super-Resolution, IEEE Transactions on Multimedia (TMM), 25:1505-1512, 2023. (CCF-A)"
+        ],
+        [
+          "7. Guangwei Gao, Yi Yu, Huimin Lu, Jian Yang, Dong Yue, Context-Patch Representation Learning with Adaptive Neighbor Embedding For Robust Face Image Super-Resolution, IEEE Transactions on Multimedia (TMM), 25:1879-1889, 2023. (CCF-A)"
+        ],
+        [
+          "6. Guangwei Gao, Guoan Xu (硕士生), Juncheng Li, Yi Yu, Huimin Lu, Jian Yang, FBSNet: A Fast Bilateral Symmetrical Network for Real-Time Semantic Segmentation, IEEE Transactions on Multimedia (TMM), 25:3273-3283, 2023. (CCF-A, ESI高被引)"
+        ],
+        [
+          "5. Guangwei Gao, Yi Yu, Jian Yang, Guojun Qi, Meng Yang, Hierarchical Deep CNN Feature Set-Based Representation Learning for Robust Cross-Resolution Face Recognition, IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 32(5):2550-2560, 2022. (CCF-B, ESI高被引)"
+        ],
+        [
+          "4. Guangwei Gao, Guoan Xu (硕士生), Yi Yu, Jin Xie, Jian Yang, Dong Yue, MSCFNet: A Lightweight Network With Multi-Scale Context Fusion for Real-Time Semantic Segmentation, IEEE Transactions on Intelligent Transportation Systems (TITS), 23(12): 25489-25499, 2022. (CCF-B)"
+        ],
+        [
+          "3. Shun Zou (本科生), Yi Zou, Juncheng Li, Guangwei Gao*, Guo-jun Qi, Cross Paradigm Representation and Alignment Transformer for Image Deraining, 33rd ACM International Conference on Multimedia (ACM MM), 2025: 8448-8457. ( CCF-A)"
+        ],
+        [
+          "2. Guangwei Gao , Zhengxue Wang (硕士生), Juncheng Li, Wenjie Li, Yi Yu, Tieyong Zeng, Lightweight Bimodal Network for Single-Image Super-Resolution via Symmetric CNN and Recursive Transformer, 31st International Joint Conference on Artificial Intelligence (IJCAI), 2022: 913-919. ( CCF-B)"
+        ],
+        [
+          "1. Guangwei Gao, Wenjie Li (硕士生), Juncheng Li, Fei Wu, Huimin Lu, Yi Yu, Feature Distillation Interaction Weighting Network for Lightweight Image Super-Resolution, 36th AAAI Conference on Artificial Intelligence (AAAI), 2022: 661-669. ( CCF-A)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "博士生："
+        ],
+        [
+          "Wenfeng Huang (PhD@UTS, co-advised by Prof. Wenjing Jia)"
+        ],
+        [
+          "Guoan Xu (PhD@UTS, co-advised by Prof. Wenjing Jia)"
+        ],
+        [
+          "Zhengxue Wang (PhD@NJUST, co-advised by Prof. Jian Yang)"
+        ],
+        [
+          "Jinglong Xie (PhD@NJUST, co-advised by Prof. Jian Yang)"
+        ],
+        [
+          "Wenjie Li (PhD@BUPT, co-advised by Prof. Zhanyu Ma)"
+        ],
+        [
+          "Keren He (PhD@Hosei University, co-advised by Prof. Jinjia Zhou)"
+        ],
+        [
+          "Yufei Gao (PhD@Hosei University, co-advised by Prof. Jinjia Zhou)"
+        ],
+        [
+          "硕士生："
+        ],
+        [
+          "2025.09~ : Mr. Zelin Du (杜泽林)\n2025.09~ : Mr. Xiaoxiao Zhan (詹潇潇)\n2025.09~ : Mr. Jiajun Zhou (周佳俊)\n2025.09~ : Ms. Yingying Zhao (赵莹莹)\n2025.09~ : Ms. Rong Yang (羊容)\n2024.09~ : Ms. Li Qin (秦莉), research topic: semantic segmentation. 1 IVC.\n2024.09~ : Mr. Yiwen Chen (陈艺文), research topic: object detection. 1 PR (CCF-B).\n2024.09~ : Mr. Haoyang Duan (段浩洋), research topic: general image enhancement. 1 PR (Under Review).\n2024.09~ : Mr. Yilin Ni (倪宜林), research topic: image restoration. 1 ECCV (CCF-B, TOP CV conference).\n本科生：\nShun Zou@NJAU, 1 ACMMM (CCF-A), 3 ICME (CCF-B), 1 ICASSP (CCF-B)"
+        ],
+        [
+          "Sichen Guo@NJUPT, 1 TIP (CCF-A)"
+        ],
+        [
+          "毕业生：\n2023.09~2026.06: Mr. Le Zhou (周乐), research topic: general image enhancement. 1 PR (CCF-B).\n2023.09~2026.06: Mr. Jiaqi Tang (唐嘉琦), research topic: general image restoration. 1 EI paper.\n2023.09~2026.06: Ms. Siyu Xu (徐思宇), research topic: face image restoration. 1 EI paper, 1 TMM (CCF-A).\n2023.09~2026.06: Mr. Haisheng Wang (王海生), research topic: semantic segmentation. 1 EI paper, 1 NN (Under Review).\n2022.09~2025.06: Ms. Liping Wang (王利萍), research topic: general image restoration. 1 EI paper.\n2022.09~2025.06: Mr. Xujie Wan (万徐杰), research topic: face image restoration. 1 TSMC (CCF-B).\n2022.09~2025.06: Ms. Chunying Liu (刘春颖), research topic: general image enhancement. 1 Mathmatics, 1 CVIU (CCF-B).\n2022.09~2025.06: Mr. Yangyang Qiu (邱杨杨), research topic: semantic segmentation. 1 Chinese paper, 1 CVIU (Under Review).\n2021.09~2024.06: Mr. Rui Dou (豆锐), research topic: face super-resolution. 1 IET CVI (CCF-C).\n2021.09~2024.06: Mr. Haonan Jin (金昊男), research topic: single image super-resolution. 1 TIM.\n2021.09~2024.06: Mr. Dawei Xu (徐大伟), research topic: semantic segmentation. 1 invention patent.\n2021.09~2024.06: Ms. Jiawen Li (李佳雯), research topic: face super-resolution. 1 ACPR.\n2020.09~2023.06: Mr. Xiang Ye (叶响), research topic: cross-modality person re-id. 1 ICPR (CCF-C).\n2020.09~2023.06: Mr. Wenjie Li (李文杰), research topic: single image super-resolution. 1 AAAI (CCF-A), 1 TMM (CCF-B). Now a Ph.D. student at Beijing University of Posts and Telecommunications.\n2020.09~2023.06: Mr. Zixaing Xu (许子祥), research topic: face super-resolution. 1 TIP (CCF-A).\n2020.09~2023.06: Ms. Mengchun Zhang (张梦纯), research topic: semantic segmentation. 1 invention patent.\n2019.09~2022.06: Mr. Hao Shao (邵昊), research topic: cross-modality person re-id. 1 Chinese patent, 1 WWW (CCF B). Now a Ph.D. student at Nankai University.\n2019.09~2022.06: Mr. Lei Tang (唐雷), research topic: face super-resolution. 1 Chinese patent, 1 EI paper, 1 TMM (CCF-B).\n2019.09~2022.06: Mr. Guoan Xu (徐国安), research topic: semantic segmentation. 1 Chinese patents, 2 TITS (CCF-B), 1 TMM (CCF-B). Now a Ph.D. student at the University of Technology Sydney.\n2019.09~2022.06: Mr. Zhengxue Wang (王正学), research topic: single image super-resolution. 1 Chinese patent, 1 ICME (CCF-B), 1 IJCAI (CCF-A), 1 TOMM (CCF-B). Now Ph.D. student at NJUST.\n2018.09~2021.06: Ms. Wan Zhang (张皖), 2 Chinese patents, 1 EI paper; now work at Huawei Technology in Nanjing.\n2017.09~2020.06: Ms. Dong Zhu (朱冬), 2 Chinese patents, 1 SCI paper, 研究生国家奖学金; now work in Suzhou.\n2017.09~2020.06: Mr. Yannan Wang (汪焰南), 2 Chinese patents,1 SCI paper; now works in Nanjing.\n2016.09~2019.06: Mr. Zangyi Hu (胡藏艺), 1 Chinese patent,1 SCI paper; now work at Huawei Technology in Nanjing."
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "课题组智能视觉感知（Intelligent VIsual Perception Group, IVIP Group）隶属于，由国家杰青、长江学者杨健教授领衔的模式计算与应用实验室（Pattern Computing and Application Laboratory, PCA Lab）"
+        ],
+        [
+          "1、目前围绕高效视觉信息表示 、重建以及理解开展以下几个方向研究："
+        ],
+        [
+          "(1) 低复杂度图像/视频复原"
+        ],
+        [
+          "研究基于深度神经网络对多媒体图像/视频进行高效重建与增强；"
+        ],
+        [
+          "(2) 高效跨模态理解与生成"
+        ],
+        [
+          "研究基于深度神经网络对来自不同传感器或模态的数据全面地理解和感知；"
+        ],
+        [
+          "(3) 高效图像/视频分析与理解"
+        ],
+        [
+          "在视觉分析的基础上，进行更高层次的语义理解，识别物体、场景和活动等。"
+        ],
+        [
+          "2、课题组要求申请学生必须具备的能力："
+        ],
+        [
+          "(1) 目标明确及热爱所学"
+        ],
+        [
+          "明确自己为什么要加入我的课题组，明确自己在课题组想要获得什么。要热爱自己的学科和专业，对将来所学 知识表现出极大的兴趣，要让真正的兴趣和喜爱来内驱自己不断前进。"
+        ],
+        [
+          "(2) 乐观开朗及坚韧不拔"
+        ],
+        [
+          "懂得科研不是一帆风顺，要坐得住板凳和耐得住寂寞，要注意点滴积累。"
+        ],
+        [
+          "(3) 勇于创新及乐于挑战"
+        ],
+        [
+          "在探索未知事物中，充满好奇心和求知欲，富有怀疑的精神，乐于尝试，并以正确心态面对挫折。具有良好的 团队合作精神，乐于阐述自己的想法，有效与导师和其他伙伴沟通。"
+        ],
+        [
+          "(4) 数学扎实及编程熟练"
+        ],
+        [
+          "具有扎实的数学功底和钻研精神，熟悉C或C++或Python，至少用过一门深度学习框架语言，比如PyTorch、 Tensorflow、Keras，并有图像/视频处理等科研项目经验。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN3lKNxACN-u-!j6MWuWE8KcTiwyKqKjUNOELX7Um2iq"
+}

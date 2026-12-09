@@ -1,0 +1,440 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "何姿",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "何姿"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "石家庄市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zihe@njust.edu.cn"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "集成电路学院（微电子学院）"
+        },
+        {
+          "label": "研究方向",
+          "value": "◆ 计算电磁学中的快速方法以及时频域分析 ◆ 电波在复杂地形及隧道中的传播问题 ◆ 小型化天线设计及仿真 ◆ 高效太阳能电池设计及仿真 ◆ 人工智能在计算电磁学中的应用 ◆ 成像算法研究及微波遥感"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "◆2016.9-2019.5 讲师 南京理工大学 电光学院通信工程系"
+        ],
+        [
+          "◆2019.5-至今 副教授 南京理工大学 电光学院通信工程系"
+        ],
+        [
+          "◆2017.6-2020.6 博士后 中国航天科工集团第二研究院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "◆2007.9-2011.6 本科 南京理工大学 电子信息工程"
+        ],
+        [
+          "◆2011.9-2016.6 硕博连读 南京理工大学 电磁场与电磁波"
+        ],
+        [
+          "◆2015.8-2016.8 联合培养 美国伊利诺伊大学(UIUC) 电子工程系"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 指导的本科生、研究生获得2019年第三届“航天科工杯”大学生科技竞赛一等奖及二等奖"
+        ],
+        [
+          "2. 指导的硕士生获得2019年 International Applied Computational Electromagnetics Society (ACES) Symposium 国际会议上获得最佳学生论文奖二等奖及入围奖（2019年）"
+        ],
+        [
+          "3.荣获国际会议组PIERS 2018颁发的“Young Scientist Award” （2019年）"
+        ],
+        [
+          "3. 荣获国际会议组ACES-China 2018颁发的“Young Scientist Award” （2018年）"
+        ],
+        [
+          "4. 参与指导的博士生在2018 International Applied Computational Electromagnetics Society (ACES) Symposium 国际会议上的建模竞赛环节（Student Modeling Contest）获得特等奖（排名第一）（2018年）"
+        ],
+        [
+          "5. 指导的硕士生获得2018年海峡两岸四地无线电科学与技术会议学生论文竞赛奖（2018年）"
+        ],
+        [
+          "6. 成功入选2017年度中国科协青年人才托举工程（2017年）"
+        ],
+        [
+          "7. 2017年度南京理工大学优秀博士学位论文（2017年）"
+        ],
+        [
+          "8. 2016年度中国电子学会优秀博士学位论文优秀奖（2016年）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE Senior Member，中国电子学会青年科学家俱乐部会员，中国电子学会高级会员。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 复杂海洋背景中电大目标电磁散射特性的抛物线方程方法研究, 61701232，国家自然科学基金青年项目，29万，2018.01.01 - 2020.12.31。（项目负责人）"
+        ],
+        [
+          "2. 复杂隧道中基于抛物线方程方法的电波传播特性研究(BK20170854)，江苏省基础研究计划（自然科学基金）-青年基金项目，20万，2017.7-2020.6。（项目负责人）"
+        ],
+        [
+          "3. 海洋环境中目标电磁散射特性快速分析方法, 2017年南京理工大学自主科研专项计划项目自由探索专项（自然科学类）,10万，2017.1-2019.1。（项目负责人）"
+        ],
+        [
+          "4. 复杂电磁背景中海上目标电磁散射特性快速分析方法研究(K201805)，东南重点实验室基金，6万，2018.1.1-2019.12.31。（项目负责人）"
+        ],
+        [
+          "5. 共形天线阵仿真及方案优化, 402民品横向科研项目, 16万, 2017.6-2018.6。（项目负责人）"
+        ],
+        [
+          "6. 2014年江苏省普通高校学术学位研究生科研创新计划项目“电大目标电磁散射特性快速分析的抛物线方程方法” 0.5万，2014.01.01 - 2014.12.31。（项目负责人）"
+        ],
+        [
+          "7. 重庆高校市级光通信与网络重点实验室开放研究基金课题“隧道中电波传播特性的抛物线方程方法研究” 5万，2018/01-2019/12。（项目负责人）"
+        ],
+        [
+          "8. 中国博士后科学基金“电大涂覆目标电磁特性的抛物线方程方法研究” 5万，2017/10-2019/10。（项目负责人）"
+        ],
+        [
+          "9. 中国科协信息科技学会联合体青年人才托举计划“海洋环境中目标电磁散射特性快速分析方法” 45万，2018/01-2020/12。（项目负责人）"
+        ],
+        [
+          "10. 电大复杂目标电磁散射特性的时域抛物线方程方法研究，中国博士后科学基金特别资助，15万，2018/03-2019/6。（项目负责人）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近年来在国际学术期刊和国际学术会议上发表论文90余篇，其中被SCI收录期刊论文50篇。"
+        ],
+        [
+          "代表作："
+        ],
+        [
+          "1. P. F. Gu, Z. He, J. Xu, K. W. Leung, R. S. Chen, \"Design of Wide Scanning Sparse Planar Array Using Hybrid Matrix-Pencil and Space-Mapping Method,” IEEE Antennas and Wireless Propagation Letters, vol. 20, issue 2, pp. 140-144, 2021. (通信作者)"
+        ],
+        [
+          "2. Y. S. Li, J. Wan, Z. He, R. S. Chen, \"Fast Solver for Uncertainty EM Scattering Problems by the Perturbed-based MLFMA\", Engineering Analysis with Boundary Elements, vol. 122, pp. 168-175, 2021. (通信作者)"
+        ],
+        [
+          "3. L. Q. Cao, Z. He, W. E. I. Sha, R. S. Chen, \"Influence of geometry of metallic nanoparticles on absorption of thin-film organic solar cells: A critical examination\", IEEE Access, vol. 8, pp. 145950 - 145959, 2020. (通信作者)"
+        ],
+        [
+          "4. S. Q. Guo, Z. He, Z. H. Fan, R. S. Chen, \"CUCA Based Equivalent Fractional Order OAM Mode for Electromagnetic Vortex Imaging\", IEEE Access, vol. 8, pp. 91070-91075, 2020.（通信作者）"
+        ],
+        [
+          "5. Y. S. Li, Y. Q. Bian, Z. He, R. S. Chen. \"EM Pulse Propagation Modeling for Tunnels by Three-Dimensional ADI-TDPE Method\", IEEE Access, vol. 8, pp. 85027-85037, 2020.（通信作者）"
+        ],
+        [
+          "6. Z. He, Y. S. Li, Y. Zhao, J. Wan, H. C. Yin, R. S. Chen. \"Uncertainty RCS Computation for Multiple and Multilayer Thin Medium-Coated Conductors by An Improved TDS Approximation\", IEEE Transactions on Antennas and Propagation, vol. 68, no. 12, pp. 8053-8061, 2020.（第一作者）"
+        ],
+        [
+          "7. J. H. Gu, Z. He. “Electromagnetic Modeling for FSS with Anisotropic Substrate by Using a Hybrid-Accelerated VSIE Method,”Engineering Analysis with Boundary Elements, vol. 133, pp. 110-117, 2020.（通信作者）"
+        ],
+        [
+          "8. S. Q. Guo, Z. He, R. S. Chen. “High Resolution 2-D Electromagnetic Vortex Imaging Using Uniform Circular Arrays,” IEEE Access, vol. 7, pp. 132430-132437, 2019.（通信作者）"
+        ],
+        [
+          "9. J. H. Gu, Z. He, H. C. Yin, R. S. Chen. “Fast Computation of Electromagnetic Scattering from a Metal-Dielectric Composite and Randomly Distributed BoRs Cluster,” IEEE Transactions on Antennas and Propagation, vol. 67, no. 12, pp. 7655-7660, 2019.（通信作者）"
+        ],
+        [
+          "10. K. C. Wang, Z. He, D. Z. Ding, R. S. Chen. “Uncertainty Scattering Analysis of 3 -D Objects with Varying Shape based on Method of Moments,” IEEE Transactions on Antennas and Propagation, vol. 67, no. 4, pp. 2835-2840, 2019."
+        ],
+        [
+          "11. L. Guan, Z. He, D. Z. Ding, R. S. Chen. “Efficient Characteristic Mode Analysis for Radiation Problems of Antenna Arrays,” IEEE Transactions on Antennas and Propagation, vol. 67, no. 1, pp. 199-206, 2019.（通信作者）"
+        ],
+        [
+          "12. Z. Cong, Z. He, R. S. Chen. “An Efficient Volumetric SBR Method for Electromagnetic Scattering from In-homogeneous Plasma Sheath,” IEEE Access, vol. 7, pp. 90162-90170, 2019.（通信作者）"
+        ],
+        [
+          "13. B. H Yin, Z. He, R. S. Chen. “Propagating and Scattering of the Electromagnetic Vortex Generated by a Spiral Parabolic Antenna,” Applied Computational Electromagnetics Society, vol. 34, no. 11, pp. 1637-1644, 2019."
+        ],
+        [
+          "14. Z. He, T. Su, H. C. Yin, R. S. Chen, “Wave Propagation Modeling of Tunnels in Complex Meteorological Environments with Parabolic Equation,”IEEE Transactions on Antennas and Propagation, vol. 66, no. 12, pp. 6629-6634, 2018.（第一作者）"
+        ],
+        [
+          "15. Z. He, H. Zeng, R. S. Chen, “Two Way Propagation Modeling of Expressway with Vehicles by Using the Three-Dimensional ADI-PE Method,” IEEE Transactions on Antennas and Propagation, vol. 66, no. 4, pp. 2156-2160, 2018.（第一作者）"
+        ],
+        [
+          "16. L. Guan, Z. He, D. Z. Ding, Y. F. Yu, W. Zhang, and R. S. Chen. “Polarization-controlled shared-aperture metasurface for generating a vortex beam with different modes,” IEEE Transactions on Antennas and Propagation, vol. 66, no. 12, pp. 7455-7459, 2018.（通信作者）"
+        ],
+        [
+          "17. Z. He, J. H. Gu, W. E. I. Sha, R. S. Chen. “Efficient Volumetric Method of Moments for Modeling Plasmonic Thin-Film Solar Cells with Periodic Structures,” Optics Express, vol.26, issue 19, pp. 25037-25046, 2018.（第一作者）"
+        ],
+        [
+          "18. H. Zeng, J. Zhao, A. Q. Cheng, L. Zhang, Z. He, R. S. Chen, “ Tuning electronic and optical properties of arsenene/C3N van der Waals heterostructure by vertical strain and external electric field,” Nanotechnology, vol. 29, 2018."
+        ],
+        [
+          "19. A. Q. Cheng, Z. He, J. Zhao, H. Zeng, R. S. Chen, “ Monolayered Silicon and Germanium Monopnictide Semiconductors: Excellent Stability, High Absorbance, and Strain Engineering of Electronic Properties,” ACS Applied Materials & Interfaces, vol. 10, pp. 5133-5139, 2018. （共同第一作者）"
+        ],
+        [
+          "20. Z. He, H. C. Yin, R. S. Chen, “ Fast Analysis of Electromagnetic Scattering from Coated Conductor with Parabolic Equation,” Applied Computational Electromagnetics Society, vol. 33, pp. 1293-1299, 2018.（第一作者）"
+        ],
+        [
+          "21. Z. He, H. C. Yin, R. S. Chen, “Wide-Angle Claerbout Scheme for Three-Dimensional Time domain Parabolic Equation and its CN, ADI, AGE solutions,” Applied Computational Electromagnetics Society, vol. 33, no. 3, pp. 251-258, 2018.（第一作者）"
+        ],
+        [
+          "22. Z. He, R. S. Chen, “An Efficient High-Order Marching-on-in-Degree Solver for Conducting and Dielectric Bodies of Revolution,” IEEE Transactions on Antennas and Propagation, vol. 65, no. 8, pp. 4374-4378, 2017.（第一作者）"
+        ],
+        [
+          "23. Z. He, R. S. Chen, “A Fast Marching-on-in-Degree Solution for Analysis of Conductors Coated with Thin Dispersive Dielectric,” IEEE Transactions on Antennas and Propagation, vol. 65, no. 9, pp. 4751-4758, 2017.（第一作者）"
+        ],
+        [
+          "24. J. H. Gu, D. Z. Ding, Z. He, R. S. Chen, “ A Low Frequency EFIE-MLFMA Solver Based on Approximate Diagonalization of the Green’s Function,” IEEE Transactions on Antennas and Propagation, vol. 65, no. 12, pp. 7150-7156, 2017."
+        ],
+        [
+          "25. Z. He, R. S. Chen, “Frequency-domain and Time-domain Solvers of Parabolic Equation for Rotationally Symmetric Geometries,” Computer Physics Communication, vol.220, pp. 181-187, 2017.（第一作者）"
+        ],
+        [
+          "26. Z. He, R. S. Chen, Wei E. I. Sha, “An Efficient Marching-on-in-Degree Solution of Transient Multiscale EM Scattering Problems,” IEEE Transactions on Antennas and Propagation, vol. 64, no. 7, pp. 3039-3046, 2016.（第一作者）"
+        ],
+        [
+          "27. Z. He, R. S. Chen, “A Novel Parallel Parabolic Equation Method for Electromagnetic Scatterings,” IEEE Transactions on Antennas and Propagation, vol. 64, no. 11, pp. 4777-4784, 2016.（第一作者）"
+        ],
+        [
+          "28. Z. He, R. S. Chen, “A Novel Marching-on-in-Degree Solver of Time Domain Parabolic Equation for Transient EM Scattering Analysis,” IEEE Transactions on Antennas and Propagation, vol. 64, no. 11, pp. 4905-4910, 2016.（第一作者）"
+        ],
+        [
+          "29. Z. He, R. S. Chen, “Fast Analysis of Wide-Band Scattering from Electrically Large Targets with Time-Domain Parabolic Equation Method,” Computer Physics Communication, vol. 200, pp. 139-146, 2016.（第一作者）"
+        ],
+        [
+          "30. Z. He, L. P. Zha, R. S. Chen, “Efficient Analysis of EM Scattering by Using Higher Order Hierarchical Linear-Linear Basis Functions,” IEEE Antennas and Wireless Propagation Letters, vol. 15, pp. 305-308, 2016. （第一作者）"
+        ],
+        [
+          "31. Z. He, D. Z. Ding, R. S. Chen, “An Efficient Marching-on-in-Degree Solver of Surface Integral Equation for Multilayer Thin Medium-Coated Conductors,” IEEE Antennas and Wireless Propagation Letters, vol. 15, pp. 1458-1461, 2016.（第一作者）"
+        ],
+        [
+          "32. Z. He, Z. H. Fan, R. S. Chen, “Spectral Element Method Based Parabolic Equation for EM Scattering Problems,” Waves in Random and Complex Media, vol. 26, issue 1, pp. 80-88, 2016.（第一作者）"
+        ],
+        [
+          "33. Z. He, R. S. Chen, “A Split-Step Pade Solution of 3D-PE Method for EM Scattering Problems,” Applied Computational Electromagnetics Society Journal, vol. 31, no. 5, pp. 524-530, 2016.（第一作者）"
+        ],
+        [
+          "34. Z. H. Fan, Z. He, D. Z. Ding, R. S. Chen, “An Efficient ACA Solution of Electromagnetic Scattering from Discrete Body of Revolution,” Applied Computational Electromagnetics Society Journal, vol. 31, no. 10, pp. 1151-1157, 2016."
+        ],
+        [
+          "35. Z. He, R. S. Chen, “A wide-angle ADI-PE Method for EM Scattering from Electrically Large Targets,” Electromagnetics, vol. 36, issue 2, pp. 94-101, 2016.（第一作者）"
+        ],
+        [
+          "36. Z. He, R. S. Chen, “A Vector Meshless Parabolic Equation Method for Three-dimensional Electromagnetic Scatterings,” IEEE Transactions on Antennas and Propagation, vol. 63, no. 6, pp. 2595-2603, 2015.（第一作者）"
+        ],
+        [
+          "37. Z. He, H. H. Zhang, R. S. Chen, “Parallel Marching-on-in-Degree Solver of Time-Domain Combined Field Integral Equation for Bodies of Revolution Accelerated by MLACA,” IEEE Transactions on Antennas and Propagation, vol. 63, no. 8, pp. 3705-3710, 2015.（第一作者）"
+        ],
+        [
+          "38. Z. He, Z. H. Fan, D. Z. Ding, R. S. Chen, “Solution of PMCHW Integral Equation for Transient Electromagnetic Scattering from Dielectric Body of Revolution,” IEEE Transactions on Antennas and Propagation, vol. 63, no. 11, pp. 5124-5129, 2015.（第一作者）"
+        ],
+        [
+          "39. Z. H. Fan, Z. He, R. S. Chen, “Marching-on-in-degree Solution of the Transient Scattering from Multiple Bodies of Revolution,” IEEE Transactions on Antennas and Propagation, vol. 64, issue 1, pp. 321-326, 2015."
+        ],
+        [
+          "40. Z. He, Z. H. Fan, D. Z. Ding, R. S. Chen, “Efficient radar cross-section computation of electrically large targets with ADI-PE method,” Electronics Letters, vol. 51, no. 4, pp. 360-362, 2015.（第一作者）"
+        ],
+        [
+          "41. Z. He, D. Z. Ding, “Efficient recursive–iterative solution for EM scattering problems,” Electronics Letters, vol. 51, no. 4, pp. 306-308, 2015.（第一作者）"
+        ],
+        [
+          "42. Z. He, Z. H. Fan, D. Z. Ding, R. S. Chen, “GPU-accelerated ADI-PE Method for the Analysis of EM Scatterings,” Electronics Letters, vol. 51, no. 21, pp. 1652-1654, 2015.（第一作者）"
+        ],
+        [
+          "43. Z. He, Z. H. Fan, D. Z. Ding, R. S. Chen, “A Vector Parabolic Equation Method Combined with MLFMM for Scattering from a Cavity,” Applied Computational Electromagnetics Society Journal, vol. 30, no. 5, pp. 496-502, 2015.（第一作者）"
+        ],
+        [
+          "44. Z. He, T. Su, R. S. Chen, “Vector Parabolic Equation Method for the Scattering from PEC Objects in Half-Space,” Applied Computational Electromagnetics Society Journal, vol. 30, no. 8, pp. 877-883, 2015.（第一作者）"
+        ],
+        [
+          "45. Z. H. Fan, Z. He, D. Z. Ding, R. S. Chen, “The Parallel Ray Propagation Fast Multipole Algorithm with Curve Asymptotic Phase Basis Function for Large-scale EM Scatterings,” Applied Computational Electromagnetics Society Journal, vol. 30, no. 4, pp. 415-422, 2015."
+        ],
+        [
+          "46. Z. He, H. H. Zhang, R. S. Chen, “Acceleration of the Impedance Matrix Filling for Marching-on-in-Degree Method by EDM,” Electromagnetics, vol. 35, issue 4, pp. 260-272, 2015.（第一作者）"
+        ],
+        [
+          "47. Z. He, L. P. Zha, R. S. Chen, “Curve linear–linear basis functions of magnetic-field and combined-field integral equations for EM scattering problems,” Electronics Letters, vol. 50, no. 25, pp. 1977-1979, 2014.（第一作者）"
+        ],
+        [
+          "48. Z. He, “A Parallel Two-Level Spectral Preconditioner for Fast Monostatic Radar Cross-Section Calculation,” Applied Computational Electromagnetics Society Journal, vol. 29, no. 8, pp. 669-676, 2014.（第一作者）"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "■ Z. He, R. S. Chen, “Parabolic Equation Methods in Electromagnetics,” Wiley Encyclopedia of Electrical and Electronics Engineering, Invited book chapter, 2018."
+        ],
+        [
+          "■ Z. He, L. Guan, R. S. Chen, “Antenna Characteristic Modes Analysis and Applications,” Wiley Encyclopedia of Electrical and Electronics Engineering, Invited book chapter, 2021."
+        ],
+        [
+          "■ 何姿，陈如山，“抛物线方程在计算电磁学中的应用,” 中国科学出版社, 2021. （编辑中, 获2020年度国家科学技术学术著作出版基金资助）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 陈如山，丁大志，樊振宏，何姿，“电大复杂外形金属目标混合建模及电磁散射快速仿真方法” ，专利号：ZL 2013 1 0342884.4，授权时间：2018-04-03."
+        ],
+        [
+          "2. 何姿，陈如山，丁大志，樊振宏，“电大复杂有耗介质目标电磁散射抛物线快速仿真方法”， 专利号：ZL 2013 1 0656182.3，授权时间：2017-12-12."
+        ],
+        [
+          "3. 何姿，陈如山，樊振宏，丁大志，“基于等效原理的区域分解阶数步进时域积分方法”，专利号：ZL 2014 1 0097181.4，授权时间：2019-01-15."
+        ],
+        [
+          "4. 何姿，陈如山，樊振宏，丁大志，“基于矩量法和抛物线方程的含腔目标电磁散射分析方法” ，专利号：ZL 2014 1 0011506.2，授权时间：2017-11-14."
+        ],
+        [
+          "5. 何姿，陈如山，樊振宏，丁大志，“掠海飞行器电磁散射特性快速仿真方法” ，专利号：ZL 2014 1 0010819.6，授权时间：2019-01-15."
+        ],
+        [
+          "6. 丁大志，陈如山，樊振宏，何姿，“飞行器编队瞬态电磁特性时域阶数步进分析方法” ，专利号：ZL 2014 1 0277754.1，授权时间：2018-09-04."
+        ],
+        [
+          "7. 丁大志，陈如山，樊振宏，何姿，“基于阶数步进金属目标的宽频带电磁特性快速预估方法” ，专利号：ZL 2014 1 0277268.X，授权时间：2019-01-04."
+        ],
+        [
+          "8. 何姿，陈如山，樊振宏，丁大志，“腔体含介质目标电磁散射混合分析方法” ，专利号：ZL 2014 1 0096243. X，授权时间：2018-03-09."
+        ],
+        [
+          "9. 陈如山，樊振宏，丁大志，何姿，“电大目标电磁散射特性快速降维分析方法” ，专利号：ZL 2014 1 0276441. 4，授权时间：2018-07-31."
+        ],
+        [
+          "10. 丁大志，陈如山，樊振宏，何姿，“基于矩阵泰勒级数展开的电磁分析方法” ，专利号：ZL 2014 1 0623726.0，授权时间：2018-09-25."
+        ],
+        [
+          "11. 陈如山，丁大志，樊振宏，何姿，“基于显式差分格式的电磁特性提取方法” ，申请号：ZL 2015 1 0195562.0，授权时间：2019-06-25."
+        ],
+        [
+          "13. 何姿，陈如山，丁大志，樊振宏，赵赟，“不确定因素的环境电磁散射特性分析方法” ，申请号：201910546713.0."
+        ],
+        [
+          "14. 何姿，陈如山，丁大志，樊振宏，万军，“具有不确定源的多处薄涂敷飞行器RCS预测方法” ，申请号：201910482898.3."
+        ],
+        [
+          "15. 何姿，陈如山，丁大志，樊振宏，李宇晟，操龙潜，“不确定性外形的电大非合作目标分类识别方法” ，申请号：202010100114.9."
+        ],
+        [
+          "16. 陈如山，丁大志，樊振宏，叶晓东，何姿，“空间微动群目标多通道盲源分离方法” ，申请号：202010282510.8."
+        ],
+        [
+          "17. 陈如山，丁大志，樊振宏，叶晓东，何姿，蔡甜甜，“基于微动周期的空间微动群目标单通道盲源分离方法” ，申请号：202010282521.6."
+        ],
+        [
+          "18. 陈如山，杜喜庆，丁大志，樊振宏，何姿，李猛猛，“基于微多普勒频率的进动锥体目标的几何参数估计方法” ，申请号：201910495137.1."
+        ],
+        [
+          "19. 陈如山，杜喜庆，丁大志，樊振宏，何姿，李猛猛，“基于卷积神经网络的弹道中段目标微动形式识别方法” ，申请号：201910496278.5."
+        ],
+        [
+          "20. 陈如山，唐之宣，李猛猛，丁大志，樊振宏，韩居正，陶诗飞，何姿，“基于空间映射的隐身超表面雷达散射截面减缩方法” ，申请号：201810221894.5."
+        ],
+        [
+          "21. 陈如山，何姿，丁大志，樊振宏，王珂琛，“非合作不确定外形的飞机雷达回波预测方法” ，申请号：201810160600.2."
+        ],
+        [
+          "22. 陈如山，何姿，丁大志，樊振宏，王沥本，“基于稀疏表示理论的微动群目标ISAR成像研究” ，申请号：202010358492.7."
+        ],
+        [
+          "23. 何姿，李宇晟，陈如山，丁大志，樊振宏，赵赟，“三维目标隐身优化方法” ，申请号：202010214596.0."
+        ],
+        [
+          "24. 陈如山、丁大志、樊振宏、何姿、李猛猛、张杰、张晓杰，提高锥体目标时频分辨率的时频分析方法，申请号：202010368491.0."
+        ],
+        [
+          "25. 陈如山、丁大志、樊振宏、何姿、李猛猛、叶晓东、张杰、张晓杰，利用深度学习卷积神经网络估计复杂微动空间锥体目标参数的方法，申请号：202010366837.3."
+        ],
+        [
+          "26. 何姿，黄霄，陈如山，丁大志，樊振宏，不确定外形旋转对称体目标电磁特性提取方法，申请号：202011531199.2."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "共同指导的博士生在2018 ACES国际会议上的建模竞赛环节（Student Modeling Contest）获得特等奖（排名第一）；指导的硕士生获得2018年海峡两岸四地无线电科学与技术会议学生论文竞赛奖；2019年IEEE ICCEM国际会议学生论文竞赛三等奖；2019年ACES国际会议学生论文竞赛二等奖级及优秀奖；指导的本科生获得2019年第三届“航天科工杯”大学生科技竞赛一等奖及二等奖。"
+        ]
+      ]
+    }
+  ]
+}

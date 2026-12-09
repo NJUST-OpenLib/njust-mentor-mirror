@@ -1,0 +1,190 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陈志强",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈志强"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫街200号南京理工大学自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081101|控制理论与控制工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向为机械系统控制、复杂网络等。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "执教经历包括南京理工大学（教授）、香港大学（The University of Hong Kong，助理教授）、英国莱斯特大学（University of Leicester，讲师）。"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "英国剑桥大学（University of Cambridge, UK）工程系博士学位（博士导师：英国皇家工程院院士 Malcolm Smith 教授）"
+        ],
+        [
+          "新加坡南洋理工大学（Nanyang Technological University, Singapore）电气电子工程系学士学位（一等荣誉学士）"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家级青年人才项目"
+        ],
+        [
+          "“江苏特聘教授”"
+        ],
+        [
+          "江苏省“双创人才”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE 高级会员"
+        ],
+        [
+          "江苏省青年科技工作者协会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "论文选录："
+        ],
+        [
+          "K. Wang, M.Z.Q. Chen*, C. Li, and G. Chen, “Passive controller realization of a biquadratic impedance with double poles and zeros as a seven-element series-parallel network for effective mechanical control,” IEEE Trans. Automatic Control, vol. 63, no. 9, pp. 3010–3015, 2018."
+        ],
+        [
+          "Y. Hu, M.Z.Q. Chen, and M.C. Smith, “Natural frequency assignment for mass-chain systems with inerters,” Mechanical Systems and Signal Processing, vol. 108, pp. 126–139, 2018."
+        ],
+        [
+          "L. Zhang, M.Z.Q. Chen*, H. Su, and G. Chen, “Event-based asynchronous communication and sampled control for synchronization of multi-agent networks with input saturation,”International Journal of Robust and Nonlinear Control, vol. 28, pp. 1871–1885, 2018."
+        ],
+        [
+          "L. Zhang, M.Z.Q. Chen*, and C. Li, “The analytic solution of the modified Algebraic Riccati Equation with a zero parameter matrix,” IEEE Trans. Automatic Control, vol. 62, no. 9, pp. 4834–4839, 2017."
+        ],
+        [
+          "M.Z.Q. Chen*, K. Wang, C. Li, and G. Chen, “Realizations of biquadratic impedances as five-element bridge networks,” IEEE Trans. Circuits and Systems–I: Regular Papers, vol. 64, no. 6, pp. 1599–1611, 2017. (Regular Paper)"
+        ],
+        [
+          "Y. Yang, Y. Chen, Y. Li, M.Z.Q. Chen, and Y. Wei, “Bioinspired robotic fingers based on pneumatic actuator and 3D printing of smart material,” Soft Robotics, vol. 4, no. 2, pp. 147–162, 2017."
+        ],
+        [
+          "Y. Hu, M.Z.Q. Chen*, S.Y. Xu, and Y. Liu, “Semiactive inerter and its application in adaptive tuned vibration absorbers,” IEEE Trans. Control Systems Technology, vol. 25, no. 1, pp. 294–300, 2017."
+        ],
+        [
+          "X.L. Jin, M.Z.Q. Chen*, and Z.L. Huang, “Minimization of the beam response using inerter-based passive vibration control congurations,\" International Journal of Mechanical Sciences, vol. 119, pp. 80–87, 2016."
+        ],
+        [
+          "M.Z.Q. Chen*, L. Zhang, H. Su, and G. Chen, “Stabilizing solution and parameter dependence of modified Algebraic Riccati Equation with application to discrete-time network synchronization,” IEEE Trans. Automatic Control, vol. 61, no. 1, pp. 228–233, 2016."
+        ],
+        [
+          "M.Z.Q. Chen*, K. Wang, Y. Zou, and G. Chen, “Realization of three-port spring networks with inerter for effective mechanical control,” IEEE Trans. Automatic Control, vol. 60, no. 10, pp. 2722–2727, 2015."
+        ],
+        [
+          "M.Z.Q. Chen*, Y. Hu, C. Li, and G. Chen, “Performance benefits of using inerter in semiactive suspensions,” IEEE Trans. Control Systems Technology, vol. 23, no. 4, pp. 1571–1577, 2015."
+        ],
+        [
+          "Y. Hu and M.Z.Q. Chen*,“Performance evaluation for inerter-based dynamic vibration absorbers,” International Journal of Mechanical Sciences, vol. 99, pp. 297–307, 2015."
+        ],
+        [
+          "L. Wang, M.Z.Q. Chen*, and Q.-G. Wang, “Bounded synchronization of a heterogeneous complex switched network,” Automatica, vol. 56, pp. 19–24, 2015."
+        ],
+        [
+          "K. Wang and M.Z.Q. Chen*, “Minimal realizations of three-port resistive networks,” IEEE Trans. Circuits and Systems–I: Regular Papers, vol. 62, no. 4, pp. 986–994, 2015. (Regular Paper)"
+        ],
+        [
+          "Y. Hu, M.Z.Q. Chen*, Z. Shu, and L.X. Huang, “Analysis and optimisation for inerter-based isolators via fixed-point theory and algebraic solution,” Journal of Sound and Vibration, vol. 346, pp. 17–36, 2015."
+        ],
+        [
+          "Y. Hu, M.Z.Q. Chen*, and Z. Shu, “Passive vehicle suspensions employing inerters with multiple performance requirements,” Journal of Sound and Vibration, vol. 333, no. 8, pp. 2212–2225, 2014."
+        ],
+        [
+          "M.Z.Q. Chen*, Y. Hu, L.X. Huang, and G. Chen, “Influence of inerter on natural frequencies of vibration systems,” Journal of Sound and Vibration, vol. 333, no. 7, pp. 1874–1887, 2014."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "M.Z.Q. Chen, K. Wang, G.R. Chen, Passive Network Synthesis: Advances with Inerter, World Scientific, 2019."
+        ],
+        [
+          "M.Z.Q. Chen, Y. Hu, Inerter and Its Application in Vibration Control Systems, Springer, 2019."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "至2017年，先后指导博士研究生（已毕业 5 人，现有 3 人执教 “211 高校”）与硕士研究生十余人。"
+        ]
+      ]
+    }
+  ]
+}

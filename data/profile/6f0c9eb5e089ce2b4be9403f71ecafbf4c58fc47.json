@@ -1,0 +1,337 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陈翘",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈翘"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "南京"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "qiaoc@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "集成电路学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市秦淮区联合村1号南京理工大学南区集成电路学院9号楼108"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/ic/cq/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "集成电路学院（微电子学院）"
+        },
+        {
+          "label": "研究方向",
+          "value": "准光学透镜天线、电磁周期性结构、电磁数值计算方法、微波/毫米波天线系统以及相关领域"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "-2020.06-2022.5 瑞典皇家理工学院 博士后"
+        ],
+        [
+          "-2022.06-2023.12 瑞典皇家理工学院 研究员"
+        ],
+        [
+          "-2024.01-2025.08 瑞典查尔姆斯理工大学 研究员（独立PI）"
+        ],
+        [
+          "-2025.09-至今 南京理工大学 教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "-2006.09-2009.06 南京市金陵中学 高中"
+        ],
+        [
+          "-2009.09-2013.06 东南大学 信息工程 工学学士"
+        ],
+        [
+          "-2013.09-2015.11 东南大学 电子与通信工程 硕士"
+        ],
+        [
+          "-2016.04-2020.05 东南大学 电磁场与微波技术 工学博士"
+        ],
+        [
+          "-2017.09-2019.09 瑞典皇家理工学院 电磁工程系 联合培养博士（国家留学基金委公派）"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "-2026年受聘南京理工大学紫金特聘教授"
+        ],
+        [
+          "-2025年入选国家海外优青"
+        ],
+        [
+          "-2025年入选江苏省高层次人才计划 “江苏特聘教授”"
+        ],
+        [
+          "-2023年个人入选瑞典国家研究委员会青年人才计划（Swedish Research Council - Starting grant, individual fellowship），资助率14%"
+        ],
+        [
+          "-2020年在国际无线电科学联盟会议URSI2020获 “最佳青年学者论文奖（Best Young Researcher Paper Award）”"
+        ],
+        [
+          "-2023年在瑞典微波周会议SMWD2023获最佳学生论文提名奖"
+        ],
+        [
+          "-2021年获IEEE Trans. Antennas Propag. “杰出审稿人(Exceptionally Performing Reviewer)”"
+        ],
+        [
+          "-2018-2022年多次获得瑞典爱立信研究基金会（Ericsson Research Foundation）的旅行资助（Travel grant）"
+        ],
+        [
+          "-2014年获东南大学 “优秀研究生”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "-IEEE高级会员、IEEE天线与传播学会、IEEE微波理论与技术学会会员"
+        ],
+        [
+          "-多次担任国际大会分会场主席， 包括IEEE天线与传播学会旗舰会议欧洲天线年会EuCAP、瑞典微波日SMWD、国际天线与传播研讨会ISAP、以及微波、天线、传播及电磁兼容无线通信技术国际研讨会IEEE MAPE等"
+        ],
+        [
+          "-2022年担任欧洲天线学校(ESoA)Invited Lecturer(欧洲天线与传播协会EurAAP主办)"
+        ],
+        [
+          "-在国际大会作学术报告20余次，其中特邀报告8次"
+        ],
+        [
+          "-长期担任多个国际和国内期刊审稿人，包括IEEE Trans. Antennas. Propag./Microw. Theory Tech./Circuits Syst. II、IEEE J. Microwaves、Appl. Phys. Lett.、IEEE AWPL、IET Microw. Antennas Propag.、IEEE Access、Sci. Rep.《微波学报》等，以及EuCAP、中国微波周等。2021年获IEEE Trans. Antennas Propag.“杰出审稿人”(Exceptionally Performing Reviewer)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "类型",
+          "名称",
+          "金额",
+          "（万元）",
+          "角色",
+          "国家高层次青年人才项目",
+          "国家自然科学基金优秀青年科学基金（海外）项目",
+          "200",
+          "主持",
+          "瑞典国家研究委员会青年人才计划项目",
+          "（Swedish Research Council –",
+          "Starting grant）",
+          "Active Aperture-Integrated Geodesic Lens Antenna for",
+          "Future Multibeam/Beam-Steering Wireless Links",
+          "300",
+          "主持",
+          "江苏省高层次人才计划",
+          "江苏省特聘教授项目",
+          "200",
+          "主持",
+          "日本Sony、Renasas公司、",
+          "美国Emerson公司、",
+          "瑞典Gapwaves公司等项目",
+          "Double-Layer Lens antenna for 77 GHz Automotive Radar、",
+          "Dual-polarized sub-THz geodesic lens antenna",
+          "110",
+          "主持",
+          "欧洲航天局（ESA）项目",
+          "Rotationally symmetric lens integrated with a series-fed CTS –",
+          "User terminal hybrid antenna for constellations",
+          "510",
+          "项目",
+          "骨干",
+          "瑞典国家科创委（Vinnova）",
+          "与瑞典爱立信项目",
+          "Highly-efficient integrated millimetre-band antennas",
+          "300",
+          "项目",
+          "骨干",
+          "Vinnova与欧洲多企业项目",
+          "Wireless Infrastructure Technology Centre at Chalmers（WiTECH）",
+          "5210",
+          "项目",
+          "骨干",
+          "美国海军研究（ONR）项目",
+          "High Power Geodesic Lens Antenna",
+          "630",
+          "项目",
+          "骨干",
+          "ESA与瑞典爱立信项目",
+          "Sub-array with triangular lattice for 5G communications",
+          "350",
+          "项目",
+          "骨干"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "-共发表学术论文40余篇，其中第一/通讯作者在Nature子刊等高水平期刊11篇，谷歌学术累计引用700余次，单篇最高引100余次，h-index 13"
+        ],
+        [
+          "-入选天线与传播汇刊IEEE Trans. Antennas. Propag.研究亮点1次"
+        ],
+        [
+          "-受邀以主要贡献作者在 IEEE Commun. Mag.、IEEE J. Microw.发表综述文章2篇"
+        ],
+        [
+          "-相关成果与日本Sony公司申请美国专利2项，被瑞典爱立信和美国卫星通信巨头Viasat公司使用"
+        ],
+        [
+          "代表性期刊论文总结"
+        ],
+        [
+          "发表期刊",
+          "篇数",
+          "一作/通讯和代表作篇数"
+        ],
+        [
+          "Nature系列",
+          "2",
+          "Nature Communications (IF=16.6) 1篇、",
+          "Light-Science & Applications (IF=20.6) 1篇"
+        ],
+        [
+          "IEEE系列",
+          "11",
+          "IEEE Trans. AP/MTT 7篇、",
+          "IEEE Commun. Mag. (IF=11.2) 1篇、",
+          "IEEE J. Microw. 1篇"
+        ],
+        [
+          "其他SCI论文",
+          "3",
+          "Appl. Phys. Lett. 等 2篇"
+        ],
+        [
+          "总计SCI论文",
+          "16",
+          "13"
+        ],
+        [
+          "详细论文信息请访问:"
+        ],
+        [
+          "-谷歌学术（需要使用镜像访问）：https://scholar.google.com/citations?user=LOiL_r4AAAAJ&hl=en"
+        ],
+        [
+          "-ResearchGate: https://www.researchgate.net/profile/Qiao-Chen-2"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "-Geodesic Lens Antenna with Twisted Waveguide；发明人：Kun Zhao、Wenfu Fu、Qiao Chen、Oscar Quevedo-Teruel；专利号：EP4544635B1；授权年份：2026年"
+        ],
+        [
+          "-Geodesic Lens Antenna with Improved Polarizer；发明人：Kun Zhao、Wenfu Fu、Qiao Chen、Oscar Quevedo-Teruel；申请号：SE2250996-2；国际公开编号：WO2024042090A1；申请年份：2022年"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "-2020-2025年在瑞典皇家理工学院（KTH）和瑞典查尔姆斯理工大学（CTH）担任3门本科和研究生课程助教：Theoretical Electrical Engineering、Applied Antenna Theory、Antenna Engineering"
+        ],
+        [
+          "-2022年担任欧洲天线学校（European School of Antennas，由欧洲天线与传播协会EurAAP组织）Invited Lecturer"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "-在瑞典皇家理工学院（KTH）和瑞典查尔姆斯理工大学（CTH）担任硕士生导师，独立指导硕士8名并完成毕业论文，发表SCI期刊1篇、会议论文1篇，在国际会议SMWD2023获奖1次，申请美国专利2项"
+        ],
+        [
+          "-在KTH/CTH/东南大学共同指导博士生7名，发表SCI期刊论文5篇、会议论文4篇"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkAOZPIkB-XZ82hh-hz5QwvkCh79Q6Hczj"
+}

@@ -1,0 +1,205 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "吴键",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "吴键"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏东台市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wuj@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "仪器科学与技术系"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "工程训练中心A-403"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84305120"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "080402|测试计量技术及仪器"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、无线传感器网络及应用；2、智能感知与测控技术；3、嵌入式网络与人工智能。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2010/11-至今，南京理工大学，机械工程学院，教学科研岗"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2006/04-2010/10，南京航空航天大学，航空宇航学院智能所，博士；"
+        ],
+        [
+          "2003/09-2006/03，南京航空航天大学，航空宇航学院智能所，硕士；"
+        ],
+        [
+          "1998/09-2002/06，东南大学，仪器科学与工程系，本科；"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "测试科学与技术（MST）、智能材料与结构（SMS）、传感技术学报等学术期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主要从事无线传感器网络、先进信号与信息处理、智能感知与测控及机械结构动态监测技术等方面的研究工作。 主持在研科研项目主要有：（1） 国家自然科学基金项目（51105209）；（2） 教育部博士点基金项目（20113219120005）；（3） 国家博士后科学基金项目（2012M511760）；（4） 江苏省重点实验室开放基金项目（KN01160）；（5） 校企合作（省工业支撑）项目（KN01172）。研究经费能够满足科研和研究生培养的需要。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Jian Wu, Xingmei Cui and Yunpeng Xu, A Novel RFID-Based Sensing Method for Low-Cost Bolt Loosening Monitoring. Sensors 2016, 16, 168, doi:10.3390/s16020168（SCI源刊）"
+        ],
+        [
+          "Jian Wu, Xingmei Cui and Yunpeng Xu. Design and Verification of a High-precision Wireless Strength Testing Node for Aircraft Structure, International Journal of Distributed Sensor Networks, 2016, 02. (SCI源刊)"
+        ],
+        [
+          "Yunpeng Xu, Jian Wu, Low-Cost Wireless Sensor Network Node Design for Multi-point Bolt Loosening Detection. Transactions of Nanjing University of Aeronautics and Astronautics, 2015, 32 (3), 318-324. （EI收录：15039623）"
+        ],
+        [
+          "Jin Wei，Wu Jian，Liu Lihua，Zhao Xia，Guide Structure Health Monitoring System Based on RFID，The 2nd International Conference on Structural Health Monitoring and Integrity Management，September, 24-26, 2014, Nanjing, China. (EI收录：20155101690868)"
+        ],
+        [
+          "Fu Shaowu，Wu Jian，Liu Lihua，Zhao Xia，Multipoint Bolts Loosening Detection System Based On Active RF，The 2nd International Conference on Structural Health Monitoring and Integrity Management，September, 24-26, 2014, Nanjing, China. (EI收录：20155101690866)"
+        ],
+        [
+          "Zixue Qiu, Jian Wu, A Wireless Sensor Network Design and Evaluation for Large Structural Strain Field Monitoring. Measurement Science and Technology, 2012, 22(7), 075205.（SCI收录：777YG；EI收录：12028735）"
+        ],
+        [
+          "吴键，梁栋，桥梁健康监测系统的异常数据特征库构建，振动测试与诊断，2012，02：287-291。（EI收录：12028735）"
+        ],
+        [
+          "Wu Jian, Yuan Shenfang, Wireless Sensor Network based Structural Strain Field Monitoring System Research, 4th International Conference on Mechanical Engineering and Mechanics, Suzhou, China, AUG 11-12: 358-363, 2011. (ISTP收录：000314078000068)"
+        ],
+        [
+          "Jian Wu, Shenfang Yuan et al., Multi-agent system design and evaluation for collaborative wireless sensor network in large structure health monitoring. Expert Systems with Applications, 2009, 37(3): 2028~2036。(SCI收录：533SY；EI收录：20094712485246）"
+        ],
+        [
+          "Jian Wu, Shenfang Yuan et al., Strain Distribution Monitoring Wireless Sensor Network Design and Its Evaluation Research on Aircraft Wingbox. International Journal of Applied Electromagnetics and Mechanics, 2009, 31, 17~28. （SCI 收录：515LT；EI收录：20094512426122）"
+        ],
+        [
+          "Jian Wu, Shenfang Yuan et al., Design and Evaluation of a Wireless Sensor Network Based Aircraft Strength Testing System. Sensors, 2009, 4195-4210. （SCI收录：462GS）"
+        ],
+        [
+          "Jian Wu, Shenfang Yuan, Xia Zhao, Yue Yin, Weisong Ye, A wireless sensor network node designed for exploring a structural health monitoring application, Smart Materials and Structures, 2007, 16(5): 1898-1906. （SCI收录：214RQ; EI收录：080911124012）"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "研究生选修课《计算机测控综合实践》、《无线传感器网络》、本科生基础课《计量学基础》、《误差理论与数据处理》等；"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "金伟，硕士研究生，2015年毕业，获国家奖学金；"
+        ],
+        [
+          "傅少武，硕士研究生，2015年毕业，获2014中国传感器创新大赛华东赛区二等奖、SMC一等奖学金；"
+        ],
+        [
+          "徐云鹏，硕士研究生，2016年毕业，获国家奖学金；"
+        ],
+        [
+          "在读硕士研究生：张涛、崔兴梅、马骏峰、李雄雄、周剑、苗明明。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCvpYOS0JUBp1HPhqbUqUlMAZK5fXPZMti0yZxZsAK16"
+}

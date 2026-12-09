@@ -1,0 +1,171 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "张宏超",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张宏超"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南新郑市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hongchao163@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要光电检测；瞬态过程干涉测试技术、图像测试技术等光电测试技术等方面的研究"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1、2004/09 – 2009/09，南京理工大学，仪器科学与技术，硕博连读。"
+        ],
+        [
+          "2、2000/09 – 2004/07，南京理工大学，理学院应用物理，学士。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "(1) mengmeng LI; Hongchao Zhang; Shen Zhong-Hua; Jian Lu ; Laser ultrasonic loading and optical interference detection of closed cracks in K9 glass, Optics Letters, 2022, 47(15): 3736-3736\n(2) Mengmeng Li; Hongchao Zhang; Jian Lu; Zhonghua Shen ; Investigation of the laser ultrasound propagation in K9 glass using optical interferometry, Chinese Optics Letters, 2022,20(2): 021203\n(3) Hengzhu Bao; Fabian Reuter; Hongchao Zhang; Jian Lu; Claus-Dieter Ohl ; Impact-driven cavitation bubble dynamics, Experiments in Fluids, 2023, 64(2): 8465-8475\n(4) Hengzhu Bao; Hongchao Zhang; Lou Gao; Mao Tang; Chong Zhang; Jian Lu ; Experimental investigations of three laser-induced synchronized bubbles, Ultrasonics Sonochemistry, 2021, 71:105375\n(5) Guangji Li; Hongchao Zhang; Chengmin Wang; Jian Lu ; Effect of 1070 nm laser intensity on parameters of In 0.3 Ga 0.7 As solar cell, CHINESE OPTICS LETTERS, 2019, 17(3): 031601-05"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "目前团队主要从事的具体方向："
+        ],
+        [
+          "（1）激光物质相互作用："
+        ],
+        [
+          "激光空泡；"
+        ],
+        [
+          "激光与液滴相互作用；"
+        ],
+        [
+          "激光等离子体瞬态诊断；"
+        ],
+        [
+          "激光诱导光学材料、半导体材料光学损伤的瞬态过程诊断和机理研究；"
+        ],
+        [
+          "高能激光与材料相互作用等"
+        ],
+        [
+          "(2) 先进光电检测技术"
+        ],
+        [
+          "光学玻璃、半导体材料内应力的光学诊断技术"
+        ],
+        [
+          "光电池、光电材料的材料光电特性表征技术"
+        ],
+        [
+          "激光瞬态干涉诊断技术"
+        ],
+        [
+          "激光超声无损检测技术"
+        ],
+        [
+          "基于激光超声的材料晶向、晶粒、残余应力等表征技术"
+        ],
+        [
+          "（3）其他"
+        ],
+        [
+          "机器视觉"
+        ],
+        [
+          "信号处理"
+        ],
+        [
+          "专用软件开发"
+        ]
+      ]
+    }
+  ]
+}

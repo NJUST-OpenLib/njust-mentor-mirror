@@ -1,0 +1,181 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "史冉",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "史冉"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "rshi@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "图像处理、机器视觉方向：交互式图像分割，医学图像分割，智能图像编辑，图像质量评估 不看学校背景，只看志向和态度！随遇而安，全力以赴！ 2027年度组内尚有研究生名额，有意者欢迎与我联系"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017.12 --- 南京理工大学计算机学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2013.8 --- 2017. 11 香港中文大学 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金青年科学基金项目 基于注视点的对象分割技术研究 2019.01-2021.12 主持"
+        ],
+        [
+          "长三角科技创新共同体联合攻关项目 2026-2029 课题负责人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[12] R.Shi#, L.Feng#, P. Wang, T. Qiao, \"A Two-stage Image Cropping Mehtod Based on Compositional Consistency\", IEEE International Conference on Image Processing, 2026 (#共同一作)"
+        ],
+        [
+          "[11] Rim El Filali, Soufiane Jdaba, Ronghui Xie, Ran Shi*, Tong Qiao*, Qiaodong Pan, Ting Wu, \"S2FB: Improving Boundary-based Object-Centric Image Segmentation Quality Evaluation\", ACM Multimedia Asia 2024 Best Student Paper Award. (*通讯作者)"
+        ],
+        [
+          "[10] T. Qiao, H. Shao, S. Xie, R. Shi*，\"Unsupervised Generative Fake Image Detector\", IEEE Transactions on Circuits and Systems for Video Technology, 2024. (*通讯作者)"
+        ],
+        [
+          "[9] Xiaofei Zhou, Songhe Wu, R. Shi*, Bolun Zheng*, Shuai Wang, Haibing Yin, Jiyong Zhang, Chenggang Yan. \"Transformer-based Multi-scale Feature Integration Network for Video Saliency Prediction\"; IEEE Transactions on Circuits and Systems for Video Technology, 2023. (*通讯作者)"
+        ],
+        [
+          "[8] R. Shi, Jing, Ma; King Ngi, Ngan; Jian, Xiong; Tong, Qiao; Objective Object Segmentation Visual Quality Evaluation Quality Measure and Pooling Method, ACM Transactions on Multimedia Computing, Communications, and Applications, 2022,18(3):1-19."
+        ],
+        [
+          "[7] R. Shi, Jian Xiong, and Tong Qiao. \"Encrypted Image Visual Security Index via Non-Local Recognizable Degree Evaluation.\" ICASSP 2022-2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP). IEEE, 2022"
+        ],
+        [
+          "[6] R. Shi; Li, Gongyang; Wei, Weijie; Zhou, Xiaofei; Liu, Zhi, \"Personalized image observation behavior learning in fixation based personalized salient object segmentation\", Neurocomputing, 2021, 445: 255-266."
+        ],
+        [
+          "[5] Qiao, Tong#; Shi, Ran#; Luo, Xiangyang; Xu, Ming; Zheng, Ning; Wu, Yiming, \"Statistical Model-Based Detector via Texture Weight Map: Application in Re-Sampling Authentication\", IEEE Transactions on Multimedia, 2019, 21(5): 1077-1092(#共同一作)"
+        ],
+        [
+          "[4] R. Shi; Ngan, King Ngi; Li, Songnan; Li, Hongliang, \"Interactive object segmentation in two phases\", Signal Processing: Image Communication, 2018, 65: 107-114"
+        ],
+        [
+          "[3] R. Shi, K. N. Ngan, and H. L. Li, Gaze-based object segmentation, IEEE Signal Processing Letters, 2017,24(10): 1493-1497."
+        ],
+        [
+          "[2] R. Shi, K. N. Ngan, S. Li, R. Paramesran and H. L. Li, Visual quality evaluation of image object segmentation: subjective assessment and objective measure, IEEE Transactions on Image Processing, 2015,24(3): 5033 – 5045."
+        ],
+        [
+          "[1] R. Shi, Zhi Liu, Huan Du, Xiang. Zhang and Liquan Shen, “Region Diversity Maximization for Salient Object Detection”, IEEE Signal Processing Letters, 19(4), 215-218, 2012."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程："
+        ],
+        [
+          "计算机逻辑基础【英】"
+        ],
+        [
+          "数据库应用技术"
+        ],
+        [
+          "研究生课程："
+        ],
+        [
+          "视觉计算工程"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "毕业生就职于杭州银行、华为、高校"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkLPcUKIPOds3fhOr71ILx8IP!SU0qFJLA"
+}

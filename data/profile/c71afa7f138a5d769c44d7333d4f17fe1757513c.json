@@ -1,0 +1,362 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "王军",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王军"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1980年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏盐城"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "副院长"
+        },
+        {
+          "label": "Email",
+          "value": "wangj1125@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "02584315462"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "满意待机控制与估计，兵器火力控制，射击效能分析，智能火控，嵌入式系统集成与应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2009.10-2014.02 南京理工大学 自动化学院任教 从事教学和兵器火力控制研究"
+        ],
+        [
+          "2014.03-2020.02 南京理工大学 先进发射协同创新中心 从事高精度控制系统研究"
+        ],
+        [
+          "2020.03-至今 南京理工大学 自动化学院，院长助理，副院长，从事兵器火力控制与作战毁伤效能评估"
+        ],
+        [
+          "2019.07-2019.10 美国蒙莫斯大学 软件科学与工程 访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2003.09-2009.09 南京理工大学本硕博 师从郭治教授 从事常规兵器火力系统作战效能研究"
+        ],
+        [
+          "2012.09-2013.01 上海外国语大学 出国外语培训"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "入选江苏省333高层次人次 第七期 第二层次, 2024"
+        ],
+        [
+          "国防科学技术进步奖二等奖（1/10), 2023"
+        ],
+        [
+          "军事科学技术进步奖二等奖（3/10), 2022"
+        ],
+        [
+          "军队科学技术进步奖二等奖（2/10), 2011"
+        ],
+        [
+          "国防科学技术进步奖三等奖（2/5)，2011"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国自动化学会、指挥控制学会、兵工学会会员、IEEE SMC会员"
+        ],
+        [
+          "中国兵工学会自动控制专委会主任委员"
+        ],
+        [
+          "中国指挥控制学会海上指挥控制专委会委员"
+        ],
+        [
+          "《火力指挥与控制》青年编委会副主任委员"
+        ],
+        [
+          "《指挥控制与仿真》、《现代防御技术》期刊编委会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主要从事兵器火力控制与作战效能方面的研究，先后参与了多型小口径火炮火控系统的设计与实现，并将火指控成果拓展到新概念武器的控制，承担了JG、DC、轻武器控制系统研制任务。承担或参与了国家自然科学基金、军科委基础加强重点项目、军科委领域基金、国防预研基金、军品横向项目20余项，成果先后获得国防科技进步二、三等奖各1项、军事科技进步奖二等奖1项、军队科技进步二等奖1项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Jingkun Zhang, Jun Wang*, Huanyu Yang, Chichen Zhang, Jiacun Wang. Fourth-order active disturbance rejection control with proximal policy optimization for parameter tuning[J]. Engineering Applications of Artificial Intelligence, 2026,184:116283. (SCI)"
+        ],
+        [
+          "[2] Huanyu Yang, Mengchu Tian, Jun Wang*, Yuming Bo, Jiacun Wang, Herny Han, Peng Zhu, Giancarlo Fortino. Realistic Infrared Image Generation Based on Physics-guided Latent Diffusion[J]. Engineering Applications of Artificial Intelligence, 2026, 167: 113752.（SCI）"
+        ],
+        [
+          "[3] Huanyu Yang, Jun Wang*, Mengchu Tian, Yuming Bo. DMPD: A Dual-Modality Fusion Method for Cross-Spectral Pedestrian Detection[J]. IEEE Transactions on Human-Machine Systems, 2025,55(4): 599-608.（SCI）"
+        ],
+        [
+          "[4] Zhou, Yu, Jun Wang*, Yuming Bo, Huanyu Yang, Peiyao Liu, and Lijun Yang. Military Aircraft Target Detection Using Enhanced YOLOv11 and Super-Resolution Algorithm[C]. 2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2025, 7744-7749. （EI）"
+        ],
+        [
+          "[5] Liu Peiyao, Jun Wang*, Jinpeng Hu, Huanyu Yang, et al. SIEP-YOLO: Small Target Cluster Detection in Aerial Images[C]. 2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 2025, 7750-7755.（EI）"
+        ],
+        [
+          "[6] Huanyu Yang, Jun Wang, Yuming Bo, Jiacun Wang*. ISTD-DETR: A deep learning algorithm based on DETR and Super-resolution for infrared small target detection[J]. Neurocomputing, 2025, 621: 129289. （SCI）"
+        ],
+        [
+          "[7] Mengchu Tian, Jun Wang*, Shaohua Yu, Meiji Cui, Huanyu Yang. Efficient unmanned aerial vehicle detection algorithm based on cross-weighted pixel reconstruction and feature selection network[J]. Engineering Applications of Artificial Intelligence, 2025, 159: 111562.（SCI）"
+        ],
+        [
+          "[8] Min Fang, Jun Wang*, \"Multi-Agent Cooperative Pursuit Algorithm for UGVs Based on MASAC[C]. 2025 4th Conference on Fully Actuated System Theory and Applications (FASTA), Nanjing, China, 2025: 787-792.（EI）"
+        ],
+        [
+          "[9] Peiyao Liu, Jun Wang*, Huanyu Yang, et al. Battlefield Ground Target Detection Based on Improved Yolov10[C]. 2025 IEEE 5th International Conference on Human-Machine Systems (ICHMS), Abu Dhabi, United Arab Emirates, 2025: 93-98.（EI）"
+        ],
+        [
+          "[10] Chichen Zhang, Jun Wang*, FanCao , Yuming Bo. Disturbance Rejection Control of Flying Rifle Based on Adaptive Prescribed Performance[C]. 2025 4th Conference on Fully Actuated System Theory and Applications (FASTA), Nanjing, China, 2025: 2741-2746.（EI）"
+        ],
+        [
+          "[11] Fan Cao, Jun Wang, Chichen Zhang. Prescribed Performance-Based Recoil Compensation Control for Flying Rifle Systems[C]. 2025 4th Conference on Fully Actuated System Theory and Applications (FASTA), Nanjing, China, 2025: 2747-2751.（EI）"
+        ],
+        [
+          "[12] 张驰宸,王军*,盛一伦,等. 近程拦阻射击的弹幕参数自适应规划方法 [J]. 南京理工大学学报, 2025, 49 (05): 511-522."
+        ],
+        [
+          "[13] 杨环宇,王军*,吴祥,等. 一种坐标通道注意力深度学习网络的军用飞机识别方法 [J]. 兵工学报, 2024, 45 (07): 2128-2143.（EI）"
+        ],
+        [
+          "[14] 杨环宇,高潇,杨丽君,王军*等. 基于多尺度特征融合的双模态行人检测方法 [J]. 南京理工大学学报, 2024, 48 (05): 650-660+533."
+        ],
+        [
+          "[15] 张贤椿,姚志军,王军,等. 基于射击时机的坦克射击门分析及改进 [J]. 火力与指挥控制, 2024, 49 (03): 124-129."
+        ],
+        [
+          "[16] 范啸晨,王军*,张贤椿. 基于聚类分析的二次火力分配方法 [J]. 指挥与控制学报, 2024, 10 (04): 516-520."
+        ],
+        [
+          "[17] 曹凡,王军*,张驰宸,等. 全驱动倾转四旋翼式飞枪的建模与控制 [J]. 上海航天(中英文), 2024, 41 (03): 159-166."
+        ],
+        [
+          "[18] 谢姜琪,姚志军,王军*,等.基于弹目交会机理的高炮着发射击毁伤概率计算[J].指挥控制与仿真,2025,47(02):102-107."
+        ],
+        [
+          "[19] 鲍尚华,王军*,张贤椿,等.基于拓展HTN分解框架的编队多层级任务分解方法[J].指挥控制与仿真,2025,47(05):24-35."
+        ],
+        [
+          "[20] Yuhao Lv, Jun Wang*, Huanyu Yang, Xianchun Zhang, Dynamic Guidance Point Obstacle Avoidance Planning Method and Optimization Based on DWA[C]. 2024 International Conference on Cyber-Physical Social Intelligence (ICCSI), Doha, Qatar, 2024: 1-6.（EI）"
+        ],
+        [
+          "[21] Yang Huanyu, Yang Lijun, Jun Wang*, et al. Infrared Small Target Detection Based on DETR Architecture and Super-Resolution Technique[C]. IEEE International Conference on Systems, Man, and Cybernetics (SMC). Kuching, Malaysia, 2024: 4480-4485.（EI）"
+        ],
+        [
+          "[22] Jinlei Lu, Jun Wang*, Weiwei Bian, et al. Intelligent Hysteresis Compensation and Tracking Control of Piezoelectric Fast Steering Mirror[C]. 2024 IEEE 4th International Conference on Human-Machine Systems (ICHMS), Toronto, Canada, 2024: 1-6.（EI）"
+        ],
+        [
+          "[23] Jun Wang*, Jiacun Wang. Real-Time Adaptive Allocation of Emergency Department Resources and Performance Simulation Based on Stochastic Timed Petri Nets [J]. IEEE Transactions on Computational Social Systems, 2023, 10(4): 1986-1996. （SCI）"
+        ],
+        [
+          "[24] Jinlei Lu, Jun Wang*, Yuming Bo and Xianchun Zhang. Hysteresis Modeling and Compensation for a Fast Piezo-Driven Scanner in the UAV Image Stabilization System [J]. Drones. 2023, 7(6):392. （SCI）"
+        ],
+        [
+          "[25] Gu Jun, Jun Wang*, Yuming Bo . An Observer-Based Adaptive Neural Network Finite-Time Tracking Control for Autonomous Underwater Vehicles via Command Filters[J]. Drones. 2023, 7(10): 563.（SCI）"
+        ],
+        [
+          "[26] Jinlei Lu, Jun Wang*, Yuming Bo, Zongkai Liu. Hysteresis modeling and compensation of a piezoelectric fast steering platform using multiple NARMA-L2 models[J]. Control Engineering Practice. 2023, 141: 105695. （SCI）"
+        ],
+        [
+          "[27] Huanyu Yang, Jun Wang*, Jiacun Wang. Efficient Detection of Forest Fire Smoke in UAV Aerial Imagery based on an Improved Yolov5 Model and Transfer Learning[J]. Remote Sensing, 2023, 15（23）: 5527.（SCI）"
+        ],
+        [
+          "[28] 郭子杰, 王军*,张贤椿,等. 基于遗传算法的自导水雷雷位优化 [J]. 指挥控制与仿真, 2024, 46 (02): 128-134."
+        ],
+        [
+          "[29] 郭子杰,陈舒思, 王军*等.对抗下的尾流自导水雷瞄点位置优化[J].兵器装备工程学报,2022,43(10):35-40."
+        ],
+        [
+          "[30] 刘幸运,王全虎, 王军*,等. 基于熵权法和FMEA的舰船信息流网络关键节点识别 [J]. 指挥控制与仿真, 2023, 45 (04): 87-91."
+        ],
+        [
+          "[31] 陈芷滢, 王军*.基于运动信息的空中目标模糊识别方法[J].指挥控制与仿真,2022,44(06):90-95."
+        ],
+        [
+          "[32] 孔振东, 王军*,刘汉宇等.高能激光武器负载对舰船电力系统的冲击分析与补偿[J].指挥控制与仿真,2022,44(04):130-135."
+        ],
+        [
+          "[33] 杨丽君,刘博, 王军*,陈天群,雷俊杰. 基于自适应新息卡尔曼滤波的脱靶量预测算法[J]. 指挥控制与仿真, 2021, 43(06): 46-52."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "薄煜明，钱龙军，王军，李银伢，戚国庆等著. 现代火控理论，科学出版社，2023. 工信部“十四五\"规划教材"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权专利与软著："
+        ],
+        [
+          "[1] 王军，薄煜明，姚志军等. 一种递阶配置的武器系统毁歼概率确定方法. ZL 201711228901.6"
+        ],
+        [
+          "[2] 王军，魏惊天，常邵飞. 一种基于效能评估的机场驱鸟设备部署方法. ZL201811385873.3"
+        ],
+        [
+          "[3] 王军，李向君. 基于分段蚁群算法优化SVM的短期风电功率预测方法. ZL 201910465975.4"
+        ],
+        [
+          "[4] 王军，严明魁，徐蕾等. 基于鲸鱼优化算法的层次化传感器部署方法. ZL 2023107569101"
+        ],
+        [
+          "[5] 王军，王宇，付小峰等. 一种坦克打击装甲类目标的毁伤效能评估方法. ZL2022102547065"
+        ],
+        [
+          "[6] 王军，曹凡，张驰宸等. 一种全驱动旋翼一体式飞枪模型及反步控制方法. ZL 202410435908.9"
+        ],
+        [
+          "[7] 王军，徐蕾，严明魁等. 一种基于智能算法的多巡飞弹航迹规划方法. ZL 2023106303261"
+        ],
+        [
+          "[8] 解军（学生），王军. 用于高炮火控系统的大闭环校射控制方法. ZL201910759993.3"
+        ],
+        [
+          "[9] 张爽（学生），王军，徐玲等. 目标航迹数据预处理中变加速运动的一步外推预测方法. ZL 201910173897.0"
+        ],
+        [
+          "[10] 徐玲（学生），王军，张爽等. 基于弹道方程的脱靶量计算方法及系统. ZL201911222015.1"
+        ],
+        [
+          "[11] 杨丽君(学生)，王军，王宇等. 基于状态方程递推预测高炮射弹脱靶量的方法. ZL02110764299.8"
+        ],
+        [
+          "[12] 陆金磊（学生），王军，杨力等. 一种提高压电式快速转向镜平台定位精度的方法. Zl 2022116615161"
+        ],
+        [
+          "[13] 范啸晨（学生），王军，张贤春. 基于聚类分析算法的1553B总线数据故障测试方法. ZL 201911180610.3"
+        ],
+        [
+          "[14] 常韶飞（学生），王军，李新磊等. 一种基于光电图像自动识别的机场低慢小目标防控方法. ZL 2019110291490.8"
+        ],
+        [
+          "[15] 王军，基于协议模板的通用数据录取与故障分析软件软，件著作权"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导在读博士研究生13名，硕士研究生15名。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "任智能导航与火力控制团队负责人，团队现有教授3位，副教授/副研究员9位。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCvpYOS0JUBpJuLwl-1Oih-0OVDjML!e7-GiT-Z9TgqZ"
+}

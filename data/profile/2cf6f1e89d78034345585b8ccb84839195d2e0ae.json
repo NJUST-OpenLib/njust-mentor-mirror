@@ -1,0 +1,132 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "徐车",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "徐车"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1994年4月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "管理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xclongshao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学经济管理学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/jjgl/xc/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1205|图书情报与档案管理"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "经济管理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要从事医疗辅助诊断、机器学习、集成学习、模型动态选择等方面的研究工作，但研究方向不限于此，对机器学习算法设计，机器学习、深度学习等方法及应用等感兴趣的学生，均可联系我，非常乐意和大家一起探索更多的领域。 Attention International Students: Due to my limited communication abilities, I am unable to provide any admission letters for pursuing a master's degree in China. Therefore, I will not respond to related emails. Thank you for your understanding."
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.01--至今，南京理工大学，经济管理学院信息管理系，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "目前正主持国家自然科学基金青年项目一项，参与国家自然科学基金面上项目三项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1]Data-driven decision model based on dynamical classifier selection, 2021, Knowledge-Based Systems.（第一作者）（中科院升级版一区）"
+        ],
+        [
+          "[2]Data-driven decision model based on local two-stage weighted ensemble learning, 2022, Annals of Operations Research.（第一作者）(ABS 3)"
+        ],
+        [
+          "[3]A supervised case-based reasoning approach for explainable thyroid nodules diagnosis, 2022, Knowledge-Based Systems.（第一作者）（中科院升级版一区）"
+        ],
+        [
+          "[4]Data-driven decision making based on evidential reasoning approach and machine learning algorithms, 2021, Applied Soft Computing.（非第一作者）（中科院升级版一区）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前正指导/协助指导若干名图书情报专业硕士研究生。每位学生均能立足个人兴趣，在入学后迅速锁定研究方向，并高效推进研究工作。"
+        ],
+        [
+          "Attention International Students: Due to my limited communication abilities, I am unable to provide any admission letters for pursuing a master's degree in China. Therefore, I will not respond to related emails. Thank you for your understanding."
+        ]
+      ]
+    }
+  ]
+}

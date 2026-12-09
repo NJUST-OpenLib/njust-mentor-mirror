@@ -1,0 +1,202 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陆一飞",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陆一飞"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1982年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏常州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "luyifei@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学计算机学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫街200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算机网络，AI for 网络，网络 for AI，数据中心网络，软件定义网络，云计算"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019/5 - 至今, 南京理工大学, 计算机学院, 副教授"
+        ],
+        [
+          "2014/2 - 2019/5, 南京理工大学, 计算机学院, 讲师"
+        ],
+        [
+          "2010/6 - 2013/12, 华为技术有限公司, 华为南京基地网络研究部,高级工程师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005/9 - 2010/6，东南大学，计算机应用技术，硕博连读"
+        ],
+        [
+          "2001/9 - 2005/6，东南大学，计算机科学与技术，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金青年基金，基于SDN架构的云环境下应用驱动的数据传输关键技术研究，主持"
+        ],
+        [
+          "2. 江苏省博士后基金（A类），面向SDN云网络应用感知的拥塞控制研究，主持"
+        ],
+        [
+          "3. 开放课题，数据中心网络下基于SDN的应用感知数据传输关键技术研究，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近五年，本人发表的具有代表性论文如下："
+        ],
+        [
+          "· Yun Lu, Yifei Lu*, Zhen Wang, Wenxin Wu, Cheng Ke, Shuanghong Liu, D-MAML: A Few-Shot Learning Algorithm for Intrusion Detection Based on Meta-Learning and Diffusion Models, IEEE Internet of Things Journal, 2026. (CCF C)"
+        ],
+        [
+          "· Hongxiang Wang, Yifei Lu*, Zhen Wang, GFCC: A Global Fast Congestion Control Mechanism Based on Software Defined Networking, IEEE Transactions on Networking, 2026. (CCF A)"
+        ],
+        [
+          "· Yifei Lu*, Jingqi Li, Shuren Li, Chanying Huang, A Fine-Grained Packet Loss Tolerance Transmission Algorithm for Communication Optimization in Distributed Deep Learning, IEEE Transactions on Network and Service Management, 2024. (CCF C)"
+        ],
+        [
+          "· Yifei Lu*, Xu Ma, Changjiang Cui, DCCS: A Dual Congestion Control Signals Based TCP for Datacenter Networks, Computer Networks, Volume 247, 2024, 110457. (CCF B)"
+        ],
+        [
+          "· Yifei Lu*, Zhengzhi Xu, Xu Ma, FAMG: A Flow-Aware and Mixed Granularity Method for Load-balancing in Data Center Networks, Computer Communications, Vol. 209, Sep. 1, 2023. pp. 415-428. (CCF C)"
+        ],
+        [
+          "· Yifei Lu*, Changjiang Cui, Xu Ma, Zeqi Ruan, A3DCT: A Cubic Acceleration TCP for Datacenter Networks, Journal of Network and Computer Applications, Volume 216, July 2023, 103654. (CCF C)"
+        ],
+        [
+          "· Shuren Li, Yifei Lu*, Jingqi Li, CAD-IDS: An Cooperative Adaptive Distributed Intrusion Detection System with Fog Computing, In Proceedings of the 25th IEEE International Conference on Computer Supported Cooperative Work in Design (IEEE CSCWD 2022), Huangzhou, China, May 4-6. (CCF C)"
+        ],
+        [
+          "· Jingqi Li, Yifei Lu*, Zhengzhi Xu, Shuren Li, Lei Qian, MILP: A Memory Improved LSTM Prediction Algorithm for Gradient Transmission Time in Distributed Deep Learning, IEEE International Conference on Communications (ICC 2022), Seoul, South Korea, May 16–20. (CCF C)"
+        ],
+        [
+          "· Yifei Lu*, Xu Ma, Zhengzhi Xu, Choose a correct marking position: ECN should be freed from tail mark, Computer Networks, Volume 197, 2021, 108329. (CCF B)"
+        ],
+        [
+          "· Yifei Lu*, Xu Ma, Zhengzhi Xu, FAMD: A Flow-Aware Marking and Delay-based TCP algorithm for datacenter networks, Journal of Network and Computer Applications, Volume 174, 2021, 102912.(CCF C)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "陆一飞，谭晓楠，基于OpenFlow协议的恶意网站防护方法（专利号：201510571986.2），2018.12.6。"
+        ],
+        [
+          "陆一飞，一种基于拥塞队列长度的TCP拥塞控制方法（专利号：201610362996.X），2019.6.6。"
+        ],
+        [
+          "陆一飞，马旭，基于DCTCP的快速拥塞反馈方法（专利号：ZL202010235323.4），2022.10.14。"
+        ],
+        [
+          "陆一飞，徐正知，数据中心环境下细粒度级别混合的负载均衡方法（专利号：ZL202010265645.3），2022.10.14。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：计算机网络，TCP/IP原理与技术；"
+        ],
+        [
+          "研究生课程：传感器系统实践，网络实验；"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPWn08!4a8lcnorxW!2hihPJfwe!INCsIjxAi!PFFS4j"
+}

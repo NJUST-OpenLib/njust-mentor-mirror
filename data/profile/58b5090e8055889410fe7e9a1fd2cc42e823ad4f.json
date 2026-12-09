@@ -1,0 +1,306 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "孙帅",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙帅"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "shuai.s@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学瞬态物理全国重点实验室"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫街200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "计算流体力学、水中高速弹道理论与技术、船舶推进与节能技术、螺旋桨优化设计及水动力空化噪声性能预报"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025年6月-至今 南京理工大学瞬态物理全国重点实验室 副研究员"
+        ],
+        [
+          "2021年1月-2025年6月 南京理工大学瞬态物理全国重点实验室 讲师"
+        ],
+        [
+          "2023年9月-2023年11月 芬兰阿尔托大学进修"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2019.9—2020.9 纽卡斯尔大学工程学院船舶与海洋工程联培博士"
+        ],
+        [
+          "2015.9—2020.12 哈尔滨工程大学船舶工程学院力学专业博士"
+        ],
+        [
+          "2013.9—2015. 7 哈尔滨工程大学船舶工程学院船舶与海洋结构物设计制造专业硕士"
+        ],
+        [
+          "2009.9—2013. 7 哈尔滨工程大学船舶工程学院船舶与海洋工程专业本科"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任《中国舰船研究》第二届青年编委；"
+        ],
+        [
+          "担任Physics of Fluids、Ocean Engineering等十余个国际高水平期刊的审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "序号",
+          "项目名称",
+          "项目类别",
+          "（精确到项目子类）",
+          "经费总额（万）",
+          "执行起止时间",
+          "项目",
+          "负责人",
+          "本人排序/总人数"
+        ],
+        [
+          "1",
+          "泵喷推进器梢隙空化涡失稳机制及其诱导耦合激振特性研究",
+          "国家自然科学基金青年基金项目",
+          "30",
+          "2024.01-2026.12",
+          "孙帅",
+          "1/3"
+        ],
+        [
+          "2",
+          "超空泡XXX",
+          "其他纵向科研项目",
+          "319.8",
+          "2023.03-2025.12",
+          "孙帅",
+          "1/12"
+        ],
+        [
+          "3",
+          "XXX冲击特性研究",
+          "基础加强项目一般基金",
+          "145",
+          "2023.11-2025.11",
+          "孙帅",
+          "1/10"
+        ],
+        [
+          "4",
+          "XXX优化设计研究",
+          "基础加强项目一般基金",
+          "30",
+          "2021.11-2023.06",
+          "孙帅",
+          "1/8"
+        ],
+        [
+          "5",
+          "考虑空化效应的泵喷推进器叶梢泄漏涡失稳机理研究",
+          "江苏省自然科学基金青年基金项目",
+          "20",
+          "2021.07-2024.06",
+          "孙帅",
+          "1/3"
+        ],
+        [
+          "6",
+          "XXX稳定性研究",
+          "其他纵向科研项目",
+          "611",
+          "2023.03-2025.12",
+          "郭则庆",
+          "2/12"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1) Zhu M, Sun S, Guo Z, et al. Numerical study on the high-speed water entry of projectiles at extremely small angles[J]. Acta Mechanica Sinica, 2026, 42(5): 325400.（WOS:001714812600003）"
+        ],
+        [
+          "2) Xuepu Yan, Shuai Sun*, Mo Zhu, Tengfei Xu, Pengfei Liu, Zeqing Guo*,Study on the high-speed shallow-angle water entry of cylinders with varying densities,Journal of Fluids and Structures,Volume 139,2025,104429.（WOS:001585506200001）"
+        ],
+        [
+          "3) Sun S, Qin T, Li X. Research of scale effect on propeller bearing force of a four-screw ship in oblique flow[J]. Physics of Fluids, 2024, 36(10): 107145.（001338997800026）"
+        ],
+        [
+          "4) Zeqing Guo, Xuepu Yan, Shuai Sun, Rushi Liu, Mo Zhu, Bingzhang Huo, Longfei Zhao, Ke Fang; Experimental study on the high-speed water entry of cylinders at shallow angles. Physics of Fluids 1 October 2024; 36 (10): 104123. (WOS:001345860500009)"
+        ],
+        [
+          "5) Zeqing Guo, Rushi Liu, Shuai Sun*, Huanhao Zhang; Research on the flow field and trajectory characteristics of high-speed projectile entry water in waves. Physics of Fluids 1 December 2024; 36 (12): 124124. （WOS:001379535200001）"
+        ],
+        [
+          "6) Xuepu Yan, Rushi Liu, Bingzhang Huo, Shuai Sun, Zeqing Guo. Numerical investigation of sequential water entry for two projectiles at varied entry angles[J]. Physics of Fluids, 2024, 36(6): 063319.（WOS:001244451000006）"
+        ],
+        [
+          "7) Kaiqiang Weng, Cong Sun, Kang Han, Chao Wang, Shuai Sun, Peng Li, Jian Hu,Experimental/numerical investigation on the hydrodynamic and noise characteristics of pump-jet propulsion,Ocean Engineering,Volume 307,2024,117995,"
+        ],
+        [
+          "8) Kaiqiang Weng, Fei Shao, Jiandong Li, Shuai Sun*, Chao Wang; Prediction of steady hydrodynamic performance of pump jet propulsion based on free wake vortex model. Physics of Fluids1 August 2024; 36 (8): 087103. https://doi.org/10.1063/5.0214540"
+        ],
+        [
+          "9) Shuai Sun, Yuan Zhang, Zeqing Guo, Xiang Li, Zhengui Huang, Research on propeller bearing force of a four-screw ship in oblique flow [J].Ocean Engineering, 2023, 276: 114164"
+        ],
+        [
+          "10) Shuai Sun, Yuan Zhang, ZeqingGuo, Zhengui Huang. Fluctuation characteristics of hull surface force of a four screw vessel in oblique flow [J]. Physics of Fluids. 2023, 35, 017130"
+        ],
+        [
+          "11) Shuai Sun, Yuchang Zhi, XiangLi, ZeqingGuo. Numerical investigation on cavitating wake dynamic of a propeller with bionic tubercle leading-edge[J]. Ocean Engineering, 2022, 252:111240"
+        ],
+        [
+          "12) ShuaiS,Zhiqiang H, Chao W, et al. Numerical Prediction of Scale Effect on Propeller Bearing Force of a Four-screw Ship[J]. Ocean Engineering, 2021, 229: 108974 (SCI 1区:000648525500033)"
+        ],
+        [
+          "2313) Sun S,Wang C, Guo C, et al. Numerical study of scale effect on the wake dynamics of a propeller[J]. Ocean Engineering, 2020, 196: 106810. (SCI 1区：000514216500058)"
+        ],
+        [
+          "14) Shuai S, Xin C, Chunyu G, Hongyu Z, Chao W. Numerical investigation of scale effect of nominal wake of four-screw ship, Ocean Engineering, 183 (2019) 208–223 (SCI 1区: 000483626500016)"
+        ],
+        [
+          "15) Shuai S, Xin C, Wenquan W, Chunyu G, Hongyu Z, Numerical Simulation of Wake Field and Propulsion Performance in a Four-screw Ship.Ocean Engineering, 186 (2019) 106092(SCI 1区：000479025700015)"
+        ],
+        [
+          "16) Sun Shuai, Li Liang, Wang Chao*., et al., Numerical prediction analysis of propeller exciting force for hull-propeller-rudder system in oblique ?ow, International Journal of Naval Architecture and Ocean Engineering 2018, 10(1), 69-84 （SCI 1区:000423894000007）"
+        ],
+        [
+          "17) 孙帅,王超,常欣,支玉昌.浅水效应对船舶阻力及流场特性的影响分析[J].哈尔滨工程大学学报,2017,38(04):499-505. EI检索WOS:20172603860817"
+        ],
+        [
+          "18) 孙帅,常欣,叶礼裕,王超,张洪雨.四桨推进船舶螺旋桨负荷数值计算分析[J].哈尔滨工程大学学报,2017,38(09):1351-1358. EI检索WOS:20174804477453"
+        ],
+        [
+          "19) 孙帅, 常欣, 王超, 等. 浅水效应对螺旋桨轴承力的影响分析[J]. 船舶力学, 2020, 24(2): 161-169. EI检索WOS:20201108304422"
+        ],
+        [
+          "20) S Sun，X Chang， H Zhang， L Ye. Non-cavitation noise numerical simulation of propeller behind ship hull. Proceedings of the 27th International Ocean and Polar Engineering Conference, ISOPE 2017. EI检索WOS:20175204583012 (国际会议论文)"
+        ],
+        [
+          "21) Shuai Sun, Jiangbo Zhu, Chunyu Guo, Chao Wang, Yuan Zhang. Mutual Interference Research on Propeller Bearing Force Caused by Propellers Distribution. Sixth International Symposium on Marine Propulsors smp’19, Rome, Italy, May 2019 (国际会议论文)"
+        ],
+        [
+          "22) Sun, S., Chang, X., Chen, G. J., & Zhi, Y. C. (2015). The Influence of Material Properties on the Hydrodynamic Performance of Propeller. Advanced Materials Research, 1120–1121, 1356–1362. https://doi.org/10.4028/www.scientific.net/amr.1120-1121.1356(国际会议论文)"
+        ],
+        [
+          "23) Xin Chang, Shuai Sun*, Yuchang Zhi, Yuming Yuan. Investigation of the e?ects of a fan-shaped Mewis duct before a propeller on propulsion performance. Journal of Marine Science and Technology. 2018(5):1-14 SCI 1区WOS:000459303000004"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请和授权国家发明专利10余项，登记软件著作权4项。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士和博士研究生6名。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "水中弹道团队"
+        ],
+        [
+          "水中弹道团队主要依托于南京理工大学瞬态物理国家重点实验室，团队成员十余名，其中院士1名，正高级职称4名，副高级职称8名，中级职称3名，博士后1名，在读博、硕士研究生三十余名。团队研究方向属于双一流建设学科——兵器科学与技术，目前承担国家级重大、重点项目及省部级项目多项，科研经费充足，与行业相关单位建立了紧密的合作关系。本研究方向建有国内规模最大、水平一流的水中弹道试验与测试平台，包含建筑面积1000平米的水中弹道机理研究实验室、占地1500余平米的水中弹道试验靶道以及占地800亩的水下科学实验中心。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEXUGbyqEulVMLAWW70U7BjkkW!lNo1LJmaN6c7oDCvt"
+}

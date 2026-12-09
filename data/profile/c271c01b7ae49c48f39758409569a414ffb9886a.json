@@ -1,0 +1,201 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "石林",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "石林"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "烟台"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lshi@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://ebe.njust.edu.cn/e7/eb/c17807a321515/page.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0830|环境科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "电驱动膜分离技术，污水电化学处理技术，新兴微量污染物迁移与转化，有机固废资源化处理，动态仿真与机器学习的环境应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.03-至今，南京理工大学，环境与生物工程学院，副教授"
+        ],
+        [
+          "2019.11-2021.11，都柏林圣三一大学（Trinity College Dublin），研究员"
+        ],
+        [
+          "2016.12-2017.3，卡耐基梅隆大学（Carnegie Mellon University），交流"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015.09-2019.09，爱尔兰国立高威大学（University of Galway），博士"
+        ],
+        [
+          "2012.09-2015.06，合肥工业大学，建筑与土木工程，硕士"
+        ],
+        [
+          "2008.09-2012.06，合肥工业大学，给水排水工程，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 国家自然科学基金青年项目：基于微量污染物同步去除的纳米耦合电渗析过程构建及协同机制，2024.01-2026.12，30万元，主持"
+        ],
+        [
+          "[2] 南京理工大学自主科研专项：电场调控下离子交换膜表面纳米微粒功能激发及微量污染物响应机制，2023.08-2025.08，10万元，主持"
+        ],
+        [
+          "[3] 南京理工大学教育发展基金会：启动经费，2022.03-2025.03，6万元，主持"
+        ],
+        [
+          "[4] 爱尔兰科学研究委员会Research fellowship：Development of multipurpose microbial electrolysis system for in-situ enhancement of methane production and antibiotics degradation in anaerobic digesters, 2019.10-2021.10，9.2万欧元，主持"
+        ],
+        [
+          "[5] 爱尔兰自然科学基金委-天然气署联合基金：Novel electrodialysis technology for nutrient recovery from digestate, 2021.01-2024.01，32.3万欧元，主要研究者"
+        ],
+        [
+          "[6] 爱尔兰可持续发展能源署：Integration of anaerobic digestion and electrodialysis for methane yield promotion and ammonium in-situ recovery, 2021.01-2024.01，9.4万欧元，主要研究者"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Xincheng Ji, Haoming Chen, Hongfei Zhang, Yuanming Guo, Jizhong Meng, Xinmin Zhan, Liwen Xiao, Lin Shi*. Significantly improved antibiotics removal and material utilization in novel electrodialysis integrated with nanostructured carbon microspheres. Water Research 2025, 287, 124361."
+        ],
+        [
+          "[2] Chen Ding, Yun Lang, Liwen Xiao, Xinmin Zhan, Lin Shi*, Veterinary antibiotics in contaminated animal manure: Fate, removal challenges, and future perspectives on conventional and emerging technologies. Emerging Contaminants 2025, 11(3), 100515."
+        ],
+        [
+          "[3] Yuanming Guo, Zhen Wang, Chenglin Hou, Hongrui Li, Wenhao Chen, Hongchao Li, Haoming Chen, Lin Shi*. Remediation of polycyclic aromatic hydrocarbon-contaminated soil using microwave-activated persulfate oxidation system. Sustainability 2025, 17 (11), 4897."
+        ],
+        [
+          "[4] Jizhong Meng, Lin Shi, Yuansheng Hu, Zhongzhong Wang, Zhenhu Hu, Xinmin Zhan. Integration of anaerobic digestion and electrodialysis for methane yield promotion and in-situ ammonium recovery. Bioresource Technology 2024, 402, 130770."
+        ],
+        [
+          "[5] Lin Shi, Cetao Zhan, Wenjing Bai, Wei Wang, Shoujun Yuan, Zhenhu Hu. Enhanced degradation of arsanilic acid and in situ recovery of inorganic arsenic in a two-stage bioelectrochemical process. Frontiers of Environmental Science & Engineering 2025, 19 (8), 101."
+        ],
+        [
+          "[6] Jizhong Meng, Lin Shi*, Shun Wang, Zhenhu Hu, Akihiko Terada, Xinmin Zhan*. Membrane fouling during nutrient recovery from digestate using electrodialysis: Impacts of the molecular size of dissolved organic matter. Journal of Membrane Science 2023, 685, 121974."
+        ],
+        [
+          "[7] Jizhong Meng, Lin Shi*, Zhenhu Hu, Yuansheng Hu, Lens Piet, Shun Wang, Xinmin Zhan*. Novel electro-ion substitution strategy in electrodialysis for ammonium recovery from digested sludge centrate in coastal regions. Journal of Membrane Science 2022, 642, 12001."
+        ],
+        [
+          "[8] Lin Shi, Zhenhu Hu, Walquiria Silva Simplicio, Songkai Qiu, Liwen Xiao, Brendan Harhen, Xinmin Zhan*. Antibiotics in nutrient recovery from pig manure via electrodialysis reversal: Sorption and migration associated with membrane fouling. Journal of Membrane Science 2020, 597, 117633."
+        ],
+        [
+          "[9] Lin Shi, Sihuang Xie, Zhenhu Hu, Guangxue Wu, Liam Morrison, Peter Croot, Hongying Hu, Xinmin Zhan*. Nutrient recovery from pig manure digestate using electrodialysis reversal: membrane fouling and feasibility of long-term operation. Journal of Membrane Science 2019, 573, 560-569."
+        ],
+        [
+          "[10] Lin Shi, Wei Wang, Shoujun Yuan, Zhenhu Hu*. Electrochemical Stimulation of Microbial Roxarsone Degradation under Anaerobic Conditions. Environmental Science & Technology 2014, 48 (14), 7951-7958."
+        ],
+        [
+          "[11] Lin Shi, Zhenhu Hu, Yu Wang, Er Bei, Piet N.L. Lens, Olivier Thomas, Yuansheng Hu, Chao Chen, Xinmin Zhan*. In situ electrochemical oxidation in electrodialysis for antibiotics removal during nutrient recovery from pig manure digestate. Chemical Engineering Journal 2021, 413, 127485.保存"
+        ],
+        [
+          "[12] Lin Shi, Yuansheng Hu, Sihuang Xie, Guangxue Wu, Zhenhu Hu*, Xinmin Zhan*, Recovery of nutrients and volatile fatty acids from pig manure hydrolysate using two-stage bipolar membrane electrodialysis. Chemical Engineering Journal 2018, 334, 134-142."
+        ],
+        [
+          "[13] Lin Shi, Walquiria Silva Simplicio, Guangxue Wu, Zhenhu Hu, Hongying Hu, Xinmin Zhan*. Nutrient recovery from digestate of anaerobic digestion of livestock manure: a review. Current Pollution Reports 2018, 4, 74-83."
+        ],
+        [
+          "[14] Lin Shi, Liwen Xiao, Zhenhu Hu, Xinmin Zhan*. Nutrient recovery from animal manure using bipolar membrane electrodialysis: Study on product purity and energy efficiency. Water Cycle 2020, 1, 54–62."
+        ],
+        [
+          "[15] Lin Shi, Hailong Wang, Shoujun Yuan, Wei Wang, Zhenhu Hu*. Thermophilic composting performance of pig manure spiked with Carbadox. Environmental Engineering & Management Journal 2016, 15 (10), 2155-2162."
+        ],
+        [
+          "[16] Lin Shi, Ruochen Ni, Sijia Chen, Jingwei Feng*. Adsorption behavior of typical herbicides in water on activated carbon fiber. Chinese Journal of Environmental Engineering. 2014, 8 (10), 4135-4140."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KHK4sgQmFrVoOoB2ZBdImMeUB0j0deQllF8-6LNAtEi0"
+}

@@ -1,0 +1,218 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "曹云",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "曹云"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖南醴陵"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "cy1990@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学机械工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "智能微机电系统、先进微驱动与控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019年5月至今 南京理工大学 副教授"
+        ],
+        [
+          "2017年7月−2019年5月 南京理工大学 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012年9月−2017年6月 南京理工大学 博士"
+        ],
+        [
+          "2008年9月−2012年6月 南京理工大学 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国国际大学生创新大赛（2025）全国金奖 优秀指导老师"
+        ],
+        [
+          "“建行杯”江苏大学生创新大赛（2025）优秀指导老师"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE Member，中国微米纳米技术学会高级会员"
+        ],
+        [
+          "国际SCI期刊Applied Sciences客座编辑，重庆大学学报、探测与控制学报等期刊青年编委"
+        ],
+        [
+          "国家自然科学基金通讯评议专家"
+        ],
+        [
+          "Defence Technology，IEEE Sensors Journal，Sensors and Actuators A: Physical，Microsystem Technologies，Microwave and Optical Technology Letters等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金面上项目1项、青年基金项目1项、其他省部级项目多项"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表学术论文60余篇，代表性论文列出如下："
+        ],
+        [
+          "[9] Xiaoyu Kong, Yun Cao*, Wanli Ma, et al. A MOEMS safety and arming device based on coupled electrothermal and centrifugal actuators, IEEE/ASME Transactions on Mechatronics, 2024, 1-12."
+        ],
+        [
+          "[8] Hengbo Zhu, Yun Cao*, et al. Dynamic modeling of a MEMS electro-thermal actuator considering micro-scale heat transfer with end effectors[J]. Journal of Microelectromechanical Systems, 2024."
+        ],
+        [
+          "[7] Xiaoyu Kong, Yun Cao*, Hengbo Zhu, et al. A self-latching MEMS optical interrupter with status monitoring for laser initiation system, IEEE Transactions on Electron Devices, 2023, 70(5): 2473-2480."
+        ],
+        [
+          "[6] Hengbo Zhu, Yun Cao*, Xiaoyu Kong, et al. Selecting robust multi-objective optimization of a MEMS electro-thermal actuator considering multi-source uncertainties[J]. IEEE Transactions on Electron Devices, 2023, 70(7): 3820-3827."
+        ],
+        [
+          "[5] Haining Lu, Yun Cao*, Hengbo Zhu, et al. Dynamic quantitative visualization of transient shear stresses in solids. Optics Letters, 2022, 47(16): 4103-4106."
+        ],
+        [
+          "[4] Hengbo Zhu, Zhanwen Xi, Weirong Nie, Shenghong Lei, Yun Cao*. Modeling and parametric analysis of an acceleration bandpass inertial microswitch. IEEE Transactions on Electron Devices, 2022, 69(7): 3892-3900."
+        ],
+        [
+          "[3] Hengbo Zhu, Yun Cao*, Zhanwen Xi, et al. A novel inertial microswitch with dynamic acceleration band-pass characteristics, IEEE Electron Device Letters, 2021, 42(7): 1049-1052."
+        ],
+        [
+          "[2] Yun Cao, Haotian Liu, Hao Chen, et al. Dynamic Thermal Characterization of MEMS Electrothermal Actuators in Air, IEEE Sensors Journal, 2021, 21(14): 15979-15986."
+        ],
+        [
+          "[1] Yun Cao, Z Xi, P Yu, et al. Optical measurement of the dynamic contact process of a MEMS inertial switch under high shock loads, IEEE Transactions on Industrial Electronics, 2017, 64(1): 701-709."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：《机电与微机电系统设计》、《引信系统动力学及仿真》"
+        ],
+        [
+          "研究生课程：《微机电器件加工技术》、《信息感知与目标探测技术》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导博士生2名，硕士生12名"
+        ],
+        [
+          "指导学生获中国国际大学生创新大赛全国金奖1项、“建行杯”江苏大学生创新大赛江苏省一等奖2项（南京理工大学校赛冠军）、全国青年科普创新实验暨作品大赛江苏省一等奖1项、中国工程机器人大赛暨国际公开赛优胜奖1项、江苏省大学生机器人大赛省奖3项等"
+        ],
+        [
+          "指导学生获研究生国家奖学金4人次"
+        ],
+        [
+          "每年可招收1名博士研究生、3-4名硕士研究生。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KATGiWWYrzRjWKxHUgquJpSsKLT3IZM0R2gRjAlQy3tC"
+}

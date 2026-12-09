@@ -1,0 +1,193 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "田梦楚",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "田梦楚"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "云南"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "tianmengchu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "深度学习目标检测及语义分割方法，基于智能优化的雷达、光电传感器目标跟踪，智能优化及分析决策等方法研究"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022年11月--至今 南京理工大学，智能制造学院，副教授"
+        ],
+        [
+          "2020年10月--2022年10月 南京理工大学， 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014年9月--2020年11月 南京理工大学，控制科学与工程，博士"
+        ],
+        [
+          "2009年9月--2012年4月 南京理工大学，控制理论与控制工程，硕士"
+        ],
+        [
+          "2005年9月--2009年6月 南京理工大学，自动化，本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "“离散非线性随机系统的控制与滤波”，获2021年度江苏省科学技术奖三等奖，排名第三（3/5）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "EI期刊《计算机工程与应用》编委"
+        ],
+        [
+          "《计算机工程》青年编委"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金等纵向项目及其他横向项目"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Mengchu Tian*, Zhimin Chen, Huifen Wang, Linyan Liu. An Intelligent Particle Filter for Infrared Dim Small Target Detection And Tracking, IEEE Transactions on Aerospace and Electronic Systems, 2022.（SCI）"
+        ],
+        [
+          "Mengchu Tian, Yuming Bo, Zhimin Chen, Panlong Wu, Cong Yue. A New Improved Firefly Clustering Algorithm for SMC-PHD Filter. Applied Soft Computing, 2019(85): 105840. （SCI）"
+        ],
+        [
+          "Mengchu Tian, Yuming Bo, Zhimin Chen, Panlong Wu, Cong Yue. Multi-target Tracking Method Based on Improved Firefly Algorithm Optimized Particle Filter. Neurocomputing, 2019,359(24): 438-448. （SCI）"
+        ],
+        [
+          "Mengchu Tian, Yuming Bo, Zhimin Chen, Panlong Wu, Gaopeng ZHAO. Improved Adaptive Particle Filter for Integrated Navigation System, CMES: Computer Modeling in Engineering & Sciences, 2015, 108(5):285-301.（SCI）"
+        ],
+        [
+          "田梦楚, 薄煜明, 陈志敏, 吴盘龙, 赵高鹏. 萤火虫算法智能优化粒子滤波[J]. 自动化学报, 2016, 42(1): 89−97. 2016.（EI）"
+        ],
+        [
+          "田梦楚, 薄煜明, 陈志敏, 吴盘龙, 岳聪, 王华.基于萤火虫优化粒子滤波的新型机动目标跟踪算法, 控制与决策, 2017, 32(10): 1758-1766. （EI）"
+        ],
+        [
+          "Mengchu Tian, Yuming Bo, Zhimin Chen, Panlong Wu, Cong Yue. Improved GPS System Performance Estimation Algorithm Based on Gaussian Sum Filter. 16th International Conferenceon Optical Communication and Networks (ICOCN’2017), 2017. （EI）"
+        ],
+        [
+          "Mengchu Tian, Jun Wang*, Shaohua Yu, Meiji Cui, Huanyu Yang. Efficient UAV detection algorithm based on cross-weighted pixel reconstruction and feature selection network[J]. Engineering Applications of Artificial Intelligence, 2025, 159: 111562."
+        ],
+        [
+          "Mengchu Tian, Meiji Cui*, Zhimin Chen, Yingliang Ma, Shaohua Yu. MFR-YOLOv10: Object detection in UAV-taken images based on multilayer feature reconstruction network[J]. Chinese Journal of Aeronautics, 2025, 38(11): 103456."
+        ],
+        [
+          "Mengchu Tian, Shaohua Yu*, Linyan Liu, Meiji Cui. Evolutionary game decision-making method for high dynamic UAV swarm attack-defense considering uncertain factor influences[J]. Complex & Intelligent Systems, 2025, 11(8): 345."
+        ],
+        [
+          "Mengchu Tian, Zhimin Chen, Yubin Fang*. An intelligent self-optimization SMC-PHD filter for multitarget tracking[J]. Transactions of the Institute of Measurement and Control, 2026, 48(2): 349-359."
+        ],
+        [
+          "Mengchu Tian, Zhimin Chen, Yubin Fang*. Adaptive interacting multiple model particle filter based on a dual-pattern bat algorithm for maneuvering target tracking[J]. Proc. IMechE. Part G: Journal of Aerospace Engineering, 2024, 239(4): 293-311."
+        ],
+        [
+          "田梦楚*, 柳林燕, 陈志敏, 方昱斌. 基于弹性机制的萤火虫优化粒子滤波算法[J]. 控制与决策, 2024, 39(2): 420-428."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程《智能制造系统设计与实战（Ⅰ）》、《智能制造解决方案综合实践》、《自动控制基础》"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLY!4DcxOzn!9tAahs5EBw5F3haEhYDuy83O7k35b-ds"
+}

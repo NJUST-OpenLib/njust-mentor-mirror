@@ -1,0 +1,222 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "高明周",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "高明周"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jsycgaomingzhou@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学智能科学与技术学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省江阴市福星路8号 南京理工大学 正心楼A楼3楼 A306"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2016.6-2017.2 中国航发集团控制系统研究所 高级工程师"
+        ],
+        [
+          "2017.2-2017.9 远景能源 高级工程师"
+        ],
+        [
+          "2017.10-至今 南京理工大学"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2021-2023 上海交通大学 机械工程 博士后"
+        ],
+        [
+          "2013-2016 上海交通大学 航天器动力学与控制 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1、上海交通大学优秀博士学位论文，2016年；"
+        ],
+        [
+          "2、江苏省双创博士，2018年；"
+        ],
+        [
+          "3、军工单位的装备贡献奖，2023年；"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1、IEEE Transactions on Neural Networks and Learning Systems等多个期刊审稿人"
+        ],
+        [
+          "2、中国航发控制系统研究所 航空发动机装备 技术顾问"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "2025-2026 中国航发 XXXX超精密检测装备 300万"
+        ],
+        [
+          "2024-2025 中国航发 航空发动机曲面超精密光学检测技术 155万"
+        ],
+        [
+          "2022-2023 中国航发 航空发动机共面性技术研发 147万"
+        ],
+        [
+          "2019-2021 国家自然科学基金青年基金 高超音速飞行器机翼颤振容错控制关键技术研究 23万"
+        ],
+        [
+          "2018-2021 江苏省自然科学基金青年基金 高超音速飞行器颤振容错控制研究 20万"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Gao Mingzhou#, Cai Guoping*, Robust fault-tolerant control for wing flutter under actuator faults, Chinese Journal of Aeronautics, 2016, 29(4): 1007-1017."
+        ],
+        [
+          "2. Gao Mingzhou#*, Wang Qishuai, Xu Dezhi, Qu Yegao, Meng Guang, Adaptive fault-tolerant flutter control based on dynamic output feedback, Journal of the Franklin Institute, 2023, 360: 508-526."
+        ],
+        [
+          "3. Gao Mingzhou#, Yao Jianyong*, Finite-time H∞ adaptive attitude fault-tolerant control for reentry vehicle involving control delay, Aerospace Science and Technology, 2018, 79: 246-254."
+        ],
+        [
+          "4. Gao Mingzhou#, Cai Guoping*, Finite-time fault-tolerant control for flutter involving control delay, Journal of the Franklin Institute, 2016, 353(9): 2009-2029."
+        ],
+        [
+          "5. Luo Mengxiang, Gao Mingzhou, Cai Guoping*, Delayed full-state feedback control of airfoil flutter using sliding mode control method, Journal of Fluids and Structures, 2016, 61: 262-273."
+        ],
+        [
+          "6. Gao Mingzhou#*, Lu Qianli, Qu Yegao, Meng Guang, Adaptive flutter fault-tolerant control considering time delay, Aerospace Science and Technology"
+        ],
+        [
+          "7. Gao Mingzhou#, Cai Guoping*, Nan Ying, Finite-time fault-tolerant control for flutter of wing. Control Engineering Practice, 2016, 51: 26-47."
+        ],
+        [
+          "8. Gao Mingzhou#, Cai Guoping*, Fault-tolerant control for wing flutter under actuator fault and time delay, Journal of Vibration Engineering & Technologies, 2018, 6(6):429-439."
+        ],
+        [
+          "9. Gao Mingzhou#, Cai Guoping*, Finite-time H∞ adaptive fault-tolerant control for wing flutter of reentry vehicle subject to input saturation, International Journal of Control, Automation and Systems, 2017, 15(1): 362-374."
+        ],
+        [
+          "10. Luo Mengxiang, Gao Mingzhou, Cai Guoping*, Fault-tolerant control for flutter of airfoilsubject to input saturation, Asian Journal of Control, 2017, 18(6): 2256-2262."
+        ],
+        [
+          "11. Gao Mingzhou#*, Cai Guoping*, Nan Ying, Robust adaptive fault-tolerant H∞ control of reentry vehicle considering actuator and sensor faults based on trajectory optimization, International Journal of Control, Automation and Systems, 2016, 14(1): 198-210."
+        ],
+        [
+          "12. Gao Mingzhou#*, Han Rong, Chen Xinyi, Flutter Fault-Tolerant Control with Observer Considering Actuator Faults and Time Delay, International Journal of Aeronautical and Space Sciences, 2020, 21(3): 733–749."
+        ],
+        [
+          "13. Gao Ming-Zhou#, Chen Xin-Yi, Han Rong, Yao Jianyong*, A finite-time H-infinite adaptive fault-tolerant controller considering time delay for flutter suppression of airfoil flutter, PART G: Journal of Aerospace Engineering, 2020, 234(2): 293-307."
+        ],
+        [
+          "14. Gao Mingzhou#, Yao Jianyong*, Adaptive fault-tolerant attitude control for reentry vehicle involving actuator saturation, PART G: Journal of Aerospace Engineering, 2019, 233(111): 3968-3982."
+        ],
+        [
+          "15. Gao Mingzhou#, Cai Guoping*, Nan Ying, Finite-Time Adaptive Fault-Tolerant Control for Airfoil Flutter of Reentry Vehicle, Journal of Aerospace Engineering, 2018, 31(2):1-11."
+        ],
+        [
+          "16. Gao Mingzhou#, Cai Guoping*, Nan Ying, Adaptive fault-tolerant control of reentry vehicle considering actuator and sensor faults based on trajectory optimization, Part G: Journal of Aerospace Engineering, 2016, 230(4): 726-746."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 高明周，陆千里，冯晓鹏，杨国均，孙林，朱旺（2022）。一种基于3D动态扫描成像技术的芯片引脚共面性检测方法。发明专利"
+        ],
+        [
+          "[2] 高明周，陆千里，曹玉田，杨国均，孙林，程星光（2022）。一种基于3D线扫描传感器的高鲁棒性三维点云降噪提取方法。发明专利"
+        ],
+        [
+          "[3] 陆千里，孙林，杨国均，高明周，温铁钝，江湛（2022）。一种针对芯片管脚缺陷的批量在线3D视觉检测系统及其方法。 发明专利"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCvpYOS0JUBp!KcNZ7gymUM3HnZ3sXC-x6tXOs!fyWu8"
+}

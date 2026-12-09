@@ -1,0 +1,239 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "宋程",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "宋程"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽合肥"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chengsong@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "自动化学院5041室"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "自主无人系统、多机器人系统、协同控制、运动控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021-至今，南京理工大学，自动化学院，博士生导师"
+        ],
+        [
+          "2020-至今，南京理工大学，自动化学院，教授"
+        ],
+        [
+          "2015-2020，南京理工大学，自动化学院，副教授"
+        ],
+        [
+          "2012-2015，南京理工大学，自动化学院，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008-2012，香港城市大学，机械及生物医学工程系，博士"
+        ],
+        [
+          "2007-2012，中国科学技术大学，控制理论与控制工程专业，博士"
+        ],
+        [
+          "2003-2007，中国科学技术大学，自动化系，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 国家“万人计划”青年拔尖人才"
+        ],
+        [
+          "2. 中国自动化学会自然科学奖二等奖(1/5)"
+        ],
+        [
+          "3. 江苏省自动化学会科学技术奖一等奖(1/4)"
+        ],
+        [
+          "4. 江苏省“十佳研究生导师团队”提名奖(6/6)"
+        ],
+        [
+          "5. 南京理工大学杰出青年教师奖"
+        ],
+        [
+          "6. 南京理工大学“卓越计划”青年拔尖人才"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金面上项目，2023.01-2026.12，在研，主持"
+        ],
+        [
+          "2. 国家自然科学基金创新研究群体项目，2023.01-2027.12，在研，参与"
+        ],
+        [
+          "3. 国家自然科学基金面上项目，2018.01-2021.12，已结题，主持"
+        ],
+        [
+          "4. 国家自然科学基金青年基金项目，2015.01-2017.12，已结题，主持"
+        ],
+        [
+          "5. 江苏省自然科学基金面上项目，2018.07-2021.06，已结题，主持"
+        ],
+        [
+          "6. 江苏省自然科学基金青年基金项目，2014.07-2017.06，已结题，主持"
+        ],
+        [
+          "7. 中国博士后科学基金第七批特别资助，2014.09-2016.01，已结题，主持"
+        ],
+        [
+          "8. 中国博士后科学基金第54批面上资助一等资助，2013.06-2015.06，已结题，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] He Yongqin, Song Cheng, Liu Lu, Feng Gang. Coverage control for mobile sensor networks with nonidentical interaction ranges and position measurement errors[J]. IEEE Transactions on Automatic Control, 2026, 71(6): 4160-4167."
+        ],
+        [
+          "[2] He Yongqin, Song Cheng, Xie Mingyang, Xu Shengyuan. Prescribed-time coverage control for bidirectional and unidirectional mobile sensor networks on a closed curve[J]. IEEE Transactions on Control of Network Systems, 2026, 13(3): 1462-1471."
+        ],
+        [
+          "[3] Wang Peng, Song Cheng, Liu Lu. Coverage control for mobile sensor networks with multiplicative measurement errors and limited interaction ranges[J]. IEEE Transactions on Control of Network Systems, 2024, 11(3): 1610-1620."
+        ],
+        [
+          "[4] Wang Peng, Song Cheng, Liu Lu. Coverage control for mobile sensor networks with double-integrator dynamics and unknown disturbances[J]. IEEE Transactions on Automatic Control, 2023, 68(10): 6299-6306."
+        ],
+        [
+          "[5] Song Cheng, Fan Yuan, Xu Shengyuan. New convergence analysis of coverage control on a circle subject to unknown but bounded measurement errors[J]. Automatica, 2022, 141: 110216."
+        ],
+        [
+          "[6] Song Cheng, Fan Yuan, Xu Shengyuan. Finite-time coverage control for multiagent systems with unidirectional motion on a closed curve[J]. IEEE Transactions on Cybernetics, 2021, 51(6): 3071-3078."
+        ],
+        [
+          "[7] Dou Liya, Song Cheng, Wang Xiaofan, Liu Lu, Feng Gang. Target localization and enclosing control for networked mobile agents with bearing measurements[J]. Automatica, 2020, 118: 109022. (Regular Paper)"
+        ],
+        [
+          "[8] Song Cheng, Liu Lu, Feng Gang, Fan Yuan, Xu Shengyuan. Coverage control for heterogeneous mobile sensor networks with bounded position measurement errors[J]. Automatica, 2020, 120: 109118."
+        ],
+        [
+          "[9] Song Cheng, Liu Lu, Xu Shengyuan. Circle formation control of mobile agents with limited interaction range[J]. IEEE Transactions on Automatic Control, 2019, 64(5): 2115-2121."
+        ],
+        [
+          "[10] Song Cheng, Liu Lu, Feng Gang, Xu Shengyuan. Coverage control for heterogeneous mobile sensor networks on a circle[J]. Automatica, 2016, 63: 349-358. (Regular Paper)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担《数字信号处理》、《无线控制网络综合实验》等课程教学。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "每年招收博士研究生1名、硕士研究生2-3名，欢迎对自主无人系统、多机器人系统感兴趣的同学联系！"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在研究团队（团队带头人：徐胜元教授）入选第二批“全国高校黄大年式教师团队”，获批国家自然科学基金创新研究群体项目(A类)。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJmuPunW4W!zG1JVBXWxaovoYgjb66A-pqrFce9!5bvK"
+}

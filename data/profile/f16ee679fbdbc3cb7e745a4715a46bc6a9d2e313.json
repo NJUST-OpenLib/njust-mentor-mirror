@@ -1,0 +1,322 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "熊凤超",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "熊凤超"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1914年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "fcxiong@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "鼎新楼4026"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://www.xiongfuli.com/cv"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向： 高光谱视频信息处理：成像，检测，跟踪 空天信息处理: 遥感变化检测/预测 机器学习：多模型协同；物理驱动深度学习；AI for Science 招生信息： 现招收 2027年入学博士研究生共2-3名，具体安排如下： 1. 低空遥感与空天目标检测方向博士：1-2名 报考单位为计算机科学与工程学院/人工智能学院，研究方向包括低空高光谱遥感视频分析、空天目标检测。 欢迎具有相关专业背景、对上述研究方向感兴趣的同学联系报考！ 课题组详细信息见：https://bearshng.github.io/mvip/ I don’t have any slots available to accept foreign students, so please do not email me. 请有意报考的同学注意：（1）本课题组培养具有独立思考能力的研究者或工程能力强的工程师。 （2）课题组以目标为导向，在完成或基本完成预定目标后，允许实习。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "借调干部，高新技术司，工业和信息化部，2024.01-2025.04"
+        ],
+        [
+          "副教授, 计算机科学与工程学院, 南京理工大学. 2022.07-至今"
+        ],
+        [
+          "博士后，智慧城市物联网国家重点实验室，澳门大学，2021.12-2023.12"
+        ],
+        [
+          "讲师, 计算机科学与工程学院, 南京理工大学. 2019.10-2022.06"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.09-2019.09， 浙江大学计算机科学与技术学院， 博士研究生"
+        ],
+        [
+          "2017.11-2018.12， 格里菲斯大学，访问学生"
+        ],
+        [
+          "2010.09-2014.07， 山东大学软件学院，本科生"
+        ],
+        [
+          "2011.09-2012.07，武汉大学国际软件学院，本科生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2025年度江苏省优青"
+        ],
+        [
+          "2024年度江苏省信息技术应用学会青年科技奖， 2024.11"
+        ],
+        [
+          "2023 年度宁夏自治区科学技术进步三等奖, 2024.07"
+        ],
+        [
+          "2023年首届全国人工智能应用场景创新挑战赛全国二等奖，2023.12（指导教师）"
+        ],
+        [
+          "第五届中国研究生人工智能创新大赛全国一等奖， 2023.09"
+        ],
+        [
+          "IEEE TGRS最佳审稿人(每年共计5人), 2023.04"
+        ],
+        [
+          "华为火花奖， 2022.04"
+        ],
+        [
+          "SmartSat CRC/AI4Space Best Paper Award on Deep Learning for Earth Observation and Remote Sensing@DICTA 2021, 2021.12"
+        ],
+        [
+          "澳门青年学者. 2021.8"
+        ],
+        [
+          "DICTA最佳学生论文, 2020.12"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Associate Editor（编委）: IEEE Transactions on Geoscience and Remote Sensing."
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "大小模型协同的高光谱视频信息处理方法研究, 江苏省优秀青年基金，2025.7-2028.7（主持）"
+        ],
+        [
+          "水生态要素多模态复合光学探测机制研究, 基础研究揭榜挂帅专项， 2025.8-2027.7（主持）"
+        ],
+        [
+          "基于物理信息约束神经网络的高光谱图像去噪方法研究， 国家自然科学基金面上项目，2024.01 -- 2027.12(主持)"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Fengchao Xiong( 独立作者), \"Overparameterized Nonnegative Tensor Factorization for Hyperspectral Unmixing,\" IEEE Transactions on Geoscience and Remote Sensing, 2026."
+        ],
+        [
+          "Fengchao Xiong, Zhenxing Wu, Jun Zhou, Sen Jia, Yuntao Qian. ”SUIT: Spatial-Spectral Union-Intersection Interaction Network for Hyperspectral Object Tracking” IEEE Transactions on Image Processing (TIP), 2025."
+        ],
+        [
+          "Zhuanfeng Li, Fengchao Xiong*, Jun Zhou, Jianfeng Lu, Yuntao Qian. ”Learning a Deep Ensemble Network with Band Importance for Hyperspectral Object Tracking”, IEEE Transactions on Image Processing(TIP)，2023."
+        ],
+        [
+          "Fengchao Xiong, Jun Zhou, Shuyin Tao, Jianfeng Lu, Jiantao Zhou and Yuntao Qian, \"SMDS-Net: Model Guided Spectral-Spatial Network for Hyperspectral Image Denoising,\"IEEE Transactions on Image Processing(TIP)，vol. 31, pp. 5469-5483, 2022."
+        ],
+        [
+          "Fengchao Xiong, Jun Zhou, Yuntao Qian. Material based object tracking in hyperspectral videos IEEE Transactions on Image Processing(TIP) vol. 29, no. 1, pp. 3719-3733, 2020.[PDF][code]"
+        ],
+        [
+          "Shou Feng, Rui Feng, Fengchao Xiong, Chunhui Zhao, Wei Li, and Ran Tao. \"A Transformer-Based Cross-Domain Few-Shot Learning Method for Hyperspectral Target Detection\", IEEE Transactions on Geoscience and Remote Sensing (TGRS), 2025.(ESI高被引论文)"
+        ],
+        [
+          "Fengchao Xiong, Tianhan Li, Jingzhou Chen, Jun Zhou, Yuntao Qian. ”Mask Guided Local-Global Attentive Network for Change Detection in Remote Sensing Images”, IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS), 2024(ESI高被引论文)"
+        ],
+        [
+          "Guanyiman Fu; Fengchao Xiong; Jianfeng Lu; Jun Zhou. \"SSUMamba: Spatial-Spectral Selective State Space Model for Hyperspectral Image Denoising\", IEEE Transactions on Geoscience and Remote Sensing(TGRS), 2024.(ESI高被引论文)."
+        ],
+        [
+          "Guanyiman Fu, Fengchao Xiong*, Jianfeng Lu, Jun Zhou, Jiantao Zhou, Yuntao Qian. \"Hyperspectral Image Denoising via Spatial-Spectral Recurrent Transformer\", IEEE Transactions on Geoscience and Remote Sensing(TGRS), 2024.(ESI高被引论文)."
+        ],
+        [
+          "Fengchao Xiong*, Jun Zhou, Qinling Zhao, Jianfeng Lu, Yuntao Qian, MAC-Net: Model Aided Nonlocal Neural Network for Hyperspectral Image Denoising, IEEE Transactions on Geoscience and Remote Sensing(TGRS), 2021. [PDF] [code] (ESI高被引论文)."
+        ],
+        [
+          "Jingzhou Chen, Dexin Chen, Fengchao Xiong,Balanced Hierarchical Contrastive Learning with Decoupled Queries for Fine-grained Object Detection in Remote Sensing Images, CVPR 2026."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "博士生"
+        ],
+        [
+          "安泊舟(博士四年级, 协助指导, 2023年入组): JSTARS 2026(在投)； ICASSP 2027(在投)；"
+        ],
+        [
+          "刘正予(博士二年级, 协助指导, 2023年入组)： RS 2025"
+        ],
+        [
+          "胡一鸣（博士二年级@浙江大学，2026年入组）"
+        ],
+        [
+          "硕士生"
+        ],
+        [
+          "张雄（2024级硕士）"
+        ],
+        [
+          "於钱力（2024级硕士）"
+        ],
+        [
+          "郝旺（2024级硕士，士兵计划）PR 2026"
+        ],
+        [
+          "胡涵煜（2024级硕士）"
+        ],
+        [
+          "匡铭璐（2025级硕士）"
+        ],
+        [
+          "莫振荣（2025级硕士）"
+        ],
+        [
+          "刘莹莹（2025级硕士）ISPRS 2026(在投)"
+        ],
+        [
+          "邵望（2025级硕士,非全日制）"
+        ],
+        [
+          "王镜然（2026级硕士）： TGRS 2025; TGRS 2026"
+        ],
+        [
+          "刘健顺（2026级硕士）"
+        ],
+        [
+          "冯璞欣（2026级硕士）"
+        ],
+        [
+          "盛晨（2027级硕士）"
+        ],
+        [
+          "姜玉辉（2027级硕士）"
+        ],
+        [
+          "邱俊杰（2027级硕士）"
+        ],
+        [
+          "毕业学生"
+        ],
+        [
+          "叶鑫海 (2021届硕士研究生)--->上海华为: Remote Sensing 2020; DICTA 2020 最佳学生论文; 南京理工大学优秀毕业生"
+        ],
+        [
+          "邹世德 (2022届硕士研究生)--->微软苏州: SmartSat CRC/AI4Space Best Paper Award on Deep Learning for Earth Observation and Remote Sensing@DICTA 2021"
+        ],
+        [
+          "涂坤 (2023届硕士研究生)---> 中兴南京， 中国图形图像学报;遥感学报"
+        ],
+        [
+          "李天涵 (2024届硕士研究生)---> 南京虹软实习--->杭州虹软， IGARSS 2023, JSTATS 2024, TGRS 2024"
+        ],
+        [
+          "张艺君(2025届硕士研究生)---> 科达苏州， IGARSS 2024, PR 2026"
+        ],
+        [
+          "傅冠夷蛮(协助指导，2019年入组，硕转博)---> Griffith University博士后: IGARSS 2021; TGRS 2022; TGRS 2024; TGRS 2024; 国家奖学金；国家公派联合培养博士"
+        ],
+        [
+          "叶瑾 （2023级硕士）--->华为荣耀实习--->国防单位, TGRS 2024， TGRS 2025, 国家奖学金"
+        ],
+        [
+          "吴振兴（2023级硕士）--->国防单位--->TIP 2025"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "Computer Vision and Remote Sensing Group小组主要研究高光谱视觉、遥感影像分析，地理信息处理与挖掘等。小组反内卷，计算资源充足，与校内、国内、国外合作紧密，欢迎本科、硕士学生加入小组。"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "赵志宏",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "赵志宏"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江西宜春市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhaozhihongNJUST@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210096"
+        },
+        {
+          "label": "通讯地址",
+          "value": "自动化学院7077"
+        },
+        {
+          "label": "单位电话",
+          "value": "13915993953"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://xueshu.baidu.com/scholarID/CN-BO84KSFJ"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0808|电气工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "电力电子技术，电力电子在电力系统中的应用，大功率电能变换技术，变流器数字控制。欢迎对电力电子电能变换，特别是电能的并网控制策略与数字控制感兴趣，具有较好的电力电子技术、自动控制原理基础，具有较好的自律性、主动学习能力和动手实践能力的同学加入课题组，共同成长进步。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2017~至今 南京理工大学自动化学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2004~2008 中国石油大学（华东），电气工程及其自动化，学士毕业。"
+        ],
+        [
+          "2008~2011 东南大学，电气工程，硕士研究生毕业。"
+        ],
+        [
+          "2012~2017 东南大学，电气工程，博士研究生毕业。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、国家自然科学基金青年基金，“低载波比大功率电压型变流器离散域建模与控制研究”；"
+        ],
+        [
+          "2、教育部产学合作协同育人项目，模拟微电网分布式电源及负荷特性的多功能变流器研究；"
+        ],
+        [
+          "3，横向项目，载荷平台一体化卫星无揽化设计"
+        ],
+        [
+          "4，横向项目，柔性接地补偿技术在配电网中的研究与装备研制"
+        ],
+        [
+          "5、成果转化，包含数字控制延时的并网电流环临界阻尼参数确定方法发明专利转让"
+        ],
+        [
+          "6、横向项目，三电平变流器实验平台研制"
+        ],
+        [
+          "7、基金项目，高比例可再生能源接入电网的分层消纳与控制关键技术研究"
+        ],
+        [
+          "8、横向项目，充电设备多端口能量路由关键技术研究"
+        ],
+        [
+          "9、横向项目，低压岸电电源装置的研制"
+        ],
+        [
+          "10、横向项目，大规模高比例可再生能源柔性互联与控制研究"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Z. Zhao, J. Wu and C. Jiang. Resonant Current Regulator Implemented in the Discrete-Time Domain for Grid-Connected Converters[J]. IEEE Journal of Emerging and Selected Topics in Power Electronics, 2021, 9(5): 6161-6173.\n[2] Z. Zhao, Y. Li, X. Cao, J. Yao, B. Ji and J. Zhao. Tuning of Discrete Complex Proportional Integral Current Controller for Grid-Connected Converters Based on Critical Damping[J]. IEEE Access, 2020, 8:50543-50552.\n[3] Z. Zhao, Z. Han, X. Liu, et al. Optimal Tuning of the Current Loop for Dual-Loop Controlled Grid-Forming Converters Based on Active Damping Optimization[J]. IEEE Access, 9:35801-35813.\n[4] Zhihong Z, Chi J. Analysis and Tuning of Dual-loop Control for Grid-forming Converters in the Discrete-time Domain[C]. In2021 IEEE 12th Energy Conversion Congress & Exposition-Asia (ECCE-Asia) 2021 May 24 (pp. 2268-2273).\n[5] Zhihong Z, Jiaheng W. Study of Flexible Grounding Arc Suppression Based on the Dual-loop Control in the Discrete-time Domain[C]. In2021 IEEE 12th Energy Conversion Congress & Exposition-Asia (ECCE-Asia) 2021 May 24 (pp. 2280-2285).\n[6] Z. Zhao, Z. Sun, Y. Feng, B. Ji, S. Wang and J. Zhao. High-Performance Resonant Controller Implemented in the Discrete-Time Domain for Voltage Regulation of Grid-Forming Converters[J]. IEEE Transactions on Power Electronics, 2022, 37(4): 3913-3926.\n[7]赵志宏, 吴佳衡, 冯义龙, 等. Vienna整流器输入电流畸变与中点电位振荡综合优化调制策略研究[J]. 中国电机工程学报, 2022,42(15):5685-5697.\n[8]赵志宏,赵剑锋,沈凯安,彭倬,张波.二极管钳位型五电平逆变器低调制比电压平衡与矢量序列的分析[J].电工技术学报,2014,29(06):153-161.\n[9]赵志宏,赵剑锋,沈凯安,彭倬,张波.二极管钳位型五电平逆变器高调制比高功率因数改进的均压方法[J].中国电机工程学报,2014,34(24):4022-4030.\n[10] Z. Zhao and J. Zhao, \"Analysis and control of a three-level power energy storage system with dual active bridge DC-DC converter,\" 2015 9th International Conference on Power Electronics and ECCE Asia (ICPE-ECCE Asia), Seoul, Korea (South), 2015, pp. 1638-1643.\n[11]Z. Zhao, J. Zhao and C. Huang, \"An Improved Capacitor Voltage-Balancing Method for Five-Level Diode-Clamped Converters With High Modulation Index and High Power Factor,\" in IEEE Transactions on Power Electronics, vol. 31, no. 4, pp. 3189-3202, April 2016."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1]包含数字控制延时的并网电流环临界阻尼参数确定方法，授权，CN201710632668.1\n[2]一种离散域矢量比例积分谐振控制器的构造方法，授权，CN201710632612.6，完成成果转化\n[3]包含数字控制延时的并网电流环临界阻尼参数确定方法，审查，CN201710632668.1\n[4]一种LCL型变流器有源阻尼最优延迟补偿方法，审查，CN201811498938.5\n[5]一种变流器电流内环最优增益确定方法，审查，CN201810200441.4\n[6]一种基于基波dq坐标系的PR谐波补偿方法，审查， CN201910014878.3\n[7] 一种基于基波正序dq坐标系的谐振控制器死区补偿方法，审查， CN201910712940.6\n[8]一种基于低谐振频率的LC型变流器控制方法，审查， CN201910319739.1\n[9] 一种双闭环控制的独立逆变器外部电压环构建方法，审查， CN202010015404.3\n[10] 一种三电平空间矢量调制方法，审查， CN202010716690.6\n[11]基于能量吸收电路的SiC固态功率控制器及其控制方法，审查， CN202010591031.4\n[12]一种具有限流功能的软开关固态功率控制器，审查， CN202010589347.X\n[13]无需副边单独供电的隔离型高占空比SSPC驱动电路，审查， CN202010589387.4\n[14]一种DAB变换器电流模式调制方法，审查， CN202110902593.0\n[15]一种维也纳整流器中点电位低频振荡抑制调制方法，审查，CN202210052046.2\n[16]一种不平衡工况下Vienna整流器综合优化调制方法，CN202210485680.5"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生《电力系统继电保护》"
+        ],
+        [
+          "研究生《电力电子技术在电力系统中的应用》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "王正林，《LCL型并网变流器延时补偿及电流控制策略研究》，江苏曙光光电有限公司\n韩志鹏，《T型三电平逆变器离散域建模与控制策略研究》，华为\n刘洵端，《Vienna 整流器的控制及调制策略研究》，华为\n吴佳衡，《Vienna 整流器调制策略的研究与优化》，安徽省电力公司\n冯义龙，《弱电网下考虑锁相环影响的并网变流器稳定性分析》，华为，优秀毕业生"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNCkkKJGy!OmsEaa4DIRWbFSWqLg8nmQzK5I586w-Ppy"
+}

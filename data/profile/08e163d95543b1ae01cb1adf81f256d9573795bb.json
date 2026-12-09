@@ -1,0 +1,191 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "刘宁",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘宁"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1980年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏宿迁"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "系副主任"
+        },
+        {
+          "label": "Email",
+          "value": "ln101@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "火炮工程系"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315581"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "（1）火炮先进发射技术；（2）火炮总体设计与虚拟样机技术；（3）智能无人作战系统；（4）火炮自动机技术"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "（1）Journal of Vibroengineering、Transactions of Nanjing University of Aeronautics and Astronautics、兵工学报、振动与冲击学报、弹道学报等学术期刊特约审稿人；（2）兵工学会会员；（3）国际弹道学会会员（ISB）；（4）国际计算力学学会（IACM）；（5）教育部学位中心评审专家."
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Fei Zhou, Ning Liu, Xiangyan Zhang. Numerical study of hydrogen-oxygen flame acceleration and deflagration to detonation transition in combustion light gas gun. International Journal of Hydrogen Energy, 2018,43(10):5405-5414. (SCI)"
+        ],
+        [
+          "Chuanjun Ding, Ning Liu, Xiangyan Zhang. A mesh generation method for worn gun barrel and its application in projectile-barrel interaction analysis. Finite Elements in Analysis and Design, 2017,124: 22-32. (SCI)"
+        ],
+        [
+          "Ning Liu, Dahsin Liu, Wu Zhou. Peridynamic Modeling of Impact Damage in Three-point Bending Beam with Offset Notch. Applied Mathematics and Mechanics-English Edition, 2017,38(1): 99-110. (SCI）"
+        ],
+        [
+          "易怀军，刘宁，张相炎，丁传俊. 基于优化的非等间隔灰色理论与BP神经网络的身管磨损量预测. 兵工学报，2016,37(12):2220-2225。(EI)"
+        ],
+        [
+          "Ning Liu, Fei Deng, Fei Zhou, Xiangyan Zhang. Modeling of combustion and propulsion processes of a new concept gun using gaseous propellant, Journal of Theoretical and Applied Mechanics, 2015, 53(3):531-541. (SCI)"
+        ],
+        [
+          "Ning Liu, Guolai Yang, Bo Chen. Transverse vibration analysis of an axially moving beam with lumped mass. Journal of Vibroengineering，2014, 16 (7)：3209-3217. (SCI)"
+        ],
+        [
+          "Bo Chen, Ning Liu, Guolai Yang. The Application of Peridynamics in Predicting beam Vibration and Impact Damage. Journal of Vibroengineering，2015, 17 (5)：2369-2378. (SCI)"
+        ],
+        [
+          "Ning Liu, Guolai Yang. Vibration analysis of axially moving beam with different load and stretching laws[C]. Proceedings of the 4th International Conference on Mechanical Engineering and Mechanics, Suzhou, China, August, 2011: 656-659. (ISTP）"
+        ],
+        [
+          "刘宁，杨国来.移动质量作用下轴向运动悬臂梁振动特性分析.振动与冲击学报，2012，31（3）：106-109.（EI）"
+        ],
+        [
+          "刘宁，杨国来. 弹管横向碰撞对身管动力响应的影响. 弹道学报，2010，22（2）：67-70.（EI）"
+        ],
+        [
+          "刘宁，张相炎. 再生式液体发射药火炮喷雾燃烧理论及数值仿真. 工程力学，2009，26（3）：224-228.（EI）"
+        ],
+        [
+          "Ning Liu, Fei Zhou, Xiangyan Zhang. The Study of Abnormal Combustion in Combustion Light Gas Guns. 30th International Symposium on Ballistics (30th ISB) Sep. 11 – 15, 2017，Long Beach, California，USA. （Oral）"
+        ],
+        [
+          "Ning Liu, Guolai Yang. Peridynamic Theory for Fracture Behavior Analysis of Brittle Three-Point Bending Beam Subjected to Impact load. 12th World Congress on Computational Mechanics (12th WCCM), Korea, July, 2016. （Oral）"
+        ],
+        [
+          "Ning Liu, Guolai Yang. Peridynamic Modeling of Beam Vibration and Impact Damage Concerning Different Deformation Scale. 24th International Congress of Theoretical and Applied Mechanics (24th ICTAM), Montréal, Canada, August, 2016. （Oral）"
+        ],
+        [
+          "Ning Liu, Guolai Yang. Modified Bond-based Peridynamics for Vibration Analysis. CCCM – ISCM 2016 , October 16-20, 2016, Hangzhou, China. （Oral）"
+        ],
+        [
+          "Liu Ning, Zhang Xiang-yan. Quasi-Dimensional Interior Ballistic Model and Numerical Simulation of Combustion Light Gas Gun. Proceedings of the 26th International Symposium on Ballistics, Miami, USA, September , 2011. （Oral）"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本团队瞄准火炮装备世界性难题和行业卡脖子技术，开展基础理论和工程设计研究，在智能无人迫击炮技术、无级变装药先进发射技术、火炮电磁阻尼机理与载荷控制、模块装药微波点火技术、身管寿命评估等方面取得多项重大原创性成果，申请发明专利二十余项，研制了多型原理样机和试验系统，形成了团队独有的研究特色和技术优势。国家级前沿课题为学生提供了一流的科研环境，有效锻炼了科研能力，在科研之余积极组织学生参加互联网+、全国武器创新设计大赛、中国研究生机器人创新大赛等高水平赛事，取得了优异成绩，提升了学业水平。欢迎广大有志于先进武器装备研究的同学加入团队。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KLcm9oX!ILFwfYPPL7tCqqFco579gyNRm-W9ywbN1f!O"
+}

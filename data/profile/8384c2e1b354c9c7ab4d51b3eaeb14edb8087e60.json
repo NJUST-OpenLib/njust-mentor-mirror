@@ -1,0 +1,343 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "王喆",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王喆"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年6月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zwang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "无线通信网络，智能干扰对抗，移动边缘计算，人工智能（强化学习、博弈论）"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020.04-至今 南京理工大学 教授"
+        ],
+        [
+          "2017.03-2020.04 新加坡科技设计大学 研究员"
+        ],
+        [
+          "2015.08-2017.03 澳大利亚墨尔本大学 研究员"
+        ],
+        [
+          "2014.08-2015.08 新加坡科技设计大学 博士后研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010.05-2014.04 澳大利亚新南威尔士大学 博士"
+        ],
+        [
+          "2011.01-2011.02 香港科技大学 访问学者"
+        ],
+        [
+          "2008.07-2010.04 澳大利亚新南威尔士大学 硕士"
+        ],
+        [
+          "2004.09-2008.07 解放军信息工程大学 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家海外高层次青年人才（2021）"
+        ],
+        [
+          "江苏双创博士 （2020）"
+        ],
+        [
+          "IEEE CPSCom 2021，CCF WISA 2024，IEEE ICCC 2025, IEEE CCAI 2025, IEEE CloudCom 2025， IEEE ICC Workshop 2026等最佳论文奖"
+        ],
+        [
+          "IEEE Wireless Communications Letters 最佳审稿人（2016-2019）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "期刊编委：IEEE Open Journal of the Communications Society"
+        ],
+        [
+          "TPC Chair: IEEE WCSP 2024"
+        ],
+        [
+          "Vice Chair: IEEE Asia Pacific WICE Outstanding Achievement Award Selection Committee"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金面上项目，基于对手建模的无人机通信智能抗干扰研究，2027-2030，主持"
+        ],
+        [
+          "国家自然科学基金青年项目，无人机边缘计算网络中基于多智能体强化学习的动态资源优化研究，2023-2025，主持"
+        ],
+        [
+          "江苏省自然科学基金青年项目，认知无人机网络中自适应部署与资源优化方法研究，2022-2024，主持"
+        ],
+        [
+          "南京市留学人员科技创新项目，空地融合边缘智能网络的动态资源优化研究，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊论文："
+        ],
+        [
+          "Mengze Liu (博士生), Zhe Wang*, Long Shi, Jun Li, Kang Wei, Hengtao He, Jie Zhang, and Shi Jin, \"Opponent modeling based dynamic resource trading for Multi-UAV assisted edge computing,\" IEEE Internet of Things Journal, accepted. (1区)"
+        ],
+        [
+          "Weihao Zhu (博士生), Long Shi, Kang Wei, Zhe Wang, Ning Li, Haixia Zhang, \"E3MoE: Energy-efficient mixture of experts for large language model inference over edge networks,'' IEEE Journal on Selected Topics in Signal Processing, accepted. （2区）"
+        ],
+        [
+          "Fei Song (博士生), Zhe Wang*, Jun Li, Long Shi, Yiyang Ni, and Shi Jin, \"Energy-efficient data offloading for ultra-dense heterogeneous vehicular networks: A multi-population mean-field reinforcement learning approach\", IEEE Transactions on Communications, accepted. (1区)"
+        ],
+        [
+          "Jie Zhang (博士生), Yiyang Ni*, Jun Li, Guangji Chen, Zhe Wang, Long Shi, Shi Jin, and Wen Chen, \"Decision Transformers for RIS-Assisted Systems with Diffusion Model-Based Channel Acquisition\", IEEE Transactions on Wireless Communications, accepted. (1区)"
+        ],
+        [
+          "Ziyan Yin (博士生), Zhe Wang*, Jun Li, Long Shi, Yiyang Ni, and Shi Jin, \"Pursuit-evasion game for UAV anti-jamming communications: An opponent modeling based reinforcement learning approach\", IEEE Transactions on Mobile Computing, accepted. （CCF-A）"
+        ],
+        [
+          "Long Shi, Bingyan Ou, Kang Wei*, Weihao Zhu, Zhe Wang, Z. Chen, and K. Huang, \"Stable-MoE: Lyapunov-based Token Routing for Distributed Mixture-of-Experts Training over Edge Networks,\" IEEE Transactions on Vehicular Technology, accepted. (2区)"
+        ],
+        [
+          "Yukai Wang (博士生), Qisheng Huang*, Long Shi, Zhe Wang, S. Guo, and H. Wang, \"Blockchain-aided cooperative market offering for distributed renewable energy producers,\" IEEE Transactions on Network Science and Engineering, vol. 13, pp. 4578-4595, 2026. （2区）"
+        ],
+        [
+          "R. Cao, Y. Lv, J. Sun, Z. Wang, and G. Gao*, \"FutureView: Predictive video partitioning for distributed low-cost mobile AR analytics\", IEEE Transactions on Network Science and Engineering, vol. 13, pp. 1838-1855, 2026. （2区）"
+        ],
+        [
+          "Chi Lu (博士生), Yiyang Ni*, Zhe Wang, Long Shi, Jun Li, and Shi Jin, \"Attention-enhanced prompt decision Transformers for UAV-assisted communications with AoI\", IEEE Wireless Communications Letters, vol. 14, no. 8, pp. 2576-2580, Aug. 2025.（2区）"
+        ],
+        [
+          "Wei Niu（硕士生), Long Shi*, Zhe Wang, W. Yang, Y. Guo, “Blockchain-aided mobile edge intelligence with sparse rewarded computing resource allocation,” IEEE Transactions on Vehicular Technology, vol. 74, no. 9, pp. 14997-15001, Sep. 2025. （2区）"
+        ],
+        [
+          "Jinwei Chai (硕士生)，Zhe Wang*, Chuan Ma, Guanyu Gao, and Long Shi, \"Personalized federated reinforcement learning for multi-AAV assisted edge computing\", IEEE Wireless Communications Letters, vol. 14, no. 7, pp. 2074-2078, Apr. 2025.（2区）"
+        ],
+        [
+          "Fei Song (博士生)，Zhe Wang*, Jun Li, Long Shi, Wen Chen, and Shi Jin, \"Dynamic trajectory and power control in ultra-dense AAV networks: A mean-field reinforcement learning approach\", IEEE Transactions on Wireless Communications, vol. 24, no. 7, pp. 5620-5634, Jul. 2025. (1区)"
+        ],
+        [
+          "Yafan Yang (博士生)，Long Shi*, Zhe Wang*, Jun Li, Taotao Wang, J. Wang, and F. Ji, \"SpectrumBC: A blockchain-aided cooperative spectrum sensing framework\", IEEE Transactions on Cognitive and Communications, vol. 11, no. 6, pp. 3926-3938, Dec. 2025. (２区)"
+        ],
+        [
+          "Changxu Ni (本科生)，Zhe Wang*, Yiyang Ni, Jun Li, Long Shi, and Shi Jin, \"Fast adaptive optimization for AAV-assisted MEC: A constrained decision Transformer approach\", IEEE Wireless Communications Letters, vol. 14, no. 4, pp. 1084-1088, Apr. 2025. （2区）"
+        ],
+        [
+          "Jie Zhang (博士生)，Jun Li*, Zhe Wang*, Long Shi, Shi Jin, Wen Chen, and H. V. Poor, \"Decision Transformer for wireless communications: A new paradigm of resource management\", IEEE Wireless Communications, vol. 32, no. 2, pp. 180-186, Apr. 2025. (1区)"
+        ],
+        [
+          "Weihao Zhu (博士生), L. Shi*, K. Wei, Yipeng Zhoui, Z. Wang, Zehui Xiong, and Jun Li, \"Randomized DP-DFL: Towards Differentially Private Decentralized Federated Learning via Randomized Model Interaction\", IEEE Transactions on Mobile Computing, vol. 24, no. 12, pp. 12802-12817, Dec. 2025. （CCF-A）"
+        ],
+        [
+          "Weihao Zhu (博士生), Long Shi*, Jun Li*, Kang Wei, Zhe Wang, and Tao Huang, \"Trustworthy blockchain-assisted federated learning: Decentralized reputation management and performance optimization\", IEEE Internet of Things, vol. 12, no. 3, pp. 2890-2905, Feb. 2025. (1区)"
+        ],
+        [
+          "Zirui Lu, Xuehe Wang*, Zhe Wang, Yiyang Pei, \"Optimal scheduling and deep reinforcement learning for multimodal charging system via unmanned aerial vehicles\", IEEE Transactions on Green Communications and Networking, vol. 9, no. 3, Sept. 2025. (2区)"
+        ],
+        [
+          "Zhagnjun Ren (博士生), Long Shi, Zhe Wang*, Jun Li, and Zehui Xiong, \"Blockchain sharding over wireless channels: Dynamic resource allocation with sparse reward\", IEEE Wireless Communication Letters, vol. 14, no. 1, pp. 63-67, Jan. 2025. （2区）"
+        ],
+        [
+          "Long Shi, Taotao Wang*, Zehui Xiong, Zhe Wang*, Y. Liu, and Jun Li, \"Blockchain-aided decentralized trust management of edge computing: Towards reliable off-chain and on-chain trust\", IEEE Network, vol. 38, no. 9, pp. 182-188, Sept. 2024. (2区)"
+        ],
+        [
+          "Ziyan Yin (博士生)，Jun Li*, Zhe Wang*, Yuwen Qian, Yan Lin, Feng Shu, and Wen Chen, \"UAV communication against intelligent jamming: A Stackelberg game approach with federated learning\", IEEE Transactions on Green Communications and Networking, vol. 8, no. 4, pp. 1796-1808, Mar. 2024. （2区）"
+        ],
+        [
+          "Jie Zhang (博士生), Zhe Wang*, Jun Li*, Qingqing Wu, Wen Chen, Feng Shu, and Shi Jin, \"How often channel estimation is required for adaptive IRS beamforming: A bilevel deep reinforcement learning approach,\" IEEE Transactions on Wireless Communications, vol. 23, no. 8, Aug. 2024. (1区)"
+        ],
+        [
+          "Yu Du (博士生), Jun Li*, Long Shi*, Zhe Wang, Taotao Wang, and Zhu Han, \"A Novel oracle-aided industrial IoT blockchain: Architecture, challenges, and potential solutions,\" IEEE Network, vol. 37, no. 3, May/Jun. 2023. （2区）"
+        ],
+        [
+          "Zhe Wang* and Lingjie Duan, \"Chase or wait: Dynamic UAV deployment to learn and catch time-varying user activities\", IEEE Transactions on Mobile Computing, vol. 22, no. 3, pp. 1369-1383, Mar. 2023. （CCF-A）ESI高被引论文2023"
+        ],
+        [
+          "Yu Du (博士生), Zhe Wang*, Jun Li*, Long Shi, D. N. K. Jayakody, Quan Chen, Wen Chen, and Zhu Han, \"Blockchain-aided edge computing market: Smart contract and consensus mechanisms,\" IEEE Transactions on Mobile Computing, vol. 22, no. 6, Jun. 2023. （CCF-A）"
+        ],
+        [
+          "Ziyan Yin (博士生), Zhe Wang*, Jun Li*, Min Ding, Wen Chen, and Shi Jin, \"Decentralized federated reinforcement learning for user-centric dynamic TFDD control,\" IEEE Journal of Selected Topics in Signal Processing, vol. 17, no. 1, pp. 40-53, Jan. 2023. (1区)"
+        ],
+        [
+          "Shunfeng Chu (博士生), Jun Li*, J. Wang, Zhe Wang*, Min Ding, Yijin Zhang, Yuwen Qian, and Wen Chen, \"Federated learning over wireless channels: Dynamic resource allocation and task scheduling,\" IEEE Transactions on Cognitive Communications and Networking, vol. 8, no. 4, 1910-1924, Dec. 2022. （2区）"
+        ],
+        [
+          "Taotao Wang, Long Shi, J. H. Wang, Zhe Wang, Xiumei Deng, Jun Li, and Shengli Zhang, \"Building trust via blockchain in UAV-assisted ultra-dense 6G cellular networks\", IET Blockchain, vol. 2, pp. 67-76, Dec. 2022. （Willey 2022 Top Downloaded Article）"
+        ],
+        [
+          "Long Shi, Kui Cai , Wentu Song, Zhe Wang, and Jun Li, \"Asymmetric decentralized caching with coded prefetching under non-uniform requests,'' IEEE System Journal, vol. 16, no. 1, pp. 197-208, Mar. 2021. (2区)"
+        ],
+        [
+          "Yuwen Qian, Long Shi, Jun Li*, Zhe Wang*, H. Guan, Feng Shu, and H. V. Poor, \"A workflow-aided Internet of things paradigm with intelligent edge computing,\" IEEE Network, vol. 34, no. 6, pp. 92-99, Nov. 2020. （2区）"
+        ],
+        [
+          "Zhe Wang*, Lingjie Duan, and Rui Zhang, \"Adaptive deployment for UAV-aided communication networks,\" IEEE Transactions on Wireless Communications, vol. 18, no. 9, pp. 4531-4543, Sep. 2019. （1区）"
+        ],
+        [
+          "Zhe Wang*, Tansu Alpcan, Jamie Evans, S. Dey, \"Truthful mechanism design for wireless powered networks on channel gain reporting,\" IEEE Transactions on Communications, vol. 67, no. 11, pp. 7966-7979, Nov. 2019. （1区）"
+        ],
+        [
+          "Zhe Wang*, Lingjie Duan, and Rui Zhang, \"Adaptively directional wireless power transfer for large-scale sensor networks,\" IEEE Journal on Selected Areas in Communications, vol. 34, no. 5, pp. 1785-1800, May 2016. （CCF-A）"
+        ],
+        [
+          "Zhe Wang* and Wei Zhang, \"Opportunistic spectrum sharing with limited feedback in Poisson cognitive radio networks,\" IEEE Transactions on Wireless Communications, vol. 13, no. 12, pp. 7098-7109, Dec. 2014. （1区）"
+        ],
+        [
+          "Zhe Wang* and Wei Zhang, \"Exploiting multiuser diversity with 1-bit feedback for spectrum sharing,\" IEEE Transctions on Communications, vol. 62, no. 1, pp. 29-40, Jan. 2014. （1区）"
+        ],
+        [
+          "Zhe Wang* and Wei Zhang, \"Spectrum sharing with limited feedback,\" IEEE Transactions on Wireless Communications, vol. 12, no. 5, pp. 2524-2532, May 2013. （1区）"
+        ],
+        [
+          "部分会议论文"
+        ],
+        [
+          "Haiquan Lu, C. Feng, Yong Zeng, S. Ma, Zhe Wang, Long Shi, Shi Jin, and Rui Zhang, \"Enabling Flying MIMO System with Low-Altitude UAV Swarm for near-Field Communication,\" IEEE International Conference and Communications (ICC'2026) 4th Workshop on Near-Field Communication, Localization, and Sensing, 2026. (最佳论文奖)"
+        ],
+        [
+          "Weihao Zhu (博士生), Long Shi, Kang Wei, Zhe Wang, Y. Zhou, and Haixia Zhang, “Rethinking convergence in MoE training: The role of routing sparsity,” ICML, 2026. (CCF A)"
+        ],
+        [
+          "Shuai Liu (硕士生)， Zhe Wang, Xuehe Wang, and Long Shi, \"Cooperative resource optimization in wireless multi-UAV networks: A teammate-advisory reinforcement learning approach,\" The 16th IEEE International Conference on Cloud Computing Technology and Science (CloudCom), Shenzhen, China, Nov. 14-16, 2025. (最佳论文奖)"
+        ],
+        [
+          "Shuyu Wang (硕士生), Zhe Wang*, Long Shi, Bin Li, and Jun Li, \"Opponent modeling based dynamic auction for UAV-assisted task offloading,\" in Proc. IEEE WCSP, pp. 980-986, Hefei, China, Oct. 24-26, 2024."
+        ],
+        [
+          "Jie Zhang (博士生), Jun Li, Zhe Wang, Y. Han, Long Shi, and Bin Cao, \"Decision transformer for IRS-Assisted systems with diffusion-driven generative channels,\" in Proc. IEEE ICCC, Hangzhou, China, Aug. 7-9, 2024. (最佳论文奖)"
+        ],
+        [
+          "Weihao Zhu (博士生), H. Wang, Long Shi*, Kang Wei, Chuan Ma, Zhe Wang, and Feng Shu, \"Towards communication-efficient federated learning via loss-aware quantization,\" IEEE 5th International Conference on Computer Communications and Artificial Intelligence (CCAI), Haikou, China, 23-25 May, 2025. (最佳论文奖)"
+        ],
+        [
+          "Z. Wang (硕士生), Long Shi, Zhen Mei, Xiang Zhao, Zhe Wang, and Jun Li, \"Iterative transfer knowledge distillation and channel prunning for unsupervised cross-domain compression,\" in Proc. CCF Web Informaiton Systems and Application (WISA), Yinchuan, China, Aug. 2-4, 2024. (最佳论文奖)"
+        ],
+        [
+          "Jinxiang Bai (硕士生), Zhe Wang, Jun Li, Long Shi, Jie Zhang, Kang Wei, and Hengtao He, \"Opponent modeling based dynamic resource trading for UAV-assisted edge computing,\" in Proc. IEEE VTC 2023-Fall, Hong Kong, China, Oct. 10-13, 2023."
+        ],
+        [
+          "Xiumei Deng (博士生), Jun Li, Long Shi, Zhe Wang, H. Wang, and T. Wang, \"On dynamic resource allocation for blockchain assisted federated learning over wireless channels,'' in Proc. IEEE CPSCOM, Dec. 6-8, 2021 (最佳论文奖)."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "Zhe Wang and Wei Zhang, Opportunistic Spectrum Sharing in Cognitive Radio Networks, Springer, 2015. ISBN 978-3-319-15541-8"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《大学计算机》2023秋季、2024秋季"
+        ],
+        [
+          "《博弈论基础》2025春季、2026春季、2027年春季"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "目前指导博士生4名，硕士生9名，合作指导多名博士、硕士研究生。"
+        ],
+        [
+          "2027年入学的推免研究生仍有名额，欢迎感兴趣的同学和我联系，邮箱：zwang@njust.edu.cn"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPpEp4qFl0UbcdD6d3R8kuSAb8gIFcNVSROL2lfdWjoY"
+}

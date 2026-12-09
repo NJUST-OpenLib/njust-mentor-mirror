@@ -1,0 +1,289 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "舒祥波",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "舒祥波"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国国民党革命委员会会员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "shuxb@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://shuxb104.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "基础研究：计算机视觉、具身智能、空间智能、人工智能安全、大数据、大模型 应用研究：聚焦开放环境、边云场景、具身场景下的视觉行为计算（人体行为理解与生成、数字人仿真建模、人机交互技术、机器人运动规划等） 课题组隶属于南理工IMAG（https://imag-njust.net/），欢迎具备编程、数学等逻辑能力，有一定自驱力与创造力，对人工智能、具身智能领域前沿知识充满兴趣的学生报考，将提供全方面兼具个性化的指导，培养学生拆解问题的能力，引导学生产出高质量研究成果（论文、竞赛等），培养学生的学术能力、研发能力、以及全面的综合能力。有篮球、跑步、登山等德智全面者会适当优先。 *全年招收在职/全职博士后：除拥有基本的科研技能外，综合能力全面者优先考虑。 *全年招收硕士生/博士生：提前与我联系，每年名额相对比较紧张且有时处于动态变化中（可以发邮件询问），安排就近时期的入学申请或报考。 *全年招收本科实习生：面向本校计算机、机械、控制类专业本科生，对软硬件研发有浓厚兴趣，提供提前进组的科研学习机会，较优秀者可获得本校保研优先或外校保研推荐。 提供： *科研保障体系：除我本人一线亲自指导外，为每位新生配备1名高年级博士进行学术引路式指导，助其快速进入状态； *大组学术生态：浓厚的大组研究氛围、充足的科研补贴与奖励、高效的计算资源、丰富的团建活动； *联合培养方式：优秀者可提供海外交流机会（联培、深造、访学、访问等），亦可推荐至字节、华为、阿里、腾讯、上海AI Lab等机构实习/工作； *终身合作模式：优秀毕业生，为其推荐工作或深造渠道，并建立未来长期合作。 请通过我的工作邮箱（Email: shuxb@njust.edu.cn）与我联系。 当然，不要盲目海投简历，建议先通过学长学姐或课题组成员（https://shuxb104.github.io/team/）了解我们。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025.07 ~ 今 南京理工大学计算机学院 副院长"
+        ],
+        [
+          "2020.11 ~ 今 南京理工大学计算机学院 博士生导师"
+        ],
+        [
+          "2020.08 ~ 今 南京理工大学计算机学院 教授"
+        ],
+        [
+          "2019.09 ~ 2020.07 南京理工大学计算机学院 副教授"
+        ],
+        [
+          "2018.08 ~ 今 南京理工大学计算机学院 硕士生导师"
+        ],
+        [
+          "2016.06 ~ 2019.08 南京理工大学计算机学院 讲师"
+        ],
+        [
+          "2014.08 ~ 2015.08 新加坡国立大学 访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "国家优秀青年基金资助"
+        ],
+        [
+          "江苏省杰出青年基金资助"
+        ],
+        [
+          "江苏省333高层次人才培养工程"
+        ],
+        [
+          "中国人工智能学会优秀博士论文奖"
+        ],
+        [
+          "江苏省优秀博士论文奖"
+        ],
+        [
+          "江苏省科协青年人才托举工程"
+        ],
+        [
+          "江苏省计算机学会优秀博士论文奖"
+        ],
+        [
+          "ACM MM 2015最佳论文候选奖"
+        ],
+        [
+          "MMM 2016最佳学生论文奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 学会服务："
+        ],
+        [
+          "CCF高级会员"
+        ],
+        [
+          "IEEE Senior Member"
+        ],
+        [
+          "中国图象图形学学会青工委副秘书长"
+        ],
+        [
+          "中国计算机学会多媒体专委会委员"
+        ],
+        [
+          "2. 期刊编委："
+        ],
+        [
+          "IEEE TNNLS（SCI一区）"
+        ],
+        [
+          "IEEE TCSVT（SCI一区）"
+        ],
+        [
+          "Pattern Recognition (SCI一区)"
+        ],
+        [
+          "Information Sciences (SCI 一区)"
+        ],
+        [
+          "The Visual Computer (SCI 三区, CCF C类)"
+        ],
+        [
+          "《中国图象图形学学会通讯》"
+        ],
+        [
+          "3. 国际期刊评审:"
+        ],
+        [
+          "IEEE TPAMI, IEEE TNNLS, IEEE TIP, IEEE TIFS, IEEE TMM, IEEE TMI, IEEE TCSVT, IEEE TKDE, ACM TKDD, ACM TIST, ACM TOMM等IEEE/ACM旗舰级汇刊"
+        ],
+        [
+          "4. 国际会议评审(SPC Memeber\\Area Chair\\PC Member\\Reviewer)："
+        ],
+        [
+          "ICCV、CVPR、ACM MM、NeurlPS、AAAI、IJCAI、ECCV、MM Aisa、ICME等会议"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家重点研发项目，国家优秀青年科学基金，国家自然科学基金重点项目，江苏省杰出青年基金，国家自然科学基金面上项目，国家自然科学基金青年基金，江苏省自然科学基金青年基金，中国计算机学会-腾讯犀牛鸟基金等"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Xiangbo Shu, Binqian Xu, Liyan Zhang, Jinhui Tang. Multi-Granularity Anchor-Contrastive Representation Learning for Semi-supervised Skeleton-based Action Recognition. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2022"
+        ],
+        [
+          "Xiangbo Shu, Liyan Zhang*, Guo-Jun Qi, Wei Liu, and Jinhui Tang. Spatiotemporal co-attention recurrent neural networks for human-skeleton motion prediction. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI). 2021 (CCF A类期刊)(ESI高被引论文)"
+        ],
+        [
+          "Jinhui Tang, Xiangbo Shu*, Rui Yan, and Liyan Zhang. Coherence Constrained Graph LSTM for Group Activity Recognition. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2022. (CCF A类期刊)(ESI高被引论文)(ESI热点论文)"
+        ],
+        [
+          "Xiangbo Shu, Jinhui Tang, Guo-Jun Qi, Wei Liu, and Jian Yang. Hierarchical Long Short-Term Concurrent Memory for Human Interaction Recognition. IEEE Transacti on Pattern Analysis and Machine Intelligence (TPAMI), 2021. (CCF A类期刊)(ESI高被引论文)(ESI热点论文)"
+        ],
+        [
+          "Xiangbo Shu, Jinhui Tang, Zechao Li, Hanjiang Lai, Liyan Zhang, and Shuicheng Yan. Personalized Age Progression with Bi-level Aging Dictionary Learning. IEEE Transaction on Pattern Analysis and Machine Intelligence (TPAMI), 40(4): 905 – 917, 2018. (CCF A类期刊)"
+        ],
+        [
+          "Xiangbo Shu, Liyan Zhang, Yunlian Sun, and Jinhui Tang. Host-Parasite: Graph LSTM-In-LSTM for Group Activity Recognition. IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2021 (ESI高被引论文)"
+        ],
+        [
+          "Jinhui Tang, Xiangbo Shu*, Zechao Li, Yu-Gang Jiang, and Qi Tian. Social Anchor-Unit Graph Regularized Tensor Completion for Large-Scale Image Retagging. IEEE Transaction on Pattern Analysis and Machine Intelligence (TPAMI), 41(8): 2027-2037, 2019. (CCF A类期刊)"
+        ],
+        [
+          "Jinhui Tang, Xiangbo Shu, Guo-Jun Qi, Zechao Li, Meng Wang, Shuicheng Yan, and Ramesh Jain. Tri-Clustered Tensor Completion for Social-Aware Tag Refinement. IEEE Transaction on Pattern Analysis and Machine Intelligence (TPAMI), 39 (8): 1662-1674, 2017. (CCF A类期刊)"
+        ],
+        [
+          "舒祥波,施成龙,孙运莲,唐金辉.基于类别注意实例归一化机制的人脸年龄合成方法.软件学报，2022 （CCF A类中文期刊）"
+        ],
+        [
+          "Xiangbo Shu, Guo-Jun Qi, Jinhui Tang, and Jingdong Wang. Weekly-Shared Deep Transfer Networks for Heterogeneous-Domain Knowledge Propagation. ACM International Conference on Multimedia (ACM MM), pp. 35-44, 2015.（最佳论文奖提名（共4篇））(CCF A类会议)"
+        ],
+        [
+          "Xiangbo Shu, Liyan Zhang, Jinhui Tang, Guo-Sen Xie, and Shuicheng Yan. Computational Face Reader, International Conference on MultiMedia Modeling (MMM), pp. 114-126, 2016. （最佳学生论文奖（唯一获奖论文）)"
+        ],
+        [
+          "Rui Yan（博士生）, Jinhui Tang, Xiangbo Shu, Zechao Li, and Qi Tian. Participation-Contributed Temporal Dynamic Model for Group Activity Recognition. ACM International Conference on Multimedia (ACM MM), 2018.（oral）(CCF A类会议)"
+        ],
+        [
+          "Rui Yan（博士生）, Lingxi Xie, Jinhui Tang, Xiangbo Shu, and Qi Tian. HiGCIN: Hierarchical Graph-based Cross Inference Network for Group Activity Recognition. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2020. (CCF A类期刊)"
+        ],
+        [
+          "Lu Jin （博士生）, Xiangbo Shu, Kai Li, Zechao Li, Guo-Jun Qi, and Jinhui Tang. Deep Ordinal Hashing With Spatial Attention. IEEE Transactions on Image Processing 28(5): 2173-2186 (2019) (CCF A类期刊)"
+        ],
+        [
+          "丁静（硕士生），舒祥波*，黄捧，宋砚，姚亚洲. 基于多模态多粒度图卷积网络的老年人日常行为识别. 软件学报，2021 （CCF A类中文期刊）"
+        ],
+        [
+          "Boning Li（硕士生）, Xiangbo Shu*, and Rui Yan. Storyboard relational model for group activity recognition. ACM MM Asia, 2021."
+        ],
+        [
+          "Binqian Xu (硕士生), Xiangbo Shu*, Yan Song. X-invariant Contrastive Augmentation and Representation Learning for Semi-Supervised Skeleton-Based Action Recognition. IEEE Transactions on Image Processing (TIP), 2022"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "具体详见：https://imag-njust.net/"
+        ],
+        [
+          "常年指导硕士生10余名，博士生20名左右"
+        ],
+        [
+          "毕业学生去向：（1）阿里、华为、百度、网易等企业；（2）宁波国安局、沈阳消防研究所等政府单位；（3）南京理工大学、大连民族大学等高校；（4）国内外知名高校与机构的博士后。具体情况见网页：https://shuxb104.github.io/team/"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "智能媒体分析研究所 https://imag-njust.net/"
+        ],
+        [
+          "课题组成员 https://shuxb104.github.io/team/"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMO3W-iOilTTDCc5bwo6d8V9NSNte-VlZWkUeGcPkd1Q"
+}

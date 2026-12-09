@@ -1,0 +1,202 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "郜晨",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "郜晨"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年4月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chengao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "分布式系统故障诊断与容错控制、信息物理系统安全控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "(1) 2023-08至今，南京理工大学，自动化学院，教授"
+        ],
+        [
+          "(2) 2021-07至2023-07，清华大学，自动化系，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "(1) 2016-09至2021-06，清华大学，自动化系，博士"
+        ],
+        [
+          "(2) 2013-09至2016-04，南京航空航天大学，自动化学院，硕士"
+        ],
+        [
+          "(3) 2009-09至2013-07，南京航空航天大学，自动化学院，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "（1）2023年，江苏省科协青年托举人才"
+        ],
+        [
+          "（2）2022年，中国自动化学会优秀博士学位论文奖"
+        ],
+        [
+          "（3）2021年，清华大学水木学者"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "（1）中国指挥与控制学会青年工作委员会委员"
+        ],
+        [
+          "（2）中国指挥与控制学会集群智能与协同控制专委会委员"
+        ],
+        [
+          "（3）中国自动化学会技术过程的故障诊断与安全性专业委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "（1）国家自然科学基金青年科学基金项目，2025-2027"
+        ],
+        [
+          "（2）江苏省自然科学基金青年基金项目，2024-2027"
+        ],
+        [
+          "（3）中国博士后科学基金面上项目，2021-2023"
+        ],
+        [
+          "（4）北京科技大学工业过程知识自动化教育部重点实验室开放课题，2021-2022"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Chen Gao, Zidong Wang, Xiao He*, Yang Liu, and Dong Yue, Differentially private consensus control for discrete-time multi-agent systems: Encoding-decoding schemes, IEEE Transactions on Automatic Control, 2024, 69(8): 5554-5561."
+        ],
+        [
+          "[2] Chen Gao, Zidong Wang, Xiao He*, and Hongli Dong, Fault-tolerant consensus control for multiagent systems: An encryption-decryption scheme. IEEE Transactions on Automatic Control, 2022, 67(5): 2560-2567. (ESI高被引论文, 控制理论顶级期刊)"
+        ],
+        [
+          "[3] Chen Gao, Zidong Wang, Xiao He*, and Dong Yue, Sampled-data-based fault-tolerant consensus control for multi-agent systems: A data privacy preserving scheme, Automatica, 2021, 133: 109847. (长文, 控制理论顶级期刊)"
+        ],
+        [
+          "[4] Chen Gao, Zidong Wang, Xiao He*, and Hongli Dong, Encryption-decryption-based consensus control for multi-agent systems: Handling actuator faults, Automatica, 2021, 134: 109908. (控制理论顶级期刊)"
+        ],
+        [
+          "[5] Chen Gao, Di Zhao, Jiahui Li, and Hong Lin, Private bipartite consensus control for multi-agent systems: A hierarchical differential privacy scheme, Information Fusion, 2024, 105:102259."
+        ],
+        [
+          "[6] Chen Gao, Zidong Wang, Xiao He*, and Qing-Long Han, On consensus of second-order multiagent systems with actuator saturations: A generalized-Nyquist-criterion-based approach, IEEE Transactions on Cybernetics, 2022, 52(9): 9048-9058."
+        ],
+        [
+          "[7] Chen Gao, Zidong Wang, Xiao He*, and Qing-Long Han, Consensus control of linear multiagent systems under actuator imperfection: When saturation meets fault, IEEE Transactions on Systems, Man and Cybernetics: Systems, 2022, 52(4): 2651-2663."
+        ],
+        [
+          "[8] Xiao He, Zidong Wang, Chen Gao*, and Donghua Zhou, Consensus control for multi-agent systems under asymmetric actuator saturations with applications to mobile train lifting jack systems, IEEE Transactions on Industrial Informatics, 2023, 19(10): 10224-10232."
+        ],
+        [
+          "[9] Chen Gao, Zidong Wang, Jun Hu, Yang Liu, and Xiao He*, Consensus-based distributed state estimation over sensor networks with encoding-decoding scheme: Accommodating bandwidth constraints, IEEE Transactions on Network Science and Engineering, 2022, 9(6): 4051-4064."
+        ],
+        [
+          "[10] Chen Gao, Zidong Wang, Lifeng Ma, Hongjian Liu, and Xiao He*, Private synchronization control of complex networks against eavesdropping attacks: A differential privacy scheme, IEEE Transactions on Network Science and Engineering, 2024, 11(3): 3028-3038."
+        ],
+        [
+          "[11] Chen Gao, Xiao He*, Hongli Dong, Hongjian Liu, and Guangran Lyu, A survey on fault-tolerant consensus control of multi-agent systems: Trends, methodologies and prospects. International Journal of Systems Science, 2022, 53(13): 2800-2813."
+        ],
+        [
+          "[12] Wei Wang, Lifeng Ma, and Chen Gao*, A survey on privacy-preserving control and filtering of networked control systems, International Journal of Systems Science, 2024, 55(11): 2269-2288."
+        ],
+        [
+          "[13] 郜晨, 何潇*, 执行器饱和的多智能体一致性控制, 航空学报, 2020, 41(S1): 110-118."
+        ],
+        [
+          "[14] Jie Huang, Chen Gao, and Xiao He*, Privacy-preserving state estimation with unreliable channels, ISA Transactions, 2022, 127: 4-12."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCap4VBrADXhi6zlgdKsk6CVTI4rfCNDl4G4WjS6gsXA"
+}

@@ -1,0 +1,194 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "房路路",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "房路路"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "fanglulu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "鼎新楼758办公室"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0701|数学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "分形几何与动力系统、概率论与随机过程"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020年7月—至今 南京理工大学数统学院 副教授"
+        ],
+        [
+          "2024年1月—2024年12月 芬兰奥卢大学数学系 访问学者"
+        ],
+        [
+          "2017年7月—2020年7月 中山大学数学学院 特聘副研究员"
+        ],
+        [
+          "2016年1月—2017年2月 美国密歇根州立大学概率统计系 访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省双创博士、南理工优秀本科生班导师、南理工优秀本科生毕业论文指导教师"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "美国数学会《Mathematical Reviews》评论员；Nonlinearity、Monatshefte fur Mathematik、Acta Mathematica Hungarica、AIMS Mathematics、Afrika Matematika、Mathematical Communications、Bulletin of the Korean Mathematical Society、Statistics & Probability Letters、Fractals、数学物理学报等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金-青年项目、江苏省自然科学基金-面上项目、广州市基础与应用基础研究项目、中山大学中央高校基本科研业务费-青年教师培育项目、南京理工大学自主科研计划等"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Tian Zhigang, Fang Lulu*, Comparing regular and backward continued fractions: Lochs-type theorems and approximation properties, J. Number Theory 280 (2026), 947-972."
+        ],
+        [
+          "2. Chen Xiao, Fang Lulu, Li Junjie, Shang Lei and Zeng Xin, Asymptotic behaviour for products of consecutive partial quotients in continued fractions, Bull. Aust. Math. Soc. 110 (2024), 448-459."
+        ],
+        [
+          "3. Fang Lulu, Ma Jihua, Song Kunkun and Yang Xin, Multifractal analysis of convergence exponents for products of consecutive partial quotients in continued fractions, Acta Math. Sci. Ser. B 44 (2024), 1594-1608."
+        ],
+        [
+          "4. Fang Lulu, Ma Jihua, Song Kunkun and Wu Min, Dimensions of certain sets of continued fractions with non-decreasing partial quotients, Ramanujan J. 60 (2023), 965-980."
+        ],
+        [
+          "5. Fang Lulu, Shang Lei and Wu Min, On upper and lower fast Khintchine spectra of continued fractions, Forum Math. 34 (2022), 821-830."
+        ],
+        [
+          "6. Huo Yingying, Sun Daochun, Yang Xiaochuan and Fang Lulu*, Natural boundary of the random power series, Sci. China Math. 65 (2022), 951-970."
+        ],
+        [
+          "7. Fang Lulu, Takahasi Hiroki and Zhang Yiwei, Precise asymptotics on the Birkhoff sums for dynamical systems, Nonlinearity 34 (2021), 7095-7108."
+        ],
+        [
+          "8. Fang Lulu, Wu Min and Li Bing, Approximation orders of real numbers by β-expansions, Math. Z. 296 (2020), 13-40."
+        ],
+        [
+          "9. Fang Lulu, Wu Min and Li Bing, Beta-expansion and continued fraction expansion of real numbers, Acta Arith. 187 (2019), 233-253."
+        ],
+        [
+          "10. Fang Lulu and Wu Min, Hausdorff dimension of certain sets arising in Engel continued fractions, Discrete Contin. Dyn. Syst. 38 (2018), 2375-2393."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "线性代数（本科生）、实变函数（本科生）、拓扑学（研究生）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "每年2名硕士研究生招生名额，欢迎加入我们！"
+        ],
+        [
+          "2023年：龙财（国奖、贵州师范大学云岩实验中学）、鲁刘慧（国奖、华为）"
+        ],
+        [
+          "2024年：师晨斐、吴昌雄"
+        ],
+        [
+          "2025年：李雨桐、梁秋怡\n2026年：陈枭、黎俊杰\n2027年："
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KGu8aEUHJEUFKxmULswXv-QKLSC-8XjzoXRWZf5jXkZr"
+}

@@ -1,0 +1,250 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "杨俊清",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨俊清"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山西"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yjq881223@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "382栋412室"
+        },
+        {
+          "label": "单位电话",
+          "value": "18801193017"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "弹药安全性响应评价及数值模拟、战斗部设计及仿真、含能材料设计及理论模拟 欢迎对弹药和含能材料感兴趣的学生加入！"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金、专项、开放基金等多个科研项目"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "2026年："
+        ],
+        [
+          "[1] Xiaohe Wang, Guangyu Shao, Ruofei Duan, Guangpu Zhang, Gazi Hao, Junqing Yang*, Wei Jiang*. Machine learning potential-driven molecular dynamics reveals the structure-mechanics-chemistry coupling mechanism in TKX-50 shock anisotropy. Chemical Engineering Science. 2026, 327, 123654."
+        ],
+        [
+          "[2] Xiaohe Wang, Jiahao Yu, Yong Kou, Guangyu Shao, Guangpu Zhang, Junqing Yang*, Wei Jiang*. Oxidizer effects on energy release mechanisms in nitrogen-rich heterocyclic energetic materials: A Machine learning potential molecular dynamics study of TKX-50/AP. Fuel. 2026, 414, 138315."
+        ],
+        [
+          "2021-2025年"
+        ],
+        [
+          "[1] Xiaohe Wang, Junqing Yang*, Gazi Hao, Yubing Hu, Xiaojun Feng, Wei Jiang*. Thermal decomposition mechanism of TKX-50 explored by neural network based molecular dynamics simulation. Fuel, 2025, 397, 135420."
+        ],
+        [
+          "[2] Junqing Yang*, Zhiwei Guo, Xiaohe Wang, Gazi Hao, Yubing Hu, Xiaojun Feng, Rui Guo*, Wei Jiang*, A theoretical study on the decomposition of TKX-50 with different vacancy defect concentrations under shock wave loading, Energetic Materials Frontiers, 2025, 6, 24-34."
+        ],
+        [
+          "[3] Xiaohe Wang, Zhiwei Guo, Yubing Hu, Gazi Hao, Qilong Zheng, Jing Chen, Junqing Yang*, Wei Jiang*, Insights into the mechanical−structural−energetic responses of RDX nanoparticles from molecular dynamics simulation, Journal of Physical Chemistry A, 2024, 128, 6668-6676."
+        ],
+        [
+          "[4] Zhiwei Guo, Xiaohe Wang, Gazi Hao, Lei Xiao, Xiaojun Feng, Junqing Yang*, Wei Jiang*, Structural and decomposition analysis of TKX-50 with vacancy defects: insights from DFT and AIMD simulations, Physical Chemistry Chemical Physics, 2024, 26, 9665-9674."
+        ],
+        [
+          "[5] Junqing Yang*, Rui Guo, Gazi Hao, Yubing Hu, Lei Xiao, Guangpu Zhang, Hao Zhou, Wei Jiang*, Computational design and enrichment of the FOX-7 family: A DFT study, Materials Science & Engineering B, 2024, 299, 116915."
+        ],
+        [
+          "[6] Hongyu Yang, Qiangqiang Lu, Zhiwei Guo, Fuyao Chen, Yiwen Hu, Lei Xiao, Yinglei Wang, Fengqi Zhao, Wei Jiang, Junqing Yang*, Gazi Hao*, Study on compatibility of common propellant binders with AND, Journal of Molecular Structure, 2024, 1298, 137004."
+        ],
+        [
+          "[7] Xiaohe Wang, Gazi Hao, Lei Xiao, Yubing Hu, Guangpu Zhang, Suwei Wang, Junqing Yang*, Wei Jiang*, Review on the thermal decomposition of dihydroxylammonium 5,5′-bistetrazole-1,1′-diolate (TKX-50), Thermochimica Acta, 2023, 719, 179393."
+        ],
+        [
+          "[8] Junqing Yang, Gazi Hao, Rui Guo, Hu Guo, Wei Jiang, Jianguo Zhang*; Computational design of a notable nitrogen-rich energetic compound on the basis of Diels–Alder reactions, New Journal of Chemistry, 2022, 46, 22994-22998."
+        ],
+        [
+          "[9] Junqing Yang, Gudan Zhang, Jianguo Zhang,Dong Chen, Qi Zhang, New perspectives on the laser initiation for metal tetrazine complexes: a theoretical study, Physical Chemistry Chemical Physics, 2022, 24, 305-312."
+        ],
+        [
+          "[10] Qiangqiang Lu, Lei Xiao, Yinglei Wang, Guangpu Zhang, Yubing Hu, Fuyao Chen, Fengqi Zhao, Junqing Yang*, Wei Jiang*, Gazi Hao*, Theoretical simulation study on crystal property and hygroscopicity of ADN doping with nitramine explosives (RDX, HMX, and CL?20, Journal of Molecular Modeling, 2022, 28, 208."
+        ],
+        [
+          "2021年之前"
+        ],
+        [
+          "[1] Junqing Yang, Lei Yin, Xuedong Gong, Valery P. Sinditskii, Jianguo Zhang, Origins of salt formation and cocrystallization: a combined experimental and theoretical study, Crystal Growth & Design, 2020, 20, 5834-5842."
+        ],
+        [
+          "[2] Junqing Yang, Xin Yin, Le Wu, Jinting Wu, Jianguo Zhang, Michael Gozin, Alkaline and earth alkaline energetic materials based on a versatile and multifunctional 1-aminotetrazol-5-one ligand, Inorganic Chemistry, 2018, 57, 15105-15111."
+        ],
+        [
+          "[3] Junqing Yang, Xuedong Gong, Haozheng Mei, Tong Li, Jianguo Zhang, Michael Gozin, Design of zero oxygen balance energetic materials on the basis of Diels-Alder chemistry, The Journal of Organic Chemistry, 2018, 83, 14698-14702."
+        ],
+        [
+          "[4] Junqing Yang, Guixiang Wang, Xuedong Gong, Jianguo Zhang, High-pressure behavior and Hirshfeld surface analysis of nitrogen-rich materials: triazido-s-triazine (TAT) and triazido-s-heptazine (TAH), Journal of Materials Science, 2018, 53, 15977-15985."
+        ],
+        [
+          "[5] Junqing Yang, Guixiang Wang, Xuedong Gong, Jianguo Zhang, Yan Alexander Wang, High-energy nitramine explosives: A design strategy from linear to cyclic to caged molecules, ACS Omega, 2018, 3, 9739-9745."
+        ],
+        [
+          "[6] Junqing Yang, Xuedong Gong, Guixiang Wang, Density functional theory and molecular dynamic investigations on the energetic and mechanical properties of nitrocellose/nitroglycerin/pentaerythritol diazido dinitrate composites, Polymer Composites, 2017, 38, 192-198."
+        ],
+        [
+          "[7] Junqing Yang, Guixiang Wang, Xuedong Gong, Theoretical design and characterization on the fluorinated nitrophenyl azidotriazoles, Molecular Simulation, 2017, 43, 183-188."
+        ],
+        [
+          "[8] Junqing Yang, Xuedong Gong, Guixiang Wang, Exploring aliphatic nitro azides for plasticizers: A combined DFT and MD investigation, RSC advances, 2015, 5, 12843-12848."
+        ],
+        [
+          "[9] Junqing Yang, Xuedong Gong, Guixiang Wang, 1H/2H and azide/tetrazole isomerizations and their effects on the aromaticity and stability of azido triazoles, RSC advances, 2015, 5, 9503-9509."
+        ],
+        [
+          "[10] Junqing Yang, Xuedong Gong, Guixiang Wang, Compatibility and mechanical properties of BAMO–AMMO/DIANP composites: A molecular dynamics simulation, Computational Materials Science, 2015, 102, 1-6."
+        ],
+        [
+          "[11] Junqing Yang, Xuedong Gong, Guixiang Wang, Xiaoan Wei, Comparing the performance of aliphatic azido nitramines, nitrate esters, and nitro compounds: Theoretical design and investigation, Canadian Journal of Chemistry. 2015, 93, 1232-1238."
+        ],
+        [
+          "[12] Junqing Yang, Xuedong Gong, Guixiang Wang, A promising azido nitrate ester plasticizer for propellant, Computational Materials Science, 2015, 110, 71-76."
+        ],
+        [
+          "[13] Junqing Yang, Xuedong Gong, Guixiang Wang, Structure, energetic performance, and decomposition mechanism of four azidoazoles, Structural Chemistry, 2015, 26, 1077-1082."
+        ],
+        [
+          "[14] Junqing Yang, Xuedong Gong, Guixiang Wang, Design of new aliphatic azido nitro compounds as plasticizer: an initial exploration on AFCTEE (1-azido-formic acid 1, 1, 1-trinitro-ethyl ester), Canadian Journal of Chemistry, 2015, 93, 690-695."
+        ],
+        [
+          "[15] Junqing Yang, Xueli Zhang, Pin Gao, Xuedong Gong, Guixiang Wang, Molecular dynamics and dissipative particle dynamics simulations of miscibility and mechanical properties of GAP/DIANP blending systems, RSC advances, 2014, 4, 41934-41941."
+        ],
+        [
+          "[16] Junqing Yang, Xueli Zhang, Pin Gao, Xuedong Gong, Guixiang Wang, Exploring highly energetic aliphatic azido nitramines for plasticizers, RSC advances, 2014, 4, 53172-53179."
+        ],
+        [
+          "[17] Junqing Yang, Xuedong Gong, Guixiang Wang, Theoretical studies on the plasticizing effect of DIANP on NC with various esterification degrees, Computational Materials Science, 2014, 95, 129-135."
+        ],
+        [
+          "[18] Junqing Yang, Guixiang Wang, Fang Wang, Xuedong Gong, An improved approach for predicting the density of azido compounds, Molecular Simulation, 2014, 40, 491-497."
+        ],
+        [
+          "[19] Junqing Yang, Hua Yan, Xueli Zhang, Guixiang Wang, and Xuedong Gong, A theoretical prediction of the molecular and electronic structures, thermodynamic properties, and stability of 1, 3-diazido-2-methyl-2-nitropropane (DAMNP), Structural Chemistry, 2014, 25, 931-940."
+        ],
+        [
+          "[20] Junqing Yang, Hua Yan, Guixiang Wang, Xueli Zhang, Tianyi Wang, Xuedong Gong, Computational investigations on the substituent effects of -N3, -NF2, -NO2, and -NH2 on the structure, sensitivity and detonation properties of N, N’-azobis(1, 2, 4-triazole), Journal of Molecular Modeling, 2014, 20, 2148."
+        ],
+        [
+          "[21] Junqing Yang, Xuedong Gong, Guixiang Wang, A theoretical study on the stability and intramolecular interaction of 5-nitrotetrazolates with the DFT and DFT-D methods, Journal of Theoretical & Computational Chemistry, 2014, 13, 1450044."
+        ],
+        [
+          "[22] Junqing Yang, Xuedong Gong, Guixiang Wang, Structure, aromaticity, stability, and energetic performance of the analogues and derivatives of s-heptazine, Journal of Molecular Modeling, 2014, 20, 2379."
+        ],
+        [
+          "[23] Junqing Yang, Xuedong Gong, Guixiang Wang, A theoretical study of 3, 5-diazido-1, 2, 4-triazole: the role of the hydrogen bonding interaction in stabilizing the molecular system. Canadian Journal of Chemistry, 2014, 92, 896-903"
+        ],
+        [
+          "[24] Junqing Yang, Fang Wang, Jianying Zhang, Guixiang Wang, Xuedong Gong, A theoretical study on 1, 5-diazido-3-nitrazapentane (DANP) and 1, 7-diazido-2, 4, 6-trinitrazaheptane (DATNH): molecular and crystal structures, thermodynamic and detonation Properties, and pyrolysis mechanism, Journal of Molecular Modeling, 2013, 19, 5367."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：《军品项目管理与成本控制》、《科技论文写作》"
+        ],
+        [
+          "研究生课程：《弹药安全技术》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "协助指导博士研究生1名、硕士研究生1名；指导硕士研究生7名；指导本科生科研训练11名；指导本科毕业设计3名。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KA8ayw!BFHA0Yte8oOrEB0zlFxCBy7n7id!MEAQP4rvG"
+}

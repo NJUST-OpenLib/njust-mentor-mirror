@@ -1,0 +1,197 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陈思",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈思"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽宣城"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chensi354@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学电光学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫200号南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "引信系统设计、电子对抗、弹载SAR成像技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2015.09~2018.06 南京理工大学 讲师"
+        ],
+        [
+          "2018.07~2026.05 南京理工大学 副教授"
+        ],
+        [
+          "2026.06~至今 南京理工大学 研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2006.09~2010.06 南京理工大学 本科生"
+        ],
+        [
+          "2010.09~2015.06 南京理工大学 硕博连读生"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE Senior Member、《探测与控制学报》、《数据采集与处理》青年编委，长期担任IEEE Transactions on Geoscience and Remote Sensing、IEEE Geoscience and Remote Sensing Letters、Signal Processing、Digital Signal Processing等期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1、Chen Si, Yuan Yue, Wang Sixiang, Yang Huanhuan, Zhu Lingzhi, Zhang Shuning, Zhao Huichang. \"Multi-electromagnetic Jamming Countermeasures for Airborne SAR based on Maximum SNR Blind Source Separation\", IEEE Transactions on Geoscience and Remote Sensing, 2022, vol. 60, pp. 5240211, 1-11. (中科院1区TOP期刊)"
+        ],
+        [
+          "2、Yuan Yue, Chen Si, Zhang Yin, Wang Sixiang, Zhang Shuning. \"Nonlinear chirp scaling imaging method for three-dimensional foresight linear array meneuvering SAR\", IEEE Transactions on Geoscience and Remote Sensing, 2022, vol. 60, pp. 5233913, 1-13. (中科院1区TOP期刊)"
+        ],
+        [
+          "3、Chen Si, Yuan Yue, Xu Huili, Zhang Shuning, Zhao Huichang. \"An efficient and accurate three-dimensional imaging algorithm for forward-looking linear array sar with constant acceleration based on FrFT\", Signal Processing, 2021, 178: 10776401-10776408."
+        ],
+        [
+          "4、Chen Si, Zhang Shuning, Zhao Huichang, Chen Yong, \"A new chirp scaling algorithm for highly squinted missile-borne SAR based on FRFT\", IEEE Journal of Selected Topic in Applied Earth Observations and Remote Sensing, 2015, vol. 8, no. 8, pp. 3977-3987."
+        ],
+        [
+          "5、Chen Si, Yuan Yue, Zhang Shuning, Zhao Huichang, Chen Yong, \"A new imaging algorithm for forward looking missile borne bistatic SAR\", IEEE Journal of Selected Topic in Applied Earth Observations and Remote Sensing, 2016, vol. 9, no. 4, pp. 1543-1552."
+        ],
+        [
+          "6、Chen Si, Yuan Yue, Zhang Shuning, Zhao Huichang, \"An efficient NLCS algorithm for maneuvering forward-looking linear array SAR with constant acceleration\", Signal Processing, 2018, vol. 144, no. 3, pp.155-162."
+        ],
+        [
+          "7、Chen Si, Zhao Huichang, Zhang Shuning, Chen Yong, \"An extended nonlinear chirp scaling algorithm for missile borne SAR imaging\", Signal Processing, 2014, vol. 99, no. 6, pp. 58-68."
+        ],
+        [
+          "8、Chen Si, Zhao Huichang, Zhang Shuning, Yang Yunxing, \"Study of ultra wideband fuze signal processing method based on Wavelet transform\", IET Radar Sonar and Navigation, 2014, vol. 8, no. 3, pp. 167-172."
+        ],
+        [
+          "9、Chen Si, Zhang Shuning, Zhao Huichang, Chen Yong, \"Improved nonlinear chirp scaling algorithm for dechirped missile-borne SAR\", Journal of Applied Remote Sensing, 2014, vol. 8, no. 1, pp. 08350501-08350517."
+        ],
+        [
+          "10、陈思, 赵惠昌, 张淑宁, 陈勇, 基于dechirp弹载SAR的改进后向投影算法, 物理学报, 2013, 62(21): 2184051~2184059."
+        ],
+        [
+          "11、Chen Si, Yue Yuan, Zhao Huichang, Zhang Shuning, Zhu Baiqing, \"A new full-aperture algorithm for squint TOPSAR based on nonlinear range walk correction\", IEEE Radar Conference, 2018."
+        ],
+        [
+          "12、Yuan Yue, Chen Si, Zhang Shuning, Zhao Huichang, \"A chirp scaling algorithm for forward-looking linear-array SAR with constant acceleration\", IEEE Geoscience and Remote Sensing Letters, 2018, vol. 15, no. 1, pp. 88-91."
+        ],
+        [
+          "13、Yue Yuan, Si Chen, Huichang Zhao, \"An improved RD algorithm for maneuvering bistatic forward-looking SAR imaging with a fixed transmitter\", Sensors, 2017, vol. 17, no. 5, pp. 115201-115210."
+        ],
+        [
+          "14、Zhu Lingzhi, Chen Si, Zhao Huichang, Zhang Shuning, \"Classification of UAV-to-Ground vehicles based on micro-Doppler signatures using singular value decomposition and reconstruction\", Optik, 2019, vol. 181, pp. 598-610."
+        ],
+        [
+          "15、江淮, 陈思, 赵惠昌, 汉敏, 张淑宁, 一种弹载SAR子孔径成像算法, 电子与信息学报, 2017, 39(10): 2526-2530."
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "无线电引信干扰与抗干扰实验室"
+        ],
+        [
+          "南京理工大学无线电引信干扰与抗干扰实验室长期从事无线电引信系统设计、无线电引信干扰与抗干扰技术、弹载SAR成像技术、目标分类与识别技术等方面的教学与科研工作，具有较强的理论基础和科研能力。目前实验室共有团队成员20余名，其中专职教师3名（赵惠昌教授、张淑宁教授、陈思副教授），硕士、博士生20余名。"
+        ],
+        [
+          "近年来实验室在IEEE Journal of Selected Topic in Applied Earth Observations and Remote Sensing、IEEE Geoscience and Remote Sensing Letters、Signal Processing、IET Radar Sonar and Navigation、电子与信息学报、兵工学报等国内外核心期刊上发表学术论文50余篇，申请或授权发明专利20余项，出版专著或教材5篇。实验室在“十三五”期间，承担基础加强项目1项，总装预研项目3项，装发信息系统项目2项，国家自然科学基金2项，江苏省自然科学基金2项，973子课题1项，与科研院所横向合作项目多项，项目总经费约3000万。"
+        ],
+        [
+          "实验室注重研究生理论知识和动手能力的培养，为研究生提供参与科研项目的机会，欢迎本专业及相近专业优秀学生的加入！"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDQzpZUNLBLCG9sKbT3KOqVq6fkW6dXEjyot7Pmx11Js"
+}

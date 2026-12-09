@@ -1,0 +1,149 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "吴晓蓓",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "吴晓蓓"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1958年8月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国致公党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wuxb@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏 南京 孝陵卫200号 南京理工大学自动化学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315782"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081102|检测技术与自动化装置"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、无线传感器网络的模型研究 针对随机布撒的无线传感器网络，研究能反映该网络监测范围、监测强度及节点之间通讯状态关系。建立其数学模型。 2、无线传感器网络的性能评价 研究无线传感器网络中失效节点的检测方法，建立系统效能的评价方式，最后得到对无线传感器网络性能评价的定量描述。 3、无线传感器网络的重构技术研究 研究当网络中部分传感器节点失效后，通过自主改变节点的拓扑结构实现系统的重构，分析重构后的效率、容错性、鲁棒性等。 4、智能控制算法及其应用 研究复杂系统中的智能控制方法，重点研究网络控制系统中当系统存在诱导时延、丢包乱序甚至网络故障时的智能控制方法，研究复杂工况系统的智能控制方法。 5、智能算法及其应用研究 研究人工免疫算法、进化算法、支持向量机以及蚁群优化算法的理论及其应用。重点研究算法在解决多目标优化，处理数据分类、多模式识别以及故障检测等方面的应用。"
+        }
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "教育部自动化类专业教学指导委员会副主任"
+        ],
+        [
+          "中国人工智能学会常务理事"
+        ],
+        [
+          "中国人工智能学会智能检测与运动控制专委会主任"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、基于随机模型的传感器网络的重构技术研究 江苏省自然科学基金项目 7万"
+        ],
+        [
+          "2、科研项目1， 350万"
+        ],
+        [
+          "3、科研项目2， 28.5万"
+        ],
+        [
+          "4、科研项目3 ，28万"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1、Fault Detection for Networked Control Systems with Multi-Packet Transmission Based on Scheduling，Journal of Computational Information Systems，2007, 3(3): 1257-1262"
+        ],
+        [
+          "2、Robust Fault Diagnosis of Nonlinear Systems Based on Dominant Subsystem，系统仿真学报，2007, 19(5): 1161-1164"
+        ],
+        [
+          "3、传感器网络工作效率研究，南京理工大学学报， 2005年10 月 29 卷5A 期"
+        ],
+        [
+          "4、不确定非线性系统的神经网络智能重构控制，控制理论与应用，2004-02 Vol.21，No.2：179-182"
+        ],
+        [
+          "5、String stability of a class of Interconnected nonlinear System from the input to state view，The Fourth International Conference on Machine Learning and Cybernetics，2005年"
+        ],
+        [
+          "6、基于Bang-Bang控制的非完整系统运动规则，Proceedings of the 2004 American Control Conference (ACC) Boston，USA，2004."
+        ],
+        [
+          "7、具有时延和数据包丢失的网络控制系统的稳定性，南京理工大学学报，2004，Vol.28，No.5：465-468"
+        ]
+      ]
+    }
+  ]
+}

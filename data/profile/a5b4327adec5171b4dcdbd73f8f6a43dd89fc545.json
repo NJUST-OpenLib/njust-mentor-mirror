@@ -1,0 +1,521 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "钱玉文",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "钱玉文"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1975年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "南京市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "admon@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电光学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "18936030253"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081001|通信与信息系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "(1) 无线、量子隐蔽通信; （2）智能通信； (3) 联邦学习中的安全防护技术; (4) 网络指纹技术 Enable GingerCannot connect to Ginger Check your internet connection or reload the browserDisable GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 江苏省系统工程学会论文一等奖"
+        ],
+        [
+          "2. 获江苏省好课件奖"
+        ],
+        [
+          "3. 获南京理工大学课件竞赛一等奖"
+        ],
+        [
+          "4. 江苏省教改课题二等奖（参与）"
+        ],
+        [
+          "5. 获昆山人才之友称号"
+        ],
+        [
+          "6. 南京理工大学教改课题二等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 系统工程学会会员"
+        ],
+        [
+          "2. 兵工学会会员"
+        ],
+        [
+          "担任：IEEE Transactions on Wireless Communication, IEEE Internet of Things, IEEE System Journals, IEEE Wireless Communication Letter， IEEE Transaction on vechicular Technology等期刊评审专家;"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[22] 2026年, AI 智能拆解引擎与动态资源匹配模型，横向科研，主持"
+        ],
+        [
+          "[21] 2026年， RISC-V AI架构算子适配、验证及优化项目，横向科研，主持"
+        ],
+        [
+          "[20] 2025年，电信目标建模技术，横向科研，主持"
+        ],
+        [
+          "[19]2024年，智慧工厂中智能排程系统设计，横向科研，主持"
+        ],
+        [
+          "[18]2023年，电子信息工程专业物联网方向产教融合方向建设，南京理工大学教改项目（子项目），主持"
+        ],
+        [
+          "[17] 2023年，工业互联网背景下智能制造实训系统构建，南京理工大学教改项目，主持"
+        ],
+        [
+          "[16] 2023年，新工科背景下基于校企合作的物联网专业师资建设方法研究，教育部产学研协同育人计划，教育部教改项目，主持；"
+        ],
+        [
+          "[15] 2023年，基于边缘计算的电源设备中安全数据传输技术研究，横向科研，主持"
+        ],
+        [
+          "[14] 2021年，某市智能交通（交通隐患预测）系统设计，横向科研，主持"
+        ],
+        [
+          "[13] 2020年，基于区块链的飞行器接入认证系统研究，纵向基金，负责人/排名第二"
+        ],
+        [
+          "[12] 2019年，高端电力变压器设计工艺仿真、信息集成标准及试验验证，横向科研，主持；"
+        ],
+        [
+          "[11] 2019年，电力网中5G网络切片的分配技术研究，国家电网电力研究院合作项目，主持；"
+        ],
+        [
+          "[10] 2018年，云网端资源动态发现与协同管理技术, 国家高新技术项目，排名第二；"
+        ],
+        [
+          "[9 ]2018年， 以建设校企联合物联网实验室为目标，培养学生研发能力的教学新模式探索，教育部产学研协同育人计划，教育部教改项目，主持；"
+        ],
+        [
+          "[8] 2017年，残疾人智能信息平台系统建设研究；江苏省联合会发展基金项目；江苏省残联优秀结题项目，主持；"
+        ],
+        [
+          "[7] 2016年，综合遥外安一体化小型化样机研制; 综合类项目，主持；"
+        ],
+        [
+          "[6] 2016年，基于方向调制的通信安全系统；863子项目，排名第三；"
+        ],
+        [
+          "[5] 2008.5-2009.5, 企业、教师、学生相结合的实践教学平台建设模式的研究与实践, 南京理工大学教改课题，主持；"
+        ],
+        [
+          "[4] 2009.8-2010.8 信息隐藏的设计与检测技术， 纵向综合科研项目，排名第三；"
+        ],
+        [
+          "[3] 2006.5-2007.5, 远程电力线抄表系统的研制，横向合作项目，排名第二；"
+        ],
+        [
+          "[2] 2008.4-2009.6 温湿度监控信息的远程传输系统，横向与企业合作项目，主持；"
+        ],
+        [
+          "[1] 2007.6-2008.7 变压器录波系统 ，横向与企业合作项目，排名第二；"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "长期致力于物联网、飞行自组网、智能通信以及身份认证等技术的研究。围绕以上研究方向，分别在 IEEE Transactions on Communications(TCOM), IEEE Transactions on Wireless Communications (TWC), IEEE Journal of Selected Topics in Signal Processing(JSTSP)，IEEE Transactions on Information Forensics and Security(TIFS)，IEEE Network, IEEE Transactions on Intelligent Transportation Systems(TITS)，IEEE Transactions on Vehicular Technology(TVT)，IEEE Internet of Things Journal, Science China(Information Sciences)，INFORCOM，GLOBECOM与ICC 等国内外重要知名期刊及会议上发表论文50余篇。近5年，第一作者或通信作者发表SCI论文19篇（其中，中科院一区论文8篇，二区论文6篇）；以第一作者发表CCF-A选择期刊论文3篇；以通信作者发表CCF-A类选择会议论文4篇。"
+        ],
+        [
+          "近年来发表论文如下："
+        ],
+        [
+          "52. Haoyang Wu, Yunfan Bai, Mei Shen, Yuwen Qian*, Guangji Chen, Long Shi, Feng Shu, and Jun Li. A Covert Precision Satellite Communication Framework Assisted by Cooperative IRSs, IEEE Transactions on Wireless Communications, 2026, 25: 24192–24208."
+        ],
+        [
+          "51. Yuwen Qian, Yanhong Chen, Jiangchuan Deng, Guangji Chen, Feifei Wang, Meng Hua, Zhe Wang, Jun LiUAV-Aided Mobile Edge Computing: An Optimization Framework for Dynamic Offloading-Trajectory Co-design, IEEE Transactions on Vehicular Technology，（Early Access）"
+        ],
+        [
+          "50. Pengfei Lu, Peng Li, Yang Cao, Renhong Xie, Yuwen Qian*, Guangji Chen, and Long Shi. ISAC-Enabled Covert Communication Leveraging a Dual-Functional Uncrewed Aerial Vehicle, IEEE Transactions on Communications, 2026, 74: 15335-15350."
+        ],
+        [
+          "49. 钱玉文, 吴浩阳, 时龙, 等. 基于元平均场 Q 学习的大规模无人机组网抗干扰与隐蔽通信机制[J]. 通信学报（通信学会一级期刊）, 2026, 47(6): 173."
+        ],
+        [
+          "48. Yuwen Qian，Yanyue Luo，Guojie Qu，Chuan Ma，Hao Yang，Jialing He，Ming Ding. PF-DRL: A Personalized Federated Learning Approach for Multi-UAV Trajectory Optimization in Internet of Vehicles, IEEE Transactions on Vehicular Technology，（Early Access）"
+        ],
+        [
+          "47. Yuwen Qian, Wenwen Meng, Chuan Ma, Ming Ding, Biwen Chen, Tao Xiang. Fooling Multi-Tab Browsing: Few-Shot Website Fingerprinting Attacks and Lightweight Obfuscation Defenses, IEEE Transactions on Dependable and Secure Computing, vol. 23, no. 6，2026(SCI，CCF推荐 A类期刊, 中科院二区Top，影响因子6.8，信息安全学科顶刊）"
+        ],
+        [
+          "46. Yunfan Bai, Yuwen Qian*, Zhen Mei, Long Shi, Wei Zhu, Feng Shu, Shuning Zhang, Jun Li. A MIMO-Aided Semantic Covert Communication Approach Using Excess Distortion Exponent Optimization, IEEE Transactions on Wireless Communications, vol. 25, 2026. (SCI，中科院一区Top，影响因子10.3，CCF推荐 B 类期刊，通信学科顶刊)"
+        ],
+        [
+          "45. Yuwen Qian, Ning Jiang, Chuan Ma, Yiyang Ni, Ming Ding, Bo Liu. Breaking Privacy Barriers: Retrospect Attacks and Defenses in Location-Based Services, IEEE Transactions on Services Computing, （SCI，CCF推荐 A 类期刊, 中科院二区Top，影响因子6.2，信息安全学科顶刊，Early Access）"
+        ],
+        [
+          "44. Yuwen Qian, Mei Shen, Hui Sun, Yibin Rui, Xiangwei Zhou, Feng Shu, Jun Li. UAV-assisted Covert Communication Systems: A Game Theory Approach, IEEE Transactions on Vehicular Technology，（SCI，中科院二区Top，影响因子7.5, Early Access）"
+        ],
+        [
+          "43. Yuwen Qian, Long Shi, Yiyang Ni, Xiangwei Zhou, Bin Cao, Jun Li. CovertBC: A Blockchain-Aided Decentralized Authentication Framework for Internet of Things With Covert Channel, IEEE Network, Vol. 40, No. 1, 2026. (SCI, 中科院三区，影响因子 6.3)"
+        ],
+        [
+          "42. Yuwen Qian, Yunfan Bai, Zhen Mei, Shuning Zhang, Yiyang Ni, Long Shi, and Feng Shu. Adversarial Machine Learning Assisted Hybrid Chaotic Covert Communication in OFDM with Subcarrier Index Modulation, IEEE Transactions on Communications, vol. 73, no. 11,11154-11169. (SCI，中科院一区Top，影响因子8.3，CCF推荐 B 类期刊，通信学科顶刊)"
+        ],
+        [
+          "41. Hui Sun, M. Naraghi-Pour, Yuwen Qian, W. Sheng and Y. Han. Performance Analysis of a Novel Relay Selection Scheme for Wireless-Powered Cluster-Based Multi-Hop Cognitive Relay Networks, IEEE Transactions on Cognitive Communications and Networking, vol. 11, no. 3, pp. 1551-1562, June 2025 .( (SCI，中科院二区，影响因子 7)"
+        ],
+        [
+          "40. Wenwen Meng, Chuan Ma, Ming Ding, Chunpeng Ge, Yuwen Qian, and Tao Xiang. Beyond single tabs: A transformative few-shot approach to multi-tab website fingerprinting attacks, WWW '25: Proceedings of the ACM Web Conference . (CCF 推荐 A类会议，计算机学科顶会)"
+        ],
+        [
+          "39.刘学敏，钱玉文*，宋耀良，束锋，陈魁宇，朱捷伟，一种基于无人机与智能反射面的隐蔽通信系统研究，电子与信息学报， 2025,47(2)：11 (386-396)（中科院三区，ESCI，T1）"
+        ],
+        [
+          "38. J. Fan, L. Huang, J. Li, L. Shi and Y. Qian, Quantum Multi-Path Communication Protocol Based on Maximum Flow Theory, IEEE ICASSP, Hyderabad, India, 2025, pp. 1-5. (CCF推荐 B类会议)"
+        ],
+        [
+          "37. Yuwen Qian, Tianyang Qiu, Chuan Ma, Yiyang Ni, Long Yuan, Xiangwei Zhou, and Jun Li. On Traffic Prediction With Knowledge-Driven Spatial–Temporal Graph Convolutional Network Aided by Selected Attention Mechanism, IEEE Transactions on Machine Learning in Communications and Networking, vol. 3, pp. 369-380, 2025"
+        ],
+        [
+          "36. Yuwen QIAN, Huan CAI, Long SHI, Zhen MEI, Yumeng SHAO, Feng SHU, Xiangwei ZHOU. A Blockchain-Assisted Lightweight UAV Network Authentication Mechanism via Covert Communication, Chinese Journal of Aeronautics，2024, vol. 38, no. 10, 103188 (SCI，中科院一区，影响因子 5.3，航空航天学科顶刊)"
+        ],
+        [
+          "35. Dan Zhao, Linzi Hu, Wei Xiong, Huan Cai, Yuwen Qian*, Yutao Xing. On Optimization of RIS-assisted Secure UAV-NOMA Communications with Finite Blocklength, Radioengineering, vol. 33, no. 4, 156 (SCI, 影响因子1.4，中科院四区)"
+        ],
+        [
+          "34. Guo Yang, Yuwen Qian*, Zikun Wang, Xiangwei Zhou, Wen Wu. An intelligent impulsive noise mitigation with deep learning method, International Journal of Mechanical System Dynamics, 2024. vol 4, 346–360 (SCI, 影响因子3.4, JCR Q1区)"
+        ],
+        [
+          "33. Yuwen Qian, Guodong Huang, Chuan Ma, Ming Ding, Long Yuan, Zi Chen, Kai Wang. Enhancing Resilience in Website Fingerprinting: Novel Adversary Strategies for Noisy Traffic Environments, IEEE Transactions on Information Forensics and Security, 19:7216-7231. (SCI，中科院一区Top，影响因子6.3，CCF推荐 A 类期刊，网络信息安全学科顶刊)"
+        ],
+        [
+          "32. Linzi Hu, Yumeng Shao, Yuwen Qian*, Feng Du, Jun Li, Yan Lin, Zhe Wang. Meta-Reinforcement Learning in Time-varying UAV Communications: Adaptive Anti-Jamming Channel Selection，Radioengineering, Online Published (SCI, 影响因子1.4，中科院四区)"
+        ],
+        [
+          "31. Yuwen Qian, Luping Rao, Chuan Ma, Kang Wei, Ming Ding, Long Shi. Toward Efficient and Secure Object Detection With Sparse Federated Training Over Internet of Vehicles, IEEE Transactions on Intelligent Transportation Systems, Early Access, (SCI，中科院一区，影响因子 8.5，CCF推荐 B 类期刊，交通学科顶刊)"
+        ],
+        [
+          "30. Guodong Huang, Chuan Ma, Ming Ding, Yuwen Qian, Chunpeng Ge, Liming Fang, Zhe Liu，Efficient and Low Overhead Website Fingerprinting Attacks and Defenses based on TCP/IP Traffic，WWW '23: Proceedings of the ACM Web Conference . Accepted (CCF A类会议，计算机学科顶会)"
+        ],
+        [
+          "29. Z. Song, C. Ma, M. Ding, H. H. Yang, Y. Qian and X. Zhou, Personalized Federated Deep Reinforcement Learning-based Trajectory Optimization for Multi-UAV Assisted Edge Computing, IEEE ICCC, Dalian, China, 2023, pp. 1-6, doi: 10.1109/ICCC57788.2023.10233399."
+        ],
+        [
+          "28. Le, Z.; Xu, Q.; Wang, Y.; Hao, G.; Pan, W.; Sun, Y.; Qian, Y*. On Joint Optimization of UAV-Assisted Covert Communication Systems with NOMA for Hydropower Internet of Things. Drones 2023, 7, 610. https://doi.org/10.3390/drones7100610 (SCI，中科院二区，影响因子4.8)"
+        ],
+        [
+          "27. Xu, X.; Hu, L.; Wei, S.; Qian, Y.*; Yan, S.; Shu, F.; Li, J. On IRS-Assisted Covert Communication with a Friendly UAV. Drones 2023, 7, 453. (SCI，中科院二区，影响因子4.8)"
+        ],
+        [
+          "26. Guo Yang, Yuwen Qian*, Ke Ren, Zhen Mei, Feng Shu,Xiangwei Zhou, and Wen Wu. Covert Wireless Communications for Augmented Reality Systems with Dual Cooperative UAVs, IEEE Journal of Selected Topics in Signal Processing, 2023, 17(5): 1119-1130(SCI，中科院一区Top，影响因子13.7)"
+        ],
+        [
+          "25. Yuwen Qian, Chenguang Yang, Zhen Mei, Xiangwei Zhou, Long Shi, and Jun Li, On Joint Optimization of Trajectory and Phase Shift for IRS-UAV Assisted Covert Communication Systems, IEEE Transactions on Vehicular Technology, 2023, 72(10): 12873-12883. (SCI，中科院二区Top，影响因子6.239)"
+        ],
+        [
+          "24. Yuwen Qian, Wei Li, Yan Lin, Long Shi, Xiangwei Zhou, Jun Li, Feng Shu, Antenna Coding and Rate Optimization for Covert Wireless Communications，IEEE Internet of Things Journal，2023, 10(3): 2459 - 2472；(SCI，中科院一区Top，影响因子8.9，CCF推荐 C 类期刊)"
+        ],
+        [
+          "23. Kexin Sheng, Huaju Song, and Yuwen Qian*, Trajectory Optimization in UAV-aided Mobile Edge Computing Systems With Reinforcement Learning, Wireless Telecommunications Symposium, 2022.（EI，会议）"
+        ],
+        [
+          "22. Yuwen Qian, Kexin Sheng, Chuan Ma, Jun Li, Ming Ding, Mahbub Hassan, Path Planning for the Dynamic UAV-Aided Wireless Systems using Monte Carlo Tree Search, IEEE Transactions on Vehicular Technology, 2022, 71（6）：6716-6721. (SCI，中科院二区Top，影响因子6.239)"
+        ],
+        [
+          "21. Wei Li, Jie Liao, Yuwen Qian*, Xiangwei Zhou, Yan Lin, A Wireless Covert Communication System: Antenna Coding and Achievable Rate Analysis, IEEE ICC, 2022. (通信类顶会)"
+        ],
+        [
+          "20. Yuntian Wang; Xiaobo Zhou; Zhihong Zhuang; Linlin Sun; Yuwen Qian; Jinhui Lu; Feng Shu, UAV-enabled Secure Communication with Finite Blocklength, IEEE Transactions on Vehicular Technology, 2021, 69(12):16309-16313.（SCI，中科院二区）"
+        ],
+        [
+          "19 .尚芳剑, 李信, 翟迪, 陆阳, 张东磊, 钱玉文*, 智能电网中两阶段网络切片资源分配技术研究, 计算机应用. 2021, 41( 7) : 2033 – 2038（中文核心期刊，T2）"
+        ],
+        [
+          "18. Teng Liang; Yan Lin; Long Shi; Jun Li; Yijin Zhang; Yuwen Qian; Distributed Vehicle Tracking in Wireless Sensor Network A Fully Decentralized Multi-Agent Reinforcement Learning Approach, IEEE Sensor Letters, 2021, 5(1): 7500204. （SCI，中科院四区）"
+        ],
+        [
+          "17. Linlin Sun, Jiahui Yan, Yuwen Qian*, Feng Shu, and Xiangwei Zhou,The Opportunistic Relaying Scheme Design and Symbol Error Rate Analysis for PLC Networks in Smart Homes, Science China(Information Science), 2021,64: 189301 (SCI，中科院一区，CCF推荐 A 类期刊， 影响因子7.40)"
+        ],
+        [
+          "16. Shang Fangjian, Li Xin, Zhai Di, Lu Yang, Zhang Donglei, Qian Yuwen*, On Energy Efficiency Optimization for Network Slices in 5G Power Communication System, IEEE ICCC, 2020, 891-896. (EI, 国际会议)"
+        ],
+        [
+          "15.Yuwen Qian; Long Shi; Jun Li; Zhe Wang; Haibing Guan; Feng Shu; H. Vincent Poor, A Workflow-Aided Internet of Things Paradigm with Intelligent Edge Computing, IEEE Network, 2020，34(6): 92-99. (SCI，中科院三区，影响因子10.69)"
+        ],
+        [
+          "14. Yuwen Qian; Liuqiang Shi; Long Shi; Kui Cai; Jun Li; Feng Shu, Cache-Enabled Power Line Communication Networks: Caching Node Selection and Backhaul Energy Optimization, IEEE Transactions on Green Communications and Networking，Jun. 2020,4(2): 606-615. (SCI，中科院二区，影响因子3.525)"
+        ],
+        [
+          "13. Yuwen Qian; Long Shi; Jun Li; Xiangwei Zhou; Feng Shu; Jiangzhou Wang, An Edge-Computing Paradigm for Internet of Things over Power Line Communication Networks, IEEE Network, Feb. 2020, 34(2): 262-269. (SCI，中科院三区，影响因子10.69)"
+        ],
+        [
+          "12. Yuwen Qian, Shi Li, Long Shi, Jun Li, Feng Shu, Dushantha Nalin K. Jayakody, Jinhong Yuan, Cache-Enabled MIMO Power Line Communications with Precoding Design in Smart Grid, IEEE Transactions on Green Communications and Networking, Mar. 2020, 4(1): 315-325. (SCI，中科院二区，影响因子3.525)"
+        ],
+        [
+          "11. Wei Sha ; Wei Li ; Guotao Jiao ; Honghong He ; Yuwen Qian*; A Co-Operative Fault Detection System with Multiple Detectors for Smart Factory Based on Fuzzy Petri Net, IEEE AIAM, Oct. 2019. (EI, 国际会议)"
+        ],
+        [
+          "10. Ziyan Yin; Jun Li; Ming Dingt; Feng Shu; Fei Song; Yuwen Qian; David Lopez-Perez, Uplink Performance Analysis of UAV User Equipments in Dense Cellular Networks, IEEE ICC, May. 2019, 20-24 （EI, 通信类顶刊，国际会议 )"
+        ],
+        [
+          "9. Guo Yang ; Qi Liu ; Xiangwei Zhou ; Yuwen Qian* ; Wen Wu，Two-Tier Resource Allocation in Dynamic Network Slicing Paradigm with Deep Reinforcement Learning, IEEE GLOBECOM, Dec. 2019 (EI, 通信领域顶级会议)"
+        ],
+        [
+          "8. 李实；石顾禹；钱玉文*， 基于缓存机制的能耗最小化电力线通信网络设计，计算机工程，2019，45(11): 91-96. （中文核心期刊）"
+        ],
+        [
+          "7. Mohammed A. Almagboul; Feng Shu; Yaolu Qin ; Xiaobo Zhou; Jin Wang; Yuwen Qian; Kingsley Jun Zou; Abdeldime Mohamed Salih. An Efficient Hybrid Beamforming Design for Massive MIMO Receive Systems via SINR Maximization Based on an Improved Bat Algorithm, IEEE Access, 2019, 7: 136545-1365587 (SCI，中科院三区，影响因子3.36)."
+        ],
+        [
+          "6. Guiyang Xia; Linqiong Jia; Yuwen Qian; Feng Shu; Zhihong Zhuang; Jianzhou Wang, Power Allocation Strategies for Secure Spatial Modulation, IEEE Systems Journal, 2019, 13（4）：3869-3872 (SCI，中科院二区，影响因子3.932)."
+        ],
+        [
+          "5. Yuwen Qian; Feifei Wang ; Jun Li ; Jun Li ; Long Shi ; Kui Cai ; Feng Shu, User Association and Path Planning for UAV-Aided Mobile Edge Computing with Energy Restriction，IEEE Wireless Communications Letters， 2019,8（5）：315-325 (SCI) ，中科院三区，影响因子3.546)."
+        ],
+        [
+          "4. Yuwen Qian; Xiangwei Zhou ; Jun Li; Feng Shu; Dushantha Nalin K. Jayakody, A Novel Precoding and Impulsive Noise Mitigation Scheme for MIMO Power Line , IEEE Systems Journal, 2019, 6(1): 239–249. （SCI，中科院三区，影响因子3.932）."
+        ],
+        [
+          "3. Yuwen Qian，Jiahui Yan, Haibing Guan, Jun Li, Xiangwei Zhou, Shengjie Guo, Dushantha Nalin K. Jayakody, Design of Hybrid Wireless and Power Line Sensor Networks with Dual-Interface Relay in IoT, IEEE Internet of Things Journal, 2019, 69(1): 239 - 249 (SCI，中科院二区，影响因子8.9)."
+        ],
+        [
+          "2. 石刘强; 石顾禹; 杨明; 钱玉文*，协同调制识别算法在电力线通信网络中的设计与实现, 计算机工程, 2019, 45(8)：159-164. （中文核心期刊）"
+        ],
+        [
+          "1. Yuwen Qian，Jun Li, Yijin Zhang, Dushantha Nalin K. Jayakody, Performance Analysis of an Opportunistic Relaying Power Line Communication Systems, IEEE Systems Journal, 2018, 12:3865-3868.（SCI，中科院三区，影响因子3.932）"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Log in to edit with GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable Ginger?How to use GingerRephraseRephrase with Ginger (Ctrl+Alt+E)Edit in GingerGinger is checking your text for mistakes...Disable Ginger in this text fieldDisable Ginger on this website×"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权专利如下："
+        ],
+        [
+          "【6】 盛可欣，马川，钱玉文，时龙，王喆，李骏，基于蒙特卡洛树搜索的无人机路径规划方法，2021年11月13日"
+        ],
+        [
+          "【5】钱玉文，张丽，李骏，马川，网页指纹识别背景下基于K匿名的动态网页隐私保护方法，2019年11月22日，ZL 2019 1 1159839.9"
+        ],
+        [
+          "【4】 孙文煜，王霏霏；钱玉文；李骏；基于边缘计算动态任务规划的多无人机路径规划方法，2020年4月29日， ZL202010357106.2."
+        ],
+        [
+          "【3】 李维；梁腾；钱玉文； 一种适用于MIMO通信系统的隐蔽通信方法，2021年05月07日， 中国， ZL2019 1 0832575.2"
+        ],
+        [
+          "【2】石刘强；石顾禹；钱玉文；桂林卿；缓存放置优化问题的改进型拉格朗日松弛启发方法，2020年11月17日，中国，ZL 2018 1 0779341.1"
+        ],
+        [
+          "【1】 桂林卿; 孟维新; 束锋; 魏俊; 童娟娟; 张一晋; 钱玉文; 康其桔; 基于参考信标点优选的改进DV-Hop定位方法, 2017-10-17, 中国, ZL 2014 1 0234913.X"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable in this text fieldRephraseRephrase current sentenceEdit in Ginger×"
+        ],
+        [
+          "Enable GingerCannot connect to Ginger Check your internet connection\nor reload the browserDisable in this text fieldRephraseRephrase current sentenceEdit in Ginger×"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "（1）承担电子信息工程专业（物联网方向）毕业生产实习"
+        ],
+        [
+          "（2）承担电子信息工程专业课程《计算机网络与安全技术课程》的教学工作"
+        ],
+        [
+          "（3）承担电子信息工程专业与通信工程专业课程《多媒体通信技术》的教学工作"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "（1）指导硕士研究生获奖"
+        ],
+        [
+          "2025年，两位硕士研究生（黄*栋， 饶*萍）获南京理工大学优秀硕士论文。"
+        ],
+        [
+          "2025年，两位硕士研究生(胡*梓， 蔡*)获国家奖学金，一位硕士研究生获南京理工大学一等奖学金"
+        ],
+        [
+          "2024年，三位硕士研究生获南京理工大学一等奖学金"
+        ],
+        [
+          "2023年，二位硕士获国家奖学金，一位获南京理工大学一等奖学金"
+        ],
+        [
+          "2022年，一位硕士获国家奖学金，一位获南京理工大学一等奖学金"
+        ],
+        [
+          "2021年，二位硕士获得南京理工大学一等奖学金"
+        ],
+        [
+          "（2）硕士研究生就业"
+        ],
+        [
+          "2025年：华为（2位），中国电信（1位），某研究所（1位），新华为3Com"
+        ],
+        [
+          "2024年：中兴，航空八院，杭州电信，某研究所"
+        ],
+        [
+          "2023年：新华为3Com，中国银行，中国电子科技集团公司第二十八研究所，中国大众（安徽），重庆移动，交通银行，南通移动等"
+        ],
+        [
+          "2022年：TPLink（两位学生），Shopee@深圳，中兴，亚兴，蒙西电力等；"
+        ],
+        [
+          "2021年：华为，上海电信；"
+        ],
+        [
+          "2020年：上汽大众，ARM"
+        ],
+        [
+          "2019年：南京市选调生，熊猫汉达，苏州移动"
+        ],
+        [
+          "更早年份不完全统计：高校教师，阿里巴巴、华为、中兴、联通、熊猫汉达、趋势科技, TP-Link, H3C,以及多个研究所（包括28，60，724，841，54等）。"
+        ],
+        [
+          "（3）协助指导博士2人，"
+        ],
+        [
+          "就业情况：高校教师。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkBkAIXh5yq-0KZu2Ybj0EU26QviS9Vz9f"
+}

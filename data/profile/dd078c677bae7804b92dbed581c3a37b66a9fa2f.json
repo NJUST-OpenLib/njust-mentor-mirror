@@ -1,0 +1,396 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "张若愚",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张若愚"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "ryzhang19@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫街200号南京理工大学电光学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "长期专注于无线通信与雷达信号处理的理论、方法与关键技术研究，主要涉及以下几个方向： 1、5G/6G无线通信：大规模MIMO，智能超表面等； 2、通信感知一体化：波形设计与信号处理等； 3、多维信号处理：压缩感知，机器学习等。 招收通信工程、信号处理、电子信息等相关方向博士生/硕士生，欢迎保研/考研同学联系！希望有以下特点： 1. 心态良好、脚踏实地、勤奋努力； 2. 对6G无线通信和信号处理感兴趣； 3. 具有较好的编程/数学/英语基础。 欢迎有意向的同学加入，烦请将个人简历、成绩单发送至ryzhang19@njust.edu.cn，同时鼓励优秀本科学生参与科研训练、本科毕设以及课题组的科研项目实践，资助优秀学生参与国内外会议开展学术交流。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.06-至今 南京理工大学，电子工程与光电技术学院，副研究员"
+        ],
+        [
+          "2019.10-2023.05 南京理工大学，电子工程与光电技术学院，讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.09–2019.09 哈尔滨工业大学，信息与通信工程，工学博士"
+        ],
+        [
+          "2019.07–2019.08 首尔大学，电子与计算机工程，Visiting Student"
+        ],
+        [
+          "2017.09–2018.09 不列颠哥伦比亚大学，电子与计算机工程，Visiting Student"
+        ],
+        [
+          "2010.09–2014.06 哈尔滨工业大学，通信工程专业，工学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "《电子与信息学报》2025年度优秀论文、最具传播影响力论文"
+        ],
+        [
+          "2025年，南京理工大学“紫金青年学者”"
+        ],
+        [
+          "2025年，中国科协青年人才托举工程。"
+        ],
+        [
+          "2020年，江苏省“双创博士”。"
+        ],
+        [
+          "2019年，JSEE优秀论文奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任SCI期刊《Journal of Communications and Networks》Editor, AI for communication方向."
+        ],
+        [
+          "《中国通信》（英文版）青年编委."
+        ],
+        [
+          "《电信科学》青年编委."
+        ],
+        [
+          "《南京理工大学学报》青年编委."
+        ],
+        [
+          "IEEE Senior Member."
+        ],
+        [
+          "中国电子学会会员."
+        ],
+        [
+          "IEEE Transactions on Wireless Communications、"
+        ],
+        [
+          "IEEE Transactions on Communications、"
+        ],
+        [
+          "IEEE Transactions on Signal Processing、"
+        ],
+        [
+          "IEEE Transactions on Vehicular Technology、"
+        ],
+        [
+          "IEEE Transactions on Cognitive Communications and Networking、"
+        ],
+        [
+          "IEEE Transactions on Mobile Computing、"
+        ],
+        [
+          "IEEE Transactions on Aerospace and Electronic Systems、"
+        ],
+        [
+          "IEEE Transactions on Microwave Theory and Techniques、"
+        ],
+        [
+          "IEEE Transactions on Antennas and Propagation、"
+        ],
+        [
+          "IEEE Internet of Things Journal、"
+        ],
+        [
+          "IEEE Journal on Selected Areas in Communications、"
+        ],
+        [
+          "IEEE Journal of Selected Topics in Signal Processing、"
+        ],
+        [
+          "IEEE Wireless Communications Magazine、"
+        ],
+        [
+          "电子与信息学报、雷达学报等期刊审稿人."
+        ],
+        [
+          "IEEE GLOBECOM、IEEE ICC、IEEE WCNC、IEEE ICCC等国际会议TPC Member."
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金面上项目/青年项目、江苏省自然科学基金等，参与前沿创新项目、航天SAST基金项目等。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "部分论文如下："
+        ],
+        [
+          "[36] Guangyi Chen, Ruoyu Zhang, Xinrong Guan, Qingqing Wu, Boyu Ning, Yu Zhang, Wen Wu and Rui Zhang. Movable Antenna-Enabled MIMO Integrated Sensing and Communication: A Unified Mutual Information Framework[J]. IEEE Transactions on Wireless Communications, 2026, 25: 14440-14454."
+        ],
+        [
+          "[35] Chengzhi Ye, Ruoyu Zhang, Lei Yao and Wen Wu. Joint Shape-Position Optimization-Enhanced 2-D DOA Estimation in Movable Antenna Systems[J]. IEEE Internet of Things Journal, 2026, 13(14): 32447-32450."
+        ],
+        [
+          "[34] Ruoyu Zhang, Wen Wu, Xiaoming Chen, Zhen Gao and Yueming Cai. Terahertz Integrated Sensing and Communication-Empowered UAVs in 6G: A Transceiver Design Perspective[J]. IEEE Vehicular Technology Magazine, 2026, 21(1): 71-80."
+        ],
+        [
+          "[33] Chen Miao, Xiaopeng Wu, Ruoyu Zhang, Jingqi Wang, Yue Ma and Wen Wu. Channel Estimation for Dynamic Metasurface Antennas-Based Millimeter Wave Massive MIMO[J]. IEEE Transactions on Vehicular Technology, 2026, 75(1): 1591-1596."
+        ],
+        [
+          "[32] Lei Yao, Ruoyu Zhang, Changcheng Hu, Chengzhi Ye, Wen Wu and Byonghyo Shim. Tensor-Based 2-D DOA Estimation for Uniform Planar Arrays With Unknown Mutual Coupling[J]. IEEE Internet of Things Journal, 2026, 13(3): 3899-3912."
+        ],
+        [
+          "[31] Guangyi Chen, Ruoyu Zhang, Xinrong Guan, Guojie Hu, Qingqing Wu and Wen Wu. Energy Efficiency Maximization for Multiuser Communications With Movable Antennas: Joint Beamforming and Antenna Position Design[J]. IEEE Internet of Things Journal, 2026, 13(1): 868-881."
+        ],
+        [
+          "[30] Chengzhi Ye, Ruoyu Zhang, Changcheng Hu, Lei Yao, Wen Wu and Chau Yuen. Robust DOA Estimation for Movable Antenna Arrays With Partial Gain and Phase Errors[J]. IEEE Wireless Communications Letters, 2026, 15: 545-549."
+        ],
+        [
+          "[29] Changcheng Hu, Ruoyu Zhang, Guangyi Chen, Xuewen Luo, Xinrong Guan and Chau Yuen. Reconfigurable Coding Design for Programmable Metasurface-Based DOA Estimation via Riemannian Manifold Optimization[J]. IEEE Wireless Communications Letters, 2026, 15: 1190-1194."
+        ],
+        [
+          "[28] Guangyi Chen, Ruoyu Zhang, Xinrong Guan, Qingqing Wu and Wen Wu. Joint Beamforming and Antenna Position Design for Movable Antenna-Assisted uRLLC Systems[J]. IEEE Wireless Communications Letters, 2026, 15: 1195-1199."
+        ],
+        [
+          "[27] Xiaopeng Wu, Ruoyu Zhang, Xinyu Yuan, Tianyu Zhao, Chengzhao Shan and Bingpeng Zhou. Enhanced Target Sensing for mmWave MIMO-OFDM ISAC Systems Using Tensor Decomposition and Virtual Array[J]. IEEE Wireless Communications Letters, 2026, 15: 2169-2173."
+        ],
+        [
+          "[26] Xuewen Luo, Qingfeng Lin, Ruoyu Zhang, Hsiao-Hwa Chen, Xingwei Wang and Min Huang. ISAC–A Survey on Its Layered Architecture, Technologies, Standardizations, Prototypes and Testbeds[J]. IEEE Communications Surveys & Tutorials, 2026, 28: 485-526."
+        ],
+        [
+          "[25] Qian Xu, Yulong Gao, Ruoyu Zhang, Jinshan Kong and Chau Yuen. Deep Learning-Based DOA Estimation via Grid Search Approach for Unknown and Variable Number of Signals[J]. IEEE Transactions on Cognitive Communications and Networking, 2026, 12: 2708-2723."
+        ],
+        [
+          "[24] Ruoyu Zhang, Guangyi Chen, Lei Cheng, Xinrong Guan, Qingqing Wu, Wen Wu and Rui Zhang. Tensor-Based Channel Estimation for Extremely Large-Scale MIMO-OFDM With Dynamic Metasurface Antennas[J]. IEEE Transactions on Wireless Communications, 2025, 24(7): 6052-6068."
+        ],
+        [
+          "[23] 张若愚, 任红, 陈光毅, 林志, 吴文. MIMO雷达通信一体化：波束图增益最大化波束成形设计[J]. 电子与信息学报, 2025, 47(3): 687-695."
+        ],
+        [
+          "[22] 陈光毅, 张若愚, 任红, 马越, 缪晨, 吴文. 基于全息超表面天线的雷达通信一体化波束成形设计[J]. 雷达学报, 2025, 14(4): 961-973."
+        ],
+        [
+          "[21] Guangyi Chen, Ruoyu Zhang, Haiyang Zhang, Chen Miao, Yue Ma and Wen Wu. Energy-Efficient Beamforming for Downlink Multi-User Systems with Dynamic Metasurface Antennas[J]. IEEE Communications Letters, 2025, 29(2): 284-288."
+        ],
+        [
+          "[20] Guangyi Chen, Ruoyu Zhang, Chen Miao, Yue Ma and Wen Wu. Adaptive Connected Hybrid Beamforming for Energy Efficiency Maximization in Multi-User Millimeter Wave Systems[J]. Wireless Networks, 2025, 31, 1117–1127."
+        ],
+        [
+          "[19] Lei Yao, Ruoyu Zhang, Changcheng Hu and Wen Wu. Off-Grid DOA Estimation for Metasurface Antenna Systems Using Sparse Bayesian Learning[J]. AEU-International Journal of Electronics and Communications, 2025, 190: 155615."
+        ],
+        [
+          "[18] Ruoyu Zhang, Xiaopeng Wu, Yi Lou, Feng-Gang Yan, Zhiquan Zhou, Wen Wu and Chau Yuen. Channel Training-Aided Target Sensing for Terahertz Integrated Sensing and Massive MIMO Communications[J]. IEEE Internet of Things Journal, 2025, 12(4): 3755-3770."
+        ],
+        [
+          "[17] Ruoyu Zhang, Lei Cheng, Wei Zhang, Xinrong Guan, Yueming Cai, Wen Wu and Rui Zhang. Channel Estimation for Movable-Antenna MIMO Systems via Tensor Decomposition[J]. IEEE Wireless Communications Letters, 2024, 13(11): 3089-3093. (开源代码Code: https://github.com/ruoyuzhang-ee/Channel-Estimation-for-Movable-Antenna-MIMO-Systems-Via-Tensor-Decomposition)"
+        ],
+        [
+          "[16] Ruoyu Zhang, Lei Cheng, Shuai Wang, Yi Lou, Yulong Gao, Wen Wu and Derrick Wing Kwan Ng. Integrated Sensing and Communication With Massive MIMO: A Unified Tensor Approach for Channel and Target Parameter Estimation[J]. IEEE Transactions on Wireless Communications, 2024, 23(8): 8571-8587. (开源代码Code: https://github.com/ruoyuzhang-ee/Massive-MIMO-ISAC-A-Unified-Tensor-Approach-for-Channel-and-Target-Parameter-Estimation)"
+        ],
+        [
+          "[15] Xuefeng Li, Chengzhao Shan, Honglin Zhao, Weijie Yuan and Ruoyu Zhang. A Modified Structured SAMP Channel Estimation Method for FDD MIMO-OTFS Systems[J]. IEEE Wireless Communications Letters, 2024, 13(11). 3005-3009."
+        ],
+        [
+          "[14] Baoquan Yu, Yueming Cai, Dan Wu, Chao Dong, Ruoyu Zhang and Wen Wu. Optimizing Age of Information for Uplink Cellular Internet of Things With Random Access[J]. IEEE Internet of Things Journal, 2024, 11(11): 20300-20313."
+        ],
+        [
+          "[13] Yue Ma, Chen Miao, Weijun Long, Ruoyu Zhang, Qiaoyu Chen, Jindong Zhang and Wen Wu. Time-Modulated Arrays in Scanning Mode Using Wideband Signals for Range-Doppler Estimation With Time-Frequency Filtering and Fusion[J]. IEEE Transactions on Aerospace and Electronic Systems, 2024, 60(1): 980-990."
+        ],
+        [
+          "[12] Guangyi Chen, Ruoyu Zhang, Hong Ren, Weijie Yuan, Chen Miao and Wen Wu. Hybrid Beamforming Design With Overlapped Subarrays for Massive MIMO-ISAC Systems[C]. 2023 IEEE Global Communications Conference (GLOBECOM), Kuala Lumpur, 2023: 528-533."
+        ],
+        [
+          "[11] Ruoyu Zhang, Lei Cheng, Shuai Wang, Yi Lou, Chen Miao, Wen Wu and Derrick Wing Kwan Ng. Target Sensing in Wideband Massive MIMO-ISAC Systems in the Presence of Beam Squint[C]. 2023 IEEE International Conference on Communications Workshops (ICC Workshops), Rome, 2023, pp. 931-936."
+        ],
+        [
+          "[10] Wenxing Zhou, Ruoyu Zhang, Guangyi Chen and Wen Wu. Integrated Sensing and Communication Waveform Design: A Survey[J]. IEEE Open Journal of the Communications Society, 2022, 3: 1930-1949."
+        ],
+        [
+          "[9] Yi Lou, Xinghao Qu, Ruoyu Zhang, Yunjiang Zhao and Gang Qiao. Low-Complexity Source Localization Based on Quaternion Analysis in Smart Ocean[C]. 2022 IEEE Global Communications Conference (GLOBECOM), Rio de Janeiro, 2022, pp. 1–6."
+        ],
+        [
+          "[8] Ruoyu Zhang, Lei Cheng, Shuai Wang, Yi Lou, Wen Wu and Derrick Wing Kwan Ng. Tensor Decomposition-Based Channel Estimation for Hybrid mmWave Massive MIMO in High-Mobility Scenarios[J]. IEEE Transactions on Communications, 2022, 70(9): 6325-6340."
+        ],
+        [
+          "[7] 张若愚, 袁伟杰, 崔原豪, 刘凡, 吴文. 面向6G的大规模MIMO通信感知一体化：现状与展望[J]. 移动通信, 2022, 46(6): 17-23."
+        ],
+        [
+          "[6] Ruoyu Zhang, Byonghyo Shim, Weijie Yuan, Marco Di Renzo, Xiaoyu Dang and Wen Wu. Integrated Sensing and Communication Waveform Design With Sparse Vector Coding: Low Sidelobes and Ultra Reliability[J]. IEEE Transactions on Vehicular Technology, 2022, 71(4): 4489-4494."
+        ],
+        [
+          "[5] Ruoyu Zhang, Byonghyo Shim and Wen Wu. Direction-of-Arrival Estimation for Large Antenna Arrays With Hybrid Analog and Digital Architectures[J]. IEEE Transactions on Signal Processing, 2022, 70: 72-88."
+        ],
+        [
+          "[4] Ruoyu Zhang, Byonghyo Shim, Yi Lou, Shaobo Jia and Wen Wu. Sparse Vector Coding Aided Ultra-Reliable and Low-Latency Communications in Multi-User Massive MIMO Systems[J]. IEEE Transactions on Vehicular Technology, 2021, 70(1): 1019-1024."
+        ],
+        [
+          "[3] Ruoyu Zhang, Byonghyo Shim and Honglin Zhao. Downlink Compressive Channel Estimation With Phase Noise in Massive MIMO Systems[J]. IEEE Transactions on Communications, 2020, 68(9): 5534-5548."
+        ],
+        [
+          "[2] Lazar Atanackovic, Ruoyu Zhang, Lutz Lampe, Roee Diamant. Statistical Shipping Noise Characterization and Mitigation for Underwater Acoustic Communications[C]. IEEE OCEANS 2019, Marseilles, 2019: 1-7."
+        ],
+        [
+          "[1] Ruoyu Zhang, Jiayan Zhang, Yulong Gao and Honglin Zhao. Bussgang Decomposition-Based Sparse Channel Estimation in Wideband Hybrid Millimeter Wave MIMO Systems With Finite-Bit ADCs[J]. Digital Signal Processing, 2019, 85: 29-40."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "一种基于透射超表面的多通道超分辨DOA估计方法, 202410743480.4."
+        ],
+        [
+          "一种基于分布式压缩感知的OFDM索引调制目标距离速度估计方法, 202410743489.5."
+        ],
+        [
+          "一种基于张量分解的可移动天线MIMO系统信道估计方法, 202410810304.8."
+        ],
+        [
+          "低复杂度波束图增益最大化的MIMO雷达通信一体化波束设计方法, 202410929485.6."
+        ],
+        [
+          "一种面向短包通信雷达一体化系统的波束成形设计和块长度优化方法, 202411819859.5."
+        ],
+        [
+          "基于重叠子阵列的MIMO通信雷达一体化混合波束成形方法, 202310808281.2."
+        ],
+        [
+          "通信感知一体化大规模MIMO信道状态与目标参数的获取方法, 202310488543.1."
+        ],
+        [
+          "一种空频双宽带大规模阵列的目标距离速度方位角联合估计方法, 202310348419.5."
+        ],
+        [
+          "一种基于稀疏向量编码的多载波雷达通信一体化波形设计方法, 202111368933.2."
+        ],
+        [
+          "一种基于m序列的可变维度的压缩感知观测矩阵构造方法, 201610555062.8."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导研究生获得国家奖学金4人次，优秀毕业生2人，南京理工大学优秀硕士学位论文奖1人，中国研究生电子设计竞赛华东赛区一等奖一项，省二等奖两项，IET International Radar Conference优秀论文奖一项。"
+        ],
+        [
+          "本科生以第一作者在无线通信领域国际权威期刊IEEE Wireless Communications Lettes发表论文，新闻链接："
+        ],
+        [
+          "https://mp.weixin.qq.com/s?__biz=MzA4NDAyNDk4MA==&mid=2651411573&idx=1&sn=1ed3a81470b2fbefeecf5b5db7a4643b&chksm=8521cf7f4f40fa2d73fa5c5c278c9d346a67d56d25798c11641536f7789a4d7cb333a5f63453&scene=27"
+        ],
+        [
+          "本科生以第一作者在电信学领域国际顶级期刊IEEE Internet of Things Journal发表论文，新闻链接："
+        ],
+        [
+          "https://mp.weixin.qq.com/s?__biz=MzA4NDAyNDk4MA==&mid=2651411929&idx=1&sn=02f75a7f069e1efe52001e69abe8a9d7&chksm=85d4feeebbc223558c485fbabd24fa799b04c962e6137d176c5c9634fb079bfe3e3a8514ef0e&scene=27"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本人所在项目组隶属“近程射频感知芯片与微系统教育部重点实验室”，项目组研究方向涉及天线、射频系统、数字芯片、信号处理等，提供优质的软硬件条件开展科学研究，根据项目需求开展交叉课题研究、联合课题指导。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KNFthAwebon0!cdtQrqI-psvYogO9Tqu7fg-Ee6Yb7Uv"
+}

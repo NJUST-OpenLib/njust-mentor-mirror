@@ -1,0 +1,126 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "张军",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张军"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1969年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "沈阳"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhtell800@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "84315481"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "082602|兵器发射理论与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "脉冲功率技术、电磁发射技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1991.7-1993.8 ：内蒙古电视机厂"
+        ],
+        [
+          "1996.3至今：南京理工大学动力工程学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1987-1991 华东工学院 机械制造电子控制与检测专业 本科"
+        ],
+        [
+          "1993-1996 南京理工大学 内弹道专业 硕士"
+        ],
+        [
+          "1997-2003 南京理工大学 机械电子工程 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "作为主要成员参与多项省部级科研项目，发表论文十余篇。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAwBSRkfvZ9W4-rvdyftqK3eiL2uzPRXJRczBQZqvA0l"
+}

@@ -1,0 +1,277 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李雷",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李雷"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1994年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏南通市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lilei@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学机械工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京理工大学兵器学科楼435栋628室"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "烧结钕铁硼永磁材料动态力磁本构 铁磁性材料反磁化行为微磁模拟 火炮发射过程弹丸膛内运动规律及故障诊断"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025年1月至今 南京理工大学机械工程学院 副教授"
+        ],
+        [
+          "2022年7月-2025年1月 南京理工大学兵器科学与技术流动站 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2017年9月-2022年6月 南京理工大学机械工程学院 机械工程专业硕博连读"
+        ],
+        [
+          "2013年9月-2017年6月 南京理工大学机械工程学院 机械设计制造及其自动化 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2023年 国家博士后创新人才计划"
+        ],
+        [
+          "2023年 江苏省卓越博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《弹箭与制导学报》青年编委"
+        ],
+        [
+          "江苏省振动工程学会会员"
+        ],
+        [
+          "担任Journal of Alloys and Compounds、Journal of Magnetism and Magnetic Materials、Computers and Electrical Engineering、Microstructures、Journal of Vibration and Control、Polymer Composites、弹箭与制导学报等多本中英文期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金青年基金项目、江苏省基础研究计划青年基金项目、国家重点实验室开放基金、国家博士后科研业绩评估考核资助、中央高校基本科研业务费、企业委托等横纵向项目。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "共计发表学术论文40余篇，代表性论文如下(论文中涉及到的烧结钕铁硼永磁材料动态力磁本构和铁磁性材料反磁化行为微磁模拟入门版模型可联系我邮箱说明用途后提供)："
+        ],
+        [
+          "（1） Lei Li（第一作者）, Guolai Yang, Liqun Wang, Qingle Wu. Experimental and theoretical model study on the dynamic mechanical behavior of sintered NdFeB[J]. Journal of Alloys and Compounds, 2022, 890, 161787. （IF：6.3）"
+        ],
+        [
+          "（2） Lei Li（第一作者）, Liqun Wang, Guolai Yang, Hongyi Zhang, Xugang Hua. Mechanical and magnetic responses of sintered NdFeB under impact[J]. Journal of Alloys and Compounds, 2022, 910: 164951. （IF：6.3）"
+        ],
+        [
+          "（3） Lei Li（第一作者）, Liqun Wang, Guolai Yang, Ruizhi Wang, Hongyi Zhang, Ahmed Al-Zahran. Dynamic magnetomechanical behavior of sintered Nd2Fe14B under impact[J]. Journal of Alloys and Compounds, 2023, 936: 168222. （IF：6.3）"
+        ],
+        [
+          "（4） Lei Li（第一作者）, Guolai Yang, Liqun Wang. Dynamic mechanical characteristics of NdFeB in electromagnetic brake[J]. Defence Technology, 2022, 910: 164951. （IF：5.9）"
+        ],
+        [
+          "（5） Lei Li（第一作者）, Guolai Yang, Zhengping Sun, Xinyu Zheng. Reversible and irreversible magnetization reversal behaviors of NdFeB alloy under impact[J]. Results in Engineering, 2025, 28: 107320. （IF：7.9）"
+        ],
+        [
+          "（6） Lei Li（第一作者）, Guolai Yang, Qinqin Sun. A hysteresis model considering temperature effects for sintered NdFeB and its application in electromagnetic buffer[J]. Journal of Magnetism and Magnetic Materials, 2021, 537: 168158. （IF：3.0）"
+        ],
+        [
+          "（7） Lei Li（第一作者）, Liqun Wang, Guolai Yang. Magnetomechanical degradation of sintered NdFeB induced by impact in eddy current recoil brake[J]. Journal of Magnetism and Magnetic Materials, 2022, 564: 170114. （IF：3.0）"
+        ],
+        [
+          "（8） Lei Li（第一作者）, Guolai Yang, Jiahao Li. Probabilistic life calculation method of NdFeB based on brittle fatigue damage model[J]. Computer Modeling in Engineering & Sciences, 2020, 124（03）: 865-884. （IF：2.5）"
+        ],
+        [
+          "（9） Lei Li（第一作者）, Guolai Yang, Zhaohui Li. Damage of permanent magnets in the electromagnetic buffer under intensive impact load[J]. International Journal of Applied Electromagnetics and Mechanics, 2020, 63（04）: 601-620. （IF：0.7）"
+        ],
+        [
+          "（10） Lei Li（第一作者）, Guolai Yang, Zixuan Li. Magneto-thermal coupling analysis of the permanent magnet eddy current brake under intensive impact load[J]. Vibroengineering Procedia, 2019, 28: 177-182. （EI）"
+        ],
+        [
+          "（11） 李雷（第一作者）, 杨国来. 发射环境下钕铁硼合金的力磁退化特性[J]. 兵工学报，2025. （EI）"
+        ],
+        [
+          "（12） Zhengping Sun, Lei Li（通讯作者）, Guolai Yang, Xinyu Zheng. Evaluating the practical magnetic properties of permanent magnets in multi-source magnetic devices via cross-scale micromagnetic simulation method[J]. Journal of Science: Advanced Materials and Devices, 2025, 10(3): 100940. （IF：6.8）"
+        ],
+        [
+          "（13） Yuwei Yao, Lei Li（通讯作者）, Liqun Wang, Zhengping Sun, Guolai Yang. Magneto-mechanical properties of sintered NdFeB under impact load: Impact-induced demagnetization experiment, constitutive model and micromagnetic simulation[J]. Journal of Alloys and Compounds, 2024, 987, 174134. （IF：6.3）"
+        ],
+        [
+          "（14） Yuxin Yang, Lei Li（通讯作者）, He Zhang. Thermal demagnetization characteristics of NdFeB used in eddy current dampers[J].IEEE Access, 2024, 12: 3402261. （IF：3.6）"
+        ],
+        [
+          "（15） Xinyu Zheng, Lei Li（通讯作者）, Liqun Wang, Zhengping Sun, Guolai Yang. Micromagnetic simulation of NdFeB considering spatial–temporal correction[J]. Computational Materials Science, 2024, 239: 112957. （IF：3.3）"
+        ],
+        [
+          "（16） Zhengping Sun, Lei Li（通讯作者）, Guolai Yang, Jiahao Li, Qingle Wu. Magnetomechanical simulation of Nd2Fe14B based on phase-field method and micromagnetic theory[J]. Journal of Magnetism and Magnetic Materials, 2025, 620: 172911. （IF：3.0）"
+        ],
+        [
+          "（17） Zhengping Sun, Lei Li（通讯作者）, Guolai Yang, Liqun Wang. Micromagnetic simulation of Nd-Fe-B demagnetization behavior in complex environments[J]. Journal of Magnetism and Magnetic Materials, 2024, 589: 171555. （IF：3.0）"
+        ],
+        [
+          "（18） Zongfan Wang, Yijin Wang, Shewei Fan, Lei Li（通讯作者）, Guolai Yang, Liqun Wang. Resistance characterization analysis and control design of a hybrid excitation eddy current recoil absorber[J]. International Journal of Applied Electromagnetics and Mechanics, 2024, 76（04）: 402-414. （IF：0.7）"
+        ],
+        [
+          "（19） Kunpeng Hao, Lei Li（通讯作者）, Guolai Yang. Research on the launch dynamics characteristics of Gatling guns[J]. Vibroengineering Procedia, 2024, 55: 247-253. （EI）"
+        ],
+        [
+          "（20） 孙正平，杨国来，李雷（通讯作者），王丽群. 火炮电涡流制退机用钕铁硼的热退磁特性[J]. 兵工学报，2024, 45(08): 2712. （EI）"
+        ],
+        [
+          "（21） 姚助国，李雷（通讯作者），王中成，杨国来. 不同内膛结构下弹带挤进参数化建模及动力学特性研究[J]. 弹道学报, 2025, 37（02）: 39-48. （中文核心）"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "李雷，杨国来，孙正平著. 烧结钕铁硼动态力磁特性与工程响应分析. 北京: 国防工业出版社."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权发明专利7项，软件著作权2项："
+        ],
+        [
+          "(1) 一种基于Jiles-Atherton模型的钕铁硼磁滞回线描述方法, 2022- 09-13, 中国, CN202011512800.3"
+        ],
+        [
+          "(2) 一种基于混合励磁控制的不同装药下火炮变后坐长设计方法, 2024- 12-19, 中国, CN119830547B"
+        ],
+        [
+          "(2) 一种弹丸起始扰动的不确定优化方法, 2022-11-04, 中国, CN201811191082.7"
+        ],
+        [
+          "(3) XXX与XXX一体化的XXX, 2019-12-20, 中国, 201918016500.8"
+        ],
+        [
+          "(4) 末制导炮弹发射过载数值模拟方法, 2019-3-7, 中国, 201910170258.9"
+        ],
+        [
+          "(5)一种XXX感应缓冲器, 2019-4-19, 中国, 201918001773.5"
+        ],
+        [
+          "(6) 一种与XXX一体化的XXX制退机, 2019-4-19, 中国, 201918001774.X"
+        ],
+        [
+          "(7) 一种同轴式XXX, 2019-6-14, 中国, 201918003846.4"
+        ],
+        [
+          "(8) 关键材料可定义的火炮发射参数化膛内运动计算软件，2024SR1051873"
+        ],
+        [
+          "(9) 面向Monte-Carlo微磁学数值模拟的晶体学前处理设置程序，2025SR2337613"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "所在团队为火炮高精度发射与控制团队，团队负责人为杨国来教授，荣获机械工程学院第一届优秀导学团队，团队目前有教授3人，副教授3人。欢迎对高精度火炮发射、非线性系统建模求解等方向感兴趣的同学。生活是场奇妙的旅行，希望加入团队的同学立足当下，着眼未来，不负现在，不负将来。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7L4EH5fAEnVVasJxEym!PSPo9Q0y3jtfR"
+}

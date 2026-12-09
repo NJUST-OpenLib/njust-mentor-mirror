@@ -1,0 +1,196 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "濮存来",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "濮存来"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1982年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "pucunlai@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "13915966537"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081203|计算机应用技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "人工智能，大模型，大数据分析，复杂网络，计算机网络"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "(1) 2015-4至现在，南京理工大学，计算机科学与工程学院，副教授"
+        ],
+        [
+          "(2) 2012-4至2015-3，南京理工大学，计算机科学与工程学院，讲师"
+        ],
+        [
+          "(3) 2010-11至2011-11，美国东北大学，复杂网络研究中心，联合培养博士生"
+        ],
+        [
+          "(4) 2007-9至2012-3，东南大学，信息科学与工程学院，博士"
+        ],
+        [
+          "(5) 2005-7至2006-9，中兴通讯南京研究所，数据事业部，网络工程师"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1.国家自然科学基金 2.教育部博士点基金 3.“紫金之星”计划"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "论文发表的期刊包括：IEEE Transactions on Knowledge and Data Engineering, Digital Communications and Networks, Physical Review E, IEEE Transactions on Circuits and Systems II:Express Briefs, Physica A, Physics Letters A, Chinese Physics B, 物理学报等。相关工作被Nature Communications, IEEETransactions on Cybernetics, IEEE Transactions on Control of Network Systems, IEEE Transactions on Circuits and Systems I: Regular Papers, IEEE Transactions on Services Computing, Information Sciences, Physical Review E, 物理学报，通信学报等知名期刊引用。部分论文如下："
+        ],
+        [
+          "(1) Cunlai Pu; Jie Li; Jian Wang; Tony Q. S. Quek; The Node-Similarity Distribution of Complex Networks and Its Applications in Link Prediction, IEEE Transactions on Knowledge and Data Engineering, Early Access, DOI:10.1109/TKDE.2020.3026311."
+        ],
+        [
+          "(2) Yang Xianxia; Li Jie; Pu Cunlai*; Yang Meichen; Sharafat Rajput Ramiz; Yang Jian; Gakis Konstantinos; Pardalos Panos M; Traffic congestion and the lifetime of networks with moving nodes , Physical Review E, 2017, 95(1): 0-012322."
+        ],
+        [
+          "(3) Wu, Yanqing; Pu, Cunlai*; Li, Lunbo; Zhang, Gongxuan; Traffic-driven epidemic spreading and its control strategies , DIGITAL COMMUNICATIONS AND NETWORKS, 2019, 5(1): 56."
+        ],
+        [
+          "(4) Pu, Cunlai*; Wang, Kun; Xia, Yongxiang; Robustness of Link Prediction Under Network Attacks , IEEE TRANSACTIONS ON CIRCUITS AND SYSTEMS II-EXPRESS BRIEFS, 2020, 67(8):1472."
+        ],
+        [
+          "(5) Cunlai Pu*; Wenjiang Pei; Andrew Michaelson; Robustness analysis of network controllability, Physica A: Statistical Mechanics and Its Applications, 2012, 391(18): 4420."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "(1) 濮存来; 杨先霞; 李思源; 许忠奇; 一种基于复杂网络中心性的VANET分簇路由方法, 2019-4-16, 中国, 2016103616743."
+        ],
+        [
+          "(2) 濮存来; 许忠奇; 杨先霞; 一种多层网络中的基于路径熵的链路预测方法, 2019-10-18, 中国, 2016109920291."
+        ],
+        [
+          "(3) 濮存来; 吴胖; 李玉环; 一种电力通信网节点之间的业务重要度配置方法, 2019-7-11, 中国, 2019106243264."
+        ],
+        [
+          "(4) 濮存来; 李玉环; 吴胖; 一种基于节点重要度的直流潮流优化方法, 2019-7-11,中国, 2019106243245."
+        ],
+        [
+          "(5) 张苏元; 濮存来; 李伦波; 基于贝叶斯理论的时变网络链路预测方法, 2018-10-23, 中国, 2018112379290."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "教过的课程包括计算机网络、通信系统、数据通信、网格计算、网络仿真技术、无线网络系统、WEB技术及应用、数据结构、研究生网络综合实验等。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导的学生多次获得国家奖学金，毕业去向包括建设银行、南京地铁、华为、中兴、浪潮等著名企业。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "欢迎为人诚实、有自控力、想做事的学生加入我的团队。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7FLGBD2oQ7Hy2DzBCEkMCGyygSfFy3eQv"
+}

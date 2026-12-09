@@ -1,0 +1,309 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "杨光成*",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨光成*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "四川宣汉"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "行政职务",
+          "value": "主任"
+        },
+        {
+          "label": "Email",
+          "value": "ygcheng@caep.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "中国工程物理研究院化工材料研究所"
+        },
+        {
+          "label": "邮政编码",
+          "value": "621900"
+        },
+        {
+          "label": "通讯地址",
+          "value": "四川省绵阳市游仙区绵山路 64 号"
+        },
+        {
+          "label": "单位电话",
+          "value": "0816-2486289"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "国家",
+          "单位",
+          "职务",
+          "起始时间",
+          "结束时间"
+        ],
+        [
+          "中国",
+          "中物院化工材料研究所",
+          "助研",
+          "2002年04月",
+          "2006年11月"
+        ],
+        [
+          "日本",
+          "日本产业技术综合研究所",
+          "研究员",
+          "2007年10月",
+          "2009年04月"
+        ],
+        [
+          "中国",
+          "中物院化工材料研究所",
+          "研究员",
+          "2010年09月",
+          "至今"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "国家",
+          "院校",
+          "专业",
+          "学历/学位",
+          "起始时间",
+          "结束时间"
+        ],
+        [
+          "中国",
+          "南京理工大学",
+          "火炸药",
+          "大本/学士",
+          "1995年09月",
+          "1999年07月"
+        ],
+        [
+          "中国",
+          "南京理工大学",
+          "材料学",
+          "研究生/硕士",
+          "1999年09月",
+          "2002年04月"
+        ],
+        [
+          "中国",
+          "南京理工大学",
+          "材料科学与工程",
+          "研究生/博士",
+          "2007年03月",
+          "2010年09月"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1. 中国工程物理研究院某型号总体组成员"
+        ],
+        [
+          "2. 中国工程物理研究院03学科组成员"
+        ],
+        [
+          "3. 含能材料期刊编委"
+        ],
+        [
+          "4. 中国化学会青年工作者委员会委员"
+        ],
+        [
+          "5. 航天科工六院特聘专家"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "fields": [
+        {
+          "label": "13",
+          "value": "Laser-Ignited Relay-Domino-Like Reactions in Graphene Oxide/CL-20 Films for High-Temperature Pulse Preparation of Bi-Layered Photothermal Membranes"
+        },
+        {
+          "label": "2019",
+          "value": "Small, 15:1900338 (IF=10.856)"
+        },
+        {
+          "label": "14",
+          "value": "Localized micro-deflagration induced defect-rich N-doped nanocarbon shells for highly efficient oxygen reduction reaction"
+        },
+        {
+          "label": "2019",
+          "value": "Carbon, 145: 411-418 (IF=7.466)"
+        },
+        {
+          "label": "15",
+          "value": "Ultrafast NaN3-deflagration induced nitrogen vacancy-enriched g-C3N4 for tailoring band structures and enhanced photocatalytic performanc"
+        },
+        {
+          "label": "2019",
+          "value": "Journal of Power Sources, 434:226731 (IF=7.467)"
+        },
+        {
+          "label": "16",
+          "value": "The solid phase thermal decomposition and nanocrystal effect of hexahydro-1,3,5-trinitro- 1,3,5-triazine (RDX) via ReaxFF large-scale molecular dynamics simulation"
+        },
+        {
+          "label": "2019",
+          "value": "Physical Chemistry Chemical Physics, 17240-17252 (IF=3.567)"
+        }
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "fields": [
+        {
+          "label": "2018",
+          "value": "中国发明专利 (ZL201710258452.3)"
+        },
+        {
+          "label": "2018",
+          "value": "中国发明专利 (ZL201710193793.7)"
+        },
+        {
+          "label": "2019",
+          "value": "中国发明专利 (ZL201710165880.1)"
+        },
+        {
+          "label": "2019",
+          "value": "中国发明专利 (ZL201610727913.2)"
+        }
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "fields": [
+        {
+          "label": "杨波",
+          "value": "maxene复合材料激光点火及光热性质研究"
+        },
+        {
+          "label": "郑鹏",
+          "value": "爆燃法制备碳基复合材料磁性研究"
+        }
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "姓 名",
+          "职 称",
+          "学 历",
+          "主 要 研 究 领 域"
+        ],
+        [
+          "谯志强",
+          "研究员",
+          "硕士",
+          "含能材料燃爆性能研究"
+        ],
+        [
+          "黄兵",
+          "副研究员",
+          "博士",
+          "含能材料结构形貌调控及性能研究"
+        ],
+        [
+          "李小东",
+          "副研究员",
+          "博士",
+          "含能材料激光点火性能研究"
+        ],
+        [
+          "吕国庆",
+          "助理研究员",
+          "博士",
+          "含能材料结构形貌调控及形成机理研究"
+        ],
+        [
+          "陈瑾",
+          "副研究员",
+          "博士",
+          "推进剂燃烧特性与反应规律研究"
+        ],
+        [
+          "刘有松",
+          "助理研究员",
+          "博士",
+          "含能材料燃爆应用研究"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEhswOvSRCYmQ0gzPOrVa5n1czc2yNYFSdP8uVNmt6PV"
+}

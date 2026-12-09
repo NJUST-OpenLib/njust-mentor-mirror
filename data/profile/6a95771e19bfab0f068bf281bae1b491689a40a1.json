@@ -1,0 +1,278 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "殷二帅",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "殷二帅"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽固镇县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yes@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0807|动力工程及工程热物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要从事电子设备热管理、太阳能高效耦合利用方法等方面的研究工作。包括：芯片近节点散热技术、固-固界面传热特性分析与测试技术、太阳能光伏-热电耦合利用系统、太阳能光伏-光热耦合利用系统等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1. 2020年1月-2024年6月，南京理工大学能源与动力工程学院，讲师，硕士生导师"
+        ],
+        [
+          "2. 2024年6月至今，南京理工大学能源与动力工程学院，副教授，硕士生导师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1. 2014年6月毕业于贵州大学建筑环境与设备工程专业，获工学学士学位"
+        ],
+        [
+          "2. 2019年12月毕业于南京理工大学工程热物理专业，获工学博士学位，指导老师：李强教授"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 2016年中国工程热物理学会“王补宣-过增元青年优秀论文二等奖”（张贴报告）"
+        ],
+        [
+          "2. 2018年中国工程热物理学会“王补宣-过增元青年优秀论文二等奖”（口头报告）"
+        ],
+        [
+          "3. 2021年江苏省优秀博士学位论文"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金-青年基金项目，2021-2023，主持"
+        ],
+        [
+          "2. 江苏省自然科学基金-青年基金项目，2020-2023，主持"
+        ],
+        [
+          "3. 参与多个国家级重大项目研究"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "2024年"
+        ],
+        [
+          "1. Long Y, Yin E*, Li Q, Yang S. Experimental study on a solar thermoelectric power generation system under non-uniform irradiation[J]. Applied Thermal Engineering 2024;256:124101."
+        ],
+        [
+          "2. Yang S, Yin E*, Li Q, Long Y. Experimental optimization of a spectrum-splitting photovoltaic-thermoelectric hybrid system[J]. Applied Thermal Engineering 2024;248:123177."
+        ],
+        [
+          "3. Yin E*, Li Q*, Yang S, Long Y. Thermodynamic analysis of a spectrum splitting photovoltaic-thermoelectric system with a multi-physics coupling process[J]. Applied Thermal Engineering 2024;240:122298."
+        ],
+        [
+          "2023年"
+        ],
+        [
+          "1. Yin E, Li Q*. High-efficiency dynamic lossless coupling of a spectrum splitting photovoltaic-thermoelectric system[J]. Energy, 2023: 128294."
+        ],
+        [
+          "2. 殷二帅, 李强*. 基于遗传算法的光伏–热电耦合系统多目标优化研究[J]. 工程热物理学报, 2023, 44(6): 1669–1674."
+        ],
+        [
+          "2022年"
+        ],
+        [
+          "1. Yin E, Li Q*. Achieving extensive lossless coupling of photovoltaic and thermoelectric devices through parallel connection[J]. Renewable Energy, 2022, 193: 565–575."
+        ],
+        [
+          "2. He W, Yin E (共一), Li Q*. Multi-objective optimization for heat transfer performance of micro-fins and signal integrity of key interconnect technologies in 3D integrated chips[J]. IEEE Transactions on Components, Packaging and Manufacturing Technology, 2022: 1–1."
+        ],
+        [
+          "3. Yin E, Li Q*. Multi-objective optimization of a concentrated spectrum splitting photovoltaic-thermoelectric hybrid system[J]. Applied Thermal Engineering, 2022: 119518."
+        ],
+        [
+          "4. Yin E, Li Q*, Lian W. Mechanisms for enhancing interfacial phonon thermal transport by large-size nanostructures[J]. Physical Chemistry Chemical Physics, 2022. (Outside front cover)"
+        ],
+        [
+          "2021年"
+        ],
+        [
+          "1. Yin E, Li Q*. Device Performance Matching and Optimization of Photovoltaic-Thermoelectric Hybrid System[J]. Energy Conversion and Management: X, 2021: 100115."
+        ],
+        [
+          "2020年"
+        ],
+        [
+          "1. Yin E, Li Q*. Unsteady-state performance comparison of tandem photovoltaic-thermoelectric hybrid system and conventional photovoltaic system[J]. Solar Energy, 2020, 211: 147–157."
+        ],
+        [
+          "2. Yin E, Li Q*, Xuan Y. Feasibility analysis of a tandem photovoltaic-thermoelectric hybrid system under solar concentration[J]. Renewable Energy, 2020, 162: 1828–1841."
+        ],
+        [
+          "3. 殷二帅, 李强*. 光伏-热电耦合系统器件选择原理[J]. 工程热物理学报, 2020, 41(03): 722–727."
+        ],
+        [
+          "2019年及以前"
+        ],
+        [
+          "1. Yin E, Li Q*, Li D, Xuan Y. Experimental investigation on effects of thermal resistances on a photovoltaic-thermoelectric system integrated with phase change materials[J]. Energy, 2019, 169: 172–185."
+        ],
+        [
+          "2. Yin E, Li Q*, Xuan Y. Experimental optimization of operating conditions for concentrating photovoltaic-thermoelectric hybrid system[J]. Journal of Power Sources, 2019, 422: 25–32."
+        ],
+        [
+          "3. Yin E, Li Q*, Xuan Y. Feasibility analysis of a concentrating photovoltaic-thermoelectric-thermal cogeneration[J]. Applied Energy, 2019, 236: 560–573."
+        ],
+        [
+          "4. 冯利佳, 殷二帅, 李强*. 聚光和非聚光光伏-热电耦合系统的优化[J]. 科学通报, 2019, 64(18): 1943–1952."
+        ],
+        [
+          "5. Li D, Xuan Y*, Yin E, Li Q. Conversion efficiency gain for concentrated triple-junction solar cell system through thermal management[J]. Renewable Energy, 2018, 126: 960–968."
+        ],
+        [
+          "6. Yin E, Li Q*, Xuan Y. A novel optimal design method for concentration spectrum splitting photovoltaic–thermoelectric hybrid system[J]. Energy, 2018, 163: 519–532."
+        ],
+        [
+          "7. Yin E, Li Q*, Xuan Y. Effect of non-uniform illumination on performance of solar thermoelectric generators[J]. Frontiers in Energy, 2018, 12(2): 239–248."
+        ],
+        [
+          "8. Yin E, Li Q*, Xuan Y. One-day performance evaluation of photovoltaic-thermoelectric hybrid system[J]. Energy, 2018, 143: 337–346."
+        ],
+        [
+          "9. Yin E, Li Q*, Xuan Y. Optimal design method for concentrating photovoltaic-thermoelectric hybrid system[J]. Applied Energy, 2018, 226: 320–329."
+        ],
+        [
+          "10. Cui T, Xuan Y*, Yin E, Li Q, Li D. Experimental investigation on potential of a concentrated photovoltaic-thermoelectric system with phase change materials[J]. Energy, 2017, 122: 94–102."
+        ],
+        [
+          "11. Yin E, Li Q*, Xuan Y. Thermal resistance analysis and optimization of photovoltaic-thermoelectric hybrid system[J]. Energy Conversion and Management, 2017, 143: 188–202."
+        ],
+        [
+          "12. 殷二帅, 李强*. 光伏热电耦合系统热阻分析及优化[J]. 工程热物理学报, 2017, 38(04): 828–832."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 申请专利7项"
+        ],
+        [
+          "2. 授权专利1项"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担《CFD软件应用》、《热工过程自动控制系统》、《电子设备热特征及分析方法》、《能源系统多物理场仿真技术》等课程教学任务"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1. 指导硕士研究生4人"
+        ],
+        [
+          "2. 协助指导硕士研究生4名"
+        ],
+        [
+          "3. 协助指导博士研究生2名"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJLhAhVFrVDiMm075vSkRai-k7DpqddmCIDCxuyixyPd"
+}

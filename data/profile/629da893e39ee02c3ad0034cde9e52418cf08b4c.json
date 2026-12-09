@@ -1,0 +1,391 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "伏长虹",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "伏长虹"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1982年1月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "无党派人士"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "enchfu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程及光电技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081002|信号与信息处理"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "图像处理、视频编码、基于视频的生理信息监测及应用、新型生物医学传感及融合"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2008.8–2011.4 香港理工大学，电子及资讯工程学系 博士后研究员"
+        ],
+        [
+          "2011.4–至今 南京理工大学，电子及光电技术学院 副教授"
+        ],
+        [
+          "2014.6-2014.9 悉尼大学，信息技术学院 访问学者( Prof. David Dagan Feng, IEEE Fellow)"
+        ],
+        [
+          "2016.7-2016.9 马里兰大学，电子计算工程系 访问学者( Prof. Min Wu, IEEE Fellow)"
+        ],
+        [
+          "2019.1-2019.12 杜比实验室， 访问学者(Dr. Guan-Ming Su)"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1998.09-1999.06 东南大学，无线电系，本科"
+        ],
+        [
+          "1999.06-2002.08 香港理工大学，电子及资讯工程学系，学士"
+        ],
+        [
+          "2002.08-2008.08 香港理工大学，电子及资讯工程学系，博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 2023年中国产学研合作创新成果奖，二等奖，（2/10）"
+        ],
+        [
+          "2. 2025年中国通信学会科学技术奖，二等奖，（3/10)"
+        ],
+        [
+          "3. 2022-2023 南京理工大学优秀教师"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金（青年、面上），江苏省自然科学基金（青年），江苏省重点研发，及一些横向项目等，参与国家重点研发项目等课题。"
+        ],
+        [
+          "近期研究包括："
+        ],
+        [
+          "面向生理信息监测的图像信号处理与视频编码理论及方法研究"
+        ],
+        [
+          "基于视听信息融合的儿童阻塞性睡眠呼吸障碍辅助诊断技术研究"
+        ],
+        [
+          "基于无人机视频的电磁烟雾检测识别与跟踪"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "期刊/Journal"
+        ],
+        [
+          "Zhongxu Zhuang1, Biao Xue1, Qiang An1, Hui Chu, Yue Zhang, Rui Chen, Jing Xu, Ning Ding, Xiao chuan Cui, E. Wang, Meilin Wang , Junyi Xin,Xuan Yang, Yan Xu1, Yaxian Li, Chang-Hong Fu, Xiaohua Zhu, Mugen Peng*& Hong Hong*. Advancing sleep health equity through deep learning on large-scale nocturnal respiratory signals. Nature Communication, 16, 9334 (2025).\nBowen Zhao, Chang-Hong Fu*, H. Hong and L. Shi, Enhancing Remote Heart Rate Monitoring With FedQ²: Focusing on Motion Interference in Federated Learning, in IEEE Sensors Journal, vol. 25, no. 20, pp. 39054-39063, Oct.15, 2025, doi: 10.1109/JSEN.2025.3603871. JCR-Q1,中科院3区\nChang-Hong Fu, Yan Zhang, Jiawei Pan, Xingyan He, Hong Hong, Non-Contact Pulse Rate Detection Methods Based on Adaptive Projection Plane, Mathematics, 2025; 13(17):2749. JCR-Q1,中科院4区\nMingxuan He, Xuan Yang, Chang-Hong Fu*, Li Zhang, Hong Hong, FMCW Radar Vibration Measurement Using Sub-Chirp Group Multicircle Fitting With PCA-Based Solution Space Constraints, IEEE Transactions on Microwave Theory and Techniques, vol. 73, issue 3, March 2025. JCR-Q2, 中科院1区\nQiang Zhu, Chau-Wai Wong, Zachary Mcbride Lazri, Mingliang Chen, Chang-Hong Fu , Min Wu, A Comparative Study of Principled rPPG-Based Pulse Rate Tracking Algorithms for Fitness Activities, IEEE Transactions on Biomedical Engineering, vol.72, pp. 152-165, Jan. 2025. JCR-Q2, 中科院2区\nChau-Wai Wong, Chang-Hong Fu*, Menting Xu, and Guan-Ming Su, Analysis of Coding Gain Due to In-Loop Reshaping, IEEE Transactions on Image Processing, vol. 33, pp.3765-3777, Jun. 2024. JCR-Q1, 中科院1区\nZhongxu Zhuang, Fengxia Wang, Xuan Yang, Li Zhang, Chang-Hong Fu*, Jing Xu, Changzhi Li, and Hong Hong, Accurate contactless sleep apnea detection framework with signal processing and machine learning methods[J]. Methods, 2022, 205: 167-178. JCR-Q1, 中科院3区\nLi Zhang, Chang-Hong Fu*, Zhongxu Zhuang, Xuan Yang, Genming Ding, Hong Hong, and Xiaohua Zhu, “Kalman Filter and Cross-Multiply Algorithm With Adaptive DC Offset Removal”, in IEEE Transactions on Instrumentation and Measurement, vol. 71, pp. 1-10, 2022, Art no. 4002710, doi: 10.1109/TIM.2022.3147317. JCR-Q1, 中科院2区\nLi Zhang, Chang-Hong Fu*, Hong Hong, Biao Xue, Xuemei Gu, Xiaohua Zhu, and Changzhi Li, “Non-Contact Dual-Modality Emotion Recognition System by CW Radar and RGB Camera”, IEEE Sensors Journal, vol.21, no.20, pp23198-23212, 2021. JCR-Q1, 中科院3区\nChang-Hong Fu, Yui-Lam Chan, Hong-Bin Zhang, and Meng-Ting Xu, “Efficient Depth Intra Frame Coding in 3D HEVC by Corner Points”, IEEE Transactions on Image Processing vol. 30, pp.1608-1622, Feb. 2021. JCR-Q1, 中科院1区\nYui-Lam Chan, Chang-Hong Fu, Hao Chen, Sik-Ho Tsang, “Overview of current development in depth map coding of 3D video and its future”, IET Signal Processing, vol.14, no.1, pp.1-14, Feb. 2020. JCR-Q4, 中科院4区\nChang-Hong Fu, Hao Chen, Yui-Lam Chan, Sik-Ho Tsang, Xiaohua Zhu, “Early termination for fast intra mode decision in depth map coding using DIS-inheritance”, Signal Processing: Image Communication vol. 80, Feb. 2020, 115644. JCR-Q2, 中科院3区\nChang-Hong Fu, Hao Chen, Yui-Lam Chan, Sik-Ho Tsang, Hong Hong, Xiaohua Zhu, “Fast Depth Intra Coding based on Decision Tree in 3D-HEVC”, IEEE Access, vol. 7, pp. 173138-173147, 2019. JCR-Q2, 中科院4区\nHong-Bin Zhang, Chang-Hong Fu*, Yui-Lam Chan, Sik-Ho Tsang, Wan-Chi Siu, “Probability-based Depth Intra Mode Skipping Strategy and Novel VSO Metric for DMM Decision in 3D-HEVC”, IEEE Transactions on Circuits and Systems for Video Technology, 28(2)513-527, 2018. JCR-Q1, 中科院1区\nHong-Bin Zhang, Chang-Hong Fu*, Yui-Lam Chan, Sik-Ho Tsang, Wan-Chi Siu, Wei-Min Su, “Efficient wedgelet pattern decision for depth modelling modes in three-dimensional high-efficiency video coding”, Journal of Electronic Imaging, 25(3), 033023, May 2016. JCR-Q4, 中科院4区\nHong-Bin Zhang, Chang-Hong Fu*, Weimin Su, Yui-Lam Chan, Wan-Chi Siu, “Fast Coding Unit decision algorithm for depth intra coding in 3D-HEVC”, Journal of electronics and information technology, v38, n10, p2523-2530, October 1, 2016. [张洪彬，伏长虹*，苏卫民, 陈锐霖，萧允治， 3D-HEVC深度图像帧内编码单元划分快速算法，电子信息学报，2016, 38(10):2523-2530。]\nHong-Bin Zhang, Chang-Hong Fu*, Yui-Lam Chan, Wan-Chi Siu, Weimin Su, Fast intra coding for depth map in 3D-HEVC[J]. Journal of Image and Graphics, 2016, 21(7): 845-853. [张洪彬，伏长虹*，陈锐霖，萧允治，苏卫民，3D-HEVC深度图像快速帧内编码方法[J].中国图像图形学报，2016, 21(7) : 845-853.]\nChang-Hong Fu*, Yui-Lam Chan, and Wan-Chi Siu, “Establishment of Linkages across GOP Boundaries for Reverse Playback on Compressed Video,” Signal Processing: Image Communication, 29(1):66-79, January 2014.\nZhipin Deng, Yui-Lam Chan, Kebin Jia, Chang-Hong Fu, and Wan-Chi Siu, “Iterative search strategy with selective bi-directional prediction for low complexity multiview video coding ,” Journal of Visual Communication and Image Representation, vol.23, issue 3, 522-534, Apr. 2012.\nZhipin Deng, Yui-Lam Chan, Kebin Jia, Chang-Hong Fu, and Wan-Chi Siu, “Fast Motion and Disparity Estimation with Adaptive Search Range Adjustment in Stereoscopic Video Coding,” IEEE Transactions on Broadcasting, vol.58, issue 1, 24-33, March 2012.\nKi-Kit Lai, Yui-Lam Chan, Chang-Hong Fu, and Wan-Chi Siu, “Hybrid Motion Estimation scheme for Secondary SP-frame Coding using Inter-frame Correlation and FMO,” Sig. Proc.: Image Comm., 27(1):1-15 , Jan 2012.\nTsz-Kwan Lee, Yui-Lam Chan, Chang-Hong Fu, and Wan-Chi Siu, “Reliable Tracking Algorithm for Multiple Reference Frame Motion Estimation”, Journal of Electronic Imaging, vol.20(3), 033003, 1-14, Jul-Sep2011.\nZhipin Deng, Kebin Jia, Yui-Lam Chan, Chang-Hong Fu, and Wan-Chi Siu, “A fast stereoscopic video coding algorithm based on JMVM,” Science in China Series F: Information Sciences, vol.54, issue 6, pp.1218-1226, Jun. 2011.\nKi-Kit Lai, Yui-Lam Chan, Chang-Hong Fu, and Wan-Chi Siu, “Hybrid Motion Estimation Algorithm for Secondary SP-frame Coding Based on Interframe Correlation,” Electronics Letters, vol.47, issue 7, 439-441, March, 2011.\nYui-Lam Chan, Tak-Piu Ip, Ki-Kit Lai, Chang-Hong Fu, and Wan-Chi Siu, “A New Dual-Bitstream Video Streaming System with VCR Functionalities using SP/SI-frames,” Journal of Signal Processing Systems, vol. 62, issue 3(2011), pp403-414, Mar. 2011.\nChang-Hong Fu, Tsz Kwan Lee, Yui-Lam Chan, and Wan-Chi Siu, “An Efficient Motion Vector Composition Algorithm for Fast-Forward Playback in a Video Streaming System,” Journal of Visual Communication and Image Representation, vol. 21, issue 8, pp.939-947, Nov. 2010.\nZhipin Deng, Kebin Jia, Yui-Lam Chan, Chang-Hong Fu, and Wan-Chi Siu, “Fast Motion and Disparity Estimation for Multiview Video Coding,” Frontiers of Computer Science in China, vol. 4, issue 4, pp.571-579, Dec. 2010.\nChang-Hong Fu, Yui-Lam Chan, Tak-Piu Ip, and Wan-Chi Siu, “New Architecture for MPEG Video Streaming System with Backward Playback Support,” IEEE Transactions on Image Processing, vol. 16, no. 9, pp.2169-2183, Sept. 2007, USA.\nChang-Hong Fu, Yui-Lam Chan, and Wan-Chi Siu, “Fast Motion Estimation and Mode Decision for H.264 Reverse Transcoding,” Electronics Letters, vol. 42, no. 24, pp. 1385-1386, Nov. 2006, U.K.\nChang-Hong Fu, Yui-Lam Chan, and Wan-Chi Siu, “Efficient Reverse-Play Algorithms for MPEG Video with VCR Support,” IEEE Transactions on Circuits and Systems for Video Technology, vol. 16, no. 1, pp. 19-30, Jan. 2006, USA."
+        ],
+        [
+          "====================================================="
+        ],
+        [
+          "会议/ Conference"
+        ],
+        [
+          "C. You, Z. Liu, C. -H. Fu, X. Chu and H. Hong, \"Pivot Point Determination in Bit-depth Scalable Coding System,\" 2025 17th International Conference on Signal Processing Systems (ICSPS), Chengdu, China, 2025, pp. 1683-1689, doi: 10.1109/ICSPS66615.2025.11348008."
+        ],
+        [
+          "K. Cen, C.-H. Fu and H. Hong, \"Robust and Generalizable Heart Rate Estimation via Deep Learning for Remote Photoplethysmography in Complex Scenarios,\" 2025 17th International Conference on Signal Processing Systems (ICSPS), Chengdu, China, 2025, pp. 687-692, doi: 10.1109/ICSPS66615.2025.11347742"
+        ],
+        [
+          "Haipeng Wu, Chang-Hong Fu, Li Zhang, Hong Hong, A Framework to Improve the Performance of Heart Rate Estimation Based on Facial Video During Exercise, International Conference on Signal Processing Systems (ICSPS), 2023."
+        ],
+        [
+          "Zinan Huang, Chang-Hong Fu, Li Zhang, Hong Hong, Deep Learning-Based Robust Heart Rate Estimation Using Remote Photoplethysmography Under Different Illuminations, International Conference on Signal Processing Systems (ICSPS), 2023."
+        ],
+        [
+          "Yan Zhang, Chang-Hong Fu, Li Zhang, Hong Hong, Adaptive Projection Plane and Feature Selection for Robust Non-contact Heart Rate Detection, International Conference on Signal Processing Systems (ICSPS), 2023."
+        ],
+        [
+          "Ziye Zhang, Chang-Hong Fu, Li Zhang, Hong Hong, Near infrared video heart rate detection based on multi-region selection and robust principal component analysis, 12th International Conference on Image and Graphics (ICIG), 2023."
+        ],
+        [
+          "Z. Zhang, C. -H. Fu, K. Xie, H. Hong and G. -M. Su, \"Fast VVC Intra Coding by Skipping Redundant Coding Block Structures and Unnecessary Directional Partition,\" 2022 IEEE 5th International Conference on Multimedia Information Processing and Retrieval (MIPR), 2022, pp. 84-89, doi: 10.1109/MIPR54900.2022.00022."
+        ],
+        [
+          "Amirhossein Khalilian-Gourtani, Neeraj Gadgil, Guan-Ming Su, Chang-Hong Fu, “Two-Stage Method For Effective User-Guided Video Segmentation”, IEEE Conference on Multimedia Information Processing and Retrieval (MIPR), Shenzhen, China, 2020."
+        ],
+        [
+          "Kai Xie, Chang-Hong Fu, Huaiguo. Liang, Hong Hong and Xiaohua Zhu, “Non-contact Heart Rate Monitoring for Intensive Exercise Based on Singular Spectrum Analysis”, 2019 IEEE Conference on Multimedia Information Processing and Retrieval (MIPR), San Jose, CA, USA, 2019, pp. 228-233."
+        ],
+        [
+          "Hao Chen, Chang-Hong Fu, Yui-Lam Chan, Xiaohua Zhu, “Early Intra Block Partition Decision for Depth Maps in 3D-HEVC”, IEEE International Conference on Image Processing, Athens, Greece, 7-10 Oct. 2018."
+        ],
+        [
+          "Chang-Hong Fu, Ya-Wen Zhao, Hong-Bin Zhang, Yui-Lam Chan, Wan-Chi Siu, “Depth modelling mode decision for depth intra coding via good feature” IEEE International Conference on Image Processing, Beijing, China, 17-20 Sep. 2017."
+        ],
+        [
+          "Qiang Zhu, Chau-Wai Wong, Chang-Hong Fu, Min Wu, “Fitness heart rate measurement using face videos”, IEEE International Conference on Image Processing, Beijing, China, 17-20 Sep. 2017."
+        ],
+        [
+          "Hao Chen, Chang-Hong Fu, Yijin Zhang, Yui-Lam Chan, Wan-Chi Siu, “Early merge mode decision for depth maps in 3D-HEVC”, International Conference on Digital Signal Processing, London, UK, 23-25 Aug. 2017."
+        ],
+        [
+          "Boya Deng, Biao Xue, Hong Hong, Changhong Fu, Xiaohua Zhu, Zhiyong Wang “Decision Tree based Sleep Stage Estimation from Nocturnal Audio Signals”, International Conference on Digital Signal Processing, London, UK, 23-25 Aug. 2017."
+        ],
+        [
+          "Hong-Bin Zhang, Yui-Lam Chan, Chang-Hong Fu, Sik-Ho Tsang, and Wan-Chi Siu, “Quadtree Decision for Depth Intra Coding by Good Feature in 3d-HEVC,” International Conference on Acoustics, Speech and Signal Processing, (ICASSP 2016), Shanghai, China, March 20-25, 2016."
+        ],
+        [
+          "Hong-Bin Zhang, Sik-Ho Tsang, Yui-Lam Chan, Chang-Hong Fu and Wei-Min Su, “Early Determination of Intra Mode and Segment-wise DC Coding for Depth Map Based on Hierarchical Coding Structure in 3D-HEVC”, 2015 Asia-Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA2015), Dec. 16-19,2015，Hong Kong."
+        ],
+        [
+          "Yang Cui, Chang-Hong Fu, Hong Hong, Yijing Zhang, and Feng Shu, “Non-Contact Time Varying Heart Rate Monitoring in Exercise by Video Camera”, International Conference on Wireless Communications and Signal Processing (WCSP2015), October 15-17, 2015，Nanjing."
+        ],
+        [
+          "Hong-Bin Zhang, Chang-Hong Fu, Yui-Lam Chan, Sik-Ho Tsang, and Wan-Chi Siu, “EFFICIENT DEPTH INTRA MODE DECISION BY REFERENCE PIXELS CLASSIFICATION IN 3D-HEVC,” International Conference on Image Processing (ICIP 2015), Quebec City, Canada, Sep 27-30, 2015."
+        ],
+        [
+          "Chang-Hong Fu, Hongbin Zhang, Weimin Su, Sik-Ho Tsang, and Yui-Lam Chan “Fast Wedgelet Pattern Decision for DMM in 3D-HEVC,” 2015 IEEE International Conference on Digital Signal Processing (DSP), Singapore, July 21-24, 2015."
+        ],
+        [
+          "Hong-Bin Zhang, Chang-Hong Fu, Weimin Su , Sik-Ho Tsang, and Yui-Lam Chan, “Adaptive Fast Intra Mode Decision of Depth Map Coding by Low Complexity RD-Cost in 3D-HEVC,” 2015 IEEE International Conference on Digital Signal Processing (DSP), Singapore, July 21-24, 2015."
+        ],
+        [
+          "Hong-Bin Zhang, Chang-Hong Fu, Weimin Su , and Yui-Lam Chan, “Novel CAVLC Design for Secondary SP-frame,” Proceedings of 2014 19th International Conference on Digital Signal Processing (DSP), Hong Kong, Aug 20-23, 2014, pp. 223-227."
+        ],
+        [
+          "Chang-Hong Fu, Hongli Chen, Hongbin Zhang, and Yui-Lam Chan “Single image super resolution based on sparse representation and adaptive dictionary selection ,” Proceedings of 2014 19th International Conference on Digital Signal Processing (DSP), Hong Kong, Aug 20-23, 2014, pp. 449-453."
+        ],
+        [
+          "Chang-Hong Fu and Yui-Lam Chan, “New Frame Type for View Access in MVC,” in Proceedings of IEEE International Conference on Image Processing (ICIP 2010), Hong Kong, September 26-29, 2010, pp2617-2620."
+        ],
+        [
+          "Zhi-Pin Deng, Yui-Lam Chan, Ke-Bin Jia, Chang-Hong Fu, and Wan-Chi Siu, “Fast Iterative Motion and Disparity Estimation Algorithm for Multiview Video Coding,” Proceedings of 3DTV-CON 2010, Tampere, Finland, June 7-9, 2010, pp.1-4."
+        ],
+        [
+          "Tsz-Kwan Lee, Chang-Hong Fu, Yui-Lam Chan, and Wan-Chi Siu, “A New Motion Vector Composition Algorithm for Fast-Forward Video Playback in H.264,” Proceedings of IEEE International Symposium on Circuits and Systems (ISCAS’2010), Paris, France, May 30-June 2, 2010."
+        ],
+        [
+          "Tsz-Kwan Lee, Yui-Lam Chan, Chang-Hong Fu, and Wan-Chi Siu, “A New Motion Vector Composition Algorithm for H.264 Multiple Reference Frame Motion Estimation,” in Proceedings of the 2009 APSIPA Annual Summit and Conference (APSIPA ASC 2009), Sapporo, Japan, Oct. 4-7, 2009, pp.473-476."
+        ],
+        [
+          "Ki-Kit Lai, Yui-Lam Chan, Chang-Hong Fu, and Wan-Chi Siu, “Viewpoint Switching in Multiview Videos using SP-Frames,” in Proceedings of the IEEE International Conference on Image Processing (ICIP’2008), San Diego, California, USA, Oct. 12-15, 2008, pp.1776-1779."
+        ],
+        [
+          "Chang-Hong Fu and Yui-Lam Chan, “Reverse-Play Technique on Compressed Video Across GOP Boundaries,” in Proceedings of the IEEE International Conference on Neural Networks and Signal Processing (ICNNSP’2008), Zhenjiang, China, Jun. 2008, pp.696-701."
+        ],
+        [
+          "Chang-Hong Fu, Yui-Lam Chan, and Wan-Chi Siu, “Efficient Motion Estimation in H.264 Reverse Transcoding,” in Proceedings of the IEEE International Conference on Image Processing (ICIP’2007), Texas, USA, Sept. 16-19, 2007, vol. V, pp. 317-320."
+        ],
+        [
+          "Tak-Piu Ip, Yui-Lam Chan, Chang-Hong Fu, and Wan-Chi Siu, “A Simplified Dual-Bitstream MPEG Video Streaming System With VCR Functionalities,” in Proceedings of the IEEE International Conference on Image Processing (ICIP’2007), Texas, USA, Sept. 16-19, 2007, vol. VI, pp. 481-484."
+        ],
+        [
+          "King Hong Chung, Yuk Hee Chan, Chang-Hong Fu, and Yui Lam Chan, “A High Performance Lossless Bayer Image Compression Scheme,” in Proceedings of the IEEE International Conference on Image Processing (ICIP’2007), Texas, USA, Sept. 16-19, 2007, vol. II, pp. 353-356."
+        ],
+        [
+          "King Hong Chung, Yuk Hee Chan, Chang-Hong Fu, and Yui Lam Chan, “An Efficient Combined Demosaicing and Zooming Algorithm for Digital Camera,” in Proceedings of the IEEE International Conference on Image Processing (ICIP’2007), Texas, USA, Sept. 16-19, 2007, vol. II, pp. 353-356."
+        ],
+        [
+          "Chang-Hong Fu, Yui-Lam Chan, and Wan-Chi Siu, “Redundancy Reduction in the Reverse-Play Operation of MPEG Streaming System,” in Proceedings of the Twentieth China Symposium on Circuits and Systems (CSCAS’2007), Guang Zhou, Shen Zhen, China, Jun. 2007, pp.399-402."
+        ],
+        [
+          "Chang-Hong Fu, Yui-Lam Chan, and Wan-Chi Siu, “Reverse-Play Algorithm for MPEG Video Streaming,” in Proceedings of the IEEE Workshop on VLSI Design and Video Technology, China, May 2005, pp.381-384."
+        ],
+        [
+          "Tak-Piu Ip, Yui-Lam Chan, Chang-Hong Fu, and Wan-Chi Siu, “Macroblock-Based Algorithm for Dual-bitstream MPEG Video Streaming with VCR Functionalities,” in Proceedings of the IEEE International Symposium on Circuits and Systems (ISCAS’2005), Kobe, Japan, May 23-26, 2005, pp. 2671-2674."
+        ],
+        [
+          "Chang-Hong Fu, Yui-Lam Chan, and Wan-Chi Siu, “Improved Macroblock-Based Reverse Play Algorithm for MPEG Video Streaming,” in Proceedings of the IEEE International Conference on Image Processing (ICIP’2004), Singapore, Oct. 24-27, 2004, pp. 2063-2066."
+        ],
+        [
+          "Chang-Hong Fu, Yui-Lam Chan, Tak-Piu Ip, and Wan-Chi Siu, “Efficient Algorithm for Reverse Playback in MPEG Video Streaming,” in Proceedings of the International Symposium on Intelligent Multimedia, Video and Speech Processing, Hong Kong, Oct. 20-22, 2004, pp. 659-662."
+        ],
+        [
+          "Chang-Hong Fu, Yui-Lam Chan, and Wan-Chi Siu, “Macroblock-Based Reverse Play Algorithm for MPEG Video Streaming,” in Proceedings of the IEEE International Symposium on Circuits and Systems (ISCAS’2004), Vancouver, Canada, May 23-26, 2004, vol. III, pp. 753-756."
+        ],
+        [
+          "Chang-Hong Fu, Yui-Lam Chan, and Wan-Chi Siu, “Efficient Reverse-Play Algorithm for MPEG Video Streaming with VCR Functionality,” in Proceedings of the Fourth International Conference on Information, Communications & Signal Processing and Fourth Pacific-Rim Conference on Multimedia (ICICS-PCM’2003), Singapore, Dec. 15-18, 2003, pp. 1356-1359."
+        ],
+        [
+          "====================================================="
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] Li Zhang，Chang-Hong Fu，Changzhi Li，Hong Hong，Contactless Vital Signs Monitoring - Chapter 14 RF and camera-based vital signs monitoring applications, Elsevier, 2021."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "专利号 名称 授权日期"
+        ],
+        [
+          "1 ZL202211669814.5 基于二阶差分的VVC编码块快速划分方法 2026.06.18"
+        ],
+        [
+          "2 ZL202310361095.9 一种基于面部视频的心率变异性提取方法 2026.04.30"
+        ],
+        [
+          "3 ZL202511837947.2 一种阻塞性睡眠呼吸暂停特征识别模型的构建方法 2026.02.03"
+        ],
+        [
+          "4 ZL202111555140.1 基于卷积神经网络的VVC块划分快速预测方法及系统 2025.06.03"
+        ],
+        [
+          "5 ZL202211669820.0 VVC标准下的编码单元快速划分方法及系统 2025.5.1"
+        ],
+        [
+          "6 CN202111555138.4 针对rPPG信号中运动干扰的自适应滤波方法及系统 2024.10.29"
+        ],
+        [
+          "7 CN2021104155213 一种视频心率检测的rPPG信号预处理方法及系统 2023.5.5"
+        ],
+        [
+          "8 CN201811557996.0 一种基于HEVC中CU划分模式的人脸追踪方法 2022.9.27"
+        ],
+        [
+          "9 CN202110415522.8 预测高动态视频双层向后兼容编码系统中最佳阈值点的方法 2022.9.6"
+        ],
+        [
+          "10 CN202011603013.X 基于深度神经网络的3D视频深度图帧内快速编码方法 2022.5.20"
+        ],
+        [
+          "11 CN201711478890.7 基于频谱分析的视频拍摄设备本征信号提取方法 2021.12.10"
+        ],
+        [
+          "12 CN201810096108.3 3D视频深度图像四叉树编码结构划分的快速决策方法 2021.9.17"
+        ],
+        [
+          "13 CN201810095475.1 基于DIS遗传性的3D视频深度图像帧内快速编码方法 2021.9.17"
+        ],
+        [
+          "14 CN201711147426.X 一种提升单帧图像分辨率的方法 2021.5.14"
+        ],
+        [
+          "15 CN201711483770.6 一种基于频谱带信噪比的电网频率估计方法 2020.12.18"
+        ],
+        [
+          "16 CN201710293900.3 基于视点相关性的3D视频深度图像预测模式选择方法 2020.6.5"
+        ],
+        [
+          "17 CN201710082465.X 一种使用纹理平滑信息的3D视频残差编码模式选择方法 2020.4.28"
+        ],
+        [
+          "18 CN201810004094.8 基于Siamese网络的用于行人重识别的方法 2020.4.10"
+        ],
+        [
+          "19 CN201611119061.5 一种基于HEVC标准下提高视频转码速率的实现方法 2019.12.27"
+        ],
+        [
+          "20 CN201710082472.X 基于贝叶斯准则的3D视频深度图帧内预测模式选择方法 2019.10.18"
+        ],
+        [
+          "21 CN201710082487.6 一种3D视频深度图像帧内预测模式选择方法 2019.09.27"
+        ],
+        [
+          "22 CN201610286712.3 一种测量运动目标生命体征的方法 2019.5.7"
+        ],
+        [
+          "23 CN201510428938.8 一种3D视频深度图像模型模式的帧内楔形分割模式选择方法 2018.11.13"
+        ],
+        [
+          "24 CN201410738423.3 一种3D视频深度图像帧内预测模式选择方法及系统 2017.11.14"
+        ],
+        [
+          "25 CN201410375122.9 一种3D视频深度图像帧内预测模式选择方法及系统 2017.11.14"
+        ],
+        [
+          "26 CN201410263534.3 一种3D视频深度图像帧内楔形分割模式选择方法及系统 2017.03.15"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程 《电视原理》《数字电视技术》 留学生课程《数字信号处理》（英）"
+        ],
+        [
+          "研究生课程《数字图像处理》（英）"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIB8wbSaoN5wJAAYUXt2P0TBzWLOgYl0kg=="
+}

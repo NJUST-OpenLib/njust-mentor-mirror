@@ -1,0 +1,186 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "杨加志",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "杨加志"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1977年12月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏南京市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jiazhiyang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学化学与化工学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "15996484128"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "新能源材料（燃料电池、超级电容器、锂电），生物医用材料，功能环境材料"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "081703|生物化工"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "新能源材料（燃料电池、超级电容器、锂电），生物医用材料，功能环境材料"
+        }
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "江苏省科技厅重点研发项目（120万）"
+        ],
+        [
+          "纳米材料生物制造技术（150万）"
+        ],
+        [
+          "纤维增强复合材料（100万）"
+        ],
+        [
+          "2024年江苏省基础研究计划重点项目（100万）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Chen Chen, Shijun Xing, Junjie Yu, Keneshbekova Aruzhan, Shaowei Wang，A.V. Rogachev, Urol K. Makhmanov, Wenping Li, Jiazhi Yang*. A density functional theory-driven multifunctional design of metal-organic framework decorated glass fiber filters for efficient air purification. Journal of Colloid And Interface Science, 2025, (SCI, IF: 9.7)"
+        ],
+        [
+          "Shijun Xing, Chen Chen, Aruzhan Keneshbekova, Rui Yang, Jiayi Chen, Qiuping Wu, A.V. Rogachev, Xiaohong Jiang, Urol K. Makhmanov, Wenping Li, Jing Zhu, Jiazhi Yang*, Qiaofeng Han. “Cage-confined” composite membranes based on natural multilayer bio-membranes as high-performance proton exchange membrane for fuel cells. Journal of membrane science, 2025, (SCI, IF: 9.0)"
+        ],
+        [
+          "Wenping Li, Junjie Yu, Chen Chen, Ruizhen Hu, Jiayi Chen, A.V. Rogachev, Xiaohong Jiang, Xiaoli Liu b, Jiazhi Yang*. Tricalcium silicate enhanced by silver nanoparticles-bacterial cellulose for dental restoration. International Journal of Biological Macromolecules, 2025, (SCI, IF: 8.5)"
+        ],
+        [
+          "Bingbing Li, Yue Xu, Chen Chen, Shijun Xing, Zeming Yan, Urol K. Makhmanov, Wenping Li, Jiazhi Yang*, Xiaohong Jiang. Bio-Templated Graphitic Carbon Architectures Enable High-Rate and Durable LiFePO4 Cathodes for Sustainable Lithium-Ion Batteries. Chinese Journal of Chemical Engineering, 2025, (SCI, IF: 3.7)"
+        ],
+        [
+          "Chen Chen, Wenping Li, Shijun Xing, Junjie Yu, Qingxue Li, Ruizhen Hu, Jiazhi Yang*, Qiaofeng Han, Lihong Liu. 3D Hydrophobic Wood Membrane with Micro-nano Baffle Structure for Multifunctional Air Purification Filters: “Kill three eagles with one arrow”. Materials Today Physics, 2024, (SCI, IF: 10)"
+        ],
+        [
+          "Wenping Li, Junjie Yu, Qingxue Li, Heng Wang, Xiaoli Liu, Pingyun Li, Xiaohong Jiang, Jiazhi Yang*. Bacterial cellulose nanofiber reinforced self-healing hydrogel to construct a theranostic platform of antibacterial and enhanced wound healing. International Journal of Biological Macromolecules, 2024, (SCI, IF: 7.2)"
+        ],
+        [
+          "Chen Chen, Zeming Yan, Zhuoli Ma, Dianjie Ma, Shijun Xing, Wenping Li, Jiazhi Yang*, Qiaofeng Han. Magnetic Fe3O4 nanoparticles supported on carbonized corncob as heterogeneous Fenton catalyst for efficient degradation of organic dyes. Chinese Journal of Chemical Engineering, 2024, (SCI, IF: 3.7)"
+        ],
+        [
+          "Junjie Yu, Wenping Li, Qingxue Li, Pingyun Li, A. V. Rogachev, Xiaohong Jiang, Jiazhi Yang*. Highly Efficient Continuous Flow Nanocatalyst Platform Constructed with Regenerable Bacterial Cellulose Loaded with Gold Nanoparticles and a Nanoporous Membrane. Langmuir, 2024, (SCI, IF: 3.7)"
+        ],
+        [
+          "Wenping Li, Chen Chen, Xuefei Li, Chuanjun Fei, Xiaohong Jiang, Xiaoli Liu, Jiazhi Yang*. Construction of Low-cost and Long-time Proton Exchange Membranes by Using Slow-release Radical Scavenger. International Journal of Hydrogen Energy, 2023, (SCI, IF: 7.139)"
+        ],
+        [
+          "Chen Chen, Wenping Li, Xiaohui Liu, Junjie Yu, Shijun Xing, Jiazhi Yang*, Qiaofeng Han. Silver nanoparticles/graphene oxide arranged on polytetrafluoroethylene substrate hydrophilic modified with TiO2 to construct efficient air purification material. Journal of Environmental Chemical Engineering, 2023, 11, 110848. (SCI, IF: 7.7)"
+        ],
+        [
+          "Wenping Li, Chen Chen, Heng Wang, Pingyun Li, Xiaohong Jiang, Jiazhi Yang*, Jian Liu. Hierarchical porous carbon induced by inherent structure of eggplant as sustainable electrode material for high performance supercapacitor. Journal of Materials Research and Technology, 2022, (SCI, IF: 6.267)"
+        ],
+        [
+          "Wenping Li, Chen Chen, Xiaohui Liu, Xuefei Li, Xiaohong Jiang, Jiazhi Yang*, Jianguo Liu. Continuous graphene oxide nanolayer arranged on hydrophilic modified polytetrafluoroethylene substrate to construct high performance proton exchange membranes. Journal of membrane science, 2022, (SCI, IF: 10.53)"
+        ],
+        [
+          "Wenping Li, Ganmin Zeng, Jun Yan, Xiaoli Liu, Xiaohong Jiang, Jiazhi Yang*, Jian Liu, Dongping Sun. One-pot Green Synthesis of I@CNDs-Fe3O4 Hybrid Nanoparticles from Kelp for Multi-modal Imaging in vivo. Materials Science and Engineering: C, 2021, (SCI, IF: 8.457)"
+        ],
+        [
+          "贾红军, 张佳涛, 马卓利, 王 恒, 杨欣瑜, 杨加志. 丙烯酸水溶液聚合法制备PTFE/PAA/Nafion膜及其性能. 高等学校化学学报，Chem. J. Chinese Universities, 2022, 43(11), 20220350"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "博士后2人，在读博士4人，硕士生10人"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkA2qHH7!seS6Ey!i4YBcBReudYG3xCTBq"
+}

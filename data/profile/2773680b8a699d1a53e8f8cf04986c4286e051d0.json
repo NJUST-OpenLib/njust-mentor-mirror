@@ -1,0 +1,291 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "王朝前",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王朝前"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1999年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产主义青年团团员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chaoqwang@outlook.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://orcid.org/0000-0002-7409-4957"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0701|数学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "招收专业：数学（学硕）和应用统计（专硕）； 研究方向：人工智能（群体智能、社会智能）、复杂系统与社会科学交叉； 方向特点：无基础知识门槛，注重创新型想法和批判性思维； 鼓励来自不同学科的研究生、本科生联系，包括但不限于物理、自动化、计算机、生物、经管。 对生物进化、社会演化、文史哲等话题感兴趣的同学可以特别关注。 1. 研究自私智能体如何主动产生无私的社会协作，进而一般社会规范和秩序如何形成； 2. 研究观念、传染病如何在人群中传播，智能体如何统一共识； 3. 其他交叉方向，可自由选题探索； 研究方法：编程模拟、随机过程、常微分方程、大模型多智能体实验等。"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2017-2021，大连理工大学，物理学院，应用物理学（王大珩物理科学班），学士"
+        ],
+        [
+          "2021-2025，乔治梅森大学，计算与数据科学系，计算社会科学，博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "Mathematics，最佳博士论文奖（数学领域，全球1位），2025"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "SCI期刊编辑："
+        ],
+        [
+          "• Scientific Reports"
+        ],
+        [
+          "• Mathematics"
+        ],
+        [
+          "• Frontiers in Physics"
+        ],
+        [
+          "• Frontiers in Public Health"
+        ],
+        [
+          "SCI/SSCI期刊审稿人："
+        ],
+        [
+          "• Nature Communications"
+        ],
+        [
+          "• Communications AI & Computing"
+        ],
+        [
+          "• Physical Review E"
+        ],
+        [
+          "• Journal of the Royal Society Interface"
+        ],
+        [
+          "• Humanities and Social Sciences Communications"
+        ],
+        [
+          "• npj Artificial Intelligence"
+        ],
+        [
+          "• European Physical Journal Plus"
+        ],
+        [
+          "• Chaos"
+        ],
+        [
+          "• Chaos, Solitons & Fractals"
+        ],
+        [
+          "• Nonlinear Science"
+        ],
+        [
+          "• Applied Mathematical Modelling"
+        ],
+        [
+          "• Applied Mathematics and Computation"
+        ],
+        [
+          "• Physica A"
+        ],
+        [
+          "• Physics Letters A"
+        ],
+        [
+          "• Advances in Complex Systems"
+        ],
+        [
+          "• Information Sciences"
+        ],
+        [
+          "• Information Fusion"
+        ],
+        [
+          "• Journal of Management in Engineering"
+        ],
+        [
+          "• Journal of Energy Storage"
+        ],
+        [
+          "• Scientific Reports"
+        ],
+        [
+          "• PloS One"
+        ],
+        [
+          "• Qualitative Theory of Dynamical Systems"
+        ],
+        [
+          "• Dynamic Games and Applications"
+        ],
+        [
+          "• Group Decision and Negotiation"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "[1] 王朝前，宫豆豆；校自主科研专项计划；XXXXXXXXXXXXXXX；2026.6—2028.6；10万元"
+        ],
+        [
+          "[2] 王朝前；XXXX稳定支持专项；军工领域XXXXXXXXXXX；2026.10—2028.9；10万元"
+        ],
+        [
+          "[3] 王朝前；XXXX稳定支持专项；偏置博弈中的弱者生存机制研究；2026.10—2030.12；4万元"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在Nature子刊、Science子刊等发表SCI论文40余篇。"
+        ],
+        [
+          "代表性论文（节选）："
+        ],
+        [
+          "[1] Chaoqian Wang*, Matjaz Perc, Attila Szolnoki, Evolutionary dynamics of any multiplayer game on regular graphs, Nature Communications, 2024."
+        ],
+        [
+          "[2] Chaoqian Wang, Qi Su*, Public goods games on any population structure, Science Advances, 2026."
+        ],
+        [
+          "[3] Chaoqian Wang, Attila Szolnoki*, Evolution of cooperation under a generalized death-birth process, Physical Review E, 2023."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "博士："
+        ],
+        [
+          "2024级，冯斯楠（西北工业大学）"
+        ],
+        [
+          "[1] Sinan Feng, Genjiu Xu*, Yu Chen, Chaoqian Wang, Attila Szolnoki, Punishment in bipartite societies, Chaos, 2026"
+        ],
+        [
+          "2022级，张海栋（国防科技大学）"
+        ],
+        [
+          "[1] Haidong Zhang, Chaoqian Wang*, Shuo Liu, Charo I del Genio, Stefano Boccaletti, Xin Lu*, Offer of a reward does not always promote trust in spatial games, Physical Review Research, 2026"
+        ],
+        [
+          "[2] Haidong Zhang, Chaoqian Wang*, Attila Szolnoki, Zhihai Rong, Xin Lu*, Heterogeneity in trustworthiness reshapes the spatial evolution of trust, Communications Physics, 2026"
+        ],
+        [
+          "2022级，陈宇（西北工业大学）"
+        ],
+        [
+          "[1] Yu Chen, Genjiu Xu*, Sinan Feng, Chaoqian Wang, Post-disaster resource redistribution and cooperation evolution based on two-layer network evolutionary games, Chaos, 2026"
+        ],
+        [
+          "硕士："
+        ],
+        [
+          "2026级，汤伟杰"
+        ],
+        [
+          "2026级，刘伊峰"
+        ],
+        [
+          "2026级，邱健泓"
+        ],
+        [
+          "2026级，胡静"
+        ],
+        [
+          "2023级，马怡鹤（西北工业大学）"
+        ],
+        [
+          "[1] Yihe Ma, Hui Zhang*, Chaoqian Wang, Intraspecific interactions facilitate mutualism across multilayer networks under weak selection, Journal of Mathematical Biology, 2026"
+        ],
+        [
+          "本科生："
+        ],
+        [
+          "2024级，何睿"
+        ],
+        [
+          "[1] Rui He, et al. Opposing effects of sparse population on involution under nonlinear resource scaling (Under review)"
+        ]
+      ]
+    }
+  ]
+}

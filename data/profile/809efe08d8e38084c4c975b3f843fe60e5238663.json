@@ -1,0 +1,139 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陈卫民",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈卫民"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chenweimin@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学理学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0701|数学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 时滞系统分析与控制 2. 中立型时滞随机系统的分析与控制 3. 非线性系统自适应控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2003年4月------至今 南京理工大学理学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1996年9月至2000年6月 安徽师范大学 数学教育专业 理学学士"
+        ],
+        [
+          "2000年9月至2003年4月 南京理工大学 应用数学专业 理学硕士"
+        ],
+        [
+          "2009年3月至2014年6月 南京理工大学 控制科学与工程专业 工学博士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 主持国家自然科学基金面上项目一项：中立型Markovian跳变随机微分方程系统稳定与控制，2016/01-2019/12、51万元"
+        ],
+        [
+          "2. 参与多项国家自然科学科学基金面上项目，其中三项已结题，四项在研。参与国家自然科学科学基金青年基金一项，在研。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近期发表论文:"
+        ],
+        [
+          "[1] Weimin Chen，Shengyuan Xu*，Yun Zou，Stabilization of hybrid neutral stochastic differential delay equations by delay feedback control，Systems & Control Letters，2016, 88：1-13."
+        ],
+        [
+          "[2] Weimin Chen ， Shengyuan Xu*， Baoyong Zhang， Zhidong Qi，Stability and stabilisation of neutral stochastic delay Markovian jump systems，IET Control Theory and Applications，2016, 10(15)：1798-1807."
+        ]
+      ]
+    }
+  ]
+}

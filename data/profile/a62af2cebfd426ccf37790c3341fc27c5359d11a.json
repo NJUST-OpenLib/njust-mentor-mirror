@@ -1,0 +1,186 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "祝烈煌*",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "祝烈煌*"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "浙江衢州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "外聘"
+        },
+        {
+          "label": "兼职导师",
+          "value": "是"
+        },
+        {
+          "label": "行政职务",
+          "value": "书记"
+        },
+        {
+          "label": "Email",
+          "value": "liehuangz@bit.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "北京理工大学计算机学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "北京市海淀区中关村南大街5号北京理工大学计算机学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "010-68913694"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0839|网络空间安全"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "网络空间安全学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "密码算法及安全协议、物联网安全、云计算安全、大数据隐私保护、移动互联网安全、天地一体化网络安全、可信计算"
+        }
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2004年8月毕业北京理工大学计算机学院，获计算机应用专业博士学位。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任中国网络空间安全协会理事；中国人工智能学会常务理事，智能信息网络专业委员会主任委员；中国计算机学会YOCSEF学术委员会副主席，互联网专委委员，计算机应用专委委员，物联网专委委员；中国电子学会信息论分会委员；中关村可信联盟自主可信专委委员、安全人才专委委员；SCI检索期刊FCS青年编辑（AE）；INTRUST 2011 & 2014程序委员会主席。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "代表性论文"
+        ],
+        [
+          "1. Meng Shen, Minwei Wei, Liehuang Zhu*, Mingzhong Wang. Classification of Encrypted Traffic with Second-Order Markov Chains and Application Attribute Bigrams. IEEE Transactions on Information Forensics & Security. 12(8)：1830-1843. (CCF A, SCI 二区)"
+        ],
+        [
+          "2. Zijian Zhang, Wenqiang Cao, Zhan Qin,Liehuang Zhu, Zhengtao Yu, Kui Ren. When Privacy meets Economics: Enabling Differentially-Private Battery-Supported Meter Reporting in Smart Grid. Proceedings of 2017 IEEE/ACM International Symposium on Quality of Service (IWQoS 2017). (CCF B类，Best Paper Award)"
+        ],
+        [
+          "3. Chuan Zhang, Liehuang Zhu, Chang Xu:PTBI: An efficient privacy-preserving biometric identification based on perturbed term in the cloud. Inf. Sci. 409: 56-67 (2017) （SCI 二区）"
+        ],
+        [
+          "4. Zhitao Guan, Jing Li, Liehuang Zhu*, Zijiang Zhang, Xiaojiang Du, Mohsen Guizani. Towards Delay-Tolerant Flexible Data Access Control for Smart Grid with Renewable Energy Resources. IEEE Transactions on Industrial Informatics. (On line) (JCR 一区)"
+        ],
+        [
+          "5. Zijian Zhang, Zhan Qin, Liehuang Zhu*, Jian Weng, Kui Ren: Cost-Friendly Differential Privacy for Smart Meters: Exploiting the Dual Roles of the Noise. IEEE Trans. Smart Grid 8(2): 619-626, 2017. IF: 3.19. JCR一区."
+        ],
+        [
+          "6. Liehuang Zhu, Zijian Zhang*, Zhan Qin, Jian Weng, Kui Ren: Privacy Protection Using a Rechargeable Battery for Energy Consumption in Smart Grids. IEEE Network 31(1): 59-63, 2017. IF: 2.899. JCR一区."
+        ],
+        [
+          "7. Chang Liu, Liehuang Zhu*, Mingzhong Wang, Yu-an Tan: Search pattern leakage in searchable encryption: Attacks and new construction. Information Sciences 265(5): 176-188, 2014. IF: 3.364. JCR二区."
+        ],
+        [
+          "8. Chang Liu, Liehuang Zhu, Jinjun Chen: Efficient Searchable Symmetric Encryption for Storing Multiple source dynamic social data on cloud Journal of Network and Computer Applications. Journal of Network and Computer Applications 2016. IF: 2.331. JCR二区."
+        ],
+        [
+          "9. Zijian Zhang, Liehuang Zhu*, Lejian Liao: Computationally Sound Symbolic Security Reduction Analysis of Group Key Exchange Protocol using Bilinear Pairings. Information Sciences, 209(2012): 93-112, 2012. IF: 3.364. JCR二区."
+        ],
+        [
+          "10. Meng Li, Liehuang Zhu, Zijian Zhang*, and Rixin Xu. Achieving Differential Privacy of Trajectory Data Publishing in Participatory Sensing. Information Sciences 400-401: 1-13, 2017. IF: 3.364. JCR二区."
+        ],
+        [
+          "11. Zijian Zhang, Chengcheng Jin, Meng Li, Liehuang Zhu*: A Perturbed Compressed Sensing Protocol for Crowd Sensing. Mobile Information Systems 2016: 1-9, 2016. IF: 1.462. JCR三区."
+        ],
+        [
+          "12. Tingting Chen, Liehuang Zhu, Fan Wu, Sheng Zhong*: Stimulating Cooperation in Vehicular Ad Hoc Networks: A Coalitional Game Theoretic Approach. IEEE Trans. Vehicular Technology 60(2): 566-579, 2011. IF: 2.243. JCR二区."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "专著"
+        ],
+        [
+          "1. Liehuang Zhu, Zijian Zhang, Chang Xu. Secure and Privacy-Preserving Data Communication in Internet of Things. Springer. (2017)"
+        ],
+        [
+          "2. Moti Yung, Liehuang Zhu, Yanjiang Yang. Proceedings of 6th International Conference on Trusted Systems (INTRUST 2014) s. Lecture Notes in Computer Science (2015)"
+        ],
+        [
+          "3. Liqun Chen, Moti Yung, Liehuang Zhu. Proceedings of third International Conference on Trusted Systems (INTRUST 2011), Lecture Notes in Computer Science (2012)"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "毕业生去向包括国内外著名高校科研院所（悉尼科技大学、伍伦贡大学、中国科学院、中国医学科学院等）、国际知名大公司（微软、Works Application等）、大型国企（中国银行、中国民生银行、中国航天科工集团、中国南方电网、中国铁路经济规划研究院、招银网络科技、中国船舶重工集团公司、中国移动通信集团、国家气象信息中心、中国电子信息产业集团有限公司等）以及大型上市公司（百度、腾讯科技等）。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-kSwKjGgFo-CAZgw6i8-kOwR0T2jQi-mn3RMYHS76b"
+}

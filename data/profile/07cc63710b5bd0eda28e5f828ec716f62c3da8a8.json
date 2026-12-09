@@ -1,0 +1,225 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李佳琦",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李佳琦"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南夏邑县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lijiaqi@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "13516711543"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0807|动力工程及工程热物理"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "相变传热、电子器件散热、界面科学、微纳尺度传热"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.04-2022.07 美国UIUC 机械系 博士后"
+        ],
+        [
+          "2022.08-至今 南京理工大学 教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.09-2013.06 中国计量学院 热能与动力工程 学士"
+        ],
+        [
+          "2017.10-2018.12 美国UIUC 机械系 联培博士生"
+        ],
+        [
+          "2013.09-2019.03 浙江大学 工程热物理 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 国家“海外优青”基金获得者，2022"
+        ],
+        [
+          "2. 第十七届国际核热工水力会议最佳会议论文，2017"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "（1）Results in Engineering (SCI)、International Journal of Hydromechatronics (ESCI)、International Journal of Advanced Nuclear Reactor Design and Technology和《工程科学学报》（EI）等期刊青年编委；"
+        ],
+        [
+          "（2）Applied Sciences (SCI, IF=2.679)专刊“AI Applications in Industrial Technologies”以及Energies (SCI, IF=3.252)专刊“Magic in Multiphase Flow of Energy Systems”等专刊客座编辑；"
+        ],
+        [
+          "（3）第32届International Symposium on Transport Phenomena国际会议的分会场主席；"
+        ],
+        [
+          "（4）ASME Journal of Heat Transfer, ACS Nano, Langmuir, Corrosion Science, Physics of Fluids, Experimental Thermal and Fluid Science, International Journal of Thermal Sciences, Case Studies in Thermal Engineering, Journal of Thermal Science, The Innovation, SN Applied Sciences等多个期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金优秀青年基金（海外），2022年，主持"
+        ],
+        [
+          "2. 江苏省自然科学基金青年基金，2023，主持"
+        ],
+        [
+          "3. 国家自然科学基金青年基金， 2024，主持"
+        ],
+        [
+          "4. 南京理工大学科研启动经费，2023，主持"
+        ],
+        [
+          "5. 南京市留学人员科技创新项目，2023，主持"
+        ],
+        [
+          "6. 企事业单位委托项目，新型氟化液浸没冷却关键技术研究，2023，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "He, Wei, Wang, Zixuan, Li, Jiaqi*, Li, Qiang*. Investigation of heat transfer performance for through-silicon via embedded in micro pin fins in 3D integrated chips[J]. International Journal of Heat and Mass Transfer, 2023, 214: 124442."
+        ],
+        [
+          "Li, Jiaqi; Kang, Daniel; Fazle Rabbi, Kazi; Fu, Wuchen; Yan, Xiao; Fang, Xiaolong; Fan, Liwu; Miljkovic, Nenad*; Liquid film–induced critical heat flux enhancement on structured surfaces, Science Advances, 2021, 7(26): eabg4537. (JCR Q1, IF=14.98)"
+        ],
+        [
+          "Li, Jiaqi; Zhu, Gaohua; Kang, Daniel; Fu, Wuchen; Zhao, Yongyi; Miljkovic, Nenad*; Endoscopic Visualization of Contact Line Dynamics during Pool Boiling on Capillary-Activated Copper Microchannels, Advanced Functional Materials, 2021, 31(4): 0-2006249. (JCR Q1, IF=19.924)"
+        ],
+        [
+          "Li, Jiaqi; Fu, Wuchen; Zhang, Bohan; Zhu, Gaohua; Miljkovic, Nenad*; Ultrascalable Three-Tier Hierarchical Nanoengineered Surfaces for Optimized Boiling, ACS Nano, 2019, 13(12): 14080-14093. (JCR Q1, IF=18.027)"
+        ],
+        [
+          "Li, Jiaqi; Zhao, Yongyi; Ma, Jingcheng; Fu, Wuchen; Yan, Xiao; Rabbi, Kazi Fazle; Miljkovic, Nenad*; Superior Antidegeneration Hierarchical Nanoengineered Wicking Surfaces for Boiling Enhancement, Advanced Functional Materials, 2021, 31: 2108836. (JCR Q1, IF=19.924)"
+        ],
+        [
+          "Zhang, Jia-Yi; Fan, Li-Wu*; Li, Jia-Qi*; Jiang, Le-Yi; Yu, Zi-Tao; Mechanisms for enhanced transition boiling during quenching on a superhydrophilic surface as revealed by in situ characterization on the solid-liquid contact using electrochemical impedance technique, International Journal of Heat and Mass Transfer, 2020, 148: 0-119030. (JCR Q1, IF=5.431)"
+        ],
+        [
+          "Zhang, Jia-Yi; Fan, Li-Wu; Li, Jia-Qi*; Yu, Zi-Tao; Surface-roughness-boosted critical heat flux enhancement during quenching boiling on wicking surfaces, International Journal of Heat and Mass Transfer, 2020, 162: 0-120364. (JCR Q1, IF=5.431)"
+        ],
+        [
+          "Li, Jia-Qi; Zhang, Jia-Yi; Mou, Lin-Wei; Zhang, Yu-Hong; Fan, Li-Wu*; Enhanced transition al heat flux by wicking during transition boiling on microporous hydrophilic and superhydrophilic surfaces, International Journal of Heat and Mass Transfer, 2019, 141: 835-844. (JCR Q1, IF=5.431)"
+        ],
+        [
+          "Zhang, Jia-Yi; Li, Jia-Qi*; Jiang, Le-Yi; Fan, Li-Wu; Yu, Zi-Tao; Pool boiling heat transfer during quenching on a superhydrophilic surface in dilute aqueous saline solutions: Effects ofthe solution concentration and type of salts, International Journal of Heat and Mass Transfer, 2019, 138: 1117-1127. (JCR Q1, IF=5.431)"
+        ],
+        [
+          "Li, Jia-Qi*; Mou, Lin-Wei; Zhang, Jia-Yi; Zhang, Yu-Hong; Fan, Li-Wu*; Enhanced pool boiling heat transfer during quenching of water on superhydrophilic porous surfaces: Effects of the surface wickability, International Journal of Heat and Mass Transfer, 2018, 125: 494-505. (JCR Q1, IF=5.431)"
+        ],
+        [
+          "Li, Jia-Qi; Mou, Lin-Wei; Zhang, Yu-Hong; Yang, Zhong-Shu; Hou, Mu-Han; Fan, Li-Wu*; Yu, Zi-Tao; An experimental study of the accelerated quenching rate and enhanced pool boiling heat transfer on rodlets with a superhydrophilic surface in subcooled water, Experimental Thermal and Fluid Science, 2018, 92: 103-112. (JCR Q2, IF=3.37)"
+        ],
+        [
+          "Li, Jia-Qi; Mou, Lin-Wei; Zhang, Yu-Hong; Yu, Jie-Qing; Fan, Li-Wu*; Yu, Zi-Tao; Pool boiling heat transfer and quench front velocity during quenching of a rodlet in subcooled water: Effects of the degree of subcooling, Experimental Heat Transfer, 2018, 31(2): 148-160. (JCR Q2, IF=3.272)"
+        ],
+        [
+          "Fan, Li-Wu *; Li, Jia-Qi; Zhang, Liang; Yu, Zi-Tao; Cen, Ke-Fa; Pool boiling heat transfer during quenching in carbon nanotube (CNT)-based aqueous nanofluids: Effects of length and diameter of the CNTs, Applied Thermal Engineering, 2017, 122: 555-565 (JCR Q1, IF=6.465)."
+        ],
+        [
+          "Fan, Li-Wu*; Li, Jia-Qi; Zhang, Liang; Yu, Zi-Tao; Cen, Ke-Fa; Pool boiling heat transfer on a nanoscale roughness-enhanced superhydrophilic surface for accelerated quenching in water, Applied Thermal Engineering, 2016, 109: 630-639 (JCR Q1, IF=6.465)."
+        ],
+        [
+          "Fan, Li-Wu*; Li, Jia-Qi; Su, You-You; Wang, Huan-Li; Ji, Ting; Yu, Zi-Tao; Subcooled pool film boiling heat transfer from spheres with superhydrophobic surfaces: An experimental study, Journal of Heat Transfer, Transactions of the ASME, 2016, 138, 021503 (JCR Q3, IF=1.855)."
+        ],
+        [
+          "Fan, Li-Wu*; Li, Jia-Qi; Li, Dan-Yang; Zhang, Liang; Yu, Zi-Tao; Cen, Ke-Fa; The effect of concentration on transient pool boiling heat transfer of graphene-based aqueous nanofluids, International Journal of Thermal Sciences, 2015, 91, 83-95 (JCR Q1, IF=4.779)."
+        ],
+        [
+          "Fan, Li-Wu*; Li, Jia-Qi; Li, Dan-Yang; Zhang, Liang; Yu, Zi-Tao; Regulated transient pool boiling of water during quenching on nanostructured surfaces with modified wettability from superhydrophilic to superhydrophobic, International Journal of Heat and Mass Transfer, 2014, 76, 81-89 (JCR Q1, IF=5.431)."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMEseVagLZJJYmmDFYr6ah-qXSzz7Gc3vYZsXyKKX-dj"
+}

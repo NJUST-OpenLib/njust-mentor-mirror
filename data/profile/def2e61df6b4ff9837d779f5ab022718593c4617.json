@@ -1,0 +1,240 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "王国平",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王国平"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山西"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "院长"
+        },
+        {
+          "label": "Email",
+          "value": "wgp1976@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84314990"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业",
+          "value": "082602|兵器发射理论与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "武器系统动力学控制与优化设计；武器系统性能评估与测试技术；武器系统发射控制技术"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "多体系统动力学理论与仿真，复杂系统动力学优化设计，复杂装备系统振动控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2004.7-2008.3，南京理工大学，讲师"
+        ],
+        [
+          "2006.7-2010.3，南京理工大学，博士后"
+        ],
+        [
+          "2008.4-2014.3，南京理工大学，副研究员"
+        ],
+        [
+          "2013.4-至今，南京理工大学，博士生导师"
+        ],
+        [
+          "2014.4-至今，南京理工大学，研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2004年博士毕业于南京理工大学"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《力学进展》等期刊编委"
+        ],
+        [
+          "装发某专业组成员和某专业组秘书组组长"
+        ],
+        [
+          "中国兵工学会发射动力学专委会总干事"
+        ],
+        [
+          "中国兵工学会理事"
+        ],
+        [
+          "江苏省力学学会常务理事"
+        ],
+        [
+          "江苏省青年科技工作者协会理事"
+        ],
+        [
+          "江苏省青科协制造与工程科学专委会主任"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表论文170余篇，SCI收录53篇、EI收录120篇"
+        ],
+        [
+          "[1] Miao Yunfei, Wang Guoping*, Rui Xiaoting, Tu Tianxiong. An Innovative Bayesian Sequential Censored Sampling Inspection Method and Application to Test Design. Applied Mathematical Modelling, 2019, 76: 867-882. (SCI: 000487564600046, EI: 20193007221110)"
+        ],
+        [
+          "[2] Miao Yunfei, Wang Guoping*, Rui Xiaoting. Simulation and adaptive control of back propagation neural network proportional-integral-derivative for special launcher using new version of transfer matrix method for multibody systems. Journal of Vibration and Control, 2019, Online (SCI: 000499537600001)"
+        ],
+        [
+          "[3] Rui Xue, Dieter Bestle, Wang Guoping, et al. A New Version of the Riccati Transfer Matrix Method for Multibody Systems Consisting of Chain and Branch Bodies. Multibody System Dynamics, 2019, Online (SCI: 000494211600002, EI: 20194507637927)"
+        ],
+        [
+          "[4] Xue Rui, Guoping Wang*, Bin He. Differential Quadrature Discrete Time Transfer Matrix Method for Vibration Mechanics. Advances in Mechanical Engineering, 2019, 11(5): 1-14. (SCI:000481676700001)"
+        ],
+        [
+          "[5] Miao Yunfei, Wang Guoping*, Rui Xiaoting, Tu Tianxiong. Study on Test Dynamics Method of Non-Full Loading Firing for Multiple Launch Rocket System. Mechanical Systems and Signal Processing, 2019, 122: 463-479(SCI: 000457948600024, EI : 20185306322152)"
+        ],
+        [
+          "[6] Ma Zhenzheng, Wang Guoping*, Rui Xiaoting, Yang Fufeng, Wang Yan. Temperature compensation of PVDF stress sensor and its application in the test of gun propellant charge compression stress. Smart Materials and Structures, 2019, 28(2): 025018 (SCI: 000455999700003, EI: 20191006613689)"
+        ],
+        [
+          "[7] Lili Fan, Guoping Wang*, Wenju Wang*, Huanglei Lu, Fufeng Yang and Xiaoting Rui. Size effect of carbon black on the structure and mechanical properties of magnetorheological elastomers. Journal of Materials Science, 2019, 54(2): 1326-1340(SCI: 000448833200027, EI: 20183805846606)"
+        ],
+        [
+          "[8] Tianxiong Tu, Guoping Wang*, Xiaoting Rui, et al. Direct differentiation method for sensitivity analysis basedon transfer matrix method for multibody systems. International Journal for Numerical Methods in Engineering, 2018, 115: 1601-1622(SCI: 000442848600004, EI: 20183205654633)"
+        ],
+        [
+          "[9] Lu Sun, GuopingWang*, Xiaoting Rui, et al. Study on automatic deduction method of overall transfer equation for tree systems as well as closed-loop-andbranch-mixed systems. Advances in Mechanical Engineering, 2018, 10(7): 1-17 (SCI: 000444574900001)"
+        ],
+        [
+          "[10] Lili Fan, Guoping Wang*, Wenju Wang*, Guanxin Shi, Fufeng Yang and Xiaoting Rui. Investigations on the properties of NH4HCO3 filled natural rubber based magnetorheological elastomers (MREs). Materials Research Express, 2018, 5(4): 045307 (SCI: 000429941100001)"
+        ],
+        [
+          "[11] Guoping Wang*, Xiaoting Rui, Wenbing Tang. Active Vibration Control Design Method Based on Transfer Matrix Method for Multibody System. Journal of Engineering Mechanics, 2017, 143(6): 06017004-1-9(SCI: 000399665900017, EI: 20171603585275)"
+        ],
+        [
+          "[12] Xue Rui, GuopingWang*, Jianshu Zhang, et al. Study on automatic deduction method of overall transfer equation for branch multibody system. Advances in Mechanical Engineering, 2016, 8(6): 1-16(SCI: 000379787100038)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "获授权发明专利78项，制定国家军用标准和兵器行业标准23部"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "开设中英文研究生课程2门"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导和毕业博士研究生12名、硕士研究生18名"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEBqMYfRR-YHjCdz9feawrz7eYs-x-5QIPl0aXutU9-d"
+}

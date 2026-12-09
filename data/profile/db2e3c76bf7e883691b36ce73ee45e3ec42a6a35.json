@@ -1,0 +1,181 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "王慧慧",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王慧慧"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年1月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "huihuiwang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "大数据分析，图学习，联邦学习及应用：图像分析、推荐系统、异常检测、时序预测"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023.06-至今，南京理工大学, 计算机科学与工程学院, 副教授"
+        ],
+        [
+          "2017.09-2023.06，南京理工大学, 计算机科学与工程学院, 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2007.09–2011.06, 南京理工大学, 计算机科学与技术学院, 本科学士"
+        ],
+        [
+          "2011.09–2017.06, 南京大学, 计算机科学与技术系, 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2018年，江苏省“双创博士”"
+        ],
+        [
+          "2017年，南京大学优秀毕业生"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金青年科学基金项目，基于交替方向乘子法的分布式优化算法研究，在研，主持\n国家自然科学基金面上项目，低质量标注下的稳健学习算法关键技术研究，在研，参加"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "(1) Huihui Wang, Gao Yang, Yinghuan Shi, Ruili Wang. Group-Based Alternating Direction Method of Multipliers for Distributed Linear Classification. IEEE Transactions on Cybernetics.47(11): 3568~3582,2017."
+        ],
+        [
+          "(2) Huihui Wang, Shunmei Meng, Jinbiao Yu, Jing Zhang. Fast Classification Algorithms via Distributed Accelerated Alternating Direction Method of Multipliers, 2019 IEEE 19th International Conference on Data Mining. 1354-1359,2019."
+        ],
+        [
+          "(3) Huihui Wang, Mingfei Xiao, Changsheng Wu, Jing Zhang. Distributed classification for imbalanced big data in distributed environments, Wireless Networks, 2021"
+        ],
+        [
+          "(4) Huihui Wang, Yang Gao, Yinghuan Shi, Hao Wang. A Fast Distributed Classification Algorithm for Large-scale Imbalanced Data, 2016 IEEE 16th International Conference on Data Mining. 1251-1256, 2016."
+        ],
+        [
+          "(5) Huihui Wang, Yinghuan Shi, Xingguo Chen, Yang Gao. Cost-Sensitive Alternating Direction Method of Multipliers for Large-Scale Classification. The 18th International Conference on Intelligent Data Engineering and Automated Learning. 315-325, 2017."
+        ],
+        [
+          "(6) Huihui Wang, Xingguo Chen. A Fast Alternating Direction Method of Multipliers Algorithm for Big Data Applications. IEEE Access 8: 20607-20615,2020."
+        ],
+        [
+          "(7) Huihui Wang, Xinwen Li, Xingguo Chen, Lianyong Qi, Xiaolong Xu. Distributed Stochastic Alternating Direction Method of Multipliers for Big Data Classification. The 9th EAI International Conference on Cloud Computing, 2019."
+        ],
+        [
+          "(8) Jing Zhang, Huihui Wang, Shunmei Meng and Victor S.Sheng. Interactive Learning with Proactive Cognition Enhancement for Crowd Workers. The Thirty-Third AAAI Conference on Artificial Intelligence. 2019."
+        ],
+        [
+          "(9) Yanfang Liu, Dongyi Ye, Wenbin Li, Huihui Wang, Yang Gao. Robust neighborhood embedding for unsupervised feature selection. Knowledge-Based Systems. 193: 105462,2020."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生《机器学习》"
+        ],
+        [
+          "硕士生《机器学习》"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "高维信息智能感知与系统教育部重点实验室"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJIYUBGUQJbAVkdDHRIXdu61Jypc4gTDbH!6Ftku5Z0t"
+}

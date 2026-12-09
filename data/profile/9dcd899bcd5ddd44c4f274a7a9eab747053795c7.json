@@ -1,0 +1,368 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "黄鸣",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "黄鸣"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖北武汉市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "huangming@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要从事先进金属结构材料的成分设计和微观结构调控，包括高熵金属间化合物、高温合金、晶界工程和透射电子显微学等"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "1. 2015/7-2019/5，南京理工大学，材料科学与工程学院，讲师"
+        ],
+        [
+          "2. 2019/5至今，南京理工大学，材料科学与工程学院，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1. 2010/9–2015/7， 清华大学， 材料科学与工程， 博士， 导师：朱静"
+        ],
+        [
+          "2. 2006/9–2010/7， 清华大学， 材料科学与工程， 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省“双创博士” 2016年；"
+        ],
+        [
+          "国家线上线下混合式一流课程 2020年；"
+        ],
+        [
+          "江苏高校省级优秀基层教学组织 2022年；"
+        ],
+        [
+          "江苏省线下一流课程 2021年；"
+        ],
+        [
+          "江苏省高校本科课程思政示范课程 2021年；"
+        ],
+        [
+          "南京理工大学青年教师讲课竞赛三等奖 2017年；"
+        ],
+        [
+          "南京理工大学教师教学竞赛一等奖 2024年。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任《材料工程》《航空材料学报》青年编委；"
+        ],
+        [
+          "长期担任Acta Materialia, Scripta Materialia, JMST，MSEA等期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 纯铜晶界工程中的晶界特征分布优化机制研究 国家自然科学基金青年基金项目 2018-2020 主持；"
+        ],
+        [
+          "2. xxxxxxxx传感器技术 国防科技创新特区H863计划 2018-2020 参与；"
+        ],
+        [
+          "3. 基于退火孪晶晶界工程中晶界特征分布演化及其微观机制研究 江苏省自然科学基金青年基金项目 2017-2020 主持；"
+        ],
+        [
+          "4. 弛豫铁电单晶多尺度极性结构及其协同效应研究 国家自然科学基金面上项目 2018-2022 参与；"
+        ],
+        [
+          "5. 基于非晶合金脱合金纳米多孔构建复合型电极材料及其性能研究 国家自然科学基金面上项目 2017-2019 参与；"
+        ],
+        [
+          "6. 高速载流铜轨表面激光熔覆钨铜合金涂层的多尺度颗粒协同致密化原理及失效机制研究 江苏省自然科学基金面上项目 2024-2027 参与；"
+        ],
+        [
+          "7. 高强紧固件用钢的氢脆敏感性与晶界结构相关性及调控 校自主科研专项 2022-2025 主持；"
+        ],
+        [
+          "8. 抗冲击钛合金变形机制FIB处理表征测试 横向课题 2023-2025 主持；"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1]. Ming Huang, Zhiyin Cheng, Jichun Xiong, Jiarong Li, Jianqiao Hu, Zhanli Liu, Jing Zhu, Coupling between Re segregation and γ/γ′ interfacial dislocations during high-temperature, low-stress creep of a nickel-based single-crystal superalloy, Acta Materialia, 2014, 76: 294-305."
+        ],
+        [
+          "[2]. Ming Huang, Longchao Zhuo, Zhanli Liu, Xiaogang Lu, Zhenxue Shi, Jiarong Li, Jing Zhu, misorientation related microstructure at the grain boundary in a nickel-based single crystal superalloy, Materials Science and Engineering: A, 2015, 640: 394-401."
+        ],
+        [
+          "[3]. Ming Huang, Longchao Zhuo, Jichun Xiong, Jiarong Li, Jing Zhu, Core structure of a<100> superdislocations in a single crystal superalloy during high-temperature and low-stress creep, Philosophical Magazine Letters, 2015, 95(10): 496-503."
+        ],
+        [
+          "[4]. Longchao Zhuo, Ming Huang, Jichun Xiong, Jiarong Li, Jing Zhu, Sub-solvus Cellular Recrystallization and P Phase Formation in a Single-Crystal Superalloy Containing Re, Acta Metallurgical Sinica, 2015, 28(1): 72-76."
+        ],
+        [
+          "[5]. Longchao Zhuo, Ming Huang, Feng Wang, Jichun Xiong, Jiarong Li, Jing Zhu, Kinetics of cellular discontinuous precipitation in a Re-containing single crystal superalloy, Materials Letters, 139: 232-236."
+        ],
+        [
+          "[6]. Longchao Zhuo, Ming Huang, Feng Wang, Jichun Xiong, Jiarong Li, Jing Zhu, The effect of elemental vaporization and redistribution during sub-solvus recrystallization of a single crystal superalloy, Materials Letters, 143: 305-308."
+        ],
+        [
+          "[7]. Ming Huang, Jing Zhu, An overview of rhenium effect in single-crystal superalloys, Rare Metals, 2016, 35(2): 127-139."
+        ],
+        [
+          "[8]. Ming Huang，Jing Zhu, Study of the γ/γ′ interfacial structure during the primary creep stage of high-temperature and low-stress creep in a Re doping nickel-based single crystal superalloy (in Chinese), Scientia Sinica Technologica, 2016, 45: 54-60."
+        ],
+        [
+          "[9]. Yuling Tang, Ming Huang, Jichun Xiong, Jiarong Li, Jing Zhu, Evolution of superdislocation structures during tertiary creep of a nickel-based single-crystal superalloy at high temperature and low stress. Acta Materialia, 2017, 126, 336-345."
+        ],
+        [
+          "[10]. Xiaoyan Wang, Kentaro Kurosawa, Ming Huang, Xianke Lu, Dao Zhang, Hiroyuki Kokawa, Yinbiao Yan, Sen Yang, Control of precipitation behavior of Hastelloy-X through grain boundary engineering. Materials Science and Technology, 2017, 33(17), 2078-2085."
+        ],
+        [
+          "[11]. Ming Huang, Xinye Yang, Weiwei Liu, Jiarong Li, Sen Yang, Yuan Qin, Precipitation characteristics of a nickel-based single-crystal superalloy after long-term thermal exposure, International Journal of Materials Research, 2018, 109(9): 811-818."
+        ],
+        [
+          "[12]. Ming Huang, Xinye Yang, Fan Jiang, Dielectric and luminescent properties of Sm3+ doped Ba(Zn1/3Nb2/3)O3 ceramics with perovskite structure. Materials Research Express, 2018, 5: 066301."
+        ],
+        [
+          "[13]. Ming Huang, Xinye Yang, Jichun Xiong, Jiarong Li, Sen Yang, Yuan Qin, Interactions between interfacial dislocations and γ/γ′ interface during high temperature – low stress creep in nickel-based single crystal superalloy, Philosophical Magazine Letters, 2018, 98(9): 392-399."
+        ],
+        [
+          "[14]. Dao Zhang, Yuan Qin, Wen Feng, Ming Huang, Xiaoyan Wang, Sen Yang, Microstructural evolution of the amorphous layers on Mg-Zn-Ca alloy during laser remelting process, Surface and Coatings Technology, 2019, 363: 87-94."
+        ],
+        [
+          "[15]. Guoqing Wu, Ziyun Chen, Ming Huang*, Yuan Qin, Alimjan Ablat, Hanlu Jiang, Sen Yang, Evolution of grain boundary character distribution in pure copper during low-strain thermomechanical processing, Materials Science Forum, 2019, 944:229-236."
+        ],
+        [
+          "[16]. Kunpeng Zhao, Ziyun Chen, Yuan Qin, Xinye Yang, Ming Huang*, Sen Yang, Optimization of the grain boundary character distribution of pure copper by low-strain thermomechanical processing, International Journal of Materials research, 2020, 111(8): 668-675."
+        ],
+        [
+          "[17] Xinye Yang, Yunfei Xue, Sen Yang, Ming Huang*, Enhancing the hydrogen embrittlement resistance of 304 steel by grain boundary engineering[J]. International Journal of Materials Research, 2020, 111(12): 995-1001."
+        ],
+        [
+          "[18] Xiran, Zheng Hu, Ming Huang, Yuxin Zaho, Jianqiang Qu, Shi Hu, Au nanowires with high aspect ratio and atomic shell of Pt-Ru alloy for enhanced methanol oxidation reaction[J]. Chinese Chemical Letters, 2020."
+        ],
+        [
+          "[19] Yajing An, Hamza Ijza, Ming Huang, Jianqiang Qu, Shi Hu, One-Pot Synthesis of Dealloyed AuNi Nanodendrite as a Bifunctional Electrocatalyst for Oxygen Reduction and Borohydride Oxidation Reaction[J]. Advanced Functional Materials, 2017, 27(23): 1700260."
+        ],
+        [
+          "[20] Xiaowei Wu, Feng Chen, Ming Huang, Zhenhua Dan, Fengxiang Qin, Ni-decorated ZrAlCo-O nanotube arrays with ultrahigh sensitivity for non-enzymatic glucose sensing[J]. Electrochimica Acta, 2019, 311: 201-210."
+        ],
+        [
+          "[21] Yang Wang, Xinrong Wen, Yanmin Jia, Ming Huang, Feifei Wang, Xuehui Zhang, Yunyang Bai, Guoliang Yuan, Yaojin Wang, Piezo-catalysis for nondestructive tooth whitening[J]. Nature communications, 2020, 11(1): 1-11."
+        ],
+        [
+          "[22] Tianle Zhou, Jinwen Wang, Ming Huang, Rong An, Huaping Tan, Hao Wei, Zhengdong Chen, Xin Wang, Xiaoheng Liu, Feng Wang, Jianying He, Breathable Nanowood Biofilms as Guiding Layer for Green On‐Skin Electronics[J]. Small, 2019, 15(31): 1901079."
+        ],
+        [
+          "[23] Yongsheng Li, Shujing Shi, Lihui Zhu, Zhilong Yan, Ming Huang, Shahid Maqbool, Continuum Separation of Nanoscale Phase in Thermal Aging Fe-Cr Alloys: Phase-Field Simulation and Experiment [J]. JOM, 2019, 71(5): 1803-1812."
+        ],
+        [
+          "[24] Yang X, Wang X, Huang M, et al. Synthesis and characterization of CaTiO3-(Sm, Nd) AlO3 microwave ceramics via sol–gel method[J]. Journal of sol-gel science and technology, 2014, 69(1): 61-66."
+        ],
+        [
+          "[25] Thanhung Nguyen, Ming Huang, Hongjun Li, Vannghia Tran, Sen Yang, Microstructure and tensile properties of duplex phase Al0.25FeMnNiCrCu0.5 high entropy alloy fabricated by laser melting deposition [J]. Journal of Alloys and Compounds, 2021, 871: 159521."
+        ],
+        [
+          "[26] Shi Shujing, Liu Chengwei, Li Yongsheng, Shahid Maqbool, Xiaoyuan Zhang, Ming Huang. Coarsening kinetics of γ′ phase in isothermal aged high Al content Ni–17 at.% Al alloy[J]. Materials Chemistry and Physics, 2021: 124902."
+        ],
+        [
+          "[27] Jie Jiang, Xiangjun Meng, Ling Li, Shun Guo, Ming Huang, Ji Zhang, Jing Wang, Xihong Hao, Heguo Zhu, Shan-Tao Zhang, Ultrahigh energy storage density in lead-free relaxor antiferroelectric ceramics via domain engineering, Energy Storage Materials, 2021, 43: 383-390"
+        ],
+        [
+          "[28] Thanhun Nguyen, Ming Huang, Hongjun Li, Lin Hong, Sen Yang, Effect of Al content on microstructure and mechanical properties of as-cast AlxFeMnNiCrCu0.5 high-entropy alloys. Materials Sicence and Engineering A, 2021, 832: 142495."
+        ],
+        [
+          "[29] Xinye Yang, Peng Wang, Ming Huang*, Grain boundary evolution during low-strain grain boundary engineering achieved by strain-induced boundary migration in pure copper. Materials Science and Engineering A, 2022, 833: 142532."
+        ],
+        [
+          "[30] Yaodong Xuanyuan, Hongjun Li, Ming Huang, Yinbiao Yan, Sen Yang. Tuning the microstructure and mechanical properties of TiAl-based alloy through grain boundary engineering[J]. Journal of Materials Research and Technology, 2022, 18: 5370-5379."
+        ],
+        [
+          "[31] Shiyu Xu, Lin Hong, Yuan Qin, Sen Yang, Ming Huang*, Effects of Fe on L12 phase precipitation and mechanical properties in Al0.3CrFeCoNi high-entropy alloy. Materials Science and Engineering A, 2022, 857:144094."
+        ],
+        [
+          "[32] Thanhun Nguyen, Xuannam Ly, Ming Huang, Yuan Qin, Sen Yang, Fabrication and Characterization of AlxFeMnNiCrCu0.5(x = 0.0; 0.5; 1.0) High-Entropy Alloy Coatings by Laser Cladding, Journal of Thermal Spray Technology, 2022, 31: 980-990."
+        ],
+        [
+          "[33] Yuan Qin, Baiyi Wu, Guangyuan Wang, Pengfei Song, Daniel J Förster, Ming Huang*, Sen Yang, Light Absorption of W-Cu Powders in Laser Powder Bed Fusion, Optics & Laser Technology, 2023, 162: 109243."
+        ],
+        [
+          "[34] Xiaoling Zhang, Ming Huang, Hongjun Li, Jiaxin Chen, Pengfei Xu, Biao Xu, Yifeng Wang, Guodong Tang, Sen Yang, Ultralow lattice thermal conductivity and improved thermoelectric performance in a Hf-free half-Heusler compound modulated by entropy engineering, Journal of Materials Chemistry A, 2023, 11: 8150-8161."
+        ],
+        [
+          "[35] Xiaoling Zhang, Hongjun Li, Pengfei Xu, Ming Huang, Biao Xu, Yifeng Wang, Guodong Tang, Sen Yang, Investigations of microstructures and thermoelectric properties of TiNiSn half-Heusler compounds with micro- and nano-scale copper additions, Journal of Alloys and Compounds, 2023, 967: 171728."
+        ],
+        [
+          "[36] Shiyu Xu, Lin Hong, Siyi Wu, Yuan Qin, Sen Yang, Ming Huang*, Effect of transition-metals (Fe, Co and Ni) on the L12-phase strengthening in the Al0.3CrFeCoNi high-entropy alloy, Intermetallics, 2024, 166:1082206."
+        ],
+        [
+          "[37] Kangpeng Jin, Zhiya Yang, Liangwei Fu, Yue Lou, Pengfei Xu, Ming Huang, Zhan Shi, Biao Xu, All-Inorganic Halide Perovskites Boost High-Ranged Figure-of-Merit in Bi0.4Sb1.6Te3 for Thermoelectric Cooling and Low-Grade Heat Recovery, ACS Nano, 2024, 18(21): 13924–13938."
+        ],
+        [
+          "[38] Pengfei Xu, Kangpeng Jin, Yuan Yu, Ming Huang, Zhenhua Yan, Xiang Li, Xiao Gao, Liangwei Fu, Biao Xu, High-Performance Bi2Te3-Based Thermoelectrics Enabled by ≈1 nm Metal Chalcogenide Clusters with Size-Dependent Electron and Phonon Structures, Advanced Functional Materials, 2024, 2401240."
+        ],
+        [
+          "[39] Ming Huang, Siyi Wu, Shiyu Xu, Qiangqiang Cheng, Lin Hong, Yuan Qin, Sen Yang, Design of L12-type high-entropy intermetallic compounds from L12-strengthened high-entropy alloys, Journal of Alloys and Compounds, 2025, 1010: 177606."
+        ],
+        [
+          "[40] Fanshi Wu, Yifan Shi, Xiaoqing Huang, Zhengchong Chen, Hongjun Zhang, Xiyang Wang, Ming Huang, Liangwei Fu, Yue Lou, Biao Xu, Unconventional Solvent-Doping-Induced Ultrahigh Carrier Mobility Leads to Excellent Thermoelectric Performance in Eco-Friendly Bi2S3 and SnS, Advanced Energy Materials, 2025, 2405859. 共通"
+        ],
+        [
+          "[41] Ming Huang, Qiangqiang Cheng, Siyu Xu, Lin Hong, Yuan Qin, Sen Yang, Tailoring the microstructure and mechanical properties of L12-type Cr-Fe-Co-Ni-Al-Ti high-entropy intermetallic compounds via B-site elements, Materials Science and Engineering A, 2025, 943: 148754."
+        ],
+        [
+          "[42] Qing Wang, Shiyu Xu, Wenwei Huang, Qiangqiang Cheng, Siyi Wu, Yuan Qin, Ming Huang, Strengthening and ductilization effect of boron in L12-type high-entropy intermetallic compounds, Intermetallics, 2025, 186: 108939."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "材料科学研究与测试方法 第4版 东南大学出版社 2019"
+        ],
+        [
+          "材料科学研究与测试方法 第5版 东南大学出版社 2023"
+        ],
+        [
+          "材料电子及中子分析技术 电子工业出版社 2022"
+        ],
+        [
+          "金属热处理原理与工艺 机械工业出版社 2025"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1]蒋鹏炜, 秦渊, 黄鸣, 杨森. 一种阵列微孔的激光空泡清洗装置. 申请号：201711468469.8."
+        ],
+        [
+          "[2]杨森, 候亚庆, 冯文, 王小艳, 陈子蕴, 黄鸣. 低晶间腐蚀倾向的Fe-Ni-Cr基奥氏体合金的制备方法. 申请号: 201710028912.3"
+        ],
+        [
+          "[3]杨森，薛云飞，黄鸣，秦渊，陈子蕴，冯文，张大山. 一种改善304 奥氏体不锈钢抗氢脆性能的方法. 申请号：201811444909.0"
+        ],
+        [
+          "[4]杨森，陈子蕴，黄鸣.一种提高工业纯铜耐腐蚀性能的方法. 申请号：201910174518.X"
+        ],
+        [
+          "[5]秦渊 孙潇宇，杨森，黄鸣.一种高强铝合金的纳米颗粒增强激光填粉焊接方法. ZL202210214896.8"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担材料研究方法、纳米材料基础实验、材料X射线分析技术、电子显微分析技术、材料现代分析测试技术等本科生和研究生课程"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导多名本科生参加材料分析大赛获一等奖、二等奖、三等奖多项；"
+        ],
+        [
+          "指导21级硕士生许诗雨获南理工校优秀硕士论文。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KE-kSwKjGgFoYjdRo2Orn6gmxQxpIMkozbuvxgwd1DMR"
+}

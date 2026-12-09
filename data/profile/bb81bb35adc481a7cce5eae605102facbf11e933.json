@@ -1,0 +1,229 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "张杨",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张杨"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yzhangcv2013 AT 163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向包括： 1. 人脸图像超分辨率：真实应用场景中的人脸图像超分辨率重建。目前着重研究复杂光照、极端姿态、面部遮挡等因素影响下的人脸细节恢复与身份保持重建技术。 2. 低质量人脸视频重建：监控视频中的低质量人脸重建与三维建模。目前着重研究人脸三维重建、人脸视频超分辨率等技术，提升复杂环境下人脸视频重建的视觉质量与时空一致性。 3. 人脸识别与稳健表征：复杂环境下的人脸识别与身份表征。目前着重研究人脸稳健表征与特征提取、步态识别等技术。 长期从事监控人脸图像/视频超分辨率技术研究，每年招收学术/专业硕士生1~2名/年，欢迎本科生加入本科毕设/科研训练课题。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.8 - 至今，南京理工大学，计算机科学与工程学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2017.3 - 至 2021.8, 东南大学, 控制科学与工程, 博士"
+        ],
+        [
+          "2018.8 - 至 2020.7, 悉尼科技大学, 人工智能中心, 访问学生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2022年度中国人工智能学会“优秀博士学位论文提名”奖"
+        ],
+        [
+          "2022年江苏省“双创博士”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "承担 IEEE Transactions on Pattern Analysis and Machine Intelligence，IEEE Transactions on Image Processing，IEEE Transactions on Emerging Topics in Computational Intelligence，IEEE Transactions on Artificial Intelligence，Knowledge-Based Systems，ACML，ICDIP，ICLR，AISTATS，ICML 等国内外学术期刊会议审稿人。"
+        ],
+        [
+          "IEEE member, ACM member, 中国图形图像学会会员。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金青年项目，基于UV映射的人脸视频时序一致超分辨率重建方法研究，2025-2027，主持，在研；"
+        ],
+        [
+          "2. 江苏省自然科学基金青年项目，面向遮挡条件下的人脸图像身份保持超分辨率方法研究，2023-2026，主持，在研；"
+        ],
+        [
+          "3. 中国博士后科学基金项目，局部遮挡人脸图像身份保持超分辨率方法研究，2022-2024，主持，结题；"
+        ],
+        [
+          "4. 国家自然科学基金面上项目，基于成像机理建模的高光谱域自适应分类方法研究，2026-2029，参与，在研；"
+        ],
+        [
+          "5. 国家自然科学基金面上项目，交通监控环境下面向驾驶员辨识的人脸识别关键技术研究，2019-2022，项目骨干，结题；"
+        ],
+        [
+          "6. 国家自然科学基金青年项目，大光照变化单样本人脸类内变化建模研究，2019-2021，项目骨干，结题。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "已经发表/录用的论文："
+        ],
+        [
+          "[1] Y. Zhang, J. Li, D.Y. Li, H.J. Ren. Face Video Super-resolution via Learning Fine 3D-rendered Textures. Under Review, ACM Transactions on Multimedia Computing Communications and Applications, 2026."
+        ],
+        [
+          "[2] Y. Zhang, P.H. Lv, H.J. Ren, Y.G. Lin. Vehicle and Driver Detection in Real-World Traffic Scenarios with an Improved YOLO Model. Eighteenth International Conference on Digital Image Processing, 2026."
+        ],
+        [
+          "[3] Y. Zhang, Y.Q. Xu, Z.D. Zhang, D.Y. Li. Unaligned Face Hallucination with Hierarchical Structure-Aware Spatial Transforming Network. Expert Systems with Applications, 2026, 317: 131923."
+        ],
+        [
+          "[4] Y. Zhang, Y.Q. Xu, Z.D. Zhang, C.H. Hu. Adaptive Multiscale Illumination-Invariant Feature Representation for Undersampled Face Recognition. Signal, Image and Video Processing, 2025, 19 (1133): 1-17."
+        ],
+        [
+          "[5] D.Y. Li, Y. Zhang, Y. Liu. Lightweight Efficient Rate-Adaptive Network for Compression-Aware Image Rescaling. IEEE Signal Processing Letters, 2025, 32: 691-695."
+        ],
+        [
+          "[6] Y. Zhang, Y.Q. Xu, D.S. Zheng, Z.D. Zhang. Deep attentive generative adversarial network for photo-realistic image de-quantization. Sixteenth International Conference on Digital Image Processing, 2024, 13274: 348-356."
+        ],
+        [
+          "[7] Y. Zhang, X. Yu, X.B. Lu, P. Liu. Pro-UIGAN: Progressive face hallucination from occluded thumbnails. IEEE Transactions on Image Processing, 2022, 31: 3236-3250."
+        ],
+        [
+          "[8] Y. Zhang, I. Tsang, J. Li, et al. Face Hallucination With Finishing Touches. IEEE Transactions on Image Processing, 2021, 30: 1728-1743."
+        ],
+        [
+          "[9] C.H. Hu, J. Yu, F. Wu, Y. Zhang, et al. Face Illumination Recovery for the Deep Learning Feature under Severe Illumination Variations. Pattern Recognition, 2021, 111:107724."
+        ],
+        [
+          "[10] Y. Zhang, I. Tsang, Y.W. Luo, et al. Copy and Paste GAN: Face Hallucination from Shaded Thumbnails. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2020."
+        ],
+        [
+          "[11] Y. Zhang, C.H. Hu, X.B. Lu. IL-GAN: Illumination-Invariant Representation Learning for Single Sample Face Recognition. Journal of Visual Communication and Image Representation, 2019, 59(2): 501-513."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请和授权的发明专利："
+        ],
+        [
+          "1.基于多级监督注意机制超分网络和随机擦除数据增强的遮挡人脸图像超分辨率方法，2026."
+        ],
+        [
+          "2.基于分层结构感知空间转换网络的非对齐人脸图像超分辨率方法，2026."
+        ],
+        [
+          "3.基于退化引导和Mamba增强的深度图超分辨率重建方法，2026."
+        ],
+        [
+          "4.一种基于类别层级语义建模的遥感细粒度目标检测方法，2026."
+        ],
+        [
+          "5.基于面部结构先验融合网络的人脸图像超分辨率方法，2024."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担本科生专业基础课程：《计算机组成原理》（2023-2026）、《操作系统》(2024-2026）、《人工智能导论》(2026）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "协助指导博士研究生若干名，指导硕士研究生1名，承担本科毕业设计10项、科研训练2项。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJSGyvaV2tfTqRttMHph3WvUi0AvshPX1jeVXKeIsfRN"
+}

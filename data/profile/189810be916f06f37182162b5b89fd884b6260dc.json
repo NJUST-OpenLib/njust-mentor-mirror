@@ -1,0 +1,295 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "朱越",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "朱越"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "扬州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zhuyue@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://scholar.google.com/citations?hl=en&user=AcAuyawAAAAJ"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "申请人与课题组成员长期从事光学相干层析成像的研究工作，在生物组织散射模型、光学相干层析成像、光谱信息获取等方面具有不间断的研究生命力。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.7-至今 南京理工大学 副教授"
+        ],
+        [
+          "2022.5-2024.5 日本筑波大学 计算光学研究组 访问学者/JSPS Fellow"
+        ],
+        [
+          "2018.3-2021.7 南京理工大学 讲师"
+        ],
+        [
+          "2017.7-2018.3 美国斯坦福大学 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2016.8 - 2017.7 斯坦福大学 联合培养博士生 导师 Audrey Bowden"
+        ],
+        [
+          "2012.9 - 2017.11 南京理工大学 电光学院 光学工程 工科博士 导师 高万荣"
+        ],
+        [
+          "2008.9 - 2012.6 南京理工大学 电光学院 光电信息工程 工科学士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "(1) JSPS International Fellow (P23365), Spatiotemporal sub-resolution 4D computational-holographic microscopy for cellular imaging. 2023-12 ~ 2025-12 主持。"
+        ],
+        [
+          "(2) 国家留学基金委（资助号：202106845011）和 CREST JPMJCR2105 项目的资助，于 2022 年 5 月 7 日至 2024 年 5 月 6 日在筑波大学计算光学组负责全场扫频光学相干层析成像研究，朱越作为第一负责人，设计与搭建光学系统、与医学院合作进行动物实验等研究工作。"
+        ],
+        [
+          "(3) 国家自然科学基金青年基金项目，62005123 , 增强型全场结构光相干编码断层成像方法研究，2021/01/01-2023/12/31 , 已结题，主持。"
+        ],
+        [
+          "(4) 江苏省自然科学基金青年基金项目，BK20190455，结构光全场OCT超分辨成像与支持向量分类模型研究，2019/07-2022/06，已结题，主持。"
+        ],
+        [
+          "(5) 教育部中央高校基本科研业务费，自主科研项目， 30919011226，全场OCT无色散移相及肝组织实时成像研究，2019/01 - 2020/12，已结题，主持。"
+        ],
+        [
+          "(6) 南京理工大学科研启动经费，AE89991/076，基于偏振移相的快速全场光学相干层析系统研制，2018/04-2021/04，已结题，主持。"
+        ],
+        [
+          "(7) 美国国家科学基金，Shedding New Light on the Miracle of Life，1351981，2013.03至2019.03，424683美元，已结题。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近五年发表论文:"
+        ],
+        [
+          "1. Yue Zhu, Yuan Zhou, and Zhenyan Guo, \"Fractal-based aberration-corrected full-field OCT,\" Biomed. Opt. Express 14, 3775-3797 (2023)"
+        ],
+        [
+          "2. 田浩颍, 汤丰锐, 高万荣, & 朱越. (2022). 动态散射光测量在全场光学相干层析技术中的应用. 中国激光, 49(5), 0507007."
+        ],
+        [
+          "3. Y. Zhu, W. Gao, Z. Guo, Y. Zhou, and Y. Zhou, Liver tissue classification of en face images by fractal dimensionbased support vector machine, Journal of biophotonics, 13(4), e201960154, January 2020"
+        ],
+        [
+          "4. Y. Zhu, and W. Gao, Single-shot wavelength-independent phase-shifting method for full-field optical coherence tomography, Applied optics, 58(4), 806-813, February 2019"
+        ],
+        [
+          "5. G. T. Smith, L. Li, Y. Zhu, and A. K. Bowden, Low-power, low-cost urinalysis system with integrated dipstick evaluation and microscopic analysis, Lab on a Chip, 18(14), 2111-2123, June 2018"
+        ],
+        [
+          "国际会议:"
+        ],
+        [
+          "1. Y. Zhu, Zhenyan Guo, Xiaoyang Liu, Yuan Zhou, \"Fractal-based contrast correction for defocus in full-field optical coherence tomography,\" Proc. SPIE 13006, Biomedical Spectroscopy, Microscopy, and Imaging III, 130060H (20 June 2024); https://doi.org/10.1117/12.3009762"
+        ],
+        [
+          "2. Y. Zhu, Makita, S., & Yasuno, Y. (2024, March). Theoretical consideration of maximum numerically correctable defocus of point-scanning and full-field optical coherence tomography. In Optical Coherence Tomography and Coherence Domain Optical Methods in Biomedicine XXVIII (Vol. 12830, pp. 36-40). SPIE."
+        ],
+        [
+          "3. Y. Zhu, Zhenyan Guo and Yuan Zhou. DMD-based structured illumination full-field optical coherence tomography. Optical Coherence Tomography and Coherence Domain Optical Methods in Biomedicine XXVII. Vol. 12367. SPIE, January 2023."
+        ],
+        [
+          "4. Y. Zhu White-light structured illumination full-field optical coherence microscopy for resolution enhancement. Optics & Photonics Japan 2022, Utsunomiya, Japan, 2022.11.13-2022.11.16"
+        ],
+        [
+          "5. Y. Zhu, W. Gao, and J. Chen, Achromatic phase-shifting method for isolated tissue imaging with video-rate FF-OCT, Proc. SPIE 11228, Optical Coherence Tomography and Coherence Domain Optical Methods in Biomedicine XXIV, 112282P, February 2020"
+        ],
+        [
+          "更多:"
+        ],
+        [
+          "1. W. Gao, and Y. Zhu, Fractal analysis of en face tomographic images obtained with full field optical coherence tomography, Annalen der Physik, 529(3), 1600216, March 2017"
+        ],
+        [
+          "2. Y. Zhu, W. Gao, Y. Zhou, Y. Guo, F. Guo, and Y. He, Rapid and high-resolution imaging of human liver specimens by full-field optical coherence tomography, Journal of biomedical optics, 20(11), 116010, November 2015"
+        ],
+        [
+          "3. Y. Zhu, W. Gao, and Y. Guo, A method of improving imaging quality of full-field optical coherence tomography, Acta Optica Sinica 35(5), 0517001-0517006, May 2015"
+        ],
+        [
+          "4. Y. Zhu, and W. Gao, High-resolution imaging of biological tissue with full-field optical coherence tomography, Proc.SPIE 9330, Three-Dimensional and Multidimensional Microscopy: Image Acquisition and Processing XXII, 93301H, March 2015"
+        ],
+        [
+          "5. Y. Zhu, and W. Gao, Imaging of Liver Biopsy Cells with Full-field Optical Coherence Tomography, Science & Technology Review, 32(34), November 2014"
+        ],
+        [
+          "6. Y. Zhu, and W. Gao, High-resolution full-field optical coherence tomography for biological tissue, Chinese J Lasers, 41(8), 0804002, August 2014"
+        ],
+        [
+          "7. Y. Guo, W. Gao, and Y. Zhu, Compensation Interferometer Based Tandem Full-Field Optical Coherence Tomography System, Laser&Optoelectronics Progress, 54, 011101, December 2016"
+        ],
+        [
+          "8. F. Yang, W.Gao, and Y. Zhu, Hilbert Transform in Full-Field Optical Coherence Tomography, Laser&Optoelectronics Progress, 53, 111102, July 2016"
+        ],
+        [
+          "9. W. Gao, Y. Chen, C. Liu, Q. Zhang and Y. Zhu, FPGA-based Rapid Full Field Optical Coherence Tomography, Acta Photonica Sinica, 45(6), June 2016"
+        ],
+        [
+          "10. X. Zhu, W. Gao, and Y. Zhu, Improved Kohler illumination-based full-field optical coherence tomography system, Acta Optica Sinica. Sin 34(5), 0511002, May 2014"
+        ],
+        [
+          "11. X. Zhang, W. Gao, C. Chen, H. Bian and Y. Zhu, Extraction and compensation for depth-resolved phase error in spectral domain optical coherence tomography, Chinese J Lasers, 41(2), 0204002 February 2014"
+        ],
+        [
+          "3. Y. Zhu, and W. Gao, Single-shot wavelength-independent phase-shifting method for full-field optical coherence tomography, Applied optics, 58(4), 806-813, February 2019"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "已授权的发明专利"
+        ],
+        [
+          "(1) 朱越；高万荣；全场结构光相干编码断层成像装置及方法, 2020-5-1 中国, ZL 2020 1 0366785.X"
+        ],
+        [
+          "(2) 高万荣; 朱越; 单次采集无色散移相全场光学相干层析成像装置及方法, 2017-5-27, 中国, ZL201710387615.8"
+        ],
+        [
+          "(2) 高万荣; 郭英呈; 朱越; 基于补偿干涉仪的串联式全场光学层析成像装置及方法, 2016-9-12, 中国, ZL201610814446.7."
+        ],
+        [
+          "发明专利"
+        ],
+        [
+          "(1) 朱越，宋文超，张学辉，梁超粤；一种全场光学时空相干编码动态体成像装置及方法，202211424510.2, 2022-11-15。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生《光学图像处理》18',19',20',21',22'24'"
+        ],
+        [
+          "本科生《眼视光学》25'"
+        ],
+        [
+          "研究生《生物光子学》18',19',20',21',22',24'"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "AM Lab, Augmented Microscopy Laboratory"
+        ],
+        [
+          "Lab Vision"
+        ],
+        [
+          "以光学相干层析显微术为手段，突破传统病理诊断的局限，发展术中实时非侵入无标记数字诊断的现代增强型显微术。"
+        ],
+        [
+          "Research on optical coherence microscopy to break through the limitations of pathological diagnosis, developing the modern augmented microscopy for real-time, non-invasive, label-free digital diagnosis during surgery."
+        ],
+        [
+          "Academic Goal"
+        ],
+        [
+          "My long-term academic goal is to establish an Augmented Microscopy Laboratory (AM Lab) to explore the potential of morphological and biomechanical characteristics to diagnose the feasibility of regaining vision in ophthalmology. In the upcoming five years, I will continuously focus on computational optical coherence microscopy to break through the limitations of pathological diagnosis, developing the modern augmented microscope for real-time, non-invasive, label-free digital diagnosis. My recent research projects cover the establishment of full-field optical coherence tomography with sub-pixel structured illumination to offer high-resolution and contrast-augmented imaging modalities."
+        ],
+        [
+          "Roadmap"
+        ],
+        [
+          "Contact"
+        ],
+        [
+          "zhuyue[at]njust.edu.cn"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KX2V7yX0oGENusqVtmkEe-F0h2Wa2fQ2Jm"
+}

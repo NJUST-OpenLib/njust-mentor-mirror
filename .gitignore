@@ -1,0 +1,6 @@
+# 依赖与抓取中间产物不入库：node_modules 可用 npm install 重建，
+# raw 可用 node fetch.js 重抓，logs 只用于排查单次抓取。
+node_modules/
+raw/
+logs/
+*.log

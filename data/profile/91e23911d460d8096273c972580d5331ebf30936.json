@@ -1,0 +1,134 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "弯港",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "弯港"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "漯河"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wangang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "瞬态物理重点实验室"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "新概念发射技术、武器效能评估、弹道测试技术、发动机控制技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2013年7月-至今 南京理工大学 瞬态物理重点实验室 教学科研岗"
+        ],
+        [
+          "2018年6月 评为副研究员"
+        ],
+        [
+          "2020年11月 通过研究生导师资格"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2003年9月-2007年6月 南京理工大学 理学院 工程力学 本科"
+        ],
+        [
+          "2007年9月-2013年6月 南京理工大学 瞬态物理重点实验室 兵器发射理论与技术 博士研究生"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Gang Wan, Yong Jin, Haiyuan Li and Baoming Li，Study on Surface and Channel Flow Induced by Low-Temperature Plasma via Lattice Boltzmann Method, Plasma Sciene and Technology, 2016.3.1, 16(3):331~336."
+        ],
+        [
+          "2. Gang Wan, Qinghua Lin, Haiyuan Li and Baoming Li,Study on Mechanism of Boundary Layer Induced Flow Control based on Low Temperature Plasma, 29th International Symposium on Ballistics, Edinburgh, Scotland, 2016.5.9-2016.5.13."
+        ],
+        [
+          "3. Gang Wan, Qinghua Lin, Yong Jin, Long Li and Baoming Li, Dynamic analysis of integrated launch package in the barrel of railgun, 30th International Symposium on Ballistics, BALLISTICS 2017, V1, P927-931."
+        ],
+        [
+          "4. Gang Wan, Qinghua Lin, Yong Jin, Chunxia Yang, Yan Zhang and Baoming Li, Multiform damages on the rail of an electromagnetic rail launcher, BALLISTICS 2019, V1, P548-553"
+        ],
+        [
+          "5. Gang Wan, Yong Jin, Zhenxiao Li and Baoming Li, Experimental study on the passive electromagnetic armor. 18th EML Symposium`s Conference Proceedings."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KDiM!cxV3CdUEvN6AKjjdbC9ZH5qOeshCRL5HNsSWYLx"
+}

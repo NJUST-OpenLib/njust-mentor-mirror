@@ -1,0 +1,320 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "纪则轩",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "纪则轩"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1984年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山西洪洞"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jizexuan@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与技术学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "15651880713"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "模式识别，计算机视觉，图像处理，医学影像学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "081104|模式识别与智能系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "模式识别，计算机视觉，图像处理，医学影像学"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2012.07.01-,南京理工大学计算机科学与工程学院\n2010.10-2011.10,悉尼大学,医学影像分析,联合培养博士生\n2009.10-2010.5,中科院深圳先进技术研究院,医学影像分析,客座学生"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1. 2007年－2012年，南京理工大学，计算机科学与工程学院，博士，导师：孙权森\n2. 2003年－2007年，南京理工大学，计算机科学与工程学院，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "(1) 排名1/1. 2013年度江苏省优秀博士学位论文, 江苏省学位委员会, 省部一等奖, 2013.06.01"
+        ],
+        [
+          "(2) 排名5/9. 图像质量评价与提升关键技术. 江苏省科学技术奖, 二等奖, 获奖日期: 2023.6.29."
+        ],
+        [
+          "(3) 排名6/6. 超分辨压缩感知光学信息技术. 国防技术发明奖, 三等奖, 获奖日期: 2021.1."
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省人工智能学会组织工作委员会副主任\nIEEE会员，中国计算机学会会员\n十余个学术期刊审稿人：\nIEEE Transactions on Image Processing、IEEE Transactions on Medical Imaging、IEEE Transactions on Cybernetics、IEEE Transactions on Biomedical Engineering、IEEE Transactions on Fuzzy Systems、Information Sciences等"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "(1) 国家自然科学基金面上项目，62072241，基于深度非对称混合模型的OCT图像视网膜病变辅助诊断方法研究，2021-01至2024-12，57万元(直接经费)，已结题，主持"
+        ],
+        [
+          "(2) 江苏省“六大人才高峰”第十五批高层次人才项目，SWYY-056，深度协同无监督学习的视网膜病变分析研究，2018.10至2021.10，4万，已结题，主持"
+        ],
+        [
+          "(3) 江苏省自然科学基金优秀青年基金，BK20180069，医学影像的聚类分析，2018-07至2021-06，50万，已结题，主持"
+        ],
+        [
+          "(4) 国家自然科学基金青年科学基金，61401209，基于变分贝叶斯模型的脑磁共振图像组织分割及病变检测，2015-01至2017-12，24万，已结题，主持"
+        ],
+        [
+          "(5) 江苏省自然科学基金青年基金项目，BK20140790，基于变分混合模型的脑磁共振图像分割及病变检测，2014-07至2017-06，20万，已结题，主持"
+        ],
+        [
+          "(6) 中国博士后科学基金第七批特别资助，基于模糊统计模型的脑磁共振图像组织分割及病变检测，2014T70525，2014.7-2016.6，15万，已结题，主持"
+        ],
+        [
+          "(7) 中国博士后科学基金面上项目（第53批），模糊活动轮廓模型的脑磁共振图像分割理论及应用研究，2013M531364，2013.7-2015.12，5万，已结题，主持"
+        ],
+        [
+          "(8) 中央高校基本科研业务费专项资金资助，基于非对称有限混合模型的图像分割算法研究，30916011324，2016.1-2017.12，10万，已结题，主持"
+        ],
+        [
+          "产业化合作项目"
+        ],
+        [
+          "(1) 与广汽传祺和杭州爱祺昇视像科技有限公司合作开发了国内第一套“车身漆膜缺陷自动检测、自动打磨及抛光一体化解决方案”，主要负责模型搭建和可视化监测软件构建，涵盖缺陷类别超过20类，可识别缺陷最小精度0.1 mm²的缺陷检测，漏检率小于0.2%、过杀率小于5%、生产节拍61s。该产品已于2023年4月正式上线，目前处于产品维护期和推广期。"
+        ],
+        [
+          "(2) 与长盈精密和英特维科技(深圳)有限公司合作开发了“面向MAC三大件的智能自动化外观缺陷检测”，主要负责模型构建及部署，达到所指定缺陷检测覆盖率100%、漏检率小于0.2%、过杀率小于5%、平均生产节拍小于12s。该系列产品已于2023年8月全部正式上线，且二期改造已基本完成。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "(1) Zexuan Ji, Yuxuan Ye, Xiao Ma: BDFormer: Boundary-aware dual-decoder transformer for skin lesion segmentation. Artificial Intelligence in Medicine. 162: 103079 (2025)."
+        ],
+        [
+          "(2) Zexuan Ji, Hao Qian, Xiao Ma: Shared Hybrid Attention Transformer network for colon polyp segmentation. Neurocomputing 616: 128901 (2025)"
+        ],
+        [
+          "(3) Zexuan Ji, Hao Qian, Xiao Ma: Progressive Group Convolution Fusion network for colon polyp segmentation. Biomedical Signal Processing and Control 96: 106586 (2024)"
+        ],
+        [
+          "(4) Zexuan Ji, Xiao Ma, Theodore Leng, Daniel L. Rubin, Qiang Chen: Mirrored X-Net: Joint classification and contrastive learning for weakly supervised GA segmentation in SD-OCT. Pattern Recognition 153: 110507 (2024)"
+        ],
+        [
+          "(5) Zexuan Ji, Shunlong Ye, Xiao Ma: Sparse Coding Inspired LSTM and Self-Attention Integration for Medical Image Segmentation. IEEE Transaction on Image Processing 33: 6098-6113 (2024)"
+        ],
+        [
+          "(6) Ziyue Zhang, Zexuan Ji*, Qiang Chen, Songtao Yuan, Wen Fan: Joint Optimization of CycleGAN and CNN Classifier for Detection and Localization of Retinal Pathologies on Color Fundus Photographs. IEEE Journal of Biomedical and Health Informatics 26(1): 115-126 (2022)"
+        ],
+        [
+          "(7) Tao Wang, Zexuan Ji*, Jian Yang, Quansen Sun, Xiaobo Shen, Zhenwen Ren, Qi Ge: Label group diffusion for image and image pair segmentation. Pattern Recognition 112: 107789 (2021)"
+        ],
+        [
+          "(8) Tao Wang, Shengzhe Qi, Jian Yang, Zexuan Ji*, Quansen Sun, Qi Ge: Interactive Image Segmentation Based on Label Pair Diffusion. IEEE Transactions on Industrial Informatics 17(1): 135-146 (2021)"
+        ],
+        [
+          "(9) Tao Wang, Zexuan Ji*, Jian Yang, Quansen Sun, Peng Fu: Global Manifold Learning for Interactive Image Segmentation. IEEE Transactions on Multimedia. 23: 3239-3249 (2021)"
+        ],
+        [
+          "(10) Xiao Tu, Xiaobo Shen, Peng Fu, Tao Wang, Quansen Sun, Zexuan Ji*: Discriminant sub-dictionary learning with adaptive multiscale superpixel representation for hyperspectral image classification. Neurocomputing 409: 131-145 (2020)"
+        ],
+        [
+          "(11) Xiao Ma, Zexuan Ji*, Sijie Niu, Theodore Leng, Daniel L. Rubin, Qiang Chen:MS-CAM: Multi-Scale Class Activation Maps for Weakly-Supervised Segmentation of Geographic Atrophy Lesions in SD-OCT Images. IEEE Journal of Biomedical and Health Informatics 24(12): 3443-3455 (2020)"
+        ],
+        [
+          "(12) Zexuan Ji, Qiang Chen, Menglin Wu, Sijie Niu, Wen Fan, Songtao Yuan, Quan-Sen Sun: Beyond Retinal Layers: A Large Blob Detection for Subretinal Fluid Segmentation in SD-OCT Images. MICCAI (2) 2018: 372-380"
+        ],
+        [
+          "(13) Zexuan Ji, Yong Xia, Yuhui Zheng: Robust generative asymmetric GMM for brain MR image segmentation. Computer Methods and Programs in Biomedicine 151: 123-138 (2017)"
+        ],
+        [
+          "(14) Zexuan Ji, Yubo Huang, Yong Xia, Yuhui Zheng: A robust modified Gaussian mixture model with rough set for image segmentation. Neurocomputing 266: 550-565 (2017)"
+        ],
+        [
+          "(15) Tao Wang, Quan-Sen Sun, Qi Ge, Zexuan Ji*, Qiang Chen, Guiyu Xia: Interactive Image Segmentation via Pairwise Likelihood Learning. IJCAI 2017: 2957-2963"
+        ],
+        [
+          "(16) Yong Xia, Zexuan Ji*, Yanning Zhang: Brain MRI image segmentation based on learning local variational Gaussian mixture models. Neurocomputing 204: 189-197 (2016)"
+        ],
+        [
+          "(17) Zexuan Ji, Yubo Huang, Quan-Sen Sun, Guo Cao: A spatially constrained generative asymmetric Gaussian mixture model for image segmentation. Journal of Visual Communication and Image Representation 40: 611-626 (2016)"
+        ],
+        [
+          "(18) Zexuan Ji, Yong Xia, Quan-Sen Sun, Guo Cao, Qiang Chen: Active contours driven by local likelihood image fitting energy for image segmentation. Information Sciences 301: 285-304 (2015)"
+        ],
+        [
+          "(19) Zexuan Ji, Yong Xia, Quan-Sen Sun, Guo Cao: Interval-valued possibilistic fuzzy C-means clustering algorithm. Fuzzy Sets and Systems 253: 138-156 (2014)"
+        ],
+        [
+          "(20) Zexuan Ji, Yong Xia, Quan-Sen Sun, Qiang Chen, Dagan Feng: Adaptive scale fuzzy local Gaussian mixture model for brain MR image segmentation. Neurocomputing 134: 60-69 (2014)"
+        ],
+        [
+          "(21) Zexuan Ji, Jinyao Liu, Guo Cao, Quan-Sen Sun, Qiang Chen: Robust spatially constrained fuzzy c-means algorithm for brain MR image segmentation. Pattern Recognition 47(7): 2454-2466 (2014)"
+        ],
+        [
+          "(22) Zexuan Ji, Yong Xia, Qiang Chen, Quan-Sen Sun, De-Shen Xia, David Dagan Feng: Fuzzy c-means clustering with weighted image patch for image segmentation. Applied Soft Computing 12(6): 1659-1667 (2012)"
+        ],
+        [
+          "(23) Zexuan Ji, Quan-Sen Sun, Yong Xia, Qiang Chen, De-Shen Xia, Dagan Feng: Generalized rough fuzzy c-means algorithm for brain MR image segmentation. Computer Methods and Programs in Biomedicine 108(2): 644-655 (2012)"
+        ],
+        [
+          "(24) Zexuan Ji, Yong Xia, Quan-Sen Sun, Qiang Chen, De-Shen Xia, David Dagan Feng: Fuzzy Local Gaussian Mixture Model for Brain MR Image Segmentation. IEEE Transactions on Information Technology in Biomedicine 16(3): 339-347 (2012)"
+        ],
+        [
+          "(25) Zexuan Ji, Quan-Sen Sun, De-Shen Xia: A modified possibilistic fuzzy c-means clustering algorithm for bias field estimation and segmentation of brain MR image. Computerized Medical Imaging and Graphics 35(5): 383-397 (2011)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1、遥感图像的多角度自动MTF估计方法,CN 104537646 B.,南京理工大学,纪则轩,孙权森,刘金尧,贾惠珍,査艺易,赵家成,王明良,发明专利,授权\n2、基于深度投票模型的SD-OCT图像GA病变分割方法,201710793834.6,南京理工大学,纪则轩,陈强,发明专利,申请\n3、基于多模态磁共振的脑肿瘤图像分割方法,201710812864.7,南京理工大学,纪则轩,发明专利,申请\n4、基于互斥性标签K-SVD及多尺度稀疏的高光谱图像分类方法,201711454166.0,南京理工大学,纪则轩,谢梦蓝,孙权森,发明专利,申请\n5、基于结构相似性快速鲁棒的可见光与SAR图像配准方法,201711447954.7,南京理工大学,纪则轩,秦杰,孙权森,发明专利,申请"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1、数字信号处理研究,研究生,7,32\n2、计算机仿真,本专科生,67,32\n3、OFFICE高级应用,本专科生,40,96\n4、Matlab编程,本专科生,29,32\n5、C语言程序设计,本专科生,102,64\n6、Visual C++课程设计,本专科生,92,16\n7、Visual C++程序设计,本专科生,88,64\n8、C语言课程设计,本专科生,87,16\n9、Pattern Recognition Technology,研究生,7,32"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士研究生20余人，其中14人已毕业；"
+        ],
+        [
+          "指导博士研究生2人"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "研究方向包括："
+        ],
+        [
+          "医学影像分析"
+        ],
+        [
+          "工业缺陷检测"
+        ],
+        [
+          "目标检测"
+        ],
+        [
+          "计算机视觉"
+        ],
+        [
+          "深度学习"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KP4J4tRnbbBplhjiaLN-2828UYgSffz4XEy23pTe4Y93"
+}

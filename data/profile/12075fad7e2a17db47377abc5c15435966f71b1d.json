@@ -1,0 +1,252 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "邹权",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "邹权"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年2月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽濉溪县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zouquan101@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "13701586562"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/jxgc/zq_22145/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、复杂环境下火炮弹药装填系统建模、关键参数辨与可靠控制技术； 2、有限/固定时间控制理论在火炮中的应用研究； 3、高性能机电伺服系统设计与控制； 4、智能控制技术及其在火炮中的应用研究。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "(1) 2021-07 至 今, 南京理工大学, 机械工程学院, 副研究员\n(2) 2015-11 至 2021-07, 南京理工大学, 机械工程学院, 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "(1) 2009-09 至 2015-10, 南京理工大学, 机械设计及理论, 硕博连读\n(2) 2005-09 至 2009-06, 南京理工大学, 机械工程及自动化, 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "（1）2024年1月，国防技术发明奖一等奖（排名4/6）。"
+        ],
+        [
+          "（2）2022年1月，国防科技进步奖二等奖（排名3/10）。"
+        ],
+        [
+          "（3）2022年7月，中国兵器工业集团科学技术进步二等奖（排名3/10）。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "（1）内装型号项目“xxx弹药输送车研制”，分系统副总师，2022年.09至今，负责某控制系统研制工作；"
+        ],
+        [
+          "（2）HP专项课题（GFKGJ），主持，2025.10-2028.03，669万；"
+        ],
+        [
+          "（3）HP专项课题（JKW）,主持，2025.01-2027.12,980万；"
+        ],
+        [
+          "（4）陆装预研项目，主持，2024.01-2025.12，320万；"
+        ],
+        [
+          "（5）JCJQ重点项目课题，主持，2020.11-2025.11,570万；"
+        ],
+        [
+          "（6）作为重要人员参与车载炮研制，任主任设计师、分系统副总师等职务。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "（1） 邹权*, 佟明昊,魏凯. 基于新型固定时间稳定方法的一类二阶非线性系统镇定控制[J].控制理论与应用, 2023,40(11):1981-1989.（EI/中国科协自动化学科领域高质量科技期刊，第一作者，通讯作者）"
+        ],
+        [
+          "（2）Jiehao Wang, Quan Zou*, Yadong Xu, Shuaichuan Chang, Yanze Li. Backlash compensation-based oscillation suppression control for automatic loading manipulator arm with nonlinear extended state observer[J]. Nonlinear Dynamics, 2024,112:14253–14280.（SCI, IF6.0, 通讯作者）"
+        ],
+        [
+          "（3）Quan Zou*, Shuaichuan Chang. A new fixed-time terminal sliding mode control for second-order nonlinear systems[J]. Journal of the Franklin Institute, 2024,361(3):1255-1267.（SCI, IF4.3, 第一作者，通讯作者）"
+        ],
+        [
+          "（4）Quan Zou. Extended state observer‐based finite time control of electro‐hydraulic system via sliding mode technique[J]. Asian Journal of Control, 2022,24(5):2311-2327.（SCI, IF2.7, 第一作者，通讯作者）"
+        ],
+        [
+          "（5）Quan Zou*, Xiaoxiang Li, Dong Chen. Observer based sliding mode control of PMSM speed regulation system with a novel reaching law[J]. IET Power Electronics, 2022,15(10):886-900.（SCI, IF1.9, 第一作者，通讯作者）"
+        ],
+        [
+          "（6）Quan Zou*, Kai Wei, Guangzu Zhou. Observer‐based sliding mode control for permanent magnet synchronous motor speed regulation system with a novel reaching law[J]. IET Electric Power Applications, 2022,16(12):1502-1520.（SCI, IF1.5, 第一作者，通讯作者）"
+        ],
+        [
+          "（7）鲁俊杰, 邹权*, 陈龙淼. 链式回转弹仓非线性动力学建模与分析[J]. 兵工学报, 2025,46(11):250189.（EI/卓越-中文领军期刊，通讯作者）"
+        ],
+        [
+          "（8）Jiahui Yun, Yadong Xu, Quan Zou*. Integrated High-gain Feedback Control and Deep Reinforcement Learning Control of a Flexible Link With End-effector[J]. International Journal of Control, Automation and Systems, 2025,23:2743–2758.（SCI, IF2.9, 通讯作者）"
+        ],
+        [
+          "（9）Quan Zou*, Kai Wei, Lihua Fu. Extended-State-Observer Based Second Order Sliding Mode Control for Electro-Hydraulic System with Desired Compensation [C]. 41st Chinese Control Conference (CCC), 2022.（EI会议，第一作者，通讯作者）"
+        ],
+        [
+          "（10）Kai Wei, Quan Zou*. Extended State Observer-Based Retardation Time Estimation for Time-Delay System [C]. 2024 IEEE 7th Information Technology, Networking, Electronic and Automation Control Conference (ITNEC), 2024.（EI会议，通讯作者）"
+        ],
+        [
+          "（11）Guangzu Zhou, Linfang Qian, Quan Zou*, Le Sun, Kai Wei. Robust generalized predictive position control for chain-type rotary shell magazine with disturbance observer [J]. IET Electric Power Applications, 2024,18:1072–1082.（SCI,1.5,通讯作者）"
+        ],
+        [
+          "（12）Kai Wei, Longmiao Chen*, Quan Zou. Model-driven full system dynamics estimation of PMSM-driven chain shell magazine [J]. Defence Technology, 2024,39:147-156.（SCI, IF5.9, 中科院一区TOP, 第三作者）"
+        ],
+        [
+          "（13）Guangzu Zhou, Le Sun, Linfang Qian, Quan Zou. Sensorless Predictive Control with Fusion Position Estimation Technology for PMSM Drives[J].IEEE Transactions on Transportation Electrification, 2024,10(3):5026-5036.（SCI, IF8.3, 中科院一区TOP, 第四作者）"
+        ],
+        [
+          "（14） 常帅川, 邹权*, 汪杰昊. 基于负载转矩估计的双电机驱动弹丸协调臂同步消隙控制[J]. 南京理工大学学报, 2024,48(06):737-746.（通讯作者）"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "参与编写专著《车载炮设计理论与方法》第11章。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权专利十多项："
+        ],
+        [
+          "1、钱林方、陈龙淼、邹权等. 一种基于不平衡力矩自适应补偿的液压系统, 2020;"
+        ],
+        [
+          "2、钱林方; 邹权等. 用于大负载悬臂伺服机构的多蓄能器平衡装置及设计方法, 2022."
+        ],
+        [
+          "3、钱林方，邹权等. 一种带有压力反馈式可调节流阀的座盘液压系统, 2022."
+        ],
+        [
+          "4、钱林方，邹权等. 一种基于状态与扰动估计的物料转送器强化学习控制方法, 2022."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1、本科教学工作: 控制工程基础、实用计算方法等。"
+        ],
+        [
+          "2、研究生教学：火炮自动供输弹与控制技术等。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士研究生8人（其中1人已毕业并获优秀研究生称号），与多名博士生合作发表中科院一区期刊论文，培养了一大批卓越的火炮领域人才，本人及团队培养的近20名博士和硕士毕业生进入兵器、船舶、航天、电子等领域军工单位以及汇川等行业知名企业，成为了关键技术岗位和型号项目研制的骨干。指导硕士研究生9人，其中毕业1人并获优秀研究生称号。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本人所在团队于2019 年被评为“火炮高效发射与控制技术”国防科技创新团队，团队成员学科背景包括兵器、机械、电气、液压、控制、计算机、人工智能、材料、通信等多个学科领域，形成了一支年龄结构合理、知识结构互补、潮气蓬勃、富有创新能力的现代火炮创新团队。团队现有中国科学院院士1人、教授5人、副教授8人以及讲师/博士后多人，研究范围涵盖基础研究、工程技术研究、型号研制等，近年来承担了多项型号项目、国防173计划、国家重大专项、国防重点预研、国家自然科学基金面上/联合基金等高层次研究项目，平均每年进校科研经费近3500万元。团队获得的代表性科研成果以及入选的各类人才计划包括：完成3 型内装火炮武器装备型号研制，担任型号总师1人、副总师3人；获得国家技术发明奖二等奖1项，国防科技进步奖特等奖1项、一等奖1项、二等奖2项，陕西省技术发明奖一等奖1项；国防某国家级项目技术首席1人、国防173项目技术首席2人；军委某部门国家级人才计划获得者2人；国家“万人计划”科技创新领军人才1人次、青年拔尖人才1人次；江苏省“333高层次人才培养工程”第一层次1人次，第二层次1人次，“青蓝工程”中青年学术带头人1人次，国家某部门国家级人才计划的领军人才1人次、青年学者3人次。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCap4VBrADXhxQjmNiYhBC3zSANW8waum41zSvZSV6nX"
+}

@@ -1,0 +1,366 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "周宝晶",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "周宝晶"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1976年8月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽省天长市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "bzhou@mail.njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学，化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "070304|物理化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究领域为理论与计算化学/分子设计与模拟。 主要研究方向: 1.生物/药物计算化学（AI辅助水解酶设计）； 2.复杂有机反应多尺度分子模拟； 3.计算材料化学； 4.理论方法发展。 具体研究领域：方法发展和应用研究相结合 1.计算主客体超分子体系复合自由能的MD(MTD)/QM/CSM算法发展； 2. 计算蛋白/配体复合构象与稳定性（自由能）的MD/QM/CSM算法发展； 3. 基于杂化Gaussian电子密度模型的可变原子半径方法； 4.无轨道电子密度泛函理论方法发展。"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "具体研究领域：以应用研究为主 1.主客体超分子（如β-环糊精）复合机理（非键-疏水竞争，氢键等）的分子模拟； 2.AI辅助水解酶设计（如使用RFdiffusion根据特定要求“生成”蛋白质结构结合特定离子或分子）； 3.复杂有机反应多尺度分子模拟（如硝化反应底物活性，位点选择性等）； 4.MOF材料和纳米材料性理论计算（如MOF或COP-X复合材料催化还原CO2分子）； 5.光能转换高分子电子结构的理论计算（如用于室内太阳能应用的新型非富勒烯受体）； 6.针对分析化学的分子模拟（如罗丹明分子络合金属离子的结构与光谱计算）。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2011.10-至今 南京理工大学，化工学院，副教授"
+        ],
+        [
+          "2011. 1-6 布兰登大学（加拿大），化学系，助理教授"
+        ],
+        [
+          "2009.9-2010.12 卡尔加里大学（加拿大），化学系，博士后研究员"
+        ],
+        [
+          "2007.3-2009.8 密苏里大学-圣路易斯分校，化学&生物化学系，博士后研究员"
+        ],
+        [
+          "2005.2-2007.2 英属哥伦比亚大学（加拿大），化学系，博士后研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1999-2004 物理化学 博士 加州大学-洛杉矶分校，化学&生物化学系"
+        ],
+        [
+          "1993-1998 化学物理 学士 中国科学技术大学，化学物理系"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2013，2014年获南京理工大学全英文授课竞赛一等奖（无机化学）；"
+        ],
+        [
+          "2017年江苏省大学生创新创业优秀成果“优秀论文”指导教师。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "2023年受 Phys. Chem. Chem. Phys.杂志主编邀请为该杂志审稿。"
+        ],
+        [
+          "2015年受 J. Phys. Chem.杂志主编邀请为该杂志审稿。"
+        ],
+        [
+          "2015年受 J. of Theor. Comput. Chem.杂志主编邀请为该杂志审稿。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "课题组在理论方法/算法发展上取得一定的突破：1.预测主客体分子包合自由能的MD/QM/CSM方法；2.应用于连续介质溶剂模型的HGM可变原子半径方法。"
+        ],
+        [
+          "近年代表性文章："
+        ],
+        [
+          "（a）理论方法/算法发展"
+        ],
+        [
+          "1. Origin of the Differences in Binding Affinity of Three Drug Molecules to Cucurbit[7]uril , Chongdong Ma, Tianlong Wu, Thomas Heine, Lichen Ren, Dabin Liu, Jun Luo, Xuedong Gong, B. Zhou∗ (通讯作者), Chung F. Wong*, ChemistrySelect (2025, in press)."
+        ],
+        [
+          "2. 一种基于簇模型预测蛋白-配体结合构象的新方法，马崇冬，周宝晶∗ (通讯作者)，山东化工 (2025)."
+        ],
+        [
+          "3. How are N-methylcarbamates encapsulated by β-cyclodextrin: Insight into binding mechanism, X. Bao, X. Liu, R. Dou, S. Xu, D. Liu, J. Luo, X. Gong, C. F. Wong, B. Zhou∗ (通讯作者), Phys. Chem. Chem. Phys., DOI: 10.1039/D3CP01252B (2023)."
+        ],
+        [
+          "4. Why 2,6-di-methyl-beta-cyclodextrin can encapsulate OH-substituted naphthalenes better than beta-cyclodextrin: Binding pose, non-covalent interaction and solvent effect, K. Chen, R. Ye, X. Liu, C. F. Wong, S. Xu, J. Luo, X. Gong, B. Zhou∗ (通讯作者), Comput. Theor. Chem., 1206, 113496 (2021)."
+        ],
+        [
+          "5. Exploring host-guest binding mechanisms by a molecular dynamics/quantum mechanics/continuum solvent model approach, R. Ye, X. Nie, Y. Zhou, C. F. Wong, X. Gong, W. Jiang, W. Tang, Y. A. Wang, T. Heine, B. Zhou∗ (通讯作者), Chem. Phys. Lett., 648, 170-177 (2016)."
+        ],
+        [
+          "6. Variable van der Waals Radii Derived from a Hybrid Gaussian Charge Distribution Model for Continuum-Solvent Electrostatics Calculation, R. Ye, X. Nie, C. F. Wong, X. Gong, Y. A. Wang, T. Heine, B. Zhou* , (通讯作者) Zeitschrift für Physikalische Chemie, 230, 681-701 (2016)."
+        ],
+        [
+          "（b）应用型理论研究"
+        ],
+        [
+          "1. Aromatic amine nitration mechanisms: reactivity governed by resonance-assisted hydrogen bonds, T. Wu, Z. Wu, G. Lu, H. Guan, D. Liu, Y. Liu, B. Zhou* (通讯作者), Phys. Chem. Chem. Phys., 28, 12563–12572 (2026)."
+        ],
+        [
+          "2. Exploring the correlation between azido-tetrazolo tautomerizations and the isomer structures: electron density of bonding N atoms and N-N bond polarity, Z. Wu, J. Hu, G. Lu, B. Zhou* (通讯作者), J. Phys. Chem. A, 128, 3557−3563 (2024)."
+        ],
+        [
+          "3. Exploring the thermal decomposition and detonation mechanisms of 2,4-dinitroanisole by TG-FTIR-MS and molecular simulations, N. Yang, T. Wu, S. Xu, B. Zhou* (通讯作者), RSC Adv., 14, 11429–11442 (2024)."
+        ],
+        [
+          "4. Why heptakis(2,3-di-O?acetyl)?beta-cyclodextrin can separate terbutaline enantiomers better than beta-?cyclodextrin: nonbonding and hydrophobic interactions, R. Dou, K. Chen, G. Chi, J. Luo, C. F. Wong, B. Zhou* , (通讯作者), J. Incl. Phenom. Macrocycl. Chem, 100,189–195 (2021)."
+        ],
+        [
+          "5. Hf-MOF catalyzed Meerwein− Ponndorf− Verley (MPV) reduction reaction: Insight into reaction mechanism, Y. Lin, Q. Bu, J. Xu, X. Liu, X. Zhang, G. Lu*, B. Zhou∗ (通讯作者), Molecular Catalysis, 502, 111405 (2021)."
+        ],
+        [
+          "6. TD-DFT benchmark for UV-visible spectra of fused-ring electron acceptors using global and range-separated hybrids, A. Ali, M. I., Z. Zhang, J. Cao, R. Geng, B. Zhou∗ (通讯作者), W. Tang*, Phys. Chem. Chem. Phys., 22, 7864-7874 (2020)."
+        ],
+        [
+          "7. A DFT study on the mechanism of Rhodium-Catalyzed Regioselective Hydrothiolation of the Allyl Amine, L. Feng, G. Lu*, B. Zhou∗ (通讯作者), Molecular Catalysis, 468, 62-74, (2019)."
+        ],
+        [
+          "8. A Concerted Addition Mechanism in [Hmim]Br-Triggered Thiol-Ene Reactions: A Typical “Ionic Liquid Effect” Revealed by DFT and Experimental Studies, L. Feng, R. Ye, G. Lu*, B. Zhou∗ (通讯作者), New Journal of Chemistry, accepted, (2019)."
+        ],
+        [
+          "9. Microencapsulation thermodynamics of methylated β-cyclodextrins with bile salt: enthalpy, entropy, and solvent effect，P. Dang, R. Ye, F. Meng, Y. Han, Y. Zhou, X. Gong, B. Zhou∗, (通讯作者), J. Incl. Phenom. Macrocycl. Chem., 88, 181–189 (2017)."
+        ],
+        [
+          "（c）理论与实验合作"
+        ],
+        [
+          "1. In situ no-slot joint integration of half C(CN)3 cocatalyst into g-C3-N4 scaffold: An absolute metal-free in-plane heterosystem for efficient and selective photoconversion of CO2 into CO, Y. Yang*, Z. Tang, B. Zhou, Y. Zhou*, et al, Applied Catalysis B: Environmental, 264, 118470 (2020)."
+        ],
+        [
+          "2. A combined experimental and DFT mechanistic study for the unexpected nitrosolysis of N-hydroxymethyldialkylamines in fuming nitric acid, Y. Zhang, J. Luo*, B. Zhou∗ et al, (通讯作者), RSC Adv., 8, 19310-19316 (2019)."
+        ],
+        [
+          "3. Binary hole transport materials blending to linearly tune HOMO level for high efficiency and stable perovskite solar cells, X. Yin, W. Tang, Y. Yan, B. Zhou, et al., Nano Energy, 51, 680-687 (2018)."
+        ],
+        [
+          "4. Fluorescence quenching based alkaline phosphatase activity detection, Y. Mei, Q. Hu, B. Zhou, J. Kong, et al., TALANTA, 176, 52-58 (2018)."
+        ],
+        [
+          "5. Metal-to-ligand charge-transfer-based visual detection of alkaline phosphatase activity, M. He, Q. Hu, B. Zhou, J. Kong, X. Zhang, Anal. Sci., 34, 341-347, (2018)."
+        ],
+        [
+          "6. One-step facile synthesis of a simple carbazole-cored hole transport material for high-performance perovskite solar cells, X. Yin, W. Tang, Y. Yan, B. Zhou, et al., Nano Energy, 40, 163-169 (2017)."
+        ],
+        [
+          "7. Facile preparation and the stepwise formation mechanistic investigation of gram-scale nitrogen-doped graphene quantum dots, R. Tian, W. Jiang*, B. Zhou, et al., J. Mater. Chem.C 5, 9174-9180 (2017)."
+        ],
+        [
+          "8. Synthesis and evaluation of a new furfuran-based rhodamine B fluorescent chemosensor for selective detection of Fe3+ and its application in living-cell imaging, T. Zhou, B. Zhou, X. Bao, et al., Sensor. Actuat. B-Chem. 253, 292-301 (2017)."
+        ],
+        [
+          "9. Synthesis and evaluation of a new fluorescein and rhodamine B-based chemosensor for highly sensitive and selective detection of cysteine over other amino acids and its application in living cell imaging, H. Chen, B. Zhou, X. Bao, et al., Sensor. Actuat. B-Chem. 251, 481-489 (2017)."
+        ],
+        [
+          "10. Organocatalyzed and Mechanochemical-solvent free synthesis of novel and functionalized biphenyl substituted Thiazolidinones as potent Tyrosinase inhibitors: SAR and molecular modelling studies, S. Mutahir, M. A. Khan, I. U. Khan, M. Yar, M. Ashraf, S. Tariq, R. Ye, B. Zhou∗, (通讯作者), European Journal of Medicinal Chemistry, 134, 406-414 (2017)."
+        ],
+        [
+          "11. Facile colorimetric assay of alkaline phosphatase activity using Fe(II)-phenanthroline reporter, Q. Hu, B. Zhou (共第一作者), P. Dang, L. Li, J. Kong, X. Zhang, Analytica Chimica Acta 950, 170-177 (2017)."
+        ],
+        [
+          "12. Acceptor manipulation of bisalkylthiothienyl benzo[1,2-b:4,5-b']dithiophene core-structured oligomers for efficient organic photovoltaics, X. Yin, Q. An, J. Yu, Z. Xu, P. Deng, Y., B. Zhou, F. Zhang, W. Tang, Dyes and Pigments 140, 512-519 (2017)."
+        ],
+        [
+          "13. Effect of bisalkylthio side chains onbenzo[1,2-b:4,5-b'] dithiophene-based polymers for organic solar cells, P. Deng, J. Yu, X. Yin, Y. Geng, B. Zhou, F. Zhang, W. Tang, Dyes and Pigments 138, 47-55 (2017)."
+        ],
+        [
+          "14. Bisalkylthio side chain manipulation on two-dimensional benzo[1,2-b:4,5-b']dithiophene copolymers with deep HOMO levels for efficient organic photovoltaics, J. Yu, X. Yin, Z. Xu, P. Deng, Y. Han, B. Zhou, W. Tang, Dyes and Pigments 136, 312-320 (2017)."
+        ],
+        [
+          "15. Synthesis and evaluation of a novel rhodamine B-based 'off-on' fluorescent chemosensor for the selective determination of Fe3+ ions, H. Chen, X. Bao, H. Shu, B. Zhou, R. Ye, J. Zhu, Sensor. Actuat. B-Chem. 242, 921-931 (2017)."
+        ],
+        [
+          "16. Synthesis and evaluation of a novel fluorescent chemosensor for glutathione based on a rhodamine B and N-[4-(carbonyl) phenyl] maleimide conjugate and its application in living cell imaging, H. Shu, X. Wu, B. Zhou, Y. Han, M. Jin, J. Zhu, X. Bao, Dyes and Pigments 136, 535-542 (2017)."
+        ],
+        [
+          "17. Turn-On Colorimetric Platform for Dual Activity Detection of Acid and Alkaline Phosphatase in Human Whole Blood, Q. Hu, B. Zhou (共第一作者), F. Li, J. Kong, X. Zhang, Chem. Asian J. 11, 3040-3045 (2016)."
+        ],
+        [
+          "18. Facile sulfa-Michael reactions with sodium arylsulfinates in water: the promotion of water on the reaction, G Lu, C Cai, R Ye, B. Zhou* (通讯作者), ACS Sustainable Chemistry & Engineering 4, 1804-1809 (2016)."
+        ],
+        [
+          "（d）学术专著"
+        ],
+        [
+          "1.X. Liu X., B. Zhou, F. Ahmed, A. Tkalych, A. Miyamoto and D. R. Salahub, “Multiscale Modelling of in-situ Oil Sands Upgrading with Molybdenum Carbide Nanoparticles”, « Quantum Modeling of Complex Molecular Systems », Springer, 2015."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1. 中文教学"
+        ],
+        [
+          "1. 2025- 南京理工大学,研究生专业课《高等无机化学》."
+        ],
+        [
+          "2. 2026- 南京理工大学,研究生专业课《AI赋能化学-理论与实践》."
+        ],
+        [
+          "2. 2012-2025 南京理工大学,本科生专业基础课《无机化学》."
+        ],
+        [
+          "3. 2013, 2017-至今 南京理工大学,本科生课程《分子模拟原理及应用》."
+        ],
+        [
+          "4. 2012-2013南京理工大学,研究生课程《群论及其在化学中的应用》."
+        ],
+        [
+          "2. 全英文教学"
+        ],
+        [
+          "1. 2015-至今 南京理工大学,本科留学生专业基础课《无机化学》."
+        ],
+        [
+          "2. 2013, 南京理工大学本科生课程《Biogeochemical Cycles》. ."
+        ],
+        [
+          "3. 2011, 加拿大，布兰顿大学, 本科生课程《物理化学实验》."
+        ],
+        [
+          "4. 2011, 加拿大，布兰顿大学, 本科生课程《大学化学》."
+        ],
+        [
+          "5. 2011, 加拿大，布兰顿大学, 本科生课程《物理化学》."
+        ],
+        [
+          "6. 2010, 加拿大，卡尔加里大学, 本科生课程《结构化学：量子力学及群论》"
+        ],
+        [
+          "3. 全英文助教"
+        ],
+        [
+          "2002 加州大学，洛杉矶分校，研究生课程《量子力学》."
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "已毕业研究生主要在企业从事研发，以及在中学从事化学或物理课程教学。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "欢迎物理化学，化学工程与技术和其它相关专业的学生加入课题组攻读硕士或博士学位！"
+        ],
+        [
+          "课题组在研究过程以及与I实验课题组合作过程中，不断发掘新的研究素材，有充分的项目提供新研究生。"
+        ],
+        [
+          "目前课题组有在读研究生 6名。鼓励学生每年参加 1-2 次全国性学术会议和一次国际学术会议。鼓励学生提高综合素质，文理并重。强调学习能力，实践能力，表达交流能力，自我管理能力以及将知识转化为价值的能力培养。研究生在科研过程中提高编程能力（python），英语阅读和写作能力。此外，研究生有很多机会参与到本科教学中去。"
+        ],
+        [
+          "课题组计算资源充分： 拥有高性能服务器多台并享有化工学院高性能服务器集群的使用权。课题组还租用云计算中心的服务器使用。软件方面，课题组有G09、 Amber12、CHARMM、Materials Studio等专业计算软的使用权。此外，我们也使用一些发展较为成熟的开源免费计算化学软件，如Lammps和ORCA等。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIL6SIz4iWzjuEgwLSlPQPi3!moKVgte53flnXG7vhR2"
+}

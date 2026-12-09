@@ -1,0 +1,345 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "洪弘",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "洪弘"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1982年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hongnju@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电光学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1、新型生物医学传感技术 2、时频联合域分析方法的理论研究及应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.7-至今 南京理工大学 电光学院 教授"
+        ],
+        [
+          "2017.4-2021.7 南京理工大学 电光学院 副教授"
+        ],
+        [
+          "2019.10-2020.10 美国加州大学戴维斯分校 电子与计算机工程系 高级访问学者"
+        ],
+        [
+          "2014.6-2014.9 悉尼大学 信息技术学院 访问学者 （合作者：冯大淦院士，IEEE Fellow）"
+        ],
+        [
+          "2011.1-2017.4 南京理工大学 电光学院 讲师，硕士生导师"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省“青蓝工程”优秀青年骨干教师"
+        ],
+        [
+          "南京理工大学“紫金之星”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "学术任职："
+        ],
+        [
+          "IEEE 高级会员"
+        ],
+        [
+          "IEEE Journal of Electromagnetics, RF and Microwaves in Medicine and Biology Asscociate Editor"
+        ],
+        [
+          "IEEE Journal of Electromagnetics, RF and Microwaves in Medicine and Biology Guest Editor"
+        ],
+        [
+          "IEEE MTT-28 Biological Effects and Medical Applications Committee Member"
+        ],
+        [
+          "国家自然科学基金网评专家"
+        ],
+        [
+          "IEEE Microwave Theory and Techniques Society Member"
+        ],
+        [
+          "国际会议任职："
+        ],
+        [
+          "2018 IEEE MTT-S International Microwave Biomedical Conference (IMBioC), Steering Committee Member"
+        ],
+        [
+          "2018 IEEE MTT-S International Microwave Biomedical Conference (IMBioC), TPC Member"
+        ],
+        [
+          "2019 IEEE MTT-S International Microwave Biomedical Conference (IMBioC), Steering Committee Member"
+        ],
+        [
+          "国际期刊审稿人："
+        ],
+        [
+          "IEEE Transactions on Geoscience and Reomte Sensing"
+        ],
+        [
+          "IEEE Transactions on Microwave Theory and Techniques"
+        ],
+        [
+          "IEEE Transactions on Antennas and Propagation"
+        ],
+        [
+          "IEEE Transactions on Biomedical Engineering"
+        ],
+        [
+          "IEEE Transactions on Instrumentation and Measurement"
+        ],
+        [
+          "IEEE Journal od Biomedical and Health Infomatics"
+        ],
+        [
+          "IEEE Journal on Emerging and Selected Topics in Circuits and Systems"
+        ],
+        [
+          "IEEE Journal of Electromagnetics, RF and Microwaves in Medicine and Biology"
+        ],
+        [
+          "IEEE Sensors Journal"
+        ],
+        [
+          "IEEE Signal Processing Letters"
+        ],
+        [
+          "IET Radar Sonar & Navigation"
+        ],
+        [
+          "IET Electronic Letters"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Junjun Xiong, Hong Hong, et al., Multitarget Respiration Detection With Adaptive Digital Beamforming Technique Based on SIMO Radar, IEEE Transactions on Microwave Theory and Techniques, 2020."
+        ],
+        [
+          "2. Yigeng Ma, Hong Hong, et al., Multiple Moving-Target Indication for Urban Sensing Using Change Detection-Based Compressive Sensing, IEEE Geoscience and Remote Sensing Letters, 2020."
+        ],
+        [
+          "3. Wei Qu, Zhiyong Wang, Hong Hong, et al., A Residual based Attention Model for EEG based Sleep Staging, IEEE Journal of Biomedical and Health Informatics, 2020."
+        ],
+        [
+          "4. Li Sun, Shuaiming Huang, Yusheng Li, Chen Gu, Hao Pan, Hong Hong, et al., Remote Measurement of Human Vital Signs Based on Joint-Range Adaptive EEMD, IEEE ACCESS, 2020."
+        ],
+        [
+          "5. Yue Ma, Hong Hong, et al., Non-contact Speech Recovery Technology Using a 24 GHz Portable Auditory Radar and Webcam[J], Remote Sensing, 2020."
+        ],
+        [
+          "6. Jiaming Yan, Gepeng Zhang, Hong Hong, Hui Chu, Changzhi Li and Xiaohua Zhu, “Phase-Based Human Target 2-D Identification With a Mobile FMCW Radar Platform,” IEEE Transactions on Microwave Theory and Techniques, 2019."
+        ],
+        [
+          "7. Chuanwei Ding, Rachel Chae, Jing Wang, Li Zhang, Hong Hong, Xiaohua Zhu and Changzhi Li, “Inattentive Driving Behavior Detection Based on Portable FMCW Radar,” IEEE Transactions on Microwave Theory and Techniques, 2019."
+        ],
+        [
+          "8. Hong Hong, Li Zhang, Hui Chu, Wenquan Che, Changzhi Li and Xiaohua Zhu, “The IEEE MTT-S 2019 International Microwave Biomedical Conference [Conference Report],” IEEE Microwave Magazine, 2019."
+        ],
+        [
+          "9. Changhong Fu, Hao Chen, Yuilam Chan, Sikho Tsang, Hong Hong and Xiaohua Zhu, “Fast Depth Intra Coding based on Decision Tree in 3D-HEVC,” IEEE Access, 2019."
+        ],
+        [
+          "10. Hong Hong, Li Zhang, Heng Zhao, Hui Chu, Chen Gu, Michael Brown, Xiaohua Zhu and Changzhi Li, “Microwave Sensing and Sleep,” IEEE Microwave Magazine, 2019."
+        ],
+        [
+          "11. Julien le Kernec, Francesco Fioranelli, Chuanwei Ding, Heng Zhao, Li Sun, Hong Hong, Jordane Lorandel and Olivier Romain, “Radar Signal Processing for Sensing in Assisted Living: The challenges associated with real-time implementation of emerging algorithms,” IEEE Signal Processing Magazine, 2019."
+        ],
+        [
+          "12. Hui Chu, Sifan Cao, Hong Hong and Yongxin Guo, “Frequency Beam-Steering Antenna With Large Scanning Angle and Low Sidelobe in Brick Configuration Aiming for 2-D Expansion,” IEEE Transactions on Antennas and Propagation, 2019."
+        ],
+        [
+          "13. Biao Xue, Boya Deng, Hong Hong, Zhiyong Wang, Xiaohua Zhu and David Dagan Feng, “Non-contact Sleep Stage Detection Using Canonical Correlation Analysis of Respiratory Sound,” IEEE Journal of Biomedical and Health Informatics, 2019."
+        ],
+        [
+          "14. Chuanwei Ding, Hong Hong, Yu Zou, Hui Chu, Xiaohua Zhu, Francesco Fioranelli, Julien Le Kernec and Changzhi, “Continuous Human Motion Recognition With a Dynamic Range-Doppler Based on FMCW Radar,” IEEE Transactions on Geoscience and Remote Sensing, 2019."
+        ],
+        [
+          "15. Hui Chu, Peng Li, Xiaohua Zhu, Hong Hong and Yongxin Guo, “Bandwidth Improvement of Center-Fed Series Antenna Array Targeting for Base Stations in Offshore 5G Communications,” IEEE ACCESS, 2019."
+        ],
+        [
+          "16. Biao Xue, Hong Hong, Songzhao Zhou, Chen Gu, Yusheng Li, Zhiyong Wang and Xiaohua Zhu, “Morphological Filtering Enhanced Empirical Wavelet Transform For Mode Decomposition”, IEEE ACCESS, 2019."
+        ],
+        [
+          "17. Heng Zhao, Hong Hong, Dongyu Miao, Yusheng Li, Haitao Zhang, Yingming Zhang, Changzhi Li and Xiaohua Zhu, \"A Noncontact Breathing Disorder Recognition System Using 2.4-GHz Digital-IF Doppler Radar,\" IEEE Journal of Biomedical and Health Informatics, 2019."
+        ],
+        [
+          "18. Hui Chu, Peijuan Wang, Xiaohua Zhu and Hong Hong, “Antenna-in-Package Design and Robust Test for the Link between Wireless Ingestible Capsule and Smart Phone,” IEEE ACCESS, 2019."
+        ],
+        [
+          "19. Chen Gu, Hong Hong, Yusheng Li, Xiaohua Zhu and Jin He, “Highly Accurate Multi-Invariance ESPRIT for DOA Estimation with a Sparse Array,” Mathematical Problems in Engineering, 2019."
+        ],
+        [
+          "20. Jiaming Yan, Zhengyu Peng, Hong Hong, Hui Chu, Xiaohua Zhu and Changzhi Li, “Vital-SAR-Imaging With a Drone-Based Hybrid Radar System,” IEEE Transactions on Microwave Theory and Techniques, 2018."
+        ],
+        [
+          "21. Hong Hong, Li Zhang, Chen Gu, Yusheng Li, Guangxin Zhou and Xiaohua Zhu, Noncontact Sleep Stage Estimation Using a CW Doppler Radar, IEEE Journal on Emerging and Selected Topics in Circuits and Systems, 2018."
+        ],
+        [
+          "22. Chuanwei Ding, Li Zhang, Chen Gu, Lei Bai, Zhicheng Liao, Hong Hong, Yusheng Li, Xiaohua Zhu, and Hong Hong, Non-contact Human Motion Recognition based on UWB Radar, IEEE Journal on Emerging and Selected Topics in Circuits and Systems, 2018."
+        ],
+        [
+          "23. Yigeng Ma, Hong Hong, and Xiaohua Zhu, Interaction Multipath in Through-the-Wall Radar Imaging Based on Compressive Sensing, Sensors, 18(2), 2018."
+        ],
+        [
+          "24. Heng Zhao, Hong Hong, Li Sun, Yusheng Li, Changzhi Li, and Xiaohua Zhu, Noncontact Physiological Dynamics Detection Using Low-power Digital-IF Doppler Radar, IEEE Transactions on Instrument and Measurement, vol. 66, no. 7, Jul. 2017."
+        ],
+        [
+          "25. Hong Hong, Heng Zhao, Zhengyu Peng, Hui Li, Chen Gu, Changzhi Li, and Xiaohua Zhu, Time-Varying Vocal Folds Vibration Detection Using a 24 GHz Portable Auditory Radar, Sensors, vol. 16(1181), 2016."
+        ],
+        [
+          "26. Jiaming Yan, Hong Hong, Heng Zhao, Yusheng Li, Chen Gu, and Xiaohua Zhu, Through-Wall Multiple Targets Vital Signs Tracking Based on VMD Algorithm, Sensors, vol.16(1293), 2016."
+        ],
+        [
+          "27. Li Sun, Yusheng Li, Hong Hong, Feng Xi, Weidong Cai, and Xiaohua Zhu, Super-resolution spectral estimation in short-time non-contact vital sign measurement, Review of Scientific Instruments, vol.86(4), 2015."
+        ],
+        [
+          "28. Li Sun, Hong Hong, Yusheng Li, Chen Gu, Feng Xi, Weidong Cai, and Xiaohua Zhu, Noncontact Vital Sign Detection based on Stepwise Atomic Norm Minimization, IEEE Signal Processing Letters, vol.22(12), 2015."
+        ],
+        [
+          "29. Heng Zhao, Hong Hong, Li Sun, Feng Xi, Changzhi Li, and Xiaohua Zhu, Accurate DC offset calibration of Doppler radar via non-convex optimization, Electronics Letters,vol. 51(16), 2015."
+        ],
+        [
+          "30. Hong Hong, Xiaohua Zhu, Weimin Su, Runtong Geng, and Xinlong Wang, Detection of time varying pitch in tonal languages: an approach based on ensemble empirical mode decomposition, Frontiers of Information Technology & Electronic Engineering, vol. 13(2), 2012."
+        ],
+        [
+          "31. Hong Hong, Xinlong Wang, and Zhiyong Tao, Centroid-Based Sifting for Empirical Mode Decomposition, Journal of Zhejiang University-SCIENCE C (Computers & Electronics), vol. 11(2), 2011."
+        ],
+        [
+          "32. Hong Hong, Zhengmin Zhao, Xinlong Wang, and Zhiyong Tao, Detection of dynamic structures of speech fundamental frequency in tonal languages, IEEE Signal Processing Letters, vol. 17, no. 10, Aug. 2010."
+        ],
+        [
+          "33. Hong Hong, Xinlong Wang, and Zhiyong Tao, Local Integral Mean-Based Sifting for Empirical Mode Decomposition, IEEE Signal Processing Letters, vol. 16, no. 10, Oct. 2009."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "编写IET出版社英文专著《Micro-Doppler Radar and its Applications》和《Short-Range Micro-Motion Sensing with Radar Technology》的章节3篇"
+        ],
+        [
+          "主编百度人工智能系列丛书《语音信号处理》（清华大学出版社出版中）"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1、2016年承担《Visual C++程序设计》（4.5学分，129人）、《计算机导论》（1学分，126人）、《Visual C++课程设计》（1学分，125人）和《语音信号处理》（2学分，30人）四门课程的讲授"
+        ],
+        [
+          "2、2015年承担《Visual C++程序设计》（4.5学分，119人）、《Visual C++课程设计》（1学分，125人）、《电子测量技术》（3学分，14人）和《语音信号处理》（2学分，45人）四门课程的讲授"
+        ],
+        [
+          "3、2014年承担《电子测量技术》（3学分，13人）和《语音信号处理》（2学分，29人）两门课程的讲授"
+        ],
+        [
+          "4、2017年获南京理工大学青年教师讲课竞赛一等奖"
+        ],
+        [
+          "5、2016年获南京理工大学青年教师讲课竞赛三等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1、目前指导硕士研究生14人，协助指导博士研究生6人"
+        ],
+        [
+          "2、2017年获南京理工大学“紫金科创”学生创业大赛三等奖"
+        ],
+        [
+          "3、2016年获第二届“中国创翼”青年创业创新大赛全国总决赛第四名、江苏赛区第一名"
+        ],
+        [
+          "4、2014年获“华为杯”第九届全国研究生电子设计大赛全国总决赛二等奖、华东赛区一等奖"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g71jVM74rufAYaFjUx7arCSFFs4mWvkHdL"
+}

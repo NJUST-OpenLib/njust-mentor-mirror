@@ -1,0 +1,249 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "俞少华",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "俞少华"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1992年1月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "shaohua.yu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "1405|智能科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "智能科学与技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "大语言模型 / 深度强化学习驱动的算法设计及自进化，智能优化算法及其应用，大语言模型驱动具身机器人、人工智能赋能生产物流系统"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.12——今 南京理工大学 讲师，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2017.10-2021.03 计算机科学与技术，巴黎中央理工学院，法国巴黎萨克雷大学，工学博士"
+        ],
+        [
+          "2016.09-2021.12 机械电子工程，机电学院，西北工业大学，工学博士"
+        ],
+        [
+          "2014.09-2016.09 机械电子工程，机电学院，西北工业大学，工学硕士"
+        ],
+        [
+          "2010.09-2014.06 机械设计制造及其自动化，机械工程学院，山东大学，工学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2017年国家留学基金委CSC奖学金"
+        ],
+        [
+          "2022年江苏省双创博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任Transportation Research Part C: Emerging Technologies，Transportation Research Part E: Logistics and Transportation Review，Transportmetrica A: Transport Science，Journal of Heuristic等期刊审稿人"
+        ],
+        [
+          "担任AICT 2021，2022 Technical Program Committee会议程序委员会成员，第18届无锡市人工智能产业科技镇长团团员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金青年项目等纵向项目及多个软件、算法类企业横向项目"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Shaohua Yu*, Tengkuo Zhu, Jakob Puchinger. Electric truck?based robot delivery problem with nonlinear charging. Transportation Research Part E: Logistics and Transportation Review, 2026, 213, 104958."
+        ],
+        [
+          "Shaohua Yu, Wenhao Mao, Zigao* Wu and Jakob Puchinger . New Adaptive Mechanism for Large Neighborhood Search using Dual Actor-Critic[J]. arXiv preprint arXiv:2601.11414, 2026."
+        ],
+        [
+          "Shaohua Yu*, Tianyu Chen and Linyan Liu. Large Language Model-Driven Full-Component Evolution of Adaptive Large Neighborhood Search[J]. arXiv preprint arXiv:2603.06996, 2026."
+        ],
+        [
+          "Shaohua Yu*, Campbell, A. M., Ehmke, J. F., Puchinger, J. A hybrid urban delivery system with robots. European Journal of Operational Research, doi: 10.1016/j.ejor.2025.10.008, 2025."
+        ],
+        [
+          "Shaohua Yu*, Jakob Puchinger, Shudong Sun. Electric van-based robot deliveries with en-route charging. European Journal of Operational Research, 2024, 317(3), 806–826. (ESI高被引)"
+        ],
+        [
+          "Shaohua Yu*, Jakob Puchinger, Shudong Sun. Van-based robots hybrid pickups and deliveries routing problem. European Journal of Operational Research, 2022, 298(3), 894–914."
+        ],
+        [
+          "Shaohua Yu*, Jakob Puchinger. Collaborative Truck-Robot Deliveries: Challenges, Models, and Methods. Annals of Operations Research, 2024, doi: 10.1007/s10479-024-06127-w."
+        ],
+        [
+          "Shaohua Yu*, Jakob Puchinger, Shudong Sun. Two-echelon urban deliveries using autonomous vehicles. Transportation Research Part E: Logistics and Transportation Review, 2020, 141, 102018."
+        ],
+        [
+          "Shaohua Yu, Zigao Wu*. A three criteria scheduling problem with two competing agents. Computers & Industrial Engineering, 2021, 162, 107754."
+        ],
+        [
+          "Shichang Xiao, Pan Peng, Shaohua Yu*, Jakob Puchinger. Route optimization for sustainable cold chain logistics: A collaborative distribution model considering on-demand reuse of returnable transport items. International Journal of Production Research, 2025, doi: 10.1080/00207543.2025.2501165."
+        ],
+        [
+          "Shaohua Yu, Zhaoliang Huang, Daogui Tang*, Weiming Ma, Josep M. Guerrero. The Role of Integrated Multi-Energy Systems Toward Carbon-Neutral Ports: A Data-Driven Approach Using Empirical Data. Journal of Marine Science and Engineering, 2025, 13(3), 477."
+        ],
+        [
+          "Shaohua Yu, Yang, X., Ye, H., Tang, D., Arasteh, H., & Guerrero, J. M. An Ensemble Model of Attention-Enhanced N-BEATS and XGBoost for District Heating Load Forecasting. Energies, 2025, 18(15), 3984."
+        ],
+        [
+          "Tian, M., Shaohua Yu*, Liu, L., Cui, M. Evolutionary game decision-making method for high dynamic UAV swarm attack-defense considering uncertain factor influences. Complex & Intelligent Systems, 2025, 11(8), 345."
+        ],
+        [
+          "Zigao Wu, Shudong Sun*, Shaohua Yu. Optimizing makespan and stability risks in job shop scheduling. Computers & Operations Research, 2020, 122, 104963."
+        ],
+        [
+          "Hao Wu, Chunlong Yu*, Shaohua Yu. Nesting and scheduling for parallel additive manufacturing machines with uncertain processing times: A simulation-optimization approach. International Journal of Production Research, 2025, In Press, doi: 10.1080/00207543.2025.2513575."
+        ],
+        [
+          "Daogui Tang*, Yuji Yuan, Pingxu Ge, Yong Gu, Shaohua Yu, Josep M. Guerrero, Enrico Zio. A framework for multi-objective optimization of hybrid energy storage in integrated multi-energy systems at mega seaports. Journal of Energy Storage, 2025, 120, 116452."
+        ],
+        [
+          "Mengchu Tian, Meiji Cui*, Zhimin Chen, Yingliang Ma, Shaohua Yu. MFR-YOLOv10: Object detection in UAV-taken images based on multilayer feature reconstruction network. Chinese Journal of Aeronautics, 2025, 103456."
+        ],
+        [
+          "Tian, M., Wang, J., Shaohua Yu, Cui, M., & Yang, H. Efficient unmanned aerial vehicle detection algorithm based on cross-weighted pixel reconstruction and feature selection network. Engineering Applications of Artificial Intelligence, 2025, 159, 111562."
+        ],
+        [
+          "TIAN Mengchu, CUI Meiji, YU Shaohua, CHEN Zhimin, SONG Yanjie. SCDF-YOLOv11: Selection and compensation detailed feature integration network for UAV detection. Chinese Journal of Aeronautics, 2025, 103998"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "Shaohua Yu, Jakob Puchinger. Modeling Truck-Based Robot Deliveries. Research Handbook on Transport Modeling, Book Chapter, 2026.ISBN: 978 1 03531 294 8."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "俞少华等. 一种基于深度强化学习的协同配送路径规划方法，授权，授权公告号：CN116523161B"
+        ],
+        [
+          "俞少华等. 卡车机器人协同配送模型优化方法、系统及计算机设备，实审，申请公布号：CN116720806A"
+        ],
+        [
+          "俞少华等. 基于3-RRS结构的自调平空地对接平台，实审，申请公布号：CN119590664A"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "人工智能技术及应用"
+        ],
+        [
+          "人工智能技术及其在控制中的应用"
+        ],
+        [
+          "智能生产系统与物流规划"
+        ],
+        [
+          "智能生产运作管理"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "欢迎对大语言模型与机器学习、具身智能、智能计算及自动化等方向感兴趣的同学加入，研究内容覆盖大语言模型、深度强化学习、智能优化、LLM驱动具身机器人与无人系统。团队同时开展算法研究、软件开发和硬件原型验证，鼓励开展国际合作研究，支持高水平论文、软硬件与开源成果产出。有意者请准备个人简历及简要研究兴趣说明，并通过邮箱或电话与我联系。。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAeK8w5o8AdzT8E!ToTM6BJLpjqIghA--YiVo5S9GEAz"
+}

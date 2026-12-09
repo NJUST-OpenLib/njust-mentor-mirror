@@ -1,0 +1,192 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "郭伟立",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "郭伟立"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东济宁"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wlguo@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "机器学习，神经网络，人工智能"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2018.10至今，南京理工大学计算机科学与工程学院，副教授"
+        ],
+        [
+          "2016.12-2017.12，新加坡南洋理工大学计算机科学与工程学院，博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015年于东南大学自动化学院获得模式识别与智能系统专业博士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国人工智能学会模式识别专委会委员，中国指挥与控制学会网络科学与工程专业委员会委员，江苏省计算机学会会员，江苏省人工智能学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持项目："
+        ],
+        [
+          "•国家自然科学基金青年基金项目、江苏省青年基金项目、中国博士后科学基金面上项目、江苏省博士后基金、横向项目等"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Mingxu Feng; Dian Chao; Yuxuan Zhang; Yang Yang; Weili Guo*. Prompt Learning with Text-Augmented Cues for Out-of-Distribution Detection. IEEE International Conference on Data Mining（ICDM 2025）. 2025: 1204-1213. (CCF B类会议）"
+        ],
+        [
+          "[2] Jinxia Zhang, et al, Haikun Wei, Weili Guo. Automatic Detection of Defective Solar Cells in Electroluminescence Images via Global Similarity and Concatenated Saliency Guided Network. IEEE Transactions on Industrial Informatics. 2023, 19(6): 7335–7345.（中科院一区）"
+        ],
+        [
+          "[3] Wenjuan Xi, Xin Song, Weili Guo, Yang Yang. Robust Semi-Supervised Learning for Self-learning Open-World Classes. IEEE International Conference on Data Mining（ICDM 2023）, 2023,658-667. (CCF B类会议）"
+        ],
+        [
+          "Weili Guo, Haikun Wei, Yew-Soon Ong, Jaime Rubio Hervas, Junsheng Zhao, Hai Wang, Kanjian Zhang. Numerical analysis near singularities in RBF networks. Journal of Machine Learning Research, 2018, 19: 1-39. （机器学习顶刊，CCF A类期刊）"
+        ],
+        [
+          "[4] Weili Guo, Yew-Soon Ong, Yingjiang Zhou, Haikun Wei,Jaime Rubio Hervas, Aiguo Song. Fisher information matrix of unipolar activation function based multilayer perceptrons. IEEE Transactions on Cybernetics. 2019, 49(8): 3088-3098. （中科院一区）"
+        ],
+        [
+          "[5] Weili Guo, Junsheng Zhao, Jinxia Zhang, Haikun Wei, Aiguo Song, Kanjian Zhang. Stability analysis of opposite singularity in multilayer perceptrons. Neurocomputing. 2018, 282: 192-201."
+        ],
+        [
+          "[6] Weili Guo, Haikun Wei, Junsheng Zhao, Kanjian Zhang. Theoretical and numerical analysis of learning dynamics near singularity in multilayer perceptrons. Neurocomputing. 2015, 151: 390-400."
+        ],
+        [
+          "[7] Weili Guo, Haikun Wei, Junsheng Zhao, Kanjian Zhang. Averaged learning equations of error-function-based multilayer perceptrons. Neural Computing & Applications. 2014, 25(3-4): 825-832."
+        ],
+        [
+          "[8] 郭伟立，魏海坤，赵军圣，张侃健.多层感知器模型互反奇异性区域学习动态的理论分析. 控制理论与应用. 2014, 31(2): 140-147."
+        ],
+        [
+          "[9] Weili Guo, Liping Xie, Zhenyong Fu, Jianhui Guo, Guochen Pang, Jian Yang. Analytical form of Fisher information matrix of bipoloar-activation-function-based multilayer perceptrons. 2020 International Joint Conference on Neural Networks (IJCNN), 1-8."
+        ],
+        [
+          "[10] Weili Guo，HaikunWei，Tianhong Liu, Aiguo Song, Kanjian Zhang. An adaptive natural gradient method with adaptive step size in multilayer perceptrons. 2017 Chinese Automation Congress (CAC), 2017: 1593-1597."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "(1) 郭伟立，李鹏鹏，杨杨。基于层级路径一致性的高效图文模态对齐与识别方法及系统。国家发明专利，已受理。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担教学任务：《离散数学》（本科生），《深度学习》（研究生）"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "研究生组队获得2023 CVPR NICE: New Frontiers for Zero-shot Image Captioning 冠军"
+        ],
+        [
+          "研究生组队在The First Perception Test Challenge organised by Google DeepMind 获得 BEST PERFORMANCE IN GROUNDED VIDEO-QA"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KIEoVKmLQHVAyTgizywUFq9d0!H6c05Osp9UTFXXYqco"
+}

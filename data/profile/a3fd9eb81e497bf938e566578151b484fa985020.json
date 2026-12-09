@@ -1,0 +1,148 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "秦涛涛",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "秦涛涛"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南济源市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "qintaotao123@163.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "瞬态物理重点实验室"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "脉冲功率技术、高电压与绝缘技术、开关电器的智能控制与检测、直流断路器及开断技术、电弧等离子体及其应用、弹道控制及测试技术"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2016.9 -2019.10 南京理工大学 瞬态物理重点实验室 讲师"
+        ],
+        [
+          "2019.11-至今 南京理工大学 瞬态物理重点实验室 副研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2006/09-2010/06 大连理工大学 电子信息与电气工程学部 学士"
+        ],
+        [
+          "2010/09-2016/06 大连理工大学 电子信息与电气工程学部 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国电机工程学会会员，中国电工技术学会会员，IEEE TPS、IEEE TDEI、高电压技术、电工技术学报等期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1]秦涛涛,张颖,董恩源,邹积岩.真空直流强迫过零开断过充特性[J].高电压技术,2020,46(08):2663-2669."
+        ],
+        [
+          "[2]Qin T, Zhang Y, Dong E, et al. Characteristics of high frequency interruption for vacuum DC breakers[J]. Physics of Plasmas, 2018, 25(8)."
+        ],
+        [
+          "[3]Qin T, Zhang Y, Zheng Z, et al. Study on the variation of the arc area in vacuum DC interruption[J]. Vacuum, 2018, 156: 351-356."
+        ],
+        [
+          "[4]Qin T, Zhang Y, Dong E, et al. Characteristics and influencing factors of the postarc current in vacuum dc interruption[J]. IEEE Transactions on Plasma Science, 2017, 46(1): 180-186."
+        ],
+        [
+          "[5]Qin T, Dong E, Liu G, et al. Recovery of dielectric strength after DC interruption in vacuum[J]. IEEE Transactions on Dielectrics and Electrical Insulation, 2016, 23(1): 29-34."
+        ],
+        [
+          "[6]Qin T, Dong E, Wang Y, et al. Influence of the contact opening speed on DC vacuum arc[J]. IEEE Transactions on Plasma Science, 2015, 43(3): 878-883."
+        ],
+        [
+          "[7]Qin T, Liang D, Dong E, et al. Post-arc current of vacuum DC interruption[C]//2017 4th International Conference on Electric Power Equipment-Switching Technology (ICEPE-ST). IEEE, 2017: 149-152."
+        ],
+        [
+          "[8]Zhang Y, Qin T, Li J, et al. Morphological Image Analysis of Surface Dielectric Barrier Discharge at Atmospheric Air[J]. IEEE Transactions on Plasma Science, 2017, 45(11): 2988-2993."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMZicpINOp5t!gN4PS4ZjIqNW0rxZVXMR08xzS094Mr!"
+}

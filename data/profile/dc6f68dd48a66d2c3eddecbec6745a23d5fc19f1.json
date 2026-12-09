@@ -1,0 +1,227 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "闵惠芳",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "闵惠芳"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年7月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "huifangmin@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "无人系统感知、决策与控制，非线性系统安全控制，电机伺服控制与应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021-06 至 今, 南京理工大学, 自动化学院, 教授"
+        ],
+        [
+          "2019-07 至 2021-06, 东南大学"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2015-09 至 2019-06, 南京理工大学, 控制科学与工程, 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省科学技术奖自然科学一等奖，2025，3/5"
+        ],
+        [
+          "江苏省高等学校科学技术研究成果奖二等奖，2023（1/5）"
+        ],
+        [
+          "江苏省自动化学会科学技术奖一等奖，2025 （1/5）"
+        ],
+        [
+          "江苏省优秀博士学位论文奖，2020"
+        ],
+        [
+          "江苏省自然科学百篇优秀学术论文，2024"
+        ],
+        [
+          "江苏省青年人才托举工程，2025"
+        ],
+        [
+          "17th IEEE ICIA 最佳论文奖，2025"
+        ],
+        [
+          "江苏省自动化学会青年科技奖，2023"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金青年基金项目（B类），主持，2027.1-2029.12"
+        ],
+        [
+          "2. 国家自然科学基金面上基金项目，主持，2026.1-2029.12"
+        ],
+        [
+          "3. 国家自然科学基金青年基金项目（C类），主持，2023.1-2025.12"
+        ],
+        [
+          "4. 江苏省自然科学基金青年基金项目，主持，2022.7-2025.6"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "第一/通讯作者40余篇，其中IEEE 和Automatica论文20篇。"
+        ],
+        [
+          "详见https://xs.cljtscd.com/citations?user=3oaxvcwAAAAJ&hl=zh-CN&oi=ao"
+        ],
+        [
+          "部分一作论文："
+        ],
+        [
+          "1. Huifang Min, Shang Shi, Jason Gu, Na Duan. Further results on fixed-time control for nonlinear systems with asymmetric output constraints. Automatica, 171: 111933, 2025."
+        ],
+        [
+          "2. Huifang Min, Shang Shi, Shengyuan Xu, Jian Guo, Zhengqiang Zhang. Fixed-time Lyapunov criteria of stochastic nonlinear systems and its generalization. IEEE Transactions on Automatic Control, 68(8): 5052-5058, 2023."
+        ],
+        [
+          "3. Huifang Min, Shengyuan Xu, Zhengqiang Zhang. Adaptive finite-time stabilization of stochastic nonlinear systems subject to full-state constraintsand input saturation. IEEE Transactions on Automatic Control, 66(3): 1306-1313, 2021."
+        ],
+        [
+          "4. Huifang Min, Shengyuan Xu, Baoyong Zhang, Qian Ma. Output-feedback control for stochastic nonlinear systems subject to input saturation and time-varying delay. IEEE Transactions on Automatic Control, 64(1): 359-364, 2019."
+        ],
+        [
+          "5. Huifang Min, Shengyuan Xu, Baoyong Zhang, Qian Ma. Globally adaptive control for stochastic nonlinear time-delay systems with perturbations and its application. Automatica, 102: 105-110, 2019."
+        ],
+        [
+          "6. Huifang Min, Shang Shi, Guozeng Cui, Shengyuan Xu. A novel prescribed-time second-order sliding mode controller using only signs of the variables: design and experimental validation. IEEE Transactions on Industrial Electronics, 73(5): 7566- 7575, 2026."
+        ],
+        [
+          "7. Huifang Min, Qian Ma, Shengyuan Xu, Shang Shi. Predefined-time disturbance observer-based control for nonlinear systems with quantized input. IEEE Transactions on Systems, Man, and Cybernetics: Systems, accepted, 2026."
+        ],
+        [
+          "8. Huifang Min, Shengyuan Xu, Guozeng Cui, Shang Shi. Finite-time stability and state-feedback stabilization of output-constrained stochastic nonlinear systems. IEEE Transactions on Systems, Man, and Cybernetics: Systems, 56(4): 2464-2473, 2026."
+        ],
+        [
+          "9. Huifang Min, Guozeng Cui, Shengyuan Xu, Shang Shi. Finite-time Lyapunov stability of constrained stochastic nonlinear systems. IEEE/CAA Journal of Automatica Sinica, accepted, 2026."
+        ],
+        [
+          "10. Huifang Min, Shengyuan Xu, Shumin Fei, Xin Yu. Observer-based NN control for nonlinear systems with full-state constraints and external disturbances. IEEE Transactions on Neural Networks and Learning Systems, 33(9): 4322-4331, 2022."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 闵惠芳，时洋洲. 一种状态约束倒立摆系统的指定时间跟踪控制方法. 受理号：202211339581.2；公开号（公开）CN116339132A"
+        ],
+        [
+          "2. 闵惠芳，时洋洲，仲达，郝书涛，周希雅. 具有输入时滞和状态约束的非线性系统的自适应控制方法. 受理号：202310836163.2 专 利 号：ZL 202310836163.2；授权公告号：CN116679570B."
+        ],
+        [
+          "3. 沈一辉，闵惠芳，徐胜元，袁德明. 一种具有输出约束的 PMSM 系统的指定时间控制方法. 受理号：CN202511499667.5；公开号：CN121333162A"
+        ],
+        [
+          "4. 徐胜元，张贺， 吴继强，闵惠芳. 一种融合动量对比学习和Transformer的网络攻击检测方法. CN202510589315；公开号：CN120378181A"
+        ],
+        [
+          "5. 徐胜元， 张贺， 季慧慧， 吴继强，闵惠芳. 一种基于奇异系统IL扰动估计的弹药自动装填鲁棒控制方法. 申请号：CN202511520088.4；公开号（公开）：CN121209242A"
+        ],
+        [
+          "6. 石尚， 范恒超， 郭鑫剑， 丰鑫伟，闵惠芳. 一种基于扰动观测器的永磁同步电机系统指定时间速度控制算法. 申请号：CN202510465083.X；公开号（公开）：CN120281227A"
+        ],
+        [
+          "7. 石尚，何亚坤， 朱哲祎， 丰鑫伟， 闵惠芳. 一种DC-DC变换器BUCK电路指定时间非奇异终端滑模控制算法. 申请号：CN202510464996.X；公开号（公开）：CN120281184A"
+        ],
+        [
+          "8. 于翔，陈双梁，闵惠芳. 一种基于扰动观测器的 PMSM 系统的有限时间控制方法. 受理号：CN2026107177753"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《自动控制原理》本科课程"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJSGyvaV2tfTthpUu3q65CYQdrirWXBWcdVRRn9FDkXh"
+}

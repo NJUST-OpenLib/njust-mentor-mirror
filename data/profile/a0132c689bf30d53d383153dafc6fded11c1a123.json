@@ -1,0 +1,152 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "赵岩",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "赵岩"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1995年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "黑龙江鸡东县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "y.zhao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "集成电路学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "集成电路学院9号楼111"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "集成电路学院（微电子学院）"
+        },
+        {
+          "label": "研究方向",
+          "value": "模拟集成电路设计，低功耗射频接收机设计，唤醒接收机设计，模拟电路设计自动化，模数转换器设计"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025年-至今 南京理工大学 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014年-2018年 合肥工业大学 本科"
+        ],
+        [
+          "2018年-2025年 东南大学 博士（硕博连读）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1）Yan Zhao, Chao Chen and Jun Yang. A 0.65 V 4 dB NF 2.4 GHz Sub-Passive RF Down-Converter with Trans-Frequency Current-Reusing Scheme achieving Low Flicker Noise and High Linearity[J]. IEEE Transactions on Circuits and Systems I: Regular Papers. 2024, 71(7): 3029-3040."
+        ],
+        [
+          "2）Yan Zhao, Chao Chen*, and Jun Yang. A 0.55V 10-Bit 100-MS/s SAR ADC With 3.6-fJ/Conversion-Step in 28nm CMOS for RF Receiver[J]. IEEE Transactions on Circuits and Systems II: Express Briefs. 2023, 70(6): 1811-1815."
+        ],
+        [
+          "3) Chao Chen, Wenchen Xiang, Yan Zhao, Xiaodong Su, Jiuchun Chen, and Jun Yang. A Gm-C RF Quadrature-Current-Generation Technique with 40dB IRR in 0.65V 2mW Multi-Mode CMOS GNSS Receiver[C]. 2025 IEEE International Solid- State Circuits Conference (ISSCC). San Francisco, CA, USA, 2025, 220–222."
+        ],
+        [
+          "4）Chao Chen, Dan Huang, Yan Zhao, Yuemin Jin, and Jun Yang. An Ultra-Low-Voltage 2.4-GHz Flicker-Noise-Free RF Receiver Front End Based on Switched-Capacitor Hybrid TIA With 4.5-dB NF and 11.5-dBm OIP3[J]. IEEE Journal of Solid-State Circuits. 2023, 58(7): 1825-1837."
+        ],
+        [
+          "5）Yan Zhao, Chao Chen and Jun Yang. A 55 μW 2.4 GHz wake-up receiver with offset-based peak detection achieving -90 dBm sensitivity for IoT applications[J]. Microelectronics Journal. 2024, 145: 1-8."
+        ],
+        [
+          "6) Yan Zhao, Jun Yang*, Chao Chen, Weiwei Shan, Peng Cao, Yongliang Zhou, Ziyu Li, and Tai Yang. Near-Threshold Wide-Voltage Design Review[J]. Tsinghua Science and Technology. 2023, 28 (4): 696-718."
+        ],
+        [
+          "7）Yan Zhao, Chao Chen, Wenjing Zhang and Jun Yang. A 2.4GHz Sub-passive RF Down-converter with Trans-frequency Current-reusing scheme achieving Low Flicker Noise and High Linearity[C]. 2024 IEEE International Symposium on Circuits and Systems (ISCAS), Singapore, Singapore, 2024, 1-5."
+        ],
+        [
+          "8）Yan Zhao, Chao Chen, Jun Yang. and Geliang Yang. A 55 μW BLE Wake-up Receiver with Offset-based Peak Detection Achieving −90dBm Sensitivity[C]. 2023 6th International Conference on Electronics Technology (ICET), Chengdu, China, 2023, 986-991."
+        ],
+        [
+          "9）Wenjing Zhang, Chao Chen, Yu Guo, Yan Zhao, and Wenhan Yang. A 2.4GHz 676μW Receiver Front-End with Passive Analog FIR Filtering Embedded in Down-Converter Achieving >60dB Blocker[C]. 2025 IEEE Radio Frequency Integrated Circuits Symposium (RFIC), San Francisco, CA, USA, 2025, 435–438."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "赵岩，陈超，杨军. 一种应用于逐次逼近型模数转换器的电源欠冲补偿电路[P]. 中国专利, CN.202011229474.5"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KK9TxldZfmIa9HWmX5oopHlAjRSw9e8FzUU5j8AT8wPs"
+}

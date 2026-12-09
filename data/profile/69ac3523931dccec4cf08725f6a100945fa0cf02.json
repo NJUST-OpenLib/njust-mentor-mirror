@@ -1,0 +1,211 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "邱爽",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "邱爽"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年7月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "qius@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "阵列天线与阵列信号处理、雷达信号处理"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.10 - 至今 南京理工大学电子工程与光电技术学院 博士后、副研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.09 - 2013.06 南京理工大学电子工程与光电技术学院 本科",
+          "2013.09 - 2019.06 南京理工大学电子工程与光电技术学院 博士",
+          "2017.11 - 2018.11 麦克马斯特大学电子与计算机工程系 国家公派联合培养博士研究生"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "入选中国科协“青年人才托举工程”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国兵工学会会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金青年科学基金"
+        ],
+        [
+          "上海航天科技创新基金（SAST）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Shuang Qiu, Xiaofeng Ma, Renli Zhang, Yubing Han, Wexing Sheng. A dual-resolution unitary ESPRIT method for DOA estimation based on sparse co-prime MIMO radar[J], Signal Processing, 2023, 202: 10873."
+        ],
+        [
+          "2. Shuang Qiu, Jianlin Ye, Renli Zhang, Xiaofeng Ma, Weixing Sheng. Random symmetric phase feeding compensation method for phased array radar based on equivalent monopulse model[J], IET Microwaves, Antennas & Propagation, 2023, 17(9): 731–748."
+        ],
+        [
+          "3. Renli Zhang, Nuo Chen, Shuang Qiu, Weixing Sheng. Periodic template compensation phase feeding method for phased array antenna[J], IET Microwaves, Antennas & Propagation, 2023, 17(1): 26-42."
+        ],
+        [
+          "4. Renli Zhang, Yuwei Shen, Shuang Qiu, Jintao Yu, Weixing Sheng. Polyphase waveform design for ISRJ suppression based on L-BFGS method[J], Digital Signal Processing, 2023, 133: 103840."
+        ],
+        [
+          "5. Hao Nan, Xiaofeng Ma, Minghui Dai, Shuang Qiu, Yubing Han. Ambiguity-free 2D DOA and Polarization Estimation for Mirrored Linear Crossed-dipole Arrays [J], IEEE Transactions on Aerospace and Electronic Systems, 2023. 已录用."
+        ],
+        [
+          "6. 张仁李, 朱蕾, 邱爽, 盛卫星. 单脉冲测角的二维分级主旁瓣干扰联合抑制方法[J]. 电子与信息学报, 2023. doi: 10.11999/JEIT221577."
+        ],
+        [
+          "7. 蔡晨曦, 邱爽, 张仁李, 马晓峰, 盛卫星. 基于流形分离的波束空间DOA估计算法研究[C]. 2023年全国天线年会, 哈尔滨, 2023, 2099-2101."
+        ],
+        [
+          "8. 王舒, 邱爽, 张仁李, 马晓峰, 盛卫星. 单脉冲雷达空间-时间-极化域多目标分辨方法研究[C]. 2023年全国天线年会, 哈尔滨, 2023, 689-691."
+        ],
+        [
+          "9. Shuang Qiu, Weixing Sheng, Xiaofeng Ma and T. Kirubarajan. A maximum likelihood method for joint DOA and polarization estimation based on manifold separation[J], IEEE Transactions on Aerospace and Electronic Systems, 2021, 57(4): 2481-2500."
+        ],
+        [
+          "10. Shuang Qiu, Weixing Sheng, Xiaofeng Ma, Yubing Han, Renli Zhang. A robust reduced-rank monopulse algorithm based on variable-loaded MWF with spatial blocking broadening and automatic rank selection[J], Digital Signal Processing, 2018, 78: 205-217."
+        ],
+        [
+          "11. Lin Zhu, Shuang Qiu, Yubing Han. Combined constrained adaptive sum and difference beamforming in monopulse angle estimation[J], IEEE Antennas and Wireless Propagation Letters, 2018, 17(12): 2314-2318."
+        ],
+        [
+          "12. Shuang Qiu, Xiaofeng Ma, Weixing Sheng, Yubing Han, Renli Zhang. Robust adaptive monopulse algorithm based on main lobe constraints and subspace tracking[J], EURASIP Journal on Advances in Signal Processing, 2017, 2017(14): 1-15."
+        ],
+        [
+          "13. Shuang Qiu, Weixing Sheng, Xiaofeng Ma, Yubing Han, Renli Zhang. Signal recovery method based on co-prime array[J], Journal of Systems Engineering and Electronics, 2017, 28(2): 224-234."
+        ],
+        [
+          "14. Shuang Qiu, Weixing Sheng, Lin Zhu, Xiaofeng Ma, Yubing Han, Renli Zhang. A robust adaptive beamformer based on low-rank property of steering matrix[C], 2016 IEEE International Symposium on Phased Array Systems and Technology, Waltham, MA, USA, 2016, 1-5."
+        ],
+        [
+          "15. Lin Zhu, Yubing Han, Shuang Qiu, Weixing Sheng, Xiaofeng Ma, Renli Zhang. A novel interference suppression focusing transformation for coherent wideband beamforming[C], 2016 IEEE International Symposium on Phased Array Systems and Technology, Waltham, MA, USA, 2016, 1-4."
+        ],
+        [
+          "16. 邱爽, 盛卫星, 马晓峰, 李兴熔, 汤红杰. 基于主瓣保形和协方差矩阵重构的稳健自适应单脉冲算法[C]. 中国宇航学会探测与导引技术专业委员会第五次学术交流会, 重庆, 2015, 1-8. （获会议优秀论文奖）"
+        ],
+        [
+          "17. Gui Fang, Shuang Qiu, Xiaofeng Ma, Weixing Sheng, Yubing Han. Robust adaptive beamforming based on fast rank-reducing MVB algorithm[C], Proceedings of 2014 3rd Asia-Pacific Conference on Antennas and Propagation, Harbin, China, 2014, 317-320."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "盛卫星, 马晓峰, 张仁李, 张书瑞, 邱爽. 数字波束形成与智能天线技术. 电子工业出版社, 2024-1."
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "南京理工大学阵列天线与阵列信号处理实验室长期从事阵列天线、自适应数字波束形成和波束赋形技术、大规模有源相控阵/数字阵列雷达/通信系统、目标特性建模和识别方面的教学与科研工作，近五年在IEEE Transactions on Aerospace and Electronic Systems、IEEE Transactions on Signal Processing、IEEE Transactions on Antenna and Propagation、Signal Processing 和电子信息学报等国内外核心期刊录用和发表相关学术论文100余篇，申请或授权发明专利50余项。"
+        ],
+        [
+          "阵列天线与阵列信号处理实验室在“十二五”期间， 承担1011重大专项1项、国家自然科学基金4项、总装预研项目3项、总装预研基金1项、重大横向合作项目1项、与科研院所横向合作项目数十项。近五年科研经费超过2000万。"
+        ],
+        [
+          "目前实验室共有团队成员100余名，其中专职教师8名，博士生15名，实验室负责人为盛卫星教授。实验室充分利用学校和学院的建设平台，结合自身的优势条件，广泛开展与国内外知名高校、科研院所的科研合作与交流，实验室研究生赴香港中文大学、新加坡国立大学、加州大学圣地亚哥分校 、McMaster大学、隆德大学、维拉纽瓦大学等开展访学多次，为研究生的培养提供了高端平台和畅通的渠道。"
+        ],
+        [
+          "实验室结合高校研究生培养模式，为研究生提供深度参与科研项目的机会，致力于阵列天线与阵列信号处理前沿技术研究及高层次人才的培养，欢迎本专业或者相近专业优秀学生的加入！"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOaNZc2Ps1US80qspy!cpETw-Bj614ubBDIkkP6a-RBT"
+}

@@ -1,0 +1,206 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "张文玲",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张文玲"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "山东省青岛市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wlzhang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0802|机械工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1）多物理场耦合的仿生软体机器人设计 2）面向深空的爬行机器人可控黏脱附关键技术 3）仿生非常规力学特性的可编程拓扑结构软材料"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国流变学青年奖"
+        ],
+        [
+          "全国流变学专业委员会委员"
+        ],
+        [
+          "江苏省机械工程学会摩擦学分会委员"
+        ],
+        [
+          "南京理工大学优秀班导师"
+        ],
+        [
+          "南京理工大学机械工程学院研招宣传先进个人"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "招收研究生方向："
+        ],
+        [
+          "0802机械工程 （包括机械电子工程、机械制造及其自动化、机械设计及理论学术硕士，以及机械工程专业硕士）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "2021.01-2024.12 国家自然科学基金面上项目 高冲击载荷下电/磁流变液的动态力学行为机理与调控"
+        ],
+        [
+          "2017.01-2019.12 国家自然科学基金青年基金 表面改性对颗粒间摩擦及其电/磁流变行为的影响研究"
+        ],
+        [
+          "2016.01-2017.12 清华大学摩擦学国家重点实验室（重点项目）表面改性对颗粒间摩擦及电/磁流变效应的影响研究"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "软体机器人方向："
+        ],
+        [
+          "Zhu Z S, Jin H, Duan A, Zhang W L*, Tian Y*, Bio-Inspired Soft Robots for Confined Spaces: Double-Mode Motion Regulation Based on Magnetic Self-Locking and Contact Sensing, Adv. Funct. Mater., 2026: e76500"
+        ],
+        [
+          "Alin Duan, Xiangyu Guo, Zihan Wan, Haofeng Zhang, Lei Wei, Wenling Zhang*, A multi-dimensional morphing soft robot adapted for confined spaces, Science China Technological Sciences, 2026, Accepted"
+        ],
+        [
+          "Duan A, Zhu Z, Wang M, Han X, Dai K, Xiong B, Zhang W L*, Magnetic Arthropod Soft Robot with Triboelectric Bionic Antennae for Obstacle Identifying and Avoidance, Mater. Des. 2024, 244, 113109."
+        ],
+        [
+          "Zhu Z, Dai K, Wang M, Jiang L, Bian L, Zhang W L*, Tian Y*,“Bobbit worm”-inspired Soft Adaptive Grasper with Self-generated Triboelectric Force Sensor, Adv. Sensor Res., 2024, 3, 2300154"
+        ],
+        [
+          "Chen S #, Yu Z #, Duan A, Tongne A, Li Y, Zhang W L*, A Kresling origami-enabled Soft Robot toward Autonomous Obstacle Avoidance and Wall Climbing, Sens. Actuators B Chem., 2025, 438, 137792."
+        ],
+        [
+          "智能机械超材料方向："
+        ],
+        [
+          "Aoyu Wang1,#, Fuhao Li1,#, Mingchuan Wang2, Zhisen Zhu1, Kejia Zhang1, Wenling Zhang1,*, Buckling-Actuated Tensegrity-Inspired Metamaterial with Quasi-Zero-Stiffness Plateau for Impact Mitigation, Thin-Walled Structures 231 (2026) 115368"
+        ],
+        [
+          "Meng Wang1,#, Hang Li 1,#, Cai Chen2, Mingchuan Wang2, Kejia Zhang1, Hyoung Jin Choi3, Wenling Zhang1,*, A Target-Load-Designable Magnetic-Bistable Beam Coupled Isolator for Broadband Vibration Isolation and High Energy Absorption, Defence Technology, https://doi.org/10.1016/j.dt.2026.06.013"
+        ],
+        [
+          "Zhu Z #, Wang M #, Wang A, Wang M, Xiong B, Tongne A, Zhang W L*, Improved Self-sensing Harsh-impact Absorber Merging Compression-torsion Metamaterial with Active Magnetorheological Effects, Nano Energy, 2025, 139, 110921."
+        ],
+        [
+          "Zhang K #, Yang B #, Zhu Z, Fu J, Han X, Zhang W L*, Dai K R*, Structural Optimized Mechanical Metamaterial for Multi Transient High-g Impact Suppression and Self-monitoring, Mater. Des., 2025, 253, 113884."
+        ],
+        [
+          "Zhu Z #, Wang Z #, Dai K*, Wang X, Zhang H, Zhang W L*, An Adaptive and Space-energy Efficiency Vibration Absorber System using a Self-sensing and Tunable Magnetorheological Elastomer, Nano Energy 2023, 117, 108927."
+        ],
+        [
+          "微型无人机攀附系统方向："
+        ],
+        [
+          "1. Cui W, Li Y, Sun T, Ling T, Guo S, Zhang W L*, Tian Y*, Gecko-inspired Contact-sensible and Self-adaptive Soft Gripping of Curved Flexible Surfaces, Friction, 2025,13, 9441027."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科三年级专业基础课《机电与微机电系统》"
+        ],
+        [
+          "本科生通识选修课《软体机器人》"
+        ],
+        [
+          "研究生专业课《Modern Sensor and Detection Technology》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导研究生获得国家奖学金"
+        ],
+        [
+          "指导研究生获得2023年“第八届软体机器人大会——基础理论与关键技术研讨暨软体机器人创新设计竞赛”三等奖"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKkyuRmOJ4CGeLlDQm5NfSZHLxzkSZjBLO7x3Y45TqC1"
+}

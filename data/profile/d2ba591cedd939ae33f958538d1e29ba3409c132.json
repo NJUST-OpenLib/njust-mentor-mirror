@@ -1,0 +1,322 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "付良威",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "付良威"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "孝感市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "fulw@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "宽频吸波复合材料，新型热电材料与器件"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0703|化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "全固态锂金属电池"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021/12-至今"
+        ],
+        [
+          "南京理工大学，化学与化工学院，副教授"
+        ],
+        [
+          "2018/09-2021/05"
+        ],
+        [
+          "韩国Sungkyunkwan University，能源科学系，博士后"
+        ],
+        [
+          "合作导师：Prof. Sung Wng Kim"
+        ],
+        [
+          "2016/01-2018/09"
+        ],
+        [
+          "南方科技大学，物理系，博士后"
+        ],
+        [
+          "合作导师：何佳清教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010/09-2015/12"
+        ],
+        [
+          "华中科技大学，材料科学与工程学院，材料学专业，工学博士"
+        ],
+        [
+          "导师：杨君友教授"
+        ],
+        [
+          "2006/09-2010/06"
+        ],
+        [
+          "武汉理工大学，材料科学与工程学院，材料科学与工程专业，工学学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省“SC”博士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金青年科学基金项目，中国博士后科学基金面上项目，校自主科研基金，重点实验室开放项目；参与工信部重点攻关项目、教育部“U40”等项目。"
+        ],
+        [
+          "科研经费较为充足，完全可以负担在读研究生的科研开销。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "28. Hao Xu, Youlong Wang, Weizong Wang, ****, Liangwei Fu*, Bingqing Xu*, Gen Zhang*, Ordered Ion-channel Strengthening Li+ Transport **** for Stable Solid-state Lithium Metal Batteries, 2026, Submitted"
+        ],
+        [
+          "27. Hongmin Guo, ****, Liangwei Fu*, Bingqing Xu*, Gen Zhang*, Programmable interface enables fast ion transport in ultrathin gel polymer electrolyte membranes by ****, 2026, Submitted"
+        ],
+        [
+          "26. Jie Huang, Kangpeng Jin, Chen Li, Hao Yang, Yiming Zhang, Xiyang Wang*, Ming Huang*, Zhen-Hua Ge*, and Liangwei Fu*, Electron Injection and Lattice Softening Lead to High Average ZT of n-Type Mg3(Sb, Bi)2/Cr and Efficient Full-Zintl Thermoelectric Module, Small, 2026, 22, e13811"
+        ],
+        [
+          "25. Chen Li#, Zihang Zhou#, Yue Lou, Liangwei Fu*, Lattice softening in thermoelectric materials, Microstructures, 2025, 5, 2025075"
+        ],
+        [
+          "24. Fanshi Wu, Yifan Shi, Xiaoqing Huang, Zhengchong Chen, Hongjun Zhang, Xiyang Wang*, Ming Huang*, Liangwei Fu*, Yue Lou,* and Biao Xu*, Unconventional Solvent-Doping-Induced Ultrahigh Carrier Mobility Leads to Excellent Thermoelectric Performance in Eco-Friendly Bi2S3 and SnS, Advanced Energy Materials, 2025, 2405859（一区）"
+        ],
+        [
+          "23. Fanshi Wu, Yifan Shi, Wanjia Zhang, Wei Zhao, Hao Yang, Wenxin Lai, Yue Lou, Zhenhua Yan, Zhan Shi, Zhenhua Ge, Xiyang Wang*, Liangwei Fu*, Biao Xu*, Constructing high-performance bulk thermoelectric composites by incorporating uniformly dispersed fullerene sub-nanoclusters, Acta Materialia, 2025, 283, 120540 （一区）"
+        ],
+        [
+          "22. Wei Zhao, Kangpeng Jin, Pengfei Xu, Fanshi Wu, Liangwei Fu*, and Biao Xu*, Bismuth Telluride Supported Sub?1 nm Polyoxometalate Cluster for High-Efficiency Thermoelectric Energy Conversion, Nano Letters, 2024, 24, 5361-5370 （一区）"
+        ],
+        [
+          "21. Chenghao Zhang, Kangpeng Jin, Hongliang Dong, Wenlong Xu, Pengfei Xu, Zhenhua Yan, Weiyun Zhao*, Biao Xu*, Liangwei Fu*, Synergistic enhancement of thermoelectric performance of n-type PbTe by resonant level and single-atom-layer vacancies, Nano Energy, 2024, 126, 109615 （一区）"
+        ],
+        [
+          "20. Kangpeng Jin, Haonan Nie, Fengxian Gao, Jiang-Jiang Ma, Mingfang Shu, Xi Yan, Zhen-Hua Ge, Xiao Gao, Weiyun Zhao, Ming Liu, Yuan Yu, Jie Ma*, Biao Xu*, and Liangwei Fu*, Thermo-Electro-Magnetic Interactions and ≈1 nm Fe Interfacial Layer Realize High Average ZT in Fe/Mg3(Sb,Bi)2 Below 300 °C, Advanced Functional Materials, 2024, 2418014（一区）"
+        ],
+        [
+          "19. Wenlong Xu, Bassem A. Al-Maythalony, Jiao Li, Xiang Li, Liangwei Fu*, and Biao Xu*, Amorphous Carbon-Modulated Mg3(Bi,Sb)2 and Electron-Poor CdSb for Ultralow-Cost Te-Free Refrigeration Modules, Advanced Functional Materials, 2024, 2414149（一区）"
+        ],
+        [
+          "18. Pengfei Xu, Kangpeng Jin, Yuan Yu, Ming Huang, Zhenhua Yan, Xiang Li, Xiao Gao*, Liangwei Fu*, and Biao Xu*, High-Performance Bi2Te3-Based Thermoelectrics Enabled by ≈1 nm Metal Chalcogenide Clusters with Size-Dependent Electron and Phonon Structures, Advanced Functional Materials, 2024, 2401240（一区）"
+        ],
+        [
+          "17. Fu Liangwei#,*, Jin Kangpeng#, Zhang Dan, Zhang Chenghao, Nie Haonan, Zhen Zixiong, Xiong Pan, Huang Ming, He JIaqing, Xu Biao*, Rashba effect and point-defect engineering synergistically improve the thermoelectric performance of the entropy-stabilized Sn0.8Ge0.2Te0.8Se0.2 alloy, Journal of Materials Chemistry A, 2023, 11, 24777-24788"
+        ],
+        [
+          "16. Huang Yuxin, Fu Liangwei*, Xu Biao*, Single-atom thermoelectric materials: a new oppotunity, Materials Lab, 2023, 2, 220059"
+        ],
+        [
+          "15. Xu Pengfei, Zhao Wei, Liu Xixi, Jia Baohai, He Jiaqing*, Liangwei Fu*, Xu Biao*, Dramatic Enhancement of Thermoelectric Performance in PbTe by Unconventional Grain Shrinking in the Sintering Process, Advanced Materials, 2022, 34, e2202949（一区）"
+        ],
+        [
+          "14. Wu Fanshi, Yuan Junjie, Lai Wenxin, Liangwei Fu*, Xu Biao*, Realizing nearly isotropic thermoelectric properties in 2D-layered SnS nanomaterials through highly symmetric metastable-phase powder precursors, Nano Research, 2022, 15, 7713-7722"
+        ],
+        [
+          "13. Yuan Junjie, Jin Kangpeng, Shi Zhan, Liangwei Fu*, Xu Biao*, Enhanced thermoelectric performance of polycrystalline SnSe by doping with the heavy rare earth element Yb, Journal of Alloys and Compounds, 2022, 907, 164438"
+        ],
+        [
+          "12. Fu Liangwei#, Park Kwansu#, Kim Sang-Il, Kim Bongju, Song Hyun Yong, Choi Wooseon, Kim Young-Min, Hwang Jae-Yeol*, Lee Kyu Hyoung*, Kim Sung Wng*, High-Performance Bismuth Antimony Telluride Thermoelectric Membrane on Curved and Flexible Supports, ACS Energy Letters, 2021, 6, 2378-2385（一区）"
+        ],
+        [
+          "11. Fu Liangwei#, Lee Kyu Hyoung#, Kim Sang-Il, Lim Jae-Hong, Choi Wooseon, Cheng Yudong, Oh Min-Wook, Kim Young-Min*, Kim Sung Wng*, Hidden role of intrinsic Sb-rich nano-precipitates for high-performance Bi2-xSbxTe3 thermoelectric alloys, Acta Materialia, 2021, 215, 117058（一区）"
+        ],
+        [
+          "10. Kim, Y. M#; Lee, K. H.#; Fu L.#; Oh, M. W.; Yang, S. H.; Ning, S.; Han, G.; Kim, M. Y.; Kim, J. S.; Jeong M.; Jang, J.; Lee, E.; Okunishi, E.; Sawada, H.; Kim, S. I.; Pennycook, S. J.; Lee, Y. H.; Kim, S. W.*，Atomic-scale chemical mapping of copper dopants in Bi2Te2.7Se0.3 thermoelectric alloy，Materials Today Physics, 2021, 17, 100347（一区）"
+        ],
+        [
+          "9. Xu Xiao, Cui Juan, Fu Liangwei*, Huang Yi, Yu Yong, Zhou Yi, Wu Di*, He Jiaqing*, Enhanced Thermoelectric Performance Achieved in SnTe via the Synergy of Valence Band Regulation and Fermi Level Modulation, ACS Applied Materials & Interfaces, 2021, 13, 50037-50045"
+        ],
+        [
+          "8. N. Nasir, K. H. Lee, S. I. Kim, H. S. Kim, J. H. Lim, Liangwei Fu*, S. W. Kim*, Improvement in the thermoelectric performance of highly reproducible n-type (Bi,Sb)2Se3 alloys by Cl-doping, RSC Advances, 2020, 10, 24663"
+        ],
+        [
+          "7. R. C. Huang, Y. Huang, B. Zhu, M. He, Z. H. Ge, Liangwei Fu*, J. Q. He*, Large enhancement of thermoelectric performance of InTe compound by sintering and CuInTe2 doping, Journal of Applied Physics, 2019, 126, 125108"
+        ],
+        [
+          "6. Fu Liangwei, Cui Juan, Yu Yong, Huang Yi, Wang Yifan, Chen Yue, He Jiaqing*，Achieving a fine balance between the strong mechanical and high thermoelectric properties of n-type PbTe–3% Sb materials by alloying with PbS，Journal of Materials Chemistry A, 2019, 7, 6304-6311"
+        ],
+        [
+          "5. Fu Liangwei, Yin Meijie, Wu Di, Li Wei, Feng Dan, Huang Li, He Jiaqing*，Large enhancement of thermoelectric properties in n-type PbTe via dual-site point defects，Energy & Environmental Science, 2017, 10, 2030-2040（一区）"
+        ],
+        [
+          "4. Fu Liangwei#, Jiang, Qinghui#, Yang, Junyou*, Peng, Jiangying, Xiao, Ye, Luo, Yubo, Zhou, Zhiwei, Zhang, Dan, Enhancement of thermoelectric properties of Ce0.9Fe3.75Ni0.25Sb12p-type skutterudite by tellurium addition, Journal of Materials Chemistry A, 2016, 4, 16499-16506"
+        ],
+        [
+          "3. Fu Liangwei, Yang Junyou*, Jiang Qinghui, Xiao Ye, Luo Yubo, Zhang Dan, Zhou Zhiwei, Thermoelectric Performance Enhancement of CeFe4Sb12 p-Type Skutterudite by Disorder on the Sb4 Rings Induced by Te Doping and Nanopores, Journal of Electronic Materials, 2016, 3, 1240-1244"
+        ],
+        [
+          "2. Fu Liangwei, Yang Junyou*, Peng Jiangying, Jiang Qinghui, Xiao Ye, Luo Yubo, Zhang Dan, Zhou Zhiwei, Zhang Mingyang, Cheng, Yudong, Cheng, Fuqiang, Enhancement of thermoelectric properties of Yb-filled skutterudites by an Ni-Induced core-shell structure, Journal of Materials Chemistry A, 2015, 3, 1010-1016"
+        ],
+        [
+          "1. Fu, L. W.; Yang, J. Y.*; Xiao, Y.; Peng, J. Y.; Liu, M.; Luo, Y. B.; Li, G.; AgSbTe2 nanoinclusion in Yb0.2Co4Sb12 for high performance thermoelectrics, Intermetallics, 2013, 43, 79-84"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "已授权专利"
+        ],
+        [
+          "2、复合铁磁性铁单质的Mg3 (Sb ,Bi)2基热电材料及其制备方法，徐骉，聂浩楠，付良威，2024，申请公布号：CN 118055677 A"
+        ],
+        [
+          "1、铋和铟双掺杂的碲化铅热电材料及其制备方法，徐骉，张铖昊，付良威，2024，申请公布号：CN 118159115 A"
+        ],
+        [
+          "申请中的专利"
+        ],
+        [
+          "1、铜掺杂的 Cd0.5Zn0.5Sb 热电材料及其制备方法，付良威，李辰，黄洁，2025，申请号：2025119411598"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "讲授课程：《无机化学》；"
+        ],
+        [
+          "授课对象：化学与化工学院大一本科生。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导研究生7名（已顺利毕业4名）；协助指导博士研究生2名。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "张根，南京理工大学化学与化工学院教授，博士生导师，国家级青年人才，高校青年教师科研创新能力支持项目（U40）；"
+        ],
+        [
+          "苏剑，南京理工大学化学与化工学院教授，博士生导师，中共党员；"
+        ],
+        [
+          "许冰清，南京理工大学化学与化工学院副教授、硕士生导师，入选江苏省“SC博士”、科技副总、科技镇长团成员；"
+        ],
+        [
+          "付良威，南京理工大学化学与化工学院副教授、硕士生导师，中共党员，入选江苏省“SC博士”;"
+        ],
+        [
+          "陈轶群，南京理工大学化学与化工学院副教授。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMO3W-iOilTTp!N5YRVgStZVvchaxu5AAkp7jIan4OcM"
+}

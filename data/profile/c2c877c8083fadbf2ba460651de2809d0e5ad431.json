@@ -1,0 +1,305 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "王放",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王放"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年9月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏徐州市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wfnjust@126.com"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/stwl/wf/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "瞬态物理全国重点实验室"
+        },
+        {
+          "label": "研究方向",
+          "value": "气相/气液两相爆轰传播机理、旋转爆轰/斜爆轰发动机、高精度数值仿真方法。 欢迎兵器、动力、力学等相关专业和感兴趣的同学邮件联系。"
+        }
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2026，新城市教育基金奖后备学科带头人奖"
+        ],
+        [
+          "2025，World's Top 2% Scientists"
+        ],
+        [
+          "2024，江苏省333人才第三层次"
+        ],
+        [
+          "2024，江苏省青托（省科协资助）"
+        ],
+        [
+          "2024，省部级科技进步二等奖"
+        ],
+        [
+          "2024，南京理工大学紫金青年学者"
+        ],
+        [
+          "2022，江苏省卓越博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Propulsion and Energy 青年编委、南京理工大学学报青年编委"
+        ],
+        [
+          "AIAA Young Professional Member, The Combustion Institute Member"
+        ],
+        [
+          "中国兵工学会、中国力学学会、中国工程热物理学会会员"
+        ],
+        [
+          "国际SCI期刊Combustion and Flame、Proceedings of the Combustion Institute、Fuel、Aerospace Science and Technology、Physics of Fluids、International Journal of Hydrogen Energy、Acta Astronautica等期刊审稿人"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金面上及青年项目、江苏省自然科学基金、中国博士后站中特助及面上资助、江苏省卓越博士后、江苏省青托、南京理工大学国防杰出人才培育基金等项目。参与项目若干。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "一、一作/通讯学术论文（注：下划线为指导的学生，*为通讯作者。合作论文若干，不再列出）："
+        ],
+        [
+          "Dong S Y, Weng C S, Wang F*, Control of the upstream oblique shock wave via discrete suction slots in kerosene/air ramjet rotating detonation engine[J].Aerospace Science and Technology, 2026.(SCI)"
+        ],
+        [
+          "Wang X,Weng C S, Wang F*. Effects of the fuel concentration ratio and air throat width on hydrogen/ammonia/air rotating detonation engines[J]. International Journal of Hydrogen Energy, 2026.(SCI)"
+        ],
+        [
+          "Zhao F, Wang F*, Weng CS. Numerical study on the effect of discrete fuel distribution on oblique detonation initiation and structure[J]. Propulsion and Energy. 2026."
+        ],
+        [
+          "Liu Q Y, Wang F*, Zhao F, Weng C S, Zhao Q J. Roles of acoustic impedance and acoustic velocity ratios on semi-confined detonation propagation[J]. AIAA Journal, 2026.(SCI)"
+        ],
+        [
+          "Zhao F, Xu H F, Wang F*, Weng C S, Numerical research on nozzle effect in H2/O2 rocket rotating detonation engine, Aerospace Science and Technology, 2025.(SCI)"
+        ],
+        [
+          "Jiang H Z, Feng W, Cao W B, Wang F*, Weng C S, Numerical research on the non-premixed two-phase kerosene/air ramjet rotating detonation engines with divergent isolators[J]. Physics of Fluids, 2025. (SCI)"
+        ],
+        [
+          "Liu Q Y, Wang F*, Weng C, Hu B, Zhao, Q. Layered detonation propagation subject to bilateral expansion: Role of the air layer height[J]. Physics of Fluids, 2025. (SCI)"
+        ],
+        [
+          "Xu H F, Wang F*, Weng C. Investigation on H2/O2 rocket rotating detonation engine with annular and hollow combustors[J]. Aerospace Science and Technology, 2025, 159: 109981.(SCI)"
+        ],
+        [
+          "Cao W B, Wang F*, Weng C, Zhang H. The role of isolators in two-phase kerosene/air rotating detonation engines[J]. Defence Technology, 2025: 1-14.(SCI)"
+        ],
+        [
+          "徐鸿飞, 王放*, 武郁文, 翁春生. 基于小尺寸模型分析氢氧旋转爆轰波传播的不稳定性机制[J]. 爆炸与冲击, 2024, 45(01): 32-40.(EI)"
+        ],
+        [
+          "刘秋月, 王放*, 翁春生, 赵庆军. 预混煤油/空气两相旋转爆轰传播特性数值研究[J]. 推进技术, 2024, 45(19): 118-128.(EI)"
+        ],
+        [
+          "Cao W B, Liu Q Y, Wang F*, Weng C S. Effects of the droplet size and engine size on two-phase kerosene/air rotating detonation engines in flight operation conditions[J]. Acta Astronautica, 2024, 223: 108-118.(SCI)"
+        ],
+        [
+          "Wang F, Weng C, Zhang H. Semi-confined layered kerosene/air two-phase detonations bounded by nitrogen gas[J]. Combustion and Flame, 2023, 258: 113104.(SCI)"
+        ],
+        [
+          "Wang F*, Liu Q Y, Weng C S. On the feasibility and performance of the ammonia/hydrogen/air rotating detonation engines[J]. Physics of Fluids, 2023, 35(6): 066133.(SCI)"
+        ],
+        [
+          "Wang F*, Cao W B, Weng C S. Numerical research on kerosene/hydrogen/air rotating detonation engines with discrete injection strategies[J]. Physics of Fluids, 2023, 35(11): 116109.(SCI)"
+        ],
+        [
+          "Wang F*, Weng C. Effects of Divergence Inlet on Kerosene/Air Rotating Detonation Engines[J]. AIAA Journal, 2022, 60(8): 4578-4600.(SCI)"
+        ],
+        [
+          "Wang F*, Weng C. Preliminary Criterion for Positive Total Pressure Gain in Kerosene/Air Rotating Detonation Combustor[J]. AIAA Journal, 2022, 60(12): 6548-6556.(SCI)"
+        ],
+        [
+          "Wang F, Weng C S. Numerical research on two-phase kerosene/air rotating detonation engines[J]. Acta Astronautica, 2022, 192: 199-209.(SCI)"
+        ],
+        [
+          "Wang F, Zhang H W, Bai Q D, Weng C S. Numerical simulations of vapor kerosene/air rotating detonation engines with different slot inlet configurations[J]. Acta Astronautica, 2022, 194: 286-300.(SCI)"
+        ],
+        [
+          "Wang F, Weng C S, Wu Y W, Bai Q D, Zheng Q, Xu H. Effects of total pressures and equivalence ratios on kerosene/air rotating detonation engines using a paralleling CE/SE method[J]. Defence Technology, 2021, 17(6): 1805-1816.(SCI)"
+        ],
+        [
+          "Wang F, Weng C S, Wu Y W, Bai Q D, Zheng Q A, Xu H. Numerical research on kerosene/air rotating detonation engines under different injection total temperatures[J]. Aerospace Science and Technology, 2020, 103: 105899.(SCI)"
+        ],
+        [
+          "王放，翁春生，武郁文，白桥栋，郑权. 气体与液体两相连续旋转爆轰波二维数值模拟研究[J]. 兵工学报, 2020, 41(4): 681-691.(EI)"
+        ],
+        [
+          "王放，翁春生，李宝星，武郁文，郑权. 连续旋转爆轰波传播过程试验研究[J]. 固体火箭技术, 2018, 41(6): 688-693."
+        ],
+        [
+          "Wang F, Weng C. Three-Dimensional Numerical Research on the External Flow Field of Three-Tube Pulse Detonation Engines[C]. 30th International Symposium on Ballistics. LONG BEACH, CALIFORNIA, USA. 11–15 SEPTEMBER, 2017.(EI)"
+        ],
+        [
+          "二、会议报告："
+        ],
+        [
+          "Wang F, The Fourth International Conference on High Temperature Gas Dynamics, 2024, Beijing, 特邀报告+分会场主持人"
+        ],
+        [
+          "王放, 第九届全国青年燃烧学术会议，2024，北京，邀请报告"
+        ],
+        [
+          "Wang F, 29th International Colloquium on the Dynamics of Explosions and Reactive Systems, 2023, Siheung, Korea, 邀请报告"
+        ],
+        [
+          "Wang F, The First International OpenFOAM Combustion Workshop, 2023, Chongqing，China，邀请报告"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "一种***发动机，2022，授权"
+        ],
+        [
+          "一种应用于**装置，2023，授权"
+        ],
+        [
+          "一种激波**发动机，2025，受理"
+        ],
+        [
+          "基于广义ZND理论***求解方法，2025，受理"
+        ],
+        [
+          "DECOMPOSITION FOR CE/SE，2022，授权"
+        ],
+        [
+          "RECONSTRUCTION FOR CE/SE，2022，授权"
+        ],
+        [
+          "气液两相爆轰动力分析系统，2022，授权"
+        ],
+        [
+          "斜爆轰发动机流动过程及推进性能求解软件，2024，授权"
+        ],
+        [
+          "气相斜爆轰波的驻定范围求解软件，2024，授权"
+        ],
+        [
+          "氢氧爆轰流场仿真求解软件，2024，授权"
+        ],
+        [
+          "旋转爆轰发动机隔离段和燃烧室入口流场参数预示软件，2024，授权"
+        ],
+        [
+          "爆轰波侧向膨胀的普适性**计算软件，2025，授权"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "2022级3人：刘秋月（转博，北方工业奖学金）；曹文博（国家奖学金，优秀毕业生，优秀硕士学位论文）；徐鸿飞（国家奖学金，优秀硕士学位论文）"
+        ],
+        [
+          "2023级1人：赵凡（转博）"
+        ],
+        [
+          "2024级3人：江昊泽（国家奖学金）；郝天驰（转博）；王昕"
+        ],
+        [
+          "2025级4人：陈晓宇；于萌萌；董尚阳；徐晖育"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN!jkQKthOaXBRvrwCxWcMLzX8dq-4xnkekGkv!clev6"
+}

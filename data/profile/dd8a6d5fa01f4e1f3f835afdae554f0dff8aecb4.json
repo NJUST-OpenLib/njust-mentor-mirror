@@ -1,0 +1,235 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "董姜鑫",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "董姜鑫"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1991年11月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "jxdong@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "人工智能、计算机视觉 真诚地欢迎对人工智能、计算机视觉领域感兴趣的同学报考本人的硕士、博士研究生！ 希望我们可以共同努力，探索未知、逐梦星辰！"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2021.10-至今 南京理工大学 计算机科学与工程学院 教授"
+        ],
+        [
+          "2020.03-2021.09 德国马普所计算机研究所 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014.09-2019.12 大连理工大学 计算数学 博士"
+        ],
+        [
+          "2010.09-2014.06 大连理工大学 信息与计算科学 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "· 领域主席 (Area Chair)：CVPR、ICCV、ICML、ECCV等顶级国际会议"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "· 视觉内容恢复与增强 (2026.01.01-2028.12.31)"
+        ],
+        [
+          "国家自然科学基金青年科学基金项目B类（原优秀青年科学基金项目）"
+        ],
+        [
+          "· 知识指导的图像去模糊深度学习方法研究 (2023.01.01-2026.12.31)"
+        ],
+        [
+          "国家自然科学基金面上项目"
+        ],
+        [
+          "· 真实场景下的图像去模糊深度学习方法研究(2022.08.01-2025.08.01)"
+        ],
+        [
+          "南京理工大学自主科研项目"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近年来代表性论文："
+        ],
+        [
+          "· Xiang Chen (学生), Jinshan Pan, Jiangxin Dong, Jinhui Tang. Towards Unified Deep Image Deraining: A Survey and a New Benchmark. IEEE Trans. Pattern Anal. Mach. Intell. 47(7): 5414-5433 (2025). CCF-A类期刊"
+        ],
+        [
+          "· Junyang Chen (学生), Jinshan Pan, Jiangxin Dong*. FaithDiff: Unleashing Diffusion Priors for Faithful Image Super-resolution. CVPR 2025: 28188-28197. CCF-A类会议"
+        ],
+        [
+          "· Lingshun Kong (学生), Jiangxin Dong, Jinhui Tang, Ming-Hsuan Yang, Jinshan Pan. Efficient Visual State Space Model for Image Deblurring. CVPR 2025: 12710-12719. CCF-A类会议"
+        ],
+        [
+          "· Mingjun Zheng (学生), Long Sun, Jiangxin Dong, Jinshan Pan. Efficient Video Super-Resolution for Real-time Rendering with Decoupled G-buffer Guidance. CVPR 2025: 11328-11337. CCF-A类会议"
+        ],
+        [
+          "· Lingshun Kong (学生), Jiawei Zhang, Dongqing Zou, Jimmy S. J. Ren, Xiaohe Wu, Jiangxin Dong, Jinshan Pan. DeblurDiff: Real-World Image Deblurring with Generative Diffusion Models. NeurIPS 2025. CCF-A类会议"
+        ],
+        [
+          "· Changguanng Wu (学生), Jiangxin Dong, Chengjian Li, Jinhui Tang. Plenodium: UnderWater 3D Scene Reconstruction with Plenoptic Medium Representation. NeurIPS 2025. CCF-A类会议"
+        ],
+        [
+          "· Hao Li (学生), Xiang Chen, Jiangxin Dong, Jinhui Tang, Jinshan Pan. FoundIR: Unleashing Million-scale Training Data to Advance Foundation Models for Image Restoration. ICCV 2025. CCF-A类会议"
+        ],
+        [
+          "· Xiang Chen (学生), Jinshan Pan, Jiangxin Dong. Bidirectional Multi-Scale Implicit Neural Representations for Image Deraining. CVPR 2024. CCF-A类会议"
+        ],
+        [
+          "· Yixin Yang (学生), Jiangxin Dong, Jinhui Tang, and Jinshan Pan. ColorMNet: A Memory-based Deep Spatial-Temporal Feature Propagation Network for Video Colorization. ECCV 2024."
+        ],
+        [
+          "· Mingjun Zheng (学生), Long Sun, Jiangxin Dong, and Jinshan Pan. SMFANet: A Lightweight Self-Modulation Feature Aggregation Network for Efficient Image Super-Resolution. ECCV 2024."
+        ],
+        [
+          "· Lingshun Kong (学生), Jiangxin Dong*, Jianjun Ge, Mingqiang Li, Jinshan Pan*. Efficient Frequency Domain-based Transformers for High-Quality Image Deblurring. CVPR 2023: 5886-5895. CCF-A类会议"
+        ],
+        [
+          "· Long Sun (学生), Jiangxin Dong, Jinhui Tang, Jinshan Pan. Spatially-Adaptive Feature Modulation for Efficient Image Super-Resolution. ICCV 2023: 13144-13153. CCF-A类会议"
+        ],
+        [
+          "· Xiang Li (学生), Jiangxin Dong, Jinhui Tang, Jinshan Pan. DLGSANet: Lightweight Dynamic Local and Global Self-Attention Network for Image Super-Resolution. ICCV 2023: 12746-12755. CCF-A类会议"
+        ],
+        [
+          "· Jiangxin Dong, Haoran Bai, Jinhui Tang, Jinshan Pan. Deep Unpaired Blind Image Super-Resolution Using Self-supervised Learning and Exemplar Distillation. International Journal of Computer Vision 133:8253-8266 (2023). CCF-A类期刊"
+        ],
+        [
+          "· Jiangxin Dong, Jinshan Pan, Zhongbao Yang, Jinhui Tang. Multi-Scale Residual Low-Pass Filter Network for Image Deblurring. ICCV 2023: 12345-12354. CCF-A类会议"
+        ],
+        [
+          "· Jiangxin Dong, Jinshan Pan, Jimmy S. Ren, Liang Lin, Jinhui Tang, Ming-Hsuan Yang. Learning Spatially Variant Linear Representation Models for Joint Filtering. IEEE Trans. Pattern Anal. Mach. Intell. 44(11): 8355-8370 (2022). CCF-A类期刊"
+        ],
+        [
+          "· Jiangxin Dong*, Stefan Roth, Bernt Schiele. DWDN: Deep Wiener Deconvolution Network for Non-Blind Image Deblurring. IEEE Trans. Pattern Anal. Mach. Intell. 44(12): 9960-9976 (2022). CCF-A类期刊"
+        ],
+        [
+          "· Jiangxin Dong, Jinshan Pan. Deep Outlier Handling for Image Deblurring. IEEE Trans. Image Process. 30: 1799-1811 (2021). CCF-A类期刊"
+        ],
+        [
+          "· Jiangxin Dong, Stefan Roth, Bernt Schiele. Learning Spatially-Variant MAP Models for Non-Blind Image Deblurring. CVPR 2021: 4886-4895. CCF-A类会议"
+        ],
+        [
+          "· Jiangxin Dong, Jinshan Pan. Physics-Based Feature Dehazing Networks. ECCV (30) 2020: 188-204."
+        ],
+        [
+          "· Jiangxin Dong, Stefan Roth, Bernt Schiele. Deep Wiener Deconvolution: Wiener Meets Deep Learning for Image Deblurring. NeurIPS 2020. CCF-A类会议"
+        ],
+        [
+          "· Jiangxin Dong, Jinshan Pan, Deqing Sun, Zhixun Su, Ming-Hsuan Yang. Learning Data Terms for Non-blind Deblurring. ECCV (11) 2018: 777-792."
+        ],
+        [
+          "· Jiangxin Dong, Jinshan Pan, Zhixun Su, Ming-Hsuan Yang. Blind Image Deblurring with Outlier Handling. ICCV 2017: 2497-2505. CCF-A类会议"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程《机器学习》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "欢迎有较好的数学与英语基础、较强的编程能力，且对计算机视觉、人工智能等领域感兴趣的同学与我联系。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KHK4sgQmFrVoqcgD1YBYZdxEPlVNjAjZJt-7m8HT0Hc3"
+}

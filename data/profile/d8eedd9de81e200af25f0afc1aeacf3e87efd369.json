@@ -1,0 +1,277 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "康炜",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "康炜"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年6月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国民主同盟盟员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "kw@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "移动通信电路、 雷达系统、射频电路和芯片设计"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "起止时间",
+          "学校或工作单位",
+          "本人身份（职务/职称）"
+        ],
+        [
+          "2009年7月-2014年5月",
+          "南京理工大学",
+          "讲师/硕士生导师"
+        ],
+        [
+          "2009年7月-2014年6月",
+          "南京理工大学",
+          "副教授"
+        ],
+        [
+          "2025年6月-至今",
+          "南京理工大学",
+          "教授"
+        ],
+        [
+          "2018年10月-2019年10月",
+          "美国德州大学达拉斯分校",
+          "访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2022-2023年度校级一类奖励 “优秀教师”"
+        ],
+        [
+          "2020年工信部 科学技术奖励 “科研进步二等奖”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省集成电路学会模拟集成电路专业委员会委员"
+        ],
+        [
+          "第15届毫米波与太赫兹全球研讨会（GSMM2024)“Microwave and Millimeter-wave Biomedical Sensing Technology”分论坛主席"
+        ],
+        [
+          "第12届亚太天线传播会议（APCAP)\"High-performance Computing Mehtods and Techniques for Electromagnetic Inverse Problems\"分论坛主席"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "包括国家重大专项，国防重大重点项目，装备型号项目，国防预研项目等。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Wei Kang, Wang Hui, Yang Guo, “Dual-Band Coupler Links With CRLH Lines”, Microwave & RF, 2012, 51(8), pp. 855-864"
+        ],
+        [
+          "2. Wei Kang, Wang Hui, Miao Chen, “A high performance balun bandpass filter with very simple structure”, Progress in Electromagnetics Research Letters, 2012, 31, pp. 169-176"
+        ],
+        [
+          "3. Wei Kang, Miao Chen, Yang Guo, “Filter's Multiple TZs Afford Flexible Tuning”, Microwave & RF, 2012, 51(2), pp. 86-90"
+        ],
+        [
+          "4. Wei Kang, Yang Guo, Wang Hui, “Miniaturized dual-mode composite-right/left-handed line resonator filter with wide harmonic suppression”, Progress in Electromagnetics Research Letters, 2012, 28, pp. 73-81"
+        ],
+        [
+          "5. Wei Kang, Wei Hong, JianYi Zhou, “Performance improvement and size reduction of microstrip dual-mode bandpass filter”, IET Electronics Letters, 2008, 44(6), pp. 421-422"
+        ],
+        [
+          "6. Wei Kang, Wei Hong, Jianyi Zhou, “Improvement of the Amplitude Flatness of A Broadband RF Transmitter by Using The Complementary Characteristic Of a Bandpass Filter”, Microwave & RF, 2008, 64(12), pp.145-150"
+        ],
+        [
+          "7. Wei Kang, Wei Hong, Jianing Zhao, “Optimized Transceiver Aids Broadband Wireless Access”, Microwave & RF, 2007, 46(6), pp. 57-61"
+        ],
+        [
+          "8. Wei Kang, Wei Hong, Jianyi Zhou, “Dual-mode bandpass filter using defected ground structures for coupling enhancement and harmonic suppression”, International Conference on Microwave and Millimeter Wave technology, 2008, 1(4), pp.372-374"
+        ],
+        [
+          "9. Hao Zhang, Wei Kang, Wen Wu, “ Differential substrate integrated waveguide bandpass filter with improved common-mode suppression utilising complementary split-ring resonators”, IET Electronics Letters, 2017, 53(7), pp.508-510."
+        ],
+        [
+          "10. Hao Zhang, Wei Kang, Wen Wu, “ Dual-band substrate integrated waveguide bandpass filter utilizing complementary split ring resonators”, accepted by IET Electronics Letters"
+        ],
+        [
+          "11. Kai Zhou, Wei Kang, Wen Wu,“ Compact dual-band balanced bandpass filter based on double-layer SIW structure”, IET Electronics Letters, 2016, 52(18), pp.1537-1539"
+        ],
+        [
+          "12. Hui Wang, Wei Kang, Guo Yang, and Wen Wu, “A wideband differential bandpass filter based on T-shaped stubs and single ring resonator”, Progress In Electromagnetics Research Letters, 2013, 40, pp. 39-48"
+        ],
+        [
+          "13. Jin Xu, Wei Kang, Chen Miao, Wen Wu, “ Sharp rejection UWB bandpass filter with notched band”, IET Electronics Letters, 2012, 48(16), p.1005-1006."
+        ],
+        [
+          "14. Hui Wang, Wei Kang, Chen Tan, and Wen Wu, “A balun-bandpass filter with good in-band performance and wide stopband”, Journal of Electronics (China), 2012, 29(5), pp. 456-460"
+        ],
+        [
+          "15. Hui Wang, Wei Kang, Chen Miao, and Wen Wu, “Cross-shaped UWB bandpass filter with sharp skirt and notched band”, IET Electronics Letters, 2012, 48(2), pp. 96-97"
+        ],
+        [
+          "16. Hao Zhang, Wei Kang, Wen Wu, “A novel compact dual-band branch-line coupler with cross-shaped stubs”, in IEEE International Conference on Ubiquitous Wireless Broadband (ICUWB), 2016, pp. 1-4"
+        ],
+        [
+          "17. Hao Zhang, Wei Kang, Wen Wu, “A novel compact dual-band branch-line coupler with cross-shaped stubs”, IEEE International Conference on Microwave and Millimeter Wave Technology (ICMMT), 2016, pp. 976-978."
+        ],
+        [
+          "18. Zhou Kai, Wei Kang, Wen Wu, “A compact SIW balanced bandpass filter with high selectivity and good common-mode suppression”, IEEE International Conference on Microwave and Millimeter Wave Technology (ICMMT), 2016, pp. 76-78."
+        ],
+        [
+          "19. Hui Wang, Wei Kang, Qiang Wang, Chen Tan, Song Tao Liang, and Wen Wu, “A co-planar waveguide structure used for UWB communication systems with multiple notched bands”, in 4th International High Speed Intelligent Communication Forum, Nan Jing, China, 2012, pp. 1-4"
+        ],
+        [
+          "20. Chuanming Zhu, Jin Xu, Wei Kang, “Design of Balun-Integrated Switchable Low-Pass Bandpass Triplexer”, IEEE Microwave and Wireless Components Letters, 2017, 27(4), pp. 353–355"
+        ],
+        [
+          "21. Chuanming Zhu, Jin Xu, Wei Kang, Zhenxin Hu, Wen Wu, “Design of miniaturised balun filter with tunable power division ratio and centre frequency”, IET Electronics Letters, 2017, 53(12), pp.787-789."
+        ],
+        [
+          "22. Chuanming Zhu, Jin Xu, Wei Kang, Wen Wu, “Four-Way Microstrip Lumped-Element Reconfigurable Dual-Mode Filtering Power Divider”, accepted by IEEE Transactions on Industrial Electronics"
+        ],
+        [
+          "23. Chuanming Zhu, Jin Xu, Wei Kang, Wen Wu,“ Microstrip switchable filtering power divider with three operating modes”, IET Electronics Letters, 2016, 52(25), pp.2046-2048"
+        ],
+        [
+          "24. Chuanming Zhu, Jin Xu, Wei Kang, Wen Wu, “Compact QB-BPF based on single PMR”, IET Electronics Letters, 2016, 52(17), pp.1463-1465"
+        ],
+        [
+          "25. Yijin Shen, Hui Wang, Wei Kang, Wen Wu, “Dual-Band SIW Differential Bandpass Filter With Improved Common-Mode Suppression”, IEEE Microwave and Wireless Components Letters, 2015, 25(2), pp. 100-102"
+        ],
+        [
+          "26. Chuanming Zhu, Jin Xu, Wei Kang, Wen Wu,“ High-selectivity tri-band bandpass filter with ultra-wide stopband”, IET Electronics Letters, 2015, 51(20), p.2046-2048"
+        ],
+        [
+          "27. Chuanming Zhu, Jin Xu, Wei Kang, Wen Wu,“ Cross-shaped UWB bandpass filter with sharp skirt and notched band”, IET Electronics Letters, 2012, 51(20), p.2046-2048"
+        ],
+        [
+          "28. Jin Xu, Wen Wu, Wei Kang, Chen Miao, “ Compact UWB Bandpass Filter With a Notched Band Using Radial Stub Loaded Resonator”, IEEE Microwave and Wireless Components Letters, 2012, 22(7), pp.351-353"
+        ],
+        [
+          "29. Hui Wang, Guo Yang, Wei Kang, Chen Miu, and Wen Wu, “Application of cross-shaped resonator to the ultra-wideband bandpass filter design”, IEEE Microwave and Wireless Components Letters, 2011, 21(12), pp. 667-669"
+        ],
+        [
+          "30. Hui Wang, Yi Yuan Zheng, Wei Kang, Chen Miao, and Wen Wu, “UWB bandpass filter with novel structure and super compact size”, IET Electronics Letters, 2012, 48(17), pp. 1068-1069"
+        ],
+        [
+          "31. Hui Wang, Yu Qian Yang, Wei Kang, Wen Wu, Kam Weng Tam, and Sut Kam Ho, “Compact ultra-wideband diferential bandpass filter using self-coupled ring resonator”, IET Electronics Letters, 2013, 49(18), pp. 1156-1157"
+        ],
+        [
+          "32. Hui Wang, Xuan Li, Wei Kang, Chen Tan, Wen Wu, and Guo Yang, “Compact differential bandpass filter with improved in-band common-mode suppression with loaded T-shaped resonators”, Progress In Electromagnetics Research C, 2013, 43, pp. 79-91"
+        ],
+        [
+          "33. Hui Wang, Bi Huan Yin, Wei Kang, Guo Yang, and Wen Wu, “Investigation of dual-band balun bandpass filters based on coupled ring resonators”, Progress In Electromagnetics Research Letters, 2013, 41, pp. 21-28"
+        ],
+        [
+          "34. Hui Wang, Kam Weng Yam, Sut Kam Ho, Wei Kang, “Design of ultra-wideband bandpass filters with fixed and reconfigurable notch bands using terminated cross-shaped rsonators”, IEEE Transactions on Microwave Theory and Techniques, 2013, 62(2), pp. 252-265"
+        ],
+        [
+          "35. Hui Wang, Kam Weng Yam, Sut Kam Ho, Wei Kang, “Short-ended self-coupled ring resonator and its application for balanced filter design”, IEEE Microwave and Wireless Components Letters, 2014, 24(5), pp.312-314"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "（1）作为指导教师指导三位学生获得2021年度第十六届中国研究生电子设计，获得华东赛区一等奖和全国二等奖。"
+        ],
+        [
+          "（2）作为指导教师指导三位学生获得2023年度第十八届中国研究生电子设计，获得华东赛区一等奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "本人隶属于近程探测国防重点学科实验室和近程射频感知芯片与微系统教育部重点实验室，目前已指导硕士生毕业生30余人，协助指导博士生4人。目前毕业生主要在华为、朗讯、爱立信等各大通信公司、电子集团，航天集团，船舶集团等研究所、国防相关重要部门，从事硬件设计、开发、应用与研究工作，毕业后待遇和发展前景较为乐观，欢迎本专业或者相近专业优秀学生报考！"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkZzeu2hlmD!257obJbOOD1yL4QA8i3y0N"
+}

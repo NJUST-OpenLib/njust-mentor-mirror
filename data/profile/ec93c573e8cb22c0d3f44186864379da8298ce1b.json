@@ -1,0 +1,77 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "王蜜",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "王蜜"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1987年4月"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "文学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wangmi@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学外国语学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0502|外国语言文学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "外国语学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "本人主要从事文化研究与文学跨学科研究，尤其关注文学与历史、文学与记忆等的交叉互动，兼及文学叙事与数字人文、算法文化等议题；也一直热爱人文社科类翻译，目前在中国社会科学出版社、北京大学出版社等出版译著4部，CSSCI期刊发表译文多篇。欢迎志同道合的同学报考~"
+        }
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPam7r6EEsAmgHFXbBkE8v4239ik9OpSc9ce5Cf7YQag"
+}

@@ -1,0 +1,258 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "何许",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "何许"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hexu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "物理学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.researchgate.net/profile/Xu-He-55"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0801|力学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "物理学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要关注先进芯片封装结构可靠性研究，以及航空航天和国防领域核心构件的变形、失效建模表征，具体研究方向包括但不限于： （1）数据-物理机制共同驱动的机器学习本构模型开发； （2）材料变形、损伤、疲劳失效研究及力学多尺度建模； （3）热、电、力等多场条件下先进芯片封装结构可靠性研究。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2018.07—至今 南京理工大学 物理学院 讲师/副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012.09—2018.06 西北工业大学 固体力学 博士"
+        ],
+        [
+          "2008.09—2012.07 西南交通大学 工程力学 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1.2023年“第四届国际大学生工程力学竞赛（亚洲赛区）优秀指导教师奖”；"
+        ],
+        [
+          "2.2023年“第十四届全国周培源大学生力学竞赛‘理论设计与操作’团体赛优秀指导教师奖”；"
+        ],
+        [
+          "3.2021年“第十二届江苏省大学生力学竞赛优秀指导教师奖”"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "江苏省集成电路学会封测专业委员会委员（2024年—至今）"
+        ],
+        [
+          "江苏省集成电路学会会员（2024年—至今）"
+        ],
+        [
+          "江苏省力学学会计算力学专业委员会委员（2022年—至今）"
+        ],
+        [
+          "江苏省力学学会会员（2018年—至今）"
+        ],
+        [
+          "中国力学学会会员（2015年—至今）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "中国工程物理研究院，横向课题，面向高冲击载荷的Pb37Sn63焊料本构参数测试与模型开发，负责人"
+        ],
+        [
+          "中国工程物理研究院，横向课题，微模组焊点本构模型开发与超算计算，负责人"
+        ],
+        [
+          "国家自然科学基金青年项目，高功率芯片封装纳米银烧结焊接界面多场本构-损伤研究，负责人"
+        ],
+        [
+          "江苏省自然科学基金青年项目，基于细观本构理论的纳米银烧结焊点变形行为研究，负责人"
+        ],
+        [
+          "南京理工大学自主科研专项，微电子封装中多孔焊接界面本构-损伤模型研究，负责人"
+        ],
+        [
+          "国家自然科学基金面上项目，多物理场下烧结纳米银材料及封装互连结构力学行为研究，主要参与人"
+        ],
+        [
+          "国家自然科学基金面上项目，热电力耦合作用下焊点多尺度损伤机理研究，主要参与人"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "发表的部分论文："
+        ],
+        [
+          "Liu, L. *, Yu, H., Li, Y., He, Z., Huang, S., Cai, Z., He, X.*, Yao, Y., Experimental and damage-coupled crystal plasticity constitutive study for solder ball under shear tests. Engineering Fracture Mechanics, 2025, 110898. (IF: 4.7)"
+        ],
+        [
+          "Liu, L.*, He, X.*, Wang, J.D., Wu, J., Cai, Z.K., Yao, Y., A finite strain micromechanical-based constitutive model: Application to porous polycrystal. International Journal of Mechanical Sciences. 279, 109500, 2024. (IF: 7.3)"
+        ],
+        [
+          "Shu, H, Ji, W.L., Sun, X.Y., Xing, Z.Q.*, He, X.*, Micromechanical Piezoelectric Micromachined Ultrasonic Transducer array package enhancement with integrated frontliners. Journal of Micromechanics and Microengineering. 34(7), 075009, 2024. (IF: 2.4)"
+        ],
+        [
+          "He, X.*, Liu, L., Dislocation density-based modeling of the yield drop phenomenon in nickel-based single crystal superalloy. Materials Research Express, 10(11), 116502, 2023 (IF: 2.3)"
+        ],
+        [
+          "He, X.*, Liu, L.*, Li, B.F., Shu, H.X., Yao, Y., Micromechanical modeling of the elastic-viscoplastic deformation for considering voids and imperfect interfaces in sintered nano-silver under compression. International Journal of Solids and Structures, 259, 112023, 2022 (IF: 3.6)"
+        ],
+        [
+          "He, X.*, Liu, L.*, Yao, Y., A dual-scale elasto-viscoplastic self-consistent model for the cyclic behavior of polycrystalline materials considering combined nonlinear kinematic hardening. Journal of Materials Science: Materials in Electronics, 34, 26050-26062, 2022 (IF: 2.8)"
+        ],
+        [
+          "He, X.*, Wang, S.B.*, Wang, Y.X., Liu, L., Dong, Y.W., Yao, Y., Viscoplastic behavior of bulk solder material under cyclic loading and compression of spherical joint-scale granules. Journal of Materials Science: Materials in Electronics, 32(15), 20640-20650, 2021 (IF: 2.8)"
+        ],
+        [
+          "He, X.*, Liu, L., Zeng, T., Yao, Y., Micromechanical modeling of work hardening for coupling microstructure evolution, dynamic recovery and recrystallization: Application to high entropy alloys. International Journal of Mechanical Sciences, 177, 105567, 2020 (IF: 7.3)"
+        ],
+        [
+          "He, X., Yao, Y.*, A Dislocation Density-Based Viscoplasticity Model for Cyclic Deformation: Application to P91 Steel, International Journal of Applied Mechanics, 10(05), 1850055, 2018 (IF: 3.5)"
+        ],
+        [
+          "He X., Yao Y.*, Keer L.M., A rate and temperature dependent unified creep-plasticity model for high strength steel and solder alloys, Mechanics of Materials, 106, 35-43, 2017 (IF: 3.9)"
+        ],
+        [
+          "He X., Yao Y.*, A dislocation density based viscoplastic constitutive model for lead free solder under drop impact, International Journal of Solids and Structures, 120, 236-244, 2017 (IF: 3.6)"
+        ],
+        [
+          "Yao, Y.*, He, X., Keer L.M., Fine M.E. A continuum damage mechanics-based unified creep and plasticity model for solder materials, Acta Materialia, 83(2), 160-168, 2015 (IF: 9.4)"
+        ],
+        [
+          "Liu, L., He, X., Cai, Z.K., Wang, Z.X, Yao, Y. An elasto-viscoplastic self-consistent model for polycrystalline material with imperfect interface under coupled thermo-mechanical loads. Acta Mechanica, 233(7), 2747-2765, 2022 (IF: 2.7)"
+        ],
+        [
+          "Dong, Y.W., He, X., Zhang, Z.Y. A new crystal plasticity modeling of uniaxial ratcheting behavior for face-centered cubic 6061 aluminum alloy. Materials Research Express, 7(10), 106515, 2020 (IF: 2.3)"
+        ],
+        [
+          "Dong, Y.W., Zhang, Z.Y., He, X., Microscopic substructures of stainless steel 304 undergoing a uniaxial ratcheting deformation. Acta Mechanica, 231(12), 4919-4931, 2020 (IF: 2.7)"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课堂教学："
+        ],
+        [
+          "理论力学 本科生 专业基础课"
+        ],
+        [
+          "工程力学 本科生 专业基础课"
+        ],
+        [
+          "材料力学 本科生 专业基础课"
+        ],
+        [
+          "工程力学数值建模与实践 本科生 专业课"
+        ],
+        [
+          "研究生课堂教学："
+        ],
+        [
+          "弹性力学 硕士生 专业课"
+        ],
+        [
+          "高等弹性力学 博士生 专业课"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOviKBHEXa25EWeb4hxQVrpXQF18N8!fW7vtkKkxGniE"
+}

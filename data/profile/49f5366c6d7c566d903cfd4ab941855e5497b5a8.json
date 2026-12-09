@@ -1,0 +1,141 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李宛珊",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李宛珊"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1988年3月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "wsli@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "理学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0701|数学"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "数学与统计学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "偏微分方程数值解法，计算电磁学"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2015.07-至今，南京理工大学理学院数学系"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.09-2015.06 山东大学数学学院 计算数学 硕博连读"
+        ],
+        [
+          "2013.10-2014.10 加拿大阿尔伯塔大学 数学与统计科学学院 （国家公派联合培养博士生）"
+        ],
+        [
+          "2005.09-2009.06 山东大学数学学院 信息与计算科学 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 主持一项国家自然科学基金青年基金，超材料麦克斯韦方程组高精度能量守恒算法的理论及应用研究，2018/01-2020/12，24万；"
+        ],
+        [
+          "2. 主持一项江苏省自然科学基金青年基金，超材料电磁问题的高精度能量守恒并行算法研究，2016/07-2019/06,20万。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. W. Li, D. Liang, \"The Energy Conservative Splitting FDTD scheme and its Energy Identities for Metamaterial Electromagnetic Lorentz System\", Comput. Phys. Commun., 239 (2019), 94-111."
+        ],
+        [
+          "2. W. Li, D. Liang, \"The spatial fourth-order compact splitting FDTD scheme with modified energy-conserved identity for two-dimensional Lorentz model\", J. Comput. Appl. Math., 367 (2020), 112428, 1-21, published online (Sept 2019)."
+        ],
+        [
+          "3. W. Li, D. Liang, Y.P. Lin, \"Global energy-tracking identities and global energy-tracking splitting FDTD schemes for the Drude Models of Maxwell's equations in three-dimensional metamaterials\", Numer. Methods Part. Diff. Eqns. , 33 (2017), 763 - 785."
+        ],
+        [
+          "4. W. Li and D. Liang, \"Symmetric energy-conserved S-FDTD scheme for two-dimensional Maxwell's equations in negative index metamaterials\", J. Sci. Comput. , 69 (2016), 696 - 735."
+        ],
+        [
+          "5. W. Li, Y. Zhang, Y.S. Wong and D. Liang, \"ADI-FDTD method for two-dimensional transient electromagnetic problem\", Commun. Comput. Phys., 19 (2016), 94 - 123."
+        ],
+        [
+          "6. W. Li, D. Liang and Y. Lin, \"A new energy-conserved S-FDTD scheme for Maxwell's equations in metamaterials\", Int. J. Numer. Anal. Modelling, 10 (2013), 775 - 794."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KOpsmml6Ha1BiBf3CFDIn2SWngG7P-pFW!qjZzj9kJIz"
+}

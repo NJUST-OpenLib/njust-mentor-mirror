@@ -1,0 +1,312 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李权威",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李权威"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "湖北随州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liqw@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "应急保障系"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/aqgc/lqw/main.psp"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0837|安全科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "安全科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "航空消防、含能材料消防、燃爆高效抑制技术基础及应用"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2024.1-至今，南京理工大学 安全科学与工程学院"
+        ],
+        [
+          "2010.8-2023.12，南京理工大学 化学与化工学院"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2005.9-2010.6 中国科学技术大学火灾科学国家重点实验室 硕博连读"
+        ],
+        [
+          "2001.9-2005.6 中国科学技术大学安全工程专业 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1.荣获2020-2021年度南京理工大学“优秀教师”称号；"
+        ],
+        [
+          "2.荣获2022年南京理工大学先进个人校级一类奖励；"
+        ],
+        [
+          "3.作为第一指导教师指导10位学生参加2021年度第七届中国国际“互联网+”大学生创新创业大赛，获得国赛银奖；"
+        ],
+        [
+          "4.作为第一指导教师指导9位学生参加2020年度第六届江苏省“互联网+”大学生创新创业大赛，获得江苏省二等奖；"
+        ],
+        [
+          "5.作为第一指导教师指导3位学生参加2021年度第九届“赢在南京”青年大学生创新创业大赛，获得南京市一等奖。"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1.江苏省应急管理专家；"
+        ],
+        [
+          "2.第五届飞机防火系统学术研讨会学术委员会委员；"
+        ],
+        [
+          "3.国际火灾安全科学学会IAFSS终身会员、公共安全科学技术学会会员；"
+        ],
+        [
+          "4.《Case Studies in Thermal Engineering》《Journal of Energy Storage》《Fire》《International Journal of Heat and Fluid Flow》等SCI期刊审稿专家。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1",
+          "国家重点研发计划专题",
+          "主持人",
+          "100.5万",
+          "2023-2026"
+        ],
+        [
+          "2",
+          "海军型号合作项目",
+          "主持人",
+          "335.9万",
+          "2022-2023"
+        ],
+        [
+          "3",
+          "海军型号合作项目",
+          "主持人",
+          "79.0万",
+          "2022-2022"
+        ],
+        [
+          "4",
+          "重点实验室开放基金",
+          "主持人",
+          "5.0万",
+          "2022-2023"
+        ],
+        [
+          "5",
+          "横向合作项目",
+          "主持人",
+          "66.0万",
+          "2021-2022"
+        ],
+        [
+          "6",
+          "工信部民机专项",
+          "项目骨干",
+          "240.0万",
+          "2019-2021"
+        ],
+        [
+          "7",
+          "XXX专项",
+          "项目骨干",
+          "1550.0万",
+          "2023-2025"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1]Quanwei Li,Zhiyuan Zhao,Manjiang Yang,Ruiyu Chen.Thermal degradation of KN90 gauze mask rope waste:Thermogravimetric and thermodynamic analyses, kinetic modeling and volatile products[J]. Case Study in Thermal Engineering,2023,43,102816"
+        ],
+        [
+          "[2]Quanwei Li,Song Guo,Yang Cheng,Xuebing Chen,Zhendong Tang.Adsorption performance and mechanism of methyl orange by layered zinc hydroxide nitrate improved through flame spray pyrolysis method[J]. Materials & Design, 2022,224,111296"
+        ],
+        [
+          "[3]Quanwei Li*,Xiaohua He,Yongbing Chen,Jiang Lin,Yi Zhang,Ruiyu Chen,Xia Zhou.Numerical Study on Effects of Geometric Parameters on the Release Characteristics of Straight Sudden Expansion Gas Extinguishing Nozzles[J].Symmetry,2021,13,2440"
+        ],
+        [
+          "[4]Quanwei Li*,Zongyu Li,Ruiyu Chen,Zhaojun Zhang,Hui Ge,Xia Zhou,Renming Pan.Numerical Study on Effects of Pipeline Geometric Parameters on Release Characteristics of Gas Extinguishing Agent[J].Symmetry,2021,13,1766"
+        ],
+        [
+          "[5]Quanwei Li*,Hui Ge,Renming Pan,Zhaojun Zhang,Ruiyu Chen.Numerical Study on Flow and Release Characteristics of Gas Extinguishing Agent under Different Filling Pressure and Amount Conditions[J].Processes,2021,9,1683"
+        ],
+        [
+          "[6]Yiming Jiang,Min Hua*,Peng Yan, Han Zhang,Quanwei Li*,Xuhai Pan.The transport and diffusion characteristics of superheated fire extinguish agent released via different nozzles in a confined space[J].Safety Science,2020,129,104787"
+        ],
+        [
+          "[7]Jiaming Jin, Fenglin An, Yi Shou, Renming Pan, Yang Xuan*, Quanwei Li*.Simulation on Release Characteristics of the Gas Extinguishing Agent in Fire Extinguisher Vessel with Different Filling Conditions Based on AMESim[J].Procedia Engineering,2018(211):315-324"
+        ],
+        [
+          "[8]Enhao Xing,Jiaming Jin,Zhaojun Zhang,Renming Pan,Quanwei Li*,Jiawei Zheng.Simulation on Flow Rate Characteristics of Gas Fire Extinguishing Agent with Expansion Nozzle Based on AMESim[C].2018 CSAA/IETInternational Conference on Aircraft Utility Systems,GuiYang,China,June 19- June 22, 2018"
+        ],
+        [
+          "[9]Ruiyu Chen, Quanwei Li, Xiaokang Xu, Dongdong Zhang.Pyrolysis kinetics and reaction mechanism of representative non-charring polymer waste with micron particle size[J].Fule,2019,198,111923"
+        ],
+        [
+          "[10]Ruiyu Chen, Quanwei Li, Xiaokang Xu, Dongdong Zhang.Comparative pyrolysis characteristics of representative commercial thermosetting plastic waste in inert and oxygenous atmosphere[J].Fuel,2019(246):212-221"
+        ],
+        [
+          "[11]MingHui Feng, QuanWei Li, Jun Qin.Extinguishment of hydrogen diffusion flames by ultrafine water mist in a cup burner apparatus – A numerical study[J].International Journal of Hydrogen Energy,2015(40):13643-13652"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1.安全工程专业实验,2014年,校内编印"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "发明专利："
+        ],
+        [
+          "1.李权威，林江，金佳明等.一种气体灭火剂喷放特性的数值模拟方法，专利号：ZL201911244440.0，授权时间：2023.1.20"
+        ],
+        [
+          "2.李权威，张菁沣，王俊等.粉体动态浓度测量装置及方法，专利号：ZL202310016353.X，授权时间：2023.5.12"
+        ],
+        [
+          "3.蔺向阳，郑文芳，李权威等.乙基纤维素多孔颗粒的常温制备方法，专利号：ZL201410441745.1，授权时间：2017.4.19"
+        ],
+        [
+          "4.郭耸，李权威，彭敏君等.一种六侧面火旋风实验装置，专利号：ZL201210241136.2，授权时间：2016.4.20"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲课程："
+        ],
+        [
+          "（1）研究生课程：《建筑消防工程学》（2010~）"
+        ],
+        [
+          "（2）本科生课程：《火灾学》（2012~2013）、《建筑火灾防治工程》（2011~2013）、《防火防爆工程》部分授课（2014~2022）、《安全检测技术》（2023~）、《安全工程前沿讲座》部分授课（2019~）"
+        ],
+        [
+          "（3）本科实验课：《雷德法饱和蒸气压测试实验》（2011~）、《氧指数测定实验》（2011~）、《消防工程综合实验》（2011~2013）"
+        ],
+        [
+          "教学改革："
+        ],
+        [
+          "（1）课程建设：《建筑消防工程学》校企合作研究生教育优秀工程项目建设；"
+        ],
+        [
+          "（2）国家一流本科课程：《防火防爆工程》课程建设。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "研究生指导，2015年起共指导16人"
+        ],
+        [
+          "毕业设计，2011年起共指导28人"
+        ],
+        [
+          "科研训练，2013年起共指导22人"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KHfngq2K!cxFN0cp45TrLE3L-mP4sNyVtnq0x55kWNyx"
+}

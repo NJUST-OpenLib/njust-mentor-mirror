@@ -1,0 +1,239 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "孙怀江",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "孙怀江"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1968年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "sunhuaijiang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "081104|模式识别与智能系统"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "神经网络与机器学习、人体运动分析与合成、多媒体与虚拟现实、图像处理与计算机视觉"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "神经网络与机器学习、人体运动分析与合成、多媒体与虚拟现实、图像处理与计算机视觉"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2003年4月至现在, 南京理工大学, 计算机科学与工程学院, 教授"
+        ],
+        [
+          "1998年1月至2003年3月, 南京理工大学, 计算机科学与工程系, 副教授"
+        ],
+        [
+          "1995年12月至1997年12月, 南京理工大学，计算机科学与工程系, 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "1992年9月至1995年11月, 西北工业大学, 水声工程, 博士"
+        ],
+        [
+          "1986年9月至1990年7月, 西北工业大学, 电子工程, 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国计算机学会高级会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "承担的科研项目主要包括："
+        ],
+        [
+          "1. 国家自然科学基金（2022年01月至 2025年12月）：非完整观测条件下的3D人体运动预测"
+        ],
+        [
+          "2. 国家自然科学基金（2018年01月至 2021年12月）：人体运动稀疏性与流形结构分析的深度核方法研究"
+        ],
+        [
+          "3. 江苏省重点研发计划（2017年06月至 2020年06月）：大规模VR动作捕捉系统关键技术研究"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "近年来以唯一通信作者身份指导博士生和博士后发表的代表性论文如下："
+        ],
+        [
+          "[1]. Guoqing Zhang, Huaijiang Sun, Guiyu Xia, Quansen Sun. Multiple kernel sparse representation based orthogonal discriminative projection and its cost-sensitive extension. IEEE Transactions on Image Processing, 2016, 25 (9): 4271-4285. (CCF: A类)."
+        ],
+        [
+          "[2]. Guiyu Xia, Huaijiang Sun, Xiaoqing Niu, Guoqing Zhang, Lei Feng. Keyframe Extraction for Human Motion Capture Data Based on Joint Kernel Sparse Representation. IEEE Transactions on Industrial Electronics, 2017, 64(2): 1589-1599. (SCI, 一区)"
+        ],
+        [
+          "[3]. Guoqing Zhang, Huaijiang Sun, Fatih Porikli, Yazhou Liu, Quansen Sun. Optimal Couple Projections for Domain Adaptive Sparse Representation-based Classification. IEEE Transactions on Image Processing, 2017, 26 (12): 5922-5935. (CCF: A类)."
+        ],
+        [
+          "[4]. Guiyu Xia, Huaijiang Sun, Lei Feng, Guoqing Zhang, and Yazhou Liu. Human Motion Segmentation via Robust Kernel Sparse Subspace Clustering. IEEE Transactions on Image Processing, 2018, 27 (1): 135-105. (CCF: A类)."
+        ],
+        [
+          "[5]. Guiyu Xia, Huaijiang Sun, Beijia Chen, Qingshan Liu, Lei Feng, Guoqing Zhang, Renglong Hang. Nonlinear low-rank matrix completion for human motion recovery, IEEE Transactions on Image Processing, 2018, 27 (6): 3011-3024. (CCF: A类)."
+        ],
+        [
+          "[6]. Qiongjie Cui, Huaijiang Sun, Yupeng Li, Yue Kong. A Deep Bi-directional Attention Network for Human Motion Recovery. IJCAI 2019: International Joint Conference on Artificial Intelligence. ( CCF: A类会议)"
+        ],
+        [
+          "[7]. Xiaoqian Zhang, Beijia Chen, Huaijiang Sun, Zhigui Liu, Zhenwen Ren and Yanmeng Li. Robust Low-Rank Kernel Subspace Clustering based on the Schatten p-norm and Correntropy. IEEE Transactions on Knowledge & Data Engineering, 2020, 32(12): 2426-2437.(CCF: A类)."
+        ],
+        [
+          "[8]. Qiongjie Cui, Huaijiang Sun, Fei Yang. Learning Dynamic Relationships for 3D Human Motion Prediction. CVPR 2020: The IEEE Conference on Computer Vision and Pattern Recognition. ( CCF: A类会议)"
+        ],
+        [
+          "[9]. Guiyu Xia, Beijia Chen, Huaijiang Sun, Qingshan Liu. Nonconvex Low-Rank Kernel Sparse Subspace Learning for Keyframe Extraction and Motion Segmentation. IEEE Transactions on Neural Networks and Learning Systems, 2021, 32(4): 1612-1626. (SCI, 一区)"
+        ],
+        [
+          "[10]. Qiongjie Cui, Huaijiang Sun, Yue Kong, Xiaoning Sun. Deep Human Dynamics Prior. ACM Multimedia 2021: 4371-4379. ( CCF: A类会议)"
+        ],
+        [
+          "[11]. Qiongjie Cui, Huaijiang Sun. Towards Accurate 3D Human Motion Prediction From Incomplete Observations. CVPR 2021. ( CCF: A类会议)"
+        ],
+        [
+          "[12]. Xiaoning Sun, Qiongjie Cui, Huaijiang Sun, Bin Li, Weiqing Li, Jianfeng Lu. Overlooked Poses Actually Make Sense: Distilling Privileged Knowledge for Human Motion Prediction. ECCV (5) 2022: 678-694. ( CCF: B类会议)"
+        ],
+        [
+          "[13]. Guiyu Xia, Peng Xue, Huaijiang Sun, Yubao Sun, Du Zhang, Qingshan Liu. Local Self-Expression Subspace Learning Network for Motion Capture Data. IEEE Trans. Image Process. 31: 4869-4883 (2022). (CCF: A类)."
+        ],
+        [
+          "[14]. Dong Wei, Huaijiang Sun, Bin Li, Jianfeng Lu, Weiqing Li, Xiaoning Sun, Shengxiang Hu. Human Joint Kinematics Diffusion-Refinement for Stochastic Motion Prediction. AAAI 2023. ( CCF: A类会议)"
+        ],
+        [
+          "[15]. Qiongjie Cui, Huaijiang Sun, Jianfeng Lu, Bin Li, Weiqing Li. Meta-Auxiliary Learning for Adaptive Human Pose Prediction. AAAI 2023. ( CCF: A类会议)"
+        ],
+        [
+          "[16]. Xiaoning Sun, Huaijiang Sun, Bin Li, Dong Wei, Weiqing Li, Jianfeng Lu. DeFeeNet: Consecutive 3D Human Motion Prediction with Deviation Feedback. CVPR 2023. ( CCF: A类会议)"
+        ],
+        [
+          "[17]. Qiongjie Cui, Huaijiang Sun, Jianfeng Lu, Weiqing Li, Bin Li, Hongwei Yi，Haofan Wang. Test-time Personalizable Forecasting of 3D Human Poses. ICCV 2023. ( CCF: A类会议)"
+        ],
+        [
+          "[18]. Dong Wei, Xiaoning Sun, Huaijiang Sun, Shengxiang Hu, Bin Li, Weiqing Li, Jianfeng Lu. Enhanced Fine-grained Motion Diffusion for Text-driven Human Motion Synthesis. AAAI 2024. ( CCF: A类会议)"
+        ],
+        [
+          "[19]. Dong Wei, Huaijiang Sun, Bin Li, Xiaoning Sun, Shengxiang Hu, Weiqing Li, Jianfeng Lu. NeRM: Learning Neural Representations for High-Framerate Human Motion Synthesis. ICLR 2024."
+        ],
+        [
+          "[20]. Shengxiang Hu, Huaijiang Sun, Bin Li, Dong Wei, Weiqing Li, Jianfeng Lu. Fast Adaptation for Human Pose Estimation via Meta-Optimization. CVPR 2024."
+        ],
+        [
+          "[21]. Qiongjie Cui, Huaijiang Sun, Weiqing Li, Jianfeng Lu, Bin Li. Human Motion Forecasting in Dynamic Domain Shifts: A Homeostatic Continual Test-time Adaptation Framework. ECCV 2024."
+        ],
+        [
+          "[22]. Shengxiang Hu, Huaijiang Sun, Dong Wei, Xiaoning Sun, Jin Wang. Continuous Heatmap Regression for Pose Estimation via Implicit Neural Representation. NeurIPS 2024."
+        ],
+        [
+          "[23]. Xiaoning Sun, Dong Wei, Huaijiang Sun, Shengxiang Hu. LAL: Enhancing 3D Human Motion Prediction with Latency-aware Auxiliary Learning. CVPR 2025."
+        ],
+        [
+          "[24]. Dong Wei, Xiaoning Sun, Xizhan Gao, Shengxiang Hu, Huaijiang Sun. ALIEN: Implicit Neural Representations for Human Motion Prediction under Arbitrary Latency. CVPR 2025. 入选为Highlight（亮点工作）,Top 2.98%"
+        ],
+        [
+          "更多论文见 https://dblp.org/pers/s/Sun:Huaijiang"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KEXGNwg9eKwkLc1iw4TghERSNFQi!I5IBISb9g8v0V!9"
+}

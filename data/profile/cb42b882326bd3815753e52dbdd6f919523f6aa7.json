@@ -1,0 +1,302 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "蔡胜",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "蔡胜"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1994年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "南通市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "cs@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "自动化学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0811|控制科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "自动化学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "控制科学与工程、电气工程"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.08-2025.07 南京理工大学自动化 自动控制系 紫金博士后"
+        ],
+        [
+          "2025.08-至今 南京理工大学自动化学院 信息工程系 教授，博导"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2012.09-2016.06 南京理工大学 学士"
+        ],
+        [
+          "2016.09-2022.06 南京理工大学 博士"
+        ],
+        [
+          "2019.09-2022.08 丹麦科技大学 联合培养"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省科技进步奖二等奖(2)"
+        ],
+        [
+          "中国电力科学技术进步奖二等奖"
+        ],
+        [
+          "江苏省电力科学技术进步一等奖"
+        ],
+        [
+          "江苏省电力科学技术进步二等奖"
+        ],
+        [
+          "江苏省省级优秀毕业生"
+        ],
+        [
+          "中国国际大学生创新大赛（2024）产业命题赛道银奖（项目负责人）"
+        ],
+        [
+          "江苏省“互联网+”大学生创新创业大赛产业命题赛道二等奖，2023（指导教师）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持的纵向项目"
+        ],
+        [
+          "1. 国家自然科学基金青年项目"
+        ],
+        [
+          "2. 江苏省自然科学基金青年项目"
+        ],
+        [
+          "3. 智能电网国家重大专项子课题"
+        ],
+        [
+          "4. 南京理工大学自主科研项目"
+        ],
+        [
+          "5. 南京理工大学GF杰出人才培育项目"
+        ],
+        [
+          "主持的横向项目"
+        ],
+        [
+          "1. 中国电力科学研究院 不同灾害下输变电设备灾损模式研究 2023.06~2023.12"
+        ],
+        [
+          "2. 中国电力科学研究院 基于电网灵活性能力评估的分布式储能投资价值研究 2024.06~2024.12"
+        ],
+        [
+          "3. 中核二二总部 海上光伏项目水下目视化检查及充电办法研究项目储能和自动供电技术 2026.01.01-2026.07.30"
+        ],
+        [
+          "4. 国网上海电力公司 极端时间下大型受端城市电网应急预案推演与优化决策技术研究 2026.05.25-2029.02.28"
+        ],
+        [
+          "5. 国网江苏电科院 计及动态频率安全的电力系统恢复优化方法研究 2026.05.20-2027.10.31"
+        ],
+        [
+          "参与的纵向项目"
+        ],
+        [
+          "参与江苏省自然科学基金面上项目1项，国家重点研发计划项目1项"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. S. Cai, Y. Xie*, Y. Zhang, et al. A simulation-assisted proactive scheduling method for secure microgrid formation under static and transient islanding constraints[J]. IEEE Transactions on Smart Grid, 2024, 15(1): 272-285. (SCI, Q1)"
+        ],
+        [
+          "2. S. Cai, Y. Xie*, M. Zhang, et al. A stochastic sequential service restoration model for distribution systems considering microgrid interconnection[J]. IEEE Transactions on Smart Grid, 2024, 15(3): 2396-2409. (SCI, Q1)"
+        ],
+        [
+          "3. S. Cai, M. Zhang, Y. Xie*, et al. Hybrid stochastic-robust service restoration for wind power penetrated distribution systems considering subsequent random contingencies[J]. IEEE Transactions on Smart Grid, 2022, 13(4): 2859-2872. (SCI, Q1)"
+        ],
+        [
+          "4. S. Cai, Y. Xie*, Q. Wu, et al. Active and reactive power coordinated two-stage MG scheduling for resilient distribution systems under uncertainties[J]. IEEE Transactions on Smart Grid, 2022, 13(4): 2986-2998. (SCI, Q1)"
+        ],
+        [
+          "5. S. Cai, Y. Xie*, Q. Wu, et al. Distributionally robust microgrid formation approach for service restoration under random contingency[J]. IEEE Transactions on Smart Grid, 2021, 12(6): 4926-4937. (SCI, Q1)"
+        ],
+        [
+          "6. S. Cai, Y. Xie*, Y. Zhang, et al. Frequency constrained proactive scheduling for secure microgrid formation in wind power penetrated distribution systems[J]. IEEE Transactions on Smart Grid, 2025, 16(2): 1989-2002. (SCI, Q1)"
+        ],
+        [
+          "7. M. Zhang, S. Cai*, Y. Xie, et al. Supply resilience constrained scheduling of MEGs for distribution system restoration: A stochastic model and FW-PH algorithm[J]. IEEE Transactions on Smart Grid, 2025, 16(1): 194-208. (SCI, Q1)"
+        ],
+        [
+          "8. Y. Zhang, M. Zhang, S. Cai*, et al. A temperature-aware operating model of EV battery for resilient residential microgrids in frigid weather[J]. IEEE Transactions on Smart Grid, 2026, 17(1):483-496. (SCI, Q1)"
+        ],
+        [
+          "9. Y. Zhang, Y. Xie*, S. Cai, et al. Coordinated control of grid-forming wind turbines and grid-forming energy storage systems for power system restoration[J]. IEEE Transactions on Sustainable Energy, 2025, 16(4): 2812-2827. (SCI, Q1)"
+        ],
+        [
+          "10. D. Xu, Z. Liu*, S. Cai*, H. Wu, et al. Non-iterative coordinated optimal scheduling for multi-microgrid distribution system under frequency-aware islanding constraints[J]. Applied Energy, 2026, 423: 128335. (SCI, Q1)"
+        ],
+        [
+          "11. W. Tian, S. Cai*, Y. Xie, et al. A risk-resistant microgrid fomation method considering subsequent line faults and outage propagation [J]. International Journal of Electrical Power & Energy Systems, 2025. (SCI, Q2)"
+        ],
+        [
+          "12. S. Cai, Y. Xie*, Q. Wu, et al. Robust MPC-based microgrid scheduling for resilience enhancement of distribution system[J]. International Journal of Electrical Power & Energy Systems, 2020, 121: 106068. (SCI, Q2)"
+        ],
+        [
+          "13. S. Cai, Y. Xie*, Q. Wu, et al. Robust coordination of multiple power sources for sequential service restoration of distribution systems[J]. International Journal of Electrical Power & Energy Systems, 2021, 131: 107068. (SCI, Q2)"
+        ],
+        [
+          "14. S. Cai, Y. Xie*, Q. Wu, et al. Two-stage mobile emergency generator dispatch for sequential service restoration of microgrids in extreme conditions[J]. International Journal of Electrical Power & Energy Systems, 2023, 153: 109312. (SCI, Q2)"
+        ],
+        [
+          "15. S. Cai, Y. Xie*, W. Tian, et al. Resilient microgrid formation in unbalanced AC/DC hybrid distribution system considering DC interconnections[J]. Electric Power Systems Research, 2025, Early Access. (SCI, Q2)"
+        ],
+        [
+          "16. H. Shi, S. Cai*, Y. Xie, et al. A robust microgrid formation method for risk-resistant service restoration considering subsequent contingency[J]. International Journal of Electrical Power & Energy Systems, 2024, 159: 10994. (SCI, Q2)"
+        ],
+        [
+          "17. Y. Xie, S. Cai*, J. Wang, et al. A MILP-based power system parallel restoration model with the support of mobile energy storage systems[J]. Electric Power Systems Research, 2024, 234: 110592. (SCI, Q2)"
+        ],
+        [
+          "18. Y. Xie, S. Cai*, X. Qin, et al. Coordinated day-ahead reactive power dispatch in distribution system considering spatial-temporal correlation of wind power[J]. Sustainable Energy, Grids and Networks, 2025, 41: 101591. (SCI, Q2)"
+        ],
+        [
+          "19. H. Shi, Y. Xie*, K. Hou, S. Cai, et al. Two-stage service restoration of integrated electric and heating system with the support of mobile heat sources[J]. Applied Energy, 2025, 379: 124899. (SCI, Q1)"
+        ],
+        [
+          "20. H. Shi, S. Cai*, Y. Xie, et al. A rolling-horizon-based service restoration strategy for integrated energy distribution system considering spatial-temporal correlation of wind power[J]. Sustainable Energy, Grids and Networks, 2026, Early Access. (SCI, Q2)"
+        ],
+        [
+          "21. S. Cai, Y. Zhang, Y. Xie*, et al. Frequency constrained microgrid formation method considering optimal pre-allocation of MEGs[J]. International Journal of Electrical Power & Energy Systems, 2026, 181: 112129. (SCI, Q2)"
+        ],
+        [
+          "22. 蔡胜, 谢云云*, 张玉坪, 等. 考虑移动应急电源配置的微电网顺序恢复方法[J]. 中国电机工程学报, 2023, 43(7): 2677-2689. (EI)"
+        ],
+        [
+          "23. 蔡胜, 谢云云*, 张玉坪, 等. 考虑孤岛微电网建立过程功率冲击的弹性配电网主动预防调度方法[J]. 电工技术学报, 2023, 38(23): 6419-6432. (EI)"
+        ],
+        [
+          "24. 蔡胜, 谢云云*, 张玉坪, 等. 计及动态频率稳定性的弹性配电网预防-紧急协同调度方法[J]. 中国电机工程学报, 2024, 44(24): 9607-9618. (EI)"
+        ],
+        [
+          "25. 蔡胜, 徐振钦, 谢云云*, 等. 计及冷负荷启动时变特性的弹性配电网供电恢复方法[J]. 电工技术学报, 2025, 40(01): 139-151. (EI)"
+        ],
+        [
+          "26. 朱翟畦, 蔡胜*, 谢云云, 等. 极寒天气下考虑电热需求替代的UIES韧性提升策略[J]. 电力自动化设备, 2025, 45(10): 76-83. (EI)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. 蔡胜, 吕友杰, 谢云云, 等. 换流站在黑启动过程中考虑无功的有功投入量优化方法, 中国, 专利号: ZL201710505848.3."
+        ],
+        [
+          "2. 蔡胜, 谢云云, 宋雯雯. 考虑系统时变性的微网运行策略优化方法, 中国, 专利号: ZL201810704037.0."
+        ],
+        [
+          "3. 蔡胜, 谢云云, 宋雯雯. 基于完全分布式算法的配电网分区供电恢复策略优化方法, 中国, 专利号: ZL201810704092.X."
+        ],
+        [
+          "4. 谢云云, 蔡胜, 韩嘉伟, 等. 一种计及燃料弹性的微电网灾后供电恢复方法及系统, 中国, 专利号: ZL202510043000.8."
+        ],
+        [
+          "5. 蔡胜, 谢云云, 吴昊, 等. 一种考虑停电配电网恢复顺序的移动应急电源接入点优化方法, 中国, 专利号: ZL202211010800.2."
+        ],
+        [
+          "6. 蔡胜, 谢云云, 吴昊, 等. 一种考虑可再生能源出力波动的新型配电网顺序恢复优化方法, 中国, 专利号: ZL202211007176.0."
+        ],
+        [
+          "7. 蔡胜, 谢云云, 徐兴宇, 等. 一种计及保供需求和燃料供给充裕性的灾后抢修恢复优化方法及系统, 中国, 专利号: ZL202610788125.8."
+        ],
+        [
+          "8. 蔡胜, 徐振钦, 韩嘉伟, 等. 考虑负荷冷启动特性的三相配电网有序供电恢复优化方法, 中国, 专利号: ZL202311074010.5."
+        ],
+        [
+          "9. 蔡胜, 谢云云, 吴昊, 等. 一种考虑可再生能源出力波动的新型配电网顺序恢复优化方法, 中国, 专利号: ZL202211007176.0."
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g7f6FRSqxZ4V3w!E7461qf6hVoKfc3-ogF"
+}

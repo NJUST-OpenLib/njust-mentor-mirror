@@ -1,0 +1,329 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "张蕾",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "张蕾"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1989年3月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏 高邮"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "leizhang@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0703|化学"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.05-至今 南京理工大学化学与化工学院, 副教授"
+        ],
+        [
+          "2020.01-2020.08 美国东北大学，访问学者"
+        ],
+        [
+          "2017.05-2022.05 理工大学化学与化工学院, 讲师"
+        ],
+        [
+          "2014.12-2017.05 香港中文大学生物工程系, 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010-2014年 香港中文大学化学系博士"
+        ],
+        [
+          "2006-2010年 南京大学匡亚明学院理科强化部"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. Visiting Scholar by China Scholarship Council (CSC) scholarship, 2019."
+        ],
+        [
+          "2. “双创博士”（世界名校类<创新>）, 2018-2020, 江苏省双创计划（江苏省委组织部）"
+        ],
+        [
+          "3. Hong Kong PhD Fellowship (HKPF) awarded by the Research Grants Council (RGC) of Hong Kong, Academic Year 2010-2014."
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 特定器官和细胞靶向的纳米材料在抗动脉粥样硬化的免疫治疗中的探究 (81801839) 国家自然科学基金委员会 国家自然科学基金委员会"
+        ],
+        [
+          "2. 细菌纤维素-磁性氧化铁复合材料在调控巨噬细胞黏附和极化中的应用研究 南京理工大学自主科研自由探索专项 2019.04-2021.04"
+        ],
+        [
+          "3. 纳米材料上的蛋白冠：从结构到功能 南京大学配位化学国家重点实验室开放课题 2018.02-2020.01"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "44. Lei Zhang#, Abdulrahman AL-Ammari#, Danxuan Zhu, Hongsong Zhang, Peng Zhou, Xu Zhi, Weixiao Ding, Xinmeng Li, Qingqing Yu, Yuwen Gai, Xiaoling Ma, Chuntao Chen, Chao Zuo, Jiaan Zhang*, Wanying Zhu*, Dongping Sun*, A nanovaccine for immune activation and prophylactic protection of atherosclerosis in mouse models, Nature Communications, 2025, 16, 2111."
+        ],
+        [
+          "该文章自25年3月2日上线后，陆续被 南华早报（South China Morning post）、pharmazeutische-zeitung、ETVBharat、Timesnownews、The Times of India、澎湃新闻、搜狐新闻等多家海内外媒体报道/转载报道。"
+        ],
+        [
+          "43. Xiangmei Wang, Xin Xiao, Chuntao Chen*, Jiacheng Hu, Lei Zhang*, Dongping Sun*, Xingyou Xu*, The interfacial engineering of seaurchin-like CoP/Ni2P heterostructure for highly efficient alkaline hydrogen evolution, Chemical Engineering Science, 2025, 301,120740."
+        ],
+        [
+          "42. Yalei Qiao, Xiang Zhao, Shunjun Wang, Hongyan Wang, Peng Zhou, Xiangmei Wang, Weixiao Ding, Xinmeng Li, Yixuan Wu, Lei Zhang*, Chuntao Chen*, Dongping Sun*, Enhanced adhesive hydrogel for emergency hemostasis by balancing adhesion and cohesion, International Journal of Biological Macromolecules, 2025, 284,138075."
+        ],
+        [
+          "41. Yixuan Wu, Qingqing Yu, Xuyue Zhou, Weixiao Ding, Xinmeng Li, Peng Zhou, Yalei Qiao, Zhen Huang, Shujun Wang, Jiaan Zhang, Luyu Yang, Lei Zhang*, Dongping Sun*, MXene-coated piezoelectric poly-L-lactic acid membrane accelerates wound healing by biomimicking low-voltage electrical pulses, International Journal of Biological Macromolecules, 2024, 278,134971."
+        ],
+        [
+          "40. Xu Zhi, Fangjian Cai, Xiang Ming Yi, Lei Zhang*, Aiping Wang, Zhen Shen*, Trident anchoring-lipid droplets strategy for fluorescence/super-resolution/lifetime imaging and diagnosis of fatty liver in vivo, Chemical Engineering Journal, 2024, 490, 151810."
+        ],
+        [
+          "39. Yuwen Gai, Luyu Yang,* Wei Shen, Fengyan Tan, Qingqing Yu, Lei Zhang* and Dongping Sun, A flexible piezoresistive strain sensor based on MXene/bacterial cellulose hydrogel with high mechanical strength for real-time monitoring of human motions, Journal of Materials Chemistry C, 2024, 12, 1763-1772."
+        ],
+        [
+          "38. Qingqing Yu, Luyu Yang, Shujun Wang, Lei Zhang*, Dongping Sun*, Citric acid cross-linked regenerated bacterial cellulose as biodegradable film for food packaging, Cellulose, 2023, 30, 10273–10284."
+        ],
+        [
+          "37. Luyuyang, Lei Zhang*, and Dongping Sun*, Energy harvesting technology based on moisture-responsive actuators, Journal of Materials Chemistry A, 2023, 11, 18530-18560."
+        ],
+        [
+          "36. Xu Zhi, Yufen Sun, Fangjian Cai, Sisi Wang, Hu Gao, Fan Wu*, Lei Zhang*, Zhen Shen*, Oxidized Low-Density Lipoprotein (Ox-LDL)-Triggered Double-Lock Probe for Spatiotemporal Lipoprotein Oxidation and Atherosclerotic Plaque Imaging, Advanced Healthcare Materials, 2023, 2301595."
+        ],
+        [
+          "35. Xinmeng Li, Weixiao Ding, Shujun Wang, Luyu Yang, Qingqing Yu, Changji Xiao, Guangbo Chen, Lei Zhang*, Shanyue Guan* and Dongping Sun*, Three-dimensional sulfated bacterial cellulose/gelatin composite scaffolds for culturing hepatocytes, Cyborg and Bionic Systems, 2023, 4, 0021."
+        ],
+        [
+          "34. Yingxin Bian#, Danhong Song#, Zejun Fu, Chao Jiang, Chen Xu, Lei Zhang*, Kun Wang*, Shujun Wang*, Dongping Sun*, Carboxyl PEGylation of magnetic nanoparticles as antithrombotic and thrombolytic agents by calcium binding, Journal of Colloid and Interface Science, 2023, 638, 672-685."
+        ],
+        [
+          "33. Lei Zhang#, Yuyan Wang#, Peiru Chen, Dali Wang, Tingyu Sun, Zheyu Zhang, Ruimeng Wang, Xi Kang, Yang Fang, Hao Lu, Jiansong Cai, Mengqi Ren, Sijia S. Dong*, Ke Zhang*, A mechanistic study on the cellular uptake, intracellular trafficking, and antisense gene regulation of bottlebrush polymer-conjugated oligonucleotides, RSC Chemical Biology, 2022."
+        ],
+        [
+          "32. Luyu Yang, Lei Zhang*, Dongping Sun*, Harvesting Electricity from Atmospheric Moisture by Engineering an Organic Acid Gradient in Paper, ACS Applied Materials & Interfaces, 2022, 14(48), 53615-53626."
+        ],
+        [
+          "31. Luyu Yang, Lei Zhang*, Dongping Sun*,Tailoring MXene-based films as moisture-responsive actuators for continuous conversion, Journal of Materials Chemistry A, 2022,10,15785-15793."
+        ],
+        [
+          "30. Xiao Qu, Chuntao Chen, Jianbin Lin, Wei Qiang, Lei Zhang*, Dongping Sun*, Engineered defect-rich TiO2/g-C3N4 heterojunction: A visible light-driven photocatalyst for efficient degradation of phenolic wastewater, Chemosphere, 2022, 286, 131696."
+        ],
+        [
+          "29. Wei Qiang, Xiao Qu, Chuntao Chen, Lei Zhang*, Dongping Sun*, Ti3C2 MXene derived (001)TiO2/Ti3C2 heterojunctions for enhanced visible-light photocatalytic degradation of tetracycline, Materials Today Communications, 2022, 33, 104216-104216."
+        ],
+        [
+          "28. Bianjing Sun, Jianbin Lin, Mengdi Liu, Wenping Li, Lei Yang, Lei Zhang, Chuntao Chen*, Dongping Sun*, In Situ Biosynthesis of Biodegradable Functional Bacterial Cellulose for High-Efficiency Particulate Air Filtration, ACS Sustainable Chemistry & Engineering, 2022, 10(4), 1644-1652."
+        ],
+        [
+          "27. Chuntao Chen, Weixiao Ding, Heng Zhang, Lei Zhang, Yang Huang, Mengmeng Fan, Jiazhi Yang*, Dongping Sun*, Bacterial cellulose-based biomaterials: From fabrication to application, Carbohydrate Polymers, 2022, 278, 118995."
+        ],
+        [
+          "26. Abdulrahman AL-Ammari#, Zhang, Lei#, Jiazhi Yang, Feng Wei, Chuntao Chen*, Dongping Sun*,Toxicity assessment of synthesized titanium dioxide nanoparticles in fresh water algae Chlorella pyrenoidosa and a zebrafish liver cell line, Ecotoxicology and Environmental Safety, 2021, 211, 111948."
+        ],
+        [
+          "25. Chuntao Chen, Heng Zhang, Lei Yang, Wenlu Lv, Lei Zhang, Xiaohong Jiang, Dongping Sun, In Situ Strategy for Biomimetic Construction of Calcium Phosphate Mineral Shells on Microbial Cells, ACS Sustainable Chemistry and Engineering, 2021, 9(29), 9854-9860."
+        ],
+        [
+          "24. Luyu Yang, Jian Cui, Lei Zhang, Xuran Xu, Xiao Chen*, Dongping Sun*, A Moisture-Driven Actuator Based on Polydopamine-Modified MXene/Bacterial Cellulose Nanofiber Composite Film, Advanced Functional Materials, 2021,31(27), 2101378."
+        ],
+        [
+          "23. Lei Zhang, Feng Wei, Abdulrahman Al-Ammari, Dongping Sun*, An Optimized Mesoporous Silica Nanosphere-based Carrier System With Chemically Removable Au Nanoparticle Caps for Redox-stimulated and Targeted Drug Delivery, Nanotechnology, 2020, 47(31),475102."
+        ],
+        [
+          "22. Lei Zhang, Feng Wei, Qianqian Bai, Danhong Song, Zhuofan Zheng, Yafei Wang, Xin Liu, AL-Ammari Abdulrahman, Yingxin Bian, Xuran Xu, Chuntao Chen, Hongsong Zhang*, and Dongping Sun*, Inside Cover: Oscillating magnetic field regulates cell adherence and endothelialization based on magnetic nanoparticle-modified bacterial cellulose, ACS Applied Materials & Interfaces, 2020,12 (47), 52467-52478."
+        ],
+        [
+          "21. Luyu Yang, Lei Yang, Shuaining Wu, Feng Wei, Ying Hu, Xuran Xu*, Lei Zhang*, Dongping Sun*, Three-dimensional conductive organic sulfonic acid co-doped bacterial cellulose/polyaniline nanocomposite films for detection of ammonia at room temperature, Sensors and Actuators B: Chemical, 2020, 323, 128689."
+        ],
+        [
+          "20. Bianjing Sun#, Lei Zhang#, Feng Wei, Abdulrahman AL-Ammari, Xuran Xu, Wenping Li, Chuntao Chen, Jianbin Lin, Heng Zhang, Dongping Sun*, In situ structural modification of bacterial cellulose by sodium fluoride, Carbohydrate Polymers, 2020, 231, 115765."
+        ],
+        [
+          "19. Yuxiang Zhao#, Bianjing Sun#, Tao Wang, Luyu Yang, Xuran Xu, Chuntao Chen, Feng Wei, Wenlu Lv, Lei Zhang* and Dongping Sun*, Synthesis of cellulose–silica nanocomposites by in situ biomineralization during fermentation, Cellulose, 2020, 27, 703-721."
+        ],
+        [
+          "18. Xiao Chen, Jian Cui, Xuran Xu, Bianjing Sun, Lei Zhang, Wei Dong, Chuntao Chen, Dongping Sun*, Bacterial cellulose/attapulgite magnetic composites as an efficient adsorbent for heavy metal ions and dye treatment, Carbohydrate Polymers, 2020, 229, 115512."
+        ],
+        [
+          "17. Jiayu Tao, Dan Sun, Lei Sun, Zhengzheng Li, Bo Fu, Jian Liu, Lei Zhang*, Shifa Wang, Yuanyuan Fang* and Haijun Xu*, Tuning the photo-physical properties of BODIPY dyes: effects of 1, 3, 5, 7-substitution on their optical and electrochemical behaviours, Dyes and Pigments, 2019,168, 166-174."
+        ],
+        [
+          "16. Hanzhuang Liu, Wenting Song, Delia Groegninger, Lei Zhang, Yinghong Lu, Kin Shing Chan, Zhikuan Zhou, Knut Rurack*, Zhen Shen*, Real-time monitoring of newly acidified organelles during autophagy enabled by reaction-based BODIPY dyes, Communications Biology, 2019, 2(1), 442."
+        ],
+        [
+          "Before NJUST："
+        ],
+        [
+          "15. Lei Zhang, Xiao Yu Tian, Cecilia Ka Wing Chan, Qianqian Bai, Chak Kwong Cheng, Francis M. Chen, Maggie S. H. Cheung, Bohan Yin, Hongrong Yang, Wing-Yin Yung, Zhong Chen, Fei Ding, Ken Cham-Fai Leung, Chuan Zhang, Yu Huang, James Y. W. Lau and Chung Hang Jonathan Choi*, Promoting the delivery of nanoparticles to atherosclerotic plaques by DNA coating, ACS Applied Materials & Interfaces, 2019, 11(15), 13888-13904."
+        ],
+        [
+          "14. Lei Zhang, Yecheng Li, Jimmy C. Yu* and King Ming Chan, Redox-responsive controlled DNA transfection and gene silencing based on polymer-conjugated magnetic nanoparticles, RSC Advances, 2016, 6, 72155-72164."
+        ],
+        [
+          "13. Lei Zhang, Yecheng Li, Zexun Jin, King Ming Chan and Jimmy C. Yu*, Mesoporous carbon/CuS nanocomposites for pH-dependent drug delivery and near-infrared chemo-photothermal therapy, RSC Advances, 2015, 5, 93226–93233."
+        ],
+        [
+          "12.Lei Zhang, Yecheng Li, Jimmy C. Yu* and King Ming Chan, An NIR-triggered and thermally responsive drug delivery platform through DNA/copper sulfide gates, Nanoscale, 2015, 7, 12614-12624."
+        ],
+        [
+          "11. Lei Zhang, Yecheng Li, Jimmy C. Yu, Ying Ying Chen and King Ming Chan: Assembly of polyethylenimine-functionalized iron oxide nanoparticles as agents for DNA transfection with magnetofection technique, Journal of Materials Chemistry B, 2014,2, 7936-7944."
+        ],
+        [
+          "10. Lei Zhang, Yecheng Li, Jimmy C. Yu*, Cover and Most Accessed Article for 2014: Chemical modification of inorganic nanostructures for targeted and controlled drug delivery in cancer treatment, Journal of Materials Chemistry B, 2014,2(5), 452-470."
+        ],
+        [
+          "9. Zhong Chen#, Huize Li#, Lei Zhang, Carrie K. Lee, Lok Wai Cola Ho, Cecilia Ka Wing Chan, Hongrong Yang and Chung Hang Jonathan Choi* Specific delivery of oligonucleotides to the cell nucleus via gentle compression and attachment of polythymidine, ACS Applied Materials & Interfaces, 2019, 11(31), 27624-27640."
+        ],
+        [
+          "8. Siu Hong Dexter Wong#, Bohan Ying#, Boguang Yang, Sien Lin, Rui Li, Qian Feng, Hongrong Yang, Lei Zhang, Zhengmeng Yang, Gang Li, Chung Hang Jonathan Choi*, Liming Bian*. Anisotropic nanoscale presentation of cell adhesion ligand enhances the recruitment of diverse integrins in adhesion structures and mechanosensing-dependent differentiation of stem cells. Advanced Functional Materials, 2019, 29(8), 1806822."
+        ],
+        [
+          "7. Chun Kit K. Choi, Lei Zhang, Chung Hang Jonathan Choi*, Invited News and Views:Nature Biomedical Engineering, 2018,2, 275-276."
+        ],
+        [
+          "6. Cecilia Ka Wing Chan, Lei Zhang, Chek Kwang Cheng, Hongrong Yang, Yu Huang, Xiao Yu Tian*, Chung Hang Jonathan Choi*, Recent advances in managing atherosclerosis via nanomedicine, Small, 2018,14(4), 1702793."
+        ],
+        [
+          "5. Yecheng Li, Lei Zhang, Jimmy C. Yu*, Shu-Hong Yu, Facet effect of copper(I) sulfide nanocrystals on photoelectrochemical properties, Progress in Natural Science: Materials International, 2012, 22(6), 585-591."
+        ],
+        [
+          "4. Yecheng Li, Lei Zhang, Jimmy C. Yu* Synthesis of 3D structured graphene as a high performance catalyst support for methanol electro-oxidation, Nanoscale, 2015, 7, 10896-10902."
+        ],
+        [
+          "3. Hongrong Yang, Zhong Chen, Lei Zhang, Wing-Yin Yung, Ken Cham-Fai Leung, Ho Yin Edwin Chan and Chung Hang Jonathan Choi*, Mechanism for the cellular uptake of targeted gold nanorods of defined aspect ratios, Small, 2016,12(37), 5178-5189."
+        ],
+        [
+          "2. Feng Wang, Wilson Kwok Hung Ng, Jimmy C. Yu*, Haojun Zhu, Chuanhao Li, Lei Zhang, Zhifeng Liu, Quan Li, Red Phosphorus: An elemental photocatalyst for gydrogen formation from water, Applied Catalysis B: Environmental, 2012, 111(112), 409-414."
+        ],
+        [
+          "1. Zhaoli Xue, John Mack, Hua Lu, Lei Zhang, Xiao Zeng You, Daiki Kuzuhara, Martin Stillman, Hiroko Yamada, Seigo Yamauchi, Nagao Kobayashi, Zhen Shen, The Synthesis and properties of free-base [14]Triphyrin(2.1.1) compounds and the formation of subporphyrinoid metal complexes, Chemistry-A European Journal, 2011, 17, 4396–4407."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "1. Chung Hang Jonathan Choi, Lei Zhang. “Materials and methods for effective in vivo delivery of DNA nanostructures to atherosclerotic plaques”, US Application No.: 16/113,454; CN Application No.: 201810979271.4"
+        ],
+        [
+          "2. Chung Hang Jonathan Choi, Zhong Chen, Lei Zhang and Huize Li. “Highly specific delivery of polynucleotides to the cell nucleus via compression”, US Patent No.: 10,533,189 B2; CN Application No.: 201810979271.4"
+        ],
+        [
+          "3. 一种Fe3o4磁性细菌纤维素及其制备方法与流程，发明专利， 孙东平，韦峰，张蕾，CN111944204A。"
+        ],
+        [
+          "4. 灌流式磁性人造血管体外培养装置，实用新型，张蕾，卞颖欣，刘青，孟潇，孙东平，ZL202123413973.2"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：生命体中的化学（英）；新型碳材料化学"
+        ],
+        [
+          "研究生课程： Scientific Writing Skills for Chemistry（英）；组织工程材料与技术"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCHoeyRA05KXgHLSqG0v2iPB9zPVMs8FQoS!lTI41eNX"
+}

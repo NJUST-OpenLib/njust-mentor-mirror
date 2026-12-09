@@ -1,0 +1,198 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "于航",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "于航"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1999年7月"
+        },
+        {
+          "label": "籍贯",
+          "value": "宁夏银川市"
+        },
+        {
+          "label": "民 族",
+          "value": "回族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "hangyu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学机械工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫街200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "机械工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 多功能引信技术； 2. 集群弹药协同控制技术； 3. 引信多源信息融合探测技术。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022.11 - 2025.08，南京理工大学，紫金博士后"
+        ],
+        [
+          "2025.08 - 至今， 南京理工大学，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 江苏省青年科技人才托举工程（2025）"
+        ],
+        [
+          "2. “江苏省卓越博士后”计划（2023）"
+        ],
+        [
+          "3. 国防科学技术二等奖（2026）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《探测与控制学报》青年编委，《Defence Technology》、《International journal of control》、《Nonlinear Dynamics》、《Aerospace》等多个国内外重要期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持国家自然科学基金、某重点项目子课题、中国博士后科学基金、江苏省青年科学基金等国家、省部级项目7项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "至2026年7月，在Aerospace Science and Technology、IEEE Transactions on Instrumentation & Measurement、Chinese Journal of Aeronautics、Advanced Engineering Informatics等期刊共发表SCI/EI论文40余篇。"
+        ],
+        [
+          "代表性论文为：（*为通讯作者）"
+        ],
+        [
+          "1 Yu H, Dai K, Li H, et al. Three-dimensional adaptive fixed-time cooperative guidance law with impact time and angle constraints[J]. Aerospace Science and Technology, 2022, 123: 107450."
+        ],
+        [
+          "2 Yu H, Dai K, Li H, et al. Distributed cooperative guidance law for multiple missiles with input delay and topology switching[J]. Journal of the Franklin Institute, 2021, 358(17): 9061-9085."
+        ],
+        [
+          "3 Yu H, Dai K, Li H, et al. Cooperative guidance law for multiple missiles simultaneous attacks with fixed-time convergence[J]. International Journal of Control, 2023, 96(9): 2167-2180."
+        ],
+        [
+          "4 Yu H, Zou Y, Li Q, et al. Anti-delay Kalman filter fusion algorithm for inter-vehicle sensor network with finite-step convergence[J]. Journal of the Franklin Institute, 2024, 361(7): 106786."
+        ],
+        [
+          "5 于航, 李清玉, 戴可人, 李豪杰, 邹尧, 张合. 三维自适应固定时间多导弹协同制导律[J]. 兵工学报, 2024, 45(8): 2646-2657."
+        ],
+        [
+          "6 Dai K, Zhu J, Hou H, Li Q, Ma X,Yu H*. A LiDAR-Camera spatiotemporal synchronization method for unmanned aerial vehicle-based ground target perception[J]. IEEE Transactions on Instrumentation and Measurement, 2025."
+        ],
+        [
+          "7 Qiao S, Li H, Yu H*. Monte Carlo and Bayesian-based reliability modeling of spaceborne separation control systems under radiation environment[J]. Chinese Journal of Aeronautics, 2026: 104177."
+        ],
+        [
+          "8 Zhao Y, Li H, Yu H*, Zhang C, Zhang L. A multi-feature probabilistic reasoning method for environment decision based on dynamic bayesian networks[J]. Advanced Engineering Informatics, 2026."
+        ],
+        [
+          "9 Fu J, Ma X, Yu H*. et al. Distributed energy-efficient wireless sensing and information fusion via event-driven and state-rank activation. Wireless Network. 2024, 30(4): 2697-2711."
+        ],
+        [
+          "10 Zhang D, Yu H*, Dai K, Yi W, Zhang H, Lei Z. Multiple-missile fixed-time integrated guidance and control design with multi-stage interconnected observers under impact angle and input saturation constraints. IET Control Theory & Applications, 2025, 19(1): 12658."
+        ],
+        [
+          "11 Ma N, Qiu W, Wei G, Zhang J, Yu H*, Kong J, Zhang X. GOX mediated oxygen tolerance ATRP for detection of esophageal cancer biomarker miRNA-144[J]. Chemical Engineering Journal, 2024: 153543."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "授权发明专利17项。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "“智能引信科技创新团队”，所在团队带头人张合教授为行业的顶级专家。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKXSZYXWTDkD3fW5MxKqz85S0gh33b3e6Zo3q6yxsjRZ"
+}

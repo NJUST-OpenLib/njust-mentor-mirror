@@ -1,0 +1,212 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李燕",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李燕"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1983年9月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liyan0921@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "http://ebe.njust.edu.cn/71/6b/c5081a225643/page.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0830|环境科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "废水生物处理理论与技术 生物处理系统新型污染物的环境归驱 难降解工业废水生物强化处理技术 溶解性有机物的特性解析及与环境影响"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2019.12至今 南京理工大学，环境与生物工程学院，副教授"
+        ],
+        [
+          "2013.8-2019.7 南京大学，环境学院，助理研究员、副研究员"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2009.9-2013.6 南京大学，环境工程 博士"
+        ],
+        [
+          "2006.9-2009.6 山东大学，环境工程 硕士"
+        ],
+        [
+          "2002.9-2006.6 山东大学，环境工程 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2018年环境保护科学技术奖一等奖"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "国家自然科学基金面上项目，51978328，2020.1-2013.12，主持"
+        ],
+        [
+          "科技部重点研发专项“政府间国际科技创新合作”重点专项，2016YFE0112300，2016.12-2019.12，主持"
+        ],
+        [
+          "国家自然科学基金青年基金，51408298，2015.1-2017.12，主持"
+        ],
+        [
+          "欧盟地平线2020计划项目，688320，2016.10-2020.9，中方主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Zheng P., Li Y.*, Cheng Y.P., Shen J.Y.*. Mechanism involved in polyvinyl chloride nanoplastics induced anaerobic granular sludge disintegration: microbial interaction energy, EPS molecular structure, and metabolism functions. Environ. Sci. Technol. 2024, 58, 26, 11542–11553"
+        ],
+        [
+          "Zheng P., Li W.Q., Li Y.*, Cheng Y.P., Wang J., Mu Y., Shen J.Y.*, Ammonia monooxygenase-mediated cometabolic biotransformation of volatile 4-chlorophenol in nitrifying counter-diffused biofilms: A combined molecular dynamics simulation, DFT calculation and experimental study. Water Research, 2024, (262), 122090."
+        ],
+        [
+          "Cai M.H., Tian Y.C., Li A.M., Li Y.*, Han Y.Z., Ji W.X., Zhou Q., Li J., Li W.T.*, Unraveling the evolution of dissolved organic matter in full-scale A/A/O wastewater treatment process using size exclusion chromatography with PARAFAC and nonnegative matrix factorization analysis. Water Research, 2023, (235), 119879."
+        ],
+        [
+          "Xia J, Li Y.*, Jiang X.B., Chen D., Mu Y., Shen J.Y.*, Enhanced 4-bromophenol anaerobic biodegradation in electricity-stimulated anaerobic system: the key role of humic acid in reshaping microbial eco-interrelations and functions. Journal of Hazardous Materials 2023 (238) 117241."
+        ],
+        [
+          "Xia J, Li Y.*, Jiang X.B., Chen D., Shen J.Y.*, The humic substance analogue antraquinone-2, 6-disulfonate (AQDS) enhanced zero-valent iron based autotrophic denitrification: Performances and mechanisms. Environmental Research 2023 (453) 131426."
+        ],
+        [
+          "Cai M.H., Tian Y.C., Li A.M., Li Y.*, Han Y.Z., Li J., Sun H.F., Wang X., Zhou Q., Li W.T.*, Co-substrate promoting the biodegradation of refractory DOM in semi-coking wastewater: DOM evolution and microbial community. Journal of Environmental Chemical Engineering 2023 (11), 109043."
+        ],
+        [
+          "Zheng P., Li Y.*, Chi Q, Cheng Y.P., Jiang X.B., Chen D., Mu Y., Shen J.Y.*, Structural characteristics and microbial function of biofilm in membrane-aerated biofilm reactor for the biodegradation of volatile pyridine. Journal of Hazardous Materials 2022 (437) 129370."
+        ],
+        [
+          "Xia J.H., Chen D., Hou C., Li Y.*, Jiang X.B., Shen J.Y., Reductive potential from cathode electrode as an option for the achievement of short-cut nitrification in bioelectrochemical systems. Bioresource Technology 2021 (338) 12553."
+        ],
+        [
+          "Cai M.H., Luo G., Li J., Li W.T., Li Y.*, Li A.M., Substrate competition and microbial function in sulfate-reducing internal circulation anaerobic reactor in the presence of nitrate. Chemosphere 2021 (280) 130937."
+        ],
+        [
+          "Sun L.*, Jiang H., Zhao Y.X., Deng X.Y., Shen K., Li Y.*, Tian M.G. Implementation of fluidized-bed Fenton as tertiary treatment of nitro-aromatic industrial wastewater. Process Safety and Environmental Protection 2021 (146) 490-498."
+        ],
+        [
+          "Cai M.H., Wu Y.P., Ji W.X., Han Y.Z., Li Y.*, Wu J.C., Shuang C.D., Korshin G.V., Li A.M., Li W.T.*. Characterizing property and treatability of dissolved effluent organic matter using size exclusion chromatography with an array of absorbance, fluorescence, organic nitrogen and organic carbon detectors. Chemosphere 2020 (243) 125321."
+        ],
+        [
+          "Li J., Cai M.H., Miao Y., Luo G., Li W.T., Li Y.*, Li A.M. Bacterial community structure and predicted function in an acidogenic sulfate-reducing reactor: Effect of organic carbon to sulfate ratios. Bioresource Technology 2019 (293) 122020."
+        ],
+        [
+          "Li J., Li W.T., Luo G., Li Y.*, Li A.M. Effect of nitrobenzene on the performance and bacterial community in an expanded granular sludge bed reactor treating high-sulfate organic wastewater. Frontiers of Environmental Science & Engineering, 2019, 13(1): 6."
+        ],
+        [
+          "Luo G., Wang Z., Li Y.*, Li J., Li A.M. Salinity stresses make a difference to the start-up of membrane bioreactor: Performance, microbial community and membrane fouling. Bioprocess and Biosystems Engineering, 2019, 42(3):445-454."
+        ],
+        [
+          "Liao R.H., Miao Y., Li J., Li Y.*, Wang Z., Du J., Li Y.M., Li A.M., Shen H.J. Temperature dependence of denitrification microbial communities and functional genes in an expanded granular sludge bed reactor treating nitrate-rich wastewater. RSC Advances, 2018, 8, 42087-42094."
+        ],
+        [
+          "Luo G., Li J., Li Y.*, Wang Z., Li W.T., Li A.M. Performance, kinetics behaviors and microbial community of internal circulation anaerobic reactor treating wastewater with high organic loading rate: Role of external hydraulic circulation. Bioresource Technology, 2016 (222): 470–477."
+        ],
+        [
+          "Wang Z., Luo G., Li J., Chen S.Y., Li Y.*, Li W.T., Li A.M. Response of performance and ammonia oxidizing bacteria community to high salinity stress in membrane bioreactor with elevated ammonia loading. Bioresource Technology, 2016 (216): 714–721."
+        ],
+        [
+          "Wu Q.，Li W.T.，Yu W.H.，Li Y.*，Li A.M. Removal of fluorescent dissolved organic matter in biologically treated textile wastewater by ozonation-biological aerated filter. Journal of the Taiwan institute of Chemical Engineers, 2016 (59): 359-364."
+        ],
+        [
+          "Li Y, Li A.M.*, Xu J., Li W.W., Yu H.Q. Formation of soluble microbial products (SMP) by activated sludge at various salinities. Biodegradation, 2013 (24): 69-78."
+        ],
+        [
+          "Li Y., Li A.M.*, Xu J., Liu B., Fu L.C., Li W.W., Yu H.Q. SMP production by activated sludge in the presence of a metabolic uncoupler, 3,3’,4’,5 - tetrachlorosalicylanilide (TCS). Applied Microbiology and Biotechnology, 2012 (95): 1313-1321."
+        ],
+        [
+          "Li Y., Zhang J.*, Zhang C.L., Wang L., Zhang B. Biosorption of methylene blue from aqueous solution by softstem bulrush (Scirpus tabernaemontani Gmel.). Journal of Chemical Technology and Biotechnology, 2008 (83): 1639-1647."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "李燕等. 一种处理硫酸盐有机废水的两相双循环厌氧装置及处理方法. 发明专利, 专利号: 201510658676.9"
+        ],
+        [
+          "李燕等. 水葱茎杆活性炭的制备方法. 发明专利, 专利号: ZL 200710015676.8"
+        ],
+        [
+          "Li AM; Fu LC; Liu FQ; Zhou Q; Dai JJ; Lu ZY; Li Y; Shuang CD; Wang JN; Zhao WW, Electroplating waste water treatment method, 2017.7.18, US 9708202 B2"
+        ]
+      ]
+    }
+  ]
+}

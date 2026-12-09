@@ -1,0 +1,285 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "姚哲毅",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "姚哲毅"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年4月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南巩义市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "哲学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副研究员"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "zheyi@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电光学院光电技术系"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫200号南京理工大学"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://www.researchgate.net/profile/Zheyi-Yao"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "items": [
+        [
+          "学科专业(主)",
+          "0803|光学工程",
+          "招生类别",
+          "博、硕士",
+          "所在学院",
+          "电子工程与光电技术学院",
+          "研究方向",
+          "Intelligent Optoelectronic Detection & Signal Processing (IODSP) Lab",
+          "智能光电探测与信号处理实验室",
+          "（红色象征青春和热血；四个花瓣聚拢在一起象征团队成员团结一致、相互协作；含苞待放寓意花瓣逐步在花海中绽放，实验室团队共同成长，百花齐放出成果，凝心聚力育人才；花骨朵中心中空造型寓意实验室蓄势待发、绽放多彩，迸发无限潜能。）",
+          "南京理工大学智能光电探测与信号处理实验室（IODSP-Lab）是由隋修宝教授带领，着力解决光电探测领域的核心关键问题-光信号的获取与处理，并探索多谱段、多手段、多场景的信息解析手段，逐步扩展光电探测与成像技术在相关领域的应用。",
+          "散射光电成像",
+          "针对光学传输过程中非真空环境下存在的散射现象，分析传输过程中的物理模型，能够利用散射光信息完成对光信号重聚，实现固态、气态、液态等多种跨介质环境下的高清晰主动光电成像。",
+          "光纤作为现代远程通信技术的光通信基础，被广泛应用，且随着光纤技术的快速发展，以光纤为媒介的检测、成像系统也受益于材料本身的特性而具备灵敏度高、响应速度快、结构简单、体积小、易弯曲等特点，开展了诸多研究，应用场景包含了医用多模光纤内窥镜探测成像，分部式传感探测等技术。",
+          "大气光容易受到烟云、雾霾中的微粒（如尘埃、水滴、冰晶等）会对光线产生散射作用，造成光信息紊乱，难以实现探测成像，尤其是在悬浮颗粒尺寸多样、气象变化造成的信号大气稳定性降低，导致图像亮度降低，对比度下降，需要结合大气传输模型对主动光源调控，提升成像质量。",
+          "激光照射水中目标时散射作用强烈，成像结果受限于能量在水下的指数衰减，在浑浊度较高时，图像信噪比低，前向散射光线偏离原来的传输路径，造成图像分辨率降低和图像模糊，而后向散射光由于携带了悬浮微粒信息导致目标图像对比度降低，产生“帷幔效应”。"
+        ]
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2026.06-至今 南京理工大学 副研究员，博士研究生导师"
+        ],
+        [
+          "2024.05-2026.06 南京理工大学 副研究员，硕士研究生导师"
+        ],
+        [
+          "2022.06-2024.05 南京理工大学 讲师，硕士研究生导师"
+        ],
+        [
+          "2020.12-2022.06 南京理工大学 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010.09-2014.06 南京理工大学 电子科学与技术 工学学士"
+        ],
+        [
+          "2014.09-2017.04 南京理工大学 光学工程 工学硕士"
+        ],
+        [
+          "2017.05-2020.12 美国罗德岛大学 电子工程 哲学博士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "累计到账科研经费超500万，部分科研项目如下："
+        ],
+        [
+          "1. 国自然青年基金项目 基于光学频域的半导体激光器太赫兹锁相数字调控方法研究 2022-2024 项目负责人 结题"
+        ],
+        [
+          "2. 国家自然科学基金 海洋多场景远距高分辨复合勘测仪 2025-2029 技术负责人 在研"
+        ],
+        [
+          "3. 江苏省科技厅 基于单根多模光纤的超细、高分辨率内窥镜成像系统研究 2023-2026 技术负责人 在研"
+        ],
+        [
+          "4. 航空工业长城计量研究所 短波红外探测器信号采集处理系统软硬件开发 2022-2023 项目负责人 结题"
+        ],
+        [
+          "5. 西安应用光学研究所 宽温范围高精度测温成像系统 2023-2026 项目负责人 在研"
+        ],
+        [
+          "6. 中国航天科技创新研究院 成像光路系统设计与研制 2024 项目负责人 结题"
+        ],
+        [
+          "7. 自主科研 基于散射重建的高分辨率超细光纤成像机理研究 2023-2025 项目负责人 在研"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "课题组在光学领域期刊发表相关研究论文超20篇，其中中科院一区/二区Top论文10篇，部分发表论文如下："
+        ],
+        [
+          "2026年："
+        ],
+        [
+          "1. 黄一聪,姚哲毅,郁华,马永康,王朝晖,隋修宝 & 郝昕.(2026).贝塞尔与艾里光束在水下散射介质中的抗散射传输特性研究.光子学报,55(4),250-264."
+        ],
+        [
+          "2025年："
+        ],
+        [
+          "1. Yao, Zheyi, Zhengyue Qin, Chun-liang Zhang, Siwei Li, Hua Yu, Guohua Gu, Qian Chen, Shenghang Zhou and Xiubao Sui. “An efficient scattering imaging recovering method via a multimode optical fiber.” Journal of Lightwave Technology (2025): n. pag."
+        ],
+        [
+          "2. Hu, Zhaoxuan, Chuncheng Zhang, Zheyi Yao, Ji Liang, Qian Chen, and Xiubao Sui. Imaging Through Multimode Fibers Based on a Dual Encoder Network with an Attention Mechanism. Optics and Laser Technology 192 (2025)."
+        ],
+        [
+          "3. Zhang, Chuncheng, Yingjie Shi, Zheyi Yao, Jinyu Li, Qian Chen, and Xiubao Sui. Imaging Through Multimode Fibers Using Physics-Assisted Unsupervised Learning. Optics and Lasers in Engineering 194 (2025)."
+        ],
+        [
+          "2024"
+        ],
+        [
+          "1. Yao, Zheyi, Zhentao Song, Guohua Gu, Qian Chen, Shenghang Zhou and Xiubao Sui. “Identifying the Optical Fiber Based on the Compact OFDR System via Reflecting Estimation.” IEEE Transactions on Instrumentation and Measurement 73 (2024): 1-8."
+        ],
+        [
+          "2. Qin, Zhengyue, Zheyi Yao, Zhentao Song, Xiubao Sui and Qian Chen. “Multi-point uniform focusing and image recovery through the multimode fibers.” Optics & Laser Technology (2024): n. pag."
+        ],
+        [
+          "3. Zhang, Chuncheng, Zheyi Yao, Tingting Liu, Xiubao Sui, Qian Chen, Zhihua Xie and Guodong Liu,“Dynamic mutation enhanced greedy strategy for wavefront shaping”, Optics & Laser Technology 169 (2024): n. pag."
+        ],
+        [
+          "2023"
+        ],
+        [
+          "1.Zhang, Chuncheng, Zheyi Yao, Zhengyue Qin, Guohua Gu, Qian Chen, Zhihua Xie, Guodong Liu and Xiubao Sui,“Optical refocusing through perturbed multimode fiber using Cake-Cutting Hadamard encoding algorithm to improve robustness”, Optics and Lasers in Engineering 164 (2023): 1-8."
+        ],
+        [
+          "2022"
+        ],
+        [
+          "1. Yu, Hua, Zheyi Yao, Xiubao Sui, Guohua Gu and Qian Chen. “Focusing through disturbed multimode optical fiber based on self-adaptive genetic algorithm.” Optik (2022): n. pag."
+        ],
+        [
+          "2021"
+        ],
+        [
+          "1. Zheyi Yao, Thomas Mauldin, Zhenyu Xu, Gerald Hefferman and Tao Wei. “An Integrated OFDR System Using Combined Swept-Laser Linearization and Phase Error Compensation.” IEEE Transactions on Instrumentation and Measurement 70 (2021): 1-8."
+        ],
+        [
+          "2. Zheyi Yao, Thomas Mauldin, Zhenyu Xu, Gerald Hefferman and Tao Wei. “Compact multifunction digital OFDR system without using an auxiliary interferometer.” Applied optics 60 25 (2021): 7523-7529."
+        ],
+        [
+          "2020"
+        ],
+        [
+          "1. Zheyi Yao, Thomas Mauldin, Zhenyu Xu, Gerald Hefferman and Tao Wei. “Breaking limitations of fiber identification in traditional OFDR systems via compensation of initial optical frequency instability.” Optics letters 45 21 (2020): 6086-6089."
+        ],
+        [
+          "2. Zheyi Yao, Zhenyu Xu, Thomas Mauldin, Gerald Hefferman and Tao Wei. “A Reconfigurable Architecture for Continuous Double-Sided Swept-Laser Linearization.” Journal of Lightwave Technology 38 (2020): 5170-5176."
+        ],
+        [
+          "2019"
+        ],
+        [
+          "1. Zheyi Yao, Thomas Mauldin, Gerald Hefferman and Tao Wei. “Digitally Integrated Self-Trained Predistortion Curve Finder for Passive Sweep Linearization of Semiconductor Lasers.” IEEE Journal of Selected Topics in Quantum Electronics 25 (2019): 1-5."
+        ],
+        [
+          "2. Zheyi Yao, Thomas Mauldin, Gerald Hefferman, Zheyu Xu, Ming Liu and Tao Wei. “Low-cost optical fiber physical unclonable function reader based on a digitally integrated semiconductor LiDAR.” Applied optics 58 23 (2019): 6211-6216."
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1. 本科专业选修课《光电检测原理与技术》授课："
+        ],
+        [
+          "本课程是本科电子科学与技术专业选修课，以几何光学、物理光学和光电子学理论和性质为主线，包含光电系统的基本组成、典型光电传感探测原理及光电信息主要处理方法等内容。通过本课程能够培养学生增强理论实践能力，掌握常见光电检测系统设计调试方法，为复杂光电探测、成像等信息系统开发与研制提供坚实基础。"
+        ],
+        [
+          "2. 参加科研竞赛"
+        ],
+        [
+          "带队参加全国研究生电子设计大赛，获全国总决赛团队一等奖，获评优秀指导教师。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "现有在读硕士研究生3名，已协助培养硕士研究生3名，博士研究生2名，完整培养硕士研究生2名。毕业去向包含中国电科研究所、中科院长春光机所、海康威视、OPPO、宇量昇科技等院所与企业。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "实验室氛围活跃，科研学习环境一流，开放包容。"
+        ],
+        [
+          "科研不是生活的全部，科研之外同样精彩！"
+        ],
+        [
+          "1. 文体活动"
+        ],
+        [
+          "2. 聚餐交流"
+        ],
+        [
+          "期待你的加入，成为我们中的一员！"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KPpEp4qFl0UbjcePvPkYwVIGdT0sWm!FRoVNXVIO737W"
+}

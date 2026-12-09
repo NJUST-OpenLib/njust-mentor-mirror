@@ -1,0 +1,371 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "马晓峰",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "马晓峰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1981年5月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏吴江"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "maxiaofeng@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "阵列天线建模与阵列信号处理、阵列设计与优化、空极化谱估计与阵列校准相关的理论和方法，及其在通信和雷达系统中的应用"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业（辅）",
+          "value": "0809|电子科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "单元天线与阵列天线设计、阵列天线高精度建模"
+        }
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "宇航学报青年编委、中国宇航学会高级会员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "近五年，主持国家重点研发计划课题、基础加强重点项目课题和基金、国家自然科学基金、企业横向合作项目10项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[44] Siyi Zhou, Xiaofeng Ma* and Weixing Sheng, Unambiguous Direction-of-Arrival Estimation in Subarray Beamspace for Large-Scale Antenna Arrays, submitted to IEEE Trans. on Signal Processing, early access, 2026. (10.1109/TSP.2026.3744795)"
+        ],
+        [
+          "[43] Haoran Shi, Xiaofeng Ma*, Junjie He, Yubing Han and Weixing Sheng, Robust Minimum Mainlobe Width Pattern Synthesis of Vector Antenna Arrays with Low Axial Ratio, IEEE Transactions on Antennas and Propagation , early access. 2026.( 10.1109/TAP.2026.3738085)"
+        ],
+        [
+          "[42] Shuoshuo Song, Ting Shu, Xiaofeng Ma, Bingyun Yan and Jin He, Trieu-Kien Truong and Wenxian Yu, Precise Array Manifold Based on Spherical Harmonic Domain Mutual Coupling Model，IEEE Transactions on Antennas and Propagation, early access. 2026.(10.1109/TAP.2026.3719842)"
+        ],
+        [
+          "[41] Siyi Zhou, Xiaofeng Ma* and Weixing Sheng, Wide-FOV Multi-Target 2D DOA Estimation Using Subarray-Partitioned Time-Modulated Planar Arrays, IEEE Transactions on Aerospace and Electronic Systems , 2026, early access. (10.1109/ TAES.2026.3691740)"
+        ],
+        [
+          "[40] Haoran Shi, Xiaofeng Ma*, Yubing Han and Weixing Sheng, Low-Complexity Robust Adaptive Beamforming Based on Piecewise Gauss-Legendre Quadrature, Signal Processing, , Aug. 2026, Volume 245,110581. (10.1016/j.sigpro.2026. 110581)"
+        ],
+        [
+          "[39] Shuoshuo Song, Xiaofeng Ma*, Ting Shu, Bingyun Yan and Jin He, Compact Parametric Expression of the True Array Manifold, IEEE Transactions on Antennas and Propagation, Jan. 2026, 74(1): 1174 - 1179.（10.1109/TAP.2025.3617240）"
+        ],
+        [
+          "[38] Tianyu Jiang, Xiaofeng Ma*, Hao Nan, Minghong Zhu, Lingfu Xie and Hua Chen, Joint DOA, Polarization and Mutual Coupling Parameters Estimation Based on Linear Crossed-Dipole Array, Signal Processing, Jan. 2026. Volume 238."
+        ],
+        [
+          "[37] Hao Nan, Xiaofeng Ma*, Yubing Han and Weixing Sheng, Unambiguous manifold analysis of spatially spread dual-polarized dipole array, IEEE Transactions on Aerospace and Electronic Systems, Sep. 2025, 61(6): 18219 - 18233."
+        ],
+        [
+          "[36] Zhoutao Lu, Xiaofeng Ma* and Weixing Sheng, Revelation and Elimination of Redundant Spectral Searches in MUSIC, IEEE Signal Processing Letters, Oct. 2025, Volume: 32：3969 - 3973."
+        ],
+        [
+          "[35] Siyi Zhou, Xiaofeng Ma*, Yubing Han and Weixing Sheng, ESPRIT Algorithm for Time-Modulated Array with Unidirectional Phase Center Motion, IEEE Signal Processing Letters, July 2025, Volume 32：3117 – 3121."
+        ],
+        [
+          "[34] Hao Nan, Xiaofeng Ma*, Yubing Han and Weixing Sheng, A Computationally Efficient MUSIC Algorithm with an Enhanced DOA Estimation Performance for a Crossed-Dipole Array, Sensors, 2025, 25(11), 3469."
+        ],
+        [
+          "[33] Shuoshuo Song, Xiaofeng Ma*, Weixing Sheng and Shuang Qiu, Accurate Parametric Array Manifold Using A High-Order Direction-Dependent Mutual Coupling Model, IEEE Antennas and Wireless Propagation Letters, Sep. 2025. 24(9): 2904 – 2908."
+        ],
+        [
+          "[32] Hao Nan, Xiaofeng Ma*, Minghui Dai, Shuang Qiu and Yubing Han, Ambiguity-free 2D DOA and Polarization Estimation for mirrored Linear Crossed-dipole, IEEE Transactions on Aerospace and Electronic Systems, Feb. 2024, 60(1):893-906."
+        ],
+        [
+          "[31] Shuoshuo Song, Xiaofeng Ma*, Weixing Sheng, Dimension-Reduction Maximum Likelihood Sensor Array Calibration Using Inaccurate Cooperative Sources, IEEE Sensors Journal, Mar. 2024, 24(6):8526-8538."
+        ],
+        [
+          "[30] Shuoshuo Song, Xiaofeng Ma*, Siyi Zhou, Weixing Sheng, Sensor Position Self-calibration for Nominal Linear Array under Small Positional Error, IEEE Transactions on Aerospace and Electronic Systems, Oct. 2024, 60(5): 7484-7490."
+        ],
+        [
+          "[29 ] Xiaofeng Ma, Siqin Jiang, Shurui Zhang, Renli Zhang and Weixing Sheng, Joint Wideband Beamforming Algorithm for Main Lobe Jamming Suppression in Distributed Array Radar, Remote Sens. 2024, 16(13), 2402"
+        ],
+        [
+          "[28] A Dual-resolution Unitary ESPRIT method for DOA Estimation Based on Sparse Co-prime MIMO Radar, Signal Processing, Jan. 2023,Volume 202, 108753."
+        ],
+        [
+          "[27] Minghui Dai, Xiaofeng Ma* and Weixing Sheng, et.al, Linear Dipole Array with Element Rotation for Enhanced DOA and Polarization Estimation, IEEE Transactions on Aerospace and Electronic Systems, Dec. 2023,59(6):9128-9141."
+        ],
+        [
+          "[26] Minghui Dai, Xiaofeng Ma*, Weixing Sheng and Yubing Han. Sparsity-Based Direction-of-Arrival and Polarization Estimation for Mirrored Linear Vector Sensor Arrays, Signal Processing, Mar. 2022, Volume192, 108369."
+        ],
+        [
+          "[25] Minghui Dai, Xiaofeng Ma, Wei Liu, Weixing Sheng, et,al. Monopulse Based DOA and Polarization Estimation with Polarization Sensitive Arrays, Signal Processing,June 2022, Volume 195, 108487."
+        ],
+        [
+          "[24] Minghui Dai, Xiaofeng Ma, Weixing Sheng and Yubing Han. Sparsity-Based Direction-of-Arrival and Polarization Estimation for Mirrored Vector Sensor Arrays, Signal Processing, 2022,Volume 192,108369."
+        ],
+        [
+          "[23] 章家辉，马晓峰，盛卫星. 子阵数字阵列短时脉冲干扰空域快速抑制技术[J]. 现代雷达，2021，43(8)：48-56."
+        ],
+        [
+          "[22] Shuoshuo Song, Xiaofeng Ma, Weixing Sheng and Renli Zhang. Maximum likelihood sensor array calibration using non-approximate hession matrix, IEEE Signal Processing Letters, 2021,Volume 8:688-692."
+        ],
+        [
+          "[21] Shuang Qiu, Weixing Sheng, Xiaofeng Ma, Thia Kirubarajan. A maximum likelihhod method for joint DOA and polarization estimation based on manifold separation, IEEE Trans. on Aerospace and Electronic Systems, 2021, early access article."
+        ],
+        [
+          "[20] Miao Zhou, Xiaofeng Ma, Peng Shen and Weixing Sheng. Weighted Subspace Constrained Adaptive Beamforming for Sidelobe Control, IEEE Communications Letters, 2019,23(3) :458-461."
+        ],
+        [
+          "[19] 马晓峰, 张家沂, 宋硕硕, 孔繁, 盛卫星. 基于高速交换网络的软件化宽带数字阵列处理架构[J]. 现代雷达, 2019,41(10):39-46."
+        ],
+        [
+          "[18] Xiaofeng Ma, Le Lu, Weixing Sheng, Yubing Han and Renli Zhang. Adaptive Interference Nulling with Pattern Maintaining under Mainlobe Subspace and Quadratic Constraints. IET Microwaves, Antennas & Propagation,2018,12(1):40-48."
+        ],
+        [
+          "[17] Shurui Zhang, Weixing Sheng, Yubing Han, Xiaofeng Ma, Thia Kirubarajan. A low-complexity Laguerre wideband beamformer[J]. Digital Signal Processing, 2018, 83: 35-44."
+        ],
+        [
+          "[16] Shurui Zhang, Jeyarajan Thiyagalingam, WeixingSheng, ThiaKirubarajan and Xiaofeng Ma, “Low-complexity adaptive broadband beamforming based on the non-uniform decomposition method”, Signal Processing, 2018, 151: 66-75"
+        ],
+        [
+          "[15] Shuang Qiu, Xiaofeng Ma, Weixing Sheng, Yubing Han and Renli Zhang. Robust adaptive monopulse algorithm based on main lobe constraints and subspace tracking, EURASIP J. Adv. Signal Process, 2017(1): 14. doi:10.1186/s13634-017-0449-0"
+        ],
+        [
+          "[14] Shuang Qiu, Weixing Sheng, Xiaofeng Ma, et al. Signal recovery method based on co-prime array, Journal of Systems Engineering & Electronics,2017 , 28 (2) :224-234"
+        ],
+        [
+          "[13] 张书瑞，马晓峰，盛卫星等．频率不变宽带波束形成权重系数的稀疏优化[J]．航空学报, 2017, 38(7): 320794"
+        ],
+        [
+          "[12] 陈晓航，张翔，马晓峰，盛卫星. 高性能空时二维角度估计改进算法[J]. 信号处理，2017,33(12):1548-1554"
+        ],
+        [
+          "[11] Shurui Zhang, Weixing Sheng, Yubing Han, Xiaofeng Ma. Generalised reduced-rank structure for broadband space–time GSC and its fast algorithm, signal processing, 2017,133:117-121."
+        ],
+        [
+          "[10] 马晓峰,沈爱松,盛卫星,韩玉兵,张仁李. 可控测角精度和范围的数字阵列单脉冲和差波束优化[J]. 电子与信息学报, 2016,38(12): 3107-3113."
+        ],
+        [
+          "[9] 马晓峰, 陆乐, 盛卫星, 韩玉兵, 张仁李. 干扰子空间正交投影快速零陷跟踪波束赋形算法[J]. 电子与信息学报, 2016，38(10):2560-2567 ."
+        ],
+        [
+          "[8] 马晓峰, 冯丹萍, 吴玉清, 盛卫星, 肖争鸣, 沈鹏, 仲洛清. 一种星载阵列天线的高效波束赋形算法[J]. 电波科学学报,2016,31(3):479-485."
+        ],
+        [
+          "[7] 马晓峰, 冯丹萍, 盛卫星, 韩玉兵, 张仁李, . 二维数字阵列三阶泰勒展开单脉冲角度估计[J]. 系统工程与电子技术, 2016,38（8）：1730-1736 ."
+        ],
+        [
+          "[6] 张书瑞, 马晓峰, 盛卫星, 韩玉兵, 张仁李, 零陷可控的低旁瓣频率不变宽带波束形成[J]，系统工程与电子技术，2016，38（6）：1243-1249 ."
+        ],
+        [
+          "[5] Bingbing Jiang, Weixing Sheng, Renli Zhang, Yubing Han, Xiaofeng Ma. Adaptive angle tracking loop design based on digital phase-locked loop. Signal Processing, 2016, Vol. 125, pp.221-236."
+        ],
+        [
+          "[4] Renli Zhang, Weixing Sheng, Xiaofeng Ma, Yubing Han, “Clutter map CFAR detector based on maximal resolution cell”, Signal Image and Video Processing. 2015, 9(5):1151-1162."
+        ],
+        [
+          "[3] Chuan Wan, Yubing Han, Weixing Sheng, Xiaofeng Ma, Renli Zhang, Pattern synthesis with constrained excitations for transceiving arrays, IET Microwaves, Antennas & Propagation,2015,9(9):964-974."
+        ],
+        [
+          "[2] Yonghao Tang, Xiaofeng Ma, Weixing Sheng and Yubing Han, Transmit beamforming for DOA estimation based on Cramer–Rao bound optimization in subarray MIMO radar, Signal Processing, 2014, Vol.101: 42–51."
+        ],
+        [
+          "[1] Yonghao Tang, Xiaofeng Ma, Weixing Sheng and Yubing Han, Transmit Waveform Optimization for Spatial-Frequency Diversity MIMO Radar in the Presence of Clutter，International Journal of Antennas and Propagation, Volume 2014, Artical ID 510569,9 pages."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1. 《数字波束形成与智能天线技术》，工业与信息化部“十四五”规划教材，电子工业出版社，ISBN：9787121471490，2024年1月。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "第一作者，申请发明专利25项（授权18项）；"
+        ],
+        [
+          "第一作者，授权软件著作权6项。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "（21）2026年，指导本科生胡锦波，获得南京理工大学校级优秀本科毕业设计；"
+        ],
+        [
+          "（20）2025年，指导本科生陈志励和方中旭，获得南京理工大学校级优秀本科毕业设计；"
+        ],
+        [
+          "（19）2024年，指导一组研究生参加第八届全国大学生集成电路创新创业大赛（航天微电子杯），获华东赛区一等奖，全国总决赛二等奖；"
+        ],
+        [
+          "（18）2024年，指导本科生王萌，获得南京理工大学校级优秀本科毕业设计；"
+        ],
+        [
+          "(17）2023年，指导一组学生参加第十八届中国研究生电子设计竞赛，获华东赛区二等奖；"
+        ],
+        [
+          "（16）指导一组本科学生参加南京理工大学“创新杯”竞赛，获得团队一等奖;"
+        ],
+        [
+          "（15）2022年，指导一组学生参加2022年全国大学生集成电路创新创业大赛（安谋科技杯），获华东赛区一等奖，全国总决赛三等奖；"
+        ],
+        [
+          "（14）2021年，学生周思奕，获得南京理工大学校级优秀毕业设计；"
+        ],
+        [
+          "（13）2020年，学生周淼，获得南京理工大学校级优秀学术硕士论文，推荐江苏省优秀学术硕士论文；"
+        ],
+        [
+          "（12）2020年，学生杨智渊，获得南京理工大学校级优秀本科毕业设计；"
+        ],
+        [
+          "（11）2019年，指导一组学生参加第十四届中国研究生电子设计竞赛，获华东赛区二等奖；"
+        ],
+        [
+          "（10）2019年，学生康彤，获得南京理工大学校级优秀本科毕业设计；"
+        ],
+        [
+          "（9）2017年，指导一组学生参加第十二届中国研究生电子设计竞赛，获华东赛区一等奖，全国总决赛团体二等奖；"
+        ],
+        [
+          "（8）2016年，学生沈爱松，获得南京理工大学校级优秀本科毕业设计；"
+        ],
+        [
+          "（7）2014年，指导两组学生参加江苏省电子设计竞赛，均获江苏省一等奖；"
+        ],
+        [
+          "（6）2014年，指导一组学生参加第九届中国研究生电子设计竞赛，获华东赛区二等奖；"
+        ],
+        [
+          "（5）2012年，学生秦思，获得IEEE International Conference on Microwave and Millimeter Wave会议ICMMT 2012 student paper award；"
+        ],
+        [
+          "（4）2012年，指导一组学生参加第八届中国研究生电子设计竞赛，获华东赛区团体二等奖，全国总决赛团体三等奖；"
+        ],
+        [
+          "（3）2012年，指导一组学生参加江苏省电子设计竞赛，获江苏省一等奖；"
+        ],
+        [
+          "（2）2011年，指导一组学生参加“挑战杯”全国大学生课外学术科技作品竞赛，获全国三等奖；"
+        ],
+        [
+          "（1）2011年，指导一组学生参加全国大学生电子设计竞赛，获江苏赛区一等奖；"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "阵列天线与阵列信号处理实验室"
+        ],
+        [
+          "南京理工大学阵列天线与阵列信号处理实验室长期从事阵列天线、数字波束形成和空间谱估计技术、数字阵列相控阵雷达/卫星通信系统应用等方面的教学与科研工作。每年在IEEE汇刊发表高水平论文二十余篇，发明专利十余项。“十四五”期间年均科研经费超过2500万。"
+        ],
+        [
+          "目前实验室共有团队成员140余名，其中专职教师11名，博士生20名，实验室负责人为盛卫星教授。实验室依托某国家实验室南京理工大学分中心为平台，与国内航天科技和航天科工众多研究所，以及国外多所大学开展广泛合作，为研究生的培养提供了优势平台和畅通的渠道。"
+        ],
+        [
+          "实验室为研究生提供深度参与科研项目的机会，致力于阵列天线与阵列信号处理前沿技术研究及高层次人才的培养，欢迎本专业或者相近专业优秀学生的加入！"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMyCBdX0MsUEtwHTJaUjToqpI9Z-t8l7!6tzQZE8g7i6"
+}

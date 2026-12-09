@@ -1,0 +1,223 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "程煦",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "程煦"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1996年12月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "讲师"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "xcheng8@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "计算机学院2075"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://cx1208.github.io/ChengXuSJTU.github.io/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "可解释人工智能、机器学习、深度学习、计算机视觉"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023--至今 南京理工大学"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014-2018 厦门大学，学士"
+        ],
+        [
+          "2018-2023 上海交通大学，博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2024年江苏省双创博士"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "担任人工智能/机器学习顶级期刊及会议审稿人，包括TPAMI、NeurIPS、ICML、CVPR、ICCV、AAAI等。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持："
+        ],
+        [
+          "国家自然科学基金青年基金、"
+        ],
+        [
+          "江苏省自然科学基金青年基金、"
+        ],
+        [
+          "上海市智能信息处理重点实验室开放课题、"
+        ],
+        [
+          "中央高校基本科研业务基础研究专项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Selected publications:"
+        ],
+        [
+          "[1] Xu Cheng, Xin Jiang, Zechao Li, \"A Unified Interpretation of Training-Time Out-of-Distribution Detection\" in ICCV 2025 (CCF-A类会议)."
+        ],
+        [
+          "[2] Xu Cheng, Lei Cheng, Zhaoran Peng, Yang Xu, Tian Han, Quanshi Zhang, \"Layerwise Change of Knowledge in Neural Networks\" in ICML 2024 (CCF-A 类会议)."
+        ],
+        [
+          "[3] Xu Cheng, Hao Zhang, Yue Xin, Wen Shen, Quanshi Zhang, \"Clarifying the Behavior and the Difficulty of Adversarial Training\" in AAAI 2024 (CCF-A 类会议)."
+        ],
+        [
+          "[4] Quanshi Zhang*, Xu Cheng*, Yilan Chen, Zhefan Rao, \"Quantifying the knowledge in a DNN to explain knowledge distillation\" in TPAMI 2022 (CCF-A 类期刊)."
+        ],
+        [
+          "[5] Xu Cheng, Zhefan Rao, Yilan Chen, Quanshi Zhang, \"Explaining knowledge distillation by quantifying the knowledge\" in CVPR 2020 (CCF-A 类期刊)."
+        ],
+        [
+          "具体详见：https://cx1208.github.io/ChengXuSJTU.github.io/"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "出版专著："
+        ],
+        [
+          "章节作者：杨强等，《可解释人工智能导论》，电子工业出版社，2022."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "专利："
+        ],
+        [
+          "张拳石，程煦：美化图像的方法和系统, 专利号：202110785999.5"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生课程：机器学习、人工智能及其应用"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导本科生毕业设计、科研训练等。"
+        ],
+        [
+          "指导硕士生一名，协助指导博士生2名。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "智能媒体分析研究室 (IMAG): https://imag-njust.net/"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KCvpYOS0JUBp7J31uTJ6iSMYnMb4eroatLSRNExVlKRs"
+}

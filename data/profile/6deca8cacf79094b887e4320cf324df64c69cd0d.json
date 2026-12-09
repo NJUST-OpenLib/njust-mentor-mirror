@@ -1,0 +1,299 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李洪涛",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李洪涛"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1979年11月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏徐州"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liht@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电光学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "单位电话",
+          "value": "18901584589"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1.雷达信号处理 2.阵列信号处理 3.FPGA设计及应用 4.高速数字信号系统设计"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2014.1～至今，南京理工大学，通讯与信息系统专业"
+        ],
+        [
+          "2013.10～2013.12，加拿大肯考迪亚大学，访问学者"
+        ],
+        [
+          "2012.8～2013.9，南京理工大学，通讯与信息系统专业"
+        ],
+        [
+          "2004.07～2008.08，中兴通讯股份有限公司"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008.09～2012.06，南京理工大学，通讯与信息系统专业，博士"
+        ],
+        [
+          "2002.09～2004.07，南京理工大学，通讯与信息系统专业，硕士"
+        ],
+        [
+          "1998.09～2002.07，南京理工大学，电子工程专业，学士"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1、科技成果转化项目：数字化相控阵天线技术相关专利，300万，主持"
+        ],
+        [
+          "2、JKW基础加强项目|基金：XXX技术研究，100万，主持"
+        ],
+        [
+          "3、中央军委装备发展部“慧眼行动项目”：基于软件定义架构的视觉处理探测系统，544万，主持"
+        ],
+        [
+          "4、安徽省重点研发计划项目课题：应用于地面及低空安防的多功能二维四面相控阵雷达的研发与工程化，6.5万，主持"
+        ],
+        [
+          "5、横向课题：通感一体雷达及机载任务导引模块研制生产，212.5万，主持"
+        ],
+        [
+          "6、JKW基础加强重点项目/子课题：XXX技术，50万，主持"
+        ],
+        [
+          "7、科技成果转化项目：24GHz相控阵天线阵面，399.8万，主持"
+        ],
+        [
+          "8、JKW前沿创新项目：XXX探测技术，485万，参与"
+        ],
+        [
+          "9、横向课题：高速阵列信号处 理设备，85万，主持"
+        ],
+        [
+          "10、横向课题：拦截型无人机导 引头研制与生产，70万，主持"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1、Robust feature enhanced deep kernel support vector machine via low rank representation and clustering，Expert Systems with Applications，ISSN：0957-4174，第一作者 SCIE（一区 B 类）"
+        ],
+        [
+          "2、Antenna selection and receive beamforming for multi-functional sparse linear array via consensus ADMM，IEEE Transactions on Vehicular Technology，ISSN：0018-9545，第一作者 SCIE（二区 B 类）"
+        ],
+        [
+          "3、Codesign of transmit waveform and reflective beamforming for active reconfigurable intelligent surface-aided MIMO ISAC system，Signal Processing，ISSN：0165-1684，第一作者 SCIE（二区 B 类）"
+        ],
+        [
+          "4、Shaped pattern synthesis for hybrid analog–digital arrays via manifold optimization-enabled block coordinate descent，Signal Processing，ISSN：0165-1684，第一作者 SCIE（二区 B 类）"
+        ],
+        [
+          "5、Adaptive beamforming with sidelobe level control for multiband sparse linear array，Remote Sensing，ISSN：2072-4292，第一作者 SCIE（二区 B 类）"
+        ],
+        [
+          "6、Phase-only transmit beampattern synthesis with maximum mainlobe gain via manifold ADMM，IEEE Antennas and Wireless Propagation Letters，ISSN：1536-1225，通信作者 SCIE（二区A 类）"
+        ],
+        [
+          "7、A Software-Defined Radar for Low-Altitude SlowMoving Small Targets Detection Using Transmit Beam Control，Remote Sensing，ISSN：2072-4292，通信作者 SCIE（二区 B 类）"
+        ],
+        [
+          "8、Dynamic System for Reference Signal Transmission and Reconstruction in Distributed MIMO Radars, NONLINEAR DYNAMICS, ISSN：0924- 090X, 2018，通信作者 SCIE（二区 B 类）"
+        ],
+        [
+          "9、FA-CDDL: Contrastive deep dictionary learning with frequency augmentation，KNOWLEDGE-BASED SYSTEMS，ISSN：0950-7051, 2026， 通信作者 SCIE（二区 B 类）"
+        ],
+        [
+          "10、Mask-free beampattern shaping of hybrid analog-digital arrays via alternating direction penalty method，SIGNAL PROCESSING，ISSN：01 65-1684, 2026，通信作者 SCIE（二区 B 类）"
+        ],
+        [
+          "11、Interference Suppression for Active RIS-Empowered Array Radar Using Joint Beamforming Design，IEEE TRANSACTIONS ON VEHICULAR T ECHNOLOGY， ISSN：0018-9545, 2025，通信作者 SCIE（二区 B 类）"
+        ],
+        [
+          "12、Transmit Beampattern Synthesis for Active RIS-Aided MIMO Radar via Waveform and Beamforming Optimization， IEEE TRANSACTIONS O N AEROSPACE AND ELECTRONIC SYSTEMS， ISSN：0018-9251, 2025，通信作者 SCIE（二区 B 类）"
+        ],
+        [
+          "13、智能超表面辅助的雷达通信一体化系统恒模发射波形与无源波束形成联合设计，中国科学:信息科学(中文版)， ISSN：1674-7267，2024，通信作者"
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "教材名称：《数字信号处理系统设计（第2版）》，校级，国防工业出版社，978-7-1181-3560-2，2025，本人排序第 1"
+        ],
+        [
+          "教材名称：《可编程逻辑器件与 Verilog HDL 语言》，校级，东南大学出版社，978-7-5766-0738-3，2023，本人排序第 1"
+        ],
+        [
+          "教材名称：《数字信号处理系统设计》，国防工业出版社，978-7-118-11052-4，2017，第一作者"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "①基于数字延时电路的DC/DC控制器，ZL201610602775.5，授权日期：2019.06，转化日期：2023.09，转化金额：5万"
+        ],
+        [
+          "②一种高性能网络测试仪的实现方法，ZL201510528959.7，授权日期：2018.09，转化日期：2023.11，转化金额：5万"
+        ],
+        [
+          "③一种基于时钟调相的并串转换电路，ZL201510733235.6，授权日期：2018.10"
+        ],
+        [
+          "④基于数字滤波的单频连续波导航雷 达 零频泄露抑制方法，ZL20191058 1284.0 ，授权日期：2022.12"
+        ],
+        [
+          "⑤一种基于JESD204B协议的接口电路，ZL20201036 0304.4，授权日期：2023.6"
+        ],
+        [
+          "⑥一种基于 K 码的 Serdes 链路传输 方法，ZL20201008 4488.6，授权日期：2022.10"
+        ],
+        [
+          "⑦一种基于 TAS 的四面二维相控阵雷 达 多目标跟踪处理方法，ZL20201120 6396.7，授权日期：2022.11"
+        ],
+        [
+          "⑧基于FPGA的雷达回波基带信号产生 系统及方法，ZL20201048 9415.5，授权日期：2023.11"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主要教授本科生课程《FPGA 系统设计与应用》以及研究生课程《数字信号处理系统设计与实现》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1、指导本科毕业设计情况"
+        ],
+        [
+          "近5年共计指导本科毕业设计27人。"
+        ],
+        [
+          "其中作为第一指导教师指导学生蔡凌萍获得2023年度校级优秀毕业设计（论文），并获得江苏省优秀毕业设计（论文）三等奖。"
+        ],
+        [
+          "2、课外实践"
+        ],
+        [
+          "（1）作为第一指导教师指导学生参加第十二届江苏省大学生创新创业大赛高教主赛道一等奖1项。"
+        ],
+        [
+          "（2）作为第一指导教师指导生参加2019年全国大学生电子设计大赛（本科生组）全国二等奖1项。"
+        ],
+        [
+          "3、指导研究生情况"
+        ],
+        [
+          "近5年共计指导研究生30人（含非全日制），其中："
+        ],
+        [
+          "（1）作为第一指导教师指导学生参加2023年度中国国际大学生创新大赛（2023），获得国家银奖1项。"
+        ],
+        [
+          "（2）作为第一指导教师指导学生参加“兆易创新杯”第十八届中国研究生电子设计竞赛中荣获全国总决赛团队一等奖1项。"
+        ],
+        [
+          "（3）作为第一指导教师指导学生参加“兆易创新杯”第十八届中国研究生电子设计竞赛中华东分赛区团队一等奖1项。"
+        ],
+        [
+          "（4）作为第一指导教师指导学生参加“兆易创新杯”第十八届中国研究生电子设计竞赛中华东分赛区团队二等奖1项。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KN!jkQKthOaXEVTmlSzSriYBim3WuEzeyzu8QXCLgmGN"
+}

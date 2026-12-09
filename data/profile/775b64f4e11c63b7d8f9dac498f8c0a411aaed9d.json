@@ -1,0 +1,436 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陈胜垚",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陈胜垚"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1985年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "安徽庐江县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "chenshengyao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电光学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "单位电话",
+          "value": "025-84315156"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0810|信息与通信工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "稀疏信号处理与压缩采样、雷达信号处理、阵列信号处理、智能超表面"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2015.11-至今 南京理工大学 电光学院 副教授，硕士生导师"
+        ],
+        [
+          "2013.09-2015.10 南京理工大学 电子科学与技术 博士后"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2006.09-2013.07 南京理工大学 信息与通信工程 博士研究生 （导师：刘中 教授）"
+        ],
+        [
+          "2002.09-2006.07 南京理工大学 通信工程 本科"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "IEEE信号处理学会和航空电子系统学会Member, 长期担任IEEE T-GRS、T-AES、T-VT、T-AP、AWPL、Signal Processing、Digital Signal Processing、电子学报、雷达学报等期刊审稿人。"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持和参与国家自然科学基金项目7项，国防相关国家级科研项目3项，科研院所关键技术攻关项目10余项。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "在雷达信号处理、阵列信号处理、压缩感知等方面，发表期刊和会议论文100余篇，其中SCI收录60余篇。主要论文如下："
+        ],
+        [
+          "2026年："
+        ],
+        [
+          "[1] S. Chen, Q. Zhang, L. Ran, H. Li, D. Song, F. Xi, and Z. Liu, “Mask-free beampattern shaping for active reconfigurable intelligent surface-aided transmit array,” Signal Processing, vol. 239, p. 110232, Feb. 2026."
+        ],
+        [
+          "[2] Q. Feng, S. Chen*, H. Li, G. Chen, F. Xi, and Z. Liu, “Joint beamforming of RIS-aided array radar in the presence of multiple targets,” IEEE Wireless Communications Letters, vol. 15, pp. 395-399, 2026."
+        ],
+        [
+          "[3] Z. Ding, S. Chen*, H. Li, S. Tian, F. Jiang, and Z. Liu, “Mask-free beampattern shaping of hybrid analog-digital arrays via alternating direction penalty method,” Signal Processing, vol. 245, p. 110576, Aug. 2026."
+        ],
+        [
+          "[4] D. Song, C. Song, Z. Cheng, S. Chen*, and F. Xi, “Graphics processing unit-accelerated space-time adaptive processing,” IEEE Transactions on Aerospace and Electronic Systems, vol. 62, p. 10536-10543, May 2026."
+        ],
+        [
+          "2025年："
+        ],
+        [
+          "[1] S. Chen, M. He, L. Ran, H. Li, F. Xi, S. Tian, and Z. Liu, “Transmit beampattern synthesis for active RIS-enabled MIMO radar via waveform and beamforming optimization,” IEEE Transactions on Aerospace and Electronic Systems, vol. 61, no. 2, pp. 4208-4222, Apr. 2025."
+        ],
+        [
+          "[2] S. Chen, Q. Feng, L. Ran, Z. Ding, F. Xi, H. Li, S. Tian, and Z. Liu, “Interference suppression for active RIS-empowered array radar using joint beamforming design,” IEEE Transactions on Vehicular Technology, vol. 74, no. 4, pp. 6222-6238, Apr. 2025."
+        ],
+        [
+          "[3] C. Chen, H. Yang, S. Chen*, F. Xi, and Z. Liu, “A data-driven motion compensation scheme for compressed sensing SAR image restoration,” IEEE Transactions on Geoscience and Remote Sensing, vol. 63, p. 5204018, Feb. 2025."
+        ],
+        [
+          "[4] Q. Feng, L. Ran, S. Chen*, F. Xi, H. Li, S. Tian, and Z. Liu, “Transceiver beamforming design of RIS-aided active array radar in cluttered environments,” Signal Processing, vol. 237, p. 110059, Dec. 2025."
+        ],
+        [
+          "[5] H. Li, X. He, S. Chen*, Q. Feng, S. Tian, and F. Xi, “Codesign of transmit waveform and reflective beamforming for active reconfigurable intelligent surface-aided MIMO ISAC system,” Signal Processing, vol. 230, p. 109795, 2025."
+        ],
+        [
+          "[6] H. Li, Z. Ding, S. Chen*, Q. Feng, L. Ran, and Z. Liu, “Shaped pattern synthesis of hybrid analog-digital arrays via manifold optimization-enabled block coordinate descent,” Signal Processing, vol. 228, p. 109752, 2025."
+        ],
+        [
+          "[7] L. Ran, A. Deng, S. Chen*, H. Li, S. Tian, and Z. Liu, “Wide-beam power gain pattern synthesis with accurate sidelobe control for phase-only linear arrays,” IEEE Antennas and Wireless Propagation Letters, , vol. 24, no. 12, pp. 4675-4679, Dec. 2025."
+        ],
+        [
+          "[8] Y. Zou, Z. Ding, H. Li, S. Chen*, S. Tian, and J. He, “Robust sidelobe control for adaptive beamformers against array imperfections via subspace approximation-based optimization,” Remote Sensing, vol. 17, no. 4, p. 697, Feb. 2025."
+        ],
+        [
+          "[9] Y. Wang, F. Xi, S. Chen, and Z. Liu, “Bit-limited sub-Nyquist pulse-Doppler radar,” IEEE Transactions on Aerospace and Electronic Systems, vol. 61, no. 2, pp. 2340-2354, Apr. 2025."
+        ],
+        [
+          "[10] 何卓远, 陈胜垚*,朱晗, 席峰, 李洪涛, 刘中, “基于符号级预编码的单比特雷达通信一体化系统发射波形设计”, 雷达学报, vol. 14, no. 4, pp. 854-866, Aug. 2025."
+        ],
+        [
+          "2024年："
+        ],
+        [
+          "[1] S. Chen*, Q. Feng, L. Ran, F. Xi and Z. Liu, “Reconfigurable intelligent surface-enabled array radar for interference mitigation,” IEEE Transactions on Aerospace and Electronic Systems, vol. 60, no. 5, pp. 7437-7452, 2024."
+        ],
+        [
+          "[2] D. Song#, S. Chen#, Q. Feng, F. Xi* and Z. Liu, “Subspace-based STAP for airborne FDA radar for homogeneous clutter under range ambiguity,” IEEE Transactions on Aerospace and Electronic Systems, vol. 60, no. 3, pp. 2909-2921, 2024."
+        ],
+        [
+          "[3] H. Li, L. Ran, S. Chen*, Z. Cheng and F. Xi, “Antenna selection and receive beamforming for multi-functional sparse linear array via consensus ADMM,” IEEE Transactions on Vehicular Technology, vol. 73, no. 7, pp. 10435-10450, 2024."
+        ],
+        [
+          "[4] L. Ran, Q. Feng, S. Chen*, F. Xi and Z. Liu, “Phase-only beampattern synthesis for maximizing mainlobe gain via Riemannian Newton method,” Signal Processing, vol. 221, p. 109476, 2024."
+        ],
+        [
+          "[5] C. Chen, H. Yang*, S. Chen, F. Xi and Z. Liu, “A motion compensation scheme for compressed sensing SAR image restoration using measured APC data,” IEEE Transactions on Geoscience and Remote Sensing, vol. 62, p. 5208715, 2024."
+        ],
+        [
+          "[6] H. Yang*, P. Lang, X. Lu, S. Chen, F. Xi, Z. Liu and J. Yang, “Robust block subspace filtering for efficient removal of radio interference in synthetic aperture radar images,” IEEE Transactions on Geoscience and Remote Sensing, vol. 62, pp. 5206812, 2024."
+        ],
+        [
+          "[7] Y. Shen, P. Leng, S. Chen and H. Li*, “Phase-only transmit beampattern synthesis with maximum mainlobe gain via manifold ADMM,” IEEE Antennas and Wireless Propagation Letters, vol. 23, no. 1, pp. 184-188, 2024."
+        ],
+        [
+          "[8] 陈胜垚, 何煦, 冯起, 席峰, 李洪涛, 刘中, “智能超表面辅助的雷达通信一体化系统恒模发射波形与无源波束形成联合设计,” 中国科学-信息科学, vol. 54, no. 12, pp. 2841-2857, 2024."
+        ],
+        [
+          "[9] 陈胜垚, 胡晨康, 程智勇, 席峰, 刘中, “基于残差单元与注意力门的非对称编解码海杂波抑制网络”, 电子学报, vol. 52, no. 8, pp. 2628-2640, 2024."
+        ],
+        [
+          "2023年："
+        ],
+        [
+          "[1] D. Song, Q. Feng, S. Chen*, F. Xi* and Z. Liu, “Space-time adaptive processing using deep neural network-based shrinkage algorithm under small training samples,” IEEE Transactions on Aerospace and Electronic Systems, vol. 59, no. 6, pp. 9697-9703, 2023."
+        ],
+        [
+          "[2] D. Song, S. Chen*, H. Li and F. Xi*, “Space-time adaptive processing via random matrix theory for finite training samples,” IEEE Sensors Journal, vol. 23, no. 7, pp. 7334-7344, 2023."
+        ],
+        [
+          "[3] C. Chen, H. Yang, S. Chen*, F. Xi and Z. Liu, “Non-sparse SAR Imaging from quadrature compressive measurements based on magnitude-phase separation,” IEEE Transactions on Computational Imaging, vol. 9, pp. 692-706, 2023."
+        ],
+        [
+          "[4] L. Ran, S. Chen* and F. Xi, “Beampattern synthesis for active RIS-assisted radar with sidelobe level minimization,” Signal Processing, vol. 206, p. 108925, 2023."
+        ],
+        [
+          "[5] H. Li, L. Ran, C. He, Z. Ding and S. Chen*, “Adaptive beamforming with sidelobe level control for multiband sparse linear array,” Remote Sensing, vol. 15, no. 20, p. 4929, 2023."
+        ],
+        [
+          "[6] 陈胜垚*, 席峰, 张素玲, 刘中, “正交压缩采样系统时域分析,” 电子学报, vol. 51, no. 3, pp. 573-584, 2023."
+        ],
+        [
+          "[7] 程智勇, 陈胜垚*, 吴文, 刘中, “基于原子范数最小化的单比特稀疏双极子阵列的无网格波达角估计算法,” 电波科学学报, vol. 38, no. 2, pp. 1-10, 2023."
+        ],
+        [
+          "[8] L. Ran, H. Li, S. Chen and F. Xi, “Receive beamforming with sidelobe and nulling control for multi-functional sparse array,” International Radar Conference, Sydney, Australia, Nov. 2023."
+        ],
+        [
+          "[9] Q. Feng, S. Chen, F. Xi and Z. Liu, “Joint design of transmit and receive beamforming for active RIS-aided array radar,” International Radar Conference, Sydney, Australia, Nov. 2023."
+        ],
+        [
+          "[10] D. Song, S. Chen, F. Xi and Z. Liu, “Clutter rank estimation for airborne frequency diversity array radar under range ambiguity,” International Radar Conference, Sydney, Australia, Nov. 2023."
+        ],
+        [
+          "2022年："
+        ],
+        [
+          "[1] D. Song, Q. Feng, S. Chen*, F. Xi and Z. Liu, “Random matrix theory-based reduced-dimension space-time adaptive processing under finite training samples,” Remote Sensing, vol. 14, no. 16, p. 3939, 2022."
+        ],
+        [
+          "[2] 陈玉香, 陈胜垚*, 冉龙瑶, 席峰, “动态超表面天线阵列混合发射波束成形,” 系统工程与电子技术, vol. 44, no. 3, pp. 730-736, 2022."
+        ],
+        [
+          "[3] B. Sun, L. Ran, S. Chen and F. Xi, “Joint transmit waveform and passive beamforming design for RIS-aided MIMO DFRC system,” 14th International Conference on Wireless Communications and Signal Processing (WCSP 2022), Nanjing, China, Nov. 2022, pp. 438-443."
+        ],
+        [
+          "[4] L. Ran, B. Sun, S. Chen and F. Xi, “Transmit beampattern synthesis for RIS-aided radar via sidelobe level minimization,” 14th International Conference on Signal Processing Systems (ICSPS 2022), Zhenjiang, China, Nov. 2022."
+        ],
+        [
+          "2021年："
+        ],
+        [
+          "[1] H. Yang, C. Chen, S. Chen*, F. Xi and Z. Liu, “Interferometric phase retrieval for multimode InSAR via sparse recovery,” IEEE Transactions on Geoscience and Remote Sensing, vol. 59, no. 1, pp. 333-347, 2021."
+        ],
+        [
+          "[2] H. Yang*, C. Chen, S. Chen, F. Xi and Z. Liu, “On the mutual interference between spaceborne SARs: Modeling, characterization, and mitigation,” IEEE Transactions on Geoscience and Remote Sensing, vol. 59, no. 10, pp. 8470-8485, 2021."
+        ],
+        [
+          "[3] H. Yang*, C. Chen, S. Chen, F. Xi and Z. Liu, “A dictionary-based SAR RFI suppression method via robust PCA and chirp scaling algorithm,” IEEE Geoscience and Remote Sensing Letters, vol. 18, no. 7, pp. 1229-1233, 2021."
+        ],
+        [
+          "[4] H. Yang*, C. Chen, S. Chen, F. Xi and Z. Liu, “SAR RFI suppression for extended scene using interferometric data via joint low-rank and sparse optimization,” IEEE Geoscience and Remote Sensing Letters, vol. 18, no. 11, pp. 1976-1980, 2021."
+        ],
+        [
+          "[5] S. Zhu, F. Xi, S. Chen and A. Nehorai, “A low-complexity MIMO dual function radar communication system via one-bit sampling,” 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Toronto, Canada, June 2021, pp. 8223-8227."
+        ],
+        [
+          "2020年："
+        ],
+        [
+          "[1] S. Chen, Z. Cheng, H. Yang, F. Xi and Z. Liu “Sub-Nyquist sampling with independent measurements,” Signal Processing, vol. 170, p. 107435, 2020."
+        ],
+        [
+          "[2] H. Yang, C. Chen, S. Chen*, F. Xi and Z. Liu, “Non-common band SAR interferometry via compressive sensing,” IEEE Transactions on Geoscience and Remote Sensing, vol. 58, no.6, pp. 4436-4453, 2020."
+        ],
+        [
+          "[3] Z. Cheng, S. Chen*, Q, Shen, J. He, Z. Liu, “Direction finding of electromagnetic sources on a sparse cross-dipole array using one-bit measurements,” IEEE Access, vol. 8, pp. 83131-83143, 2020."
+        ],
+        [
+          "[4] F. Xi*, Y. Xiang, S. Chen and A. Nehorai, “Gridless parameter estimation for one-bit MIMO radar with time-varying thresholds,” IEEE Transactions on Signal Processing, vol. 68, pp. 1048-1063, 2020."
+        ],
+        [
+          "[5] F. Xi*, Y. Xiang, Z. Zhang, S. Chen and A. Nehorai, “Joint angle and Doppler frequency estimation for MIMO radar with one-bit sampling: A maximum likelihood-based method,” IEEE Transactions on Aerospace and Electronic Systems, vol. 56, no. 6, pp. 4734-4748, 2020."
+        ],
+        [
+          "[6] S. Chen, B. Sima, F. Xi, W. Wu and Z. Liu, “Super-resolution DOA estimation using dynamic metasurface antenna,” 14th European Conference on Antennas and Propagation (EuCAP2020), Copenhagen, Denmark, Mar. 2020."
+        ],
+        [
+          "2019年："
+        ],
+        [
+          "[1] S. Chen, Z. Cheng, C. Liu and F. Xi, “A blind stopping condition for orthogonal matching pursuit with applications to compressive sensing radar,” Signal Processing, vol. 165, pp. 331-342, 2019."
+        ],
+        [
+          "[2] H. Yang, C. Chen, S. Chen*, and F. Xi, “Sub-Nyquist SAR via quadrature compressive sampling with independent measurements,” Remote Sensing, vol. 11, no. 4, 472, 2019."
+        ],
+        [
+          "[3] H. Yang, C. Chen, S. Chen*, F. Xi, and Z. Liu, “Radar interferometry using two images with different resolutions,” 2019 IEEE Radar Conference (RadarConf19), Boston, Massachusetts, USA, Apr. 2019."
+        ],
+        [
+          "[4] Y. Zhang, Z. Liu, H. Wu, S. Chen and B. Bao, “Two-memristor-based chaotic system and its extreme multistability reconstitution via dimensionality reduction analysis,” Chaos, Solitons and Fractals, vol.127, pp. 354-363, 2019."
+        ],
+        [
+          "[5] Y. Zhang, Z. Liu, H. Wu, S. Chen and B. Bao, “Extreme multistability in memristive hyper-jerk system and stability mechanism analysis using dimensionality reduction model,” The European Physical Journal Special Topics, vol. 228, no. 10, pp. 1995-2009, 2019."
+        ],
+        [
+          "[6] 张素玲, 陈胜垚, 席峰, 刘中, “多带正交压缩采样雷达回波信号的快速重构,” 电子学报, vol. 47, no. 10, pp. 2098-2107, 2019."
+        ],
+        [
+          "2018年："
+        ],
+        [
+          "[1] S. Chen, F. Xi, and Z. Liu, “A general and yet efficient method for sub-Nyquist radar processing,” Signal Processing, vol. 142, pp. 206-211, 2018."
+        ],
+        [
+          "[2] S. Chen and F. Xi, “Cramer-Rao bounds for the joint delay-Doppler estimation of compressive sampling pulse-Doppler radar,” Journal of Systems Engineering and Electronics, vol. 29, no. 1, pp. 58-66, 2018."
+        ],
+        [
+          "[3]C. Liu, S. Chen, F. Xi, and Z. Liu, “Block sparse representation and suppression of narrow-band interference signals for quadrature compressive sampling radar,” Signal Processing, vol. 150, pp. 135-144, 2018."
+        ],
+        [
+          "[4] H. Yang, S. Chen, F. Xi, and Z. Liu, “Quadrature compressive sampling SAR imaging,” 2018 IEEE International Geoscience and Remote Sensing Symposium (IGARSS 2018), Valencia, Spain, Jul. 2018, pp. 5847-5850."
+        ],
+        [
+          "[5] F. Xi and S. Chen, “Super-resolution pulse-Doppler radar sensing via one-bit sampling,” 2018 10th IEEE Sensor Array and Multichannel Signal Processing Workshop (SAM 2018), Sheffield, United Kingdom, Jul. 2018, pp. 232-236."
+        ],
+        [
+          "2017年："
+        ],
+        [
+          "[1] S. Chen, F. Xi, and Z. Liu, “A general sequential delay-Doppler estimation scheme for sub-Nyquist pulse-Doppler radar,” Signal Processing, vol. 135, pp. 210-217, 2017."
+        ],
+        [
+          "[2] S. Chen and F. Xi, “Quadrature compressive sampling for multiband radar echo signals,” IEEE Access, vol. 5, pp. 19742-19760, 2017."
+        ],
+        [
+          "[3] F. Xi, S. Chen, Y. D. Zhang and Z. Liu, “Gridless quadrature compressive sampling with interpolated array technique,” Signal Processing, vol. 133, pp. 1-12, 2017."
+        ],
+        [
+          "[4] F. Xi, S. Chen, and Z. Liu, “Super-resolution delay-Doppler estimation for sub-Nyquist radar via atomic norm minimization,” 2017 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2017), New Orleans, LA, USA, Mar. 2017, pp. 4326-4330."
+        ],
+        [
+          "[5] 刘超，陈胜垚，席峰，刘中, “抗转发式干扰的正交压缩采样脉冲波形分集雷达,” 中国科学-信息科学, vol. 47, no. 1, pp. 99-113, 2017."
+        ],
+        [
+          "[6] 张素玲, 陈胜垚, 席峰, 刘中, “多带正交压缩采样雷达回波信号的快速重构,” 系统工程与电子技术, vol. 39, no. 9, pp. 1971-1978, 2017."
+        ],
+        [
+          "2016年以前："
+        ],
+        [
+          "[1] C. Liu, F. Xi, S. Chen, Y. D. Zhang, and Z. Liu, “Pulse-Doppler signal processing with quadrature compressive sampling,” IEEE Transactions on Aerospace and Electronic Systems, vol. 51, no. 2, pp. 1216-1230, 2015."
+        ],
+        [
+          "[2] 陈胜垚, 席峰, 刘中, “正交压缩采样雷达偏离网格目标时延估计技术,” 电子学报, vol. 43, no. 12, pp. 2352-2359, 2015."
+        ],
+        [
+          "[3] S. Chen, F. Xi, and Z. Liu, “Chaotic analogue-to-information conversion with chaotic state modulation,” IET Signal Processing, vol. 8, no. 4, pp. 373-380, 2014."
+        ],
+        [
+          "[4] F. Xi, S. Chen, and Z. Liu, “Quadrature compressive sampling for radar signals,” IEEE Transactions on Signal Processing, vol. 62, no. 11, pp. 2787-2802, 2014."
+        ],
+        [
+          "[5] 陈胜垚, 席峰, 刘中, “多通道混沌调制模拟-信息转换,” 电子与信息学报, vol. 36, no. 1, pp. 152-157, 2014."
+        ],
+        [
+          "[6] S. Chen, F. Xi, and Z. Liu, “Supreme local Lyapunov exponents and chaotic impulsive synchronization,” International Journal of Bifurcation and Chaos, vol. 23, no. 10, pp. 1350169.1-10, 2013."
+        ],
+        [
+          "[7] S. Chen, F. Xi, and Z. Liu, “Comment on ‘Modified impulsive synchronization of hyperchaotic systems’,” Communications in Nonlinear Science & Numerical Simulation, vol. 18, no. 1, pp. 219-219, 2013."
+        ],
+        [
+          "[8] 陈胜垚, 席峰, 刘中, “基于混沌压缩感知的稀疏时变信号在线估计,” 电子与信息学报, vol. 34, no. 4, pp. 838-843, 2012."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "[1] 刘中, 陈胜垚, 正交压缩采样雷达, 科学出版社, 2022."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请国家发明专利30余项，授权20项，指导本科生申请国家发明专利5项（均已授权）。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "主讲大二本科生的《电路》和《电工学》课程。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导研究生2024年获中国研究生电子设计竞赛全国总决赛一等奖1项，华东赛区一等奖1项；2025年获“挑战杯”全国大学生课外学术科技作品竞赛省赛一等奖1项，江苏省大学生创新大赛二等奖1项；2026年获中国研究生电子设计竞赛全国总决赛一等奖一项，华东赛区一等奖3项。"
+        ],
+        [
+          "研究生2024年获国家奖学金1人，2025年获国家奖学金1人，小米奖学金1人。"
+        ],
+        [
+          "指导本科生2023年获江苏省“互联网+”大学生创新创业大赛一等奖、中国国际大学生创新大赛银奖。"
+        ],
+        [
+          "欢迎成绩优秀、学习刻苦，具有较好数学和编程基础，报考信息与通信工程专业的学生加入！"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KJmuPunW4W!zEFr8TmK6T1UGF-q7yA3NGAV9y8MRgn1f"
+}

@@ -1,0 +1,299 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "郭珍艳",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "郭珍艳"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1986年7月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "guozy15@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "电光学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "电光学院"
+        },
+        {
+          "label": "单位电话",
+          "value": "13675108511"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0803|光学工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "电子工程与光电技术学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "主要从事低相干宽谱显微干涉测试技术、光学层析重建技术、条纹相位提取、光学测量等相关方面的研究工作，聚焦复杂微结构三维参数测试与评价，流场三维诊断等方向。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2015年10月-2019年10月，南京理工大学，电子工程与光电技术学院，光学工程系，讲师；"
+        ],
+        [
+          "2019年11月-至今，南京理工大学，电子工程与光电技术学院，光学工程系，副教授；"
+        ],
+        [
+          "2019年9月-2020年9月，美国弗吉尼亚理工，电子与计算机工程学院，访问学者；"
+        ],
+        [
+          "2024年2月-2024年3月，香港理工大学，工业工程系，访问学者"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008年-2014年，南京理工大学，光学工程专业，硕博连读/博士；"
+        ],
+        [
+          "2004年-2008年，南京理工大学，光信息科学与技术专业，本科/学士。"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "南京理工大学，科技新锐，2023"
+        ],
+        [
+          "南京理工大学四位一体教学评价，优秀，2022"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国光学学会光学测试专业委员会委员；"
+        ],
+        [
+          "光通信技术与光学信息处理及应用学术委员会委员；"
+        ],
+        [
+          "IOP Publishing-Journal of Optics等期刊审稿人;"
+        ],
+        [
+          "美国光学学会Optics Express、Optics Letters、Applied Optics等期刊审稿人；"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "个人主持主要项目："
+        ],
+        [
+          "国家重点研发计划项目负责人、国家自然科学基金、江苏省自然科学基金青年基金，国家重点项目及横向项目数项；"
+        ],
+        [
+          "团队承担主要项目："
+        ],
+        [
+          "国家自然科学基金重大科研仪器研制项目、国家自然科学基金面上项目等二十多项国家/部省级高水平研究课题，项目研究经费超过5000万元。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Kuang J, Guo Z*, Gao Z, et al. Global adaptive low-pass filtering for 3D surface reconstruction in sparse and non-uniform low-coherence scanning interferometry[J]. Optics & Laser Technology, 2026, 204:116208."
+        ],
+        [
+          "Kuang J, Guo Z*, Gao Z, et al. Fast measurement method for millimeter-scale step surface based on low-coherence interferometry with prior-knowledge-assisted adaptive variable-rate sampling and polynomial regression fitting[J]. Optics & Laser Technology, 2026, 200: 115121."
+        ],
+        [
+          "Kuang J, Guo Z*, Gao Z, et al. Three-dimensional topography reconstruction method for non-uniform under-sampled vertical scanning micro-interferometry[J]. Optics Express, 2025, 33(21):44999-45013."
+        ],
+        [
+          "李金宇，郭珍艳*，高志山，喻琪琪，匡俊豪，李昊. 基于 FPGA 的逐点计算实时激光干涉测长研究.光子学报. 2026, 55(3):0312002."
+        ],
+        [
+          "刘晓璇，郭珍艳*，高志山. 基于柱面物镜显微干涉的光纤折射率三维层析重建及纤芯直径测量研究.光子学报.2025, 54(6): 0612002."
+        ],
+        [
+          "杨文卓, 郭珍艳*, 高志山,袁群,刘晓璇,鲍帅,罗聪. 基于干涉条纹聚焦的过焦扫描微结构线宽测量方法.中国激光, 2025, 52(11): 1104001."
+        ],
+        [
+          "郑杰，高志山，金能，郭珍艳*. 基于显微原理的微区应力测量技术. 激光与光电子学进展, 2024, 61(17): 1712003"
+        ],
+        [
+          "金能，高志山，郭珍艳*，郑杰.一种基于偏振相机的应力测量方法及误差校正. 应用光学, 2024, 45(6): 1212-1218."
+        ],
+        [
+          "吴春霞, 马剑秋, 高志山, 郭珍艳*, 袁群. 基于像差补偿的近红外显微干涉硅通孔测量方法研究. 光学精密工程，2023, 31(3): 301-312."
+        ],
+        [
+          "马剑秋, 高志山, 袁群, 郭珍艳, 孙一峰, 雷李华, 赵琳. 基于平移差分的微结构线宽显微测量方法. 光子学报, 2023, 52(2): 0212001（封面文章）"
+        ],
+        [
+          "Shaohua Rong, Yang Song, Chunxia Wu, Qun Yuan, Zhishan Gao, Zhenyan Guo*. A camera array based reconstruction method for limited observation windows projection in three-dimesional flame chemiluminescence tomography. Engineering Research Express, 2022, 4."
+        ],
+        [
+          "Wang jia, Li Mingzhe, Cheng junxia, Guo Zhenyan*. Exact reconstruction condition for angle-limited computer tomography of chemiluminescence. Applied Optics, 2021, 60(15): 4273-4281."
+        ],
+        [
+          "Ying Jin, Zhenyan Guo, Yang Song, Guohai Situ. Sparse regularization-based reconstruction for 3D flame chemiluminescence tomography. Applied Optics, 2021, 60(3): 513-525."
+        ],
+        [
+          "Zhenyan Guo, Jia Wang, Yue Zhu, Partha Banerjee. Dynamic phase retrieval for fringe image processing in moire tomography. SPIE BiOS, San Francisco, 2020."
+        ],
+        [
+          "Zhu Yue, Gao Wanrong, Guo Zhenyan. Liver tissue classification of en face images by fractal dimension-based support vector machine. Journal of Biophotonics, 2020."
+        ],
+        [
+          "Jia Wang, Zhen-yan Guo*, Liang Nie. High spatial resolution computed tomography of chemiluminescence with densely sampled parallel projections. Optics Express, 2019, 27(15):21050."
+        ],
+        [
+          "Jia Wang, Zhen-yan Guo*, Liang Nie and Weiguang Zhang. Moiré tomography for the diagnoses of flow fields with consideration of ray propagation. Opt. Commun., 2019, 437: 251-258."
+        ],
+        [
+          "Zhenyan Guo, Jia Wang, Renhui Guo. Study on the calibration technique for multi-directional affine projection in optical computerized tomography. SPIE AOMATT, 2018."
+        ],
+        [
+          "Jia Wang, Zhen-yan Guo*, Yang Song and Jun Han. Volume moiré tomography based on projection extraction by spatial phase shifting of double crossed gratings. Opt. Commun., 2018, 407: 311-320."
+        ],
+        [
+          "Xiangju Qu, Yang Song, Ying Jin, Zhenhua Li, Xuezhen Wang and Zhenyan Guo. 3D SAPIV particle field reconstruction method based on adaptive threshold. Applied Optics, 2018, 57 (7): 1622-1632."
+        ],
+        [
+          "Xiangju Qu, Yang Song, Ying Jin, Zhenyan Guo and Zhenhua Li. 3D particle field reconstruction method based on convolutional neural network for SAPIV. Optics Express, 2019, 27 (8): 11413-11434."
+        ],
+        [
+          "Zhen-yan Guo, Yang Song, Qun Yuan, and Tuya Wulan. Simultaneous reconstruction 3D refractive index, temperature, and intensity distribution of combustion flame by double computed tomography technologies based on spatial phase-shifting method. Optics Communications, 2017, 393: 123-130."
+        ],
+        [
+          "Zhen-yan Guo, Qun Yuan, Jia Wang, Chao Zuo, Lei Chen. Phase retrieval in moiré volume computed tomography based on spatial phase shifting by triple-crossed gratings. Applied Optics, 2017, 56:9341-9350."
+        ],
+        [
+          "Qun Yuan, Dan Zhu, Yueyang Chen, Zhenyan Guo, Chao Zuo, Zhishan Gao. Comparative assessment of astigmatism-corrected Czerny-Turner imaging spectrometer using off-the-shelf Optics. Opt. Commun., 2017, 388: 53-61."
+        ],
+        [
+          "Yang Song, Jia Wang, Ying Jin, Zhenyan Guo, Yunjing, Ji, Anzhi He, Zhenhua Li. Implementation of multidirectional moiré computerized tomography: multidirectional affine calibration. J. Opt. Soc. Am. A, 2016, 33(12): 2385-2395."
+        ],
+        [
+          "Yun-yun Chen, Xiao-gu Huang, Yan Wen, Zhen-yan Guo, Yang Song. The diagnostic study of optical tomography for hgh-temperature flow fields in the open system. Opt. Commun., 2015, 344:21-26."
+        ],
+        [
+          "Zhen-yan Guo, Yang Song, Jia Wang, Zhen-hua Li, and An-zhi He. Two-step spatial phase-shifting lateral shearing interferometry by triple gratings. Opt. Commun., 2014, 323:110-118."
+        ],
+        [
+          "Zhen-yan Guo, Yang Song, Jia Wang, Zhen-hua Li, and An-zhi He. Theoretical analysis and experimental verification of six-step spatial phase-shifting shearing interferometry by double gratings. J. Opt. Soc. Am. A, 2013, 30(8): 1535-1543."
+        ],
+        [
+          "Zhen-yan Guo, Yang Song, Jia Wang, Zhen-hua Li, and An-zhi He. Four-step spatial phase-shifting lateral shearing interferometry by double gratings. Proc. of SPIE, 2013, 9046: 904606-1."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "申请并授权发明专利数项。"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "承担本科生傅里叶光学、应用光学、视觉测量等光学核心课程和专业课程；"
+        ],
+        [
+          "承担研究生 the fundamentals of optical engineering 课程；"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "入职以来共指导本科毕设、科研训练几十人，硕士生几十人。协助指导博士研究生十几人。指导学生多人获得毕业论文优秀的成绩。"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "本人所在“光学工程”学科是国家一级重点学科，A类专业，并依托“先进固体激光工信部重点实验室”，是中国光学学会光学测试专业委员会挂靠单位。学科建设先后投资了近亿元资金，具有光学工程方向的多台加工、装调、计量仪器，实验室拥有10000级超净室和隔震平台，为科研的开展提供保障。"
+        ],
+        [
+          "目前具有ZYGO GPI-XP干涉仪1台、Taylor Hopson粗糙度轮廓仪1台、Wyko 光学轮廓仪1台、4D PhaseCam6000 动态激光干涉仪1台、Haso3-76 GE夏克哈特曼波前传感器1台、Opto-alignment Technology LAS300中心偏测量仪1台、Image Science IS-200传函仪1台、伸长量200 μm的德国PI公司PZT移相器2台、以及XYZ三轴5纳米级分辨率的压电位移台1台、Veeco NT9100白光显微干涉仪1台、自研白光显微干涉仪2台、自研近红外显微干涉仪1台，配有Nikon及Leica从5X-115 X系列倍率干涉显微物镜，自研5X Michelson型和10X、20X、50X Mirau型干涉显微物镜。软件方面，具有ZEMAX-EE、CODE V光学设计软件，CST电磁计算与仿真软件。"
+        ],
+        [
+          "团队拥有高级职称的学者共计十几名，博士后若干名，可为科研的开展提供充沛的人力资源。核心团队先进光学设计与精密光学测试技术团队拥有教授2名，副教授1名，紫金博士后1名，科研助理1名，博士/硕士研究生40余名。作本人对科研充满热情，时刻保持在科研一线。每年指导的科研训练、毕业设计都有优秀的成绩，热烈欢迎大家选择我作为科研训练、毕业设计导师。如果对科研，我的研究方向感兴趣，喜欢我的指导方式，强烈欢迎志同道合的你，加入我的团队成为我的博士生和硕士生，我们一起实现你我的科研理想。学生不限男女，不限成绩，只要脑子勤劳，动手能力好，怀抱着对科研的热情和积极探索的决心。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KBbk872M-LXQIF2fQv6NaDxJkHu-PHfF3wxgLvDFfPit"
+}

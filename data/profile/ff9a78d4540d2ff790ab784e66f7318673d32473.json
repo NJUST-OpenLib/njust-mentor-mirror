@@ -1,0 +1,257 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "潘诗琰",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "潘诗琰"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1984年1月"
+        },
+        {
+          "label": "政治面貌",
+          "value": "群众"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "calculate@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学材料科学与工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫街200号南京理工大学材料学院340栋406室"
+        },
+        {
+          "label": "单位电话",
+          "value": "13047574560"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://shiyanpan.cn/"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0805|材料科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "材料科学与工程学院/格莱特研究院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 金属凝固、焊接与增材制造过程显微组织演化模拟 2. 相场方法、元胞自动机及多尺度计算材料学 3. 相变热力学、动力学、形核理论与异质形核机制 4. 机器学习、CALPHAD 与材料组织性能智能预测"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2025/12至今 南京理工大学 材料科学与工程学院 教师"
+        ],
+        [
+          "2013/11-2025/11 南京理工大学 工程训练中心 教师"
+        ],
+        [
+          "2012/09-2013/10 艾欧史密斯 全球工程研发中心 高工"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2008/09-2013/07 东南大学 材料学院 博士"
+        ],
+        [
+          "2006/09-2008/07 东南大学 材料学院 硕士"
+        ],
+        [
+          "2002/09-2006/07 合肥工业大学 材料学院 学士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "粉末冶金制造工程（第二版）国防工业出版社出版/2026/排序2"
+        ],
+        [
+          "Mechanical Engineering Practice课程建设的研究与实践/省级外国留学生英文授课精品课程/江苏省教育厅/2017/排序5"
+        ],
+        [
+          "多媒体课件竞赛校级二等奖/南京理工大学/2015/排序7"
+        ],
+        [
+          "“工程训练中心现代制造基础部”先进集体/南京理工大学/2013-2014/排序6"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "Journal of Materials Science & Technology, Applied Physics Letters, Computational Materials Science, Journal of Applied Physics, Advances in Mathematical Physics, China Foundry等期刊审稿人"
+        ],
+        [
+          "《粉末冶金工业》第七届编委副主编"
+        ],
+        [
+          "江苏省质量协会鉴定专家库成员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "高海拔环境下的焊接可靠性仿真技术（2026-2029）"
+        ],
+        [
+          "主持国家自然科学基金青年基金项目1项（51501091）、作为主要参与人参加国家自然科学基金面上项目2项（51571122，51371051）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "1. Shiyan Pan, Mingfang Zhu, Peritectic transformation with non-linear solute distribution in all three phases: Analytical solution, phase-field modeling and experiment comparison, Acta Mater. 146 (2018) 63–75."
+        ],
+        [
+          "2. Shiyan Pan, Mingfang Zhu, Markus Rettenmayr, A phase-field study on the peritectic phase transition in Fe-C alloys, Acta Mater. 132 (2017) 565–575."
+        ],
+        [
+          "3. Shiyan Pan, Qingyu Zhang, Mingfang Zhu, Markus Rettenmayr, Liquid droplet migration under static and dynamic conditions: Analytical model, phase-field simulation and experiment, Acta Mater. 86 (2015) 229–239。"
+        ],
+        [
+          "4. Shiyan Pan, Mingfang Zhu, A three-dimensional sharp interface model for the quantitative simulation of solutal dendritic growth, Acta Mater. 58 (2010) 340–352."
+        ],
+        [
+          "5. Dongke Sun, Mingfang Zhu, Shiyan Pan, Dierk Raabe, Lattice Boltzmann modeling of dendritic growth in a forced melt convection, Acta Mater. 57 (2009) 1755-1767."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "粉末冶金制造工程（第二版）国防工业出版社出版/2026/排序2"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "一种预测储氢合金PCT曲线的CALPHAD方法"
+        ],
+        [
+          "钎焊分析优化软件V1.0 （基于有限元模拟与BP神经网络-遗传算法的钎焊接头残余应力优化分析系统）"
+        ],
+        [
+          "三维溶质枝晶生长模拟仿真软件V1.0"
+        ],
+        [
+          "基于CALPHAD的储氢合金PCT曲线预测软件V1.0"
+        ],
+        [
+          "粉体净成形Fe-C合金烧结过程的工程热力学一维系统仿真软件"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "计算材料学"
+        ],
+        [
+          "人工智能与大数据"
+        ],
+        [
+          "Python语言在科学计算与人工智能领域中的跨学科应用 (https://shiyanpan.cn/)"
+        ],
+        [
+          "金相分析与鉴赏"
+        ],
+        [
+          "金工实习《工程材料》实验教学课程"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "Haiwei Zhang, Zan Zhang, Shenglong Wang, Ye Shan, Kunning Niu, Suleman Muhammad, Shiyan Pan, Yongsheng Li. Neutron irradiation and stress-induced creep rafting of α′ phase in Fe-Cr-Al alloy: Crystal plasticity multi-phase-field simulation. Journal of Materials Science & Technology. 2026;249:164-173."
+        ],
+        [
+          "Haiwei Zhang, Zan Zhang, Jicheng Zhuo, Shenglong Wang, Kunning Niu, Shiyan Pan, Yongsheng Li, Rate theory coupling multi-phase-field simulation for neutron irradiation nanophase and vacancy evolution, J. Alloys Compd., 1010 (2025) 177240."
+        ],
+        [
+          "Wang, Jiahao, Shiyan Pan, Yongshen Li, Xiaoping Shen, Qingyu Zhang, Di Jia, A phase-field study of the peritectic reaction mechanisms in Fe-Ni alloys, Comput. Mater. Sci. 230 (2023) 112491."
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "团队依托南京理工大学材料科学与工程学院/格莱特研究院，围绕金属凝固、焊接与增材制造过程中的显微组织演化开展研究，重点发展相场方法、元胞自动机、CALPHAD、多物理场仿真和机器学习等计算材料学方法。主要研究枝晶生长、包晶相变、异质形核、熔池传热传质、电弧—熔池耦合及组织性能智能预测等问题，形成“物理建模—数值模拟—数据驱动—工艺优化”相结合的研究特色。团队注重学生建模、编程、仿真、数据分析和论文写作能力培养，并为升学深造和就业发展提供推荐与对接支持。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPkcKz6b2b6hAq7eTRNfNpcT5lm5S86FaKT"
+}

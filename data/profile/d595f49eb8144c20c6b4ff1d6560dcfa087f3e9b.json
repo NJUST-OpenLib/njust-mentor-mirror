@@ -1,0 +1,266 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李斌",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李斌"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "河南夏邑县"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "cs.libin@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫街道200号南京理工大学计算机学院2073室"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究内容：算法博弈论，包含拍卖理论，机制设计，计算广告等。（从数学，经济学以及计算机科学的角度探索多智能体间的合作与竞争、诚实与公平，欢迎发散思维强，有韧劲的同学一起探索Game的世界！） 算法博弈论（Algorithmic Game Theory）简介：https://theory.stanford.edu/~tim/papers/cacm.pdf 算法博弈论研究内容参见可章节标题：https://www.columbia.edu/~ck2945/files/algorithmic-game-theory.pdf PS: 与企业合作，可推荐到阿里、百度、美团等。 这是一门超级有意思、有意义、好玩的学科，热情负责，欢迎大家报考我的研究生~ :)"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2026.06 - 至今 南京理工大学 计算机科学与工程学院 副教授"
+        ],
+        [
+          "2021.07 - 2026.5 南京理工大学 计算机科学与工程学院 讲师"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2017.09 - 2021.06 电子科技大学 计算机科学与工程学院 博士（硕博连读）"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "2022年 CCF AI多智能体系统学组优博"
+        ],
+        [
+          "2022年 江苏省双创博士"
+        ],
+        [
+          "2021年 电子科技大学优博"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "CCF 人工智能与模式识别、计算经济学、理论计算机科学专委会执委"
+        ],
+        [
+          "CCF AI智能体与多智能体系统学组秘书"
+        ],
+        [
+          "AIJ, JAAMAS等期刊审稿人, AAAI, IJCAI等会议PC Member"
+        ],
+        [
+          "IJCAI 24 Workshop on Mechanism Design in Social Networks (Co-Chair)"
+        ],
+        [
+          "IJCAI 25 Workshop on Mechanism Design in Social Networks (Co-Chair)"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持或参与科研项目："
+        ],
+        [
+          "1.校自主科研计划基础研究揭榜挂帅项目 2026/06 - 2028/06，参与"
+        ],
+        [
+          "2.中央高校基本科研业务费专项资金 2025/06 - 2027/06，主持"
+        ],
+        [
+          "3.国家自然科学基金青年项目 2023/01 - 2025/12，主持"
+        ],
+        [
+          "4.江苏省自然科学基金青年基金项目 2022/07 - 2025/06，参与"
+        ],
+        [
+          "5.国家自然科学基金青年项目 2017/01 - 2019/12，参与，已结题"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Selected Publications(*通讯作者)："
+        ],
+        [
+          "Wenhao Xue, Bin Li* and Dengji Zhao*. Revenue Maximization in Diffusion Auctions via Reduced-Form Oracles. Accepted by the 8th International Conference on Distributed Artificial Intelligence (DAI-26), 2026."
+        ],
+        [
+          "Haotian Zhu, Miao Li, Bin Li* and Dengji Zhao*. Incentive-Compatible Diffusion Combinatorial Auctions. in: Proc. of the 35th Int. Joint Conf. on Artificial Intelligence (IJCAI-26), 2026, 3558-3565."
+        ],
+        [
+          "Yuhang Guo, Dong Hao*, Bin Li, Mingyu Xiao and Bakh Khoussainov. Strategyproofness and Monotone Allocation of Auction in Social Networks.in: Proc. of the 34th Int. Joint Conf. on Artificial Intelligence (IJCAI-25), 2025: 3883-3890."
+        ],
+        [
+          "Bin Li* and Xiaoyu Du. A strategy-proof and collusion-proof peer grading mechanism, Communications in Computer and Information Science, vol 2210, 2025, 86-94."
+        ],
+        [
+          "Junjie Zheng, Xu Ge, Bin Li and Dengji Zhao*. Sybil-proof mechanism for information propagation with budgets, Communications in Computer and Information Science, vol 2210, 2025, 1-18."
+        ],
+        [
+          "Bin Li* and Dong Hao. Incentive mechanism design for roi-constrained auto-bidding. in: Proc. of the 21st Pacific Rim International Conference on Artificial Intelligence (PRICAI-24), 2024, 291-296."
+        ],
+        [
+          "Shuyu Wang, Zhe Wang*, Long Shi, Bin Li and Jun Li. Opponent modeling based dynamic auction for uav-assisted task offloading, in: Proc. of the 16th International Conference on Wireless Communications and Signal Processing (WCSP-24), 2024, 980-986."
+        ],
+        [
+          "Bin Li* and Dong Hao. Core-competitiveness in partially observable networked market. The 2024 ACM Web Conference, 2024, 156-166."
+        ],
+        [
+          "Bin Li*, Dong Hao and Dengji Zhao. Diffusion auction design with transaction costs. 2023. Autonomous Agents and Multi-Agent Systems, 38(2). (Also invited by JAAMAS Track at AAMAS 2024)"
+        ],
+        [
+          "Bin Li* and Yahui Lei. Mechanism design for ad auctions with display prices. in: Proc. of the 26th European Conf. on Artificial Intelligence (ECAI-23), 2023, 1373-1380."
+        ],
+        [
+          "Yuhang Guo, Dong Hao*, Mingyu Xiao and Bin Li. 2023. Networked combinatorial auction for crowdsourcing and crowdsensing. IEEE Internet of Things Journal, 11(4), 5951-5966."
+        ],
+        [
+          "Bin Li, Dong Hao*, Hui Gao and Dengji Zhao*. Diffusion auction design. 2022. Artificial Intelligence, 303:103631."
+        ],
+        [
+          "Bin Li, Dong Hao* and Dengji Zhao. 2020. Incentive-compatible diffusion auctions. in: Proc. of the 29th Int. Joint Conf. on Artificial Intelligence (IJCAI-20), 2020: 231-237."
+        ],
+        [
+          "Bin Li, Dong Hao*, Dengji Zhao and Makoto Yokoo. Diffusion and auction on graphs. in: Proc. of the 28th Int. Joint Conf. on Artificial Intelligence (IJCAI-19). 2019, 435-441."
+        ],
+        [
+          "Bin Li, Dong Hao, Dengji Zhao and Tao Zhou. Customer sharing in economic networks with costs. in: Proc. of the 27th Int. Joint Conf. on Artificial Intelligence (IJCAI-18). 2018, 368-374."
+        ],
+        [
+          "Dengji Zhao, Bin Li, Junping Xu, Dong Hao and Nick Jennings. Selling multiple items via social networks. in: Proc. of the 17th Int. Conf. on Autonomous Agents and MultiAgent Systems (AAMAS-18), 2018: 68-76."
+        ],
+        [
+          "Bin Li, Dong Hao, Dengji Zhao and Tao Zhou. Mechanism design in social networks. in: Proc. of the 31st AAAI Conference on Artificial Intelligence (AAAI-17), 2017, 586–592."
+        ]
+      ]
+    },
+    {
+      "caption": "出版专著和教材",
+      "items": [
+        [
+          "1. 郝东，李斌，刘凡：（译作）《斯坦福算法博弈论20讲》（原著 <Twenty Lectures on Algorithmic Game Theory> Tim Roughgarden），机械工业出版社，计算机科学丛书系列。"
+        ],
+        [
+          "2. Dong Hao，Bin Li，Swaprava Nath, Taiki Todo, Dengji Zhao(α-β)：<Mechanism Design in Social Networks: 1st International Workshop>, Communications in Computer and Information Science (CCIS, volume 2210), 2025, Springer."
+        ],
+        [
+          "3. Dong Hao，Bin Li，Swaprava Nath, Taiki Todo, Dengji Zhao(α-β)：<Mechanism Design in Social Networks: 2nd International Workshop>, Communications in Computer and Information Science (CCIS, volume 2777), 2026, Springer."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "一种基于社会最大福利的在线广告位拍卖方法，郝东，李斌，CN111445290A"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "《算法设计与分析》，《大学计算机》，《博弈论基础》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导研究生4名。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMEseVagLZJJH6mpkE2kTOVoiJ9GMp0morvc3O4gO1Kr"
+}

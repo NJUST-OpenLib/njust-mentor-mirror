@@ -1,0 +1,335 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "马千飘",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "马千飘"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年1月"
+        },
+        {
+          "label": "籍贯",
+          "value": "遵义"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "maqianpiao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://qianpiao.github.io"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0812|计算机科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "计算机科学与工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "边缘智能、联邦学习、联邦大模型、物联网、智能体网络"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2022年7月~2024年7月，紫金山实验室，未来网络研究中心，博士后"
+        ],
+        [
+          "2024年8月~至今，南京理工大学，计算机科学与工程学院，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2010年9月~2014年6月，中国科学技术大学，本科，计算机科学与技术专业；"
+        ],
+        [
+          "2017年9月~2019年6月，中国科学技术大学，硕士，计算机技术专业；"
+        ],
+        [
+          "2019年9月~2022年6月，中国科学技术大学，博士，计算机软件与理论专业；"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省卓越博士后（2023）"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "长期担任国际顶级期刊/会议审稿人"
+        ],
+        [
+          "IEEE Journal on Selected Areas in Communications"
+        ],
+        [
+          "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+        ],
+        [
+          "IEEE Transactions on Computers"
+        ],
+        [
+          "IEEE Transactions on Networking"
+        ],
+        [
+          "IEEE Transactions on Mobile Computing"
+        ],
+        [
+          "IEEE Transactions on Parallel and Distributed Systems"
+        ],
+        [
+          "IEEE Transactions on Services Computing"
+        ],
+        [
+          "IEEE Transactions on Wireless Communications"
+        ],
+        [
+          "IEEE Transactions on Communications"
+        ],
+        [
+          "IEEE Transactions on Neural Networks and Learning Systems"
+        ],
+        [
+          "IEEE Transactions on Intelligent Transportation Systems"
+        ],
+        [
+          "IEEE Transactions on Fuzzy Systems"
+        ],
+        [
+          "计算机学报"
+        ],
+        [
+          "Computer Networks"
+        ],
+        [
+          "Journal of Systems Architecture: Embedded Software Design"
+        ],
+        [
+          "Information Sciences"
+        ],
+        [
+          "Frontiers of Computer Science"
+        ],
+        [
+          "IEEE Transactions on Big Data"
+        ],
+        [
+          "IEEE Transactions on Network and Service Management"
+        ],
+        [
+          "IEEE Transactions on Reliability"
+        ],
+        [
+          "IEEE Transactions on Vehicular Technology"
+        ],
+        [
+          "IEEE Transactions on Network Science and Engineering"
+        ],
+        [
+          "IEEE Transactions on Consumer Electronics"
+        ],
+        [
+          "IEEE Transactions on Green Communications and Networking"
+        ],
+        [
+          "IEEE Transactions on Artificial Intelligence"
+        ],
+        [
+          "IEEE Internet of Things Journal"
+        ],
+        [
+          "Future Generation Computer Systems"
+        ],
+        [
+          "Engineering Applications of Artificial Intelligence"
+        ],
+        [
+          "IEEE International Conference on Peer-to-Peer Computing"
+        ],
+        [
+          "IEEE International Conference on Cloud Computing"
+        ],
+        [
+          "The Journal of Supercomputing"
+        ],
+        [
+          "IEEE Open Journal of the Communications Society"
+        ],
+        [
+          "IEEE Access"
+        ],
+        [
+          "Internet of Things"
+        ],
+        [
+          "Scientific Reports"
+        ],
+        [
+          "Sensors"
+        ],
+        [
+          "Show more... >"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "主持项目"
+        ],
+        [
+          "[1] 国家自然科学基金委员会, 青年基金, 62402537, 面向预训练模型的边缘联邦学习关键技术研究, 2025-01-01 至 2027-12-31, 30万元"
+        ],
+        [
+          "[2] 中央高校基本科研业务费, 基础研究专项, 30925010408, 面向端侧设备的联邦微调关键技术研究, 2025-06-01 至 2027-06-30, 10万元"
+        ],
+        [
+          "[3] 江苏省人社厅, 江苏省卓越博士后计划（揭榜领题）, JB23085, 大规模异构网络下的边缘智能关键技术研究, 2023-5-1 至2025-4-30, 30万元"
+        ],
+        [
+          "参与项目"
+        ],
+        [
+          "[1] 国家自然科学基金委员会, 联合基金项目, U25A20442, 边云协同的多模态行为可信感知与稳健解析研究, 2026-01-01 至 2029-12-31, 258万元"
+        ],
+        [
+          "[2] 国家自然科学基金委员会, 重大研究计划, 92367104, 工业互联网生成式人工智能方法与关键技术, 2024-01-01 至 2026-12-31, 80万元"
+        ],
+        [
+          "[3] 国家自然科学基金委员会, 重点项目, 62132019, 边缘侧大数据计算基础理论与技术, 2022-01-01 至 2026-12-31, 298万元"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "完整论文见个人主页：https://qianpiao.github.io/"
+        ],
+        [
+          "部分已发表论文如下："
+        ],
+        [
+          "(* Corresponding author)"
+        ],
+        [
+          "- Asynchronous Federated Learning over Non-IID Data via Over-the-air Computation [Link][PDF][BIB]\nQianpiao Ma, Xiaozhu Song, Junlong Zhou, Haibo Wang, Yunming Liao, Jianchun Liu, Hongli Xu\nIEEE Transactions on Networking (TON), 2026, 34: 2165-2180CCF-A"
+        ],
+        [
+          "- Scaling Synthetic-Image Pre-Training for Federated Fine-Tuning of Large Vision Models\nQianpiao Ma, Xiaozhu Song, Junlong Zhou, Yue Zeng, Jianchun Liu, Huaqing Tu\nInternational Conference on Parallel Processing (ICPP), Singapore, 2026CCF-B"
+        ],
+        [
+          "- DySTop: Dynamic Staleness Control and Topology Construction for Asynchronous Decentralized Federated Learning [Link][PDF][BIB]\nYizhou Shi, Qianpiao Ma*, Yan Xu, Junlong Zhou, Ming Hu, Yunming Liao, Hongli Xu\nIEEE Transactions on Mobile Computing (TMC), 2026, 25(8): 11662 - 11678CCF-A"
+        ],
+        [
+          "- FedUC: A Unified Clustering Approach for Hierarchical Federated Learning [Link][PDF][BIB]\nQianpiao Ma, Yang Xu, Hongli Xu, Jianchun Liu, Liusheng Huang\nIEEE Transactions on Mobile Computing (TMC), 2024, 23(10): 9737-9756CCF-A"
+        ],
+        [
+          "- FedSA: A Semi-Asynchronous Federated Learning Mechanism in Heterogeneous Edge Computing [Link][PDF][BIB]\nQianpiao Ma, Yang Xu, Hongli Xu, Zhida Jiang, Liusheng Huang, He Huang\nIEEE Journal on Selected Areas in Communications (JSAC), 2021, 39(12): 3654-3672CCF-A"
+        ],
+        [
+          "- 异构边缘计算环境下异步联邦学习的节点分组与分时调度策略 [Link][PDF][BIB]\n马千飘, 贾庆民, 刘建春, 徐宏力, 谢人超, 黄韬\n通信学报, 2023, 44(11): 79-93CCF-T1"
+        ],
+        [
+          "- Air-FedGA: A Grouping Asynchronous Federated Learning Mechanism Exploiting Over-the-air Computation [Link][PDF][BIB]\nQianpiao Ma, Junlong Zhou, Xiangpeng Hou, Jianchun Liu, Hongli Xu, Jianeng Miao, Qingmin Jia\nIEEE International Parallel and Distributed Processing Symposium (IPDPS), Milano, Italy, 2025: 1-12CCF-B"
+        ],
+        [
+          "- CADER: Cost-Efficient Cloud Application Deployment with Tenant Requirement Guarantee in Multi-Clouds [Link][PDF][BIB]\nHuaqing Tu, Ziqiang Hua, Qianpiao Ma*, Hanguang Luo, Tao Zou, Gongming Zhao, Hongli Xu\nIEEE Transactions on Cloud Computing (TCC), 2025, 13(4): 1091-1104CCF-B"
+        ],
+        [
+          "- FRACTAL: Data-aware Clustering and Communication Optimization for Decentralized Federated Learning [Link][PDF][BIB]\nQianpiao Ma*, Jianchun Liu, Hongli Xu, Qingmin Jia, Renchao Xie\nIEEE Transactions on Big Data (TBD), 2025, 11(5), 2102-2118"
+        ],
+        [
+          "- Fully Distributed Task Offloading in Vehicular Edge Computing [Link][PDF][BIB]\nQianpiao Ma*, Hongli Xu, Haibo Wang, Yang Xu, Qingmin Jia, Chunming Qiao\nIEEE Transactions on Vehicular Technology (TVT), 2024, 73(4), 5630-5646"
+        ],
+        [
+          "- Distributed Strategy for Collaborative Traffic Measurement in a Multi-Controller SDN [Link][PDF][BIB]\nDa Yao, Qianpiao Ma*, Haibo Wang, Min Chen, Hongli Xu\nIEEE Transactions on Network Science and Engineering (TNSE), 2024, 11(3): 2450-2461"
+        ],
+        [
+          "- FedCD: A Hybrid Federated Learning Framework for Efficient Training With IoT Devices [Link][PDF][BIB]\nJianchun Liu, Yujia Huo, Pengcheng Qu, Sun Xu, Zhi Liu, Qianpiao Ma*, Jinyang Huang\nIEEE Internet of Things Journal (IOT), 2024, 11(11): 20040-20050"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "本科生教学："
+        ],
+        [
+          "计算机网络"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KI1FZf8v!Fa-jkWveH5pcengq!KmGlqvs8eAdsC4VpYA"
+}

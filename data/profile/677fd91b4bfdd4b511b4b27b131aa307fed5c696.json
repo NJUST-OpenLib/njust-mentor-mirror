@@ -1,0 +1,249 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "陆宇",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "陆宇"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1993年6月"
+        },
+        {
+          "label": "籍贯",
+          "value": "江苏如东"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "硕士生导师"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "yu.lu@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "南京市玄武区孝陵卫200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "1. 任务分配与航迹规划 2. 编队控制与协同制导 3. 仿生飞行与起降控制"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020年-2021年，新加坡南洋理工大学电气与电子工程学院（NTU EEE），Research Fellow"
+        ],
+        [
+          "2022年至今，南京理工大学能源与动力工程学院，副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2011年-2015年，南京理工大学自动化学院，本科/学士"
+        ],
+        [
+          "2015年-2020年，上海交通大学电子信息与电气工程学院，研究生/博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "中国指挥与控制学会科技进步二等奖，2025年"
+        ],
+        [
+          "国防科技进步三等奖，2024年"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "中国自动化学会会员，中国指挥与控制学会会员，国际会议ICCA2022、CCAI2026分场主席"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 院青年教师发展基金，2022.5-2024.4"
+        ],
+        [
+          "2. 江苏省自然科学基金（BK20220945），2022.7-2025.6"
+        ],
+        [
+          "3. 中央高校基本科研业务费专项（30923011036），2023.8-2025.8"
+        ],
+        [
+          "4. 国家自然科学基金（62303225），2024.1-2026.12"
+        ],
+        [
+          "5. 国防科技创新特区项目（23-TQ01-05-ZT-01-025），2023.11-2025.10"
+        ],
+        [
+          "6. 航天一院外协项目，2025.8-2026.6"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Yu Lu, Xiang Li, Yijie Bai, Ruisheng Sun. Low-complexity performance enhancing flapping control for two-section FAVs: design, analysis, and experiments. IEEE Transactions on Industrial Electronics, 2025. 72(6): 6362-6371."
+        ],
+        [
+          "Yu Lu, Rong Su, Chengxi Zhang, Lei Qiao. Event-triggered adaptive formation keeping and interception scheme for autonomous surface vehicles with malicious attacks, IEEE Transactions on Industrial Informatics, 2022. 18(6): 3947-3957."
+        ],
+        [
+          "Yu Lu, Changyun Wen, Tielong Shen, Weidong Zhang. Bearing-based adaptive neural formation scaling control for autonomous surface vehicles with uncertainties and input saturation. IEEE Transactions on Neural Networks and Learning Systems, 2021. 32(10): 4653-4664."
+        ],
+        [
+          "Yu Lu, Xinli Xu, Lei Qiao, Weidong Zhang. Robust adaptive formation tracking of autonomous surface vehicles with guaranteed performance and actuator faults, Ocean Engineering, 2021, 237: 109592."
+        ],
+        [
+          "Yu Lu, Guoqing Zhang, Zhijian Sun, Weidong Zhang, Adaptive cooperative formation control of autonomous surface vessels with uncertain dynamics and external disturbances, Ocean Engineering, 2018, 167: 36-44."
+        ],
+        [
+          "Yu Lu, Guoqing Zhang, Zhijian Sun, Weidong Zhang, Robust adaptive formation control of underactuated autonomous surface vessels based on MLP and DOB, Nonlinear Dynamics, 2018, 94(1): 503-519."
+        ],
+        [
+          "Yu Lu, Guoqing Zhang, Lei Qiao, Weidong Zhang, Adaptive output-feedback formation control for underactuated surface vessels, International Journal of Control, 2020, 93(3): 400-409."
+        ],
+        [
+          "Yu Lu, Pengpeng Ye, Mingzhe Dai, Jin Wu, Chengxi Zhang. Fault-tolerant control of spacecraft attitude regulation: a concise adaptive dual-mode scheme, Aircraft Engineering and Aerospace Technology, 2022, 94(2): 248-254."
+        ],
+        [
+          "Yu Lu, Xiaotong Cheng, Rong Luo, Weidong Zhang. Adaptive formation keeping and interception of autonomous surface vehicles with partial actuator faults, Advances in Guidance, Navigation and Control, Springer, Singapore, 2022: 1531-1541."
+        ],
+        [
+          "Yu Lu, Ruisheng Sun, Kun Zhang, Yuan Li, Wei Chen. Interception decision and control for the formation of surface vehicles[J]. IFAC-PapersOnLine, 2022, 55(3): 257-262."
+        ],
+        [
+          "Yu Lu, Jiaqi Gu, Ruisheng Sun. Adaptive performance guaranteed formation control for unmanned aerial vehicles under anti-collision constraints, Proceedings of 2022 17th International Conference on Control, Automation, Robotics and Vision (ICARCV). IEEE, 2022: 814-819."
+        ],
+        [
+          "Yu Lu, Chao Zhang, Tielong Shen, Weidong Zhang. Adaptive formation scaling maneuver control of autonomous surface vehicles with uncertain dynamics and bearing constraints, Proceedings of 2019 Chinese Automation Congress, IEEE, 2019: 128-133."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "陆宇，雷煜鑫，孙瑞胜，赵日. 一种考虑途经点约束的机动目标拦截轨迹生成方法及系统，2026，国家发明专利，授权号：ZL202610289202.5"
+        ],
+        [
+          "陆宇，黄森毅，孙瑞胜，王存扣. 一种基于联盟博弈的集群分簇分配优化方法，2025， 国家发明专利，授权号：ZL202511040169.4"
+        ],
+        [
+          "陆宇，陈炳荣，孙瑞胜，李想，白奕杰，游勇安. 一种屈膝触发的弹簧拉索式仿生爪协同抓握方法, 2023, 国家发明专利，授权号: ZL202311148232.7"
+        ],
+        [
+          "陆宇, 张卫东, 乔磊, 程引, 孙博, 彭晨. 基于虚拟艇自适应规划的欠驱动无人艇编队智能控制方法, 2020, 国家发明专利, 授权号: ZL201810063947.5"
+        ],
+        [
+          "陆宇, 叶菲, 张卫东, 张国庆, 孙志坚, 赵亚东. 一种基于无向连通网络的同质无人艇集群编队方法, 2020, 国家发明专利, 授权号: ZL201810064371.4"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1. 承担本科生课程《无人编队航迹控制》、《导弹飞行力学》、《武器专业课程设计（Ⅱ）》"
+        ],
+        [
+          "2. 承担研究生课程《弹箭飞行与控制》"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "每年拟招收1-2名硕士，欢迎志同道合者加入！"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "目前是智能弹道与制导控制团队的成员，团队负责人：孙瑞胜教授。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KC4kv8p!W7g79zXftJkMVVcthETjKuUEwll34apTFtt5"
+}

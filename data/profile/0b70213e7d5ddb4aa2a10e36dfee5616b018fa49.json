@@ -1,0 +1,227 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "刘伯阳",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "刘伯阳"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1996年10月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "liuby@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0817|化学工程与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "化学与化工学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究方向为绿色催化反应工程，主要聚焦于新型羰基化催化剂的设计与开发、理论计算与实验结合的反应机理研究、CO2制备高附加值长链醛、AI辅助的催化剂设计等，关注于C1化学和DFT指导的催化剂设计。"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2023年6月——至今 南京理工大学化学与化工学院 副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2014年8月——2018年7月 清华大学化学工程系 学士"
+        ],
+        [
+          "2018年8月——2023年6月 清华大学化学工程系 博士"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1. 江苏省科协青年科技人才托举工程（2023.12）"
+        ],
+        [
+          "2. 江苏省双创博士（2024.12）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "1. 国家自然科学基金青年项目，主持（2025-2027）"
+        ],
+        [
+          "2. 国家科技重大专项（基础前沿类项目，即青年科学家项目），课题负责人（2026-2028）"
+        ],
+        [
+          "3. 中央高校基本科研业务费项目，主持（2024-2026）"
+        ],
+        [
+          "4. 中国石化横向项目，主持（2024-2026）"
+        ],
+        [
+          "5. 中国石化横向项目，主持（2026-2028）"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "以第一作者或通讯作者在Chem、JACS、Nat. Commun.、ACS Catal.、J. Chem. Educ.等期刊发表SCI论文十余篇。"
+        ],
+        [
+          "2026："
+        ],
+        [
+          "[17] Wang W, Sun Y, Li M & Liu B*. Enhanced Heterogeneous Hydroformylation of 1-Hexene on Rh1/CeO2 Single Atom Catalysts: Pre-Induced Oxygen Vacancies, Ind. Eng. Chem. Res. 2026, ACCEPTED."
+        ],
+        [
+          "[16] Kong C, Zhong Q, Liu D*, Liu B*. Electronic and steric effects of phosphine ligands on the linear regioselectivity of propylene methoxycarbonylation, Commun. Chem. 2026, doi.org/10.1038/s42004-026-02091-7."
+        ],
+        [
+          "[15] Liu B, Ding J, Zhu T, et al. A Supplementary Chemical Engineering Internship on Campus: Digital Twin of a 50 kt/y Ethyl Acetate Production Line, J. Chem. Educ. 2026, 103, 5, 2497–2502.（教改论文）"
+        ],
+        [
+          "2025："
+        ],
+        [
+          "[14] Li M, Sun Y, Wang W & Liu B*. Branched Regioselectivity in the Heterogeneous Hydroformylation of Terminal Olefins: A “Two-Step Process” Method and Kinetic Optimization. ACS Catal. 2025, 15, 20, 17373–17381. （封面论文）"
+        ],
+        [
+          "[13] Liu B†*, Li M†, Chen X*, et al. Oxidative Strong Metal–Support Interaction Stabilized Single-Atom Catalysts for Heterogeneous Hydroformylation, J. Am. Chem. Soc., 2025, 147, 18, 15859–15866."
+        ],
+        [
+          "[12] Fan Z, Li M, Sun Y & Liu B*. Understanding the Reaction Kinetics of Heterogeneous 1-Hexene Hydroformylation. Reac. Chem. Eng. 2025, 10, 11, 2588–2595."
+        ],
+        [
+          "2024："
+        ],
+        [
+          "[11] Liu B†*, Sun Y†, Li M, et al. Molecular Understanding of Heterogeneous Hydroformylation on Rh1/CeO2: Morphology Effects, ACS Catal., 2024, 14, 21, 15956-15964."
+        ],
+        [
+          "[10] Liu B*, Lan X, Zhong Q, Wang T* Metal Phosphide: An Atypical Catalytic Site, ACS Catal., 2024, 14, 2, 757-775.（高被引论文）"
+        ],
+        [
+          "2023："
+        ],
+        [
+          "[9] Liu B, Chen X*, Huang N, et al. Imaging the Dynamic Influence of Functional Groups on Metal-Organic Frameworks, Nat. Commun., 2023, 14, 4835."
+        ],
+        [
+          "[8] Liu B†, Chen X†*, Huang N†, et al. Interaction Between Single Metal Atoms and UiO-66 Framework Revealed by Low-dose Imaging, Nano Lett., 2023, 23, 5, 1787-1793."
+        ],
+        [
+          "2022："
+        ],
+        [
+          "[7] Liu B, Wang Y, Huang N, et al. Heterogeneous Hydroformylation of Alkenes by Rh-based Catalysts, Chem, 2022, 8, 10, 2630-2658.（高被引论文）"
+        ],
+        [
+          "[6] Liu B, Huang N, Wang Y, et al. Regioselectivity Regulation of Styrene Hydroformylation over Rh-based Phosphides: Combination of DFT Calculations and Kinetic Studies, Chem. Eng. J., 2022, 441, 136101."
+        ],
+        [
+          "[5] Liu B, Wang Y, Liu S, et al. Understanding the Facet Effects of Heterogeneous Rh2P Catalysts for Styrene Hydroformylation, Catal. Sci. Technol., 2022, 12, 20, 6112-6119."
+        ],
+        [
+          "2021："
+        ],
+        [
+          "[4] Liu B, Huang N, Wang Y, et al. Insights into the Activity Screening and Hydroformylation Kinetics of Rh-Based Bimetallic Phosphides, ACS Catal., 2021, 11, 24, 15235–15243."
+        ],
+        [
+          "[3] Liu B, Wang Y, Huang N, et al. Activity Promotion of Rh8–xCoxP4 Bimetallic Phosphides in Styrene Hydroformylation: Dual Influence of Adsorption and Surface Reaction, ACS Catal., 2021, 11, 15, 9850–9859."
+        ],
+        [
+          "[2] Liu B, Huang N, Wang Y, et al. Promotion of Inorganic Phosphorus on Rh Catalysts in Styrene Hydroformylation: Geometric and Electronic Effects, ACS Catal., 2021, 11, 3, 1787–1796."
+        ],
+        [
+          "2020及以前："
+        ],
+        [
+          "[1] Liu B, Xiao D, Wang Y, et al. Correlating C═C, C═O, and C═N Hydrogenation Activity with Hydrogen Binding Energies on Ni–Fe Bimetallic Catalysts, J. Phys. Chem. C, 2020, 124, 34, 18595–18603"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导硕士生毕业2人，100%获得国家奖学金。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KKgX-fI!qpPk117S9De!QRBt44pgjqjWJXZVFSa0Km4r"
+}

@@ -1,0 +1,433 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "毛亮",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "毛亮"
+        },
+        {
+          "label": "性 别",
+          "value": "男"
+        },
+        {
+          "label": "出生年月",
+          "value": "1984年2月"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "理学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "行政职务",
+          "value": "院长"
+        },
+        {
+          "label": "Email",
+          "value": "lmao@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "通讯地址",
+          "value": "江苏省南京市玄武区孝陵卫街200号"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0830|环境科学与工程"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "环境与生物工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "研究领域：应用放射化学方法研究污染物的环境过程及机制 具体方向： 1，放射性核素分析、检测、促排；2，放射性核素的环境行为、迁移转化和生态风险；3，利用核技术研究纳米材料的生物利用机制和应用；4、放射性核废料的回收"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2010-2020 南京大学环境学院 讲师、副教授、教授、博士生导师"
+        ],
+        [
+          "2021-2025 南京大学登峰计划A特聘教授、化学与生物医药研究院 双聘教授"
+        ],
+        [
+          "2025-至今 南京理工大学环境与生物工程学院院长、教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "2001年09月-2005年07月 河北大学 环境科学 学士学位"
+        ],
+        [
+          "2005年09月-2010年07月 南京大学 环境科学与工程 博士学位"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "江苏省自然科学一等奖，江苏省，2025"
+        ],
+        [
+          "国家杰出青年科学基金，国家自然科学基金委员会，2021"
+        ],
+        [
+          "国家高层次人才计划青年拔尖人才，科技部，2019"
+        ],
+        [
+          "全国优秀博士学位论文，教育部，2012"
+        ],
+        [
+          "高等学校科学研究优秀成果奖（科学技术）二等奖(1/5)，教育部，2022"
+        ],
+        [
+          "高等学校科学研究优秀成果奖（科学技术）二等奖(8/9)，教育部，2013"
+        ],
+        [
+          "青年科技奖，中国环境科学学会，2018"
+        ],
+        [
+          "优秀环境科技工作者奖，中国环境科学学会，2016"
+        ],
+        [
+          "\"六大人才高峰\"高层次人才，江苏省，2014"
+        ],
+        [
+          "挑战杯全国三等奖 (指导者)，教育部，2015"
+        ],
+        [
+          "挑战杯省级特等奖 (指导者)，江苏省，2015"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "《国家科学进展( NSO )》地学与环境学科副主编"
+        ],
+        [
+          "《生态毒理学报》编委"
+        ],
+        [
+          "中国环境科学学 POPs 专委会委员"
+        ],
+        [
+          "中国毒理学会青年委员会委员"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "项目、课题名称",
+          "（限填写2020年1月-2024年12月承担六项）",
+          "项目来源",
+          "项目分类",
+          "（一类、二类、三类）",
+          "经费总额",
+          "起止时间",
+          "本人排序",
+          "完成经费"
+        ],
+        [
+          "低浓度氚在海洋中的生物转化过程、致毒机制及食物链传递风险研究",
+          "国家自然科学基金委/专项项目",
+          "一类",
+          "230",
+          "2024.01-2027.12",
+          "1",
+          "230"
+        ],
+        [
+          "场地土壤有机污染物微界面多过程耦合降解机制与表征技术",
+          "国家重点研发计划/课题",
+          "一类",
+          "400",
+          "2022.12-2026.11",
+          "1",
+          "400"
+        ],
+        [
+          "应用放射化学方法研究纳米材料的生物安全性",
+          "国家自然科学基金委/杰青项目",
+          "一类",
+          "400",
+          "2022.01-2026.12",
+          "1",
+          "400"
+        ],
+        [
+          "气载流出物中C-14和I-129在典型植物体中分布、转化和迁移行为研究",
+          "国家自然科学基金委/联合基金重点项目",
+          "一类",
+          "280",
+          "2021.01-2024.12",
+          "1",
+          "280"
+        ],
+        [
+          "氚在典型生物体中的分布、迁移、转化及致毒机制研究",
+          "国家自然科学基金委/面上项目",
+          "二类",
+          "64",
+          "2021.01-2024.12",
+          "1",
+          "64"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "Shipeng Dong, Kun Lu, Yu Miao, Fengmei Cui, Yanxu Zhang, Pengfei Xue, Liangliang Zhang, Juan Diwu, Zhifang Chai, Shuao Wang &Liang Mao*. “Human exposure risk via algae-induced transfer of tritiated water in the marine food chain.\" Nature Sustainability 2025, https://doi.org/10.1038/s41893-025-01669-8"
+        ],
+        [
+          "Ye, Weibiao, Wenhao Lao, Lan Wu, Dong-Xing Guan, Chao Zhang, Yiping Feng, andLiang Mao*. Enzyme-driven biodegradation of Ti3C2 MXene: unveiling peroxidase-mediated pathways and enhanced bioaccumulation risks in aquatic systems. Environmental Science: Nano 2025."
+        ],
+        [
+          "Miao, Yu, Rongzhen Xie, Qihui Kan, Yanni Yu, Shipeng Dong, Shuao Wang, and Liang Mao*. Silica‐Stabilized Lead Halide Perovskite Nanocrystals: Advantages, Progress, and Future Directions. Advanced Optical Materials 2025, 13.4, 2402320."
+        ],
+        [
+          "Fu, Mengtao, Chengkai Mao, Changhong Wei, Chunxiao Wang, Qihui Kan, Shipeng Dong, andLiang Mao*. Dual-Ligand Metal–Organic Framework for Ultrasensitive Fluorescence Detection of Uranium: An In Situ Trace Enrichment Strategy to Overcome Concentration Limitations. JACS Au 2025, 5.8, 4044-4054."
+        ],
+        [
+          "Liu, Lingxiao, Defang Ding, Cihui Luo, Xugang Wang, Ye Tian, Shao-Chuang Liu, Xiaoding Lou, Yu Huang,Liang Mao*, and Fan Xia*. Nanochannels with Varied Outer Surface Charges for Protein Discrimination. Analytical Chemistry 2025, 97.20, 10792-10801."
+        ],
+        [
+          "Kan, Qihui, Pengfei Hou, Chunxiao Wang, Kun Lu, Shipeng Dong, Hang Zeng, Mian Li, Xing Meng, Qing Huang, andLiang Mao*. The impact of metal ions on MXene membranes: Critical role of titanium vacancies. Environmental Science & Technology 2024, 58.44, 19861-19871."
+        ],
+        [
+          "Zeng, Hang, Zhuoyan Lv, Xiaoyan Sun, Yang Tong, Wei Wu, Shipeng Dong, andLiang Mao*. Predicting bioaccumulation of nanomaterials: modeling approaches with challenges. Environment & Health 2024, 2.4, 189-201."
+        ],
+        [
+          "Lu, Kun, Qingyuan Hu, Li Zhai, Zhiyu Zhu, Yunsong Xu, Zhaohui Ding, Hang Zeng, Shipeng Dong, Shixiang Gao, andLiang Mao*. Mineralization of few-layer graphene made it bioavailable in chlamydomonas reinhardtii. Environmental Science & Technology 2023, 57.40, 15255-15265."
+        ],
+        [
+          "Wei, Chang‐hong, Shipeng Dong, Zhiheng Xu, Muzi Li, Tao Zhang, Zhibin Xu, Si Lan, Shuao Wang, andLiang Mao*. \"Controllable Multi‐Exciton Zero‐Dimensional Antimony‐Based Metal Halides for White‐light Emission and β‐Ray Detection.\" Angewandte Chemie International Edition 2024, 63.51, e202412253."
+        ],
+        [
+          "Huang, Weijing, Wenhui Zeng, Zheng Huang, Daqing Fang, Hong Liu, Min Feng,Liang Mao*, and Deju Ye*.Ratiometric Afterglow Luminescent Imaging of Matrix Metalloproteinase‐2 Activity via an Energy Diversion Process. Angewandte Chemie International Edition 2024, 63.26, e202404244."
+        ],
+        [
+          "Zhiyu Zhu, Sha Yang, Kun Lu, Shipeng Dong, Xiaoyan Sun, Jieyin Zheng, Shixiang Gao, Wei Liu,Liang Mao*. Rapid oxidation of black phosphorus induced by copper ions via promoting oxygen bonding and phosphate desorption.National Science Open2024,3.5, 20230073."
+        ],
+        [
+          "Qihui Kan, Yaping Song, Yining Yao, Jun Zhang, He Xian, Dan Cheng, Yue Wang*,Liang Mao*, Meiyan Wang, Chengzhong Yu*. Acore-shell-structured zeolitic imidazolate framework@cationic antimicrobial agent templated silica nanocomposite for tackling antibiotic resistant bacteria infection.Aggregate 2024, 5.3, e523."
+        ],
+        [
+          "Hang Zeng, Zhuoyan Lv, Xiaoyan Sun, Yang Tong, Wei Wu, Shipeng Dong*,Liang Mao*. Predicting bioaccumulation of nanomaterials: Modeling approaches with challenges.Environ. Health2024, 2, 189-201."
+        ],
+        [
+          "Kun Lu, Qingyuan Hu, Li Zhai, Zhiyu Zhu, Yunsong Xu, Zhaohui Ding, Hang Zeng, Shipeng Dong, Shixiang Gao,Liang Mao*. Mineralization of few-layer graphene made it bioavailable in Chlamydomonas reinhardtii.Environ Sci Technol2023, 57, 15255-15265."
+        ],
+        [
+          "Yiping Feng, Yuzheng He, Weibiao Ye, Jiayong Lao, Dong-Xing Guan, Shipeng Dong, Guoguang Liu, andLiang Mao*. Mechanistic insights into the biodegradation of carbon dots by fungal laccase.Environ Sci Technol2023, 57, 11977-11987."
+        ],
+        [
+          "Huilin Chen, Qingyuan Hu, Wenjie Li, Xiaoming Cai,Liang Mao*, Ruibin Li*. Approaches to nanoparticle labeling: A review of fluorescent, radiological, and metallic techniques.Environ Health2023, 1, 75-89."
+        ],
+        [
+          "Yiping Feng, Jiayong Lao, Jiale Zou, Zhiyu Zhu, Daguang Li, Guoguang Liu,Liang Mao*. Interaction of graphitic carbon nitride with cell membranes: Probing phospholipid extraction and lipid bilayer destruction.Environ Sci Technol2022, 56, 17663-17673."
+        ],
+        [
+          "Zhuomiao Liu, Jian Zhao*, Kun Lu, Zhenyu Wang, Liyun Yin, Hao Zheng, Xiao Wang,Liang Mao*, Baoshan Xing*. Biodegradation of graphene oxide by insects (Tenebrio molitor Larvae): Role of the gut microbiome and enzymes.Environ Sci Technol2022, 56, (23), 16737-16747."
+        ],
+        [
+          "Shipeng Dong, Xueping Jing, Sijie Lin, Kun Lu, Wenfei Li, Jiajun Lu, Muzi Li, Shixiang Gao, Shan Lu, Dongmei Zhou, Chunying Chen, Baoshan Xing,Liang Mao*. Root hair apex is the key site for symplastic delivery of graphene into plants.Environ Sci Technol2022, 56, 12179-12189."
+        ],
+        [
+          "Kun Lu, Yilin Zha, Shipeng Dong, Zhiyu Zhu, Zhuoyan Lv, Yufei Gu, Renquan Deng, Mingjie Wang, Shixiang Gao,Liang Mao*. Uptake route altered the bioavailability of graphene inMisgurnus anguillicaudatus: Comparing waterborne and sediment exposures.Environ Sci Technol2022, 56, 9435-9445."
+        ],
+        [
+          "Lei Xing, Meng Li, Tieyue Qi,Liang Mao, Zhigang Hu, En Zhang, GuangPing Hao, Boyang Mao, Lidong Wang. Construction of confined bifunctional 2D material for efficient sulfur resource recovery and Hg2+ adsorption in desulfurization.Environ Sci Technol2022, 56, 4531-4541."
+        ],
+        [
+          "Qihui Kan, Kun Lu, Renquan Deng, Zhuoyan Lv, Wei Wu, Shixiang Gao, Shipeng Dong*,Liang Mao*. An alkali-triggered polydopamine modified mesoporous silica nanopesticide for smart delivery of chlorpyrifos with low loss.ACS Agric Sci Technol2022, 2, 501-511. (Free Front Cover)"
+        ],
+        [
+          "Shipeng Dong, Zihao Wu, Mingjie Wang, Xiaoyan Sun,Liang Mao*. Assessing comparable\nbioconcentration potentials for nanoparticles in aquatic organisms via combined utilization of machine learning and toxicokinetic models.Smartmat2022, 4, e1155."
+        ],
+        [
+          "Lu, Kun, Shipeng Dong, Tian Xia, andLiang Mao*. Kupffer Cells Degrade 14C-Labeled Few-Layer Graphene to 14CO2 in Liver through Erythrophagocytosis, ACS Nano 2021, 15, 396-409."
+        ],
+        [
+          "Su, Yu, Xin Tong, Chi Huang, Jiani Chen, Sijin Liu, Shixiang Gao,Liang Mao*, and Baoshan Xing*. Green Algae as Carriers Enhance the Bioavailability of 14C-Labeled Few-Layer Graphene to Freshwater Snails, Environ. Sci. Technol. 2018, 52, 1591-601."
+        ],
+        [
+          "Huang, Chi, Tian Xia, Junfeng Niu, Yu Yang, Sijie Lin, Xiangke Wang, Guoqing Yang,Liang Mao*, and Baoshan Xing*. Transformation of 14C-Labeled Graphene to 14CO2 in the Shoots of a Rice Plant, Angew. Chem. Int. Ed. 2018, 57, 9759-63."
+        ],
+        [
+          "Dong, Shipeng, Tian Xia, Yu Yang, Sijie Lin, andLiang Mao*. Bioaccumulation of 14C-Labeled Graphene in an Aquatic Food Chain through Direct Uptake or Trophic Transfer, Environ. Sci. Technol. 2018, 52, 541-49."
+        ],
+        [
+          "Kun Lu, Shipeng Dong, Elijah J. Petersen, Junfeng Niu, Xiaofeng Chang, Peng Wang, Sijie Lin, Shixiang Gao,Liang Mao*. Biological uptake, distribution, and depuration of radio-labeled graphene in adult Zebra?sh: E?ects of graphene size and natural organic matter. ACS Nano 2017, 11, 2872-2885."
+        ],
+        [
+          "Yu Su, Bin Gao, Liang Mao*. Concurrent agglomeration and straining govern the transport of 14C labeled few-layer graphene in saturated porous media. Water Res. 2017, 220, 469-477."
+        ],
+        [
+          "Kun Lu, Qingguo Huang, Peng Wang,Liang Mao*.Physicochemical changes of few-layer graphene in peroxidase-catalyzed reactions: Characterization and potential ecological effects. Environ. Sci. Technol. 2015, 49, 8558-8565."
+        ],
+        [
+          "Yiping Feng, Kun Lu,Liang Mao*, Xiangke Guo, Shixiang Gao, Elijah Petersen. Degradation of 14C-labeled few layer graphene via Fenton reaction: Reaction rates, characterization of reaction products, and potential ecological effects. Water Res. 2015, 84: 49-57."
+        ],
+        [
+          "Xiangke Guo, Shipeng Dong, Elijah Petersen, Shixiang Gao, Qingguo Huang,Liang Mao*. Biological Uptake and Depuration of Radio-labeled Graphene by Daphnia magna. Environ. Sci. Technol., 2013, 47:12524-12531"
+        ],
+        [
+          "Yiping Feng, Lisa M. Colosi, Shixiang Gao, Qingguo Huang,Liang Mao*. Transformation and removal of tetrabromobisphenol A from water in the presence of natural organic matter via laccase-catalyzed reactions: reaction rates, products, and pathways. Environ. Sci. Technol., 2013, 47: 1001-1008."
+        ],
+        [
+          "Liang Mao, Lisa M. Colosi, Shixiang Gao, Qingguo Huang. Understanding Ligninase-Mediated Reactions of Endocrine Disrupting Chemicals in Water: Reaction Rates and Quantitative Structure-Activity Relationships. Environ. Sci. Technol, 2011, 45: 5966-5972."
+        ],
+        [
+          "Liang Mao, Junhe Lu, Mussie Habteselassie, Qi Luo, Shixiang Gao, Miguel Cabrera, Qingguo Huang. Lignin Peroxidase Mediated Removal of Natural and Synthetic Hormones from Water: 2. Reactions of 17&beta;-Estradiol. Environ. Sci. Technol, 2010, 44:2599-2604."
+        ],
+        [
+          "Liang Mao, Qingguo Huang, Junhe Lu, Shixiang Gao. Lignin Peroxidase Mediated Removal of Natural and Synthetic Hormones from Water: 1. Reaction Behaviors. Environ. Sci. Technol. 2009, 43: 374-379."
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "序号",
+          "专利名称",
+          "专利国别",
+          "专利号",
+          "本人排名",
+          "获批时间"
+        ],
+        [
+          "1",
+          "聚多巴胺包封的介孔二氧化硅纳米载药系统的制备和应用",
+          "中国",
+          "CN113519510B",
+          "1/4",
+          "20220712"
+        ],
+        [
+          "2",
+          "测定石墨烯在水稻体内亚细胞分布的方法",
+          "中国",
+          "CN109187401B",
+          "1/3",
+          "20201117"
+        ],
+        [
+          "3",
+          "一种负载光催化剂的水凝胶及其制备方法和应用",
+          "中国",
+          "CN107051586B",
+          "1/4",
+          "20200221"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "教",
+          "学",
+          "授课时间",
+          "课程名称",
+          "（限填写2020年1月-2024年12月）",
+          "授课对象",
+          "学分数"
+        ],
+        [
+          "2020-2025",
+          "高等环境化学",
+          "硕士研究生",
+          "2"
+        ],
+        [
+          "2020-2025",
+          "环境放射化学",
+          "本科生",
+          "2"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "指导（含协助指导）",
+          "博士研究生",
+          "指导（含协助指导）",
+          "硕士研究生"
+        ],
+        [
+          "毕业人数",
+          "在读人数",
+          "毕业人数",
+          "在读人数"
+        ],
+        [
+          "4",
+          "7",
+          "14",
+          "6"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KAM--FQFXje9HoDOuyseD8JpIqEXu5sqJ6FZKw!esrAo"
+}

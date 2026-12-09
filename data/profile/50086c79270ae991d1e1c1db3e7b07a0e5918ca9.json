@@ -1,0 +1,431 @@
+{
+  "fetchedAt": "2026-12-09T13:34:15.066815",
+  "name": "李子杰",
+  "sections": [
+    {
+      "caption": "",
+      "fields": [
+        {
+          "label": "姓 名",
+          "value": "李子杰"
+        },
+        {
+          "label": "性 别",
+          "value": "女"
+        },
+        {
+          "label": "出生年月",
+          "value": "1990年10月"
+        },
+        {
+          "label": "籍贯",
+          "value": "吉林长春市"
+        },
+        {
+          "label": "民 族",
+          "value": "汉族"
+        },
+        {
+          "label": "政治面貌",
+          "value": "中国共产党党员"
+        },
+        {
+          "label": "最后学历",
+          "value": "博士研究生毕业"
+        },
+        {
+          "label": "最后学位",
+          "value": "工学博士"
+        },
+        {
+          "label": "技术职称",
+          "value": "副教授"
+        },
+        {
+          "label": "导师类别",
+          "value": "博、硕导"
+        },
+        {
+          "label": "导师类型",
+          "value": "校内"
+        },
+        {
+          "label": "兼职导师",
+          "value": "否"
+        },
+        {
+          "label": "Email",
+          "value": "lizijie@njust.edu.cn"
+        },
+        {
+          "label": "工作单位",
+          "value": "南京理工大学"
+        },
+        {
+          "label": "邮政编码",
+          "value": "210094"
+        },
+        {
+          "label": "通讯地址",
+          "value": "孝陵卫200号"
+        },
+        {
+          "label": "单位电话",
+          "value": "18761893587"
+        },
+        {
+          "label": "个人主页",
+          "value": "https://teacher.njust.edu.cn/nydl/lzj/list.htm"
+        }
+      ]
+    },
+    {
+      "caption": "指导学科",
+      "fields": [
+        {
+          "label": "学科专业(主)",
+          "value": "0826|兵器科学与技术"
+        },
+        {
+          "label": "招生类别",
+          "value": "博、硕士"
+        },
+        {
+          "label": "所在学院",
+          "value": "能源与动力工程学院"
+        },
+        {
+          "label": "研究方向",
+          "value": "内弹道学，中间弹道学，膛口冲击流体力学，子母弹分离技术，航载机炮流热固耦合力学，侵彻与毁伤"
+        }
+      ]
+    },
+    {
+      "caption": "工作经历",
+      "items": [
+        [
+          "2020.04-2022.04",
+          "南京航空航天大学能源与动力学院",
+          "博士后"
+        ],
+        [
+          "2022.05-2024.05",
+          "南京理工大学能源与动力工程学院",
+          "博士后"
+        ],
+        [
+          "2024.05-至今",
+          "南京理工大学能源与动力工程学院",
+          "副教授"
+        ]
+      ]
+    },
+    {
+      "caption": "教育经历",
+      "items": [
+        [
+          "学历",
+          "起止时间",
+          "毕业学校",
+          "专业"
+        ],
+        [
+          "本科",
+          "2009.09-2013.06",
+          "南京理工大学",
+          "武器系统与发射工程"
+        ],
+        [
+          "硕士",
+          "2013.09-2014.06",
+          "南京理工大学",
+          "兵器科学与技术"
+        ],
+        [
+          "联合培养博士",
+          "2016.10-2017.08",
+          "加拿大渥太华大学",
+          "流体力学"
+        ],
+        [
+          "联合培养博士",
+          "2017.10-2019.04",
+          "德国慕尼黑工业大学",
+          "液体火箭发动机推进技术"
+        ],
+        [
+          "联合培养博士",
+          "2018.08-2018.12",
+          "英国伦敦玛丽王后学院",
+          "流体机械及工程"
+        ],
+        [
+          "博士",
+          "2014.09-2019.09",
+          "南京理工大学",
+          "兵器科学与技术"
+        ]
+      ]
+    },
+    {
+      "caption": "获奖、荣誉称号",
+      "items": [
+        [
+          "1、2025年引航人才计划"
+        ],
+        [
+          "2、2025年青年教师进步奖"
+        ],
+        [
+          "3、2025年江苏省青年智库优才计划"
+        ],
+        [
+          "4、2026年江苏省海智人才计划"
+        ]
+      ]
+    },
+    {
+      "caption": "社会、学会及学术兼职",
+      "items": [
+        [
+          "1、 青年编委，2024.02，海军航空大学学报"
+        ],
+        [
+          "2、 青年编委，2024.12， 弹道学报"
+        ],
+        [
+          "3、 青年编委，2025.01， 战术导弹技术学报"
+        ],
+        [
+          "4、 青年评委/评审专家，2025.02，CSCIED数据库"
+        ],
+        [
+          "5、 审稿专家，2024.01，空气动力学报"
+        ],
+        [
+          "6、 审稿专家，2023.12，兵器装备工程学报"
+        ],
+        [
+          "7、 审稿专家，2024.10，水下无人技术学报"
+        ],
+        [
+          "8、 中国航空学会会员，2021.11 中国航空学会"
+        ],
+        [
+          "9、 江苏省工程热物理学会会员，2021.01 江苏省工程热物理学会"
+        ],
+        [
+          "10、中国材料研究学会会员，2021.08，中国材料研究学会"
+        ]
+      ]
+    },
+    {
+      "caption": "科研项目",
+      "items": [
+        [
+          "承担20余项军品横向课题；承担某型号项目，担任主任设计师。"
+        ],
+        [
+          "青年科学基金项目（C类）原青年科学基金项目。"
+        ],
+        [
+          "中央高校基本科研业务费专项资金资助。"
+        ],
+        [
+          "2025年专项引进外国专家项目。"
+        ],
+        [
+          "能动学院本科生科研创新基金项目。"
+        ],
+        [
+          "能动学院青年基金。"
+        ],
+        [
+          "CAST创新基金。"
+        ],
+        [
+          "2026年专项引进外国专家项目。"
+        ]
+      ]
+    },
+    {
+      "caption": "发表论文",
+      "items": [
+        [
+          "[1] Zijie Li, Hao Wang. Influences of muzzle jets of aircraft guns on aerodynamic performance of wings[J]. Defence Technology, 2026, 55(3), 52-63. DOI: 10.1016/j.dt.2025.08.001. 一区TOP，影响因子11.0.（一作, 通讯）"
+        ],
+        [
+          "[2] Zijie Li, Hao Wang. Analysis of the Evolution of Shock Waves When a Muzzle Jet Impacts a Constrained Moving Body[J]. Fluids, 2025, 10(3), 57; DOI: 10.3390/fluids10030057. 四区，影响因子1.93. （一作）"
+        ],
+        [
+          "[3] Zijie Li, Can Cui, Hao Wang, Xifeng Han, and Ahmed Elsabbagh. Analysis of the Ballistic Performance of a Balanced Gun With a New Type of Main and Auxiliary Chambers[J]. Journal of Applied Mathematics, 2026, 2026(1), 1-12. DOI: 10.1155/jama/9611272. 四区，影响因子1.72. （一作, 通讯）"
+        ],
+        [
+          "[4] 李子杰，王浩. 半空间高超速燃气流场及弹丸飞行稳定性的分析[J]. 火炮发射与控制学报，2026, 2(2): 56-67. 中文核心. （一作, 通讯）"
+        ],
+        [
+          "[5] 陈建伟, 李子杰（通讯）, 王浩, 等.膛口流场对不同外形含能弹丸初始扰动的影响[J]. 弹道学报, 2025, 37(3):77-84. DOI:10.12115/ddxb.2024.04007.中文核心."
+        ],
+        [
+          "[6] 赵航航, 李子杰（通讯）, 王健, 等.空间锥形气囊折叠与充气展开特性研究[J].中国设备工程, 2025(S2):318-321."
+        ],
+        [
+          "[7] Zijie Li,Hao Wang.Numerical and Experimental Investigation into the Evolution of the Shock Wave When a Muzzle Jet Impacts a Constrained Moving Body[J]. Defence Technology, 2024, 33(13):317-326.DOI: 10.1016/j.dt.2023.09.012. 一区TOP，影响因子11.0.（一作, 通讯）"
+        ],
+        [
+          "[8] Z J Li., H. W. Mechanism of Evolution of Shock Wave of Muzzle Jet under Initial Interference and Its Simplified Model[J]. Aerospace, 2024,11(5):381-401. DOI: 10.3390/aerospace11050381. 二区，影响因子2.6. （一作, 通讯）"
+        ],
+        [
+          "[9] Zijie Li, Hao Wang. Flow Characteristics of Ejector Nozzles with Different Auxiliary Intake Valves. [J]. AIP Advances, 2024, 14(1), 51-62. DOI: 10.1063/5.0187268. 四区，影响因子1.7. （一作，通讯）"
+        ],
+        [
+          "[10] Zijie Li, Hao Wang. Evolution of Shock Waves during Muzzle Jet lmpinging Moving Bodies under Different Constrained Boundaries [J]. Aerospace, 2023, 10 (908): 1-16. DOI: 10.3390/aerospace11050381. 二区，影响因子2.6.（一作, 通讯）"
+        ],
+        [
+          "[11] Zijie Li,Hao Wang, Changshun Chen and Hexia Huang.Effects of Different Constrained Boundary Structures on the Evolution of Shock Waves and Vortexes in Muzzle Jets[J]. Journal of Mechanical Science and Technology, 2023, 37(10): 5239-5249. DOI: 10.1007/s12206-023-0926-3.三区，影响因子1.8. （一作, 通讯）"
+        ],
+        [
+          "[12] 李子杰, 王浩, 黄河峡.二次流对带间隔式进气门引射喷管流场的影响[J]. 航空动力学报, 2023, 38(12): 2937-2947.DOI：10.13224/j.cnki.jasp.20210581. EI. （一作, 通讯）"
+        ],
+        [
+          "[13] 李子杰,王浩. 高超声速弹丸炮口压力对燃气射流的影响研究[J]. 气动研究与试验, 2023, 1(6):62-67. DOI:10.20118/j.issn2097-258X. 核心期刊. （一作, 通讯）"
+        ],
+        [
+          "[14] Miao H, Zijie L(通讯), Hao W.Experiment on Gas Flow Field of Large-caliber Hypersonic Balance Gun in Half-space [J]. AIP Advances, 2023, 13(2): 15-24. DOI: 10.1063/5.0134738. 四区，影响因子1.7.（二作, 通讯）"
+        ],
+        [
+          "[15] Li Z,Wang H.Analysis of Ground Distance Effect on Hypervelocity Jet Flow and Stability of Projectile in Half-space [J]. AIP Advances, 2022, 12(4): 1-12. DOI: 10.1063/5.0078853. 四区，影响因子1.7. （一作, 通讯）"
+        ],
+        [
+          "[16] Li Zijie,Wang Hao.Comparison of the Flow Fields between Nozzles with Full-Open and Open-Close Valves at Transonic Velocity[J]. Journal of Applied Mathematics, 2022 (4), 1-11. DOI:10.1155/2022/6875240. 四区，影响因子1.72. （一作, 通讯）"
+        ],
+        [
+          "[17] Zijie L, Hao W.Characteristics of Internal Flow of Nozzle Integrated with Aircraft under Transonic Flow [J]. International Journal of Nonlinear Sciences and Numerical Simulation. 2022(5): 145-152. DOI: 10.1515/ijnsns-2022-0066. 三区，影响因子2.0. （一作, 通讯）"
+        ],
+        [
+          "[18] Zijie Li, Hao Wang. Influence of Different Velocities on Muzzle Flow Field[J]. Transactions of Nanjing University of Aeronautics and Astronautics. 2019, 36(1): 88-97. DOI: 10.16356/j.1005-1120.2019.01.008. EI. （一作, 通讯）"
+        ],
+        [
+          "[19] Zijie Li, Hao Wang. Ground Effects on the Hypervelocity Jet Flow and the Stability of Projectile[J]. Engineering Applications of Computational Fluid Mechanics, 2018, 12(1): 375-384. DOI:10.1080/19942060.2018.1445034. 一区top, 影响因子6.2. （一作）"
+        ],
+        [
+          "[20] 李子杰, 王浩等.膛口初始流场对火药燃气射流的影响[J].含能材料. 2017, 25(4):282-290. DOI: 10.11943/j.issn.1006-9941.2017.04.003. EI. （一作）"
+        ],
+        [
+          "[21] 李子杰, 陈健伟, 王浩.大口径超高速平衡炮膛口流场特性分析[J]. 推进技术. 2017, 38(5): 992-997. DOI: 10.13675/j.cnki.tjjs.2017.05.005. EI. （一作）"
+        ],
+        [
+          "[22] 李子杰,王浩等超高速弹丸膛口流场结构分析[J].哈尔滨工业大学学报, 2017, 49(10): 53-59. DOI: 10.11918/j.issn.0367-6234.201605088. . EI. （一作）"
+        ],
+        [
+          "[23] Huang Hexia, Tan Huijun, Li Zijie.Flow field of a helicopter submerged inlet with power output shaft[J], Acta Mechanica Sinica (力学学报). 2021, 37(1): 14-25. DOI: 10.1007/s10409-020-01029-z. 二区, 影响因子2.40. （二作及其他）"
+        ],
+        [
+          "[24] 黄河峡, 孙姝,李子杰, 等. 亚声速S弯进气道研究的新进展[J]. 推进技术, 2020, 41(12):2641-2658. DOI:10.13675/j.cnki.tjjs.200493. EI. （二作及其他）"
+        ],
+        [
+          "[25] 陈健伟, 王良明, 李子杰.两种典型低空风切变对火箭弹弹道特性的影响[J]. 北京航空航天大学学报, 2018, 44(5):1008-1017. DOI:10.13700/j.bh.1001-5965.2017.0358. EI. （二作及其他）"
+        ],
+        [
+          "[26] 陈健伟, 王良明, 李子杰.基于雷达测量的炮位和落点快速预测方法研究[J]. 弹箭与制导学报, 2017, 37(2):139-142,147. DOI:10.15892/j.cnki.djzdxb.2017.02.034. 核心. （二作及其他）"
+        ],
+        [
+          "[27] 郭梦婷, 陶如意, 李子杰.大长径比中心炸管式抛撒定容阶段两相流模拟[J]. 弹道学报,2017,29(1)：68-72. DOI: CNKI:SUN:DDXB.0.2017-01-012. 中文核心. （二作及其他）"
+        ],
+        [
+          "[28] 陈健伟, 王良明,李子杰, 等.微下击暴流风场模型在弹道仿真中的应用[J]. 弹道学报, 2019, ,31(4):33-38. DOI: 10.12115/j.issn.1004-499X(2019)04-006. 中文核心. （二作及其他）"
+        ],
+        [
+          "[29] 陈健伟, 王良明, 李子杰. 过山气流低空风切变对野战火箭弹弹道特性影响分析[J]. 空军工程大学学报：自然科学版, 2020, 21(1):64-70. DOI:10.3969/j.issn.1009-3516.2020.01.011.EI. （二作及其他）"
+        ],
+        [
+          "[30] 蔡佳, 李子杰, 黄河峡,等.宽速域引射喷管巡航状态流动特性仿真[J]. 火箭推进, 2020,46(6):25-32. DOI:10.3969/j.issn.1672-9374.2020.06.003. EI. （二作及其他）"
+        ]
+      ]
+    },
+    {
+      "caption": "科研创新",
+      "items": [
+        [
+          "[1] 李子杰，王浩.一种身管武器发射试验装置[P]. 发明专利，2026.01.14，国家知识产权局，CN119309452B."
+        ],
+        [
+          "[2] 李子杰，王浩，崔灿. 一种浮动双药室平衡炮结构[P]. 发明专利，2026.4.28，国家知识产权局，CN119687720B。"
+        ],
+        [
+          "[3] 李子杰, 陈建伟, 王浩. 一种身管武器的膛口流场的压力测试装置[P]. 实用新型专利，2025.03.28，国家知识产权局, CN 222688983U."
+        ],
+        [
+          "[4] 李子杰，陈常顺，黄勇，王浩，江坤. 一种应用于有轨平衡炮的异形闭气环[P]. 发明专利, 2023.04.26, 国家知识产权局, CN116398643B."
+        ],
+        [
+          "[5] 李子杰，陈常顺，黄勇，王浩. 一种炮-撬结合发射系统的模拟试验装置[P]. 发明专利，2023.07.07, 国家知识产权局. CN116481375B."
+        ],
+        [
+          "[6] 李子杰, 蔡佳, 黄河峡等.一种模拟亚/跨声速外流的引射喷管装置[P]. 发明专利, 2021.07.02. 国家知识产权局. CN113062816B."
+        ],
+        [
+          "[7] 李子杰, 黄河峡等. 一种模拟亚/跨声速外流的引射喷管装置的设计方法[P].发明专利, 2021.07.02, 国家知识产权局, CN113032893B."
+        ],
+        [
+          "[8] 李子杰，崔灿，王浩.一种浮动串联双药室平衡炮的内弹道设计方法[P]. 发明专利, 2026.3.20. 国家知识产权局, CN202511771776.8."
+        ],
+        [
+          "[9] 李子杰，陈建伟，王浩. 双管火炮膛口流场的模拟试验装置[P]. 发明专利，2025.4.20,国家知识产权局,项目编号12402268."
+        ],
+        [
+          "[10] 李子杰，卢伟彪，王浩等. 一种一体式药室随动可变质量平衡体[P]. 发明专利，2026.9.20. 国家知识产权局,项目编号12402268.公开"
+        ]
+      ]
+    },
+    {
+      "caption": "教学活动",
+      "items": [
+        [
+          "1、《中间弹道学》"
+        ],
+        [
+          "2、《毕业实习》"
+        ],
+        [
+          "3、2025年香港反恐特种队（飞虎队）弹道理论培训课程。"
+        ]
+      ]
+    },
+    {
+      "caption": "指导学生情况",
+      "items": [
+        [
+          "1、至2026年，共指导硕士生10名，博士研究生3名。"
+        ],
+        [
+          "2、承担本科生毕业设计课程"
+        ],
+        [
+          "3、承担本科生科研训练"
+        ],
+        [
+          "4、承担本科生学术导师"
+        ],
+        [
+          "5、承担2024届本科生班导师"
+        ],
+        [
+          "6、指导硕士生国际大创赛"
+        ],
+        [
+          "7、指导硕士生大创赛产业赛"
+        ]
+      ]
+    },
+    {
+      "caption": "我的团队",
+      "items": [
+        [
+          "李子杰，南京理工大学能源与动力工程学院副教授、博士生导师，隶属于特种武器发射技术研究团队。长期从事膛口流场、中间弹道、飞行器分离动力学、武器发射流固耦合仿真研究，主持、参与多项装备领域纵向、横向科研项目，具备扎实的方案论证、数值仿真分析与工程技术能力。"
+        ]
+      ]
+    }
+  ],
+  "photoUrl": "https://gsmis.njust.edu.cn/public/GetPhotoFile.aspx?file=1WW3i9JWh5b8lRklvmc!KMvnqH-XNwz34QL4P0dC1Pu7!C4jZqXlzq1XObnani8g"
+}
