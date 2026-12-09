@@ -1,0 +1,50 @@
+name: 连通性探测
+
+# 一次性诊断工作流，用来确认 GitHub 托管 runner 能否访问校内站点。
+# 结论确定后可以删除，不影响抓取流程。
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 域名解析
+        run: |
+          echo "== gs.njust.edu.cn =="
+          getent ahosts gs.njust.edu.cn || true
+          echo "== gsmis.njust.edu.cn =="
+          getent ahosts gsmis.njust.edu.cn || true
+
+      - name: IPv4 请求目录页
+        run: |
+          curl -sS -o /dev/null -w "ipv4 目录页: %{http_code} connect=%{time_connect}s total=%{time_total}s\n" \
+            --ipv4 --max-time 25 https://gs.njust.edu.cn/dsjs/list.htm \
+            || echo "ipv4 失败，退出码 $?"
+
+      - name: IPv6 请求目录页
+        run: |
+          curl -sS -o /dev/null -w "ipv6 目录页: %{http_code} connect=%{time_connect}s total=%{time_total}s\n" \
+            --ipv6 --max-time 25 https://gs.njust.edu.cn/dsjs/list.htm \
+            || echo "ipv6 失败，退出码 $?"
+
+      - name: TCP 443 探测
+        run: |
+          timeout 20 bash -c 'cat < /dev/null > /dev/tcp/202.119.80.178/443' \
+            && echo "202.119.80.178:443 可连" \
+            || echo "202.119.80.178:443 不可连"
+
+      - name: 取一份目录页
+        run: |
+          curl -sS --max-time 40 -o page.html https://gs.njust.edu.cn/dsjs/list.htm || true
+          if [ -f page.html ]; then
+            ls -l page.html
+            echo "学院链接条数: $(grep -o 'DsDir_View' page.html | wc -l)"
+          else
+            echo "没有取到 page.html"
+          fi
+
+      - name: runner 出口地址
+        run: |
+          curl -sS --max-time 20 https://api.ipify.org || echo "出口地址探测失败"
